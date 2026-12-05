@@ -1,0 +1,635 @@
+{
+ "id": "Q510165",
+ "name": "Pablo Sarabia",
+ "era": "playing now",
+ "rank": 979,
+ "category": "Pablo Sarabia",
+ "categoriesOnRecord": [
+  "Pablo Sarabia"
+ ],
+ "p18": [
+  "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–017 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 74,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pablo Sarabia"
+   ],
+   "files": 78,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 78,
+ "someoneElse": [
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–017 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–017.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–098.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–120.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–169.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–176.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–177.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–179.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–180.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–181.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–182.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–183.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–184.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–185.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–186.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–187.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–188.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–189.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–194.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–195.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–199.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–208.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–209.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–238.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–239.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–244.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–245.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–246.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–247.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–248.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–249.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–250.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–251.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–252.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–253.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–254.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–255.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–256.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–257.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–261.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–262.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–318.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–319.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–346.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–347.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–364.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–365.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–366.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–367.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–394.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–395.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–396.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–457.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–474.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–480.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–481.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–497.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–498.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–499.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–500.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–501.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–508.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–510.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–528.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–529.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–530.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–531.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–580.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–601.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–602.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–603.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–604.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lens - PSG (10-09-2020) 39.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "WWFC and Bournemouth AFC players lining up.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Pablo Sarabia.png",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Sevilla-SM (2).jpg",
+   "its text names another player",
+   "\"wissam ben yedder\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pablo Sarabia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pablo_Sarabia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pablo_Sarabia.jpg/500px-Pablo_Sarabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 477,
+    "original": false
+   },
+   "original": {
+    "w": 2919,
+    "h": 2785,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Pablo_Sarabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Vero__MA",
+   "date": "2013-01-14 21:15",
+   "object": "Pablo Sarabia",
+   "desc": "Pablo Sarabia, player of Getafe CF.",
+   "cats": [
+    "Pablo Sarabia",
+    "Players of Getafe CF",
+    "Players of Real Madrid C.F.",
+    "Players of Real Madrid Castilla"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pablo Sarabia"
+    ]
+   ],
+   "photoKey": "pablosarabia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pablo Sarabia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2919 x 2785: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -46,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.503,
+     "sharp": 97,
+     "quality": null,
+     "lum": 68,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.4033885598182678,
+     "y": 0.12898743152618408,
+     "w": 0.0944834053516388,
+     "h": 0.09905022382736206,
+     "conf": 0.8109056353569031
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Pablo Sarabia 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pablo_Sarabia_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pablo_Sarabia_2017.jpg/500px-Pablo_Sarabia_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 544,
+    "h": 817,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Pablo_Sarabia_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-10-17 02:02:03",
+   "object": "Pablo Sarabia 2017",
+   "desc": "«Спартак» - «Севилья»",
+   "cats": [
+    "Players of Sevilla FC",
+    "Spartak Moscow VS. Sevilla 17 October 2017"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "pablosarabia2017",
+   "photoNumber": null,
+   "query": "pablo sarabia",
+   "passed": [
+    "found by a search of all of Commons for \"pablo sarabia\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "544 x 817: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:08:41.942Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q510165 filetype:bitmap filew:>499",
+  "found": 76,
+  "removed": {
+   "already in his list, or already set aside there": 76
+  },
+  "added": 0,
+  "at": "2026-12-04T21:53:35.031Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pablo sarabia\" filetype:bitmap filew:>499"
+  ],
+  "found": 78,
+  "removed": {
+   "already in his list, or already set aside there": 77
+  },
+  "added": 1,
+  "at": "2026-12-05T01:10:49.031Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T02:27:11.191Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:21.822Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "already in his lists": 1,
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:59.266Z"
+ }
+}

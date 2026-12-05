@@ -1,0 +1,844 @@
+{
+ "id": "Q1354322",
+ "name": "Grzegorz Krychowiak",
+ "era": "stopped in 2015 or later",
+ "rank": 1433,
+ "category": "Grzegorz Krychowiak",
+ "categoriesOnRecord": [
+  "Grzegorz Krychowiak"
+ ],
+ "p18": [
+  "Krychowiak in 2020.jpg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 17
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Grzegorz Krychowiak"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "1 renato sanches 2016.jpg",
+   "another player's whole name",
+   "renato sanches"
+  ],
+  [
+   "Amrabat Krychowiak.jpg",
+   "another player's last name",
+   "amrabat"
+  ],
+  [
+   "Lokomotiv vs Atletico Madrid 2020-11-14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 23.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 28.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Grzegorz Krychowiak 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Krychowiak_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Grzegorz_Krychowiak_2013.jpg/500px-Grzegorz_Krychowiak_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 757,
+    "h": 1065,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Grzegorz_Krychowiak_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gor",
+   "date": "2013-11-18 17:10",
+   "object": "Grzegorz Krychowiak 2013",
+   "desc": "קריכוביאק במדי פולין, 2013",
+   "cats": [
+    "Grzegorz Krychowiak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Krychowiak"
+    ]
+   ],
+   "photoKey": "grzegorzkrychowiak2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Krychowiak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "757 x 1065: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.068,
+     "sharp": 243,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 119
+    },
+    "face": {
+     "x": 0.16183361411094666,
+     "y": 0.10556890070438385,
+     "w": 0.23827025294303894,
+     "h": 0.16949482262134552,
+     "conf": 0.8524982929229736
+    },
+    "crop": {
+     "x": 0.0147,
+     "y": 0,
+     "s": 0.5673,
+     "side": 429,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 4
+   }
+  },
+  {
+   "order": 2,
+   "file": "Grzegorz Krychowiak 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Krychowiak_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Grzegorz_Krychowiak_2020.jpg/500px-Grzegorz_Krychowiak_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 899,
+    "original": false
+   },
+   "original": {
+    "w": 536,
+    "h": 964,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Grzegorz_Krychowiak_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2020-10-27 23:56:54",
+   "object": "Grzegorz Krychowiak 2020",
+   "desc": "Нойеру и Левандовски пришлось попотеть в Москве. «Бавария» с трудом вырвала победу у «Локомотива»",
+   "cats": [
+    "Grzegorz Krychowiak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Krychowiak"
+    ]
+   ],
+   "photoKey": "grzegorzkrychowiak2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Krychowiak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "536 x 964: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 402,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.42,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 81
+    },
+    "face": {
+     "x": 0.5208065509796143,
+     "y": 0.09126052260398865,
+     "w": 0.1612544059753418,
+     "h": 0.08970390260219574,
+     "conf": 0.7583891153335571
+    },
+    "crop": {
+     "x": 0.4029,
+     "y": 0.0182,
+     "s": 0.3839,
+     "side": 206,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Loco-Spar18 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Spar18_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Loco-Spar18_%285%29.jpg/500px-Loco-Spar18_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 784,
+    "original": false
+   },
+   "original": {
+    "w": 596,
+    "h": 934,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Loco-Spar18_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-08-05 09:16:57",
+   "object": "Loco-Spar18 (5)",
+   "desc": "Grzegorz Krychowiak",
+   "cats": [
+    "Grzegorz Krychowiak",
+    "Lokomotiv Moscow VS. Spartak Moscow 4 august 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Krychowiak"
+    ]
+   ],
+   "photoKey": "locospar185",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Krychowiak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "596 x 934: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 20,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.193,
+     "sharp": 1528,
+     "quality": null,
+     "lum": 159,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 116
+    },
+    "face": {
+     "x": 0.31715884804725647,
+     "y": 0.13518664240837097,
+     "w": 0.23139068484306335,
+     "h": 0.14751863479614258,
+     "conf": 0.8235899806022644
+    },
+    "crop": {
+     "x": 0.1175,
+     "y": 0.0147,
+     "s": 0.5509,
+     "side": 328,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Zenit-Sevilla (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Sevilla_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Zenit-Sevilla_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 408,
+    "h": 734,
+    "original": true
+   },
+   "original": {
+    "w": 408,
+    "h": 734,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Zenit-Sevilla_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-04-23 22:50:06",
+   "object": "Zenit-Sevilla (8)",
+   "desc": "23.04.2015. Россия, Санкт-Петербург, стадион «Петровский». Лига Европы УЕФА 1/4 финала, «Зенит» — «Севилья». На снимке в синей форме: Grzegorz Krychowiak",
+   "cats": [
+    "Grzegorz Krychowiak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Krychowiak"
+    ]
+   ],
+   "photoKey": "zenitsevilla8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Krychowiak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "408 x 734: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Grzegorz Krychowiak 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Krychowiak_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Grzegorz_Krychowiak_2021.jpg/500px-Grzegorz_Krychowiak_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 851,
+    "original": false
+   },
+   "original": {
+    "w": 513,
+    "h": 873,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Grzegorz_Krychowiak_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-08-22",
+   "object": "Grzegorz Krychowiak 2021",
+   "desc": "Grzegorz Krychowiak with FC Krasnodar in a game against FC Lokomotiv Moscow.",
+   "cats": [
+    "Grzegorz Krychowiak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Krychowiak"
+    ]
+   ],
+   "photoKey": "grzegorzkrychowiak2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Krychowiak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "513 x 873: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.199,
+     "sharp": 49,
+     "quality": null,
+     "lum": 111,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.5235338807106018,
+     "y": 0.08676860481500626,
+     "w": 0.2053995132446289,
+     "h": 0.1206766739487648,
+     "conf": 0.824389636516571
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Grzegorz Krychowiak 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Krychowiak_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Grzegorz_Krychowiak_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 404,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 404,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Grzegorz_Krychowiak_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Stadedereims93",
+   "date": "2012-11-28 20:43:26",
+   "object": "Grzegorz Krychowiak 2012",
+   "desc": "Krychowiak",
+   "cats": [
+    "Grzegorz Krychowiak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Krychowiak"
+    ]
+   ],
+   "photoKey": "grzegorzkrychowiak2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Krychowiak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "404 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Grzegorz Krychowiak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Krychowiak.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Grzegorz_Krychowiak.jpg/500px-Grzegorz_Krychowiak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 657,
+    "h": 1015,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Grzegorz_Krychowiak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fcgb260",
+   "date": "Unknown date",
+   "object": "Grzegorz Krychowiak",
+   "desc": "Grzegorz Krychowiak",
+   "cats": [
+    "Grzegorz Krychowiak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Krychowiak"
+    ]
+   ],
+   "photoKey": "grzegorzkrychowiak",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Krychowiak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "657 x 1015: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Krychowiak in 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krychowiak_in_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Krychowiak_in_2020.jpg/500px-Krychowiak_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 680,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Krychowiak_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2020-11-03 21:02:06",
+   "object": "Krychowiak in 2020",
+   "desc": "Возмущение Суареса, пенальти Миранчука и Евсеев с бокалом. «Локомотив» сыграл вничью с «Атлетико»",
+   "cats": [
+    "FC Lokomotiv Moscow vs. Atletico Madrid, 4 November 2020",
+    "Grzegorz Krychowiak"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "krychowiakin2020",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "680 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 3883,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.36549997329711914,
+     "y": 0.11508061736822128,
+     "w": 0.24165403842926025,
+     "h": 0.1710967719554901,
+     "conf": 0.9052202105522156
+    },
+    "crop": {
+     "x": 0.1959,
+     "y": 0,
+     "s": 0.5754,
+     "side": 391,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 2
+   }
+  },
+  {
+   "order": 9,
+   "file": "Loco-Shal04 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Shal04_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Loco-Shal04_%287%29.jpg/500px-Loco-Shal04_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 546,
+    "original": false
+   },
+   "original": {
+    "w": 916,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Loco-Shal04_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-04 20:28:16",
+   "object": "Loco-Shal04 (7)",
+   "desc": "FC Lokomotiv Moscow vs. FC Schalke 04, 3 October 2018",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Schalke 04, 3 October 2018",
+    "Grzegorz Krychowiak",
+    "Mark Uth"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "locoshal047",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "916 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "2015 UEFA Super Cup 87.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_UEFA_Super_Cup_87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2015_UEFA_Super_Cup_87.jpg/500px-2015_UEFA_Super_Cup_87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 599,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/2015_UEFA_Super_Cup_87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Дубина",
+   "date": "2015-08-11",
+   "object": "2015 UEFA Super Cup 87",
+   "desc": "Матч за Суперкубок УЄФА 2015 року у Тбілісі. Грузія",
+   "cats": [
+    "2015 UEFA Super Cup",
+    "Coke (footballer)",
+    "Grzegorz Krychowiak"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015uefasupercup87",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 599: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Barça 6 - PSG 1; Dimecres 8 de març de 2017 - 33185092932.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bar%C3%A7a_6_-_PSG_1;_Dimecres_8_de_mar%C3%A7_de_2017_-_33185092932.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bar%C3%A7a_6_-_PSG_1%3B_Dimecres_8_de_mar%C3%A7_de_2017_-_33185092932.jpg/500px-Bar%C3%A7a_6_-_PSG_1%3B_Dimecres_8_de_mar%C3%A7_de_2017_-_33185092932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 396,
+    "original": false
+   },
+   "original": {
+    "w": 1588,
+    "h": 1257,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bar%C3%A7a_6_-_PSG_1%3B_Dimecres_8_de_mar%C3%A7_de_2017_-_33185092932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hugo Pérez Marsol",
+   "date": "2017-03-09 22:43:14",
+   "object": "Barça 6 - PSG 1; Dimecres 8 de març de 2017 - 33185092932",
+   "desc": "Partido de vuelta de los octavos de final de la Champions League 2016-2017.",
+   "cats": [
+    "FC Barcelona vs Paris Saint-Germain Football Club, 8 Mar 2017",
+    "Grzegorz Krychowiak",
+    "Players of FC Barcelona 2016/2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "barca6psg1dimecres8demarcde201733185092932",
+   "photoNumber": "33185092932",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1588 x 1257: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:28:16.732Z",
+ "doubts": [
+  [
+   "Barça 6 - PSG 1; Dimecres 8 de març de 2017 - 33340357895.jpg",
+   "depicts: also in a category of another player (\"Blaise Matuidi\")",
+   ""
+  ],
+  [
+   "2015 UEFA Super Cup 69.jpg",
+   "depicts: also in a category of another player (\"Kevin Gameiro\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1354322 filetype:bitmap filew:>499",
+  "found": 15,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 7,
+   "also in another person's category": 2
+  },
+  "added": 4,
+  "at": "2026-12-04T22:22:31.939Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:27:05.349Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 4,
+  "clean": 1,
+  "best": "Loco-Spar18 (5).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:51.528Z"
+ }
+}

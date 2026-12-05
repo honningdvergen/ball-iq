@@ -1,0 +1,426 @@
+{
+ "id": "Q306351",
+ "name": "John O'Shea",
+ "era": "stopped in 2015 or later",
+ "rank": 557,
+ "category": "John O'Shea",
+ "categoriesOnRecord": [
+  "John O'Shea"
+ ],
+ "p18": [
+  "Manchester - Old Trafford - Manchester United vs Crawley Town.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 17,
+  "file name: another player's whole name": 3,
+  "file name: another player's last name": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "John O'Shea"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "someoneElse": [
+  [
+   "Craig McAllister vs Manchester Utd.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs Ireland 2013-09-10 - John O'Shea 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs Ireland 2013-09-10 - John O'Shea 02.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs Ireland 2013-09-10 - John O'Shea 03.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs Ireland 2013-09-10 - John O'Shea 04.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs Ireland 2013-09-10 - John O'Shea 05.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs Ireland 2013-09-10 - John O'Shea 06.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Lukas Podolski ^ John O'Shea.jpg",
+   "another player's whole name",
+   "lukas podolski"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Lukas Podolski, Santi Cazorla, John O'Shea ^ Gervinho.jpg",
+   "another player's whole name",
+   "lukas podolski"
+  ],
+  [
+   "Gdansk PGE Arena ESP-IRE Euro 2012 11.jpg",
+   "another player's last name",
+   "arena"
+  ],
+  [
+   "Ji-Sung Park vs Fulham.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "John O'Shea & Olivier Giroud.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "John O'Shea Ireland vs Colombia 2008.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man U vs Spurs 2006, Jenas taking a corner kick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "O'Shea Rooney Carrick.jpg",
+   "another player's last name",
+   "rooney"
+  ],
+  [
+   "Ryan Giggs dribbles ball vs West Ham August 2010.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC v MUFC Wayne Rooney free kick.jpg",
+   "another player's whole name",
+   "wayne rooney"
+  ],
+  [
+   "SAFC vs MUFC 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC 4.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC 5.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SAFC vs MUFC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Thierry Henry vs John O'Shea, 2009 UEFA Champions League Final.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "John O'Shea CL semi 0809.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_O%27Shea_CL_semi_0809.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/John_O%27Shea_CL_semi_0809.jpg/500px-John_O%27Shea_CL_semi_0809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2035,
+    "h": 3057,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/John_O%27Shea_CL_semi_0809.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood",
+   "date": "2009-04-29 19:51:43",
+   "object": "John O'Shea CL semi 0809",
+   "desc": "John O'Shea",
+   "cats": [
+    "John O'Shea",
+    "Manchester United v Arsenal, 29 April 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John O'Shea"
+    ]
+   ],
+   "photoKey": "johnosheaclsemi0809",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John O'Shea\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2035 x 3057: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.4,
+     "sharp": 277,
+     "quality": null,
+     "lum": 104,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.5262899398803711,
+     "y": 0.34835687279701233,
+     "w": 0.15315008163452148,
+     "h": 0.10194158554077148,
+     "conf": 0.6874557137489319
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "John OShea - Oct 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_OShea_-_Oct_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/John_OShea_-_Oct_2010.jpg/500px-John_OShea_-_Oct_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 683,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/John_OShea_-_Oct_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2010-10-16 15:47",
+   "object": "John OShea - Oct 2010",
+   "desc": "John O'Shea",
+   "cats": [
+    "Dean Kiely",
+    "John O'Shea",
+    "Manchester United FC vs West Bromwich Albion FC, 16 October, 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John O'Shea"
+    ]
+   ],
+   "photoKey": "johnosheaoct2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John O'Shea\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "683 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Is he really John OShea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Is_he_really_John_OShea.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Is_he_really_John_OShea.jpg/500px-Is_he_really_John_OShea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Is_he_really_John_OShea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Vintagekits at English Wikipedia",
+   "date": "19 August 2007 (original upload date)",
+   "object": "Is he really John OShea",
+   "desc": "John O'Shea",
+   "cats": [
+    "John O'Shea"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John O'Shea"
+    ]
+   ],
+   "photoKey": "ishereallyjohnoshea",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John O'Shea\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1280 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 28,
+     "quality": null,
+     "lum": 154,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.49736371636390686,
+     "y": 0.4109618067741394,
+     "w": 0.14027324318885803,
+     "h": 0.1869829297065735,
+     "conf": 0.6657682657241821
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:36:56.775Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:16:15.590Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"john o shea\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-02T23:00:04.939Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:29:11.740Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 36,
+  "removed": {
+   "already in his lists": 25,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:51:02.031Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q306351 filetype:bitmap filew:>499",
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "it depicts another player too": 5,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:27:04.705Z"
+ }
+}

@@ -1,0 +1,963 @@
+{
+ "id": "Q2053358",
+ "name": "Matías Vecino",
+ "era": "playing now",
+ "rank": 2159,
+ "category": "Matías Vecino",
+ "categoriesOnRecord": [
+  "Matías Vecino"
+ ],
+ "p18": [
+  "20171114 AUT URU 4555 (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 21,
+  "file name: another player's last name": 4,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 10,
+  "his whole name is not in its name or description": 29,
+  "also in another person's category": 1,
+  "its text names another player": 20
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matías Vecino"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matías Vecino",
+    "Matías Vecino by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matías Vecino",
+    "Matías Vecino by year",
+    "Matías Vecino in 2017"
+   ],
+   "files": 13,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matías Vecino",
+    "Matías Vecino by year",
+    "Matías Vecino in 2018"
+   ],
+   "files": 24,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matías Vecino",
+    "Matías Vecino by year",
+    "Matías Vecino in 2021"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matías Vecino",
+    "Matías Vecino by year",
+    "Matías Vecino in 2022"
+   ],
+   "files": 22,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matías Vecino",
+    "Matías Vecino by year",
+    "Matías Vecino in 2023"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 94,
+ "someoneElse": [
+  [
+   "Bentancur 20171010.jpg",
+   "another player's last name",
+   "bentancur"
+  ],
+  [
+   "2018 FIFA World Cup Group A march EGY-URU - Warm-up.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Anthems 2.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Uruguay squad.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "doubts": [
+  [
+   "Uruguay 2 - Ecuador 1 - 161110 (11) (Matías Vecino).jpg",
+   "description: another player's last name",
+   "carrillo"
+  ],
+  [
+   "20171114 AUT URU 5228.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Alessandro Schöpf in 2017\")"
+  ],
+  [
+   "20171114 AUT URU 7801 (cropped) 2.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "20171114 AUT URU 7801.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0263-jikatu (37580549496).jpg",
+   "its text names another player",
+   "\"jose maria gimenez\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0268-jikatu (37580551656).jpg",
+   "its text names another player",
+   "\"jose maria gimenez\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7083-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7104-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7118-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7138-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7151-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7163-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7167-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7170-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7171-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7182-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7195-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7259-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7270-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7274-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7275-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7278-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20171114 AUT URU 4555 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4555_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/20171114_AUT_URU_4555_%28cropped%29.jpg/500px-20171114_AUT_URU_4555_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 766,
+    "h": 1036,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/20171114_AUT_URU_4555_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:42:41",
+   "object": "20171114 AUT URU 4555 (cropped)",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Matias Vecino (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Matías Vecino in 2017"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matías Vecino",
+     "Matías Vecino by year",
+     "Matías Vecino in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu4555",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "766 x 1036: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.012,
+     "sharp": 1157,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.499,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 250
+    },
+    "face": {
+     "x": 0.241695836186409,
+     "y": 0.201923206448555,
+     "w": 0.49916958808898926,
+     "h": 0.369215190410614,
+     "conf": 0.7060009241104126
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 766,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 80,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Matias Vecino.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matias_Vecino.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Matias_Vecino.jpg/500px-Matias_Vecino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 857,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Matias_Vecino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "cfcunofficial",
+   "date": "2015-09-15",
+   "object": "Matias Vecino",
+   "desc": "Matias Vecino is a Uruguayan footballer who plays for Italian side Fiorentina.",
+   "cats": [
+    "Association football players in 2015",
+    "History of ACF Fiorentina",
+    "Matías Vecino",
+    "Sportspeople from Uruguay in 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matías Vecino"
+    ]
+   ],
+   "photoKey": "matiasvecino",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matías Vecino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "700 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 92,
+     "quality": null,
+     "lum": 130,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.3465840518474579,
+     "y": 0.08764871954917908,
+     "w": 0.18949440121650696,
+     "h": 0.11056669056415558,
+     "conf": 0.9032464623451233
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "20171114 AUT URU 5104.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_5104.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/20171114_AUT_URU_5104.jpg/500px-20171114_AUT_URU_5104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1294,
+    "h": 1294,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/20171114_AUT_URU_5104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 22:07:26",
+   "object": "20171114 AUT URU 5104",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Louis Schaub (AUT) und Matias Vecino (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Louis Schaub in 2017",
+    "Matías Vecino in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matías Vecino",
+     "Matías Vecino by year",
+     "Matías Vecino in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu5104",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matías Vecino > Matías Vecino by year > Matías Vecino in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1294 x 1294: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 110,
+     "quality": null,
+     "lum": 150,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 42
+    },
+    "face": {
+     "x": 0.5666043758392334,
+     "y": 0.083699531853199,
+     "w": 0.08493566513061523,
+     "h": 0.08495121449232101,
+     "conf": 0.9184492826461792
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "20171114 AUT URU 5030.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_5030.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/20171114_AUT_URU_5030.jpg/500px-20171114_AUT_URU_5030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 957,
+    "h": 1276,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/20171114_AUT_URU_5030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 21:59:50",
+   "object": "20171114 AUT URU 5030",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Matias Vecino (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Matías Vecino in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matías Vecino",
+     "Matías Vecino by year",
+     "Matías Vecino in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu5030",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matías Vecino > Matías Vecino by year > Matías Vecino in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "957 x 1276: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.096,
+     "sharp": 328,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.5943460464477539,
+     "y": 0.10361788421869278,
+     "w": 0.12814044952392578,
+     "h": 0.09606098383665085,
+     "conf": 0.8236923217773438
+    },
+    "crop": {
+     "x": 0.5239,
+     "y": 0.0252,
+     "s": 0.3051,
+     "side": 292,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 20,
+    "rank": 6
+   }
+  },
+  {
+   "order": 5,
+   "file": "20171114 AUT URU 4555 Vecino.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4555_Vecino.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/20171114_AUT_URU_4555_Vecino.jpg/500px-20171114_AUT_URU_4555_Vecino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 766,
+    "original": false
+   },
+   "original": {
+    "w": 703,
+    "h": 1077,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/20171114_AUT_URU_4555_Vecino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:42:41",
+   "object": "20171114 AUT URU 4555 Vecino",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Matias Vecino (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Matías Vecino in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matías Vecino",
+     "Matías Vecino by year",
+     "Matías Vecino in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu4555vecino",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matías Vecino > Matías Vecino by year > Matías Vecino in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "703 x 1077: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.007,
+     "sharp": 1098,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.556,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 278
+    },
+    "face": {
+     "x": 0.22092384099960327,
+     "y": 0.22442100942134857,
+     "w": 0.5560399889945984,
+     "h": 0.36297357082366943,
+     "conf": 0.90940922498703
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0342,
+     "s": 1,
+     "side": 703,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 81,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "20171114 AUT URU 4701.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4701.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/20171114_AUT_URU_4701.jpg/500px-20171114_AUT_URU_4701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 687,
+    "h": 1031,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/20171114_AUT_URU_4701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:59:26",
+   "object": "20171114 AUT URU 4701",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Matias Vecino (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Matías Vecino in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matías Vecino",
+     "Matías Vecino by year",
+     "Matías Vecino in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu4701",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matías Vecino > Matías Vecino by year > Matías Vecino in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "687 x 1031: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.012,
+     "sharp": 342,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.421,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.4820215702056885,
+     "y": 0.08698010444641113,
+     "w": 0.1500636339187622,
+     "h": 0.10003538429737091,
+     "conf": 0.8916704058647156
+    },
+    "crop": {
+     "x": 0.376,
+     "y": 0.0055,
+     "s": 0.3573,
+     "side": 245,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 5
+   }
+  },
+  {
+   "order": 7,
+   "file": "20171114 AUT URU 4516.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4516.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/20171114_AUT_URU_4516.jpg/500px-20171114_AUT_URU_4516.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1629,
+    "h": 1086,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/20171114_AUT_URU_4516.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:41:53",
+   "object": "20171114 AUT URU 4516",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Matias Vecino (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Matías Vecino in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matías Vecino",
+     "Matías Vecino by year",
+     "Matías Vecino in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu4516",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matías Vecino > Matías Vecino by year > Matías Vecino in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1629 x 1086: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 1943,
+     "quality": null,
+     "lum": 96,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.325996071100235,
+     "y": 0.2178841233253479,
+     "w": 0.23443928360939026,
+     "h": 0.3520206809043884,
+     "conf": 0.9028623700141907
+    },
+    "crop": {
+     "x": 0.1592,
+     "y": 0,
+     "s": 0.5582,
+     "side": 909,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 4
+   }
+  },
+  {
+   "order": 8,
+   "file": "20171114 AUT URU 4555.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4555.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/20171114_AUT_URU_4555.jpg/500px-20171114_AUT_URU_4555.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1077,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/20171114_AUT_URU_4555.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:42:41",
+   "object": "20171114 AUT URU 4555",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Matias Vecino (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Matías Vecino in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matías Vecino",
+     "Matías Vecino by year",
+     "Matías Vecino in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu4555",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matías Vecino > Matías Vecino by year > Matías Vecino in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1616 x 1077: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.005,
+     "sharp": 1774,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 123
+    },
+    "face": {
+     "x": 0.3486824333667755,
+     "y": 0.22082963585853577,
+     "w": 0.24560865759849548,
+     "h": 0.3687550723552704,
+     "conf": 0.8983265161514282
+    },
+    "crop": {
+     "x": 0.1746,
+     "y": 0,
+     "s": 0.5848,
+     "side": 945,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 3
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-03T18:15:50.161Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:11:44.598Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 6,
+  "clean": 2,
+  "best": "20171114 AUT URU 4555 Vecino.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"matias vecino\" filetype:bitmap filew:>499"
+  ],
+  "found": 122,
+  "removed": {
+   "already in his list, or already set aside there": 33,
+   "file name: another player's whole name": 3,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 73,
+   "under 400 px, or very wide": 11
+  },
+  "added": 0,
+  "at": "2026-12-04T05:49:00.338Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:34:49.984Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 94,
+  "removed": {
+   "already in his lists": 34,
+   "not a picture": 21,
+   "also in another person's category": 26,
+   "under 400 px, or very wide": 10,
+   "face: no face": 2,
+   "face: more than one face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:31:14.013Z",
+  "sharpFloor": 600
+ }
+}

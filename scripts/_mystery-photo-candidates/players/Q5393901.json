@@ -1,0 +1,254 @@
+{
+ "id": "Q5393901",
+ "name": "Mitchell Duke",
+ "era": "playing now",
+ "rank": 1292,
+ "category": "Mitchell Duke",
+ "categoriesOnRecord": [
+  "Mitchell Duke"
+ ],
+ "p18": [
+  "Mitchell Duke.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mitchell Duke"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mitchell Duke.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mitchell_Duke.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mitchell_Duke.jpg/500px-Mitchell_Duke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 845,
+    "original": false
+   },
+   "original": {
+    "w": 710,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mitchell_Duke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2012-09-17 15:41:50",
+   "object": "Mitchell Duke",
+   "desc": "Mitchell Duke playing in a pre-season game between the Central Coast Mariners and Melbourne Victory on 16/09/2012.",
+   "cats": [
+    "2012–13 A-League",
+    "Mitchell Duke"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mitchell Duke"
+    ]
+   ],
+   "photoKey": "mitchellduke",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "710 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -48,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.343,
+     "sharp": 245,
+     "quality": null,
+     "lum": 121,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.47591614723205566,
+     "y": 0.06929545104503632,
+     "w": 0.14438194036483765,
+     "h": 0.08540631830692291,
+     "conf": 0.7967632412910461
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mitchell Duke 2020.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Mitchell_Duke_2020.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mitchell_Duke_2020.png/500px-Mitchell_Duke_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 630,
+    "original": false
+   },
+   "original": {
+    "w": 698,
+    "h": 880,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Mitchell_Duke_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Western Sydney Wanderers FC",
+   "date": "2020-07-27",
+   "object": "Mitchell Duke 2020",
+   "desc": "Duke training with Western Sydney Wanderers in 2020",
+   "cats": [
+    "Mitchell Duke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mitchell Duke"
+    ]
+   ],
+   "photoKey": "mitchellduke2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mitchell Duke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "698 x 880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.29,
+     "sharp": 90,
+     "quality": null,
+     "lum": 148,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.566896915435791,
+     "y": 0.12390251457691193,
+     "w": 0.32487964630126953,
+     "h": 0.2578049302101135,
+     "conf": 0.799767017364502
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:22:38.331Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:19:34.126Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q5393901 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:14:34.990Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mitchell duke\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 3,
+   "outside his category: his whole name not in its file name or title": 7,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:29:39.352Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:03.603Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 4,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:03:00.106Z",
+  "sharpFloor": 600
+ }
+}

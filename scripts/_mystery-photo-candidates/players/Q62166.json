@@ -1,0 +1,608 @@
+{
+ "id": "Q62166",
+ "name": "Christian Abbiati",
+ "era": "stopped in 2015 or later",
+ "rank": 1173,
+ "category": "Christian Abbiati",
+ "categoriesOnRecord": [
+  "Christian Abbiati"
+ ],
+ "p18": [
+  "Christian Abbiati – A.C. Milan.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christian Abbiati"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Nocerino defends.jpg",
+   "another player's last name",
+   "nocerino"
+  ],
+  [
+   "Player entrance, Real Madrid vs AC Milan.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Christian Abbiati training.jpg",
+   "its text names another player",
+   "\"valerio fiori\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Christian Abbiati – A.C. Milan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Abbiati_%E2%80%93_A.C._Milan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Christian_Abbiati_%E2%80%93_A.C._Milan.jpg/500px-Christian_Abbiati_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 969,
+    "original": false
+   },
+   "original": {
+    "w": 782,
+    "h": 1515,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Christian_Abbiati_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "30 October 2012 (original upload date)",
+   "object": "Christian Abbiati – A.C. Milan",
+   "desc": "Taken by goatling with a Canon PowerShot SX40 HS camera. Christian Abbiati of A.C. Milan in action for A.C. Milan against Real Madrid in the 2012 World Football Challenge .",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Christian Abbiati",
+    "Real Madrid C.F. vs A.C. Milan, August 8, 2012",
+    "Reusch goalkeeper gloves"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Christian Abbiati"
+    ]
+   ],
+   "photoKey": "christianabbiatiacmilan",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "782 x 1515: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.137,
+     "sharp": 593,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.35444244742393494,
+     "y": 0.06666252017021179,
+     "w": 0.2820279896259308,
+     "h": 0.145527184009552,
+     "conf": 0.8610060214996338
+    },
+    "crop": {
+     "x": 0.2064,
+     "y": 0,
+     "s": 0.6715,
+     "side": 525,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Christian Abbiati 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Abbiati_2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Christian_Abbiati_2008.jpg/500px-Christian_Abbiati_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 418,
+    "original": false
+   },
+   "original": {
+    "w": 639,
+    "h": 534,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Christian_Abbiati_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Рыбакова Елена",
+   "date": "1.08.2008",
+   "object": "Christian Abbiati 2008",
+   "desc": "Christian Abbiati",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Bwin",
+    "Christian Abbiati",
+    "FIFA Club World Cup patch (first version)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Abbiati"
+    ]
+   ],
+   "photoKey": "christianabbiati2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Abbiati\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "639 x 534: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": 22,
+     "eyes": 2,
+     "noseOffset": 0.374,
+     "sharp": 463,
+     "quality": null,
+     "lum": 116,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.2521786391735077,
+     "y": 0.09199807047843933,
+     "w": 0.1421368420124054,
+     "h": 0.17003104090690613,
+     "conf": 0.6932399272918701
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Christian Abbiati Emirates Cup 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Abbiati_Emirates_Cup_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Christian_Abbiati_Emirates_Cup_2010.jpg/500px-Christian_Abbiati_Emirates_Cup_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Christian_Abbiati_Emirates_Cup_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2010-07-31",
+   "object": "Christian Abbiati Emirates Cup 2010",
+   "desc": "Christian Abbiati during Emirates Cup 2010",
+   "cats": [
+    "Arsenal v AC Milan, 31 July 2010",
+    "Christian Abbiati"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Abbiati"
+    ]
+   ],
+   "photoKey": "christianabbiatiemiratescup2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Abbiati\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Abbiati Inter-Milan february 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abbiati_Inter-Milan_february_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Abbiati_Inter-Milan_february_2013.jpg/500px-Abbiati_Inter-Milan_february_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Abbiati_Inter-Milan_february_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "danheap77",
+   "date": "2013-02-24",
+   "object": "Abbiati Inter-Milan february 2013",
+   "desc": "Christian Abbiati during FC Internazionale Milano-AC Milan, february 2013",
+   "cats": [
+    "Christian Abbiati",
+    "FC Internazionale Milano vs AC Milan, February 24, 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Abbiati"
+    ]
+   ],
+   "photoKey": "abbiatiintermilanfebruary2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Abbiati\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Christian Abbiati – A.C. Milan 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Abbiati_%E2%80%93_A.C._Milan_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Christian_Abbiati_%E2%80%93_A.C._Milan_2.jpg/500px-Christian_Abbiati_%E2%80%93_A.C._Milan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1066,
+    "original": false
+   },
+   "original": {
+    "w": 540,
+    "h": 1151,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Christian_Abbiati_%E2%80%93_A.C._Milan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "30 October 2012 (original upload date)",
+   "object": "Christian Abbiati – A.C. Milan 2",
+   "desc": "Taken by goatling with a Canon PowerShot SX40 HS camera. Christian Abbiati of A.C. Milan .",
+   "cats": [
+    "Christian Abbiati",
+    "Real Madrid C.F. vs A.C. Milan, August 8, 2012",
+    "Reusch goalkeeper gloves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Abbiati"
+    ]
+   ],
+   "photoKey": "christianabbiatiacmilan2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Abbiati\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "540 x 1151: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.218,
+     "sharp": 76,
+     "quality": null,
+     "lum": 93,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.3807868957519531,
+     "y": 0.06537598371505737,
+     "w": 0.19228357076644897,
+     "h": 0.09020945429801941,
+     "conf": 0.9044419527053833
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Christian Abbiati.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Abbiati.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Christian_Abbiati.jpg/500px-Christian_Abbiati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Christian_Abbiati.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Christian Abbiati",
+   "desc": "Christian Abbiati",
+   "cats": [
+    "Christian Abbiati"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Abbiati"
+    ]
+   ],
+   "photoKey": "christianabbiati",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Abbiati\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.263,
+     "sharp": 392,
+     "quality": null,
+     "lum": 130,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 227
+    },
+    "face": {
+     "x": 0.2366293966770172,
+     "y": 0.32718807458877563,
+     "w": 0.4530700147151947,
+     "h": 0.6040492057800293,
+     "conf": 0.8253626823425293
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Abbiati before Inter-Milan february 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abbiati_before_Inter-Milan_february_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Abbiati_before_Inter-Milan_february_2013.jpg/500px-Abbiati_before_Inter-Milan_february_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3376,
+    "h": 2249,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Abbiati_before_Inter-Milan_february_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "danheap77",
+   "date": "2013-02-24",
+   "object": "Abbiati before Inter-Milan february 2013",
+   "desc": "Christian Abbiati before FC Internazionale Milano-AC Milan, february 2013.",
+   "cats": [
+    "Christian Abbiati",
+    "FC Internazionale Milano vs AC Milan, February 24, 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Abbiati"
+    ]
+   ],
+   "photoKey": "abbiatibeforeintermilanfebruary2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Abbiati\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3376 x 2249: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:17:02.166Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:11:33.960Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 1,
+  "clean": 0,
+  "best": "Christian Abbiati – A.C. Milan.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q62166 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:06:17.814Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"christian abbiati\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:45.096Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:18.508Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:15.266Z"
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "id": "Q100735281",
+ "name": "Yéremy Pino",
+ "era": "playing now",
+ "rank": 2692,
+ "category": "Yéremy Pino",
+ "categoriesOnRecord": [
+  "Yéremy Pino"
+ ],
+ "p18": [
+  "Yeremy Pino Argentina v Spain 19 July 2026-019.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 1,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yéremy Pino"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "FIFAAH-306525 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306534 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306559 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-2387 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pedri Yeremy Pino Argentina v Spain 19 July 2026-255.jpg",
+   "another player's last name",
+   "pedri"
+  ]
+ ],
+ "doubts": [
+  [
+   "Yeremy Pino Argentina v Spain 19 July 2026-317.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Fabián Ruiz in 2026\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yeremy Pino Argentina v Spain 19 July 2026-019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yeremy_Pino_Argentina_v_Spain_19_July_2026-019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Yeremy_Pino_Argentina_v_Spain_19_July_2026-019.jpg/500px-Yeremy_Pino_Argentina_v_Spain_19_July_2026-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Yeremy_Pino_Argentina_v_Spain_19_July_2026-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:28:01",
+   "object": "Yeremy Pino Argentina v Spain 19 July 2026-019",
+   "desc": "Yeremy Pino during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)",
+    "Yéremy Pino"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yéremy Pino"
+    ]
+   ],
+   "photoKey": "yeremypinoargentinavspain19july2026019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.134,
+     "sharp": 1085,
+     "quality": null,
+     "lum": 92,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 161
+    },
+    "face": {
+     "x": 0.3060118556022644,
+     "y": 0.18670672178268433,
+     "w": 0.3216981887817383,
+     "h": 0.2144671082496643,
+     "conf": 0.8776549100875854
+    },
+    "crop": {
+     "x": 0.1255,
+     "y": 0.0118,
+     "s": 0.7659,
+     "side": 2553,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yeremy Pino France v Spain 7.24.26-004.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yeremy_Pino_France_v_Spain_7.24.26-004.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Yeremy_Pino_France_v_Spain_7.24.26-004.jpg/500px-Yeremy_Pino_France_v_Spain_7.24.26-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Yeremy_Pino_France_v_Spain_7.24.26-004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 14:32:55",
+   "object": "Yeremy Pino France v Spain 7.24.26-004",
+   "desc": "Yeremy Pino during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)",
+    "Yéremy Pino"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yéremy Pino"
+    ]
+   ],
+   "photoKey": "yeremypinofrancevspain72426004",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yéremy Pino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.17,
+     "sharp": 1227,
+     "quality": null,
+     "lum": 68,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 193
+    },
+    "face": {
+     "x": 0.38515883684158325,
+     "y": 0.19223405420780182,
+     "w": 0.3853141665458679,
+     "h": 0.25696438550949097,
+     "conf": 0.889751672744751
+    },
+    "crop": {
+     "x": 0.0458,
+     "y": 0,
+     "s": 0.9174,
+     "side": 3058,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:26:28.923Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:33:16.132Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 1,
+  "best": "Yeremy Pino Argentina v Spain 19 July 2026-019.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:13.165Z"
+ }
+}

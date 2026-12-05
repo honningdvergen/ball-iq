@@ -1,0 +1,239 @@
+{
+ "id": "Q531080",
+ "name": "Tinga",
+ "era": "stopped in 2015 or later",
+ "rank": 1704,
+ "category": "Tinga (footballer)",
+ "categoriesOnRecord": [
+  "Tinga (footballer)"
+ ],
+ "p18": [
+  "Tinga2.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tinga (footballer)"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tinga2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tinga2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tinga2.jpg/500px-Tinga2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 496,
+    "original": false
+   },
+   "original": {
+    "w": 1960,
+    "h": 1944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Tinga2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Helmut S. Otto",
+   "date": "Summer 2006 date QS:P,+2006-00-00T00:00:",
+   "object": "Tinga2",
+   "desc": "Tinga nach dem Training von Borussia Dortmund",
+   "cats": [
+    "Tinga (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tinga (footballer)"
+    ]
+   ],
+   "photoKey": "tinga2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1960 x 1944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.022,
+     "sharp": 1770,
+     "quality": null,
+     "lum": 102,
+     "faceShare": 0.48,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 238
+    },
+    "face": {
+     "x": 0.3317079246044159,
+     "y": 0.23012970387935638,
+     "w": 0.47640272974967957,
+     "h": 0.4802188277244568,
+     "conf": 0.8501471877098083
+    },
+    "crop": {
+     "x": 0.0082,
+     "y": 0,
+     "s": 0.9918,
+     "side": 1944,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 83,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Tinga061115.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tinga061115.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tinga061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 640,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tinga061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.hopp-schwiiz.ch",
+   "date": "2006-11-15",
+   "object": "Tinga061115",
+   "desc": "Tinga, St. Jakob Stadion, Basel (Switzerland), Switzerland - Brasil 1:2",
+   "cats": [
+    "Switzerland - Brazil, 15 Nov 2006",
+    "Tinga (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tinga (footballer)"
+    ]
+   ],
+   "photoKey": "tinga061115",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tinga (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "480 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:43:04.800Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:36:08.235Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Tinga2.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q531080 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:39:19.117Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tinga\" filetype:bitmap filew:>499"
+  ],
+  "found": 199,
+  "removed": {
+   "file name: another player's last name": 26,
+   "a scene, by its name": 1,
+   "file name: a joining word": 7,
+   "already in his list, or already set aside there": 1,
+   "file name: another player's whole name": 2,
+   "art, by its name": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 6,
+   "art, by its text or categories": 42,
+   "outside his category: his whole name not in its file name or title": 63,
+   "outside his category: no football word in its categories or text": 44,
+   "under 400 px, or very wide": 4,
+   "licence or author": 1,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:58:30.841Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:02.991Z"
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "id": "Q558849",
+ "name": "Naotake Hanyu",
+ "era": "everyone else",
+ "rank": 981,
+ "category": "Naotake Hanyu",
+ "categoriesOnRecord": [
+  "Naotake Hanyu"
+ ],
+ "p18": [
+  "Naotake Hanyu.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Naotake Hanyu"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Albirex Niigata - 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kawasaki Frontale vs FC Tokyo.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Naotake Hanyu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naotake_Hanyu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Naotake_Hanyu.jpg/500px-Naotake_Hanyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 953,
+    "original": false
+   },
+   "original": {
+    "w": 705,
+    "h": 1344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Naotake_Hanyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-05-22 15:58",
+   "object": "Naotake Hanyu",
+   "desc": "Naotake Hanyu cropped from DSC_4427",
+   "cats": [
+    "Naotake Hanyu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Naotake Hanyu"
+    ]
+   ],
+   "photoKey": "naotakehanyu",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "705 x 1344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.192,
+     "sharp": 71,
+     "quality": null,
+     "lum": 118,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.41796594858169556,
+     "y": 0.07242739945650101,
+     "w": 0.16981732845306396,
+     "h": 0.08910460025072098,
+     "conf": 0.8107485771179199
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Naotake Hanyu - mixed.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naotake_Hanyu_-_mixed.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Naotake_Hanyu_-_mixed.jpg/500px-Naotake_Hanyu_-_mixed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1242,
+    "original": false
+   },
+   "original": {
+    "w": 627,
+    "h": 1558,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Naotake_Hanyu_-_mixed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-04 15:31",
+   "object": "Naotake Hanyu - mixed",
+   "desc": "Naotake Hanyu - mixed, cropped from Kawasaki Frontale vs FC Tokyo",
+   "cats": [
+    "Kawasaki Frontale v FC Tokyo, 4 April 2010",
+    "Naotake Hanyu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Naotake Hanyu"
+    ]
+   ],
+   "photoKey": "naotakehanyumixed",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Naotake Hanyu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "627 x 1558: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.144,
+     "sharp": 130,
+     "quality": null,
+     "lum": 129,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.4080302119255066,
+     "y": 0.17296519875526428,
+     "w": 0.19055628776550293,
+     "h": 0.07668814063072205,
+     "conf": 0.8550514578819275
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Hanyu-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanyu-3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Hanyu-3.jpg/500px-Hanyu-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2983,
+    "h": 1987,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Hanyu-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy",
+   "date": "2010-03-20 19:17:16",
+   "object": "Hanyu-3",
+   "desc": "0-0",
+   "cats": [
+    "Naotake Hanyu"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hanyu3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2983 x 1987: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.094,
+     "sharp": 16,
+     "quality": null,
+     "lum": 101,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 23
+    },
+    "face": {
+     "x": 0.6866095662117004,
+     "y": 0.13098156452178955,
+     "w": 0.04622572660446167,
+     "h": 0.06937327980995178,
+     "conf": 0.711438000202179
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:08:46.022Z",
+ "doubts": [
+  [
+   "FC Tokyo squad walking.jpg",
+   "depicts: also in a category of another player (\"Sota Hirayama\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q558849 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:53:43.754Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:13:20.222Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"naotake hanyu\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 4,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:10:55.083Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:22.216Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 6,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:53:41.792Z",
+  "sharpFloor": 300
+ }
+}

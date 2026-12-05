@@ -1,0 +1,666 @@
+{
+ "id": "Q189184",
+ "name": "Rafael Pereira da Silva",
+ "era": "stopped in 2015 or later",
+ "rank": 820,
+ "category": "Rafael da Silva",
+ "categoriesOnRecord": [
+  "Rafael da Silva"
+ ],
+ "p18": [
+  "Rafael Man Utd 2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 2,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rafael da Silva"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "20100131 Arsenal vs Manchester United.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Craig McAllister vs Manchester Utd.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 22.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 23.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 32.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 46.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Rafael ~ Man U.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Morten Gamst Pedersen\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rafael da Silva 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_da_Silva_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rafael_da_Silva_2011.jpg/500px-Rafael_da_Silva_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 488,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rafael_da_Silva_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Andrea Sartorati",
+   "date": "2011-02-19 19:40",
+   "object": "Rafael da Silva 2011",
+   "desc": "Rafael Da Silva",
+   "cats": [
+    "Manchester United v Crawley Town, 19 February 2011",
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "rafaeldasilva2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.323,
+     "sharp": 138,
+     "quality": null,
+     "lum": 96,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.3599943518638611,
+     "y": 0.14370474219322205,
+     "w": 0.08242130279541016,
+     "h": 0.08450295031070709,
+     "conf": 0.8349101543426514
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Rafael da Silva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_da_Silva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rafael_da_Silva.jpg/500px-Rafael_da_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 909,
+    "h": 1281,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Rafael_da_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Adams",
+   "date": "2008-08-06",
+   "object": "Rafael da Silva",
+   "desc": "Rafael da Silva",
+   "cats": [
+    "Manchester United v Juventus, 6 August 2008",
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "rafaeldasilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "909 x 1281: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.108,
+     "sharp": 54,
+     "quality": null,
+     "lum": 57,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.43259426951408386,
+     "y": 0.28691548109054565,
+     "w": 0.08551850914955139,
+     "h": 0.0606570839881897,
+     "conf": 0.9373447895050049
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Zenit-Lion15 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Lion15_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Zenit-Lion15_%288%29.jpg/500px-Zenit-Lion15_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 726,
+    "original": false
+   },
+   "original": {
+    "w": 679,
+    "h": 986,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Zenit-Lion15_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-10-20 23:17:56",
+   "object": "Zenit-Lion15 (8)",
+   "desc": "Rafael da Silva",
+   "cats": [
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "zenitlion158",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "679 x 986: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.15,
+     "sharp": 607,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.421,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 74
+    },
+    "face": {
+     "x": 0.284873366355896,
+     "y": 0.09938256442546844,
+     "w": 0.1480887532234192,
+     "h": 0.10197243094444275,
+     "conf": 0.913713276386261
+    },
+    "crop": {
+     "x": 0.21,
+     "y": 0.0162,
+     "s": 0.3526,
+     "side": 239,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Zenit-Lion15 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Lion15_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Zenit-Lion15_%282%29.jpg/500px-Zenit-Lion15_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 865,
+    "original": false
+   },
+   "original": {
+    "w": 525,
+    "h": 908,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Zenit-Lion15_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-10-20 22:06:38",
+   "object": "Zenit-Lion15 (2)",
+   "desc": "Rafael da Silva",
+   "cats": [
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "zenitlion152",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "525 x 908: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 218,
+     "quality": null,
+     "lum": 73,
+     "faceShare": 0.421,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.33879315853118896,
+     "y": 0.097206711769104,
+     "w": 0.1834315061569214,
+     "h": 0.10604473948478699,
+     "conf": 0.9394965767860413
+    },
+    "crop": {
+     "x": 0.2038,
+     "y": 0.0107,
+     "s": 0.4367,
+     "side": 229,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Rafael da Silva (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_da_Silva_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Rafael_da_Silva_%281%29.jpg/500px-Rafael_da_Silva_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 562,
+    "original": false
+   },
+   "original": {
+    "w": 911,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Rafael_da_Silva_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Andrea Sartorati",
+   "date": "2011-02-19 19:40",
+   "object": "Rafael da Silva (1)",
+   "desc": "Rafael Da Silva",
+   "cats": [
+    "Manchester United v Crawley Town, 19 February 2011",
+    "Rafael da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael da Silva"
+    ]
+   ],
+   "photoKey": "rafaeldasilva1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "911 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Rafael Pereira da Silva disputando uma bola pelo Manchester United.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Pereira_da_Silva_disputando_uma_bola_pelo_Manchester_United.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Rafael_Pereira_da_Silva_disputando_uma_bola_pelo_Manchester_United.jpg/500px-Rafael_Pereira_da_Silva_disputando_uma_bola_pelo_Manchester_United.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1973,
+    "h": 2466,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Rafael_Pereira_da_Silva_disputando_uma_bola_pelo_Manchester_United.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Paul",
+   "date": "2009-02-21 19:47:19",
+   "object": "Rafael Pereira da Silva disputando uma bola pelo Manchester United",
+   "desc": "Rafael Pereira da Silva pelo Manchester United",
+   "cats": [
+    "Manchester United FC"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "rafaelpereiradasilvadisputandoumabolapelomanchesterunited",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1973 x 2466: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Mauro Rafael da Silva.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mauro_Rafael_da_Silva.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Mauro_Rafael_da_Silva.JPG/500px-Mauro_Rafael_da_Silva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 4320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Mauro_Rafael_da_Silva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Dltl2010",
+   "date": "2012-12-08 15:07:33",
+   "object": "Mauro Rafael da Silva",
+   "desc": "Mauro Rafael da Silva (08 Dec 2012, Friendly Match, South China vs Benfica Macau, Mong Kok Stadium)",
+   "cats": [
+    "Mauro Rafael da Silva"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "maurorafaeldasilva",
+   "photoNumber": null,
+   "query": "rafael da silva",
+   "passed": [
+    "found by a search of all of Commons for \"rafael da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3240 x 4320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 43,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 58,
+     "quality": null,
+     "lum": 117,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.31097424030303955,
+     "y": 0.0994684249162674,
+     "w": 0.1321592926979065,
+     "h": 0.09906831383705139,
+     "conf": 0.8454046249389648
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:58:43.179Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q189184 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 9
+  },
+  "added": 1,
+  "at": "2026-12-04T21:40:05.500Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rafael pereira da silva\" filetype:bitmap filew:>499",
+   "\"rafael da silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 87,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "file name: another player's last name": 17,
+   "art, by its name": 9,
+   "file name: a joining word": 1,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 42,
+   "art, by its text or categories": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-05T00:57:51.126Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T02:27:09.446Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 2,
+  "clean": 0,
+  "best": "Zenit-Lion15 (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:37.949Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 12,
+   "a scene, by its text": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:41:47.587Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:29:03.326Z"
+ }
+}

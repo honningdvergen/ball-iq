@@ -1,0 +1,218 @@
+{
+ "id": "Q57457130",
+ "name": "Kenneth Taylor",
+ "era": "playing now",
+ "rank": 5309,
+ "category": "Kenneth Taylor (footballer, born 2002)",
+ "categoriesOnRecord": [
+  "Kenneth Taylor (footballer, born 2002)"
+ ],
+ "p18": [
+  "GAE - Ajax - 52788474930 (Kenneth Taylor).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kenneth Taylor (footballer, born 2002)"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4) (Kenneth Taylor).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "GAE - Ajax - 52788474930 (Kenneth Taylor).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788474930_(Kenneth_Taylor).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 957,
+    "h": 1126,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:01:43",
+   "object": "GAE - Ajax - 52788474930 (Kenneth Taylor)",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Kenneth Taylor (footballer, born 2002)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kenneth Taylor (footballer, born 2002)"
+    ]
+   ],
+   "photoKey": "gaeajax52788474930kennethtaylor",
+   "photoNumber": "52788474930",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "957 x 1126: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -19,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 155,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.37702879309654236,
+     "y": 0.14921587705612183,
+     "w": 0.1632964313030243,
+     "h": 0.13881775736808777,
+     "conf": 0.93983393907547
+    },
+    "crop": {
+     "x": 0.2903,
+     "y": 0.036,
+     "s": 0.3888,
+     "side": 372,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:32:12.456Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:29:49.427Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "GAE - Ajax - 52788474930 (Kenneth Taylor).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kenneth taylor\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "art, by its name": 2,
+   "file name: another player's last name": 4,
+   "file name: a joining word": 2,
+   "outside his category: his whole name not in its file name or title": 4,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:03:50.664Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:39.578Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 3,
+   "also in another person's category": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:18:30.333Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "GAE - Ajax - 52788474930.jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q57457130 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:16:12.201Z"
+ }
+}

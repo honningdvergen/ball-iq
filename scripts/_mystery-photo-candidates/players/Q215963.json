@@ -1,0 +1,254 @@
+{
+ "id": "Q215963",
+ "name": "Andoni Zubizarreta",
+ "era": "everyone else",
+ "rank": 1515,
+ "category": "Andoni Zubizarreta",
+ "categoriesOnRecord": [
+  "Andoni Zubizarreta"
+ ],
+ "p18": [
+  "Andoni Zubizarreta.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 6,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andoni Zubizarreta"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Presentación Cesc Fábregas (6045490827).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6045584829).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6045586815).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6046038040).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6046039448).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6046136696).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ]
+ ],
+ "doubts": [
+  [
+   "Andoni Zubizarreta en 2013-01.JPG",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Andoni Zubizarreta en 2013-02.JPG",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Andoni Zubizarreta en 2013-03 - versión ampliada.JPG",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Andoni Zubizarreta en 2013-03.JPG",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zubizarreta exposure (2013).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zubizarreta_exposure_(2013).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Zubizarreta_exposure_%282013%29.jpg/500px-Zubizarreta_exposure_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 648,
+    "h": 798,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Zubizarreta_exposure_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Dorieo , Ausschnittvergrößerung durch w:de:User:MattoxLp",
+   "date": null,
+   "object": "Zubizarreta exposure (2013)",
+   "desc": "Exposure of Andoni Zubizarreta",
+   "cats": [
+    "Andoni Zubizarreta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Zubizarreta"
+    ]
+   ],
+   "photoKey": "zubizarretaexposure2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Zubizarreta\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "648 x 798: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.137,
+     "sharp": 866,
+     "quality": null,
+     "lum": 71,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 201
+    },
+    "face": {
+     "x": 0.3396665155887604,
+     "y": 0.17103439569473267,
+     "w": 0.40240851044654846,
+     "h": 0.3265516459941864,
+     "conf": 0.7052736282348633
+    },
+    "crop": {
+     "x": 0.0419,
+     "y": 0,
+     "s": 0.9581,
+     "side": 621,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 23,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:32:20.620Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:34:28.102Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Zubizarreta exposure (2013).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q215963 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:26:19.082Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andoni zubizarreta\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 11
+  },
+  "added": 0,
+  "at": "2026-12-05T01:42:06.646Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:14.139Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 4,
+  "removed": {
+   "dated outside his playing years ±1": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:09.221Z"
+ }
+}

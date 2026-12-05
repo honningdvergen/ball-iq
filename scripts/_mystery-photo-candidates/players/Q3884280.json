@@ -1,0 +1,183 @@
+{
+ "id": "Q3884280",
+ "name": "Moi Gómez",
+ "era": "playing now",
+ "rank": 7953,
+ "category": "Moi Gómez",
+ "categoriesOnRecord": [
+  "Moi Gómez"
+ ],
+ "p18": [
+  "Moigomez.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Moi Gómez"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Moi Gómez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moi_G%C3%B3mez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Moi_G%C3%B3mez.jpg/500px-Moi_G%C3%B3mez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 781,
+    "h": 1065,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Moi_G%C3%B3mez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Asturkian",
+   "date": "2017-12-03",
+   "object": "Moi Gómez",
+   "desc": "Moi Gómez, Spanish footballer",
+   "cats": [
+    "Moi Gómez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moi Gómez"
+    ]
+   ],
+   "photoKey": "moigomez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moi Gómez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "781 x 1065: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.188,
+     "sharp": 52,
+     "quality": null,
+     "lum": 54,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.5480691194534302,
+     "y": 0.07357616722583771,
+     "w": 0.1326313018798828,
+     "h": 0.09720583260059357,
+     "conf": 0.8824553489685059
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:08:03.254Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:01:56.721Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"moi gomez\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 6,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:41:04.337Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:31.876Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:09:13.845Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3884280 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:06:58.366Z"
+ }
+}

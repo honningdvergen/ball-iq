@@ -1,0 +1,269 @@
+{
+ "id": "Q194439",
+ "name": "Marcos Senna",
+ "era": "stopped in 2015 or later",
+ "rank": 1767,
+ "category": "Marcos Senna",
+ "categoriesOnRecord": [
+  "Marcos Senna"
+ ],
+ "p18": [
+  "Marcos senna neustift 080606 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcos Senna"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "El Vila-real celebrant un gol.jpg",
+   "another player's last name",
+   "vila"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcos senna neustift 080606 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_senna_neustift_080606_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Marcos_senna_neustift_080606_%28cropped%29.jpg/500px-Marcos_senna_neustift_080606_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 621,
+    "original": false
+   },
+   "original": {
+    "w": 743,
+    "h": 923,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Marcos_senna_neustift_080606_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Thomas Laiminger",
+   "date": "2008-06-06",
+   "object": "Marcos senna neustift 080606 (cropped)",
+   "desc": "Marcos Senna beim Trainingslager Euro08 in Neustift Stubaital 6.6.2008",
+   "cats": [
+    "Blue male clothing",
+    "Marcos Senna",
+    "People with Adidas association football jerseys",
+    "People with Adidas association football shoes"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcos Senna"
+    ]
+   ],
+   "photoKey": "marcossennaneustift080606",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "743 x 923: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -53,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.446,
+     "sharp": 118,
+     "quality": null,
+     "lum": 127,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.34112030267715454,
+     "y": 0.09919223934412003,
+     "w": 0.19796770811080933,
+     "h": 0.1594277024269104,
+     "conf": 0.723289430141449
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marcos senna neustift 080606.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_senna_neustift_080606.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Marcos_senna_neustift_080606.jpg/500px-Marcos_senna_neustift_080606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 814,
+    "original": false
+   },
+   "original": {
+    "w": 1007,
+    "h": 1639,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Marcos_senna_neustift_080606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Thomas Laiminger",
+   "date": "2008-06-06",
+   "object": "Marcos senna neustift 080606",
+   "desc": "Marcos Senna beim Trainingslager Euro08 in Neustift Stubaital 6.6.2008",
+   "cats": [
+    "Blue male clothing",
+    "Marcos Senna",
+    "People with Adidas association football jerseys",
+    "People with Adidas association football shoes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Senna"
+    ]
+   ],
+   "photoKey": "marcossennaneustift080606",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Senna\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1007 x 1639: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.466,
+     "sharp": 47,
+     "quality": null,
+     "lum": 131,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.34085577726364136,
+     "y": 0.08326105773448944,
+     "w": 0.1347668170928955,
+     "h": 0.08279794454574585,
+     "conf": 0.8112868070602417
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:45:42.849Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:43:46.284Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q194439 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:42:57.144Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marcos senna\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:01:58.593Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:24.774Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 3,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:16:11.988Z",
+  "sharpFloor": 300
+ }
+}

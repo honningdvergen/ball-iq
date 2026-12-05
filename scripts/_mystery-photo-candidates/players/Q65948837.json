@@ -1,0 +1,184 @@
+{
+ "id": "Q65948837",
+ "name": "Patrick Wimmer",
+ "era": "playing now",
+ "rank": 5739,
+ "category": "Patrick Wimmer",
+ "categoriesOnRecord": [
+  "Patrick Wimmer"
+ ],
+ "p18": [
+  "UEFA Euro 2023 Qualifiers Austria vs. Finland (2022-06-03) 29.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Patrick Wimmer"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrick Wimmer",
+    "Patrick Wimmer in 2019"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrick Wimmer",
+    "Patrick Wimmer in 2022"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "FC Liefering gegen Young Violets Austria Wien (30. August 2019) 24.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "U19 Austria vs. Ireland(19. November 2019 ) 27.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U19 Austria vs. Ireland(19. November 2019 ) 28.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U19 Austria vs. Ireland(19. November 2019 ) 40.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U19 Austria vs. Ireland(19. November 2019 ) 42.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U19 Austria vs. Ireland(19. November 2019 ) 44.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U19 Austria vs. Ireland(19. November 2019 ) 51.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U19 Austria vs. Ireland(19. November 2019 ) 52.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro 2023 Qualifiers Austria vs. Finland (2022-06-03) 23.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro 2023 Qualifiers Austria vs. Finland (2022-06-03) 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro 2023 Qualifiers Austria vs. Finland (2022-06-03) 34.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro 2023 Qualifiers Austria vs. Finland (2022-06-03) 46.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro 2023 Qualifiers Austria vs. Finland (2022-06-03) 51.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro 2023 Qualifiers Austria vs. Finland (2022-06-03) 53.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:57:59.871Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:41:26.282Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"patrick wimmer\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "file name: a joining word": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:28:48.225Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:30.448Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q65948837 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T20:58:48.364Z"
+ }
+}

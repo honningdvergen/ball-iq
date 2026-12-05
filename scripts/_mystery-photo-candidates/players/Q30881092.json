@@ -1,0 +1,909 @@
+{
+ "id": "Q30881092",
+ "name": "Lisandro Martínez",
+ "era": "playing now",
+ "rank": 1313,
+ "category": "Lisandro Martínez",
+ "categoriesOnRecord": [
+  "Lisandro Martínez"
+ ],
+ "p18": [
+  "Lisandro Martinez Argentina v Egypt 7 July 2026-343 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "not a picture": 1,
+  "file name: another player's whole name": 3,
+  "under 400 px, or very wide": 7,
+  "description: another player's last name": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 15
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lisandro Martínez"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lisandro Martínez",
+    "Lisandro Martínez in 2016"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lisandro Martínez",
+    "Lisandro Martínez in 2022"
+   ],
+   "files": 29,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lisandro Martínez",
+    "Lisandro Martínez in 2026"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 49,
+ "someoneElse": [
+  [
+   "ARG Line-up - ARG vs MEX for 2022 FIFA WC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lisandro Martínez Manchester United v Brighton & Hove Albion, 7 August 2022 (05) (cropped).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (05).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (07).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (12).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (13).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (34).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Lisandro Martinez Dani Olmo Argentina v Spain 19 July 2026-097.jpg",
+   "another player's whole name",
+   "dani olmo"
+  ],
+  [
+   "Lisandro Martinez Leandro Paredes Argentina v Egypt 7 July 2026-193.jpg",
+   "another player's whole name",
+   "leandro paredes"
+  ],
+  [
+   "Lisandro Martinez Mikel Oyarzabal Argentina v Spain 19 July 2026-086.jpg",
+   "another player's whole name",
+   "mikel oyarzabal"
+  ],
+  [
+   "P20260719DT-0633 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-0867 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Lisandro Martinez (cropped).jpg",
+   "description: another player's last name",
+   "mario"
+  ],
+  [
+   "Lisandro Martinez 2022.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Argentina 1-1 Ecuador - Copa América 2024 - Seleccionado argentino.jpg",
+   "its text names another player",
+   "\"lionel messi\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lisandro Martinez Argentina v Egypt 7 July 2026-343 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343_%28cropped%29.jpg/500px-Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 748,
+    "original": false
+   },
+   "original": {
+    "w": 1648,
+    "h": 2464,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 14:08:52",
+   "object": "Lisandro Martinez Argentina v Egypt 7 July 2026-343 (cropped)",
+   "desc": "Lisandro Martinez during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Lisandro Martínez in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2026"
+    ]
+   ],
+   "photoKey": "lisandromartinezargentinavegypt7july2026343",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1648 x 2464: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -8,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.061,
+     "sharp": 3282,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 189
+    },
+    "face": {
+     "x": 0.2732996940612793,
+     "y": 0.18976953625679016,
+     "w": 0.3786625266075134,
+     "h": 0.25316378474235535,
+     "conf": 0.9105492830276489
+    },
+    "crop": {
+     "x": 0.0371,
+     "y": 0,
+     "s": 0.9016,
+     "side": 1486,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 83,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Lisandro Martinez Argentina v Egypt 7 July 2026-125.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-125.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-125.jpg/500px-Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 12:07:49",
+   "object": "Lisandro Martinez Argentina v Egypt 7 July 2026-125",
+   "desc": "Lisandro Martinez during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Lisandro Martínez in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2026"
+    ]
+   ],
+   "photoKey": "lisandromartinezargentinavegypt7july2026125",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.283,
+     "sharp": 312,
+     "quality": null,
+     "lum": 84,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.38106632232666016,
+     "y": 0.12527666985988617,
+     "w": 0.131480872631073,
+     "h": 0.08763009309768677,
+     "conf": 0.8971453905105591
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Lisandro Martinez Argentina v Egypt 7 July 2026-175.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-175.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-175.jpg/500px-Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 12:30:22",
+   "object": "Lisandro Martinez Argentina v Egypt 7 July 2026-175",
+   "desc": "Lisandro Martinez during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Lisandro Martínez in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2026"
+    ]
+   ],
+   "photoKey": "lisandromartinezargentinavegypt7july2026175",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Lisandro Martínez treino 2016 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Mart%C3%ADnez_treino_2016_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Lisandro_Mart%C3%ADnez_treino_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 478,
+    "h": 647,
+    "original": true
+   },
+   "original": {
+    "w": 478,
+    "h": 647,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Lisandro_Mart%C3%ADnez_treino_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Newell's Old Boys",
+   "date": "2016-08-09",
+   "object": "Lisandro Martínez treino 2016 (cropped)",
+   "desc": "Martínez em entrevista ao canal do NOB quando era jogador do clube.",
+   "cats": [
+    "Lisandro Martínez in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2016"
+    ]
+   ],
+   "photoKey": "lisandromartineztreino2016",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2016\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "478 x 647: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Lisandro Martinez Marwan Attia Argentina v Egypt 7 July 2026-300.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Marwan_Attia_Argentina_v_Egypt_7_July_2026-300.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Lisandro_Martinez_Marwan_Attia_Argentina_v_Egypt_7_July_2026-300.jpg/500px-Lisandro_Martinez_Marwan_Attia_Argentina_v_Egypt_7_July_2026-300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Lisandro_Martinez_Marwan_Attia_Argentina_v_Egypt_7_July_2026-300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 13:53:34",
+   "object": "Lisandro Martinez Marwan Attia Argentina v Egypt 7 July 2026-300",
+   "desc": "Lisandro Martinez Marwan Attia during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Lisandro Martínez in 2026",
+    "Marwan Attia",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2026"
+    ]
+   ],
+   "photoKey": "lisandromartinezmarwanattiaargentinavegypt7july2026300",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.254,
+     "sharp": 56,
+     "quality": null,
+     "lum": 97,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.6739112734794617,
+     "y": 0.2800363004207611,
+     "w": 0.0525476336479187,
+     "h": 0.07886385917663574,
+     "conf": 0.6866032481193542
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Lisandro Martínez treino 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Mart%C3%ADnez_treino_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lisandro_Mart%C3%ADnez_treino_2016.jpg/500px-Lisandro_Mart%C3%ADnez_treino_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 384,
+    "original": false
+   },
+   "original": {
+    "w": 843,
+    "h": 647,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lisandro_Mart%C3%ADnez_treino_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Newell's Old Boys",
+   "date": "2016-08-09",
+   "object": "Lisandro Martínez treino 2016",
+   "desc": "Martínez em entrevista ao canal do NOB quando era jogador do clube.",
+   "cats": [
+    "Lisandro Martínez in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2016"
+    ]
+   ],
+   "photoKey": "lisandromartineztreino2016",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2016\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "843 x 647: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.118,
+     "sharp": 1332,
+     "quality": null,
+     "lum": 159,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.3960226774215698,
+     "y": 0.250444233417511,
+     "w": 0.281177818775177,
+     "h": 0.36608952283859253,
+     "conf": 0.8343039155006409
+    },
+    "crop": {
+     "x": 0.1711,
+     "y": 0,
+     "s": 0.6695,
+     "side": 564,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "Lisandro Martínez entrevista 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Mart%C3%ADnez_entrevista_2016.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Lisandro_Mart%C3%ADnez_entrevista_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 492,
+    "h": 401,
+    "original": true
+   },
+   "original": {
+    "w": 492,
+    "h": 401,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Lisandro_Mart%C3%ADnez_entrevista_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Newell's Old Boys",
+   "date": "2016-01-13",
+   "object": "Lisandro Martínez entrevista 2016",
+   "desc": "Lisandro concedendo entrevista em 2016.",
+   "cats": [
+    "Lisandro Martínez in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2016"
+    ]
+   ],
+   "photoKey": "lisandromartinezentrevista2016",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2016\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "492 x 401: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 8,
+   "file": "Lisandro Martinez Argentina v Egypt 7 July 2026-187.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-187.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-187.jpg/500px-Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 12:36:09",
+   "object": "Lisandro Martinez Argentina v Egypt 7 July 2026-187",
+   "desc": "Lisandro Martinez during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Lisandro Martínez in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2026"
+    ]
+   ],
+   "photoKey": "lisandromartinezargentinavegypt7july2026187",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 29,
+     "quality": null,
+     "lum": 39,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 33
+    },
+    "face": {
+     "x": 0.5214178562164307,
+     "y": 0.25065848231315613,
+     "w": 0.06600624322891235,
+     "h": 0.09914326667785645,
+     "conf": 0.7021991610527039
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Lisandro Martinez Argentina v Egypt 7 July 2026-194.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-194.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-194.jpg/500px-Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 12:51:51",
+   "object": "Lisandro Martinez Argentina v Egypt 7 July 2026-194",
+   "desc": "Lisandro Martinez during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Lisandro Martínez in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2026"
+    ]
+   ],
+   "photoKey": "lisandromartinezargentinavegypt7july2026194",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -65,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.915,
+     "sharp": 45,
+     "quality": null,
+     "lum": 98,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 34
+    },
+    "face": {
+     "x": 0.5545949339866638,
+     "y": 0.18420901894569397,
+     "w": 0.06759607791900635,
+     "h": 0.10152339935302734,
+     "conf": 0.7689186334609985
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Lisandro Martinez Argentina v Egypt 7 July 2026-340.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-340.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-340.jpg/500px-Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-340.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-340.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 14:08:47",
+   "object": "Lisandro Martinez Argentina v Egypt 7 July 2026-340",
+   "desc": "Lisandro Martinez during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Lisandro Martínez in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2026"
+    ]
+   ],
+   "photoKey": "lisandromartinezargentinavegypt7july2026340",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Lisandro Martinez Argentina v Egypt 7 July 2026-343.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343.jpg/500px-Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 14:08:52",
+   "object": "Lisandro Martinez Argentina v Egypt 7 July 2026-343",
+   "desc": "Lisandro Martinez during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Lisandro Martínez in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lisandro Martínez",
+     "Lisandro Martínez in 2026"
+    ]
+   ],
+   "photoKey": "lisandromartinezargentinavegypt7july2026343",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lisandro Martínez > Lisandro Martínez in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-03T17:49:25.291Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T17:59:21.083Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 2,
+  "clean": 1,
+  "best": "Lisandro Martinez Argentina v Egypt 7 July 2026-343 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 14,
+  "removed": {
+   "file name: another player's whole name": 1,
+   "already in his list, or already set aside there": 12,
+   "file name: a joining word": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T18:02:30.893Z"
+ }
+}

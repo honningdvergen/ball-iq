@@ -1,0 +1,387 @@
+{
+ "id": "Q17508",
+ "name": "José Manuel Pinto",
+ "era": "everyone else",
+ "rank": 1622,
+ "category": "José Manuel Pinto",
+ "categoriesOnRecord": [
+  "José Manuel Pinto"
+ ],
+ "p18": [
+  "2012 2013 - 13 Pinto (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 4,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Manuel Pinto"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Jose Manuel Pinto - Reus Febrero 2010.jpg",
+   "another player's last name",
+   "reus"
+  ],
+  [
+   "Salida de vestuarios - Reus Deportiu-FC Barcelona.jpg",
+   "another player's last name",
+   "reus"
+  ]
+ ],
+ "doubts": [
+  [
+   "José Manuel Pinto - 004.jpg",
+   "description: another player's last name",
+   "maria"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "José Manuel Pinto - 002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Manuel_Pinto_-_002.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jos%C3%A9_Manuel_Pinto_-_002.jpg/500px-Jos%C3%A9_Manuel_Pinto_-_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 761,
+    "original": false
+   },
+   "original": {
+    "w": 985,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Manuel_Pinto_-_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Mutari 16:30, 5 March 2008 (UTC)",
+   "date": "2008-03-05",
+   "object": "José Manuel Pinto - 002",
+   "desc": "José Manuel Pinto , more commonly known as Pinto (born 8 November 1975 in Cadiz) is a Spanish football (soccer) goalkeeper who plays for FC Barcelona.",
+   "cats": [
+    "José Manuel Pinto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Manuel Pinto"
+    ]
+   ],
+   "photoKey": "josemanuelpinto002",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Manuel Pinto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "985 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": 25,
+     "eyes": 2,
+     "noseOffset": 0.385,
+     "sharp": 197,
+     "quality": null,
+     "lum": 97,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.5750870704650879,
+     "y": 0.1282167136669159,
+     "w": 0.1265864372253418,
+     "h": 0.08315064013004303,
+     "conf": 0.8643190860748291
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "José Manuel Pinto - 003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Manuel_Pinto_-_003.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Jos%C3%A9_Manuel_Pinto_-_003.jpg/500px-Jos%C3%A9_Manuel_Pinto_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 855,
+    "original": false
+   },
+   "original": {
+    "w": 877,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Jos%C3%A9_Manuel_Pinto_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Mutari 16:30, 5 March 2008 (UTC)",
+   "date": "2008-03-05",
+   "object": "José Manuel Pinto - 003",
+   "desc": "José Manuel Pinto , more commonly known as Pinto (born 8 November 1975 in Cadiz) is a Spanish football (soccer) goalkeeper who plays for FC Barcelona.",
+   "cats": [
+    "José Manuel Pinto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Manuel Pinto"
+    ]
+   ],
+   "photoKey": "josemanuelpinto003",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Manuel Pinto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "877 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.418,
+     "sharp": 261,
+     "quality": null,
+     "lum": 58,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.6254396438598633,
+     "y": 0.1203262209892273,
+     "w": 0.14020323753356934,
+     "h": 0.0820014476776123,
+     "conf": 0.7550473809242249
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "José Manuel Pinto - 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Manuel_Pinto_-_001.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Jos%C3%A9_Manuel_Pinto_-_001.jpg/500px-Jos%C3%A9_Manuel_Pinto_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 895,
+    "original": false
+   },
+   "original": {
+    "w": 838,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Jos%C3%A9_Manuel_Pinto_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Mutari 16:30, 5 March 2008 (UTC)",
+   "date": "2008-03-05",
+   "object": "José Manuel Pinto - 001",
+   "desc": "José Manuel Pinto , more commonly known as Pinto (born 8 November 1975 in Cadiz) is a Spanish football (soccer) goalkeeper who plays for FC Barcelona.",
+   "cats": [
+    "José Manuel Pinto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Manuel Pinto"
+    ]
+   ],
+   "photoKey": "josemanuelpinto001",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Manuel Pinto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "838 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.028,
+     "sharp": 486,
+     "quality": null,
+     "lum": 130,
+     "faceShare": 0.42,
+     "pitch": 33,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.4487244188785553,
+     "y": 0.14358264207839966,
+     "w": 0.13485047221183777,
+     "h": 0.07533356547355652,
+     "conf": 0.7280102968215942
+    },
+    "crop": {
+     "x": 0.3527,
+     "y": 0.0821,
+     "s": 0.3211,
+     "side": 269,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:37:42.836Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:26:11.530Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "José Manuel Pinto - 001.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17508 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T22:33:27.136Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose manuel pinto\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 8,
+   "under 400 px, or very wide": 4,
+   "a scene, by its text": 1,
+   "outside his category: no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:49:13.523Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:40.359Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 6,
+   "the same photograph twice": 1,
+   "under 400 px, or very wide": 4,
+   "its text names another player": 1,
+   "also in another person's category": 1,
+   "description: another player's last name": 2,
+   "a scene, by its text": 1,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:11:20.208Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:21.273Z"
+ }
+}

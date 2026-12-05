@@ -1,0 +1,847 @@
+{
+ "id": "Q184205",
+ "name": "Daniel Agger",
+ "era": "stopped in 2015 or later",
+ "rank": 632,
+ "category": "Daniel Agger",
+ "categoriesOnRecord": [
+  "Daniel Agger"
+ ],
+ "p18": [
+  "Daniel Agger 20120613.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 4,
+  "file name: another player's last name": 2,
+  "file name: its name is about a club or a place, not him": 1,
+  "its text names another player": 4,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 3,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniel Agger"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "Brad Jones organizes his defense.jpg",
+   "another player's whole name",
+   "brad jones"
+  ],
+  [
+   "Daniel Agger and Steven Gerrard.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Hendo, Agger, Enrique, Ward, Lucas, Adorjan, Wisdom US Tour 2012.jpg",
+   "another player's last name",
+   "enrique"
+  ],
+  [
+   "LFC vs Roma @ Fenway Park (Boston, Massachusetts).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Liverpool players warming up vs Bolton 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Martin Skrtel, Daniel Agger, Alessandro Florenzi, Osvaldo.jpg",
+   "another player's whole name",
+   "martin skrtel"
+  ],
+  [
+   "Preston North End v Liverpool FC - July 2013.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Simon Mignolet saves penalty.jpg",
+   "another player's whole name",
+   "simon mignolet"
+  ],
+  [
+   "Skrtel, Bojan, Agger, Suso, Enrique, Osvaldo, Spearing, Adam.jpg",
+   "another player's last name",
+   "skrtel"
+  ],
+  [
+   "Vålerenga - Liverpool Carragher & Agger (5999160829).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Daniel Agger - Steven Gerrards testimonial.jpg",
+   "its text names another player",
+   "\"steven gerrard\""
+  ],
+  [
+   "Daniel Agger Liverpool.jpg",
+   "description: another player's last name",
+   "roma"
+  ],
+  [
+   "Daniel Agger warming up.jpg",
+   "description: another player's last name",
+   "roma"
+  ],
+  [
+   "Daniel Agger.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"DaMarcus Beasley\")"
+  ],
+  [
+   "LFC players warming up (3).jpg",
+   "its text names another player",
+   "\"andre wisdom\""
+  ],
+  [
+   "NED-DEN Euro 2012 (10).jpg",
+   "its text names another player",
+   "\"robin van persie\""
+  ],
+  [
+   "Portugal 2-3 Denmark, Agger.jpg",
+   "its text names another player",
+   "\"jose bosingwa\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daniel Agger2 cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Agger2_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Daniel_Agger2_cropped.jpg/500px-Daniel_Agger2_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 918,
+    "original": false
+   },
+   "original": {
+    "w": 1276,
+    "h": 2342,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Daniel_Agger2_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "derivative work: J . delanoy gabs adds Daniel_Agger2.jpg : ChunLam on Flickr",
+   "date": "2008-06-13 14:44",
+   "object": "Daniel Agger2 cropped",
+   "desc": "Daniel Agger .",
+   "cats": [
+    "Daniel Agger",
+    "Liverpool v Portsmouth, 27 July 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Agger"
+    ]
+   ],
+   "photoKey": "danielagger2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Agger\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1276 x 2342: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0,
+     "sharp": 89,
+     "quality": null,
+     "lum": 112,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.4865036904811859,
+     "y": 0.07763664424419403,
+     "w": 0.18011048436164856,
+     "h": 0.09807217121124268,
+     "conf": 0.9218353033065796
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Daniel Agger 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Agger_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Daniel_Agger_2011.jpg/500px-Daniel_Agger_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 892,
+    "original": false
+   },
+   "original": {
+    "w": 1052,
+    "h": 1876,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Daniel_Agger_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Inge Knoff",
+   "date": "2011-08-01 20:31:34",
+   "object": "Daniel Agger 2011",
+   "desc": "Daniel Agger during pre-season friendly Vålerenga v. Liverpool on 1st August 2011 at Ullevål. Result: 3-3.",
+   "cats": [
+    "Daniel Agger",
+    "Vålerenga IF v Liverpool FC, 1 August 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Agger"
+    ]
+   ],
+   "photoKey": "danielagger2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Agger\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1052 x 1876: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.297,
+     "sharp": 95,
+     "quality": null,
+     "lum": 92,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.5189033150672913,
+     "y": 0.10240709781646729,
+     "w": 0.14350736141204834,
+     "h": 0.08042506873607635,
+     "conf": 0.7747009992599487
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Daniel Agger cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Agger_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Daniel_Agger_cropped.jpg/500px-Daniel_Agger_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 532,
+    "h": 798,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Daniel_Agger_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "stella_gonzales2003",
+   "date": "2007-04-13",
+   "object": "Daniel Agger cropped",
+   "desc": "This image has been extracted from another file",
+   "cats": [
+    "Daniel Agger",
+    "Manchester City FC v Liverpool FC, 14 Apr 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Agger"
+    ]
+   ],
+   "photoKey": "danielagger",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Agger\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "532 x 798: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Agger daniel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Agger_daniel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Agger_daniel.jpg/500px-Agger_daniel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 571,
+    "original": false
+   },
+   "original": {
+    "w": 660,
+    "h": 754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Agger_daniel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "The original uploader was Riemann at Danish Wikipedia .",
+   "date": "12 June 2008 (original upload date)",
+   "object": "Agger daniel",
+   "desc": "Daniel Agger under træning i brøndby 27-08-2005. Foto: Rasmus Riemann.",
+   "cats": [
+    "Daniel Agger"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Agger"
+    ]
+   ],
+   "photoKey": "aggerdaniel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Agger\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "660 x 754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 34,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.334,
+     "sharp": 1544,
+     "quality": null,
+     "lum": 158,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 294
+    },
+    "face": {
+     "x": 0.32781603932380676,
+     "y": 0.20367980003356934,
+     "w": 0.5889390707015991,
+     "h": 0.515670895576477,
+     "conf": 0.7304577827453613
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Daniel Agger 20111205.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Agger_20111205.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Daniel_Agger_20111205.JPG/500px-Daniel_Agger_20111205.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 4343,
+    "h": 2901,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Daniel_Agger_20111205.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Badudoy",
+   "date": "2011-12-05",
+   "object": "Daniel Agger 20111205",
+   "desc": "Agger warming up before facing Fulham at Craven Cottage",
+   "cats": [
+    "Daniel Agger",
+    "Fulham v Liverpool, 5 December 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Agger"
+    ]
+   ],
+   "photoKey": "danielagger20111205",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Agger\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "4343 x 2901: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": 18,
+     "eyes": 2,
+     "noseOffset": 0.463,
+     "sharp": 79,
+     "quality": null,
+     "lum": 125,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.3551541566848755,
+     "y": 0.18028587102890015,
+     "w": 0.09797787666320801,
+     "h": 0.14674434065818787,
+     "conf": 0.6324094533920288
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Daniel Agger 2011 Singapore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Agger_2011_Singapore.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Daniel_Agger_2011_Singapore.jpg/500px-Daniel_Agger_2011_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 611,
+    "h": 918,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Daniel_Agger_2011_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Saw",
+   "date": "2011-07-19 11:55:33",
+   "object": "Daniel Agger 2011 Singapore",
+   "desc": "Danish football player, Daniel Agger, during Liverpool FC pre-season training in Singapore",
+   "cats": [
+    "Daniel Agger"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Agger"
+    ]
+   ],
+   "photoKey": "danielagger2011singapore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Agger\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "611 x 918: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.241,
+     "sharp": 362,
+     "quality": null,
+     "lum": 139,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 74
+    },
+    "face": {
+     "x": 0.368964821100235,
+     "y": 0.1547791212797165,
+     "w": 0.14816924929618835,
+     "h": 0.09866692125797272,
+     "conf": 0.8852846622467041
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Daniel Agger Brøndby 20140921.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Agger_Br%C3%B8ndby_20140921.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Daniel_Agger_Br%C3%B8ndby_20140921.jpg/500px-Daniel_Agger_Br%C3%B8ndby_20140921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 402,
+    "original": false
+   },
+   "original": {
+    "w": 3432,
+    "h": 2756,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Daniel_Agger_Br%C3%B8ndby_20140921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Guillaume Baviere from Copenhagen, Denmark",
+   "date": "2014-09-21 16:58",
+   "object": "Daniel Agger Brøndby 20140921",
+   "desc": "Daniel Agger playing for Brøndby in 2014.",
+   "cats": [
+    "Daniel Agger",
+    "FC København - Brøndby IF, 21 September 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Agger"
+    ]
+   ],
+   "photoKey": "danielaggerbrondby20140921",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Agger\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3432 x 2756: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Vålerenga - Liverpool Daniel Agger (5999722972).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:V%C3%A5lerenga_-_Liverpool_Daniel_Agger_(5999722972).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/V%C3%A5lerenga_-_Liverpool_Daniel_Agger_%285999722972%29.jpg/500px-V%C3%A5lerenga_-_Liverpool_Daniel_Agger_%285999722972%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/V%C3%A5lerenga_-_Liverpool_Daniel_Agger_%285999722972%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Inge Knoff from Oslo, Norway",
+   "date": "2011-08-01 20:31",
+   "object": "Vålerenga - Liverpool Daniel Agger (5999722972)",
+   "desc": "Friendly - 1. august 2011 at Ullevål. Result: 3-3. Vålerenga IF v Liverpool FC, 1 August 2011",
+   "cats": [
+    "Daniel Agger",
+    "Vålerenga IF v Liverpool FC, 1 August 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Agger"
+    ]
+   ],
+   "photoKey": "valerengaliverpooldanielagger5999722972",
+   "photoNumber": "5999722972",
+   "passed": [
+    "in his own category \"Daniel Agger\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3872 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.324,
+     "sharp": 14,
+     "quality": null,
+     "lum": 63,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 22
+    },
+    "face": {
+     "x": 0.4784584939479828,
+     "y": 0.345404714345932,
+     "w": 0.0434747040271759,
+     "h": 0.06489783525466919,
+     "conf": 0.7828378081321716
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Daniel Agger2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Agger2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Daniel_Agger2.jpg/500px-Daniel_Agger2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Daniel_Agger2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "ChunLam",
+   "date": "2007-07-27 21:12:16",
+   "object": "Daniel Agger2",
+   "desc": "Daniel Agger .",
+   "cats": [
+    "Daniel Agger",
+    "Liverpool v Portsmouth, 27 July 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Agger"
+    ]
+   ],
+   "photoKey": "danielagger2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Agger\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "3872 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.01,
+     "sharp": 37,
+     "quality": null,
+     "lum": 106,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 33
+    },
+    "face": {
+     "x": 0.44803139567375183,
+     "y": 0.1703302264213562,
+     "w": 0.06585308909416199,
+     "h": 0.09824201464653015,
+     "conf": 0.8375413417816162
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-02T20:38:11.160Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:18:55.873Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniel agger\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "file name: a joining word": 2,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 3,
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-02T23:01:09.770Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:19.730Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 37,
+  "removed": {
+   "already in his lists": 26,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 7,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:51:56.044Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 7,
+  "removed": {
+   "already in his lists": 1,
+   "his whole name is not in its file name": 3,
+   "face: no face": 1,
+   "face: soft or blurred face": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:35:43.801Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q184205 filetype:bitmap filew:>499",
+  "found": 35,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "it depicts another player too": 8,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:30:09.465Z"
+ }
+}

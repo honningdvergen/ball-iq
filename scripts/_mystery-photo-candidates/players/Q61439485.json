@@ -1,0 +1,106 @@
+{
+ "id": "Q61439485",
+ "name": "Dan Ndoye",
+ "era": "playing now",
+ "rank": 3283,
+ "category": "Dan Ndoye",
+ "categoriesOnRecord": [
+  "Dan Ndoye"
+ ],
+ "p18": [
+  "Lens - Nice (23-01-2021) 52.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dan Ndoye"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "Lens - Nice (23-01-2021) 42.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Nice (23-01-2021) 52.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:46:30.680Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:46:39.003Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dan ndoye\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:00:46.012Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:35:48.870Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q61439485 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:23:54.530Z"
+ }
+}

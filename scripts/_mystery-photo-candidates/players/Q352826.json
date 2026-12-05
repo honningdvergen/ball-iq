@@ -1,0 +1,111 @@
+{
+ "id": "Q352826",
+ "name": "Daniele Massaro",
+ "era": "everyone else",
+ "rank": 619,
+ "category": "Daniele Massaro",
+ "categoriesOnRecord": [
+  "Daniele Massaro"
+ ],
+ "p18": [
+  "Daniele Massaro.JPG"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniele Massaro"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-02T21:14:42.941Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:32:59.416Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniele massaro\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-02T23:14:55.743Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:29:56.017Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "dated outside his playing years ±1": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:54:46.059Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q352826 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "no date, or a date outside his playing years": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:29:37.454Z"
+ }
+}

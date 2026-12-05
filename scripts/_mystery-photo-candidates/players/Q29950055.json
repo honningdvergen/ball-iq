@@ -1,0 +1,348 @@
+{
+ "id": "Q29950055",
+ "name": "Éder Militão",
+ "era": "playing now",
+ "rank": 725,
+ "category": "Éder Gabriel Militão",
+ "categoriesOnRecord": [
+  "Éder Gabriel Militão"
+ ],
+ "p18": [
+  "Eder Militao 2021.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Éder Gabriel Militão"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "2023 05 06 Final de la Copa del Rey - 52879242230 (Éder Militão e Carlo Ancelotti).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-20-L.Millán (52109280046).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-50-L.Millán (52109789010).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Éder Gabriel Militão - Final da Copa América 2019.jpg",
+   "another player's last name",
+   "gabriel"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Éder Militão.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89der_Milit%C3%A3o.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/%C3%89der_Milit%C3%A3o.jpg/500px-%C3%89der_Milit%C3%A3o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 528,
+    "h": 880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%C3%89der_Milit%C3%A3o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-24 18:04:27",
+   "object": "Éder Militão",
+   "desc": "«Локомотив» терпит очередное поражение в Лиге чемпионов",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Porto, 24 October 2018",
+    "Éder Gabriel Militão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éder Gabriel Militão"
+    ]
+   ],
+   "photoKey": "edermilitao",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éder Gabriel Militão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "528 x 880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.104,
+     "sharp": 819,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.421,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.5186585783958435,
+     "y": 0.08375045657157898,
+     "w": 0.1609135866165161,
+     "h": 0.09662088751792908,
+     "conf": 0.9199939370155334
+    },
+    "crop": {
+     "x": 0.3907,
+     "y": 0.005,
+     "s": 0.3831,
+     "side": 202,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Éder Militão Real Madrid 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89der_Milit%C3%A3o_Real_Madrid_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%C3%89der_Milit%C3%A3o_Real_Madrid_2019.jpg/500px-%C3%89der_Milit%C3%A3o_Real_Madrid_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 737,
+    "original": false
+   },
+   "original": {
+    "w": 562,
+    "h": 828,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%C3%89der_Milit%C3%A3o_Real_Madrid_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-08-07 17:49:32",
+   "object": "Éder Militão Real Madrid 2019",
+   "desc": "Preseason match of FC Red Bull Salzburg",
+   "cats": [
+    "FC RB Salzburg gegen Real Madrid (Testspiel, 7. August 2019)",
+    "Éder Gabriel Militão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Éder Gabriel Militão"
+    ]
+   ],
+   "photoKey": "edermilitaorealmadrid2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Éder Gabriel Militão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "562 x 828: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "FC RB Salzburg gegen Real Madrid (Testspiel, 7. August 2019) 41.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Real_Madrid_(Testspiel,_7._August_2019)_41.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FC_RB_Salzburg_gegen_Real_Madrid_%28Testspiel%2C_7._August_2019%29_41.jpg/500px-FC_RB_Salzburg_gegen_Real_Madrid_%28Testspiel%2C_7._August_2019%29_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 869,
+    "original": false
+   },
+   "original": {
+    "w": 1268,
+    "h": 2205,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/FC_RB_Salzburg_gegen_Real_Madrid_%28Testspiel%2C_7._August_2019%29_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-08-07 17:49:32",
+   "object": "FC RB Salzburg gegen Real Madrid (Testspiel, 7. August 2019) 41",
+   "desc": "Preseason match of FC Red Bull Salzburg",
+   "cats": [
+    "FC RB Salzburg gegen Real Madrid (Testspiel, 7. August 2019)",
+    "Éder Gabriel Militão"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenrealmadridtestspiel7august201941",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1268 x 2205: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:17:44.832Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"eder militao\" filetype:bitmap filew:>499",
+   "\"eder gabriel militao\" filetype:bitmap filew:>499"
+  ],
+  "found": 26,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 13,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-02T22:47:15.520Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:27:02.133Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 28,
+  "removed": {
+   "already in his lists": 6,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+   "under 400 px, or very wide": 6,
+   "also in another person's category": 10,
+   "its text names another player": 2,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:47:15.025Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC RB Salzburg v.Real Madrid (Testspiel, 7. August 2019) 37.jpg",
+   "depicts: also in a category of another player (\"Eden Hazard in 2019\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q29950055 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "it depicts another player too": 7,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:11:43.340Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:23:00.728Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Éder Militão.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

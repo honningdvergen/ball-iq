@@ -1,0 +1,251 @@
+{
+ "id": "Q561004",
+ "name": "Sunil Chhetri",
+ "era": "stopped in 2015 or later",
+ "rank": 436,
+ "category": "Sunil Chhetri",
+ "categoriesOnRecord": [
+  "Sunil Chhetri"
+ ],
+ "p18": [
+  "The President, Shri Ram Nath Kovind presenting the Major Dhyan Chand Khel Ratna Award, 2021 to Shri Sunil Chhetri for Football, at Rashtrapati Bhavan, in New Delhi on 13 November 2021 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "a scene, by its name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sunil Chhetri"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Priyaranjan Dasmunsi and the footballer, Shri Sunil Chetri alongwith other players celebrating after won the final of Nehru Football Cup between India and Syria in New Delhi on August 29, 2007.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sunil Chhetri & Anirudh Thapa Celebrating goal.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Sunil Chhetri vs Thailand 2019.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sunil Chhetri meleeVs Thailand AFC Asian Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sunil_Chhetri_meleeVs_Thailand_AFC_Asian_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sunil_Chhetri_meleeVs_Thailand_AFC_Asian_Cup.jpg/500px-Sunil_Chhetri_meleeVs_Thailand_AFC_Asian_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 718,
+    "h": 475,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Sunil_Chhetri_meleeVs_Thailand_AFC_Asian_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Zare",
+   "date": "2019-01-06",
+   "object": "Sunil Chhetri meleeVs Thailand AFC Asian Cup",
+   "desc": "Sunil Chhetri at a melee infront of Thailand goalpost during Group match of 2019 AFC Asian Cup",
+   "cats": [
+    "Sunil Chhetri",
+    "Thailand v India, 6 January 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sunil Chhetri"
+    ]
+   ],
+   "photoKey": "sunilchhetrimeleevsthailandafcasiancup",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sunil Chhetri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "718 x 475: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "AJayi3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AJayi3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/AJayi3.jpg/500px-AJayi3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 720,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/AJayi3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "AJAYI ABIODUN O",
+   "date": "2014-12-23",
+   "object": "AJayi3",
+   "desc": "Abiodun at Bangalore stadium",
+   "cats": [
+    "Men's association football players from Nigeria",
+    "Sunil Chhetri"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ajayi3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "720 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:35:54.700Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sunil chhetri\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 3,
+   "a scene, by its name": 2,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "under 400 px, or very wide": 2,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:58:11.673Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:29:01.977Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 4,
+   "a scene, by its name": 3,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "under 400 px, or very wide": 4,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:50:36.335Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q561004 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "a scene, by its name": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "under 400 px, or very wide": 1,
+   "licence or author": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:23:51.408Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:16.684Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

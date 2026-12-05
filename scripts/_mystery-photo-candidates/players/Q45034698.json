@@ -1,0 +1,159 @@
+{
+ "id": "Q45034698",
+ "name": "Mikkel Damsgaard",
+ "era": "stopped in 2015 or later",
+ "rank": 3528,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Mikkel Damsgaard 29112025 (2) (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mikkel Damsgaard 29112025 (2) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mikkel_Damsgaard_29112025_(2)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mikkel_Damsgaard_29112025_%282%29_%28cropped%29.jpg/500px-Mikkel_Damsgaard_29112025_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 641,
+    "original": false
+   },
+   "original": {
+    "w": 943,
+    "h": 1209,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mikkel_Damsgaard_29112025_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:31:06",
+   "object": "Mikkel Damsgaard 29112025 (2) (cropped)",
+   "desc": "Mikkel Damsgaard arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Men's association football players from Denmark",
+    "Mikkel Damsgaard"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "mikkeldamsgaard291120252",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "943 x 1209: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 250,
+     "quality": null,
+     "lum": 77,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.20095980167388916,
+     "y": 0.18215565383434296,
+     "w": 0.23322215676307678,
+     "h": 0.18191348016262054,
+     "conf": 0.8103554844856262
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:35:05.465Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:49:12.970Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mikkel damsgaard\" filetype:bitmap filew:>499"
+  ],
+  "found": 43,
+  "removed": {
+   "file name: another player's whole name": 5,
+   "file name: a joining word": 5,
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 25,
+   "outside his category: no date, or a date outside his playing years": 3,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:05:12.903Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:35:59.583Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q45034698 filetype:bitmap filew:>499",
+  "found": 40,
+  "removed": {
+   "it depicts another player too": 26,
+   "already in his list, or already set aside there": 2,
+   "no date, or a date outside his playing years": 12
+  },
+  "added": 0,
+  "at": "2026-12-04T20:27:45.783Z"
+ }
+}

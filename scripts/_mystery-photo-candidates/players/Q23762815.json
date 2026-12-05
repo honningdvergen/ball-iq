@@ -1,0 +1,290 @@
+{
+ "id": "Q23762815",
+ "name": "Dušan Vlahović",
+ "era": "playing now",
+ "rank": 537,
+ "category": "Dušan Vlahović",
+ "categoriesOnRecord": [
+  "Dušan Vlahović"
+ ],
+ "p18": [
+  "Dušan Vlahović 20261002 (1) (cropped).JPG"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 4,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dušan Vlahović"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 02.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 05 (Dušan Vlahović).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Frecciarossa Atalanta - Juventus 05.jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dušan Vlahović 20261002 (1) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Vlahovi%C4%87_20261002_(1)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Du%C5%A1an_Vlahovi%C4%87_20261002_%281%29_%28cropped%29.JPG/500px-Du%C5%A1an_Vlahovi%C4%87_20261002_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 679,
+    "original": false
+   },
+   "original": {
+    "w": 1457,
+    "h": 1979,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Du%C5%A1an_Vlahovi%C4%87_20261002_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-10-02 20:12:04",
+   "object": "Dušan Vlahović 20261002 (1) (cropped)",
+   "desc": "Dušan Vlahović 20261002",
+   "cats": [
+    "Beşiktaş MB vs FC Barcelona (basketball) Euroleague 20261002",
+    "Dušan Vlahović"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Dušan Vlahović"
+    ]
+   ],
+   "photoKey": "dusanvlahovic202610021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1457 x 1979: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.275,
+     "sharp": 1248,
+     "quality": null,
+     "lum": 66,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 151
+    },
+    "face": {
+     "x": 0.35570406913757324,
+     "y": 0.12506383657455444,
+     "w": 0.3014386296272278,
+     "h": 0.2220453917980194,
+     "conf": 0.8606326580047607
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Dušan Vlahović 20261002 (1).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Vlahovi%C4%87_20261002_(1).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Du%C5%A1an_Vlahovi%C4%87_20261002_%281%29.JPG/500px-Du%C5%A1an_Vlahovi%C4%87_20261002_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Du%C5%A1an_Vlahovi%C4%87_20261002_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-10-02 20:12:04",
+   "object": "Dušan Vlahović 20261002 (1)",
+   "desc": "Dušan Vlahović 20261002",
+   "cats": [
+    "Beşiktaş MB vs FC Barcelona (basketball) Euroleague 20261002",
+    "Dušan Vlahović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Vlahović"
+    ]
+   ],
+   "photoKey": "dusanvlahovic202610021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Vlahović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Dušan Vlahović 20261002 (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Vlahovi%C4%87_20261002_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Du%C5%A1an_Vlahovi%C4%87_20261002_%282%29.JPG/500px-Du%C5%A1an_Vlahovi%C4%87_20261002_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 7008,
+    "h": 4672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Du%C5%A1an_Vlahovi%C4%87_20261002_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-10-02 21:33:26",
+   "object": "Dušan Vlahović 20261002 (2)",
+   "desc": "Dušan Vlahović 20261002",
+   "cats": [
+    "Beşiktaş MB vs FC Barcelona (basketball) Euroleague 20261002",
+    "Dušan Vlahović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Vlahović"
+    ]
+   ],
+   "photoKey": "dusanvlahovic202610022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Vlahović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "7008 x 4672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 5
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:15:36.722Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:37:52.705Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dusan vlahovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 8,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:44:47.465Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:26:47.214Z"
+ }
+}

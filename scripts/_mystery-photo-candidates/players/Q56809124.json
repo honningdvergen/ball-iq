@@ -1,0 +1,91 @@
+{
+ "id": "Q56809124",
+ "name": "Adrián Bernabé",
+ "era": "playing now",
+ "rank": 8042,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Uzbekistan vs. Spain, 2024 Summer Olympic men's association football, 2024-07-24 (449) - Adrián Bernabé.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "Uzbekistan vs. Spain, 2024 Summer Olympic men's association football, 2024-07-24 (449) - Adrián Bernabé.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:42:30.063Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:34:08.535Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"adrian bernabe\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 4,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:26:39.168Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:43:12.712Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56809124 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T23:20:19.325Z"
+ }
+}

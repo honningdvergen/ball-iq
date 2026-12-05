@@ -1,0 +1,381 @@
+{
+ "id": "Q214117",
+ "name": "Hélder Postiga",
+ "era": "stopped in 2015 or later",
+ "rank": 828,
+ "category": "Hélder Postiga",
+ "categoriesOnRecord": [
+  "Hélder Postiga"
+ ],
+ "p18": [
+  "Helder Postiga (2007).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hélder Postiga"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Gabriel Milito (L), Helder Postiga (R) – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Helder Postiga (L), Javier Mascherano (R) – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Helder Postiga – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Manuel Neuer Euro 2012 vs Portugal (2).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Helder Postiga.JPG",
+   "description: another player's last name",
+   "marques"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Helder Postiga (2007).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Helder_Postiga_(2007).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Helder_Postiga_%282007%29.jpg/500px-Helder_Postiga_%282007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 918,
+    "h": 1224,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Helder_Postiga_%282007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Danny Lechanteur",
+   "date": "2007-07-11 19:03:01",
+   "object": "Helder Postiga (2007)",
+   "desc": "Helder Postiga (2007)",
+   "cats": [
+    "Hélder Postiga"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hélder Postiga"
+    ]
+   ],
+   "photoKey": "helderpostiga2007",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "918 x 1224: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.036,
+     "sharp": 1463,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.53,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 265
+    },
+    "face": {
+     "x": 0.2391519993543625,
+     "y": 0.2650489807128906,
+     "w": 0.5304176211357117,
+     "h": 0.3974916934967041,
+     "conf": 0.9356378316879272
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0391,
+     "s": 1,
+     "side": 918,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "DEP-GET 072 1200 (15516752520).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DEP-GET_072_1200_(15516752520).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/DEP-GET_072_1200_%2815516752520%29.jpg/500px-DEP-GET_072_1200_%2815516752520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 613,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/DEP-GET_072_1200_%2815516752520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alberto Segade",
+   "date": "2014-10-31 22:21",
+   "object": "DEP-GET 072 1200 (15516752520)",
+   "desc": "Hélder Postiga playing for Deportivo la Coruna",
+   "cats": [
+    "Hélder Postiga"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hélder Postiga"
+    ]
+   ],
+   "photoKey": "depget072120015516752520",
+   "photoNumber": "15516752520",
+   "passed": [
+    "in his own category \"Hélder Postiga\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "900 x 1104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.001,
+     "sharp": 476,
+     "quality": null,
+     "lum": 85,
+     "faceShare": 0.421,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.5517553091049194,
+     "y": 0.16481830179691315,
+     "w": 0.12902653217315674,
+     "h": 0.1052204817533493,
+     "conf": 0.9322118163108826
+    },
+    "crop": {
+     "x": 0.4643,
+     "y": 0.0791,
+     "s": 0.3072,
+     "side": 276,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Celebracion Real Zaragoza 2013 postiga (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Celebracion_Real_Zaragoza_2013_postiga_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Celebracion_Real_Zaragoza_2013_postiga_%28cropped%29.JPG/500px-Celebracion_Real_Zaragoza_2013_postiga_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 654,
+    "original": false
+   },
+   "original": {
+    "w": 716,
+    "h": 936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Celebracion_Real_Zaragoza_2013_postiga_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Campeones 2008",
+   "date": "2013-05-19 18:18:40",
+   "object": "Celebracion Real Zaragoza 2013 postiga (cropped)",
+   "desc": "real zaragoza 2013",
+   "cats": [
+    "Hélder Postiga",
+    "Matches of Real Zaragoza in 2013"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "celebracionrealzaragoza2013postiga",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "716 x 936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:59:17.180Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q214117 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 6,
+   "the same photograph twice": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:40:55.521Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:56:02.810Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "Helder Postiga (2007).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"helder postiga\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T00:58:18.968Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:44.462Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 9,
+   "also in another person's category": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:42:09.593Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: lookingDown": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:29:15.371Z"
+ }
+}

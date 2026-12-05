@@ -1,0 +1,761 @@
+{
+ "id": "Q59719",
+ "name": "Adam Lallana",
+ "era": "stopped in 2015 or later",
+ "rank": 813,
+ "category": "Adam Lallana",
+ "categoriesOnRecord": [
+  "Adam Lallana"
+ ],
+ "p18": [
+  "Adam Lallana in Bangkok (19721313015).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 10,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adam Lallana"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2012"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2013"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2014"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2015"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2016"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2017"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2018"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2019"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2022"
+   ],
+   "files": 14,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Adam Lallana",
+    "Adam Lallana by year",
+    "Adam Lallana in 2024"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Jean Beausejour (10888029965).jpg",
+   "another player's whole name",
+   "jean beausejour"
+  ],
+  [
+   "Southampton kickoff vs Cardiff 2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Coutinho - 28832357515.jpg",
+   "another player's last name",
+   "coutinho"
+  ],
+  [
+   "Enciso 2022 2.jpg",
+   "another player's last name",
+   "enciso"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (24).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Lallana, Tosin, Hooper, Lukic 02032024.jpg",
+   "another player's last name",
+   "lukic"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Adam Lallana in Bangkok (19721313015).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Lallana_in_Bangkok_(19721313015).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Adam_Lallana_in_Bangkok_%2819721313015%29.jpg/500px-Adam_Lallana_in_Bangkok_%2819721313015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 967,
+    "h": 1451,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Adam_Lallana_in_Bangkok_%2819721313015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "PANNATHORN SUKMANONT",
+   "date": "2015-07-14 19:14",
+   "object": "Adam Lallana in Bangkok (19721313015)",
+   "desc": "Adam Lallana during 2015 LFC Tour in Bangkok",
+   "cats": [
+    "Adam Lallana in 2015"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Adam Lallana",
+     "Adam Lallana by year",
+     "Adam Lallana in 2015"
+    ]
+   ],
+   "photoKey": "adamlallanainbangkok19721313015",
+   "photoNumber": "19721313015",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "967 x 1451: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.216,
+     "sharp": 1792,
+     "quality": null,
+     "lum": 116,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 168
+    },
+    "face": {
+     "x": 0.4095876216888428,
+     "y": 0.1578795611858368,
+     "w": 0.33696699142456055,
+     "h": 0.22468966245651245,
+     "conf": 0.6461918950080872
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "AdamLallanaSouthamptonStoke (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdamLallanaSouthamptonStoke_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/AdamLallanaSouthamptonStoke_%28cropped%29.jpg/500px-AdamLallanaSouthamptonStoke_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 1890,
+    "h": 2664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/AdamLallanaSouthamptonStoke_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andre666",
+   "date": "2013-05-19",
+   "object": "AdamLallanaSouthamptonStoke (cropped)",
+   "desc": "Southampton F.C. player Adam Lallana at St Mary's Stadium on 19 May 2013.",
+   "cats": [
+    "Adam Lallana in 2013",
+    "FA Premier League season 2012-2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Adam Lallana",
+     "Adam Lallana by year",
+     "Adam Lallana in 2013"
+    ]
+   ],
+   "photoKey": "adamlallanasouthamptonstoke",
+   "photoNumber": null,
+   "passed": [
+    "in \"Adam Lallana > Adam Lallana by year > Adam Lallana in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "1890 x 2664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.253,
+     "sharp": 47,
+     "quality": null,
+     "lum": 84,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.43989673256874084,
+     "y": 0.08702854812145233,
+     "w": 0.14288851618766785,
+     "h": 0.10133163630962372,
+     "conf": 0.9011493921279907
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Adam Lallana v Arsenal 2014 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Lallana_v_Arsenal_2014_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Adam_Lallana_v_Arsenal_2014_%28cropped%29.jpg/500px-Adam_Lallana_v_Arsenal_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 636,
+    "original": false
+   },
+   "original": {
+    "w": 2453,
+    "h": 3119,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Adam_Lallana_v_Arsenal_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "John Jones from Rhos on Sea, (Colwyn Bay)., Wales",
+   "date": "2014-12-21 18:26",
+   "object": "Adam Lallana v Arsenal 2014 (cropped)",
+   "desc": "Adam Lallana playing for Liverpool F.C. in a Premier League match against Arsenal at Anfield on 21 December 2014.",
+   "cats": [
+    "Adam Lallana in 2014",
+    "Liverpool v Arsenal, 21 December 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Adam Lallana",
+     "Adam Lallana by year",
+     "Adam Lallana in 2014"
+    ]
+   ],
+   "photoKey": "adamlallanavarsenal2014",
+   "photoNumber": null,
+   "passed": [
+    "in \"Adam Lallana > Adam Lallana by year > Adam Lallana in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "2453 x 3119: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "AdamLallanaSouthamptonStoke.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AdamLallanaSouthamptonStoke.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/AdamLallanaSouthamptonStoke.jpg/500px-AdamLallanaSouthamptonStoke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 650,
+    "original": false
+   },
+   "original": {
+    "w": 2106,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/AdamLallanaSouthamptonStoke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andre666",
+   "date": "2013-05-19",
+   "object": "AdamLallanaSouthamptonStoke",
+   "desc": "Southampton F.C. player Adam Lallana at St Mary's Stadium on 19 May 2013.",
+   "cats": [
+    "Adam Lallana in 2013",
+    "FA Premier League season 2012-2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Adam Lallana",
+     "Adam Lallana by year",
+     "Adam Lallana in 2013"
+    ]
+   ],
+   "photoKey": "adamlallanasouthamptonstoke",
+   "photoNumber": null,
+   "passed": [
+    "in \"Adam Lallana > Adam Lallana by year > Adam Lallana in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "2106 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.262,
+     "sharp": 37,
+     "quality": null,
+     "lum": 85,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.49790218472480774,
+     "y": 0.11050912737846375,
+     "w": 0.1275707185268402,
+     "h": 0.09814490377902985,
+     "conf": 0.8618674278259277
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "AdamLallanaSouthamptonStoke.png",
+   "page": "https://commons.wikimedia.org/wiki/File:AdamLallanaSouthamptonStoke.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/AdamLallanaSouthamptonStoke.png/500px-AdamLallanaSouthamptonStoke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 650,
+    "original": false
+   },
+   "original": {
+    "w": 2106,
+    "h": 2736,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/AdamLallanaSouthamptonStoke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andre666",
+   "date": "2013-05-19",
+   "object": "AdamLallanaSouthamptonStoke",
+   "desc": "Southampton F.C. player Adam Lallana at St Mary's Stadium on 19 May 2013.",
+   "cats": [
+    "Adam Lallana in 2013",
+    "FA Premier League season 2012-2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Adam Lallana",
+     "Adam Lallana by year",
+     "Adam Lallana in 2013"
+    ]
+   ],
+   "photoKey": "adamlallanasouthamptonstoke",
+   "photoNumber": null,
+   "passed": [
+    "in \"Adam Lallana > Adam Lallana by year > Adam Lallana in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "2106 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.267,
+     "sharp": 11,
+     "quality": null,
+     "lum": 84,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.4985816776752472,
+     "y": 0.11064843833446503,
+     "w": 0.1271176040172577,
+     "h": 0.09779725968837738,
+     "conf": 0.8587282299995422
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Adam Lallana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Lallana.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Adam_Lallana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 423,
+    "h": 747,
+    "original": true
+   },
+   "original": {
+    "w": 423,
+    "h": 747,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Adam_Lallana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-05-27 01:48:50",
+   "object": "Adam Lallana",
+   "desc": "Финал ЛЧ в Киеве: 13-й кубок «Реала» и слёзы «Ливерпуля»",
+   "cats": [
+    "Adam Lallana in 2018",
+    "UEFA Champions League Final 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Adam Lallana",
+     "Adam Lallana by year",
+     "Adam Lallana in 2018"
+    ]
+   ],
+   "photoKey": "adamlallana",
+   "photoNumber": null,
+   "passed": [
+    "in \"Adam Lallana > Adam Lallana by year > Adam Lallana in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "423 x 747: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Adam Lallana v Arsenal 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Lallana_v_Arsenal_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Adam_Lallana_v_Arsenal_2014.jpg/500px-Adam_Lallana_v_Arsenal_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Adam_Lallana_v_Arsenal_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "John Jones from Rhos on Sea, (Colwyn Bay)., Wales",
+   "date": "2014-12-21 18:26",
+   "object": "Adam Lallana v Arsenal 2014",
+   "desc": "Adam Lallana playing for Liverpool F.C. in a Premier League match against Arsenal at Anfield on 21 December 2014.",
+   "cats": [
+    "Adam Lallana in 2014",
+    "Liverpool v Arsenal, 21 December 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Adam Lallana",
+     "Adam Lallana by year",
+     "Adam Lallana in 2014"
+    ]
+   ],
+   "photoKey": "adamlallanavarsenal2014",
+   "photoNumber": null,
+   "passed": [
+    "in \"Adam Lallana > Adam Lallana by year > Adam Lallana in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "True All Star 0-4 Liverpool FC (19534688369).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:True_All_Star_0-4_Liverpool_FC_(19534688369).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/True_All_Star_0-4_Liverpool_FC_%2819534688369%29.jpg/500px-True_All_Star_0-4_Liverpool_FC_%2819534688369%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1100,
+    "h": 732,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/True_All_Star_0-4_Liverpool_FC_%2819534688369%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "PANNATHORN SUKMANONT",
+   "date": "2015-07-14 21:09",
+   "object": "True All Star 0-4 Liverpool FC (19534688369)",
+   "desc": "True All Star 0-4 Liverpool FC",
+   "cats": [
+    "Adam Lallana in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "trueallstar04liverpoolfc19534688369",
+   "photoNumber": "19534688369",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1100 x 732: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T15:58:19.565Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q59719 filetype:bitmap filew:>499",
+  "found": 28,
+  "removed": {
+   "it depicts another player too": 14,
+   "already in his list, or already set aside there": 11,
+   "under 400 px, or very wide": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:39:27.778Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:55:48.928Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"adam lallana\" filetype:bitmap filew:>499"
+  ],
+  "found": 30,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: another player's whole name": 1,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 8,
+   "outside his category: his whole name not in its file name or title": 8
+  },
+  "added": 0,
+  "at": "2026-12-05T00:57:19.007Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:33.829Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 32,
+  "removed": {
+   "already in his lists": 14,
+   "under 400 px, or very wide": 10,
+   "also in another person's category": 7,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:41:35.875Z",
+  "sharpFloor": 300
+ }
+}

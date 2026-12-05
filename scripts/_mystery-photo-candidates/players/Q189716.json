@@ -1,0 +1,270 @@
+{
+ "id": "Q189716",
+ "name": "Mauro Camoranesi",
+ "era": "everyone else",
+ "rank": 939,
+ "category": "Mauro Camoranesi",
+ "categoriesOnRecord": [
+  "Mauro Camoranesi"
+ ],
+ "p18": [
+  "Camoranesi 2016.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mauro Camoranesi"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Italy vs Belgium - Mauro Camoranesi.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Camoranesi 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Camoranesi_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Camoranesi_2016.jpg/500px-Camoranesi_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 715,
+    "original": false
+   },
+   "original": {
+    "w": 2303,
+    "h": 3292,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Camoranesi_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Biser Todorov",
+   "date": "2016-05-20 21:11:27",
+   "object": "Camoranesi 2016",
+   "desc": "Mauro Camoranesi (born 4 October 1976) is a Italian football manager and former player who played as a winger.",
+   "cats": [
+    "Mauro Camoranesi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mauro Camoranesi"
+    ]
+   ],
+   "photoKey": "camoranesi2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2303 x 3292: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.29,
+     "sharp": 806,
+     "quality": null,
+     "lum": 113,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 239
+    },
+    "face": {
+     "x": 0.20749515295028687,
+     "y": 0.3040204644203186,
+     "w": 0.4775603413581848,
+     "h": 0.3339817523956299,
+     "conf": 0.6815922260284424
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mauro Camoranesi 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mauro_Camoranesi_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mauro_Camoranesi_2010.jpg/500px-Mauro_Camoranesi_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 648,
+    "h": 782,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Mauro_Camoranesi_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2010",
+   "object": "Mauro Camoranesi 2010",
+   "desc": "Mauro German Camoranesi in 2010",
+   "cats": [
+    "Mauro Camoranesi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mauro Camoranesi"
+    ]
+   ],
+   "photoKey": "maurocamoranesi2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mauro Camoranesi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "648 x 782: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.017,
+     "sharp": 549,
+     "quality": null,
+     "lum": 112,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 375
+    },
+    "face": {
+     "x": 0.07087766379117966,
+     "y": 0.28825241327285767,
+     "w": 0.7506271004676819,
+     "h": 0.6224388480186462,
+     "conf": 0.7827510833740234
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:05:17.916Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:48:13.055Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Mauro Germán Camoranesi - Juventus Football Club.jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q189716 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 3,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:49:25.694Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mauro camoranesi\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:04:41.023Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:29:50.377Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 4,
+   "description: another player's last name": 1,
+   "its text names another player": 1,
+   "licence or author": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:50:51.779Z",
+  "sharpFloor": 300
+ }
+}

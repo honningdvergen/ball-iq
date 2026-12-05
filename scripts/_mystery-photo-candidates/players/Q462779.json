@@ -1,0 +1,509 @@
+{
+ "id": "Q462779",
+ "name": "Medhi Benatia",
+ "era": "stopped in 2015 or later",
+ "rank": 761,
+ "category": "Medhi Benatia",
+ "categoriesOnRecord": [
+  "Medhi Benatia"
+ ],
+ "p18": [
+  "Medhi Benatia.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 6,
+  "his whole name is not in its name or description": 18,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Medhi Benatia"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Morocco vs Algeria, June 04 2011-5 - Medhi Benatia (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Morocco vs Algeria, June 04 2011-5.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 15.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 18.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 21.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 22.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 24.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Medhi Benatia - beIN-Sports-Reklam (2021).png",
+   "another player's last name",
+   "bein"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Medhi Benatia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Medhi_Benatia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Medhi_Benatia.jpg/500px-Medhi_Benatia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 860,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Medhi_Benatia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-20 15:13:21",
+   "object": "Medhi Benatia",
+   "desc": "День, когда Роналду вошел в историю. Португалия в Москве обыграла Марокко",
+   "cats": [
+    "2018 FIFA World Cup Match 19, Portugal v Morocco",
+    "Medhi Benatia"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Medhi Benatia"
+    ]
+   ],
+   "photoKey": "medhibenatia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "516 x 860: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.002,
+     "sharp": 686,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.3974055051803589,
+     "y": 0.08068232983350754,
+     "w": 0.19137990474700928,
+     "h": 0.11488596349954605,
+     "conf": 0.8709735870361328
+    },
+    "crop": {
+     "x": 0.2676,
+     "y": 0,
+     "s": 0.4557,
+     "side": 235,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Icc-16 43826041182 o (50121710307) - Medhi Benatia (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Icc-16_43826041182_o_(50121710307)_-_Medhi_Benatia_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Icc-16_43826041182_o_%2850121710307%29_-_Medhi_Benatia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 825,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 825,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Icc-16_43826041182_o_%2850121710307%29_-_Medhi_Benatia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Original: All-Pro Reels from District of Columbia, USA / Derivative work: Danyele",
+   "date": "Taken on 4 August 2018, 17:21",
+   "object": "Icc-16 43826041182 o (50121710307) - Medhi Benatia (cropped)",
+   "desc": "All-Pro Reels",
+   "cats": [
+    "Cockades of Italy on association football jerseys",
+    "Files uploaded by NguoiDungKhongDinhDanh/Flickr/All-Pro Reels/APR Archives Vol.6",
+    "Medhi Benatia",
+    "Real Madrid CF v Juventus FC, 4 August 2018",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Medhi Benatia"
+    ]
+   ],
+   "photoKey": "icc1643826041182o50121710307medhibenatia",
+   "photoNumber": "43826041182",
+   "passed": [
+    "in his own category \"Medhi Benatia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "500 x 825: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Medhi Benatia, Al Duhail-Esteghlal 2019 AFC Champions League match 20190305.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Medhi_Benatia,_Al_Duhail-Esteghlal_2019_AFC_Champions_League_match_20190305.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Medhi_Benatia%2C_Al_Duhail-Esteghlal_2019_AFC_Champions_League_match_20190305.jpg/500px-Medhi_Benatia%2C_Al_Duhail-Esteghlal_2019_AFC_Champions_League_match_20190305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 684,
+    "original": false
+   },
+   "original": {
+    "w": 888,
+    "h": 1214,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Medhi_Benatia%2C_Al_Duhail-Esteghlal_2019_AFC_Champions_League_match_20190305.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Fars News Agency",
+   "date": "2019-03-05",
+   "object": "Medhi Benatia, Al Duhail-Esteghlal 2019 AFC Champions League match 20190305",
+   "desc": "Medhi Benatia",
+   "cats": [
+    "Medhi Benatia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Medhi Benatia"
+    ]
+   ],
+   "photoKey": "medhibenatiaalduhailesteghlal2019afcchampionsleaguematch20190305",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Medhi Benatia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "888 x 1214: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 220,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.42,
+     "pitch": 39,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.4481925964355469,
+     "y": 0.20269714295864105,
+     "w": 0.1394677758216858,
+     "h": 0.1019398421049118,
+     "conf": 0.7396111488342285
+    },
+    "crop": {
+     "x": 0.3255,
+     "y": 0.1195,
+     "s": 0.3321,
+     "side": 295,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 11,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Mehdi Benatia (Udinese).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehdi_Benatia_(Udinese).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mehdi_Benatia_%28Udinese%29.JPG/500px-Mehdi_Benatia_%28Udinese%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2430,
+    "h": 1824,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mehdi_Benatia_%28Udinese%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fuzu",
+   "date": "2011-07-13",
+   "object": "Mehdi Benatia (Udinese)",
+   "desc": "Il calciatore francese, naturalizzato marocchino, Mehdi Benatia all'Udinese Calcio nel precampionato 2011-12.",
+   "cats": [
+    "Medhi Benatia"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mehdibenatiaudinese",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2430 x 1824: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 22,
+     "quality": null,
+     "lum": 115,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.5363834500312805,
+     "y": 0.23028512299060822,
+     "w": 0.054180026054382324,
+     "h": 0.07223306596279144,
+     "conf": 0.6358720064163208
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Icc-25 43826040902 o (50121709982).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Icc-25_43826040902_o_(50121709982).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Icc-25_43826040902_o_%2850121709982%29.jpg/500px-Icc-25_43826040902_o_%2850121709982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 998,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Icc-25_43826040902_o_%2850121709982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "All-Pro Reels from District of Columbia, USA",
+   "date": "2018-08-04 17:53",
+   "object": "Icc-25 43826040902 o (50121709982)",
+   "desc": "All-Pro Reels",
+   "cats": [
+    "Cockades of Italy on association football jerseys",
+    "Files uploaded by NguoiDungKhongDinhDanh/Flickr/All-Pro Reels/APR Archives Vol.6",
+    "Medhi Benatia",
+    "Real Madrid CF v Juventus FC, 4 August 2018",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "icc2543826040902o50121709982",
+   "photoNumber": "43826040902",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 998: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T15:54:59.197Z",
+ "doubts": [
+  [
+   "DSC 9127 (8094728707).jpg",
+   "depicts: also in a category of another player (\"Abdelaziz Barrada\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q462779 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 3,
+   "the same photograph twice": 1,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:35:43.496Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:54:14.425Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 0,
+  "best": "Medhi Benatia.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"medhi benatia\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "outside his category: his whole name not in its file name or title": 13
+  },
+  "added": 0,
+  "at": "2026-12-05T00:53:30.984Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:18.881Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 30,
+  "removed": {
+   "already in his lists": 15,
+   "also in another person's category": 13,
+   "under 400 px, or very wide": 1,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:38:09.661Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "id": "Q312486",
+ "name": "Didi",
+ "era": "everyone else",
+ "rank": 960,
+ "category": "Waldir Pereira",
+ "categoriesOnRecord": [
+  "Waldir Pereira"
+ ],
+ "p18": [
+  "Waldir Pereira 1958.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 5,
+  "art, by its text or categories": 1,
+  "licence or author": 3,
+  "description: another player's last name": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Waldir Pereira"
+   ],
+   "files": 16,
+   "skipped": [
+    [
+     "Didi Trone",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Didi (Valdir Pereira).JPG",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Didi (Waldir Pereira).jpg",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Didí, Laraignee, Onega y Más - El Gráfico 2655.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Djalma Santos, Cortés y Didi, Estadio, 1954-03-06 (564).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Garrincha, Válter Marciano, Evaristo, Didi y Escurinho, Estadio, 1955-09-24 (645).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pele y Didí (Selecionado de Brasil) - El Gráfico 2065.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pelé e Didi jogando damas na concentração da seleção brasileira, Serra Negra, São Paulo, abril de 1962.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Valdir Pereira Peru Coach in 1970.png",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Waldir Pereira 1958.jpg",
+   "another player's last name",
+   "pereira"
+  ]
+ ],
+ "doubts": [
+  [
+   "1958 VM-final Sverige-Brasilien.jpg",
+   "description: another player's last name",
+   "pele"
+  ],
+  [
+   "Brasil - 1958.jpg",
+   "its text names another player",
+   "\"vicente feola\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Didí (DT de River) - El Gráfico 2686.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Did%C3%AD_(DT_de_River)_-_El_Gr%C3%A1fico_2686.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Did%C3%AD_%28DT_de_River%29_-_El_Gr%C3%A1fico_2686.jpg/500px-Did%C3%AD_%28DT_de_River%29_-_El_Gr%C3%A1fico_2686.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 1450,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Did%C3%AD_%28DT_de_River%29_-_El_Gr%C3%A1fico_2686.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "El Gráfico",
+   "date": null,
+   "object": "Didí (DT de River) - El Gráfico 2686",
+   "desc": "El Grafico del 30 de Marzo de 1971. Edicion 2686",
+   "cats": [
+    "1971 covers of El Gráfico",
+    "1971 in association football",
+    "Players of River Plate",
+    "Waldir Pereira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Waldir Pereira"
+    ]
+   ],
+   "photoKey": "dididtderiverelgrafico2686",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Waldir Pereira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1450 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:07:17.944Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:52:29.842Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q312486 filetype:bitmap filew:>499",
+  "found": 33,
+  "removed": {
+   "it depicts another player too": 27,
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 1,
+   "licence or author": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:51:29.709Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"didi\" filetype:bitmap filew:>499",
+   "\"waldir pereira\" filetype:bitmap filew:>499"
+  ],
+  "found": 206,
+  "removed": {
+   "file name: another player's last name": 36,
+   "file name: a joining word": 16,
+   "file name: another player's whole name": 1,
+   "already in his list, or already set aside there": 7,
+   "a scene, by its name": 2,
+   "art, by its name": 1,
+   "shown for another player": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 63,
+   "under 400 px, or very wide": 17,
+   "licence or author": 8,
+   "art, by its text or categories": 4,
+   "outside his category: his whole name not in its file name or title": 46,
+   "a scene, by its text": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:08:01.336Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:01.238Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:45.432Z"
+ }
+}

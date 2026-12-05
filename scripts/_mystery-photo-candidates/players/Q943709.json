@@ -1,0 +1,253 @@
+{
+ "id": "Q943709",
+ "name": "Pieter Huistra",
+ "era": "everyone else",
+ "rank": 1849,
+ "category": "Pieter Huistra",
+ "categoriesOnRecord": [
+  "Pieter Huistra"
+ ],
+ "p18": [
+  "Pieter huistra.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pieter Huistra"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Pieter Huistra en Dennis Bergkamp.jpg",
+   "another player's whole name",
+   "dennis bergkamp"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pieter huistra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_huistra.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Pieter_huistra.jpg/500px-Pieter_huistra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1364,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pieter_huistra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pete88888",
+   "date": "2021-11-30",
+   "object": "Pieter huistra",
+   "desc": "Pieter Huistra 2021",
+   "cats": [
+    "Pieter Huistra"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pieter Huistra"
+    ]
+   ],
+   "photoKey": "pieterhuistra",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1364 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.028,
+     "sharp": 507,
+     "quality": null,
+     "lum": 88,
+     "faceShare": 0.444,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 222
+    },
+    "face": {
+     "x": 0.33871665596961975,
+     "y": 0.27169087529182434,
+     "w": 0.44388362765312195,
+     "h": 0.2954343259334564,
+     "conf": 0.8611190319061279
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0495,
+     "s": 1,
+     "side": 1364,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Pieter Huistra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Huistra.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pieter_Huistra.jpg/500px-Pieter_Huistra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 620,
+    "original": false
+   },
+   "original": {
+    "w": 508,
+    "h": 630,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Pieter_Huistra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Fars News Agency",
+   "date": "2020-09-25",
+   "object": "Pieter Huistra",
+   "desc": "Pieter Huistra",
+   "cats": [
+    "Pieter Huistra"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pieter Huistra"
+    ]
+   ],
+   "photoKey": "pieterhuistra",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pieter Huistra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "508 x 630: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.077,
+     "sharp": 1214,
+     "quality": null,
+     "lum": 154,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 192
+    },
+    "face": {
+     "x": 0.3354291021823883,
+     "y": 0.2125091850757599,
+     "w": 0.38474133610725403,
+     "h": 0.3102748692035675,
+     "conf": 0.7234368920326233
+    },
+    "crop": {
+     "x": 0.0465,
+     "y": 0,
+     "s": 0.9161,
+     "side": 465,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:51:48.892Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:51:56.096Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 2,
+  "best": "Pieter Huistra.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q943709 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:51:27.213Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:00.586Z"
+ }
+}

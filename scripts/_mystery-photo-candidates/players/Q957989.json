@@ -1,0 +1,89 @@
+{
+ "id": "Q957989",
+ "name": "Naoki Soma",
+ "era": "everyone else",
+ "rank": 699,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 0,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:40:41.130Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:54:47.859Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"naoki soma\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T19:10:40.482Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 0,
+  "listed": 0,
+  "removed": {},
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:52:59.100Z",
+  "none": "no reference photo of his face to match (none by name, or two that disagree with no Wikidata image to settle it)"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:10.814Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q957989 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:31:58.556Z"
+ }
+}

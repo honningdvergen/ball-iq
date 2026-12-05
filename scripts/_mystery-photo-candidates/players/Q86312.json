@@ -1,0 +1,370 @@
+{
+ "id": "Q86312",
+ "name": "Rani Khedira",
+ "era": "playing now",
+ "rank": 4513,
+ "category": "Rani Khedira",
+ "categoriesOnRecord": [
+  "Rani Khedira"
+ ],
+ "p18": [
+  "Testspiel Rasenballsport Leipzig gegen FC Liefering (9.August 2016) 36.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 3,
+  "not a picture": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rani Khedira"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2015-05-01 Rani Khedira.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015-05-01_Rani_Khedira.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2015-05-01_Rani_Khedira.jpg/500px-2015-05-01_Rani_Khedira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 1074,
+    "h": 1423,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/2015-05-01_Rani_Khedira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Wikijunkie",
+   "date": "2015-05-01",
+   "object": "2015-05-01 Rani Khedira",
+   "desc": "Rani Khedira",
+   "cats": [
+    "Rani Khedira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rani Khedira"
+    ]
+   ],
+   "photoKey": "20150501ranikhedira",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rani Khedira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1074 x 1423: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.078,
+     "sharp": 926,
+     "quality": null,
+     "lum": 84,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 264
+    },
+    "face": {
+     "x": 0.04661579430103302,
+     "y": 0.23164884746074677,
+     "w": 0.5289003252983093,
+     "h": 0.39945852756500244,
+     "conf": 0.8360123634338379
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Rani Khedira 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rani_Khedira_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rani_Khedira_2023.jpg/500px-Rani_Khedira_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 844,
+    "original": false
+   },
+   "original": {
+    "w": 1315,
+    "h": 2219,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rani_Khedira_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nonametells",
+   "date": "2023-08-05 20:57:12",
+   "object": "Rani Khedira 2023",
+   "desc": "Rani Khedira bei einer Autogrammstunde",
+   "cats": [
+    "Men's association football players of 1. FC Union Berlin",
+    "Rani Khedira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rani Khedira"
+    ]
+   ],
+   "photoKey": "ranikhedira2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rani Khedira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1315 x 2219: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": 27,
+     "eyes": 2,
+     "noseOffset": 0.198,
+     "sharp": 1178,
+     "quality": null,
+     "lum": 149,
+     "faceShare": 0.48,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 240
+    },
+    "face": {
+     "x": 0.229246586561203,
+     "y": 0.19446462392807007,
+     "w": 0.48020854592323303,
+     "h": 0.2844691276550293,
+     "conf": 0.8941663503646851
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0048,
+     "s": 1,
+     "side": 1315,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Rani khedira.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rani_khedira.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Rani_khedira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 425,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 425,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Rani_khedira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Rani khedira",
+   "desc": "Rani Khedira beim Training der VfB-Profis. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Rani Khedira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rani Khedira"
+    ]
+   ],
+   "photoKey": "ranikhedira",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rani Khedira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "425 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Testspiel Rasenballsport Leipzig gegen FC Liefering (9.August 2016) 36.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_(9.August_2016)_36.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_36.jpg/500px-Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 1599,
+    "h": 2318,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Testspiel_Rasenballsport_Leipzig_gegen_FC_Liefering_%289.August_2016%29_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2016-08-09 11:10:19",
+   "object": "Testspiel Rasenballsport Leipzig gegen FC Liefering (9.August 2016) 36",
+   "desc": "friendly match",
+   "cats": [
+    "RB Leipzig gegen FC Liefering (Testspiel 9. August 2016)",
+    "Rani Khedira"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "testspielrasenballsportleipziggegenfcliefering9august201636",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1599 x 2318: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:46:30.604Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rani khedira\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "a scene, by its name": 3,
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:15:26.932Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:39.656Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 3,
+   "a scene, by its name": 3,
+   "not a picture": 1,
+   "also in another person's category": 2,
+   "face: no face": 1,
+   "not sharp enough (under 600)": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:55:44.154Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q86312 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:52:13.174Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:38:38.429Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Rani Khedira 2023.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

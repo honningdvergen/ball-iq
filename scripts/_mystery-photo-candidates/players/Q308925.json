@@ -1,0 +1,94 @@
+{
+ "id": "Q308925",
+ "name": "Jürgen Kohler",
+ "era": "everyone else",
+ "rank": 1199,
+ "category": "Jürgen Kohler",
+ "categoriesOnRecord": [
+  "Jürgen Kohler"
+ ],
+ "p18": [
+  "Jürgen Kohler 2005.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jürgen Kohler"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:19:48.185Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:13:55.799Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q308925 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:09:28.989Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jurgen kohler\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 6,
+   "under 400 px, or very wide": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:23:35.411Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:32.402Z"
+ }
+}

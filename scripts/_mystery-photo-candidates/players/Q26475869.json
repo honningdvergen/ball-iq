@@ -1,0 +1,97 @@
+{
+ "id": "Q26475869",
+ "name": "Fran Beltrán",
+ "era": "everyone else",
+ "rank": 6142,
+ "category": "Fran Beltrán",
+ "categoriesOnRecord": [
+  "Fran Beltrán"
+ ],
+ "p18": [
+  "“Siempre hay que soñar y vuestras gestas nos hacen ir soñando, soñando, soñando…” 01 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fran Beltrán"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "“Siempre hay que soñar y vuestras gestas nos hacen ir soñando, soñando, soñando…” 01 (cropped).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:59:45.845Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:43:36.259Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fran beltran\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T06:30:30.259Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:38.615Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q26475869 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T20:59:54.315Z"
+ }
+}

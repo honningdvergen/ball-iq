@@ -1,0 +1,1480 @@
+{
+ "id": "Q19594166",
+ "name": "Saša Lukić",
+ "era": "playing now",
+ "rank": 4876,
+ "category": "Saša Lukić",
+ "categoriesOnRecord": [
+  "Saša Lukić"
+ ],
+ "p18": [
+  "Saša Lukić with a fan 110502024 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 13,
+  "file name: its name is about a club or a place, not him": 5,
+  "file name: another player's last name": 1,
+  "a scene, by its name": 2,
+  "a scene, by its text": 3,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 32
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Saša Lukić"
+   ],
+   "files": 76,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 76,
+ "someoneElse": [
+  [
+   "Brazil vs Serbia WC2022 Richarlison, Pavlovic and Lukic.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Serbia WC2022 Richarlison, Vanja Milinkovic-Savic, Lukic and Veljkovic.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Serbia WC2022 Serbian players struggling.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Serbia World Cup 2022 match Serbia line-up (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham v West Ham United 14092024 (2).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham v West Ham United 14092024 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham v West Ham United 14092024 (5).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham v West Ham United 14092024 (6).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham vs Leicester City 24082024.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gonçalo Santos and Saša Lukić 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Hwang Hee-chan and Saša Lukić 01112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lallana, Tosin, Hooper, Lukic 02032024.jpg",
+   "another player's last name",
+   "lallana"
+  ],
+  [
+   "Marcus Tavernier, Saša Lukić and Andrew Madley 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Saša Lukić and Alex Scott 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Saša Lukić and Harry Wilson 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Saša Lukić and Jorge Cuenca 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Saša Lukić, Murillo and Igor Jesus 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tyler Adams and Saša Lukić 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "West Ham United v Fulham April 2024.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Saša Lukić 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Sa%C5%A1a_Luki%C4%87_04012026_%281%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 987,
+    "original": false
+   },
+   "original": {
+    "w": 1159,
+    "h": 2287,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Sa%C5%A1a_Luki%C4%87_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:37:01",
+   "object": "Saša Lukić 04012026 (1)",
+   "desc": "Saša Lukić arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1159 x 2287: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Saša Lukić 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sa%C5%A1a_Luki%C4%87_13092025_%281%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 490,
+    "original": false
+   },
+   "original": {
+    "w": 2646,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sa%C5%A1a_Luki%C4%87_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:33:12",
+   "object": "Saša Lukić 13092025 (1)",
+   "desc": "Saša Lukić arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2646 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.275,
+     "sharp": 144,
+     "quality": null,
+     "lum": 105,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.19941937923431396,
+     "y": 0.3572317361831665,
+     "w": 0.21789762377738953,
+     "h": 0.22230643033981323,
+     "conf": 0.87920743227005
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Sasa Lukic 190926.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sasa_Lukic_190926.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sasa_Lukic_190926.jpg/500px-Sasa_Lukic_190926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 834,
+    "original": false
+   },
+   "original": {
+    "w": 973,
+    "h": 1623,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Sasa_Lukic_190926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "COYB123",
+   "date": "2026-09-19 19:52:16",
+   "object": "Sasa Lukic 190926",
+   "desc": "Sasa Lukic",
+   "cats": [
+    "Everton v Ipswich Town, 19 September 2026",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic190926",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "973 x 1623: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.298,
+     "sharp": 38,
+     "quality": null,
+     "lum": 129,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.4451982080936432,
+     "y": 0.07014677673578262,
+     "w": 0.1309194266796112,
+     "h": 0.07850619405508041,
+     "conf": 0.9007774591445923
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Saša Lukić 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sa%C5%A1a_Luki%C4%87_13092025_%282%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 801,
+    "original": false
+   },
+   "original": {
+    "w": 1277,
+    "h": 2047,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sa%C5%A1a_Luki%C4%87_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:45:26",
+   "object": "Saša Lukić 13092025 (2)",
+   "desc": "Saša Lukić training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1277 x 2047: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.368,
+     "sharp": 236,
+     "quality": null,
+     "lum": 143,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.38321778178215027,
+     "y": 0.08336514979600906,
+     "w": 0.17526891827583313,
+     "h": 0.10941318422555923,
+     "conf": 0.7679088115692139
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Saša Lukić 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Sa%C5%A1a_Luki%C4%87_20042025_%281%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 1738,
+    "h": 2774,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Sa%C5%A1a_Luki%C4%87_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:23:51",
+   "object": "Saša Lukić 20042025 (1)",
+   "desc": "Saša Lukić pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1738 x 2774: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 548,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.49,
+     "pitch": 31,
+     "faces": 1,
+     "facePx": 245
+    },
+    "face": {
+     "x": 0.38173744082450867,
+     "y": 0.3130059540271759,
+     "w": 0.49035874009132385,
+     "h": 0.30722084641456604,
+     "conf": 0.9056840538978577
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.1149,
+     "s": 1,
+     "side": 1738,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 4
+   }
+  },
+  {
+   "order": 6,
+   "file": "Saša Lukić 20042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_20042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Sa%C5%A1a_Luki%C4%87_20042025_%282%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 793,
+    "original": false
+   },
+   "original": {
+    "w": 1862,
+    "h": 2954,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sa%C5%A1a_Luki%C4%87_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:23:52",
+   "object": "Saša Lukić 20042025 (2)",
+   "desc": "Saša Lukić pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic200420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1862 x 2954: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.039,
+     "sharp": 549,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.524,
+     "pitch": 37,
+     "faces": 1,
+     "facePx": 262
+    },
+    "face": {
+     "x": 0.32415053248405457,
+     "y": 0.27284130454063416,
+     "w": 0.5239282846450806,
+     "h": 0.3303575813770294,
+     "conf": 0.8621925115585327
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0816,
+     "s": 1,
+     "side": 1862,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 5
+   }
+  },
+  {
+   "order": 7,
+   "file": "Saša Lukić 20042025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_20042025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sa%C5%A1a_Luki%C4%87_20042025_%283%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_20042025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 2059,
+    "h": 3110,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sa%C5%A1a_Luki%C4%87_20042025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:23:53",
+   "object": "Saša Lukić 20042025 (3)",
+   "desc": "Saša Lukić pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic200420253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2059 x 3110: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.061,
+     "sharp": 551,
+     "quality": null,
+     "lum": 145,
+     "faceShare": 0.469,
+     "pitch": 36,
+     "faces": 1,
+     "facePx": 234
+    },
+    "face": {
+     "x": 0.37340793013572693,
+     "y": 0.2747999131679535,
+     "w": 0.4687023460865021,
+     "h": 0.3103856146335602,
+     "conf": 0.8681073188781738
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0602,
+     "s": 1,
+     "side": 2059,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 6
+   }
+  },
+  {
+   "order": 8,
+   "file": "Saša Lukić 20042025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_20042025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sa%C5%A1a_Luki%C4%87_20042025_%284%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_20042025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 1983,
+    "h": 2953,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Sa%C5%A1a_Luki%C4%87_20042025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:23:54",
+   "object": "Saša Lukić 20042025 (4)",
+   "desc": "Saša Lukić pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic200420254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1983 x 2953: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.067,
+     "sharp": 789,
+     "quality": null,
+     "lum": 144,
+     "faceShare": 0.505,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 253
+    },
+    "face": {
+     "x": 0.3846784234046936,
+     "y": 0.25070443749427795,
+     "w": 0.5052821040153503,
+     "h": 0.33900102972984314,
+     "conf": 0.9206657409667969
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0421,
+     "s": 1,
+     "side": 1983,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 2
+   }
+  },
+  {
+   "order": 9,
+   "file": "Saša Lukić 20042025 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_20042025_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sa%C5%A1a_Luki%C4%87_20042025_%285%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_20042025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 923,
+    "original": false
+   },
+   "original": {
+    "w": 1776,
+    "h": 3278,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sa%C5%A1a_Luki%C4%87_20042025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:23:55",
+   "object": "Saša Lukić 20042025 (5)",
+   "desc": "Saša Lukić pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic200420255",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1776 x 3278: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.076,
+     "sharp": 746,
+     "quality": null,
+     "lum": 137,
+     "faceShare": 0.595,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 297
+    },
+    "face": {
+     "x": 0.295933336019516,
+     "y": 0.21956394612789154,
+     "w": 0.5946871042251587,
+     "h": 0.32203346490859985,
+     "conf": 0.9345758557319641
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0694,
+     "s": 1,
+     "side": 1776,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 3
+   }
+  },
+  {
+   "order": 10,
+   "file": "Saša Lukić 20042025 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_20042025_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Sa%C5%A1a_Luki%C4%87_20042025_%286%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_20042025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 612,
+    "original": false
+   },
+   "original": {
+    "w": 2245,
+    "h": 2750,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Sa%C5%A1a_Luki%C4%87_20042025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:24:07",
+   "object": "Saša Lukić 20042025 (6)",
+   "desc": "Saša Lukić pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic200420256",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2245 x 2750: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.047,
+     "sharp": 782,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.42,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 187
+    },
+    "face": {
+     "x": 0.16478587687015533,
+     "y": 0.23831894993782043,
+     "w": 0.37468504905700684,
+     "h": 0.3061385452747345,
+     "conf": 0.8636081218719482
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.8921,
+     "side": 2003,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 1
+   }
+  },
+  {
+   "order": 11,
+   "file": "Saša Lukić 20042025 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_20042025_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sa%C5%A1a_Luki%C4%87_20042025_%287%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_20042025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 815,
+    "original": false
+   },
+   "original": {
+    "w": 2084,
+    "h": 3396,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Sa%C5%A1a_Luki%C4%87_20042025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:24:32",
+   "object": "Saša Lukić 20042025 (7)",
+   "desc": "Saša Lukić pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic200420257",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2084 x 3396: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": 23,
+     "eyes": 2,
+     "noseOffset": 0.205,
+     "sharp": 709,
+     "quality": null,
+     "lum": 139,
+     "pitch": 34,
+     "faces": 1,
+     "facePx": 182
+    },
+    "face": {
+     "x": 0.4947826564311981,
+     "y": 0.2055155634880066,
+     "w": 0.36345162987709045,
+     "h": 0.22294878959655762,
+     "conf": 0.7656185030937195
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Saša Lukić 20042025 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_20042025_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sa%C5%A1a_Luki%C4%87_20042025_%288%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_20042025_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 978,
+    "original": false
+   },
+   "original": {
+    "w": 1540,
+    "h": 3013,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sa%C5%A1a_Luki%C4%87_20042025_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 17:25:40",
+   "object": "Saša Lukić 20042025 (8)",
+   "desc": "Saša Lukić pictured after the Fulham and Chelsea match",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic200420258",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1540 x 3013: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Saša Lukić 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sa%C5%A1a_Luki%C4%87_21032026_%281%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 2315,
+    "h": 3694,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Sa%C5%A1a_Luki%C4%87_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 13:29:32",
+   "object": "Saša Lukić 21032026 (1)",
+   "desc": "Saša Lukić arriving at Craven Cottage prior to the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2315 x 3694: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.165,
+     "sharp": 621,
+     "quality": null,
+     "lum": 130,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 246
+    },
+    "face": {
+     "x": 0.3670598566532135,
+     "y": 0.27941301465034485,
+     "w": 0.49257931113243103,
+     "h": 0.3086625635623932,
+     "conf": 0.7968947887420654
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Saša Lukić 29122024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_29122024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Sa%C5%A1a_Luki%C4%87_29122024_%282%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_29122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 947,
+    "original": false
+   },
+   "original": {
+    "w": 1533,
+    "h": 2904,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sa%C5%A1a_Luki%C4%87_29122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:33:33",
+   "object": "Saša Lukić 29122024 (2)",
+   "desc": "Saša Lukić arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic291220242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1533 x 2904: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 60,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.615,
+     "sharp": 341,
+     "quality": null,
+     "lum": 97,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.6085669994354248,
+     "y": 0.17875029146671295,
+     "w": 0.2351365089416504,
+     "h": 0.12412835657596588,
+     "conf": 0.8367623090744019
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Saša Lukić 29122024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_29122024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sa%C5%A1a_Luki%C4%87_29122024_%281%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1474,
+    "original": false
+   },
+   "original": {
+    "w": 982,
+    "h": 2895,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sa%C5%A1a_Luki%C4%87_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:33:32",
+   "object": "Saša Lukić 29122024 (1)",
+   "desc": "Saša Lukić arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic291220241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "982 x 2895: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.345,
+     "sharp": 544,
+     "quality": null,
+     "lum": 106,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.3945426344871521,
+     "y": 0.1149662435054779,
+     "w": 0.2651216983795166,
+     "h": 0.08991290628910065,
+     "conf": 0.8056936264038086
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Saša Lukić 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sa%C5%A1a_Luki%C4%87_09052026_%281%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sa%C5%A1a_Luki%C4%87_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:13:13",
+   "object": "Saša Lukić 09052026 (1)",
+   "desc": "Saša Lukić during the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.036,
+     "sharp": 22,
+     "quality": null,
+     "lum": 86,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.47455981373786926,
+     "y": 0.10505147278308868,
+     "w": 0.05847063660621643,
+     "h": 0.07797345519065857,
+     "conf": 0.8340290784835815
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Saša Lukić 09052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_09052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Sa%C5%A1a_Luki%C4%87_09052026_%282%29.jpg/500px-Sa%C5%A1a_Luki%C4%87_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Sa%C5%A1a_Luki%C4%87_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 16:16:37",
+   "object": "Saša Lukić 09052026 (2)",
+   "desc": "Saša Lukić during the ongoing match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Saša Lukić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saša Lukić"
+    ]
+   ],
+   "photoKey": "sasalukic090520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saša Lukić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 19,
+     "quality": null,
+     "lum": 101,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 28
+    },
+    "face": {
+     "x": 0.4406021535396576,
+     "y": 0.14937421679496765,
+     "w": 0.05600541830062866,
+     "h": 0.08409646153450012,
+     "conf": 0.73333740234375
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 17,
+ "at": "2026-12-03T23:50:10.162Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:27:58.161Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 17,
+  "pass": 6,
+  "clean": 0,
+  "best": "Saša Lukić 20042025 (6).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sasa lukic\" filetype:bitmap filew:>499"
+  ],
+  "found": 75,
+  "removed": {
+   "a scene, by its name": 2,
+   "already in his list, or already set aside there": 35,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 32,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:19:47.047Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "a scene, by its name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:49.333Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 76,
+  "removed": {
+   "already in his lists": 36,
+   "a scene, by its name": 2,
+   "also in another person's category": 32,
+   "under 400 px, or very wide": 3,
+   "a scene, by its text": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:18:10.773Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19594166 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "a scene, by its name": 2,
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T20:54:52.319Z"
+ }
+}

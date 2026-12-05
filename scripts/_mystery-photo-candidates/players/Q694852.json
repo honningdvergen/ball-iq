@@ -1,0 +1,318 @@
+{
+ "id": "Q694852",
+ "name": "Mitchell Weiser",
+ "era": "playing now",
+ "rank": 4213,
+ "category": "Mitchell Weiser",
+ "categoriesOnRecord": [
+  "Mitchell Weiser"
+ ],
+ "p18": [
+  "Mitchell-Weiser-2018-08-19.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mitchell Weiser"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "2017083195656 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0029 - DV3P6355 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083195657 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0030 - DV3P6356 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083195658 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0032 - DV3P6358 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083195700 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0034 - DV3P6360 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083200950 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0144 - DV3P6470 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202327 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0161 - AK8I2974 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202509 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0318 - DV3P6644 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202511 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0327 - DV3P6653 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202512 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0330 - DV3P6656 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083202516 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0342 - DV3P6668 mod.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mitchell-Weiser-2018-08-19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mitchell-Weiser-2018-08-19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mitchell-Weiser-2018-08-19.jpg/500px-Mitchell-Weiser-2018-08-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mitchell-Weiser-2018-08-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2018-08-19 14:20:23",
+   "object": "Mitchell-Weiser-2018-08-19",
+   "desc": "Mitchell Weiser, deutscher Fußballspieler.",
+   "cats": [
+    "Mitchell Weiser"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mitchell Weiser"
+    ]
+   ],
+   "photoKey": "mitchellweiser20180819",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -21,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.166,
+     "sharp": 403,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.632,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 316
+    },
+    "face": {
+     "x": 0.1283954530954361,
+     "y": 0.24406000971794128,
+     "w": 0.6322686672210693,
+     "h": 0.4741497337818146,
+     "conf": 0.8697595000267029
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0469,
+     "s": 1,
+     "side": 900,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "2014-05-18 Mitchell Weiser.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-18_Mitchell_Weiser.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2014-05-18_Mitchell_Weiser.jpg/500px-2014-05-18_Mitchell_Weiser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 963,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/2014-05-18_Mitchell_Weiser.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Michael Lucan",
+   "date": "2014-05-18",
+   "object": "2014-05-18 Mitchell Weiser",
+   "desc": "Der Fußballspieler Mitchell Weiser während der Double-Feier des FC Bayern auf dem Münchner Rathaus-Balkon.",
+   "cats": [
+    "Files by Michael Lucan",
+    "Mitchell Weiser"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mitchell Weiser"
+    ]
+   ],
+   "photoKey": "20140518mitchellweiser",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mitchell Weiser\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "700 x 963: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.256,
+     "sharp": 467,
+     "quality": null,
+     "lum": 175,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 183
+    },
+    "face": {
+     "x": 0.2914574146270752,
+     "y": 0.22512874007225037,
+     "w": 0.3667237162590027,
+     "h": 0.2664870321750641,
+     "conf": 0.9123533964157104
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:43:32.601Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:13:04.454Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Mitchell-Weiser-2018-08-19.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mitchell weiser\" filetype:bitmap filew:>499"
+  ],
+  "found": 192,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: a joining word": 175,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:12:08.927Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:22.057Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 12,
+   "also in another person's category": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:52:15.896Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q694852 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:32:40.808Z"
+ }
+}

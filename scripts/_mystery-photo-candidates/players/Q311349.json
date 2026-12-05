@@ -1,0 +1,701 @@
+{
+ "id": "Q311349",
+ "name": "Vasili Berezutski",
+ "era": "stopped in 2015 or later",
+ "rank": 1538,
+ "category": "Vasily Berezutsky",
+ "categoriesOnRecord": [
+  "Vasily Berezutsky"
+ ],
+ "p18": [
+  "Vasily Berezutsky 2017.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 6,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vasily Berezutsky"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "Austria vs. Russia 20141115 (052).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (089).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (090).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (158).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (159).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (160).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (161).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (179).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 067 Rubin Okotie Vasily Berezutsky.jpg",
+   "another player's whole name",
+   "rubin okotie"
+  ],
+  [
+   "Rost-cska (3).jpg",
+   "another player's last name",
+   "rost"
+  ]
+ ],
+ "doubts": [
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 062 Vasily Berezutsky.jpg",
+   "its text names another player",
+   "\"ernst happel\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vasily Berezutsky 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vasily_Berezutsky_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Vasily_Berezutsky_2017.jpg/500px-Vasily_Berezutsky_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 621,
+    "h": 932,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Vasily_Berezutsky_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-08-27 22:24:45",
+   "object": "Vasily Berezutsky 2017",
+   "desc": "ЦСКА - «Ахмат»",
+   "cats": [
+    "Vasily Berezutsky"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Vasily Berezutsky"
+    ]
+   ],
+   "photoKey": "vasilyberezutsky2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "621 x 932: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "BerezV.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:BerezV.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/BerezV.JPG/500px-BerezV.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 767,
+    "original": false
+   },
+   "original": {
+    "w": 636,
+    "h": 975,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/BerezV.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "5 April 2009",
+   "object": "BerezV",
+   "desc": "Vasily Berezutsky in action for PFC CSKA Moscow",
+   "cats": [
+    "Vasily Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vasily Berezutsky"
+    ]
+   ],
+   "photoKey": "berezv",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vasily Berezutsky\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "636 x 975: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Vasili Berezutski 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vasili_Berezutski_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vasili_Berezutski_2014.jpg/500px-Vasili_Berezutski_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 615,
+    "original": false
+   },
+   "original": {
+    "w": 591,
+    "h": 727,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Vasili_Berezutski_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Садовников Дмитрий",
+   "date": "2014-06-06",
+   "object": "Vasili Berezutski 2014",
+   "desc": "Vasili Berezutski representing Russian national team in a friendly game against Morocco in Moscow.",
+   "cats": [
+    "Vasily Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vasily Berezutsky"
+    ]
+   ],
+   "photoKey": "vasiliberezutski2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vasily Berezutsky\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "591 x 727: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.015,
+     "sharp": 1151,
+     "quality": null,
+     "lum": 173,
+     "faceShare": 0.437,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 219
+    },
+    "face": {
+     "x": 0.26261579990386963,
+     "y": 0.15149690210819244,
+     "w": 0.43727052211761475,
+     "h": 0.3554913401603699,
+     "conf": 0.8970764875411987
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 591,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Vasily Berezutsky 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vasily_Berezutsky_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Vasily_Berezutsky_2016.jpg/500px-Vasily_Berezutsky_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 701,
+    "original": false
+   },
+   "original": {
+    "w": 540,
+    "h": 757,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Vasily_Berezutsky_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vladimir Pesnja/ Владимир Песня",
+   "date": "Taken on 26 September 2016",
+   "object": "Vasily Berezutsky 2016",
+   "desc": "Игрок ПФК ЦСКА Василий Березуцкий на пресс-конференции в преддверии матча группового этапа Лиги чемпионов против ФК \"Тоттенхэм\" в пресс-центре стадиона \"Арена ЦСКА\" в Москве.",
+   "cats": [
+    "Vasily Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vasily Berezutsky"
+    ]
+   ],
+   "photoKey": "vasilyberezutsky2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vasily Berezutsky\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "540 x 757: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Dinamo-cska (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-cska_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Dinamo-cska_%2812%29.jpg/500px-Dinamo-cska_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 622,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 663,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Dinamo-cska_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-15 16:55:12",
+   "object": "Dinamo-cska (12)",
+   "desc": "Vasily Berezutsky",
+   "cats": [
+    "Vasily Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vasily Berezutsky"
+    ]
+   ],
+   "photoKey": "dinamocska12",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vasily Berezutsky\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "533 x 663: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Krasnodar-CSKA (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-CSKA_(3).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Krasnodar-CSKA_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 431,
+    "h": 540,
+    "original": true
+   },
+   "original": {
+    "w": 431,
+    "h": 540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Krasnodar-CSKA_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владислав Федченко",
+   "date": "2014-11-25 22:56:26",
+   "object": "Krasnodar-CSKA (3)",
+   "desc": "Vasily Berezutsky",
+   "cats": [
+    "Vasily Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vasily Berezutsky"
+    ]
+   ],
+   "photoKey": "krasnodarcska3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vasily Berezutsky\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "431 x 540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Russia-Moldova (15).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-Moldova_(15).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Russia-Moldova_%2815%29.jpg/500px-Russia-Moldova_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 366,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Russia-Moldova_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-10-15 23:42:39",
+   "object": "Russia-Moldova (15)",
+   "desc": "Vasily Berezutsky",
+   "cats": [
+    "Igor Picușceac",
+    "Russia - Moldova, 12 October 2014",
+    "Vasily Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vasily Berezutsky"
+    ]
+   ],
+   "photoKey": "russiamoldova15",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vasily Berezutsky\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "800 x 586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Vasily Berezutsky 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vasily_Berezutsky_2010.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Vasily_Berezutsky_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 426,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 426,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Vasily_Berezutsky_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Amarhgil",
+   "date": "2010-08-01",
+   "object": "Vasily Berezutsky 2010",
+   "desc": "Vasily Berezutsky",
+   "cats": [
+    "Vasily Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vasily Berezutsky"
+    ]
+   ],
+   "photoKey": "vasilyberezutsky2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vasily Berezutsky\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "426 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 9,
+   "file": "Vasily Berezutsky.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vasily_Berezutsky.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Vasily_Berezutsky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 421,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 421,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Vasily_Berezutsky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Amarhgil",
+   "date": "2010-08-01",
+   "object": "Vasily Berezutsky",
+   "desc": "Vasily Berezutsky",
+   "cats": [
+    "Vasily Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vasily Berezutsky"
+    ]
+   ],
+   "photoKey": "vasilyberezutsky",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vasily Berezutsky\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "421 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:34:06.775Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:43:44.775Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Vasili Berezutski 2014.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311349 filetype:bitmap filew:>499",
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "it depicts another player too": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:28:17.949Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vasili berezutski\" filetype:bitmap filew:>499",
+   "\"vasily berezutsky\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "outside his category: his whole name not in its file name or title": 6,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:44:27.514Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:19.276Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 31,
+  "removed": {
+   "already in his lists": 20,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:09:15.990Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: the file does not name the player": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:33.267Z"
+ }
+}

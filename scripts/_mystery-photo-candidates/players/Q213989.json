@@ -1,0 +1,724 @@
+{
+ "id": "Q213989",
+ "name": "Scott Parker",
+ "era": "stopped in 2015 or later",
+ "rank": 1330,
+ "category": "Scott Parker",
+ "categoriesOnRecord": [
+  "Scott Parker"
+ ],
+ "p18": [
+  "Scott Parker Bournemouth (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 14,
+  "his whole name is not in its name or description": 8,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Scott Parker"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "Antonio Cassano and Scott Parker England-Italy Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Flickr - law keven - Spurs v West Ham - Sunday March 9th 2008..jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Fulham and Rotherham United Moment Silence.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Josh Brownhill and Scott Parker 26042025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Josh Brownhill and Scott Parker 26042025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Martí Cifuentes and Scott Parker 26042025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Martí Cifuentes and Scott Parker 26042025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Giggs dribbles ball vs West Ham August 2010.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Samir Nasri - Scott Parker 20120611.jpg",
+   "another player's whole name",
+   "samir nasri"
+  ]
+ ],
+ "doubts": [
+  [
+   "ScottParker2009.JPG",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Scott Parker Bournemouth (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Parker_Bournemouth_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Scott_Parker_Bournemouth_%28cropped%29.jpg/500px-Scott_Parker_Bournemouth_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 407,
+    "original": false
+   },
+   "original": {
+    "w": 511,
+    "h": 416,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Scott_Parker_Bournemouth_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2021-06-28",
+   "object": "Scott Parker Bournemouth (cropped)",
+   "desc": "Scott Parker during an interview as Bournemouth manager",
+   "cats": [
+    "Scott Parker"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Scott Parker"
+    ]
+   ],
+   "photoKey": "scottparkerbournemouth",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "511 x 416: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.113,
+     "sharp": 222,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 156
+    },
+    "face": {
+     "x": 0.2994408905506134,
+     "y": 0.23834459483623505,
+     "w": 0.31255868077278137,
+     "h": 0.3840119242668152,
+     "conf": 0.9350524544715881
+    },
+    "crop": {
+     "x": 0.13,
+     "y": 0,
+     "s": 0.7442,
+     "side": 380,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 22,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "ScottParkerWestHamUnited2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ScottParkerWestHamUnited2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/ScottParkerWestHamUnited2011.jpg/500px-ScottParkerWestHamUnited2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1306,
+    "original": false
+   },
+   "original": {
+    "w": 896,
+    "h": 2341,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/ScottParkerWestHamUnited2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Egghead06",
+   "date": "2011-05-22",
+   "object": "ScottParkerWestHamUnited2011",
+   "desc": "West Ham United player Scott Parker playing in their last game of the 2010-11 season, against Sunderland, at the Boleyn Ground, London.",
+   "cats": [
+    "2011 in the London Borough of Newham",
+    "Boleyn Ground",
+    "FA Premier League season 2010-2011",
+    "May 2011 in London",
+    "Scott Parker"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Scott Parker"
+    ]
+   ],
+   "photoKey": "scottparkerwesthamunited2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Scott Parker\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "896 x 2341: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.523,
+     "sharp": 190,
+     "quality": null,
+     "lum": 110,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.5626028180122375,
+     "y": 0.07816731929779053,
+     "w": 0.21138107776641846,
+     "h": 0.08089937269687653,
+     "conf": 0.8363847732543945
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Scott Parker.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Parker.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Scott_Parker.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 488,
+    "h": 1350,
+    "original": true
+   },
+   "original": {
+    "w": 488,
+    "h": 1350,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Scott_Parker.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "law_keven",
+   "date": "2008-03-09",
+   "object": "Scott Parker",
+   "desc": "Scott Parker . Image cropped from original at flickr.",
+   "cats": [
+    "Number 8 on association football kits",
+    "Scott Parker"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Scott Parker"
+    ]
+   ],
+   "photoKey": "scottparker",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Scott Parker\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "488 x 1350: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Scott Parker 2012-06-11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Parker_2012-06-11.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Scott_Parker_2012-06-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 434,
+    "h": 638,
+    "original": true
+   },
+   "original": {
+    "w": 434,
+    "h": 638,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Scott_Parker_2012-06-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Stanislav Vedmid",
+   "date": "11 June 2012",
+   "object": "Scott Parker 2012-06-11",
+   "desc": "Scott Parker at the Euro 2012 match against France",
+   "cats": [
+    "2012 UEFA European Championship Match 7, France v England",
+    "Association football players in 2012",
+    "Men facing left and looking left",
+    "People of England in 2012",
+    "Scott Parker",
+    "Sportspeople from the United Kingdom in 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Scott Parker"
+    ]
+   ],
+   "photoKey": "scottparker20120611",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Scott Parker\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "434 x 638: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Scott Parker, Fulham FC (15572964801).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Parker,_Fulham_FC_(15572964801).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Scott_Parker%2C_Fulham_FC_%2815572964801%29.jpg/500px-Scott_Parker%2C_Fulham_FC_%2815572964801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 629,
+    "original": false
+   },
+   "original": {
+    "w": 1847,
+    "h": 2322,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Scott_Parker%2C_Fulham_FC_%2815572964801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2014-10-18 01:43",
+   "object": "Scott Parker, Fulham FC (15572964801)",
+   "desc": "Scott Parker, Fulham FC",
+   "cats": [
+    "Fulham FC v Norwich City FC, 18 October 2014",
+    "Scott Parker"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Scott Parker"
+    ]
+   ],
+   "photoKey": "scottparkerfulhamfc15572964801",
+   "photoNumber": "15572964801",
+   "passed": [
+    "in his own category \"Scott Parker\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1847 x 2322: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.028,
+     "sharp": 122,
+     "quality": null,
+     "lum": 119,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.5854160785675049,
+     "y": 0.14170335233211517,
+     "w": 0.10634094476699829,
+     "h": 0.08451473712921143,
+     "conf": 0.9255908727645874
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Scott Parker 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Parker_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Scott_Parker_21032026_%281%29.jpg/500px-Scott_Parker_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 2726,
+    "h": 3759,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Scott_Parker_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 13:07:53",
+   "object": "Scott Parker 21032026 (1)",
+   "desc": "Scott Parker arriving at Craven Cottage prior to the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Scott Parker"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Scott Parker"
+    ]
+   ],
+   "photoKey": "scottparker210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Scott Parker\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2726 x 3759: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.31,
+     "sharp": 874,
+     "quality": null,
+     "lum": 96,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 135
+    },
+    "face": {
+     "x": 0.542984664440155,
+     "y": 0.23725977540016174,
+     "w": 0.2694684863090515,
+     "h": 0.19548475742340088,
+     "conf": 0.9147776365280151
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Scott Parker 26042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Parker_26042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Scott_Parker_26042025_%281%29.jpg/500px-Scott_Parker_26042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 975,
+    "original": false
+   },
+   "original": {
+    "w": 1004,
+    "h": 1957,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Scott_Parker_26042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-26 10:50:01",
+   "object": "Scott Parker 26042025 (1)",
+   "desc": "Scott Parker arriving at Loftus Road prior the match between Queen Park Rangers and Burnley",
+   "cats": [
+    "Queen Park Rangers v Burnley, 26 April 2025",
+    "Scott Parker"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Scott Parker"
+    ]
+   ],
+   "photoKey": "scottparker260420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Scott Parker\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1004 x 1957: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Scott Parker 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_Parker_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Scott_Parker_2011.jpg/500px-Scott_Parker_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 443,
+    "original": false
+   },
+   "original": {
+    "w": 896,
+    "h": 794,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Scott_Parker_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Egghead06",
+   "date": "2011-05-22",
+   "object": "Scott Parker 2011",
+   "desc": "West Ham United player Scott Parker playing in their last game of the 2010-11 season, against Sunderland, at the Boleyn Ground, London.",
+   "cats": [
+    "Scott Parker",
+    "West Ham United v Sunderland, 22 May 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Scott Parker"
+    ]
+   ],
+   "photoKey": "scottparker2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Scott Parker\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "896 x 794: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 52,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.532,
+     "sharp": 237,
+     "quality": null,
+     "lum": 94,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.5555844306945801,
+     "y": 0.229458749294281,
+     "w": 0.22845184803009033,
+     "h": 0.2577589750289917,
+     "conf": 0.69358229637146
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T16:24:22.733Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:22:00.322Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 1,
+  "best": "Scott Parker Bournemouth (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q213989 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T22:16:39.027Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"scott parker\" filetype:bitmap filew:>499"
+  ],
+  "found": 71,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "file name: a joining word": 3,
+   "file name: another player's last name": 11,
+   "under 400 px, or very wide": 13,
+   "outside his category: his whole name not in its file name or title": 19,
+   "art, by its text or categories": 2,
+   "licence or author": 2,
+   "outside his category: no football word in its categories or text": 2,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:32:09.489Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:17.423Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 40,
+  "removed": {
+   "already in his lists": 19,
+   "dated outside his playing years ±1": 12,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 5,
+   "its text names another player": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:03:59.965Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:33:01.105Z"
+ }
+}

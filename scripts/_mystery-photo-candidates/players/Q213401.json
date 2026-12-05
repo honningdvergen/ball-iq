@@ -1,0 +1,178 @@
+{
+ "id": "Q213401",
+ "name": "Fabio",
+ "era": "playing now",
+ "rank": 1920,
+ "category": "Fabio Pereira da Silva",
+ "categoriesOnRecord": [
+  "Fabio Pereira da Silva"
+ ],
+ "p18": [
+  "Fabio Pereira da Silva 2014.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 6,
+  "a namesake": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fabio Pereira da Silva"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "2010-11 Manchester United vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fabio da Silva v Everton 2014.jpg",
+   "another player's last name",
+   "silva"
+  ],
+  [
+   "Fabio Pereira da Silva 2.jpg",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Fabio Pereira da Silva 2014.jpg",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Fabio Pereira da Silva.jpg",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Lallana gets in a cross (34788669606).jpg",
+   "another player's last name",
+   "lallana"
+  ],
+  [
+   "RC Lens - FC Nantes (25-11-2020) 19.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fabio Cardiff 2014.jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ],
+  [
+   "Fabio CCFC 2015.jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ],
+  [
+   "180415 Cardiff City v Millwall (2).jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ],
+  [
+   "MUFCReservesVictoriaStadium.JPG",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:00:39.612Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:57:26.063Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q213401 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T22:57:05.223Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fabio\" filetype:bitmap filew:>499",
+   "\"fabio pereira da silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 211,
+  "removed": {
+   "file name: a joining word": 8,
+   "shown for another player": 2,
+   "file name: another player's whole name": 6,
+   "file name: another player's last name": 58,
+   "art, by its name": 2,
+   "not a picture": 1,
+   "a scene, by its name": 2,
+   "file name: its name is about a club or a place, not him": 1,
+   "already in his list, or already set aside there": 11,
+   "outside his category: his whole name not in its file name or title": 73,
+   "art, by its text or categories": 6,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 26,
+   "under 400 px, or very wide": 13,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:15:25.394Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 27,
+  "removed": {
+   "file name: another player's last name": 4,
+   "file name: another player's whole name": 14,
+   "shown for another player": 1,
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 5,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:17.603Z"
+ }
+}

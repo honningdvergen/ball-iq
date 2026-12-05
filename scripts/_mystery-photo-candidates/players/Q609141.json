@@ -1,0 +1,384 @@
+{
+ "id": "Q609141",
+ "name": "Tarik Elyounoussi",
+ "era": "playing now",
+ "rank": 3680,
+ "category": "Tarik Elyounoussi",
+ "categoriesOnRecord": [
+  "Tarik Elyounoussi"
+ ],
+ "p18": [
+  "Tarik Elyounoussi 2018 - cropped.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tarik Elyounoussi"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Norway starting XI vs England May 2012.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tarik Elyounoussi 2018 - cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tarik_Elyounoussi_2018_-_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Tarik_Elyounoussi_2018_-_cropped.jpg/500px-Tarik_Elyounoussi_2018_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 3120,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Tarik_Elyounoussi_2018_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jakob Persson",
+   "date": "2018-08-12",
+   "object": "Tarik Elyounoussi 2018 - cropped",
+   "desc": "Tarik Elyounoussi in August 2018",
+   "cats": [
+    "AIK Fotboll",
+    "Tarik Elyounoussi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tarik Elyounoussi"
+    ]
+   ],
+   "photoKey": "tarikelyounoussi2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4160 x 3120: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.517,
+     "sharp": 573,
+     "quality": null,
+     "lum": 60,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 84
+    },
+    "face": {
+     "x": 0.5258949995040894,
+     "y": 0.16560615599155426,
+     "w": 0.16835230588912964,
+     "h": 0.22445683181285858,
+     "conf": 0.857326865196228
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "2012-08 Elyounoussi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012-08_Elyounoussi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2012-08_Elyounoussi.jpg/500px-2012-08_Elyounoussi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 2962,
+    "h": 4064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/2012-08_Elyounoussi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Chell Hill",
+   "date": "2012-08-13",
+   "object": "2012-08 Elyounoussi",
+   "desc": "Footballer Tarik Elyounoussi",
+   "cats": [
+    "Tarik Elyounoussi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tarik Elyounoussi"
+    ]
+   ],
+   "photoKey": "201208elyounoussi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tarik Elyounoussi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2962 x 4064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.144,
+     "sharp": 354,
+     "quality": null,
+     "lum": 129,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 374
+    },
+    "face": {
+     "x": 0.2526867985725403,
+     "y": 0.24348273873329163,
+     "w": 0.7473132014274597,
+     "h": 0.5895427465438843,
+     "conf": 0.7960460782051086
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Tarik Elyounoussi 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tarik_Elyounoussi_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Tarik_Elyounoussi_2018.jpg/500px-Tarik_Elyounoussi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Tarik_Elyounoussi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jakob Persson",
+   "date": "2018-08-12 18:40:31",
+   "object": "Tarik Elyounoussi 2018",
+   "desc": "Tarik Elyounoussi in August 2018",
+   "cats": [
+    "AIK Fotboll",
+    "Tarik Elyounoussi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tarik Elyounoussi"
+    ]
+   ],
+   "photoKey": "tarikelyounoussi2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tarik Elyounoussi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.489,
+     "sharp": 349,
+     "quality": null,
+     "lum": 67,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.4659371078014374,
+     "y": 0.1617078185081482,
+     "w": 0.12990030646324158,
+     "h": 0.19505009055137634,
+     "conf": 0.8311875462532043
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Tarik Elyounoussi @ eLBee (3675687426).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tarik_Elyounoussi_@_eLBee_(3675687426).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Tarik_Elyounoussi_%40_eLBee_%283675687426%29.jpg/500px-Tarik_Elyounoussi_%40_eLBee_%283675687426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 595,
+    "h": 893,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tarik_Elyounoussi_%40_eLBee_%283675687426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Studio eLBee",
+   "date": "2009-06-30 14:30",
+   "object": "Tarik Elyounoussi @ eLBee (3675687426)",
+   "desc": "Tarik Elyounoussi",
+   "cats": [
+    "Tarik Elyounoussi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tarik Elyounoussi"
+    ]
+   ],
+   "photoKey": "tarikelyounoussielbee3675687426",
+   "photoNumber": "3675687426",
+   "passed": [
+    "in his own category \"Tarik Elyounoussi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "595 x 893: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.474,
+     "sharp": 86,
+     "quality": null,
+     "lum": 149,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.3936921954154968,
+     "y": 0.15386930108070374,
+     "w": 0.11161291599273682,
+     "h": 0.07440462708473206,
+     "conf": 0.8745565414428711
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:36:43.658Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:51:31.371Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tarik elyounoussi\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T06:05:40.115Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:02.010Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q609141 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T20:28:02.767Z"
+ }
+}

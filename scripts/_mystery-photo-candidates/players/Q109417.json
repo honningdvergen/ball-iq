@@ -1,0 +1,374 @@
+{
+ "id": "Q109417",
+ "name": "Aggelos Charisteas",
+ "era": "everyone else",
+ "rank": 1091,
+ "category": "Angelos Charisteas",
+ "categoriesOnRecord": [
+  "Angelos Charisteas"
+ ],
+ "p18": [
+  "Charisteas 2008.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Angelos Charisteas"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Angelos Charisteas 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Angelos_Charisteas_2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Angelos_Charisteas_2007.jpg/500px-Angelos_Charisteas_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 693,
+    "original": false
+   },
+   "original": {
+    "w": 952,
+    "h": 1319,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Angelos_Charisteas_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "No machine-readable author provided. Jarlhelm assumed (based on copyright claims).",
+   "date": "24 December 2007 (original upload date)",
+   "object": "Angelos Charisteas 2007",
+   "desc": "Angelos Charisteas ( en:Angelos Charisteas , el:Angelos Charisteas , de:Angelos Charisteas ), a soccer player from Greece. Photo taken 2007 Photo by User:Jarlhelm",
+   "cats": [
+    "Angelos Charisteas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Angelos Charisteas"
+    ]
+   ],
+   "photoKey": "angeloscharisteas2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Angelos Charisteas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "952 x 1319: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 517,
+     "quality": null,
+     "lum": 164,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 429
+    },
+    "face": {
+     "x": 0.13139717280864716,
+     "y": 0.28884562849998474,
+     "w": 0.8586412668228149,
+     "h": 0.6195026636123657,
+     "conf": 0.8935229778289795
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "PA110203Haristeas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110203Haristeas.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/PA110203Haristeas.jpg/500px-PA110203Haristeas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 951,
+    "original": false
+   },
+   "original": {
+    "w": 772,
+    "h": 1468,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/PA110203Haristeas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110203Haristeas",
+   "desc": "Angelos Charisteas Greece vs Moldova",
+   "cats": [
+    "Angelos Charisteas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Angelos Charisteas"
+    ]
+   ],
+   "photoKey": "pa110203haristeas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Angelos Charisteas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "772 x 1468: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 3,
+     "quality": null,
+     "lum": 116,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4070085287094116,
+     "y": 0.11715421080589294,
+     "w": 0.11368286609649658,
+     "h": 0.05977310240268707,
+     "conf": 0.7242827415466309
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Charisteas' Siegtreffer im Finale der Euro 2004.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charisteas%27_Siegtreffer_im_Finale_der_Euro_2004.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Charisteas%27_Siegtreffer_im_Finale_der_Euro_2004.jpg/500px-Charisteas%27_Siegtreffer_im_Finale_der_Euro_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Charisteas%27_Siegtreffer_im_Finale_der_Euro_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fritz Duras",
+   "date": "2004-07-04",
+   "object": "Charisteas' Siegtreffer im Finale der Euro 2004",
+   "desc": "Angelos Charisteas köpft das 1:0 für Griechenland im Finale der Fußball-Europameisterschaft 2004 .",
+   "cats": [
+    "Angelos Charisteas",
+    "Matches of the 2004 UEFA European Championship",
+    "Relations of Greece and Portugal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Angelos Charisteas"
+    ]
+   ],
+   "photoKey": "charisteassiegtrefferimfinaledereuro2004",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Angelos Charisteas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15",
+    "640 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Charisteas 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charisteas_2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Charisteas_2008.jpg/500px-Charisteas_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 723,
+    "original": false
+   },
+   "original": {
+    "w": 1768,
+    "h": 2556,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Charisteas_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Stelios Tsaousidis, stelios@acebit.com / Soilets at German Wikipedia",
+   "date": "2008-06-01",
+   "object": "Charisteas 2008",
+   "desc": "Charisteas 2008",
+   "cats": [
+    "Angelos Charisteas"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "charisteas2008",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1768 x 2556: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.31,
+     "sharp": 659,
+     "quality": null,
+     "lum": 134,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 277
+    },
+    "face": {
+     "x": 0.4099040627479553,
+     "y": 0.23173843324184418,
+     "w": 0.5546629428863525,
+     "h": 0.38345491886138916,
+     "conf": 0.8130184412002563
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:13:30.113Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q109417 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:00:49.761Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:17:02.954Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aggelos charisteas\" filetype:bitmap filew:>499",
+   "\"angelos charisteas\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:16:01.076Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:56.927Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:56:39.849Z",
+  "sharpFloor": 300
+ }
+}

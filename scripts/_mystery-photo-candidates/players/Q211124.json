@@ -1,0 +1,464 @@
+{
+ "id": "Q211124",
+ "name": "Kostas Katsouranis",
+ "era": "stopped in 2015 or later",
+ "rank": 1917,
+ "category": "Konstantinos Katsouranis",
+ "categoriesOnRecord": [
+  "Konstantinos Katsouranis"
+ ],
+ "p18": [
+  "Kostas Katsouranis.jpg"
+ ],
+ "removed": {
+  "shown for another player": 1,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 2,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Konstantinos Katsouranis"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "doubts": [
+  [
+   "20130814 AT-GR Kostas Katsouranis 2428.jpg",
+   "its text names another player",
+   "\"marko arnautovic\""
+  ],
+  [
+   "20130814 AT-GR Kostas Katsouranis 2490.jpg",
+   "its text names another player",
+   "\"julian baumgartlinger\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kostas Katsouranis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kostas_Katsouranis.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Kostas_Katsouranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 481,
+    "h": 570,
+    "original": true
+   },
+   "original": {
+    "w": 481,
+    "h": 570,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Kostas_Katsouranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 00:01, 18 November 2010 (UTC)",
+   "date": "2010-11-17",
+   "object": "Kostas Katsouranis",
+   "desc": "Greece national football team against the Austrian national football team (2:1)",
+   "cats": [
+    "Konstantinos Katsouranis"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Konstantinos Katsouranis"
+    ]
+   ],
+   "photoKey": "kostaskatsouranis",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "481 x 570: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "PA110168Katsouranis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110168Katsouranis.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/PA110168Katsouranis.jpg/500px-PA110168Katsouranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 622,
+    "original": false
+   },
+   "original": {
+    "w": 1093,
+    "h": 1360,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/PA110168Katsouranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110168Katsouranis",
+   "desc": "Kostas Katsouranis Greece vs Moldova",
+   "cats": [
+    "Konstantinos Katsouranis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantinos Katsouranis"
+    ]
+   ],
+   "photoKey": "pa110168katsouranis",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantinos Katsouranis\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1093 x 1360: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.104,
+     "sharp": 12,
+     "quality": null,
+     "lum": 78,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.5027624368667603,
+     "y": 0.1634523570537567,
+     "w": 0.18707990646362305,
+     "h": 0.15037119388580322,
+     "conf": 0.7755935192108154
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "PA110087Katsouranis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110087Katsouranis.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/PA110087Katsouranis.jpg/500px-PA110087Katsouranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 742,
+    "h": 1236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/PA110087Katsouranis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110087Katsouranis",
+   "desc": "Kostas Katsouranis Greece vs Moldova",
+   "cats": [
+    "Konstantinos Katsouranis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantinos Katsouranis"
+    ]
+   ],
+   "photoKey": "pa110087katsouranis",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantinos Katsouranis\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "742 x 1236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 4,
+     "quality": null,
+     "lum": 118,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.38124144077301025,
+     "y": 0.11154426634311676,
+     "w": 0.12042051553726196,
+     "h": 0.07226449251174927,
+     "conf": 0.7949383854866028
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "20130814 AT-GR Kostas Katsouranis 2403.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20130814_AT-GR_Kostas_Katsouranis_2403.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/20130814_AT-GR_Kostas_Katsouranis_2403.jpg/500px-20130814_AT-GR_Kostas_Katsouranis_2403.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1044,
+    "h": 1044,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/20130814_AT-GR_Kostas_Katsouranis_2403.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2013-08-14 19:28:37",
+   "object": "20130814 AT-GR Kostas Katsouranis 2403",
+   "desc": "Freundschaftliches Länderspiel Österreich - Griechenland am 14. August 2013 in Salzburg: Kostas Katsouranis",
+   "cats": [
+    "Austria - Greece, August 14 2013",
+    "Konstantinos Katsouranis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantinos Katsouranis"
+    ]
+   ],
+   "photoKey": "20130814atgrkostaskatsouranis2403",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantinos Katsouranis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1044 x 1044: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "20130814 AT-GR Kostas Katsouranis 2377.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20130814_AT-GR_Kostas_Katsouranis_2377.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/20130814_AT-GR_Kostas_Katsouranis_2377.jpg/500px-20130814_AT-GR_Kostas_Katsouranis_2377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 928,
+    "h": 928,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/20130814_AT-GR_Kostas_Katsouranis_2377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2013-08-14 19:27:59",
+   "object": "20130814 AT-GR Kostas Katsouranis 2377",
+   "desc": "Freundschaftliches Länderspiel Österreich - Griechenland am 14. August 2013 in Salzburg: Kostas Katsouranis",
+   "cats": [
+    "Austria - Greece, August 14 2013",
+    "Konstantinos Katsouranis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantinos Katsouranis"
+    ]
+   ],
+   "photoKey": "20130814atgrkostaskatsouranis2377",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantinos Katsouranis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "928 x 928: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.308,
+     "sharp": 992,
+     "quality": null,
+     "lum": 124,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 180
+    },
+    "face": {
+     "x": 0.3046216070652008,
+     "y": 0.19979462027549744,
+     "w": 0.35919949412345886,
+     "h": 0.359176367521286,
+     "conf": 0.6296844482421875
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T17:00:27.640Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:57:14.021Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q211124 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:56:53.198Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kostas katsouranis\" filetype:bitmap filew:>499",
+   "\"konstantinos katsouranis\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:14:40.686Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:15.988Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 7,
+   "shown for another player": 1,
+   "also in another person's category": 2,
+   "licence or author": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:23:15.263Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: soft or blurred face": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:41:29.289Z"
+ }
+}

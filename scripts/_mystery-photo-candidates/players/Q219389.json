@@ -1,0 +1,651 @@
+{
+ "id": "Q219389",
+ "name": "Giampaolo Pazzini",
+ "era": "stopped in 2015 or later",
+ "rank": 1526,
+ "category": "Giampaolo Pazzini",
+ "categoriesOnRecord": [
+  "Giampaolo Pazzini"
+ ],
+ "p18": [
+  "Giampaolo Pazzini 4.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giampaolo Pazzini"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Pazzini Kaladze.jpg",
+   "another player's last name",
+   "kaladze"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Giampaolo Pazzini 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giampaolo_Pazzini_4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Giampaolo_Pazzini_4.jpg/500px-Giampaolo_Pazzini_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 579,
+    "original": false
+   },
+   "original": {
+    "w": 724,
+    "h": 838,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Giampaolo_Pazzini_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Beppezena at Italian Wikipedia",
+   "date": "11 July 2009 (original upload date)",
+   "object": "Giampaolo Pazzini 4",
+   "desc": "Il calciatore Giampaolo Pazzini",
+   "cats": [
+    "Giampaolo Pazzini"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Giampaolo Pazzini"
+    ]
+   ],
+   "photoKey": "giampaolopazzini4",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "724 x 838: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 773,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.521,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 260
+    },
+    "face": {
+     "x": 0.11783812195062637,
+     "y": 0.24523396790027618,
+     "w": 0.5209851861000061,
+     "h": 0.44990211725234985,
+     "conf": 0.8573569059371948
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 724,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Giampaolo Pazzini 5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giampaolo_Pazzini_5.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Giampaolo_Pazzini_5.jpg/500px-Giampaolo_Pazzini_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 757,
+    "h": 929,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Giampaolo_Pazzini_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Beppezena at Italian Wikipedia",
+   "date": "12 July 2009 (original upload date)",
+   "object": "Giampaolo Pazzini 5",
+   "desc": "Il calciatore Giampaolo Pazzini in allenamneto con la Sampdoria",
+   "cats": [
+    "Giampaolo Pazzini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giampaolo Pazzini"
+    ]
+   ],
+   "photoKey": "giampaolopazzini5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giampaolo Pazzini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "757 x 929: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 71,
+     "quality": null,
+     "lum": 108,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.3610767722129822,
+     "y": 0.11138401180505753,
+     "w": 0.1031610369682312,
+     "h": 0.084040068089962,
+     "conf": 0.9399011135101318
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Giampaolo Pazzini (Bogliasco 2010).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Giampaolo_Pazzini_(Bogliasco_2010).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Giampaolo_Pazzini_%28Bogliasco_2010%29.JPG/500px-Giampaolo_Pazzini_%28Bogliasco_2010%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 870,
+    "original": false
+   },
+   "original": {
+    "w": 637,
+    "h": 1109,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Giampaolo_Pazzini_%28Bogliasco_2010%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Steven Chiefa at Italian Wikipedia",
+   "date": "6 January 2011 (original upload date)",
+   "object": "Giampaolo Pazzini (Bogliasco 2010)",
+   "desc": "Autore: Elsa Lopreiato",
+   "cats": [
+    "Giampaolo Pazzini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giampaolo Pazzini"
+    ]
+   ],
+   "photoKey": "giampaolopazzinibogliasco2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giampaolo Pazzini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "637 x 1109: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.014,
+     "sharp": 558,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.59,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 295
+    },
+    "face": {
+     "x": 0.2849423289299011,
+     "y": 0.2516491711139679,
+     "w": 0.5899994969367981,
+     "h": 0.33896520733833313,
+     "conf": 0.9479950070381165
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0916,
+     "s": 1,
+     "side": 637,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 3
+   }
+  },
+  {
+   "order": 4,
+   "file": "Giampaolo Pazzini in allenamento.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giampaolo_Pazzini_in_allenamento.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Giampaolo_Pazzini_in_allenamento.jpg/500px-Giampaolo_Pazzini_in_allenamento.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2816,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Giampaolo_Pazzini_in_allenamento.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Beppezena at Italian Wikipedia",
+   "date": "11 July 2009 (original upload date)",
+   "object": "Giampaolo Pazzini in allenamento",
+   "desc": "Il calciatore Giampaolo Pazzini in allenamneto",
+   "cats": [
+    "Giampaolo Pazzini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giampaolo Pazzini"
+    ]
+   ],
+   "photoKey": "giampaolopazziniinallenamento",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giampaolo Pazzini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2816 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Giampaolo Pazzini FC Internazionale.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giampaolo_Pazzini_FC_Internazionale.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Giampaolo_Pazzini_FC_Internazionale.jpg/500px-Giampaolo_Pazzini_FC_Internazionale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 578,
+    "h": 754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Giampaolo_Pazzini_FC_Internazionale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Майоров Владимир",
+   "date": "2011-10-27",
+   "object": "Giampaolo Pazzini FC Internazionale",
+   "desc": "Giampaolo Pazzini",
+   "cats": [
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Giampaolo Pazzini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giampaolo Pazzini"
+    ]
+   ],
+   "photoKey": "giampaolopazzinifcinternazionale",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giampaolo Pazzini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "578 x 754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -58,
+     "roll": 17,
+     "eyes": 2,
+     "noseOffset": 0.7,
+     "sharp": 189,
+     "quality": null,
+     "lum": 135,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.34416237473487854,
+     "y": 0.055409591645002365,
+     "w": 0.189390629529953,
+     "h": 0.14521396160125732,
+     "conf": 0.9089873433113098
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Giampaolo Pazzini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giampaolo_Pazzini.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Giampaolo_Pazzini.jpg/500px-Giampaolo_Pazzini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 514,
+    "h": 660,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Giampaolo_Pazzini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "ßøuñçê Y2K",
+   "date": "2005-02-24",
+   "object": "Giampaolo Pazzini",
+   "desc": "Giampaolo Pazzini, italian soccer player",
+   "cats": [
+    "Giampaolo Pazzini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giampaolo Pazzini"
+    ]
+   ],
+   "photoKey": "giampaolopazzini",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giampaolo Pazzini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "514 x 660: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.048,
+     "sharp": 167,
+     "quality": null,
+     "lum": 74,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 343
+    },
+    "face": {
+     "x": 0.24015368521213531,
+     "y": 0.26602569222450256,
+     "w": 0.6850877404212952,
+     "h": 0.533549427986145,
+     "conf": 0.9286623597145081
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Giampaolo Pazzini 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giampaolo_Pazzini_2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Giampaolo_Pazzini_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Giampaolo_Pazzini_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "10 February 2008 (upload date)",
+   "object": "Giampaolo Pazzini 2",
+   "desc": "Giampaolo Pazzini, italian soccer player",
+   "cats": [
+    "Giampaolo Pazzini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giampaolo Pazzini"
+    ]
+   ],
+   "photoKey": "giampaolopazzini2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giampaolo Pazzini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "500 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 8,
+   "file": "Giampaolo Pazzini 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giampaolo_Pazzini_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Giampaolo_Pazzini_2022.jpg/500px-Giampaolo_Pazzini_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 650,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 952,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Giampaolo_Pazzini_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "fixed.jpn",
+   "date": "2023-07-24 21:28:48",
+   "object": "Giampaolo Pazzini 2022",
+   "desc": "Giampolo Pazzini, Italy",
+   "cats": [
+    "Giampaolo Pazzini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Giampaolo Pazzini"
+    ]
+   ],
+   "photoKey": "giampaolopazzini2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Giampaolo Pazzini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "732 x 952: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 8,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 1162,
+     "quality": null,
+     "lum": 88,
+     "faceShare": 0.484,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 242
+    },
+    "face": {
+     "x": 0.3034955859184265,
+     "y": 0.1704397201538086,
+     "w": 0.483822762966156,
+     "h": 0.37223225831985474,
+     "conf": 0.830292284488678
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 732,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T16:33:00.774Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:35:20.544Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 3,
+  "clean": 2,
+  "best": "Giampaolo Pazzini 2022.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q219389 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:27:17.934Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:17.102Z"
+ }
+}

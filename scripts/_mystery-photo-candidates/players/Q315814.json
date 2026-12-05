@@ -1,0 +1,104 @@
+{
+ "id": "Q315814",
+ "name": "José Leandro Andrade",
+ "era": "everyone else",
+ "rank": 1855,
+ "category": "José Leandro Andrade",
+ "categoriesOnRecord": [
+  "José Leandro Andrade"
+ ],
+ "p18": [
+  "Andrade urug.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "licence or author": 14,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Leandro Andrade"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Andrade, Fernández y Gestido, Los Sports, 1930-07-25 (385).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:52:04.981Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:52:11.888Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q315814 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "it depicts another player too": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:51:49.239Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose leandro andrade\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "file name: a joining word": 1,
+   "licence or author": 11
+  },
+  "added": 0,
+  "at": "2026-12-05T02:10:54.696Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:01.644Z"
+ }
+}

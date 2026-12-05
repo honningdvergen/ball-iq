@@ -1,0 +1,209 @@
+{
+ "id": "Q381729",
+ "name": "Müller",
+ "era": "stopped in 2015 or later",
+ "rank": 975,
+ "category": "Luís Antônio Corrêa da Costa",
+ "categoriesOnRecord": [
+  "Luís Antônio Corrêa da Costa"
+ ],
+ "p18": [
+  "Luís Antônio Corrêa da Costa (Müller) 01.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luís Antônio Corrêa da Costa"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "Luís Antônio Corrêa da Costa (Müller) 01.jpg",
+   "another player's last name",
+   "luis"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Muller futbrasil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Muller_futbrasil.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Muller_futbrasil.jpg/500px-Muller_futbrasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Muller_futbrasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Júnior Faria/flickr",
+   "date": "2008-03-03",
+   "object": "Muller futbrasil",
+   "desc": "(portuguese) Muller, ex-jogador de futebol, hoje comentarista esportivo (Brasil)",
+   "cats": [
+    "Luís Antônio Corrêa da Costa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luís Antônio Corrêa da Costa"
+    ]
+   ],
+   "photoKey": "mullerfutbrasil",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luís Antônio Corrêa da Costa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 548,
+     "quality": null,
+     "lum": 178,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.3858503997325897,
+     "y": 0.29824844002723694,
+     "w": 0.15340933203697205,
+     "h": 0.23034009337425232,
+     "conf": 0.9654431343078613
+    },
+    "crop": {
+     "x": 0.2879,
+     "y": 0.1108,
+     "s": 0.3653,
+     "side": 374,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:08:25.924Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:55:01.906Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Muller futbrasil.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q381729 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:53:12.836Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"muller\" filetype:bitmap filew:>499",
+   "\"luis antonio correa da costa\" filetype:bitmap filew:>499"
+  ],
+  "found": 202,
+  "removed": {
+   "file name: a joining word": 29,
+   "file name: another player's last name": 52,
+   "art, by its name": 7,
+   "file name: another player's whole name": 8,
+   "not a picture": 1,
+   "already in his list, or already set aside there": 2,
+   "art, by its text or categories": 11,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 28,
+   "licence or author": 9,
+   "outside his category: his whole name not in its file name or title": 45,
+   "under 400 px, or very wide": 8,
+   "a scene, by its text": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:10:33.231Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 68,
+  "removed": {
+   "shown for another player": 1,
+   "file name: another player's whole name": 14,
+   "file name: another player's last name": 12,
+   "art, by its name": 3,
+   "file name: a joining word": 1,
+   "licence or author": 6,
+   "under 400 px, or very wide": 4,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 24,
+   "a scene, by its text": 2,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:19.347Z"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "id": "Q455557",
+ "name": "Humberlito Borges",
+ "era": "stopped in 2015 or later",
+ "rank": 1834,
+ "category": "Humberlito Borges",
+ "categoriesOnRecord": [
+  "Humberlito Borges"
+ ],
+ "p18": [
+  "Humberlito Borges Teixeira 01.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Humberlito Borges"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Borges e Richarlyson.JPG",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Humberlito Borges Teixeira 01.jpg",
+   "another player's last name",
+   "teixeira"
+  ],
+  [
+   "Humberlito Borges Teixeira 02.jpg",
+   "another player's last name",
+   "teixeira"
+  ],
+  [
+   "Mirassol e sao paulo - campeonato paulista de 2008 03.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Mirassol e sao paulo - campeonato paulista de 2008 06.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Mirassol e sao paulo - campeonato paulista de 2008 07.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:50:53.988Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:50:04.125Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q455557 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T22:50:19.265Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"humberlito borges\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T02:09:35.895Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:56.873Z"
+ }
+}

@@ -1,0 +1,412 @@
+{
+ "id": "Q46126025",
+ "name": "Ridle Baku",
+ "era": "everyone else",
+ "rank": 6787,
+ "category": "Ridle Baku",
+ "categoriesOnRecord": [
+  "Ridle Baku"
+ ],
+ "p18": [
+  "Ridle Baku 2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1394 by Stepro (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "its text names another player": 6,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ridle Baku"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 70 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1159 by Stepro.jpg",
+   "its text names another player",
+   "\"emil forsberg\""
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1364 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1365 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1391 by Stepro.jpg",
+   "its text names another player",
+   "\"marcel halstenberg\""
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1394 by Stepro.jpg",
+   "its text names another player",
+   "\"marcel halstenberg\""
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1441 by Stepro.jpg",
+   "its text names another player",
+   "\"christopher nkunku\""
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1442 by Stepro.jpg",
+   "its text names another player",
+   "\"christopher nkunku\""
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1443 by Stepro.jpg",
+   "its text names another player",
+   "\"christopher nkunku\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ridle Baku 2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1394 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ridle_Baku_2020-09-20_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1394_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Ridle_Baku_2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1394_by_Stepro_%28cropped%29.jpg/500px-Ridle_Baku_2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1394_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 596,
+    "original": false
+   },
+   "original": {
+    "w": 880,
+    "h": 1049,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ridle_Baku_2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1394_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Steffen Prößdorf ; Derivative work: FMSky",
+   "date": "2020-09-20",
+   "object": "Ridle Baku 2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1394 by Stepro (cropped)",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05; Ridle Baku (Mainz, 34)",
+   "cats": [
+    "2020-21 Bundesliga Match RB Leipzig - FSV Mainz 05",
+    "Ridle Baku"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ridle Baku"
+    ]
+   ],
+   "photoKey": "ridlebaku20200920fussballmanner1bundesligarbleipzig1fsvmainz051dx1394bystepro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "880 x 1049: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.143,
+     "sharp": 435,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.3487735390663147,
+     "y": 0.12385747581720352,
+     "w": 0.21161311864852905,
+     "h": 0.17748022079467773,
+     "conf": 0.8984265923500061
+    },
+    "crop": {
+     "x": 0.2308,
+     "y": 0,
+     "s": 0.5038,
+     "side": 443,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ridle Baku FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 38 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ridle_Baku_FC_Salzburg_gegen_VfL_Wolfsburg_(CL-Gruppenphase_20._Oktober_2021)_38_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ridle_Baku_FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_38_%28cropped%29.jpg/500px-Ridle_Baku_FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_38_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 857,
+    "original": false
+   },
+   "original": {
+    "w": 635,
+    "h": 1089,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ridle_Baku_FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_38_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-10-20 18:16:04",
+   "object": "Ridle Baku FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 38 (cropped)",
+   "desc": "3. Runde Gruppenphase 2021/22",
+   "cats": [
+    "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021)",
+    "Ridle Baku"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ridle Baku"
+    ]
+   ],
+   "photoKey": "ridlebakufcsalzburggegenvflwolfsburgclgruppenphase20oktober202138",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ridle Baku\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "635 x 1089: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1403 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-09-20_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1403_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1403_by_Stepro.jpg/500px-2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1403_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1403_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2020-09-20",
+   "object": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1403 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05; Ridle Baku (Mainz, 34)",
+   "cats": [
+    "2020-21 Bundesliga Match RB Leipzig - FSV Mainz 05",
+    "Ridle Baku"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ridle Baku"
+    ]
+   ],
+   "photoKey": "20200920fussballmanner1bundesligarbleipzig1fsvmainz051dx1403bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ridle Baku\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1406 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-09-20_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1406_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1406_by_Stepro.jpg/500px-2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1406_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1406_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2020-09-20",
+   "object": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1406 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05; Ridle Baku (Mainz, 34); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2020-21 Bundesliga Match RB Leipzig - FSV Mainz 05",
+    "Ridle Baku"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ridle Baku"
+    ]
+   ],
+   "photoKey": "20200920fussballmanner1bundesligarbleipzig1fsvmainz051dx1406bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ridle Baku\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 53,
+     "roll": 25,
+     "eyes": 2,
+     "noseOffset": 0.533,
+     "sharp": 55,
+     "quality": null,
+     "lum": 135,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.4718201458454132,
+     "y": 0.09576228260993958,
+     "w": 0.06027892231941223,
+     "h": 0.0905190110206604,
+     "conf": 0.7526431679725647
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T00:03:55.045Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:52:23.294Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Ridle Baku 2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1394 by Stepro (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:03.070Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 8,
+  "removed": {
+   "his whole name is not in its file name": 8
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:31:33.264Z"
+ }
+}

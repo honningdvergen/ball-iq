@@ -1,0 +1,161 @@
+{
+ "id": "Q28051511",
+ "name": "Pietro Pellegri",
+ "era": "playing now",
+ "rank": 6765,
+ "category": "Pietro Pellegri",
+ "categoriesOnRecord": [
+  "Pietro Pellegri"
+ ],
+ "p18": [
+  "RB Salzburg gegen AS Monaco (Testspiel, 3. Juli 2021) 48 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pietro Pellegri"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "RB Salzburg gegen AS Monaco (Testspiel, 3. Juli 2021) 48 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RB_Salzburg_gegen_AS_Monaco_(Testspiel,_3._Juli_2021)_48_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/RB_Salzburg_gegen_AS_Monaco_%28Testspiel%2C_3._Juli_2021%29_48_%28cropped%29.jpg/500px-RB_Salzburg_gegen_AS_Monaco_%28Testspiel%2C_3._Juli_2021%29_48_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 947,
+    "original": false
+   },
+   "original": {
+    "w": 804,
+    "h": 1523,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/RB_Salzburg_gegen_AS_Monaco_%28Testspiel%2C_3._Juli_2021%29_48_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-03 15:41:15",
+   "object": "RB Salzburg gegen AS Monaco (Testspiel, 3. Juli 2021) 48 (cropped)",
+   "desc": "Vorbereitungsspiel auf die Saison 2021/22",
+   "cats": [
+    "Pietro Pellegri",
+    "RB Salzburg gegen AS Monaco (Testspiel, 3. Juli 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "rbsalzburggegenasmonacotestspiel3juli202148",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "804 x 1523: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:40:30.024Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pietro pellegri\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:23:33.130Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:53.715Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 2,
+  "removed": {
+   "under 400 px, or very wide": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:22:25.027Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q28051511 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {},
+  "added": 1,
+  "at": "2026-12-04T23:18:48.206Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:50:16.457Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

@@ -1,0 +1,764 @@
+{
+ "id": "Q219771",
+ "name": "Ludovic Giuly",
+ "era": "stopped in 2015 or later",
+ "rank": 1788,
+ "category": "Ludovic Giuly",
+ "categoriesOnRecord": [
+  "Ludovic Giuly"
+ ],
+ "p18": [
+  "Ludovic GIULY - AS Monaco (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "licence or author": 2,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ludovic Giuly"
+   ],
+   "files": 16,
+   "skipped": [
+    [
+     "Stade Ludovic-Giuly (Chasselay)",
+     "its title could be a namesake"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "FC Lorient - january 3rd 2013 training - Giuly(19) et Enzo Reale(27).JPG",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Ludovic Giuly et Charles Villeneuve au Camp des Loges.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Ronaldinho Belletti and Giuly 9dec2006.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ludovic GIULY - AS Monaco (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludovic_GIULY_-_AS_Monaco_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ludovic_GIULY_-_AS_Monaco_%28cropped%29.jpg/500px-Ludovic_GIULY_-_AS_Monaco_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 541,
+    "original": false
+   },
+   "original": {
+    "w": 793,
+    "h": 858,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ludovic_GIULY_-_AS_Monaco_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ludovic GIULY",
+   "date": "2020-09-12",
+   "object": "Ludovic GIULY - AS Monaco (cropped)",
+   "desc": "Ludovic GIULY",
+   "cats": [
+    "Ludovic Giuly"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ludovic Giuly"
+    ]
+   ],
+   "photoKey": "ludovicgiulyasmonaco",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "793 x 858: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.161,
+     "sharp": 733,
+     "quality": null,
+     "lum": 146,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 296
+    },
+    "face": {
+     "x": 0.2967410981655121,
+     "y": 0.21739159524440765,
+     "w": 0.5917841196060181,
+     "h": 0.5469759106636047,
+     "conf": 0.8173666000366211
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ludovic Giuly.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludovic_Giuly.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ludovic_Giuly.jpg/500px-Ludovic_Giuly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 514,
+    "original": false
+   },
+   "original": {
+    "w": 1560,
+    "h": 1605,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ludovic_Giuly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Darz Mol",
+   "date": "2006-05-07",
+   "object": "Ludovic Giuly",
+   "desc": "Futbol Club Barcelona 's player Ludovic Giuly during La Liga 2005-2006 celebration.",
+   "cats": [
+    "Celebrations of FC Barcelona (association football)",
+    "Ludovic Giuly",
+    "Players of FC Barcelona 2005/2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ludovic Giuly"
+    ]
+   ],
+   "photoKey": "ludovicgiuly",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ludovic Giuly\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1560 x 1605: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -13,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.137,
+     "sharp": 384,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 138
+    },
+    "face": {
+     "x": 0.36276277899742126,
+     "y": 0.2976878881454468,
+     "w": 0.2768664062023163,
+     "h": 0.26933079957962036,
+     "conf": 0.8904377818107605
+    },
+    "crop": {
+     "x": 0.2032,
+     "y": 0.0783,
+     "s": 0.6592,
+     "side": 1028,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ludovic Giuly - Chasselay 2014 - 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludovic_Giuly_-_Chasselay_2014_-_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ludovic_Giuly_-_Chasselay_2014_-_3.jpg/500px-Ludovic_Giuly_-_Chasselay_2014_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 902,
+    "original": false
+   },
+   "original": {
+    "w": 915,
+    "h": 1650,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ludovic_Giuly_-_Chasselay_2014_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Benoît Prieur",
+   "date": "2014-02-05 12:20:00",
+   "object": "Ludovic Giuly - Chasselay 2014 - 3",
+   "desc": "Match Monts d'Or Azergues Foot - Vesoul Haute-Saône Football (0-2) à Chasselay.",
+   "cats": [
+    "2014-03-08 Monts d'Or Azergues Foot vs Vesoul Haute-Saône Football",
+    "Ludovic Giuly"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ludovic Giuly"
+    ]
+   ],
+   "photoKey": "ludovicgiulychasselay20143",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ludovic Giuly\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "915 x 1650: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 16,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.126,
+     "sharp": 115,
+     "quality": null,
+     "lum": 93,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 81
+    },
+    "face": {
+     "x": 0.3501617908477783,
+     "y": 0.10618460178375244,
+     "w": 0.16171783208847046,
+     "h": 0.08965694904327393,
+     "conf": 0.9267136454582214
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ludovic Giuly Chasselay 2014 - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludovic_Giuly_Chasselay_2014_-_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Ludovic_Giuly_Chasselay_2014_-_2.jpg/500px-Ludovic_Giuly_Chasselay_2014_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 417,
+    "original": false
+   },
+   "original": {
+    "w": 2811,
+    "h": 2344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ludovic_Giuly_Chasselay_2014_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Benoît Prieur",
+   "date": "2014-02-05 13:17:31",
+   "object": "Ludovic Giuly Chasselay 2014 - 2",
+   "desc": "Ludovic Giuly à l'issue du match Monts d'Or Azergues Foot - Vesoul Haute-Saône Football (0-2) à Chasselay.",
+   "cats": [
+    "2014-03-08 Monts d'Or Azergues Foot vs Vesoul Haute-Saône Football",
+    "Ludovic Giuly"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ludovic Giuly"
+    ]
+   ],
+   "photoKey": "ludovicgiulychasselay20142",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ludovic Giuly\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2811 x 2344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.122,
+     "sharp": 409,
+     "quality": null,
+     "lum": 45,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 170
+    },
+    "face": {
+     "x": 0.40536612272262573,
+     "y": 0.2523302733898163,
+     "w": 0.340481162071228,
+     "h": 0.4081813395023346,
+     "conf": 0.7921307682991028
+    },
+    "crop": {
+     "x": 0.1287,
+     "y": 0,
+     "s": 0.8107,
+     "side": 2279,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "DKiev-PSG (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DKiev-PSG_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DKiev-PSG_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 468,
+    "h": 452,
+    "original": true
+   },
+   "original": {
+    "w": 468,
+    "h": 452,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DKiev-PSG_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2009-04-16",
+   "object": "DKiev-PSG (8)",
+   "desc": "Ludovic Giuly",
+   "cats": [
+    "2009-04-16 Dynamo Kyiv vs Paris Saint-Germain",
+    "Ludovic Giuly"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ludovic Giuly"
+    ]
+   ],
+   "photoKey": "dkievpsg8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ludovic Giuly\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "468 x 452: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "FC Lorient - january 3rd 2013 training - Ludovic Giuly2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Lorient_-_january_3rd_2013_training_-_Ludovic_Giuly2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/FC_Lorient_-_january_3rd_2013_training_-_Ludovic_Giuly2.JPG/500px-FC_Lorient_-_january_3rd_2013_training_-_Ludovic_Giuly2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 486,
+    "original": false
+   },
+   "original": {
+    "w": 1741,
+    "h": 1693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/FC_Lorient_-_january_3rd_2013_training_-_Ludovic_Giuly2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "XIIIfromTOKYO",
+   "date": "2013-01-03 18:41:26",
+   "object": "FC Lorient - january 3rd 2013 training - Ludovic Giuly2",
+   "desc": "Ludovic Giuly pendant un entrainement du FC Lorient le 3 janvier 2012",
+   "cats": [
+    "2012-2013 season of FC Lorient",
+    "2013 in Lorient",
+    "Ludovic Giuly"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ludovic Giuly"
+    ]
+   ],
+   "photoKey": "fclorientjanuary3rd2013trainingludovicgiuly2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ludovic Giuly\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1741 x 1693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.277,
+     "sharp": 272,
+     "quality": null,
+     "lum": 70,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 202
+    },
+    "face": {
+     "x": 0.18645599484443665,
+     "y": 0.2735166549682617,
+     "w": 0.40328308939933777,
+     "h": 0.4149656295776367,
+     "conf": 0.7826071381568909
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Ludovic GIULY - AS Monaco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludovic_GIULY_-_AS_Monaco.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ludovic_GIULY_-_AS_Monaco.jpg/500px-Ludovic_GIULY_-_AS_Monaco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 364,
+    "original": false
+   },
+   "original": {
+    "w": 1179,
+    "h": 858,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ludovic_GIULY_-_AS_Monaco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ludovic GIULY",
+   "date": "2020-09-12",
+   "object": "Ludovic GIULY - AS Monaco",
+   "desc": "Ludovic GIULY",
+   "cats": [
+    "Ludovic Giuly"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ludovic Giuly"
+    ]
+   ],
+   "photoKey": "ludovicgiulyasmonaco",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ludovic Giuly\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1179 x 858: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 933,
+     "quality": null,
+     "lum": 141,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 195
+    },
+    "face": {
+     "x": 0.3590168058872223,
+     "y": 0.20909635722637177,
+     "w": 0.39062753319740295,
+     "h": 0.5366734862327576,
+     "conf": 0.8000438809394836
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "FC Lorient - january 3rd 2013 training - Ludovic Giuly.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Lorient_-_january_3rd_2013_training_-_Ludovic_Giuly.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/FC_Lorient_-_january_3rd_2013_training_-_Ludovic_Giuly.JPG/500px-FC_Lorient_-_january_3rd_2013_training_-_Ludovic_Giuly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/FC_Lorient_-_january_3rd_2013_training_-_Ludovic_Giuly.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "XIIIfromTOKYO",
+   "date": "2013-01-03 18:41:26",
+   "object": "FC Lorient - january 3rd 2013 training - Ludovic Giuly",
+   "desc": "Ludovic Giuly pendant un entrainement du FC Lorient le 3 janvier 2012",
+   "cats": [
+    "2012-2013 season of FC Lorient",
+    "2013 in Lorient",
+    "Ludovic Giuly"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ludovic Giuly"
+    ]
+   ],
+   "photoKey": "fclorientjanuary3rd2013trainingludovicgiuly",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ludovic Giuly\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.255,
+     "sharp": 129,
+     "quality": null,
+     "lum": 86,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.36295127868652344,
+     "y": 0.22120538353919983,
+     "w": 0.13195005059242249,
+     "h": 0.19811159372329712,
+     "conf": 0.8915473222732544
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Ludovic Giuly Chasselay 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ludovic_Giuly_Chasselay_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Ludovic_Giuly_Chasselay_2014.jpg/500px-Ludovic_Giuly_Chasselay_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 3292,
+    "h": 2414,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Ludovic_Giuly_Chasselay_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Benoît Prieur",
+   "date": "2014-02-05 13:17:29",
+   "object": "Ludovic Giuly Chasselay 2014",
+   "desc": "Ludovic Giuly à l'issue du match Monts d'Or Azergues Foot - Vesoul Haute-Saône Football (0-2) à Chasselay.",
+   "cats": [
+    "2014-03-08 Monts d'Or Azergues Foot vs Vesoul Haute-Saône Football",
+    "Ludovic Giuly"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ludovic Giuly"
+    ]
+   ],
+   "photoKey": "ludovicgiulychasselay2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ludovic Giuly\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3292 x 2414: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.117,
+     "sharp": 397,
+     "quality": null,
+     "lum": 44,
+     "faceShare": 0.433,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 159
+    },
+    "face": {
+     "x": 0.39136651158332825,
+     "y": 0.26466816663742065,
+     "w": 0.31733235716819763,
+     "h": 0.43250060081481934,
+     "conf": 0.9132567048072815
+    },
+    "crop": {
+     "x": 0.146,
+     "y": 0,
+     "s": 0.7333,
+     "side": 2414,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 3
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:47:04.867Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:46:02.077Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 3,
+  "clean": 1,
+  "best": "Ludovic Giuly.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q219771 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T22:44:45.236Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:39.411Z"
+ }
+}

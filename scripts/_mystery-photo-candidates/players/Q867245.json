@@ -1,0 +1,492 @@
+{
+ "id": "Q867245",
+ "name": "Saphir Taïder",
+ "era": "playing now",
+ "rank": 4926,
+ "category": "Saphir Taïder",
+ "categoriesOnRecord": [
+  "Saphir Taïder"
+ ],
+ "p18": [
+  "Algérie - Arménie - 20140531 - Saphir Taider.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 2,
+  "dated before he was 15": 2,
+  "his whole name is not in its name or description": 11,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Saphir Taïder"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "ATALANTA VS. BOLOGNA 3 - 2.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Saphir Sliti Taïder (cropped).jpg",
+   "another player's last name",
+   "sliti"
+  ],
+  [
+   "Saphir Sliti Taïder.jpg",
+   "another player's last name",
+   "sliti"
+  ]
+ ],
+ "doubts": [
+  [
+   "Algérie-Roumanie - 20140604 - 08.jpg",
+   "its text names another player",
+   "\"ciprian marica\""
+  ],
+  [
+   "Desert Warriors arrive in Brazil 01.jpg",
+   "its text names another player",
+   "\"nabil ghilas\""
+  ],
+  [
+   "Algérie - Arménie - 20140531 - 34.jpg",
+   "depicts: also in a category of another player (\"Carl Medjani\")",
+   ""
+  ],
+  [
+   "Algérie-Roumanie - 20140604 - 06.jpg",
+   "depicts: also in a category of another player (\"Hillal Soudani\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Algérie - Arménie - 20140531 - Saphir Taider.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Saphir_Taider.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Saphir_Taider.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Saphir_Taider.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 2003,
+    "h": 3025,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Saphir_Taider.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 16:55:48",
+   "object": "Algérie - Arménie - 20140531 - Saphir Taider",
+   "desc": "Algérie - Arménie - 20140531 - Saphir Taider",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Saphir Taïder"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Saphir Taïder"
+    ]
+   ],
+   "photoKey": "algeriearmenie20140531saphirtaider",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2003 x 3025: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.283,
+     "sharp": 297,
+     "quality": null,
+     "lum": 108,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 288
+    },
+    "face": {
+     "x": 0.15504643321037292,
+     "y": 0.28856104612350464,
+     "w": 0.5757743120193481,
+     "h": 0.3814544677734375,
+     "conf": 0.7737292647361755
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Saphir Taider Impact de Montréal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saphir_Taider_Impact_de_Montr%C3%A9al.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Saphir_Taider_Impact_de_Montr%C3%A9al.jpg/500px-Saphir_Taider_Impact_de_Montr%C3%A9al.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 1069,
+    "h": 1550,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Saphir_Taider_Impact_de_Montr%C3%A9al.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pok",
+   "date": "2018-08-05",
+   "object": "Saphir Taider Impact de Montréal",
+   "desc": "Saphir Taider Impact de Montréal",
+   "cats": [
+    "Saphir Taïder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saphir Taïder"
+    ]
+   ],
+   "photoKey": "saphirtaiderimpactdemontreal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saphir Taïder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1069 x 1550: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": -17,
+     "eyes": 2,
+     "noseOffset": 0.109,
+     "sharp": 731,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 200
+    },
+    "face": {
+     "x": 0.39566993713378906,
+     "y": 0.24102793633937836,
+     "w": 0.4009134769439697,
+     "h": 0.2765064835548401,
+     "conf": 0.8305539488792419
+    },
+    "crop": {
+     "x": 0.0454,
+     "y": 0.0156,
+     "s": 0.9546,
+     "side": 1020,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Algérie - Arménie - 20140531 - 43.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_43.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_43.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3404,
+    "h": 2254,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 18:49:44",
+   "object": "Algérie - Arménie - 20140531 - 43",
+   "desc": "Algérie - Arménie - 20140531 -",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Saphir Taïder",
+    "Varazdat Haroyan"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "algeriearmenie2014053143",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3404 x 2254: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Algérie - Arménie - 20140531 - 44.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_44.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_44.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3369,
+    "h": 2231,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 18:47:10",
+   "object": "Algérie - Arménie - 20140531 - 44",
+   "desc": "Algérie - Arménie - 20140531 -",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Saphir Taïder",
+    "Varazdat Haroyan"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "algeriearmenie2014053144",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3369 x 2231: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Algérie - Arménie - 20140531 - 45.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_45.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_45.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 4156,
+    "h": 2752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 18:47:12",
+   "object": "Algérie - Arménie - 20140531 - 45",
+   "desc": "Algérie - Arménie - 20140531 -",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Saphir Taïder",
+    "Varazdat Haroyan"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "algeriearmenie2014053145",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4156 x 2752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:30:59.265Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"saphir taider\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 11,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:02:30.645Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:35.094Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:38:38.461Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "already in his lists": 7,
+   "also in another person's category": 8,
+   "dated before he was 15": 2,
+   "face: more than one face": 2,
+   "face: no face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:17:12.684Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q867245 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 4,
+   "also in another person's category": 2
+  },
+  "added": 3,
+  "at": "2026-12-04T23:15:18.190Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:49:56.254Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Saphir Taider Impact de Montréal.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

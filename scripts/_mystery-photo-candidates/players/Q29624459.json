@@ -1,0 +1,591 @@
+{
+ "id": "Q29624459",
+ "name": "Scott McTominay",
+ "era": "playing now",
+ "rank": 935,
+ "category": "Scott McTominay",
+ "categoriesOnRecord": [
+  "Scott McTominay"
+ ],
+ "p18": [
+  "Scott McTominay Scotland v Bolivia 6 June 2026-41.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 16,
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 2,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 113,
+  "under 400 px, or very wide": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Scott McTominay"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Scott McTominay",
+    "Scott McTominay by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Scott McTominay",
+    "Scott McTominay by year",
+    "Scott McTominay in 2017"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Scott McTominay",
+    "Scott McTominay by year",
+    "Scott McTominay in 2018"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Scott McTominay",
+    "Scott McTominay by year",
+    "Scott McTominay in 2019"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Scott McTominay",
+    "Scott McTominay by year",
+    "Scott McTominay in 2021"
+   ],
+   "files": 74,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Scott McTominay",
+    "Scott McTominay by year",
+    "Scott McTominay in 2022"
+   ],
+   "files": 44,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Scott McTominay",
+    "Scott McTominay by year",
+    "Scott McTominay in 2023"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Scott McTominay",
+    "Scott McTominay by year",
+    "Scott McTominay in 2026"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 151,
+ "someoneElse": [
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (04).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (07).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (09).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (10).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (16).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (17).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (21).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (23).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (30).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 15 February 2022 (29).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (02).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (12).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (14).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (27).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (21).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (23).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (25).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Rasmus Højlund comemorando com seus companheiros.jpg",
+   "another player's whole name",
+   "rasmus hojlund"
+  ],
+  [
+   "Rasmus Højlund emocionado.jpg",
+   "another player's whole name",
+   "rasmus hojlund"
+  ],
+  [
+   "Scott Mctominay Napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ]
+ ],
+ "doubts": [
+  [
+   "Scott McTominay 2021.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Liverpool, 22 August 2022 (21) (Scott McTominay).jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Scott McTominay Scotland v Bolivia 6 June 2026-114.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jack Hendry\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Scott McTominay Scotland v Bolivia 6 June 2026-41.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg/500px-Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 15:58:09",
+   "object": "Scott McTominay Scotland v Bolivia 6 June 2026-41",
+   "desc": "Scott McTominay during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Scotland v Bolivia, 6 June 2026",
+    "Scott McTominay in 2026"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Scott McTominay",
+     "Scott McTominay by year",
+     "Scott McTominay in 2026"
+    ]
+   ],
+   "photoKey": "scottmctominayscotlandvbolivia6june202641",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.204,
+     "sharp": 748,
+     "quality": null,
+     "lum": 138,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 198
+    },
+    "face": {
+     "x": 0.21530622243881226,
+     "y": 0.17112229764461517,
+     "w": 0.3956683874130249,
+     "h": 0.26377445459365845,
+     "conf": 0.8476546406745911
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Scott McTominay Scotland v Bolivia 6 June 2026-61.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_McTominay_Scotland_v_Bolivia_6_June_2026-61.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Scott_McTominay_Scotland_v_Bolivia_6_June_2026-61.jpg/500px-Scott_McTominay_Scotland_v_Bolivia_6_June_2026-61.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Scott_McTominay_Scotland_v_Bolivia_6_June_2026-61.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 16:00:11",
+   "object": "Scott McTominay Scotland v Bolivia 6 June 2026-61",
+   "desc": "Scott McTominay during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Scotland v Bolivia, 6 June 2026",
+    "Scott McTominay in 2026"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Scott McTominay",
+     "Scott McTominay by year",
+     "Scott McTominay in 2026"
+    ]
+   ],
+   "photoKey": "scottmctominayscotlandvbolivia6june202661",
+   "photoNumber": null,
+   "passed": [
+    "in \"Scott McTominay > Scott McTominay by year > Scott McTominay in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.278,
+     "sharp": 707,
+     "quality": null,
+     "lum": 179,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 166
+    },
+    "face": {
+     "x": 0.24752897024154663,
+     "y": 0.20688126981258392,
+     "w": 0.33269327878952026,
+     "h": 0.22173242270946503,
+     "conf": 0.9030637741088867
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Scott McTominay Scotland v Bolivia 6 June 2026-83.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scott_McTominay_Scotland_v_Bolivia_6_June_2026-83.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Scott_McTominay_Scotland_v_Bolivia_6_June_2026-83.jpg/500px-Scott_McTominay_Scotland_v_Bolivia_6_June_2026-83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Scott_McTominay_Scotland_v_Bolivia_6_June_2026-83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 16:18:22",
+   "object": "Scott McTominay Scotland v Bolivia 6 June 2026-83",
+   "desc": "Scott McTominay during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Scotland v Bolivia, 6 June 2026",
+    "Scott McTominay in 2026"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Scott McTominay",
+     "Scott McTominay by year",
+     "Scott McTominay in 2026"
+    ]
+   ],
+   "photoKey": "scottmctominayscotlandvbolivia6june202683",
+   "photoNumber": null,
+   "passed": [
+    "in \"Scott McTominay > Scott McTominay by year > Scott McTominay in 2026\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15, agreeing with its subcategory's year",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 54,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.526,
+     "sharp": 148,
+     "quality": null,
+     "lum": 96,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.5083926320075989,
+     "y": 0.14187589287757874,
+     "w": 0.11281782388687134,
+     "h": 0.07518237829208374,
+     "conf": 0.7419472932815552
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:44:33.125Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:59:59.192Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"scott mctominay\" filetype:bitmap filew:>499"
+  ],
+  "found": 148,
+  "removed": {
+   "already in his list, or already set aside there": 27,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 113,
+   "under 400 px, or very wide": 7
+  },
+  "added": 0,
+  "at": "2026-12-03T19:14:41.597Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 151,
+  "removed": {
+   "already in his lists": 30,
+   "description: another player's last name": 6,
+   "also in another person's category": 107,
+   "under 400 px, or very wide": 8
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:24:49.356Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "no standard-width thumbnail": 1,
+   "below the top level (turn, tilt, sharpness or face size)": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:59.759Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 3,
+  "listed": 151,
+  "removed": {
+   "file name: its name is about a club or a place, not him": 16,
+   "file name: a joining word": 5,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 1,
+   "already in his lists": 3,
+   "playing now: not dated 2020 or later": 23,
+   "under 400 px, or very wide": 7,
+   "description: another player's last name": 3,
+   "passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)": 2,
+   "face: more than one face": 39,
+   "face: no face": 31,
+   "face: profile: not facing the camera": 6,
+   "face: soft or blurred face": 4,
+   "face: low face confidence": 8,
+   "face match: not exactly one face found by the matcher": 1
+  },
+  "measured": 89,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:59:49.109Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T07:41:16.853Z"
+ }
+}

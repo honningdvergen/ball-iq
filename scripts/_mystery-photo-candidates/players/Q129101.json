@@ -1,0 +1,502 @@
+{
+ "id": "Q129101",
+ "name": "Davy Klaassen",
+ "era": "playing now",
+ "rank": 1813,
+ "category": "Davy Klaassen",
+ "categoriesOnRecord": [
+  "Davy Klaassen"
+ ],
+ "p18": [
+  "GAE - Ajax - 52788472780 (Davy Klaassen).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 15,
+  "under 400 px, or very wide": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Davy Klaassen"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Dnepr-Ajax (9), Davy Klaassen, Thulani Serero crop.jpg",
+   "another player's whole name",
+   "thulani serero"
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 11.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 36.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Dnepr-Ajax (9).jpg",
+   "its text names another player",
+   "\"anwar el ghazi\""
+  ],
+  [
+   "Netherlands national football team (51100879753).jpg",
+   "its text names another player",
+   "\"matthijs de ligt\""
+  ],
+  [
+   "GAE - Ajax - 52788472780.jpg",
+   "depicts: also in a category of another player (\"Steven Berghuis\")",
+   ""
+  ],
+  [
+   "GAE - Ajax - 52787515232.jpg",
+   "depicts: also in a category of another player (\"Edson Alvarez\")",
+   ""
+  ],
+  [
+   "GAE - Ajax - 52788527428.jpg",
+   "depicts: also in a category of another player (\"Steven Berghuis\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "GAE - Ajax - 52788472780 (Davy Klaassen).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788472780_(Davy_Klaassen).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/GAE_-_Ajax_-_52788472780_%28Davy_Klaassen%29.jpg/500px-GAE_-_Ajax_-_52788472780_%28Davy_Klaassen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 520,
+    "original": false
+   },
+   "original": {
+    "w": 809,
+    "h": 841,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/GAE_-_Ajax_-_52788472780_%28Davy_Klaassen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:19:07",
+   "object": "GAE - Ajax - 52788472780 (Davy Klaassen)",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Davy Klaassen",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Davy Klaassen"
+    ]
+   ],
+   "photoKey": "gaeajax52788472780davyklaassen",
+   "photoNumber": "52788472780",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "809 x 841: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Davy Klaassen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Davy_Klaassen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Davy_Klaassen.jpg/500px-Davy_Klaassen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1027,
+    "original": false
+   },
+   "original": {
+    "w": 1184,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Davy_Klaassen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-02-02 16:13:11",
+   "object": "Davy Klaassen",
+   "desc": "Der Fussballprofi Davy Klaassen im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen den 1.FC Nürnberg am 02.02.2019.",
+   "cats": [
+    "Davy Klaassen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Davy Klaassen"
+    ]
+   ],
+   "photoKey": "davyklaassen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Davy Klaassen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1184 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 12,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.122,
+     "sharp": 153,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.4884597659111023,
+     "y": 0.15686897933483124,
+     "w": 0.1504610776901245,
+     "h": 0.07327061891555786,
+     "conf": 0.8656763434410095
+    },
+    "crop": {
+     "x": 0.3684,
+     "y": 0.0971,
+     "s": 0.3582,
+     "side": 424,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "DavyKlaassen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DavyKlaassen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/DavyKlaassen.jpg/500px-DavyKlaassen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 836,
+    "original": false
+   },
+   "original": {
+    "w": 1952,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/DavyKlaassen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sportsfan77777",
+   "date": "2014-07-12 16:54:21",
+   "object": "DavyKlaassen",
+   "desc": "Davy Klaassen signing autographs after a friendly match against AaB in Rijnsburg",
+   "cats": [
+    "Davy Klaassen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Davy Klaassen"
+    ]
+   ],
+   "photoKey": "davyklaassen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Davy Klaassen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1952 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": 43,
+     "eyes": 2,
+     "noseOffset": 0.329,
+     "sharp": 1078,
+     "quality": null,
+     "lum": 123,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 112
+    },
+    "face": {
+     "x": 0.5506056547164917,
+     "y": 0.34152212738990784,
+     "w": 0.2248721718788147,
+     "h": 0.13450777530670166,
+     "conf": 0.7194734215736389
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "GAE - Ajax - 52787517687.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52787517687.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/GAE_-_Ajax_-_52787517687.jpg/500px-GAE_-_Ajax_-_52787517687.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/GAE_-_Ajax_-_52787517687.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 12:28:03",
+   "object": "GAE - Ajax - 52787517687",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Davy Klaassen",
+    "Gerrit Nauber",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Jamal Amofa",
+    "Jay Idzes",
+    "Number 6 on association football kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gaeajax52787517687",
+   "photoNumber": "52787517687",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 2667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "GAE - Ajax - 52787520572.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52787520572.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/GAE_-_Ajax_-_52787520572.jpg/500px-GAE_-_Ajax_-_52787520572.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/GAE_-_Ajax_-_52787520572.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:20:49",
+   "object": "GAE - Ajax - 52787520572",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Davy Klaassen",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Jay Idzes",
+    "Jumping in association football",
+    "Men jumping",
+    "Number 6 on association football kits",
+    "Philippe Rommens",
+    "Sander van der Eijk"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gaeajax52787520572",
+   "photoNumber": "52787520572",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 2667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:49:39.041Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q129101 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 1,
+   "also in another person's category": 3
+  },
+  "added": 2,
+  "at": "2026-12-04T22:48:28.134Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:37:10.863Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 1,
+  "best": "Davy Klaassen.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"davy klaassen\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "under 400 px, or very wide": 6,
+   "outside his category: his whole name not in its file name or title": 10
+  },
+  "added": 0,
+  "at": "2026-12-05T02:08:14.701Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:52.464Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 29,
+  "removed": {
+   "already in his lists": 13,
+   "also in another person's category": 10,
+   "under 400 px, or very wide": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:18:52.074Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:40:07.126Z"
+ }
+}

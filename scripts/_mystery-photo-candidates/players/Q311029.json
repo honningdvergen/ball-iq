@@ -1,0 +1,275 @@
+{
+ "id": "Q311029",
+ "name": "Alf Ramsey",
+ "era": "everyone else",
+ "rank": 1669,
+ "category": "Alf Ramsey",
+ "categoriesOnRecord": [
+  "Alf Ramsey"
+ ],
+ "p18": [
+  "Alf Ramsey (1969).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "art, by its name": 1,
+  "his whole name is not in its name or description": 1,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alf Ramsey"
+   ],
+   "files": 8,
+   "skipped": [
+    [
+     "Alf Ramsey Statue",
+     "art or objects (\"statue\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Engels voetbalelftal arriveert op Schiphol voor de wedstrijd tegen Nederlands el, Bestanddeelnr 922-9351.jpg",
+   "another player's last name",
+   "engels"
+  ],
+  [
+   "Engels voetbalelftal arriveert op Schiphol voor de wedstrijd tegen Nederlands el, Bestanddeelnr 922-9354.jpg",
+   "another player's last name",
+   "engels"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ramsey1969.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jack Charlton\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alf Ramsey (1969).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alf_Ramsey_(1969).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Alf_Ramsey_%281969%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 497,
+    "h": 612,
+    "original": true
+   },
+   "original": {
+    "w": 497,
+    "h": 612,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Alf_Ramsey_%281969%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Bert Verhoeff for Anefo",
+   "date": "1969-11-03",
+   "object": "Alf Ramsey (1969)",
+   "desc": "Alf Ramsey .",
+   "cats": [
+    "1969 at Amsterdam Airport Schiphol",
+    "Alf Ramsey",
+    "Black and white portrait photographs of men at bust length",
+    "Netherlands v England, 5 November 1969",
+    "Photographs by Bert Verhoeff at Schiphol Airport (1969)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alf Ramsey"
+    ]
+   ],
+   "photoKey": "alframsey1969",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15",
+    "497 x 612: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Sir Alf Ramsey Way - geograph.org.uk - 1305096.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sir_Alf_Ramsey_Way_-_geograph.org.uk_-_1305096.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Sir_Alf_Ramsey_Way_-_geograph.org.uk_-_1305096.jpg/500px-Sir_Alf_Ramsey_Way_-_geograph.org.uk_-_1305096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 428,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sir_Alf_Ramsey_Way_-_geograph.org.uk_-_1305096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Oxymoron",
+   "date": "2009-05-14",
+   "object": "Sir Alf Ramsey Way - geograph.org.uk - 1305096",
+   "desc": "Sir Alf Ramsey Way",
+   "cats": [
+    "Alf Ramsey",
+    "Exteriors of Portman Road",
+    "Gipping, Ipswich",
+    "May 2009 in Suffolk",
+    "Streets in Ipswich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alf Ramsey"
+    ]
+   ],
+   "photoKey": "siralframseywaygeographorguk1305096",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alf Ramsey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "640 x 428: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:40:36.795Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:32:40.699Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311029 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:36:45.127Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alf ramsey\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "art, by its name": 8,
+   "file name: another player's whole name": 1,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 3,
+   "outside his category: no date, or a date outside his playing years": 17,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:52:18.600Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:50.580Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 5,
+   "art, by its name": 1,
+   "dated outside his playing years ±1": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:13:05.952Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:57.130Z"
+ }
+}

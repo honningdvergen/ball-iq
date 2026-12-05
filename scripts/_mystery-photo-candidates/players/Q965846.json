@@ -1,0 +1,342 @@
+{
+ "id": "Q965846",
+ "name": "Papu Gómez",
+ "era": "stopped in 2015 or later",
+ "rank": 2154,
+ "category": "Alejandro Darío Gómez",
+ "categoriesOnRecord": [
+  "Alejandro Darío Gómez"
+ ],
+ "p18": [
+  "Papu Gómez 2022.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alejandro Darío Gómez"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "doubts": [
+  [
+   "Papu Gómez 2022.jpg",
+   "description: another player's last name",
+   "mario"
+  ],
+  [
+   "Argentina-Nigeria ((cropped).jpg",
+   "its text names another player",
+   "\"brian idowu\""
+  ],
+  [
+   "Argentina-Nigeria (2).jpg",
+   "its text names another player",
+   "\"brian idowu\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Papu Gomez 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Papu_Gomez_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Papu_Gomez_01.JPG/500px-Papu_Gomez_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 991,
+    "h": 1321,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Papu_Gomez_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2015-04-26 12:33:05",
+   "object": "Papu Gomez 01",
+   "desc": "Alejandro Darío \"Papu\" Gomez, calciatore argentino, con la maglia dell'Atalanta",
+   "cats": [
+    "Alejandro Darío Gómez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alejandro Darío Gómez"
+    ]
+   ],
+   "photoKey": "papugomez01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alejandro Darío Gómez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "991 x 1321: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 13,
+     "quality": null,
+     "lum": 163,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.43435120582580566,
+     "y": 0.08493578433990479,
+     "w": 0.11287921667098999,
+     "h": 0.08477543294429779,
+     "conf": 0.8277329206466675
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Alejandro Darío Gómez 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alejandro_Dar%C3%ADo_G%C3%B3mez_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alejandro_Dar%C3%ADo_G%C3%B3mez_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Alejandro_Dar%C3%ADo_G%C3%B3mez_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "РОМАН ШЕВЧУК",
+   "date": "2013-08-18",
+   "object": "Alejandro Darío Gómez 2013",
+   "desc": "Говерла 0:2 Металлист",
+   "cats": [
+    "2013-08-17 Hoverla Uzhhorod vs Metalist Kharkiv",
+    "Alejandro Darío Gómez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alejandro Darío Gómez"
+    ]
+   ],
+   "photoKey": "alejandrodariogomez2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alejandro Darío Gómez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "467 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Alejandro Gómez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alejandro_G%C3%B3mez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Alejandro_G%C3%B3mez.jpg/500px-Alejandro_G%C3%B3mez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Alejandro_G%C3%B3mez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "РОМАН ШЕВЧУК",
+   "date": "2014-04-14",
+   "object": "Alejandro Gómez",
+   "desc": "Металлист 1:0 Таврия",
+   "cats": [
+    "2014-04-13 Metalist Kharkiv vs Tavriya Simferopol",
+    "Alejandro Darío Gómez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "alejandrogomez",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "700 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.304,
+     "sharp": 1282,
+     "quality": null,
+     "lum": 109,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.4307664632797241,
+     "y": 0.18769624829292297,
+     "w": 0.20060604810714722,
+     "h": 0.200577974319458,
+     "conf": 0.753200888633728
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:15:31.966Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"papu gomez\" filetype:bitmap filew:>499",
+   "\"alejandro dario gomez\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T05:48:34.173Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:34:47.982Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 5,
+   "under 400 px, or very wide": 3,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:30:44.190Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "his whole name is not in its file name": 2,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:24:37.421Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q965846 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:18:11.446Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:29:16.248Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

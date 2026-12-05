@@ -1,0 +1,353 @@
+{
+ "id": "Q101073917",
+ "name": "Arsen Zakharyan",
+ "era": "everyone else",
+ "rank": 5831,
+ "category": "Arsen Zakharyan",
+ "categoriesOnRecord": [
+  "Arsen Zakharyan"
+ ],
+ "p18": [
+  "Arsen Zakharyan 2020.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Arsen Zakharyan"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Arsen Zakharyan 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsen_Zakharyan_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arsen_Zakharyan_2020.jpg/500px-Arsen_Zakharyan_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 1213,
+    "h": 1275,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Arsen_Zakharyan_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ФК \"Динамо\" Москва",
+   "date": "2020-09-13",
+   "object": "Arsen Zakharyan 2020",
+   "desc": "Arsen Zakharyan with FC Dynamo Moscow before the game against FC Rubin Kazan.",
+   "cats": [
+    "Arsen Zakharyan"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Arsen Zakharyan"
+    ]
+   ],
+   "photoKey": "arsenzakharyan2020",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1213 x 1275: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.174,
+     "sharp": 804,
+     "quality": null,
+     "lum": 87,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 159
+    },
+    "face": {
+     "x": 0.4396724998950958,
+     "y": 0.14540566504001617,
+     "w": 0.31729820370674133,
+     "h": 0.30148011445999146,
+     "conf": 0.8539866209030151
+    },
+    "crop": {
+     "x": 0.1643,
+     "y": 0,
+     "s": 0.7555,
+     "side": 916,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Arsen Zakharyan 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsen_Zakharyan_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Arsen_Zakharyan_2021.jpg/500px-Arsen_Zakharyan_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 663,
+    "h": 995,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Arsen_Zakharyan_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ФК \"Динамо\" Москва",
+   "date": "2021-05-16 00:03:33",
+   "object": "Arsen Zakharyan 2021",
+   "desc": "Арсен Захарян",
+   "cats": [
+    "Arsen Zakharyan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Arsen Zakharyan"
+    ]
+   ],
+   "photoKey": "arsenzakharyan2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Arsen Zakharyan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "663 x 995: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.278,
+     "sharp": 1635,
+     "quality": null,
+     "lum": 45,
+     "pitch": -14,
+     "faces": 1,
+     "facePx": 129
+    },
+    "face": {
+     "x": 0.2957167625427246,
+     "y": 0.12206906080245972,
+     "w": 0.2585420608520508,
+     "h": 0.17232665419578552,
+     "conf": 0.8355090618133545
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Arsen Zakharyan 2021 v Zenit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsen_Zakharyan_2021_v_Zenit.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Arsen_Zakharyan_2021_v_Zenit.jpg/500px-Arsen_Zakharyan_2021_v_Zenit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 671,
+    "original": false
+   },
+   "original": {
+    "w": 601,
+    "h": 807,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Arsen_Zakharyan_2021_v_Zenit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2021-12-12",
+   "object": "Arsen Zakharyan 2021 v Zenit",
+   "desc": "Arsen Zakharyan with FC Dynamo Moscow in a game against FC Zenit Saint Petersburg.",
+   "cats": [
+    "Arsen Zakharyan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Arsen Zakharyan"
+    ]
+   ],
+   "photoKey": "arsenzakharyan2021vzenit",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Arsen Zakharyan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "601 x 807: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.111,
+     "sharp": 1092,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.6523827314376831,
+     "y": 0.11001252382993698,
+     "w": 0.12794989347457886,
+     "h": 0.09534912556409836,
+     "conf": 0.7934929728507996
+    },
+    "crop": {
+     "x": 0.5469,
+     "y": 0.0323,
+     "s": 0.3046,
+     "side": 183,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:58:22.878Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:41:46.191Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "Arsen Zakharyan 2020.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"arsen zakharyan\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 13
+  },
+  "added": 0,
+  "at": "2026-12-04T06:29:13.018Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:32.861Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 3,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 12,
+   "face: lookingDown": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:54:34.558Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q101073917 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:59:16.356Z"
+ }
+}

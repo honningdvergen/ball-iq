@@ -1,0 +1,276 @@
+{
+ "id": "Q193221",
+ "name": "Gabriel Milito",
+ "era": "everyone else",
+ "rank": 1641,
+ "category": "Gabriel Milito",
+ "categoriesOnRecord": [
+  "Gabriel Milito"
+ ],
+ "p18": [
+  "Gabriel Milito.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 4,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gabriel Milito"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Gabrial Milito (L), Ricardo Quaresma, Portugal vs. Argentina, 9th February 2011.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Gabriel Milito (L), Helder Postiga (R) – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Gabriel Milito – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gabriel Milito.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Milito.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Gabriel_Milito.jpg/500px-Gabriel_Milito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 795,
+    "original": false
+   },
+   "original": {
+    "w": 1753,
+    "h": 2788,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gabriel_Milito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2011-02-09 23:16:19",
+   "object": "Gabriel Milito",
+   "desc": "Gabriel Milito lors d'un match amical Argentine - Portugal.",
+   "cats": [
+    "Gabriel Milito",
+    "Portugal - Argentina, 9 February 2011"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gabriel Milito"
+    ]
+   ],
+   "photoKey": "gabrielmilito",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1753 x 2788: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gabriel Milito 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Milito_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Gabriel_Milito_2011.jpg/500px-Gabriel_Milito_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 425,
+    "original": false
+   },
+   "original": {
+    "w": 944,
+    "h": 802,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Gabriel_Milito_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fanny Schertzer",
+   "date": "2011-02-09",
+   "object": "Gabriel Milito 2011",
+   "desc": "Gabriel Milito",
+   "cats": [
+    "Gabriel Milito"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Milito"
+    ]
+   ],
+   "photoKey": "gabrielmilito2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Milito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "944 x 802: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.121,
+     "sharp": 2771,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 115
+    },
+    "face": {
+     "x": 0.4825374186038971,
+     "y": 0.17641788721084595,
+     "w": 0.2302558720111847,
+     "h": 0.270845502614975,
+     "conf": 0.8718189597129822
+    },
+    "crop": {
+     "x": 0.2892,
+     "y": 0,
+     "s": 0.5482,
+     "side": 518,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:38:42.775Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:30:52.825Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Gabriel Milito 2011.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q193221 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T22:34:37.123Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gabriel milito\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:49:53.463Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:42.595Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 12,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 3,
+   "its text names another player": 1,
+   "a scene, by its text": 1,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:11:41.981Z",
+  "sharpFloor": 300
+ }
+}

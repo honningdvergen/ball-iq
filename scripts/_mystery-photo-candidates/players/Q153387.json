@@ -1,0 +1,182 @@
+{
+ "id": "Q153387",
+ "name": "Hasan Salihamidžić",
+ "era": "everyone else",
+ "rank": 1683,
+ "category": "Hasan Salihamidžić",
+ "categoriesOnRecord": [
+  "Hasan Salihamidžić"
+ ],
+ "p18": [
+  "Hasan Salihamidzic 2006.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hasan Salihamidžić"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "2019147193840 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1676 - B70I9975.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147193840 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1678 - B70I9977.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147193841 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1683 - B70I9982.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147193841 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1685 - B70I9984.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bosnia and Herzegovina national football team in 2002.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Persepolis VS Bayern Munich in 13 January 2006 Tehran 5.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hasan Salihamidžić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hasan_Salihamid%C5%BEi%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Hasan_Salihamid%C5%BEi%C4%87.jpg/500px-Hasan_Salihamid%C5%BEi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2304,
+    "h": 3072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hasan_Salihamid%C5%BEi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alex Schmitt",
+   "date": "2008-07-27 12:55:33",
+   "object": "Hasan Salihamidžić",
+   "desc": "Hasan Salihamidžić , Bosnian footballer, after the game between Juventus and Borussia Dortmund",
+   "cats": [
+    "Hasan Salihamidžić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hasan Salihamidžić"
+    ]
+   ],
+   "photoKey": "hasansalihamidzic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hasan Salihamidžić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "2304 x 3072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:41:42.789Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:34:20.258Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q153387 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:37:47.118Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hasan salihamidzic\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:53:42.584Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:52.976Z"
+ }
+}

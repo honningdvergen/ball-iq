@@ -1,0 +1,635 @@
+{
+ "id": "Q1085348",
+ "name": "Christoph Kramer",
+ "era": "stopped in 2015 or later",
+ "rank": 1723,
+ "category": "Christoph Kramer",
+ "categoriesOnRecord": [
+  "Christoph Kramer"
+ ],
+ "p18": [
+  "Christoph Kramer - 2022236201413 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4835 - B70I6845 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christoph Kramer"
+   ],
+   "files": 18,
+   "skipped": [
+    [
+     "Christoph Kramer - Champions for Charity 2022",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "1LIVE Krone 2014 Christoph Kramer und Freundlin Celine cropped.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "1LIVE Krone 2014 Christoph Kramer und Freundlin Celine.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (11).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (16) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (16).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (22).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (27).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Philipp Lahm lifts the 2014 FIFA World Cup.jpg",
+   "another player's whole name",
+   "philipp lahm"
+  ]
+ ],
+ "doubts": [
+  [
+   "Germany World Cup Champion - The 2014 FIFA World Cup Final 140713-8419-jikatu (14472409489).jpg",
+   "its text names another player",
+   "\"ron robert zieler\""
+  ],
+  [
+   "Zentrale Veranstaltung zu den Ratsbürgerentscheiden in den Kommunen 2026 22.jpg",
+   "description: another player's last name",
+   "vivian"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Christoph Kramer - 2022236201413 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4835 - B70I6845 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christoph_Kramer_-_2022236201413_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4835_-_B70I6845_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Christoph_Kramer_-_2022236201413_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4835_-_B70I6845_%28cropped%29.jpg/500px-Christoph_Kramer_-_2022236201413_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4835_-_B70I6845_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2437,
+    "h": 3252,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Christoph_Kramer_-_2022236201413_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4835_-_B70I6845_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Christoph Kramer - 2022236201413 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4835 - B70I6845 (cropped)",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Christoph Kramer - Champions for Charity 2022"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "christophkramer202223620141320220824championsforcharitysven1dxmkii4835b70i6845",
+   "photoNumber": "2022236201413",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2437 x 3252: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Christoph Kramer 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christoph_Kramer_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Christoph_Kramer_2015_%28cropped%29.jpg/500px-Christoph_Kramer_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 723,
+    "original": false
+   },
+   "original": {
+    "w": 1981,
+    "h": 2863,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Christoph_Kramer_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas Kriehn Photography from Menden (Halingen), Germany",
+   "date": "Taken on 9 August 2015 13:23",
+   "object": "Christoph Kramer 2015 (cropped)",
+   "desc": "Christoph Kramer at the Bayer 04 Leverkusen presentation before the 2015/16 season",
+   "cats": [
+    "Christoph Kramer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Kramer"
+    ]
+   ],
+   "photoKey": "christophkramer2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Kramer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1981 x 2863: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.023,
+     "sharp": 882,
+     "quality": null,
+     "lum": 201,
+     "faceShare": 0.64,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 320
+    },
+    "face": {
+     "x": 0.2310323566198349,
+     "y": 0.24823498725891113,
+     "w": 0.6403083205223083,
+     "h": 0.4428201913833618,
+     "conf": 0.7670460343360901
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0683,
+     "s": 1,
+     "side": 1981,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Christoph Kramer 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christoph_Kramer_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Christoph_Kramer_2015.jpg/500px-Christoph_Kramer_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Christoph_Kramer_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas Kriehn Photography from Menden (Halingen), Germany",
+   "date": "Taken on 9 August 2015 13:23",
+   "object": "Christoph Kramer 2015",
+   "desc": "Christoph Kramer at the Bayer 04 Leverkusen presentation before the 2015/16 season",
+   "cats": [
+    "Christoph Kramer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Kramer"
+    ]
+   ],
+   "photoKey": "christophkramer2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Kramer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3456 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 1287,
+     "quality": null,
+     "lum": 197,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 187
+    },
+    "face": {
+     "x": 0.18746674060821533,
+     "y": 0.3798198699951172,
+     "w": 0.3741379976272583,
+     "h": 0.3742980360984802,
+     "conf": 0.8082976937294006
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0748,
+     "s": 0.8908,
+     "side": 3079,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Christoph Kramer.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Christoph_Kramer.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Christoph_Kramer.JPG/500px-Christoph_Kramer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 671,
+    "original": false
+   },
+   "original": {
+    "w": 592,
+    "h": 795,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Christoph_Kramer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Agência Brasil",
+   "date": "2014-07-14 13:59:22",
+   "object": "Christoph Kramer",
+   "desc": "Christoph Kramer bei der Siegerehrung zum Weltmeister 2014",
+   "cats": [
+    "Christoph Kramer",
+    "Final of the 2014 FIFA World Cup",
+    "Germany national football team jersey (2014)",
+    "Male sportspeople with medals"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Kramer"
+    ]
+   ],
+   "photoKey": "christophkramer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Kramer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "592 x 795: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Christoph kramer frankfurter buchmesse 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christoph_kramer_frankfurter_buchmesse_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Christoph_kramer_frankfurter_buchmesse_2025.jpg/500px-Christoph_kramer_frankfurter_buchmesse_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 354,
+    "original": false
+   },
+   "original": {
+    "w": 3473,
+    "h": 2460,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Christoph_kramer_frankfurter_buchmesse_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Alexander Altenhof",
+   "date": "2025-10-19",
+   "object": "Christoph kramer frankfurter buchmesse 2025",
+   "desc": "Christoph Kramer (* 1991) on the Frankfurt Book Fair (Frankfurter Buchmesse), 2025",
+   "cats": [
+    "Christoph Kramer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Kramer"
+    ]
+   ],
+   "photoKey": "christophkramerfrankfurterbuchmesse2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Kramer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3473 x 2460: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.268,
+     "sharp": 1379,
+     "quality": null,
+     "lum": 153,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.44215548038482666,
+     "y": 0.212199866771698,
+     "w": 0.32580024003982544,
+     "h": 0.4601842761039734,
+     "conf": 0.7782281041145325
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Zentrale Veranstaltung zu den Ratsbürgerentscheiden in den Kommunen 2026 21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zentrale_Veranstaltung_zu_den_Ratsb%C3%BCrgerentscheiden_in_den_Kommunen_2026_21.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Zentrale_Veranstaltung_zu_den_Ratsb%C3%BCrgerentscheiden_in_den_Kommunen_2026_21.jpg/500px-Zentrale_Veranstaltung_zu_den_Ratsb%C3%BCrgerentscheiden_in_den_Kommunen_2026_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 550,
+    "original": false
+   },
+   "original": {
+    "w": 2582,
+    "h": 2840,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Zentrale_Veranstaltung_zu_den_Ratsb%C3%BCrgerentscheiden_in_den_Kommunen_2026_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nicola",
+   "date": "2026-04-19",
+   "object": "Zentrale Veranstaltung zu den Ratsbürgerentscheiden in den Kommunen 2026 21",
+   "desc": "v.l.n.r.: Britta Heidemann, Sebastian Schulte, Christoph Kramer",
+   "cats": [
+    "Britta Heidemann in 2026",
+    "Christoph Kramer",
+    "Files by User:Nicola/Olympia",
+    "Hauskamera Lokal K (2026)",
+    "Sebastian Schulte",
+    "Zentrale Veranstaltung zu den Ratsbürgerentscheiden in den Kommunen 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Kramer"
+    ]
+   ],
+   "photoKey": "zentraleveranstaltungzudenratsburgerentscheidenindenkommunen202621",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Kramer\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2582 x 2840: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Zentrale Veranstaltung zu den Ratsbürgerentscheiden in den Kommunen 2026 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zentrale_Veranstaltung_zu_den_Ratsb%C3%BCrgerentscheiden_in_den_Kommunen_2026_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Zentrale_Veranstaltung_zu_den_Ratsb%C3%BCrgerentscheiden_in_den_Kommunen_2026_04.jpg/500px-Zentrale_Veranstaltung_zu_den_Ratsb%C3%BCrgerentscheiden_in_den_Kommunen_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 1282,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Zentrale_Veranstaltung_zu_den_Ratsb%C3%BCrgerentscheiden_in_den_Kommunen_2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nicola",
+   "date": "2026-04-20",
+   "object": "Zentrale Veranstaltung zu den Ratsbürgerentscheiden in den Kommunen 2026 04",
+   "desc": "Christoph Kramer, Sportmoderator und Fußballspieler",
+   "cats": [
+    "Christoph Kramer",
+    "Files by User:Nicola/Olympia",
+    "Hauskamera Lokal K (2026)",
+    "Zentrale Veranstaltung zu den Ratsbürgerentscheiden in den Kommunen 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Kramer"
+    ]
+   ],
+   "photoKey": "zentraleveranstaltungzudenratsburgerentscheidenindenkommunen202604",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Kramer\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "960 x 1282: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 1424,
+     "quality": null,
+     "lum": 133,
+     "faceShare": 0.448,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 224
+    },
+    "face": {
+     "x": 0.24644339084625244,
+     "y": 0.23180802166461945,
+     "w": 0.44849514961242676,
+     "h": 0.3356616497039795,
+     "conf": 0.9062161445617676
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 960,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:44:18.890Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:40:54.197Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 3,
+  "clean": 3,
+  "best": "Christoph Kramer 2015.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1085348 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T22:40:47.199Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:16.237Z"
+ }
+}

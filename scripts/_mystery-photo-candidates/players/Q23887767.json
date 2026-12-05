@@ -1,0 +1,374 @@
+{
+ "id": "Q23887767",
+ "name": "Axel Disasi",
+ "era": "playing now",
+ "rank": 3040,
+ "category": "Axel Disasi",
+ "categoriesOnRecord": [
+  "Axel Disasi"
+ ],
+ "p18": [
+  "AxelDisasi.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Axel Disasi"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Axel Disasi and Raúl Jiménez 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Axel Disasi and Samuel Chukwueze 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Axel Disasi and Samuel Chukwueze 04032026 (2).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "AxelDisasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AxelDisasi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/AxelDisasi.jpg/500px-AxelDisasi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1298,
+    "h": 1734,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/AxelDisasi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ksiamon",
+   "date": "2019-09-01",
+   "object": "AxelDisasi",
+   "desc": "Axel Disasi, le 1er septembre 2019, avant Reims - Lille, Ligue 1.",
+   "cats": [
+    "Axel Disasi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Axel Disasi"
+    ]
+   ],
+   "photoKey": "axeldisasi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1298 x 1734: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -38,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.393,
+     "sharp": 436,
+     "quality": null,
+     "lum": 195,
+     "pitch": -14,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.27343830466270447,
+     "y": 0.21897561848163605,
+     "w": 0.333408385515213,
+     "h": 0.24957169592380524,
+     "conf": 0.7784680724143982
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "AxelDisasi (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AxelDisasi_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/AxelDisasi_%28cropped%29.jpg/500px-AxelDisasi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1298,
+    "h": 1732,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/AxelDisasi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ksiamon",
+   "date": "2019-09-01",
+   "object": "AxelDisasi (cropped)",
+   "desc": "Axel Disasi, le 1er septembre 2019, avant Reims - Lille, Ligue 1.",
+   "cats": [
+    "Axel Disasi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Axel Disasi"
+    ]
+   ],
+   "photoKey": "axeldisasi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Axel Disasi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1298 x 1732: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.367,
+     "sharp": 438,
+     "quality": null,
+     "lum": 195,
+     "pitch": -13,
+     "faces": 1,
+     "facePx": 169
+    },
+    "face": {
+     "x": 0.27158963680267334,
+     "y": 0.2171170860528946,
+     "w": 0.3372071385383606,
+     "h": 0.25279271602630615,
+     "conf": 0.7859069108963013
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Axel Disasi 04032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Axel_Disasi_04032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Axel_Disasi_04032026_%281%29.jpg/500px-Axel_Disasi_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 861,
+    "original": false
+   },
+   "original": {
+    "w": 1678,
+    "h": 2890,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Axel_Disasi_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-04 19:32:35",
+   "object": "Axel Disasi 04032026 (1)",
+   "desc": "Axel Disasi looking on during the match between Fulham and West Ham United.",
+   "cats": [
+    "Axel Disasi",
+    "Fulham v West Ham United, 4 March 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Axel Disasi"
+    ]
+   ],
+   "photoKey": "axeldisasi040320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Axel Disasi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1678 x 2890: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Axel Disasi 04032026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Axel_Disasi_04032026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Axel_Disasi_04032026_%282%29.jpg/500px-Axel_Disasi_04032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Axel_Disasi_04032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-04 20:39:16",
+   "object": "Axel Disasi 04032026 (2)",
+   "desc": "Axel Disasi looking on during the match between Fulham and West Ham United.",
+   "cats": [
+    "Axel Disasi",
+    "Fulham v West Ham United, 4 March 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Axel Disasi"
+    ]
+   ],
+   "photoKey": "axeldisasi040320262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Axel Disasi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:38:51.638Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:37:48.351Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"axel disasi\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T05:57:44.671Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:35:37.651Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 7,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1,
+   "not sharp enough (under 600)": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:47:07.779Z",
+  "sharpFloor": 600
+ }
+}

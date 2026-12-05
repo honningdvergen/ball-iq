@@ -1,0 +1,274 @@
+{
+ "id": "Q620792",
+ "name": "Aleix Vidal",
+ "era": "stopped in 2015 or later",
+ "rank": 1371,
+ "category": "Aleix Vidal",
+ "categoriesOnRecord": [
+  "Aleix Vidal"
+ ],
+ "p18": [
+  "2015 UEFA Super Cup 40.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aleix Vidal"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Aleix Vidal - 2015 UEFA Super Cup - Barcelona vs Sevilla.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aleix Vidal 2013 Catalonia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleix_Vidal_2013_Catalonia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aleix_Vidal_2013_Catalonia.jpg/500px-Aleix_Vidal_2013_Catalonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 621,
+    "original": false
+   },
+   "original": {
+    "w": 1214,
+    "h": 1508,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Aleix_Vidal_2013_Catalonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier Rondón Medina",
+   "date": "2013-12-30 20:20:54",
+   "object": "Aleix Vidal 2013 Catalonia",
+   "desc": "Spanish football player Aleix Vidal during friendly match Catalonia vs. Cape Verde",
+   "cats": [
+    "Aleix Vidal",
+    "Catalonia - Cape Verde, 30 Dec 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleix Vidal"
+    ]
+   ],
+   "photoKey": "aleixvidal2013catalonia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleix Vidal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1214 x 1508: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.112,
+     "sharp": 166,
+     "quality": null,
+     "lum": 130,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.6033217906951904,
+     "y": 0.0836133360862732,
+     "w": 0.1157599687576294,
+     "h": 0.09317076206207275,
+     "conf": 0.8303931951522827
+    },
+    "crop": {
+     "x": 0.5476,
+     "y": 0.0076,
+     "s": 0.2756,
+     "side": 335,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 7,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Sevillia-Zenit (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sevillia-Zenit_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sevillia-Zenit_%2810%29.jpg/500px-Sevillia-Zenit_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 805,
+    "original": false
+   },
+   "original": {
+    "w": 628,
+    "h": 1011,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Sevillia-Zenit_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-04-16 22:09:34",
+   "object": "Sevillia-Zenit (10)",
+   "desc": "16.04.2015. Испания, Севилья, стадион «Эстадио Рамон Санчес Писхуан». Лига Европы УЕФА 2014/2015, 1/4 финала, «Севилья» — «Зенит». На снимке Aleix Vidal.",
+   "cats": [
+    "Aleix Vidal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleix Vidal"
+    ]
+   ],
+   "photoKey": "sevilliazenit10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleix Vidal\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "628 x 1011: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.077,
+     "sharp": 285,
+     "quality": null,
+     "lum": 70,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.32677173614501953,
+     "y": 0.06523193418979645,
+     "w": 0.14319109916687012,
+     "h": 0.08891761302947998,
+     "conf": 0.8653686046600342
+    },
+    "crop": {
+     "x": 0.2177,
+     "y": 0,
+     "s": 0.3409,
+     "side": 214,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:27:42.471Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:27:32.158Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 0,
+  "best": "Sevillia-Zenit (10).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q620792 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:19:49.016Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aleix vidal\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 25,
+   "outside his category: no football word in its categories or text": 6,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:35:44.020Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:34.509Z"
+ }
+}

@@ -1,0 +1,626 @@
+{
+ "id": "Q159057",
+ "name": "Mark Schwarzer",
+ "era": "stopped in 2015 or later",
+ "rank": 740,
+ "category": "Mark Schwarzer",
+ "categoriesOnRecord": [
+  "Mark Schwarzer"
+ ],
+ "p18": [
+  "Mark Schwarzer.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mark Schwarzer"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Middlesbrough West Ham FA Cup semi-final 2006.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Paintsil, Hughes and Schwarzer.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "LukeYoung MarkSchwarzer.jpg",
+   "its text names another player",
+   "\"luke young\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mark Schwarzer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Schwarzer.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Mark_Schwarzer.jpg/500px-Mark_Schwarzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 486,
+    "original": false
+   },
+   "original": {
+    "w": 823,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Mark_Schwarzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kevin Airs",
+   "date": "2008-05-22",
+   "object": "Mark Schwarzer",
+   "desc": "Mark Schwarzer at FFA dinner.",
+   "cats": [
+    "Mark Schwarzer"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mark Schwarzer"
+    ]
+   ],
+   "photoKey": "markschwarzer",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "823 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.047,
+     "sharp": 1181,
+     "quality": null,
+     "lum": 94,
+     "faceShare": 0.496,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 241
+    },
+    "face": {
+     "x": 0.250519722700119,
+     "y": 0.19937251508235931,
+     "w": 0.48228582739830017,
+     "h": 0.4960950016975403,
+     "conf": 0.835162878036499
+    },
+    "crop": {
+     "x": 0.0262,
+     "y": 0,
+     "s": 0.9721,
+     "side": 800,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "SchwarzerM.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:SchwarzerM.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/SchwarzerM.JPG/500px-SchwarzerM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 968,
+    "h": 1290,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/SchwarzerM.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "27 August 2009",
+   "object": "SchwarzerM",
+   "desc": "Mark Schwarzer as a player of Fulham F.C.",
+   "cats": [
+    "Mark Schwarzer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Schwarzer"
+    ]
+   ],
+   "photoKey": "schwarzerm",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Schwarzer\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "968 x 1290: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Chelsea Schwarzer.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_Schwarzer.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Chelsea_Schwarzer.JPG/500px-Chelsea_Schwarzer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 844,
+    "original": false
+   },
+   "original": {
+    "w": 733,
+    "h": 1237,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Chelsea_Schwarzer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-26 21:00:23",
+   "object": "Chelsea Schwarzer",
+   "desc": "Mark Schwarzer @ Champ League match",
+   "cats": [
+    "Mark Schwarzer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Schwarzer"
+    ]
+   ],
+   "photoKey": "chelseaschwarzer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Schwarzer\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "733 x 1237: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "MarkSch.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:MarkSch.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/MarkSch.JPG/500px-MarkSch.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 698,
+    "original": false
+   },
+   "original": {
+    "w": 765,
+    "h": 1068,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/MarkSch.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "27 August 2009",
+   "object": "MarkSch",
+   "desc": "Mark Schwarzer as a player of Fulham F.C.",
+   "cats": [
+    "Mark Schwarzer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Schwarzer"
+    ]
+   ],
+   "photoKey": "marksch",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Schwarzer\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "765 x 1068: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.436,
+     "sharp": 735,
+     "quality": null,
+     "lum": 126,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 263
+    },
+    "face": {
+     "x": 0.03691290318965912,
+     "y": 0.1813001185655594,
+     "w": 0.5259390473365784,
+     "h": 0.3767487406730652,
+     "conf": 0.7903964519500732
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Mark Schwarzer-Australia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Schwarzer-Australia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Mark_Schwarzer-Australia.jpg/500px-Mark_Schwarzer-Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 522,
+    "original": false
+   },
+   "original": {
+    "w": 766,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Mark_Schwarzer-Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2010-10-09",
+   "object": "Mark Schwarzer-Australia",
+   "desc": "Mark Schwarzer representing the Australian national football team against Paraguay at the Sydney Football Stadium.",
+   "cats": [
+    "Mark Schwarzer",
+    "Number 1 on association football goalkeeper kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Schwarzer"
+    ]
+   ],
+   "photoKey": "markschwarzeraustralia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Schwarzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "766 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.264,
+     "sharp": 97,
+     "quality": null,
+     "lum": 122,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.5369395613670349,
+     "y": 0.07932968437671661,
+     "w": 0.1034589409828186,
+     "h": 0.09904065728187561,
+     "conf": 0.7662041187286377
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "MarkSchwarzer.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:MarkSchwarzer.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/MarkSchwarzer.JPG/500px-MarkSchwarzer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1097,
+    "original": false
+   },
+   "original": {
+    "w": 573,
+    "h": 1257,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/MarkSchwarzer.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "27 August 2009",
+   "object": "MarkSchwarzer",
+   "desc": "Mark Schwarzer warming up for Fulham F.C.",
+   "cats": [
+    "Mark Schwarzer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Schwarzer"
+    ]
+   ],
+   "photoKey": "markschwarzer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Schwarzer\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "573 x 1257: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.036,
+     "sharp": 291,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.28494638204574585,
+     "y": 0.05541246384382248,
+     "w": 0.21713787317276,
+     "h": 0.0989714041352272,
+     "conf": 0.8974283933639526
+    },
+    "crop": {
+     "x": 0.1383,
+     "y": 0,
+     "s": 0.517,
+     "side": 296,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "Mark Schwartzer, Fulham.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Schwartzer,_Fulham.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Mark_Schwartzer%2C_Fulham.jpg/500px-Mark_Schwartzer%2C_Fulham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 598,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Mark_Schwartzer%2C_Fulham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick",
+   "date": "2009-04-09 16:03:02",
+   "object": "Mark Schwartzer, Fulham",
+   "desc": "Mark Schwartzer, goalkeeper of Fulham F.C",
+   "cats": [
+    "Mark Schwarzer",
+    "Number 1 on association football goalkeeper kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "markschwartzerfulham",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "800 x 598: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T15:53:23.120Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q159057 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 1,
+  "at": "2026-12-04T21:33:51.467Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:53:37.594Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 2,
+  "clean": 0,
+  "best": "Mark Schwarzer.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mark schwarzer\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "shown for another player": 1,
+   "file name: another player's whole name": 1,
+   "file name: a joining word": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:51:48.186Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:09.480Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 11,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:37:19.547Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:28:29.078Z"
+ }
+}

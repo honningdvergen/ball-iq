@@ -1,0 +1,313 @@
+{
+ "id": "Q313911",
+ "name": "Luuk de Jong",
+ "era": "stopped in 2015 or later",
+ "rank": 841,
+ "category": "Luuk de Jong",
+ "categoriesOnRecord": [
+  "Luuk de Jong"
+ ],
+ "p18": [
+  "Zenit-PSV (6).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luuk de Jong"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "De Jong V.d. Wiel NL 2011.jpg",
+   "another player's last name",
+   "wiel"
+  ]
+ ],
+ "doubts": [
+  [
+   "20160604 AUT NED 9346.jpg",
+   "its text names another player",
+   "\"aleksandar dragovic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zenit-PSV (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-PSV_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Zenit-PSV_%286%29.jpg/500px-Zenit-PSV_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 695,
+    "original": false
+   },
+   "original": {
+    "w": 716,
+    "h": 995,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Zenit-PSV_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-02-26 20:16:35",
+   "object": "Zenit-PSV (6)",
+   "desc": "Luuk de Jong",
+   "cats": [
+    "Luuk de Jong"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Luuk de Jong"
+    ]
+   ],
+   "photoKey": "zenitpsv6",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "716 x 995: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.224,
+     "sharp": 256,
+     "quality": null,
+     "lum": 82,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.6062831878662109,
+     "y": 0.05550545081496239,
+     "w": 0.14150279760360718,
+     "h": 0.10182493925094604,
+     "conf": 0.9236533641815186
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "LuukDeJong.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LuukDeJong.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/LuukDeJong.jpg/500px-LuukDeJong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 702,
+    "original": false
+   },
+   "original": {
+    "w": 755,
+    "h": 1060,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/LuukDeJong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fakwes",
+   "date": "2010-07-18",
+   "object": "LuukDeJong",
+   "desc": "FC Twente player Luuk de Jong",
+   "cats": [
+    "Luuk de Jong"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luuk de Jong"
+    ]
+   ],
+   "photoKey": "luukdejong",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luuk de Jong\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "755 x 1060: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Luuk de Jong tegen Kazan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luuk_de_Jong_tegen_Kazan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Luuk_de_Jong_tegen_Kazan.jpg/500px-Luuk_de_Jong_tegen_Kazan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 413,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 528,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Luuk_de_Jong_tegen_Kazan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 1.0",
+   "author": "Vladimir Maiorov",
+   "date": "2009-08-27",
+   "object": "Luuk de Jong tegen Kazan",
+   "desc": "FC Twente in UEFA Europa League round of 32 match against FC Rubin Kazan",
+   "cats": [
+    "Luuk de Jong",
+    "Rubin Kazan v FC Twente, 17 February 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luuk de Jong"
+    ]
+   ],
+   "photoKey": "luukdejongtegenkazan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luuk de Jong\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "640 x 528: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:01:49.779Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:17:19.835Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q313911 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T21:44:08.830Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luuk de jong\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: a joining word": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:00:00.254Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:50.761Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:29:37.085Z"
+ }
+}

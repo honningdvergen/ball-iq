@@ -1,0 +1,570 @@
+{
+ "id": "Q1190731",
+ "name": "Ilian Stoyanov",
+ "era": "everyone else",
+ "rank": 2005,
+ "category": "Ilian Stoyanov",
+ "categoriesOnRecord": [
+  "Ilian Stoyanov"
+ ],
+ "p18": [
+  "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-5.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ilian Stoyanov"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-5.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-5.jpg/500px-Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 811,
+    "original": false
+   },
+   "original": {
+    "w": 1935,
+    "h": 3138,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": "2010-06-20",
+   "object": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-5",
+   "desc": "Bulgarian Ilian Stoyanov as player of Sanfrecce Hiroshima (Japan) shortly before an international pre-season friendly on 20 June 2010 against Kapfenberger SV from Austria at the football ground of LAC-Linden in Leibnitz (Styria / Austria)",
+   "cats": [
+    "Ilian Stoyanov",
+    "Kapfenberg vs Sanfrecce Hiroshima 20. 6. 2010"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ilian Stoyanov"
+    ]
+   ],
+   "photoKey": "kapfenbergsanfreccehiroshima20100620ilianstoyanov5",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1935 x 3138: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.04,
+     "sharp": 393,
+     "quality": null,
+     "lum": 167,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 193
+    },
+    "face": {
+     "x": 0.06554290652275085,
+     "y": 0.16272544860839844,
+     "w": 0.3860781788825989,
+     "h": 0.23807448148727417,
+     "conf": 0.8891253471374512
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9192,
+     "side": 1779,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ilian Stoyanov (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilian_Stoyanov_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ilian_Stoyanov_%28cropped%29.jpg/500px-Ilian_Stoyanov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 520,
+    "original": false
+   },
+   "original": {
+    "w": 1155,
+    "h": 1202,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ilian_Stoyanov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": "2010-06-20",
+   "object": "Ilian Stoyanov (cropped)",
+   "desc": "ja:イリアン・ストヤノフ用に肖像権侵害に当たる部分を切り取り",
+   "cats": [
+    "Ilian Stoyanov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ilian Stoyanov"
+    ]
+   ],
+   "photoKey": "ilianstoyanov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ilian Stoyanov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1155 x 1202: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -10,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.087,
+     "sharp": 550,
+     "quality": null,
+     "lum": 160,
+     "faceShare": 0.452,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 226
+    },
+    "face": {
+     "x": 0.28048616647720337,
+     "y": 0.265738844871521,
+     "w": 0.45215898752212524,
+     "h": 0.4349256753921509,
+     "conf": 0.8451859354972839
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1155,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-1.jpg/500px-Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1064,
+    "original": false
+   },
+   "original": {
+    "w": 1154,
+    "h": 2455,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": "2010-06-20",
+   "object": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-1",
+   "desc": "Bulgarian Ilian Stoyanov as player of Sanfrecce Hiroshima (Japan) shortly before an international pre-season friendly on 20 June 2010 against Kapfenberger SV from Austria at the football ground of LAC-Linden in Leibnitz (Styria / Austria)",
+   "cats": [
+    "Ilian Stoyanov",
+    "Kapfenberg vs Sanfrecce Hiroshima 20. 6. 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ilian Stoyanov"
+    ]
+   ],
+   "photoKey": "kapfenbergsanfreccehiroshima20100620ilianstoyanov1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ilian Stoyanov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1154 x 2455: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.143,
+     "sharp": 187,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.42,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.4008459448814392,
+     "y": 0.16980096697807312,
+     "w": 0.16008740663528442,
+     "h": 0.07521778345108032,
+     "conf": 0.8271095752716064
+    },
+    "crop": {
+     "x": 0.2647,
+     "y": 0.1084,
+     "s": 0.3812,
+     "side": 440,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 16,
+    "rank": 3
+   }
+  },
+  {
+   "order": 4,
+   "file": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-2.jpg/500px-Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1157,
+    "original": false
+   },
+   "original": {
+    "w": 1444,
+    "h": 3342,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": "2010-06-20",
+   "object": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-2",
+   "desc": "Bulgarian Ilian Stoyanov as player of Sanfrecce Hiroshima (Japan) shortly before an international pre-season friendly on 20 June 2010 against Kapfenberger SV from Austria at the football ground of LAC-Linden in Leibnitz (Styria / Austria)",
+   "cats": [
+    "Ilian Stoyanov",
+    "Kapfenberg vs Sanfrecce Hiroshima 20. 6. 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ilian Stoyanov"
+    ]
+   ],
+   "photoKey": "kapfenbergsanfreccehiroshima20100620ilianstoyanov2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ilian Stoyanov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1444 x 3342: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-3.jpg/500px-Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 907,
+    "original": false
+   },
+   "original": {
+    "w": 1793,
+    "h": 3251,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": "2010-06-20",
+   "object": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-3",
+   "desc": "Bulgarian Ilian Stoyanov as player of Sanfrecce Hiroshima (Japan) shortly before an international pre-season friendly on 20 June 2010 against Kapfenberger SV from Austria at the football ground of LAC-Linden in Leibnitz (Styria / Austria)",
+   "cats": [
+    "Ilian Stoyanov",
+    "Kapfenberg vs Sanfrecce Hiroshima 20. 6. 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ilian Stoyanov"
+    ]
+   ],
+   "photoKey": "kapfenbergsanfreccehiroshima20100620ilianstoyanov3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ilian Stoyanov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1793 x 3251: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-4.jpg/500px-Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 911,
+    "original": false
+   },
+   "original": {
+    "w": 1900,
+    "h": 3463,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": "2010-06-20",
+   "object": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-4",
+   "desc": "Bulgarian Ilian Stoyanov as player of Sanfrecce Hiroshima (Japan) shortly before an international pre-season friendly on 20 June 2010 against Kapfenberger SV from Austria at the football ground of LAC-Linden in Leibnitz (Styria / Austria)",
+   "cats": [
+    "Ilian Stoyanov",
+    "Kapfenberg vs Sanfrecce Hiroshima 20. 6. 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ilian Stoyanov"
+    ]
+   ],
+   "photoKey": "kapfenbergsanfreccehiroshima20100620ilianstoyanov4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ilian Stoyanov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1900 x 3463: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.297,
+     "sharp": 522,
+     "quality": null,
+     "lum": 136,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.4795941114425659,
+     "y": 0.10167830437421799,
+     "w": 0.2126164436340332,
+     "h": 0.11671321839094162,
+     "conf": 0.767313539981842
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-6.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-6.jpg/500px-Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 2626,
+    "h": 3427,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Kapfenberg-sanfrecce_hiroshima-20100620-ilian-stoyanov-6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": "2010-06-20",
+   "object": "Kapfenberg-sanfrecce hiroshima-20100620-ilian-stoyanov-6",
+   "desc": "Bulgarian Ilian Stoyanov as player of Sanfrecce Hiroshima (Japan) shortly before an international pre-season friendly on 20 June 2010 against Kapfenberger SV from Austria at the football ground of LAC-Linden in Leibnitz (Styria / Austria)",
+   "cats": [
+    "Ilian Stoyanov",
+    "Kapfenberg vs Sanfrecce Hiroshima 20. 6. 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ilian Stoyanov"
+    ]
+   ],
+   "photoKey": "kapfenbergsanfreccehiroshima20100620ilianstoyanov6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ilian Stoyanov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2626 x 3427: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T17:05:41.743Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:05:10.286Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 3,
+  "clean": 1,
+  "best": "Ilian Stoyanov (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1190731 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T23:04:05.278Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:36:01.703Z"
+ }
+}

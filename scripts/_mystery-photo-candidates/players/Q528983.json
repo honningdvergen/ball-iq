@@ -1,0 +1,358 @@
+{
+ "id": "Q528983",
+ "name": "Ashley Williams",
+ "era": "stopped in 2015 or later",
+ "rank": 1981,
+ "category": "Ashley Williams",
+ "categoriesOnRecord": [
+  "Ashley Williams"
+ ],
+ "p18": [
+  "AUT vs. WAL 2016-10-06 (128).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 20,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 25
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ashley Williams"
+   ],
+   "files": 54,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Andrey Arshavin vs Swansea.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ashley Williams, Gareth Bale.jpg",
+   "another player's whole name",
+   "gareth bale"
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (006).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (067).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (068).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (100).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (110).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (127).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (128).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (129).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (130).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (131).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (132).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (133).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (134).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (139).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (180).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Joe Allen, Mikel Arteta & Ashley Wlliams.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Marcel Sabitzer of Austria ahead of Welsh defenders Ashley Williams and Neil Taylor.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Marcel Sabitzer of Austria vs Ashley Williams of Wales.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Scott Sinclair Swansea City warm up vs Arsenal 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Wayne Rooney (3) - Everton Football Club.png",
+   "another player's whole name",
+   "wayne rooney"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ashley Williams 2011.jpg",
+   "its text names another player",
+   "\"neil taylor\""
+  ],
+  [
+   "Ashley Williams 2016.jpg",
+   "its text names another player",
+   "\"gareth bale\""
+  ],
+  [
+   "Welsh starting team for match against Austria 2016-10-06.jpg",
+   "its text names another player",
+   "\"ernst happel\""
+  ],
+  [
+   "Ashley Williams at Every Day premiere.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ashley Williams (actress)\")"
+  ],
+  [
+   "Ashley Williams 2011 (facecrop).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ashley Williams (actress)\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ashley Williams - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ashley_Williams_-_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ashley_Williams_-_2.jpg/500px-Ashley_Williams_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 549,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ashley_Williams_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2010-04-03 16:22",
+   "object": "Ashley Williams - 2",
+   "desc": "03/04/10 Cardiff V Swansea, Chamionship, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Ashley Williams"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ashley Williams"
+    ]
+   ],
+   "photoKey": "ashleywilliams2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ashley Williams\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "534 x 586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -59,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.642,
+     "sharp": 6,
+     "quality": null,
+     "lum": 130,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.4349748492240906,
+     "y": 0.08468002080917358,
+     "w": 0.09406840801239014,
+     "h": 0.0856654942035675,
+     "conf": 0.842873215675354
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:04:35.830Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:03:36.594Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q528983 filetype:bitmap filew:>499",
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 24,
+   "it depicts another player too": 13
+  },
+  "added": 0,
+  "at": "2026-12-04T23:02:27.464Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ashley williams\" filetype:bitmap filew:>499"
+  ],
+  "found": 82,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "file name: a joining word": 5,
+   "file name: another player's last name": 1,
+   "file name: another player's whole name": 2,
+   "also in another person's category": 2,
+   "outside his category: his whole name not in its file name or title": 38,
+   "under 400 px, or very wide": 5,
+   "licence or author": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:23:15.912Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:48.179Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 54,
+  "removed": {
+   "already in his lists": 26,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 25
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:26:33.298Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 5,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: profile: not facing the camera": 1,
+   "below the top level (turn, tilt, sharpness or face size)": 1,
+   "face: crop: tight": 1,
+   "face: lookingDown": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:42:21.260Z"
+ }
+}

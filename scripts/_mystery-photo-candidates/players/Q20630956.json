@@ -1,0 +1,620 @@
+{
+ "id": "Q20630956",
+ "name": "Ritsu Dōan",
+ "era": "playing now",
+ "rank": 803,
+ "category": "Ritsu Doan",
+ "categoriesOnRecord": [
+  "Ritsu Doan"
+ ],
+ "p18": [
+  "Ritsu Doan 20191301 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 16
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ritsu Doan"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (4).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (6).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Vietnam vs. Japan AFC Asian Cup 2019 18.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Vietnam vs. Japan AFC Asian Cup 2019 27.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Vietnam vs. Japan AFC Asian Cup 2019 5.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ritsu Dōan 2024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ritsu_D%C5%8Dan_2024_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ritsu_D%C5%8Dan_2024_%28cropped%29.jpg/500px-Ritsu_D%C5%8Dan_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 578,
+    "original": false
+   },
+   "original": {
+    "w": 823,
+    "h": 951,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Ritsu_D%C5%8Dan_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2024-01-01 13:20:51",
+   "object": "Ritsu Dōan 2024 (cropped)",
+   "desc": "2024年1月1日、東京都新宿区の国立競技場で行われた、サッカー男子日本代表対タイ代表の国際親善試合、試合前練習の 堂安律",
+   "cats": [
+    "Japan vs. Thailand, International Friendly Match 2024.1.1",
+    "Ritsu Doan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ritsu Doan"
+    ]
+   ],
+   "photoKey": "ritsudoan2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ritsu Doan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "823 x 951: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -51,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.457,
+     "sharp": 852,
+     "quality": null,
+     "lum": 99,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 122
+    },
+    "face": {
+     "x": 0.2367001175880432,
+     "y": 0.1686132848262787,
+     "w": 0.24458461999893188,
+     "h": 0.2116571068763733,
+     "conf": 0.8211625814437866
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ritsudoanfcgroningen (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ritsudoanfcgroningen_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ritsudoanfcgroningen_%28cropped%29.jpg/500px-Ritsudoanfcgroningen_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 589,
+    "original": false
+   },
+   "original": {
+    "w": 852,
+    "h": 1003,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Ritsudoanfcgroningen_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rickazio",
+   "date": "2019-07-28 16:01:35",
+   "object": "Ritsudoanfcgroningen (cropped)",
+   "desc": "Ritsu Doan at FC Groningen",
+   "cats": [
+    "Ritsu Doan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ritsu Doan"
+    ]
+   ],
+   "photoKey": "ritsudoanfcgroningen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ritsu Doan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "852 x 1003: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.073,
+     "sharp": 1023,
+     "quality": null,
+     "lum": 86,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 185
+    },
+    "face": {
+     "x": 0.4438968300819397,
+     "y": 0.20034159719944,
+     "w": 0.37011754512786865,
+     "h": 0.3141673803329468,
+     "conf": 0.9042566418647766
+    },
+    "crop": {
+     "x": 0.1188,
+     "y": 0,
+     "s": 0.8812,
+     "side": 751,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ritsu Doan 20191301.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ritsu_Doan_20191301.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Ritsu_Doan_20191301.jpg/500px-Ritsu_Doan_20191301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ritsu_Doan_20191301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko Foto",
+   "date": "2019-01",
+   "object": "Ritsu Doan 20191301",
+   "desc": "Ritsu Doan at the Asian Cup 2019",
+   "cats": [
+    "Oman v Japan, 13 January 2019",
+    "Ritsu Doan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ritsu Doan"
+    ]
+   ],
+   "photoKey": "ritsudoan20191301",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ritsu Doan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.04,
+     "sharp": 741,
+     "quality": null,
+     "lum": 70,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.4206429123878479,
+     "y": 0.16491416096687317,
+     "w": 0.15542250871658325,
+     "h": 0.23340976238250732,
+     "conf": 0.9314317107200623
+    },
+    "crop": {
+     "x": 0.3207,
+     "y": 0,
+     "s": 0.3701,
+     "side": 444,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 3
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ritsudoanfcgroningen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ritsudoanfcgroningen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ritsudoanfcgroningen.jpg/500px-Ritsudoanfcgroningen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 384,
+    "original": false
+   },
+   "original": {
+    "w": 1391,
+    "h": 1068,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ritsudoanfcgroningen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rickazio",
+   "date": "2019-07-28 16:01:35",
+   "object": "Ritsudoanfcgroningen",
+   "desc": "Ritsu Doan at FC Groningen",
+   "cats": [
+    "Ritsu Doan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ritsu Doan"
+    ]
+   ],
+   "photoKey": "ritsudoanfcgroningen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ritsu Doan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1391 x 1068: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ritsu Doan, 2019 AFC Asian Cup 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ritsu_Doan,_2019_AFC_Asian_Cup_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ritsu_Doan%2C_2019_AFC_Asian_Cup_1.jpg/500px-Ritsu_Doan%2C_2019_AFC_Asian_Cup_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 691,
+    "original": false
+   },
+   "original": {
+    "w": 515,
+    "h": 712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ritsu_Doan%2C_2019_AFC_Asian_Cup_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-01-24",
+   "object": "Ritsu Doan, 2019 AFC Asian Cup 1",
+   "desc": "Ritsu Doan",
+   "cats": [
+    "Number 21 on sports jerseys",
+    "Ritsu Doan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ritsu Doan"
+    ]
+   ],
+   "photoKey": "ritsudoan2019afcasiancup1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ritsu Doan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "515 x 712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 3334,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 153
+    },
+    "face": {
+     "x": 0.2981981039047241,
+     "y": 0.2070551961660385,
+     "w": 0.3065859079360962,
+     "h": 0.22188763320446014,
+     "conf": 0.9516314268112183
+    },
+    "crop": {
+     "x": 0.0886,
+     "y": 0.0263,
+     "s": 0.73,
+     "side": 376,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "Qatar v Japan AFC Asian Cup 20190201 55.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Qatar_v_Japan_AFC_Asian_Cup_20190201_55.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Qatar_v_Japan_AFC_Asian_Cup_20190201_55.jpg/500px-Qatar_v_Japan_AFC_Asian_Cup_20190201_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Qatar_v_Japan_AFC_Asian_Cup_20190201_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hadi Abyar",
+   "date": "2019-02-01",
+   "object": "Qatar v Japan AFC Asian Cup 20190201 55",
+   "desc": "Qatar v Japan, 2019 AFC Asian Cup final",
+   "cats": [
+    "Qatar v Japan, 1 February 2019",
+    "Ritsu Doan"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "qatarvjapanafcasiancup2019020155",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T17:41:21.291Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ritsu doan\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "outside his category: his whole name not in its file name or title": 16,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:11:37.288Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 30,
+  "removed": {
+   "already in his lists": 11,
+   "also in another person's category": 15,
+   "under 400 px, or very wide": 3,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:21:33.454Z",
+  "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 4,
+  "listed": 30,
+  "removed": {
+   "file name: a joining word": 5,
+   "already in his lists": 6,
+   "playing now: not dated 2020 or later": 10,
+   "under 400 px, or very wide": 2,
+   "face: no face": 6,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:42:42.685Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:28:32.810Z"
+ },
+ "doubts": [
+  [
+   "IRN-JPN by Amir Ostovari 2.jpg",
+   "depicts: also in a category of another player (\"Yuya Osako\")",
+   ""
+  ],
+  [
+   "Iran-Japan, 2019 AFC Asian Cup Semi-final by Mehrnews 7.jpg",
+   "depicts: also in a category of another player (\"Yuya Osako\")",
+   ""
+  ],
+  [
+   "Japan training at Hazza bin Zayed Stadium 4.jpg",
+   "depicts: also in a category of another player (\"Takehiro Tomiyasu\")",
+   ""
+  ],
+  [
+   "IRN-JPN by Amir Ostovari 3.jpg",
+   "depicts: also in a category of another player (\"Yuya Osako\")",
+   ""
+  ],
+  [
+   "IRN-JPN by Amir Ostovari 4.jpg",
+   "depicts: also in a category of another player (\"Yuya Osako\")",
+   ""
+  ],
+  [
+   "Qatar - Japan, AFC Asian Cup 2019 34.jpg",
+   "depicts: also in a category of another player (\"Yoshinori Mutō\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q20630956 filetype:bitmap filew:>499",
+  "found": 27,
+  "removed": {
+   "it depicts another player too": 10,
+   "already in his list, or already set aside there": 10,
+   "also in another person's category": 6
+  },
+  "added": 1,
+  "at": "2026-12-04T20:11:55.399Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:23:22.610Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 3,
+  "clean": 2,
+  "best": "Ritsudoanfcgroningen (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

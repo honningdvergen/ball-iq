@@ -1,0 +1,328 @@
+{
+ "id": "Q76955",
+ "name": "Michihiro Yasuda",
+ "era": "playing now",
+ "rank": 659,
+ "category": "Michihiro Yasuda",
+ "categoriesOnRecord": [
+  "Michihiro Yasuda"
+ ],
+ "p18": [
+  "Yasuda 20080622.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 4,
+  "file name: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michihiro Yasuda"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Akira Kaji - Sota Nakazawa.jpg",
+   "another player's whole name",
+   "akira kaji"
+  ],
+  [
+   "Douglas Maradona Campos Dangui - Michihiro Yasuda.jpg",
+   "another player's last name",
+   "douglas"
+  ],
+  [
+   "Hiroki Ito - Juninho.jpg",
+   "another player's whole name",
+   "hiroki ito"
+  ],
+  [
+   "Takashi Usami - Takahiro Futagawa.jpg",
+   "another player's whole name",
+   "takashi usami"
+  ],
+  [
+   "Yoshito Okubo&Michihiro Yasuda 2024-06 at Hanazono Rugby Stadium.jpg",
+   "another player's whole name",
+   "yoshito okubo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yasuda 20080622.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuda_20080622.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Yasuda_20080622.jpg/500px-Yasuda_20080622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 459,
+    "original": false
+   },
+   "original": {
+    "w": 969,
+    "h": 889,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Yasuda_20080622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Neier",
+   "date": "2008-06-22",
+   "object": "Yasuda 20080622",
+   "desc": "Michihiro Yasuda , during Japan 's world cup qualifier against Bahrain on June 22 , 2008",
+   "cats": [
+    "Michihiro Yasuda"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Michihiro Yasuda"
+    ]
+   ],
+   "photoKey": "yasuda20080622",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "969 x 889: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.224,
+     "sharp": 134,
+     "quality": null,
+     "lum": 63,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.4964301586151123,
+     "y": 0.12096016108989716,
+     "w": 0.18573248386383057,
+     "h": 0.20234204828739166,
+     "conf": 0.7556502819061279
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Michihiro Yasuda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michihiro_Yasuda.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Michihiro_Yasuda.jpg/500px-Michihiro_Yasuda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 904,
+    "h": 1130,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Michihiro_Yasuda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2010-09-25 20:55",
+   "object": "Michihiro Yasuda",
+   "desc": "Michihiro Yasuda, cropped from Kawasaki Frontale vs Gamba Osaka_464",
+   "cats": [
+    "Kawasaki Frontale vs Gamba Osaka 25092010",
+    "Michihiro Yasuda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michihiro Yasuda"
+    ]
+   ],
+   "photoKey": "michihiroyasuda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michihiro Yasuda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "904 x 1130: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 140,
+     "quality": null,
+     "lum": 148,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.4914918541908264,
+     "y": 0.13779722154140472,
+     "w": 0.2066863775253296,
+     "h": 0.16535939276218414,
+     "conf": 0.7946627140045166
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Michihiro Yasuda-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michihiro_Yasuda-2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Michihiro_Yasuda-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 484,
+    "h": 1068,
+    "original": true
+   },
+   "original": {
+    "w": 484,
+    "h": 1068,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Michihiro_Yasuda-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2010-09-25 20:54",
+   "object": "Michihiro Yasuda-2",
+   "desc": "Kawasaki Frontale vs Gamba Osaka_436",
+   "cats": [
+    "Kawasaki Frontale vs Gamba Osaka 25092010",
+    "Michihiro Yasuda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michihiro Yasuda"
+    ]
+   ],
+   "photoKey": "michihiroyasuda2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michihiro Yasuda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "484 x 1068: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:40:15.128Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:54:37.195Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"michihiro yasuda\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-03T19:09:36.472Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 8,
+  "removed": {
+   "file name: another player's whole name": 4,
+   "file name: another player's last name": 1,
+   "already in his lists": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:52:20.321Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:05.078Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q76955 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T21:31:00.567Z"
+ }
+}

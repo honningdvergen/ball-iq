@@ -1,0 +1,504 @@
+{
+ "id": "Q191885",
+ "name": "Thiago Motta",
+ "era": "stopped in 2015 or later",
+ "rank": 385,
+ "category": "Thiago Motta",
+ "categoriesOnRecord": [
+  "Thiago Motta"
+ ],
+ "p18": [
+  "Thiago Motta Bologna 2023.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 23,
+  "file name: a joining word": 7,
+  "file name: another player's last name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 5,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 8,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Thiago Motta"
+   ],
+   "files": 50,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 50,
+ "someoneElse": [
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (12).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (16).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (17).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (19).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (24).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (28).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (29).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (30).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (33).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (34).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (36).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (38).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (40).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (41).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (42).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (46).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (47).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (48).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (52).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (56).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (57).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25037441744).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25037447014).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25041221743).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25367118950).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25367125200).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea FC vs Paris Saint-Germain, 9 March 2016 (25641811526).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Formazione Nazionale italiana vs Slovenia 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Funny Balotelli - Euro 2012.jpg",
+   "another player's last name",
+   "balotelli"
+  ]
+ ],
+ "doubts": [
+  [
+   "Thiago Motta 2016.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Thiago Motta injury Euro 2012 final.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Claudio Marchisio\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Thiago Motta, PSG.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Thiago_Motta,_PSG.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Thiago_Motta%2C_PSG.JPG/500px-Thiago_Motta%2C_PSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 997,
+    "original": false
+   },
+   "original": {
+    "w": 2111,
+    "h": 4210,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Thiago_Motta%2C_PSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Liondartois",
+   "date": "2013-09-25 20:46:00",
+   "object": "Thiago Motta, PSG",
+   "desc": "Thiago Motta, PSG",
+   "cats": [
+    "Thiago Motta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thiago Motta"
+    ]
+   ],
+   "photoKey": "thiagomottapsg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thiago Motta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2111 x 4210: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.208,
+     "sharp": 62,
+     "quality": null,
+     "lum": 109,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.482462614774704,
+     "y": 0.09228571504354477,
+     "w": 0.17104807496070862,
+     "h": 0.0857715979218483,
+     "conf": 0.8583497405052185
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Thiago Motta Bologna 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thiago_Motta_Bologna_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Thiago_Motta_Bologna_2024.jpg/500px-Thiago_Motta_Bologna_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 371,
+    "original": false
+   },
+   "original": {
+    "w": 2963,
+    "h": 2200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Thiago_Motta_Bologna_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pietro Luca Cassarino",
+   "date": "2024-05-22 21:44:28",
+   "object": "Thiago Motta Bologna 2024",
+   "desc": "Bologna FC manager Thiago Motta celebrates the club's qualification in Champions League in 2024",
+   "cats": [
+    "History of Bologna FC",
+    "Piazza Maggiore (Bologna) at night",
+    "Players of Bologna FC",
+    "Thiago Motta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thiago Motta"
+    ]
+   ],
+   "photoKey": "thiagomottabologna2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thiago Motta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2963 x 2200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "2015 CHE PSG DSC02690 (16606385849).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_CHE_PSG_DSC02690_(16606385849).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2015_CHE_PSG_DSC02690_%2816606385849%29.jpg/500px-2015_CHE_PSG_DSC02690_%2816606385849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2015_CHE_PSG_DSC02690_%2816606385849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2015-03-11 21:57",
+   "object": "2015 CHE PSG DSC02690 (16606385849)",
+   "desc": "DSC02690",
+   "cats": [
+    "Chelsea FC v Paris Saint-Germain, 11 March 2015",
+    "Thiago Motta"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015chepsgdsc0269016606385849",
+   "photoNumber": "16606385849",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:34:00.927Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"thiago motta\" filetype:bitmap filew:>499"
+  ],
+  "found": 49,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 35,
+   "file name: another player's whole name": 2,
+   "outside his category: his whole name not in its file name or title": 8,
+   "licence or author": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:56:57.632Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:28:58.609Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 50,
+  "removed": {
+   "already in his lists": 35,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 6,
+   "dated outside his playing years ±1": 1,
+   "under 400 px, or very wide": 5,
+   "licence or author": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:49:28.342Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: lookingDown": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:38.513Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q191885 filetype:bitmap filew:>499",
+  "found": 49,
+  "removed": {
+   "already in his list, or already set aside there": 35,
+   "it depicts another player too": 9,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "file name: another player's whole name": 2,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:22:19.400Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:02.088Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

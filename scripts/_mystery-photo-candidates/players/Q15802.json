@@ -1,0 +1,378 @@
+{
+ "id": "Q15802",
+ "name": "Daniel Passarella",
+ "era": "everyone else",
+ "rank": 644,
+ "category": "Daniel Passarella",
+ "categoriesOnRecord": [
+  "Daniel Passarella"
+ ],
+ "p18": [
+  "Daniel passarella en 1985.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 16,
+  "file name: a joining word": 14,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "art, by its name": 1,
+  "licence or author": 28,
+  "his whole name is not in its name or description": 4,
+  "description: another player's last name": 1,
+  "a relative": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniel Passarella"
+   ],
+   "files": 33,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Daniel Passarella",
+    "Daniel Passarella on El Gráfico covers"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 68,
+ "someoneElse": [
+  [
+   "Saludo tarantini videla.jpg",
+   "another player's last name",
+   "tarantini"
+  ],
+  [
+   "Barcelona vs argentina 03.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jugadores boca y river en mardelplata.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Jugadores boca y river en mdp 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Maradona passarella 1985.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Maradona passarella may1985.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Maradona passarella mexicanos.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Maradona passarella practica argentina.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Maradona vs passarella 1981.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Passarella e islas en estadio olimpico 1986.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Passarella maradona 1979.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Passarella maradona bertoni 1982.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Passarella maradona menotti.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Passarella vs brazil.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Passarella vs krol 1978 final.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Passarella vs outes 1979.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "El grafico 3110 river vs quilmes.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "El grafito 3477 maradona passarella.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Elgrafico 3048 luque menotti passarella.jpg",
+   "another player's last name",
+   "luque"
+  ],
+  [
+   "Elgrafico 3062 bettega passarella.jpg",
+   "another player's last name",
+   "bettega"
+  ],
+  [
+   "Elgrafico 3122 passarella jimenez.jpg",
+   "another player's last name",
+   "jimenez"
+  ],
+  [
+   "Elgrafico 3124 luque passarella.jpg",
+   "another player's last name",
+   "luque"
+  ],
+  [
+   "Elgrafico 3159 lopez passarella.jpg",
+   "another player's last name",
+   "lopez"
+  ],
+  [
+   "Elgrafico 3388 gareca maradona passarella.jpg",
+   "another player's last name",
+   "gareca"
+  ],
+  [
+   "Elgrafico 3422 maradona passarella.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Luque, J. J. López, Passarella, Filliol y Alonso (River) - El Gráfico 2939.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Passarella y Kohli - El Gráfico 2983.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Passarella y Mastrángelo (River y Boca) - El Gráfico 2985.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Passarella, Marchetti y Carranza (River) - El Gráfico 2860.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Scotta y Passarella (San Lorenzo y River) - El Gráfico 2951.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Passarella 1981.jpg",
+   "description: another player's last name",
+   "oscar"
+  ],
+  [
+   "Passarella hijo sebastian.jpg",
+   "a relative",
+   "\"hijo\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Passarella joven river.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Passarella_joven_river.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Passarella_joven_river.jpg/500px-Passarella_joven_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Passarella_joven_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Humberto Speranza",
+   "date": "1974",
+   "object": "Passarella joven river",
+   "desc": "A young Daniel Passarella in River.",
+   "cats": [
+    "Association football in El Gráfico in 1974",
+    "Daniel Passarella"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Passarella"
+    ]
+   ],
+   "photoKey": "passarellajovenriver",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Passarella\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1974, after he was 15",
+    "640 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.315,
+     "sharp": 535,
+     "quality": null,
+     "lum": 150,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.3325492739677429,
+     "y": 0.1118747740983963,
+     "w": 0.2813764214515686,
+     "h": 0.20013479888439178,
+     "conf": 0.8640068769454956
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:14:53.724Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:33:05.429Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniel passarella\" filetype:bitmap filew:>499"
+  ],
+  "found": 48,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "art, by its name": 1,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 1,
+   "licence or author": 15,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-02T23:15:13.763Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:29:57.536Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 33,
+  "removed": {
+   "already in his lists": 19,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its name": 1,
+   "licence or author": 10,
+   "dated outside his playing years ±1": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:54:54.150Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:35:46.004Z"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "Q785320",
+ "name": "Edivaldo Hermoza",
+ "era": "playing now",
+ "rank": 1844,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Edivaldo Hermoza.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:51:20.895Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:51:00.163Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q785320 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:51:03.247Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"edivaldo hermoza\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:10:17.869Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:59.670Z"
+ }
+}

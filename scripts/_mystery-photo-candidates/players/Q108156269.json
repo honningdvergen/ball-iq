@@ -1,0 +1,481 @@
+{
+ "id": "Q108156269",
+ "name": "Zakaria El Ouahdi",
+ "era": "playing now",
+ "rank": 8133,
+ "category": "Zakaria El Ouahdi",
+ "categoriesOnRecord": [
+  "Zakaria El Ouahdi"
+ ],
+ "p18": [
+  "Zakaria El Ouahdi France v Morocco 9 July 2026-202.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zakaria El Ouahdi"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Andreas Schjelderup Zakaria El Ouahdi Morocco v Norway 7 June 2026-176.jpg",
+   "another player's whole name",
+   "andreas schjelderup"
+  ],
+  [
+   "Zakaria en mohamed papa -1629237873.jpeg",
+   "another player's last name",
+   "mohamed"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zakaria El Ouahdi France v Morocco 9 July 2026-202.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zakaria_El_Ouahdi_France_v_Morocco_9_July_2026-202.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Zakaria_El_Ouahdi_France_v_Morocco_9_July_2026-202.jpg/500px-Zakaria_El_Ouahdi_France_v_Morocco_9_July_2026-202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Zakaria_El_Ouahdi_France_v_Morocco_9_July_2026-202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 17:51:39",
+   "object": "Zakaria El Ouahdi France v Morocco 9 July 2026-202",
+   "desc": "Zakaria El Ouahdi during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)",
+    "Zakaria El Ouahdi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Zakaria El Ouahdi"
+    ]
+   ],
+   "photoKey": "zakariaelouahdifrancevmorocco9july2026202",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.302,
+     "sharp": 553,
+     "quality": null,
+     "lum": 120,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.4011775851249695,
+     "y": 0.13691873848438263,
+     "w": 0.18483716249465942,
+     "h": 0.12322022020816803,
+     "conf": 0.8015028238296509
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Zakaria el ouahdi-1629238150.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zakaria_el_ouahdi-1629238150.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Zakaria_el_ouahdi-1629238150.jpeg/500px-Zakaria_el_ouahdi-1629238150.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Zakaria_el_ouahdi-1629238150.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mohamed Achahbar",
+   "date": null,
+   "object": "Zakaria el ouahdi-1629238150",
+   "desc": "Zakaria El Ouahdi",
+   "cats": [
+    "Zakaria El Ouahdi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zakaria El Ouahdi"
+    ]
+   ],
+   "photoKey": "zakariaelouahdi1629238150",
+   "photoNumber": "1629238150",
+   "passed": [
+    "in his own category \"Zakaria El Ouahdi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -61,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.665,
+     "sharp": 1083,
+     "quality": null,
+     "lum": 179,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.3387864828109741,
+     "y": 0.33575165271759033,
+     "w": 0.1637551188468933,
+     "h": 0.12276268005371094,
+     "conf": 0.8997398018836975
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Zakaria El Ouahdi at the Olympic Games 2024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zakaria_El_Ouahdi_at_the_Olympic_Games_2024_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Zakaria_El_Ouahdi_at_the_Olympic_Games_2024_%28cropped%29.jpg/500px-Zakaria_El_Ouahdi_at_the_Olympic_Games_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 813,
+    "original": false
+   },
+   "original": {
+    "w": 2365,
+    "h": 3847,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Zakaria_El_Ouahdi_at_the_Olympic_Games_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Photographe : Abdelali Bentarki ( Ali Graphy Pic ) ; recadrage : A.Nawfel",
+   "date": "2024-08-05",
+   "object": "Zakaria El Ouahdi at the Olympic Games 2024 (cropped)",
+   "desc": "Zakaria El Ouahdi aux Jeux olympiques 2024 au Stade Vélodrome (Marseille) — version recadrée (crop).",
+   "cats": [
+    "Association football at the 2024 Summer Olympics – men's tournament",
+    "Zakaria El Ouahdi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zakaria El Ouahdi"
+    ]
+   ],
+   "photoKey": "zakariaelouahdiattheolympicgames2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zakaria El Ouahdi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2365 x 3847: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.146,
+     "sharp": 98,
+     "quality": null,
+     "lum": 108,
+     "pitch": 34,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.27013230323791504,
+     "y": 0.13329371809959412,
+     "w": 0.15095263719558716,
+     "h": 0.09284201264381409,
+     "conf": 0.835448682308197
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Zakaria El Ouahdi at the Olympic Games 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zakaria_El_Ouahdi_at_the_Olympic_Games_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Zakaria_El_Ouahdi_at_the_Olympic_Games_2024.jpg/500px-Zakaria_El_Ouahdi_at_the_Olympic_Games_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4640,
+    "h": 6960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Zakaria_El_Ouahdi_at_the_Olympic_Games_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Abdelali Bentarki",
+   "date": "05/08/2024",
+   "object": "Zakaria El Ouahdi at the Olympic Games 2024",
+   "desc": "Photo provenant des Jeux Olympiques de football 2024 au Stade Vélodrome de Marseille, opposant le Maroc à l'Espagne.",
+   "cats": [
+    "Association football at the 2024 Summer Olympics – men's tournament",
+    "Zakaria El Ouahdi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zakaria El Ouahdi"
+    ]
+   ],
+   "photoKey": "zakariaelouahdiattheolympicgames2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zakaria El Ouahdi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4640 x 6960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.21,
+     "sharp": 60,
+     "quality": null,
+     "lum": 107,
+     "pitch": 32,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.4482526183128357,
+     "y": 0.24786345660686493,
+     "w": 0.09170299768447876,
+     "h": 0.06112699210643768,
+     "conf": 0.80925452709198
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Zakaria El Ouahdi Olympic Games.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zakaria_El_Ouahdi_Olympic_Games.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Zakaria_El_Ouahdi_Olympic_Games.jpg/500px-Zakaria_El_Ouahdi_Olympic_Games.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1180,
+    "original": false
+   },
+   "original": {
+    "w": 540,
+    "h": 1274,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Zakaria_El_Ouahdi_Olympic_Games.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MFonzatti",
+   "date": "2024-08-08 16:54:25",
+   "object": "Zakaria El Ouahdi Olympic Games",
+   "desc": "L'équipe du Maroc, avant le match Egypte-Maroc, tournoi masculin de football des Jeux olympiques de Paris 2024",
+   "cats": [
+    "2024 Summer Olympics unidentified sportspeople",
+    "Egypt vs. Morocco 2024 Summer Olympics men's association football, 2024-08-08"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "zakariaelouahdiolympicgames",
+   "photoNumber": null,
+   "query": "zakaria el ouahdi",
+   "passed": [
+    "found by a search of all of Commons for \"zakaria el ouahdi\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "540 x 1274: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 21,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.199,
+     "sharp": 175,
+     "quality": null,
+     "lum": 158,
+     "faceShare": 0.483,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 241
+    },
+    "face": {
+     "x": 0.4082903265953064,
+     "y": 0.11084409803152084,
+     "w": 0.48272788524627686,
+     "h": 0.2045728862285614,
+     "conf": 0.9513641595840454
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 540,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T00:08:53.297Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"zakaria el ouahdi\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T06:42:20.195Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:10:51.400Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 1,
+  "best": "Zakaria El Ouahdi Olympic Games.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:38.480Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 6,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:10:03.802Z",
+  "sharpFloor": 600
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "id": "Q200868",
+ "name": "Marek Jankulovski",
+ "era": "everyone else",
+ "rank": 1656,
+ "category": "Marek Jankulovski",
+ "categoriesOnRecord": [
+  "Marek Jankulovski"
+ ],
+ "p18": [
+  "Marek Jankulovski Jablonec-Ostrava.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marek Jankulovski"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marek Jankulovski Jablonec-Ostrava.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marek_Jankulovski_Jablonec-Ostrava.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marek_Jankulovski_Jablonec-Ostrava.jpg/500px-Marek_Jankulovski_Jablonec-Ostrava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Marek_Jankulovski_Jablonec-Ostrava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-04-27 18:08",
+   "object": "Marek Jankulovski Jablonec-Ostrava",
+   "desc": "Marek Jaklovski at the Czech First League association football match with FK Jablonec v FC Baník Ostrava",
+   "cats": [
+    "FK Jablonec v FC Baník Ostrava (27 April 2019)",
+    "Marek Jankulovski"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marek Jankulovski"
+    ]
+   ],
+   "photoKey": "marekjankulovskijablonecostrava",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.384,
+     "sharp": 672,
+     "quality": null,
+     "lum": 152,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 206
+    },
+    "face": {
+     "x": 0.24315230548381805,
+     "y": 0.24076464772224426,
+     "w": 0.4117213487625122,
+     "h": 0.6181167364120483,
+     "conf": 0.8490133285522461
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marek Jankulovski.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marek_Jankulovski.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Marek_Jankulovski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 435,
+    "h": 542,
+    "original": true
+   },
+   "original": {
+    "w": 435,
+    "h": 542,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Marek_Jankulovski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Рыбакова Елена",
+   "date": "1.08.2008",
+   "object": "Marek Jankulovski",
+   "desc": "Marek Jankulovski",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Marek Jankulovski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marek Jankulovski"
+    ]
+   ],
+   "photoKey": "marekjankulovski",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marek Jankulovski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "435 x 542: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:39:52.759Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:31:56.733Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q200868 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:35:49.085Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marek jankulovski\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:30.548Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:48.210Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:12:47.963Z",
+  "sharpFloor": 300
+ }
+}

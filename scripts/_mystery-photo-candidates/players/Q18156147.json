@@ -1,0 +1,296 @@
+{
+ "id": "Q18156147",
+ "name": "Pierluigi Gollini",
+ "era": "playing now",
+ "rank": 5558,
+ "category": "Pierluigi Gollini",
+ "categoriesOnRecord": [
+  "Pierluigi Gollini"
+ ],
+ "p18": [
+  "Pierluigi Gollini 01.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pierluigi Gollini"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pierluigi Gollini 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierluigi_Gollini_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pierluigi_Gollini_2016.jpg/500px-Pierluigi_Gollini_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 1201,
+    "h": 1728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Pierluigi_Gollini_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2016-08-27 15:57",
+   "object": "Pierluigi Gollini 2016",
+   "desc": "DSC_5155",
+   "cats": [
+    "Players of Aston Villa FC"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "pierluigigollini2016",
+   "photoNumber": null,
+   "query": "pierluigi gollini",
+   "passed": [
+    "found by a search of all of Commons for \"pierluigi gollini\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1201 x 1728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.04,
+     "sharp": 299,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.4628963768482208,
+     "y": 0.10286550968885422,
+     "w": 0.12068209052085876,
+     "h": 0.08393087238073349,
+     "conf": 0.8898966312408447
+    },
+    "crop": {
+     "x": 0.3825,
+     "y": 0.0345,
+     "s": 0.2873,
+     "side": 345,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "NŠ Mura Tottenham Hotspur 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C5%A0_Mura_Tottenham_Hotspur_11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/N%C5%A0_Mura_Tottenham_Hotspur_11.jpg/500px-N%C5%A0_Mura_Tottenham_Hotspur_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/N%C5%A0_Mura_Tottenham_Hotspur_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ivica Glavak",
+   "date": "2021-11-25 20:30:29",
+   "object": "NŠ Mura Tottenham Hotspur 11",
+   "desc": "Nogometaši Mure so v petem krogu konferenčne lige v velikem slogu prišli do prve velike zmage v tem evropskem tekmovanju. V Ljudskem vrtu so pred domačimi navijači z 2:1 (1:0) ugnali zvezdniški Tottenham.",
+   "cats": [
+    "Amadej Maroša",
+    "Association football scoring",
+    "Mura v Tottenham, 25 November 2021",
+    "Pierluigi Gollini"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "nsmuratottenhamhotspur11",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "NŠ Mura Tottenham Hotspur 7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C5%A0_Mura_Tottenham_Hotspur_7.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/N%C5%A0_Mura_Tottenham_Hotspur_7.jpg/500px-N%C5%A0_Mura_Tottenham_Hotspur_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/N%C5%A0_Mura_Tottenham_Hotspur_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ivica Glavak",
+   "date": "2021-11-25 19:41:29",
+   "object": "NŠ Mura Tottenham Hotspur 7",
+   "desc": "Nogometaši Mure so v petem krogu konferenčne lige v velikem slogu prišli do prve velike zmage v tem evropskem tekmovanju. V Ljudskem vrtu so pred domačimi navijači z 2:1 (1:0) ugnali zvezdniški Tottenham.",
+   "cats": [
+    "Mura v Tottenham, 25 November 2021",
+    "Pierluigi Gollini"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "nsmuratottenhamhotspur7",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:32:56.470Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pierluigi gollini\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T07:11:56.001Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:41.914Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 3,
+  "removed": {
+   "under 400 px, or very wide": 1,
+   "face: no face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:19:06.629Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18156147 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {},
+  "added": 2,
+  "at": "2026-12-04T23:16:52.184Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:49:58.189Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Pierluigi Gollini 2016.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

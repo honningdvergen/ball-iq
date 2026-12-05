@@ -1,0 +1,289 @@
+{
+ "id": "Q1908",
+ "name": "Mathieu Debuchy",
+ "era": "stopped in 2015 or later",
+ "rank": 1048,
+ "category": "Mathieu Debuchy",
+ "categoriesOnRecord": [
+  "Mathieu Debuchy"
+ ],
+ "p18": [
+  "Mathieu Debuchy, 2015-05-31.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mathieu Debuchy"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Community Shield 27 - Celebrating Giroud's goal (14862010666).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Community Shield 28 - Celebrating Giroud's goal (14904862433).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Community Shield 29 - Celebrating Giroud's goal (14904861873).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Community Shield 30 - Celebrating Giroud's goal (14904861233).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Community Shield 31 - Celebrating Giroud's goal (14862008386).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Mathieu Debuchy and Jordi Alba Spain-France Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathieu Debuchy, Stephane Mbia, Rio Mavuba, Marco Basa - TdC 2011.JPG",
+   "another player's whole name",
+   "stephane mbia"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (02).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mathieu Debuchy 20120611.jpg",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mathieu Debuchy, 2015-05-31.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Debuchy,_2015-05-31.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mathieu_Debuchy%2C_2015-05-31.JPG/500px-Mathieu_Debuchy%2C_2015-05-31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 586,
+    "original": false
+   },
+   "original": {
+    "w": 2554,
+    "h": 2991,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Mathieu_Debuchy%2C_2015-05-31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ed g2s",
+   "date": "2015-05-31 11:01:30",
+   "object": "Mathieu Debuchy, 2015-05-31",
+   "desc": "Mathieu Debuchy",
+   "cats": [
+    "2015 Arsenal F.C. FA Cup parade",
+    "Mathieu Debuchy"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mathieu Debuchy"
+    ]
+   ],
+   "photoKey": "mathieudebuchy20150531",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2554 x 2991: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 1160,
+     "quality": null,
+     "lum": 135,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 169
+    },
+    "face": {
+     "x": 0.31340134143829346,
+     "y": 0.28545910120010376,
+     "w": 0.3382602334022522,
+     "h": 0.28861719369888306,
+     "conf": 0.913725733757019
+    },
+    "crop": {
+     "x": 0.0724,
+     "y": 0.0498,
+     "s": 0.8054,
+     "side": 2057,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 92,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Lille v Sochaux Debuchy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lille_v_Sochaux_Debuchy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Lille_v_Sochaux_Debuchy.jpg/500px-Lille_v_Sochaux_Debuchy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 532,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lille_v_Sochaux_Debuchy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ryu Voelkel",
+   "date": "2011-05-19 00:03:55",
+   "object": "Lille v Sochaux Debuchy",
+   "desc": "Lille v Sochaux Mathieu Debuchy Follow me at: twitter.com/toksuede",
+   "cats": [
+    "Mathieu Debuchy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Debuchy"
+    ]
+   ],
+   "photoKey": "lillevsochauxdebuchy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Debuchy\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "532 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.123,
+     "sharp": 48,
+     "quality": null,
+     "lum": 99,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.4707920253276825,
+     "y": 0.05325834080576897,
+     "w": 0.15860715508460999,
+     "h": 0.10547086596488953,
+     "conf": 0.8217685222625732
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:10:44.017Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:59:35.921Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Mathieu Debuchy, 2015-05-31.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1908 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:56:56.834Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:38.914Z"
+ }
+}

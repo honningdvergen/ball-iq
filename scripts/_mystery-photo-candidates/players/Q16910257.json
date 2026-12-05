@@ -1,0 +1,1160 @@
+{
+ "id": "Q16910257",
+ "name": "Patrik Schick",
+ "era": "playing now",
+ "rank": 1153,
+ "category": "Patrik Schick",
+ "categoriesOnRecord": [
+  "Patrik Schick"
+ ],
+ "p18": [
+  "Patrik Schick 20180601 AUSCZE 3910 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 4,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Patrik Schick"
+   ],
+   "files": 21,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Patrik Schick",
+    "Patrik Schick in 2018"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "George Saville, Stuart Dallas, Gavin Whyte & Patrik Schick, CZE-NIR 2019-10-14.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Patrik Schick & Tom Flanagan, CZE-NIR 2019-10-14.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Schick 2020 RB Leipzig vs Tottenham.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3716 by Stepro.jpg",
+   "its text names another player",
+   "\"toby alderweireld\""
+  ],
+  [
+   "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3723 by Stepro.jpg",
+   "its text names another player",
+   "\"toby alderweireld\""
+  ],
+  [
+   "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3729 by Stepro.jpg",
+   "its text names another player",
+   "\"eric dier\""
+  ],
+  [
+   "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3870 by Stepro.jpg",
+   "its text names another player",
+   "\"hugo lloris\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2026-07-21 Patrik Schick.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-21_Patrik_Schick.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2026-07-21_Patrik_Schick.jpg/500px-2026-07-21_Patrik_Schick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/2026-07-21_Patrik_Schick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Fuguito",
+   "date": "2026-07-21 12:52:20",
+   "object": "2026-07-21 Patrik Schick",
+   "desc": "Patrik Schick, tschechischer Fußballspieler (2026)",
+   "cats": [
+    "Patrik Schick"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "20260721patrikschick",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.116,
+     "sharp": 578,
+     "quality": null,
+     "lum": 134,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 408
+    },
+    "face": {
+     "x": 0.18324215710163116,
+     "y": 0.2048439085483551,
+     "w": 0.8167578428983688,
+     "h": 0.6150693893432617,
+     "conf": 0.8973406553268433
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Patrik Schick, CZE-NIR 2019-10-14 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_CZE-NIR_2019-10-14_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Patrik_Schick%2C_CZE-NIR_2019-10-14_%281%29.jpg/500px-Patrik_Schick%2C_CZE-NIR_2019-10-14_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2997,
+    "h": 4495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Patrik_Schick%2C_CZE-NIR_2019-10-14_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 20:47",
+   "object": "Patrik Schick, CZE-NIR 2019-10-14 (1)",
+   "desc": "Patrik Schick in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Patrik Schick",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczenir201910141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2997 x 4495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.016,
+     "sharp": 2153,
+     "quality": null,
+     "lum": 74,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.5324077606201172,
+     "y": 0.11851774901151657,
+     "w": 0.16053414344787598,
+     "h": 0.107003353536129,
+     "conf": 0.8628857135772705
+    },
+    "crop": {
+     "x": 0.4195,
+     "y": 0.0312,
+     "s": 0.3822,
+     "side": 1146,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 85,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Patrik Schick, CZE-NIR 2019-10-14 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_CZE-NIR_2019-10-14_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Patrik_Schick%2C_CZE-NIR_2019-10-14_%282%29.jpg/500px-Patrik_Schick%2C_CZE-NIR_2019-10-14_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1601,
+    "h": 2401,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrik_Schick%2C_CZE-NIR_2019-10-14_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 20:27",
+   "object": "Patrik Schick, CZE-NIR 2019-10-14 (2)",
+   "desc": "Patrik Schick in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Patrik Schick",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczenir201910142",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1601 x 2401: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.198,
+     "sharp": 658,
+     "quality": null,
+     "lum": 73,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.40997034311294556,
+     "y": 0.10561802983283997,
+     "w": 0.1353076696395874,
+     "h": 0.09016776084899902,
+     "conf": 0.6123616695404053
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg/500px-Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1743,
+    "h": 2614,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 21:22",
+   "object": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2)",
+   "desc": "Patrik Schick at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Patrik Schick"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczechrpmontenegroeuro2020qr100620192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1743 x 2614: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.266,
+     "sharp": 113,
+     "quality": null,
+     "lum": 99,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.6043570637702942,
+     "y": 0.0827273353934288,
+     "w": 0.11000102758407593,
+     "h": 0.0733289048075676,
+     "conf": 0.7882000207901001
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%284%29.jpg/500px-Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1560,
+    "h": 2340,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 21:23",
+   "object": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (4)",
+   "desc": "Patrik Schick at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Patrik Schick"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczechrpmontenegroeuro2020qr100620194",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1560 x 2340: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -8,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.062,
+     "sharp": 192,
+     "quality": null,
+     "lum": 118,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.4918590784072876,
+     "y": 0.1150866448879242,
+     "w": 0.12084197998046875,
+     "h": 0.08055555820465088,
+     "conf": 0.7994030117988586
+    },
+    "crop": {
+     "x": 0.4168,
+     "y": 0.0494,
+     "s": 0.2877,
+     "side": 449,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 36,
+    "rank": 4
+   }
+  },
+  {
+   "order": 6,
+   "file": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3672 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3672_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3672_by_Stepro.jpg/500px-2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3672_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3672_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2020-03-10",
+   "object": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3672 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur; Patrik Schick (RB Leipzig, 21)",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - Tottenham Hotspur",
+    "Patrik Schick"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "20200310fussballmanneruefachampionsleagueachtelfinalerbleipzigtottenhamhotspur1dx3672bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.449,
+     "sharp": 938,
+     "quality": null,
+     "lum": 108,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 196
+    },
+    "face": {
+     "x": 0.20612575113773346,
+     "y": 0.2984447479248047,
+     "w": 0.39282160997390747,
+     "h": 0.3927774429321289,
+     "conf": 0.8081057667732239
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Patrik Schick, CZE-NIR 2019-10-14 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_CZE-NIR_2019-10-14_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Patrik_Schick%2C_CZE-NIR_2019-10-14_%283%29.jpg/500px-Patrik_Schick%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2068,
+    "h": 2757,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Patrik_Schick%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 20:28",
+   "object": "Patrik Schick, CZE-NIR 2019-10-14 (3)",
+   "desc": "Patrik Schick in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Patrik Schick",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczenir201910143",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2068 x 2757: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -20,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.161,
+     "sharp": 429,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.28649771213531494,
+     "y": 0.11672519892454147,
+     "w": 0.11068737506866455,
+     "h": 0.08298078924417496,
+     "conf": 0.8413019180297852
+    },
+    "crop": {
+     "x": 0.2292,
+     "y": 0.049,
+     "s": 0.2635,
+     "side": 545,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 39,
+    "rank": 3
+   }
+  },
+  {
+   "order": 8,
+   "file": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%285%29.jpg/500px-Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1799,
+    "h": 2698,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 21:23",
+   "object": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (5)",
+   "desc": "Patrik Schick at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Patrik Schick"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczechrpmontenegroeuro2020qr100620195",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1799 x 2698: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.01,
+     "sharp": 122,
+     "quality": null,
+     "lum": 112,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.4920644760131836,
+     "y": 0.18660718202590942,
+     "w": 0.10080599784851074,
+     "h": 0.06719860434532166,
+     "conf": 0.7213813662528992
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Patrik Schick, CZE-NIR 2019-10-14 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_CZE-NIR_2019-10-14_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Patrik_Schick%2C_CZE-NIR_2019-10-14_%284%29.jpg/500px-Patrik_Schick%2C_CZE-NIR_2019-10-14_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1816,
+    "h": 2724,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Patrik_Schick%2C_CZE-NIR_2019-10-14_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 20:32",
+   "object": "Patrik Schick, CZE-NIR 2019-10-14 (4)",
+   "desc": "Patrik Schick in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "George Saville",
+    "Patrik Schick",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczenir201910144",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1816 x 2724: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 8,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.083,
+     "sharp": 1075,
+     "quality": null,
+     "lum": 95,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.6130805015563965,
+     "y": 0.09381236881017685,
+     "w": 0.12765532732009888,
+     "h": 0.08510784059762955,
+     "conf": 0.7166347503662109
+    },
+    "crop": {
+     "x": 0.5158,
+     "y": 0.0244,
+     "s": 0.3039,
+     "side": 552,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 2
+   }
+  },
+  {
+   "order": 10,
+   "file": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%286%29.jpg/500px-Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1982,
+    "h": 1982,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 21:23",
+   "object": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (6)",
+   "desc": "Patrik Schick at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Patrik Schick"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczechrpmontenegroeuro2020qr100620196",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1982 x 1982: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.284,
+     "sharp": 208,
+     "quality": null,
+     "lum": 106,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.3447517454624176,
+     "y": 0.09717565029859543,
+     "w": 0.11084061861038208,
+     "h": 0.11081130057573318,
+     "conf": 0.827795684337616
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Patrik Schick, CZE-NIR 2019-10-14 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_CZE-NIR_2019-10-14_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Patrik_Schick%2C_CZE-NIR_2019-10-14_%285%29.jpg/500px-Patrik_Schick%2C_CZE-NIR_2019-10-14_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2929,
+    "h": 1953,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Patrik_Schick%2C_CZE-NIR_2019-10-14_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 20:44",
+   "object": "Patrik Schick, CZE-NIR 2019-10-14 (5)",
+   "desc": "Patrik Schick in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Patrik Schick",
+    "Sport images supported by Wikimedia Österreich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczenir201910145",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2929 x 1953: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 20,
+     "eyes": 2,
+     "noseOffset": 0.045,
+     "sharp": 72,
+     "quality": null,
+     "lum": 103,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.6745584607124329,
+     "y": 0.13062059879302979,
+     "w": 0.052952587604522705,
+     "h": 0.07951134443283081,
+     "conf": 0.7631238102912903
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg/500px-Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2066,
+    "h": 3099,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 21:01",
+   "object": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019",
+   "desc": "Patrik Schick at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Patrik Schick"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczechrpmontenegroeuro2020qr10062019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2066 x 3099: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%283%29.jpg/500px-Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3083,
+    "h": 2055,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Patrik_Schick%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 21:23",
+   "object": "Patrik Schick, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (3)",
+   "desc": "Patrik Schick at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Patrik Schick"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Patrik Schick"
+    ]
+   ],
+   "photoKey": "patrikschickczechrpmontenegroeuro2020qr100620193",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Patrik Schick\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3083 x 2055: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Patrik Schick, 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Patrik_Schick%2C_2024.jpg/500px-Patrik_Schick%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 888,
+    "original": false
+   },
+   "original": {
+    "w": 608,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Patrik_Schick%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Dave Berghoff",
+   "date": "2026-10-04 18:36:36",
+   "object": "Patrik Schick, 2024",
+   "desc": "Its the Footballer Patrik Schick in 2024.",
+   "cats": [],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "patrikschick2024",
+   "photoNumber": null,
+   "query": "patrik schick",
+   "passed": [
+    "found by a search of all of Commons for \"patrik schick\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "608 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.29,
+     "sharp": 332,
+     "quality": null,
+     "lum": 169,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 171
+    },
+    "face": {
+     "x": 0.3845400810241699,
+     "y": 0.32515835762023926,
+     "w": 0.3414953947067261,
+     "h": 0.19226676225662231,
+     "conf": 0.6868667006492615
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-03T17:47:02.955Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"patrik schick\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 1,
+  "at": "2026-12-04T05:37:51.817Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:47:47.317Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 14,
+  "pass": 4,
+  "clean": 4,
+  "best": "Patrik Schick, CZE-NIR 2019-10-14 (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:28:50.299Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 23,
+  "removed": {
+   "already in his lists": 20,
+   "its text names another player": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T07:45:44.840Z",
+  "sharpFloor": 600
+ }
+}

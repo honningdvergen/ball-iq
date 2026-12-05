@@ -1,0 +1,140 @@
+{
+ "id": "Q106766554",
+ "name": "Castello Lukeba",
+ "era": "playing now",
+ "rank": 5833,
+ "category": "Castello Lukeba",
+ "categoriesOnRecord": [
+  "Castello Lukeba"
+ ],
+ "p18": [
+  "Castello Lukeba in 2022.png"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Castello Lukeba"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "doubts": [
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC IMG 6155.jpg",
+   "its text names another player",
+   "\"erling haaland\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:58:32.786Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:41:58.295Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"castello lukeba\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:29:16.976Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:33.293Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 1,
+   "not a picture": 1,
+   "its text names another player": 4,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:54:38.187Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:30:51.173Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q106766554 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T20:59:18.323Z"
+ }
+}

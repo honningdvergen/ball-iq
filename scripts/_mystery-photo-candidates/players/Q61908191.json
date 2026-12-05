@@ -1,0 +1,213 @@
+{
+ "id": "Q61908191",
+ "name": "James Garner",
+ "era": "stopped in 2015 or later",
+ "rank": 6221,
+ "category": "James Garner (footballer)",
+ "categoriesOnRecord": [
+  "James Garner (footballer)"
+ ],
+ "p18": [
+  "James Garner 2025.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 20
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "James Garner (footballer)"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Adam Lewis Liverpool.jpg",
+   "another player's last name",
+   "adam"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "James Garner 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Garner_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/James_Garner_2025.jpg/500px-James_Garner_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 701,
+    "h": 925,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/James_Garner_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Toffee TV",
+   "date": "2025-08-04",
+   "object": "James Garner 2025",
+   "desc": "James Garner in post match interview",
+   "cats": [
+    "James Garner (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "James Garner (footballer)"
+    ]
+   ],
+   "photoKey": "jamesgarner2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "701 x 925: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.196,
+     "sharp": 531,
+     "quality": null,
+     "lum": 103,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 332
+    },
+    "face": {
+     "x": 0.2696956396102905,
+     "y": 0.21656988561153412,
+     "w": 0.6643795371055603,
+     "h": 0.503312885761261,
+     "conf": 0.8017504215240479
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:00:30.900Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:49:33.997Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"james garner\" filetype:bitmap filew:>499"
+  ],
+  "found": 83,
+  "removed": {
+   "file name: a joining word": 12,
+   "file name: another player's last name": 12,
+   "art, by its name": 1,
+   "already in his list, or already set aside there": 1,
+   "outside his category: no date, or a date outside his playing years": 14,
+   "a scene, by its text": 5,
+   "under 400 px, or very wide": 5,
+   "outside his category: his whole name not in its file name or title": 32,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:31:39.080Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:49.856Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 24,
+  "removed": {
+   "already in his lists": 2,
+   "dated outside his playing years ±1": 11,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 8,
+   "its text names another player": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:56:54.702Z",
+  "sharpFloor": 300
+ },
+ "doubts": [
+  [
+   "Manchester United v Brentford, 28 July 2021 (22).jpg",
+   "depicts: also in a category of another player (\"Donny van de Beek in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Brentford, 28 July 2021 (20).jpg",
+   "depicts: also in a category of another player (\"Aaron Wan-Bissaka in 2021\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q61908191 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:00:23.221Z"
+ }
+}

@@ -1,0 +1,907 @@
+{
+ "id": "Q294951",
+ "name": "Christian Eriksen",
+ "era": "playing now",
+ "rank": 211,
+ "category": "Christian Eriksen",
+ "categoriesOnRecord": [
+  "Christian Eriksen"
+ ],
+ "p18": [
+  "20140904 - Christian Eriksen (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 3,
+  "file name: a joining word": 9,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 20,
+  "under 400 px, or very wide": 6,
+  "its text names another player": 1,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christian Eriksen"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2010"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2011"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2012"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2013"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2014"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2015"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2016"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2017"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2021"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2022"
+   ],
+   "files": 19,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Eriksen",
+    "Christian Eriksen in 2023"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 52,
+ "someoneElse": [
+  [
+   "Ebecilio Eriksen.jpg",
+   "another player's last name",
+   "ebecilio"
+  ],
+  [
+   "Iceland vs Denmark 4.6.2011 (5800536928).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Wp eriksen moutinho pepe.jpg",
+   "another player's last name",
+   "moutinho"
+  ],
+  [
+   "Eriksen and Soldado.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fabregas and Eriksen.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Construction of new stadium at White Hart Lane 2, August 2017.jpg",
+   "another player's last name",
+   "white"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (07).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (25).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (33).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (34).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (40).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (41).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Rasmus Højlund comemorando com seus companheiros.jpg",
+   "another player's whole name",
+   "rasmus hojlund"
+  ],
+  [
+   "Rasmus Højlund emocionado.jpg",
+   "another player's whole name",
+   "rasmus hojlund"
+  ]
+ ],
+ "doubts": [
+  [
+   "NED-DEN Euro 2012 (09).jpg",
+   "its text names another player",
+   "\"ron vlaar\""
+  ],
+  [
+   "Eriksen Spurs.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Roberto Soldado\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Christian Eriksen 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Eriksen_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Christian_Eriksen_2022.jpg/500px-Christian_Eriksen_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1003,
+    "original": false
+   },
+   "original": {
+    "w": 1137,
+    "h": 2281,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Christian_Eriksen_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "EohWolfMU",
+   "date": "2022-10-27 20:43:08",
+   "object": "Christian Eriksen 2022",
+   "desc": "Image of Christian Eriksen playing for Manchester United against Sheriff Tiraspol October 2022",
+   "cats": [
+    "2022–23 UEFA Europa League",
+    "Christian Eriksen in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Christian Eriksen",
+     "Christian Eriksen in 2022"
+    ]
+   ],
+   "photoKey": "christianeriksen2022",
+   "photoNumber": null,
+   "passed": [
+    "in \"Christian Eriksen > Christian Eriksen in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "1137 x 2281: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Christian Eriksen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Eriksen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Christian_Eriksen.jpg/500px-Christian_Eriksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 2263,
+    "h": 3059,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Christian_Eriksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Martin Nikolaj Bech",
+   "date": "2010-05-19 11:50:08",
+   "object": "Christian Eriksen",
+   "desc": "Christian Eriksen",
+   "cats": [
+    "Christian Eriksen in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Christian Eriksen",
+     "Christian Eriksen in 2010"
+    ]
+   ],
+   "photoKey": "christianeriksen",
+   "photoNumber": null,
+   "passed": [
+    "in \"Christian Eriksen > Christian Eriksen in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15, agreeing with its subcategory's year",
+    "2263 x 3059: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -58,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.804,
+     "sharp": 59,
+     "quality": null,
+     "lum": 101,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.4024425148963928,
+     "y": 0.22195474803447723,
+     "w": 0.14282268285751343,
+     "h": 0.10561920702457428,
+     "conf": 0.8924300670623779
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Screenshot 20210612 Christian Eriksen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Screenshot_20210612_Christian_Eriksen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Screenshot_20210612_Christian_Eriksen.jpg/500px-Screenshot_20210612_Christian_Eriksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1083,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 2340,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Screenshot_20210612_Christian_Eriksen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Google",
+   "date": "2021-06-12 19:01:06",
+   "object": "Screenshot 20210612 Christian Eriksen",
+   "desc": "Screenshot 20210612 Christian Eriksen as proof about the false reported death of him. This shows the Google Knowledge Graph importing unsighted edits from the German Wikipedia. The images in this Graph are pixelized for copyright reasons.",
+   "cats": [
+    "Christian Eriksen in 2021",
+    "German-language screenshots",
+    "Google Search screenshots",
+    "Google knowledge graph",
+    "Off-wiki reuse of Wikimedia content"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Christian Eriksen",
+     "Christian Eriksen in 2021"
+    ]
+   ],
+   "photoKey": "screenshot20210612christianeriksen",
+   "photoNumber": null,
+   "passed": [
+    "in \"Christian Eriksen > Christian Eriksen in 2021\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15, agreeing with its subcategory's year",
+    "1080 x 2340: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Eriksen Spurs (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eriksen_Spurs_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Eriksen_Spurs_%28cropped%29.jpg/500px-Eriksen_Spurs_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 738,
+    "original": false
+   },
+   "original": {
+    "w": 594,
+    "h": 877,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Eriksen_Spurs_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2013-09-22 14:59:17",
+   "object": "Eriksen Spurs (cropped)",
+   "desc": "Christian Eriksen",
+   "cats": [
+    "Christian Eriksen in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Christian Eriksen",
+     "Christian Eriksen in 2013"
+    ]
+   ],
+   "photoKey": "eriksenspurs",
+   "photoNumber": null,
+   "passed": [
+    "in \"Christian Eriksen > Christian Eriksen in 2013\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "594 x 877: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.099,
+     "sharp": 821,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 171
+    },
+    "face": {
+     "x": 0.3710698187351227,
+     "y": 0.15231472253799438,
+     "w": 0.34138521552085876,
+     "h": 0.23127129673957825,
+     "conf": 0.9356400370597839
+    },
+    "crop": {
+     "x": 0.0927,
+     "y": 0,
+     "s": 0.8128,
+     "side": 483,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 3
+   }
+  },
+  {
+   "order": 5,
+   "file": "Christian Eriksen v Arsenal 1314.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Eriksen_v_Arsenal_1314.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Christian_Eriksen_v_Arsenal_1314.jpg/500px-Christian_Eriksen_v_Arsenal_1314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 920,
+    "h": 1222,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Christian_Eriksen_v_Arsenal_1314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2014-01-04 17:20:23",
+   "object": "Christian Eriksen v Arsenal 1314",
+   "desc": "Christian Eriksen playing for Tottenham Hotspur against Arsenal at the Emirates Stadiun.",
+   "cats": [
+    "Christian Eriksen in 2014",
+    "FA Cup 2013-2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Christian Eriksen",
+     "Christian Eriksen in 2014"
+    ]
+   ],
+   "photoKey": "christianeriksenvarsenal1314",
+   "photoNumber": null,
+   "passed": [
+    "in \"Christian Eriksen > Christian Eriksen in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "920 x 1222: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -2,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.035,
+     "sharp": 476,
+     "quality": null,
+     "lum": 107,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 97
+    },
+    "face": {
+     "x": 0.4297496974468231,
+     "y": 0.1574442833662033,
+     "w": 0.19450905919075012,
+     "h": 0.1464581936597824,
+     "conf": 0.8781822919845581
+    },
+    "crop": {
+     "x": 0.2991,
+     "y": 0.038,
+     "s": 0.4631,
+     "side": 426,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "EriksenAjax3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EriksenAjax3.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/EriksenAjax3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 435,
+    "h": 448,
+    "original": true
+   },
+   "original": {
+    "w": 435,
+    "h": 448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/EriksenAjax3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2011-03-18",
+   "object": "EriksenAjax3",
+   "desc": "Christian Eriksen",
+   "cats": [
+    "2011-03-16 AFC Ajax open training",
+    "Christian Eriksen in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Christian Eriksen",
+     "Christian Eriksen in 2011"
+    ]
+   ],
+   "photoKey": "eriksenajax3",
+   "photoNumber": null,
+   "passed": [
+    "in \"Christian Eriksen > Christian Eriksen in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "435 x 448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "EriksenAjax2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EriksenAjax2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/EriksenAjax2.jpg/500px-EriksenAjax2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 447,
+    "original": false
+   },
+   "original": {
+    "w": 561,
+    "h": 502,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/EriksenAjax2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2011-03-18",
+   "object": "EriksenAjax2",
+   "desc": "Christian Eriksen",
+   "cats": [
+    "Christian Eriksen in 2011",
+    "Spartak Moscow v Ajax, 17 March 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Christian Eriksen",
+     "Christian Eriksen in 2011"
+    ]
+   ],
+   "photoKey": "eriksenajax2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Christian Eriksen > Christian Eriksen in 2011\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "561 x 502: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "EriksenTottenham2016(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EriksenTottenham2016(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/EriksenTottenham2016%28cropped%29.jpg/500px-EriksenTottenham2016%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 460,
+    "original": false
+   },
+   "original": {
+    "w": 593,
+    "h": 545,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/EriksenTottenham2016%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-09-27",
+   "object": "EriksenTottenham2016(cropped)",
+   "desc": "Eriksen in action against CSKA Moscow during a 2016 Champions League match.",
+   "cats": [
+    "Christian Eriksen in 2016"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eriksentottenham2016",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "593 x 545: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.019,
+     "sharp": 1279,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.5044465661048889,
+     "y": 0.20177900791168213,
+     "w": 0.16074293851852417,
+     "h": 0.1747334599494934,
+     "conf": 0.8511857390403748
+    },
+    "crop": {
+     "x": 0.3961,
+     "y": 0.0591,
+     "s": 0.3827,
+     "side": 227,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 2
+   }
+  },
+  {
+   "order": 9,
+   "file": "Eriksen20162(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eriksen20162(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Eriksen20162%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 499,
+    "h": 528,
+    "original": true
+   },
+   "original": {
+    "w": 499,
+    "h": 528,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Eriksen20162%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-09-27",
+   "object": "Eriksen20162(cropped)",
+   "desc": "Eriksen in action during CSKA Moscow - Tottenham in 2016.",
+   "cats": [
+    "Christian Eriksen in 2016"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eriksen20162",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "499 x 528: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:08:53.096Z",
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:26:04.963Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"christian eriksen\" filetype:bitmap filew:>499"
+  ],
+  "found": 100,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 19,
+   "art, by its name": 22,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 20,
+   "licence or author": 1,
+   "art, by its text or categories": 30,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T10:58:11.421Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 52,
+  "removed": {
+   "not a picture": 1,
+   "already in his lists": 23,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 18,
+   "under 400 px, or very wide": 6,
+   "no standard-width thumbnail": 1,
+   "face: smallFace": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:22:10.546Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "already in his lists": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:33:45.217Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q294951 filetype:bitmap filew:>499",
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "it depicts another player too": 9,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T21:15:53.363Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:47:43.225Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 3,
+  "clean": 1,
+  "best": "Christian Eriksen v Arsenal 1314.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

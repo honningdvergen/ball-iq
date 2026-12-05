@@ -1,0 +1,414 @@
+{
+ "id": "Q2269948",
+ "name": "Kiko Femenía",
+ "era": "playing now",
+ "rank": 6246,
+ "category": "Kiko Femenia",
+ "categoriesOnRecord": [
+  "Kiko Femenia"
+ ],
+ "p18": [
+  "Kiko Femenia.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kiko Femenia"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Kiko Femenia del Hércules y Javi Martínez del Athletic.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kiko Femenia Hércules-Athletic jornada1 2010-11 (cropped).jpg",
+   "its text names another player",
+   "\"jon aurtenetxe\""
+  ],
+  [
+   "Kiko Femenia Hércules-Athletic jornada1 2010-11.jpg",
+   "its text names another player",
+   "\"jon aurtenetxe\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kiko Femenia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiko_Femenia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Kiko_Femenia.jpg/500px-Kiko_Femenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 578,
+    "h": 754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Kiko_Femenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlos RM",
+   "date": "2011-04-17",
+   "object": "Kiko Femenia",
+   "desc": "El jugador herculà Kiko Femenia",
+   "cats": [
+    "Kiko Femenia"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kiko Femenia"
+    ]
+   ],
+   "photoKey": "kikofemenia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "578 x 754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 159,
+     "quality": null,
+     "lum": 130,
+     "faceShare": 0.419,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.4297541379928589,
+     "y": 0.162937730550766,
+     "w": 0.11596155166625977,
+     "h": 0.08894935250282288,
+     "conf": 0.7105103731155396
+    },
+    "crop": {
+     "x": 0.3299,
+     "y": 0.0905,
+     "s": 0.2761,
+     "side": 160,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 5,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kiko Femenía.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiko_Femen%C3%ADa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Kiko_Femen%C3%ADa.jpg/500px-Kiko_Femen%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 613,
+    "original": false
+   },
+   "original": {
+    "w": 680,
+    "h": 834,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Kiko_Femen%C3%ADa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlos RM",
+   "date": "2011-04-17",
+   "object": "Kiko Femenía",
+   "desc": "El jugador herculà Kiko Femenía",
+   "cats": [
+    "Kiko Femenia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kiko Femenia"
+    ]
+   ],
+   "photoKey": "kikofemenia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kiko Femenia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "680 x 834: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.385,
+     "sharp": 1838,
+     "quality": null,
+     "lum": 129,
+     "pitch": -12,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.3644348382949829,
+     "y": 0.14658969640731812,
+     "w": 0.21097207069396973,
+     "h": 0.17214390635490417,
+     "conf": 0.854706346988678
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kiko Femenía at FC Barcelona B.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiko_Femen%C3%ADa_at_FC_Barcelona_B.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Kiko_Femen%C3%ADa_at_FC_Barcelona_B.jpg/500px-Kiko_Femen%C3%ADa_at_FC_Barcelona_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Kiko_Femen%C3%ADa_at_FC_Barcelona_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-09-15 18:37:08",
+   "object": "Kiko Femenía at FC Barcelona B",
+   "desc": "Francisco 'Kiko' Femenía Far in a 2012-13 FC Barcelona B home kit. Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Kiko Femenia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kiko Femenia"
+    ]
+   ],
+   "photoKey": "kikofemeniaatfcbarcelonab",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kiko Femenia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.341,
+     "sharp": 174,
+     "quality": null,
+     "lum": 105,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.44669032096862793,
+     "y": 0.08488618582487106,
+     "w": 0.12448817491531372,
+     "h": 0.09325837343931198,
+     "conf": 0.819981038570404
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Kiko en el Ayuntamiento de Alicante en 2010.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiko_en_el_Ayuntamiento_de_Alicante_en_2010.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kiko_en_el_Ayuntamiento_de_Alicante_en_2010.JPG/500px-Kiko_en_el_Ayuntamiento_de_Alicante_en_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2816,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kiko_en_el_Ayuntamiento_de_Alicante_en_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Dilema",
+   "date": "2010-06-20",
+   "object": "Kiko en el Ayuntamiento de Alicante en 2010",
+   "desc": "Kiko Femenía (with microphone in hand) on the balcony of the City of Alicante during the celebrations for the rise of Hércules First Division in the 2009/10 season.",
+   "cats": [
+    "Kiko Femenia",
+    "Town hall of Alicante"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kiko Femenia"
+    ]
+   ],
+   "photoKey": "kikoenelayuntamientodealicanteen2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kiko Femenia\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2816 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T00:00:50.843Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:49:48.006Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Kiko Femenia.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kiko femenia\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T06:31:54.254Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:52.047Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "playing now, and not dated 2020 or later": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:31:21.274Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2269948 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T21:00:44.367Z"
+ }
+}

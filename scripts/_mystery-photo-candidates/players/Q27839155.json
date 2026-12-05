@@ -1,0 +1,547 @@
+{
+ "id": "Q27839155",
+ "name": "Ben White",
+ "era": "playing now",
+ "rank": 4042,
+ "category": "Ben White (association football player born 1997)",
+ "categoriesOnRecord": [
+  "Ben White (association football player born 1997)"
+ ],
+ "p18": [
+  "Ben White 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 28,
+  "under 400 px, or very wide": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ben White (association football player born 1997)"
+   ],
+   "files": 39,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "Jakub Kiwior Arsenal (cropped).jpg",
+   "another player's whole name",
+   "jakub kiwior"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ben White 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_White_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ben_White_2018.jpg/500px-Ben_White_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1990,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ben_White_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:19",
+   "object": "Ben White 2018",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-34.jpg",
+   "cats": [
+    "Ben White (association football player born 1997)",
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ben White (association football player born 1997)"
+    ]
+   ],
+   "photoKey": "benwhite2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1990 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.432,
+     "sharp": 559,
+     "quality": null,
+     "lum": 150,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.1869097799062729,
+     "y": 0.17210891842842102,
+     "w": 0.22815997898578644,
+     "h": 0.1710100769996643,
+     "conf": 0.834340512752533
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ben White 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_White_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Ben_White_2015.jpg/500px-Ben_White_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1713,
+    "h": 2285,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ben_White_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2015-07-18 14:17",
+   "object": "Ben White 2015",
+   "desc": "Lewes 0 BHA 0 18 July 2015-047.jpg",
+   "cats": [
+    "Ben White (association football player born 1997)",
+    "Lewes v Brighton Hove & Albion, 2015-07-18"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ben White (association football player born 1997)"
+    ]
+   ],
+   "photoKey": "benwhite2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ben White (association football player born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1713 x 2285: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.213,
+     "sharp": 194,
+     "quality": null,
+     "lum": 91,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 218
+    },
+    "face": {
+     "x": 0.36706072092056274,
+     "y": 0.2656368017196655,
+     "w": 0.43684661388397217,
+     "h": 0.3274555206298828,
+     "conf": 0.8198642134666443
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Lewes 0 BHA 0 18 July 2015-047 (19246347044).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewes_0_BHA_0_18_July_2015-047_(19246347044).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lewes_0_BHA_0_18_July_2015-047_%2819246347044%29.jpg/500px-Lewes_0_BHA_0_18_July_2015-047_%2819246347044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Lewes_0_BHA_0_18_July_2015-047_%2819246347044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2015-07-18 14:17",
+   "object": "Lewes 0 BHA 0 18 July 2015-047 (19246347044)",
+   "desc": "Lewes 0 BHA 0 18 July 2015-047.jpg",
+   "cats": [
+    "Ben White (association football player born 1997)",
+    "Lewes v Brighton Hove & Albion, 2015-07-18"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lewes0bha018july201504719246347044",
+   "photoNumber": "19246347044",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Lewes 0 BHA 0 18 July 2015-200 (19874129571).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewes_0_BHA_0_18_July_2015-200_(19874129571).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Lewes_0_BHA_0_18_July_2015-200_%2819874129571%29.jpg/500px-Lewes_0_BHA_0_18_July_2015-200_%2819874129571%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 354,
+    "original": false
+   },
+   "original": {
+    "w": 4544,
+    "h": 3218,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Lewes_0_BHA_0_18_July_2015-200_%2819874129571%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2015-07-18 14:32",
+   "object": "Lewes 0 BHA 0 18 July 2015-200 (19874129571)",
+   "desc": "Lewes 0 BHA 0 18 July 2015-200.jpg",
+   "cats": [
+    "Ben White (association football player born 1997)",
+    "Lewes v Brighton Hove & Albion, 2015-07-18"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lewes0bha018july201520019874129571",
+   "photoNumber": "19874129571",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4544 x 3218: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "BHA v FC Nantes pre season 03 08 2018-34 (43852451581).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_v_FC_Nantes_pre_season_03_08_2018-34_(43852451581).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BHA_v_FC_Nantes_pre_season_03_08_2018-34_%2843852451581%29.jpg/500px-BHA_v_FC_Nantes_pre_season_03_08_2018-34_%2843852451581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/BHA_v_FC_Nantes_pre_season_03_08_2018-34_%2843852451581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:19",
+   "object": "BHA v FC Nantes pre season 03 08 2018-34 (43852451581)",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-34.jpg",
+   "cats": [
+    "Ben White (association football player born 1997)",
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bhavfcnantespreseason030820183443852451581",
+   "photoNumber": "43852451581",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:42:10.768Z",
+ "doubts": [
+  [
+   "Ben White 2023-11-18.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben White (rugby union player)\")"
+  ],
+  [
+   "Ben White 2023 cropped.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben White (rugby union player)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ben white\" filetype:bitmap filew:>499"
+  ],
+  "found": 125,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 8,
+   "file name: another player's last name": 6,
+   "a scene, by its name": 1,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 62,
+   "under 400 px, or very wide": 5,
+   "also in another person's category": 2,
+   "outside his category: no football word in its categories or text": 33,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "art, by its text or categories": 1,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:11:09.067Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:14.377Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "already in his lists": 3,
+   "a scene, by its text": 1,
+   "also in another person's category": 25,
+   "under 400 px, or very wide": 7,
+   "face: more than one face": 1,
+   "face: soft or blurred face": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:50:56.102Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: more than one face": 1
+  },
+  "measured": 2,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Ben White 2023 cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ben_White_2023_cropped.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ben_White_2023_cropped.jpg/500px-Ben_White_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 750,
+     "original": false
+    },
+    "original": {
+     "w": 720,
+     "h": 1080,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ben_White_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Daxipedia",
+    "date": "2023-11-18 17:38:30",
+    "object": "Ben White 2023 cropped",
+    "desc": "Top 14 2023-2024 ‒ 18 November 2023, Stade Marcel-Michelin . Match between: ASM Clermont Auvergne ‒ RC Toulon",
+    "cats": [
+     "Ben White (rugby union player)"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "benwhite2023",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: also in another person's category (also in a namesake's category (\"Ben White (rugby union player)\")); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2023, after he was 15",
+     "720 x 1080: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -5,
+      "roll": 4,
+      "eyes": 2,
+      "noseOffset": 0.064,
+      "sharp": 12736,
+      "quality": null,
+      "lum": 141,
+      "faceShare": 0.42,
+      "pitch": 1,
+      "faces": 1,
+      "facePx": 128
+     },
+     "face": {
+      "x": 0.40205252170562744,
+      "y": 0.1751575469970703,
+      "w": 0.25531625747680664,
+      "h": 0.17019575834274292,
+      "conf": 0.8962565064430237
+     },
+     "crop": {
+      "x": 0.2376,
+      "y": 0.0363,
+      "s": 0.6079,
+      "side": 438,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 69,
+     "rank": 1
+    },
+    "setAside": "also in another person's category (also in a namesake's category (\"Ben White (rugby union player)\"))"
+   }
+  ],
+  "at": "2026-12-04T11:28:05.587Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27839155 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T20:31:55.723Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:38:01.766Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

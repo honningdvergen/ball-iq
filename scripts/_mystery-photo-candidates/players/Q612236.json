@@ -1,0 +1,197 @@
+{
+ "id": "Q612236",
+ "name": "Dmitri Radchenko",
+ "era": "everyone else",
+ "rank": 1578,
+ "category": "Dmitri Radchenko",
+ "categoriesOnRecord": [
+  "Dmitri Radchenko"
+ ],
+ "p18": [
+  "Dmitri Radchenko 2022.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dmitri Radchenko"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dmitri Radchenko 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dmitri_Radchenko_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Dmitri_Radchenko_2022.jpg/500px-Dmitri_Radchenko_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 532,
+    "h": 745,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dmitri_Radchenko_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2022-07-08",
+   "object": "Dmitri Radchenko 2022",
+   "desc": "Связка Кержаков — Аршавин, тактичный Романцев и не только. Фоторепортаж с матча легенд «Зенита» и «Спартака»",
+   "cats": [
+    "Dmitri Radchenko",
+    "Match of legends FC Zenit vs. FC Spartak, 8 July 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Dmitri Radchenko"
+    ]
+   ],
+   "photoKey": "dmitriradchenko2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "532 x 745: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.019,
+     "sharp": 575,
+     "quality": null,
+     "lum": 118,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 184
+    },
+    "face": {
+     "x": 0.30732256174087524,
+     "y": 0.12954123318195343,
+     "w": 0.36857497692108154,
+     "h": 0.2632700204849243,
+     "conf": 0.8188689947128296
+    },
+    "crop": {
+     "x": 0.0543,
+     "y": 0,
+     "s": 0.8776,
+     "side": 467,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:36:42.732Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:23:45.186Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Dmitri Radchenko 2022.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q612236 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:31:15.967Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dmitri radchenko\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:46:41.414Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:31.425Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 3,
+  "removed": {
+   "already in his lists": 1,
+   "dated outside his playing years ±1": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:10:34.269Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,1081 @@
+{
+ "id": "Q26964668",
+ "name": "Jean-Philippe Mateta",
+ "era": "playing now",
+ "rank": 2671,
+ "category": "Jean-Philippe Mateta",
+ "categoriesOnRecord": [
+  "Jean-Philippe Mateta"
+ ],
+ "p18": [
+  "Jean-Philippe Mateta France v Senegal 16 June 2026-408 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "not a picture": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jean-Philippe Mateta"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Achraf Hakimi Jean-Philippe Mateta France v Morocco 9 July 2026-215.jpg",
+   "another player's whole name",
+   "achraf hakimi"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jean-Philippe Mateta France v Morocco 9 July 2026-196.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Bradley Barcola in 2026\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jean-Philippe Mateta France v Senegal 16 June 2026-408 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408_%28cropped%29.jpg/500px-Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1673,
+    "h": 2508,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:55:26",
+   "object": "Jean-Philippe Mateta France v Senegal 16 June 2026-408 (cropped)",
+   "desc": "Jean-Philippe Mateta during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Jean-Philippe Mateta",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "jeanphilippematetafrancevsenegal16june2026408",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1673 x 2508: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.061,
+     "sharp": 3698,
+     "quality": null,
+     "lum": 69,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 201
+    },
+    "face": {
+     "x": 0.28052979707717896,
+     "y": 0.11997158825397491,
+     "w": 0.4014248251914978,
+     "h": 0.2676537036895752,
+     "conf": 0.880782961845398
+    },
+    "crop": {
+     "x": 0.0227,
+     "y": 0,
+     "s": 0.9558,
+     "side": 1599,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 5
+   }
+  },
+  {
+   "order": 2,
+   "file": "Jean-Philippe Mateta (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Jean-Philippe_Mateta_%28cropped%29.jpg/500px-Jean-Philippe_Mateta_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1681,
+    "h": 2241,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Jean-Philippe_Mateta_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bex Walton",
+   "date": "2024-05-11 18:37:53",
+   "object": "Jean-Philippe Mateta (cropped)",
+   "desc": "Photo of Jean-Philippe Mateta walking",
+   "cats": [
+    "Jean-Philippe Mateta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "jeanphilippemateta",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1681 x 2241: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "1 jean-philippe mateta 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_jean-philippe_mateta_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/1_jean-philippe_mateta_2026.jpg/500px-1_jean-philippe_mateta_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 10888,
+    "h": 14256,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/1_jean-philippe_mateta_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2026-05-24 17:54:38",
+   "object": "1 jean-philippe mateta 2026",
+   "desc": "jean-philippe mateta 2026 crystal palace",
+   "cats": [
+    "Crystal Palace v Arsenal, 24 May 2026",
+    "Gigapixel retouched pictures",
+    "Jean-Philippe Mateta",
+    "Males with shining bald heads"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "1jeanphilippemateta2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "10888 x 14256: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.324,
+     "sharp": 132,
+     "quality": null,
+     "lum": 157,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.4733786880970001,
+     "y": 0.0962182879447937,
+     "w": 0.08947870135307312,
+     "h": 0.06830300390720367,
+     "conf": 0.7589948177337646
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Jean-Philippe Mateta France v Morocco 9 July 2026-187.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-187.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-187.jpg/500px-Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 17:42:00",
+   "object": "Jean-Philippe Mateta France v Morocco 9 July 2026-187",
+   "desc": "Jean-Philippe Mateta during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Jean-Philippe Mateta",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "jeanphilippematetafrancevmorocco9july2026187",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.306,
+     "sharp": 261,
+     "quality": null,
+     "lum": 122,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.41464024782180786,
+     "y": 0.06062586233019829,
+     "w": 0.1243283748626709,
+     "h": 0.08288031816482544,
+     "conf": 0.6325913667678833
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Jean-Philippe Mateta France v Senegal 16 June 2026-285.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-285.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-285.jpg/500px-Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-285.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-285.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 14:40:43",
+   "object": "Jean-Philippe Mateta France v Senegal 16 June 2026-285",
+   "desc": "Jean-Philippe Mateta during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Jean-Philippe Mateta",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "jeanphilippematetafrancevsenegal16june2026285",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -3,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.039,
+     "sharp": 954,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.41714346408843994,
+     "y": 0.1118093729019165,
+     "w": 0.17945897579193115,
+     "h": 0.11961182951927185,
+     "conf": 0.8724745512008667
+    },
+    "crop": {
+     "x": 0.2973,
+     "y": 0.0143,
+     "s": 0.4273,
+     "side": 1424,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 85,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "Jean-Philippe Mateta France v Senegal 16 June 2026-286.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-286.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-286.jpg/500px-Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-286.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-286.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 14:40:44",
+   "object": "Jean-Philippe Mateta France v Senegal 16 June 2026-286",
+   "desc": "Jean-Philippe Mateta during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Jean-Philippe Mateta",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "jeanphilippematetafrancevsenegal16june2026286",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -9,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.118,
+     "sharp": 799,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.39481067657470703,
+     "y": 0.11829014122486115,
+     "w": 0.18801027536392212,
+     "h": 0.12535202503204346,
+     "conf": 0.7633312344551086
+    },
+    "crop": {
+     "x": 0.2805,
+     "y": 0.0161,
+     "s": 0.4476,
+     "side": 1492,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 3
+   }
+  },
+  {
+   "order": 7,
+   "file": "Jean-Philippe Mateta France v Morocco 9 July 2026-189.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-189.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-189.jpg/500px-Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 17:43:25",
+   "object": "Jean-Philippe Mateta France v Morocco 9 July 2026-189",
+   "desc": "Jean-Philippe Mateta during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Jean-Philippe Mateta",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "jeanphilippematetafrancevmorocco9july2026189",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.109,
+     "sharp": 596,
+     "quality": null,
+     "lum": 137,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.3891524076461792,
+     "y": 0.11309659481048584,
+     "w": 0.14371436834335327,
+     "h": 0.21580365300178528,
+     "conf": 0.9332166314125061
+    },
+    "crop": {
+     "x": 0.3031,
+     "y": 0,
+     "s": 0.3422,
+     "side": 1711,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 6
+   }
+  },
+  {
+   "order": 8,
+   "file": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1293 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-09-20_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1293_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1293_by_Stepro_%28cropped%29.jpg/500px-2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1293_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 1653,
+    "h": 2159,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1293_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf , crop by Ortizesp",
+   "date": "2020-09-20",
+   "object": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1293 by Stepro (cropped)",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05; Jean-Philippe Mateta (Mainz, 9); Kopfball; Aktion, action",
+   "cats": [
+    "2020-21 Bundesliga Match RB Leipzig - FSV Mainz 05",
+    "Jean-Philippe Mateta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "20200920fussballmanner1bundesligarbleipzig1fsvmainz051dx1293bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1653 x 2159: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 4,
+     "quality": null,
+     "lum": 167,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.17724020779132843,
+     "y": 0.2711891829967499,
+     "w": 0.1025184839963913,
+     "h": 0.07851004600524902,
+     "conf": 0.6655657291412354
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Spotted the Crystal Palace team at Wolverhampton train station- Jean-Philippe Mateta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spotted_the_Crystal_Palace_team_at_Wolverhampton_train_station-_Jean-Philippe_Mateta.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Spotted_the_Crystal_Palace_team_at_Wolverhampton_train_station-_Jean-Philippe_Mateta.jpg/500px-Spotted_the_Crystal_Palace_team_at_Wolverhampton_train_station-_Jean-Philippe_Mateta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3777,
+    "h": 5036,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Spotted_the_Crystal_Palace_team_at_Wolverhampton_train_station-_Jean-Philippe_Mateta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bex Walton",
+   "date": "2024-05-11 18:37:53",
+   "object": "Spotted the Crystal Palace team at Wolverhampton train station- Jean-Philippe Mateta",
+   "desc": "Photo of Jean-Philippe Mateta walking",
+   "cats": [
+    "Jean-Philippe Mateta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "spottedthecrystalpalaceteamatwolverhamptontrainstationjeanphilippemateta",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3777 x 5036: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 655,
+     "quality": null,
+     "lum": 119,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.10238508880138397,
+     "y": 0.23398923873901367,
+     "w": 0.16368265450000763,
+     "h": 0.1226816475391388,
+     "conf": 0.6963068246841431
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1293 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-09-20_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1293_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1293_by_Stepro.jpg/500px-2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1293_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1293_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2020-09-20",
+   "object": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1293 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05; Jean-Philippe Mateta (Mainz, 9); Kopfball; Aktion, action",
+   "cats": [
+    "2020-21 Bundesliga Match RB Leipzig - FSV Mainz 05",
+    "Jean-Philippe Mateta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "20200920fussballmanner1bundesligarbleipzig1fsvmainz051dx1293bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Jean-Philippe Mateta France v Senegal 16 June 2026-408.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408.jpg/500px-Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-408.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:55:26",
+   "object": "Jean-Philippe Mateta France v Senegal 16 June 2026-408",
+   "desc": "Jean-Philippe Mateta during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Jean-Philippe Mateta",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "jeanphilippematetafrancevsenegal16june2026408",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.059,
+     "sharp": 2341,
+     "quality": null,
+     "lum": 88,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.3862614035606384,
+     "y": 0.08664391934871674,
+     "w": 0.19856959581375122,
+     "h": 0.1323850154876709,
+     "conf": 0.8520434498786926
+    },
+    "crop": {
+     "x": 0.2593,
+     "y": 0,
+     "s": 0.4728,
+     "side": 1576,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 86,
+    "rank": 1
+   }
+  },
+  {
+   "order": 12,
+   "file": "Jean-Philippe Mateta France v Morocco 9 July 2026-204.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-204.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-204.jpg/500px-Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Jean-Philippe_Mateta_France_v_Morocco_9_July_2026-204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 17:51:42",
+   "object": "Jean-Philippe Mateta France v Morocco 9 July 2026-204",
+   "desc": "Jean-Philippe Mateta during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Jean-Philippe Mateta",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "jeanphilippematetafrancevmorocco9july2026204",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.083,
+     "sharp": 600,
+     "quality": null,
+     "lum": 160,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.434836745262146,
+     "y": 0.1312369406223297,
+     "w": 0.14021700620651245,
+     "h": 0.2105257511138916,
+     "conf": 0.9205271005630493
+    },
+    "crop": {
+     "x": 0.3264,
+     "y": 0,
+     "s": 0.3339,
+     "side": 1669,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 4
+   }
+  },
+  {
+   "order": 13,
+   "file": "Jean-Philippe Mateta France v Senegal 16 June 2026-409.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-409.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-409.jpg/500px-Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Jean-Philippe_Mateta_France_v_Senegal_16_June_2026-409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:55:32",
+   "object": "Jean-Philippe Mateta France v Senegal 16 June 2026-409",
+   "desc": "Jean-Philippe Mateta during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Jean-Philippe Mateta",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean-Philippe Mateta"
+    ]
+   ],
+   "photoKey": "jeanphilippematetafrancevsenegal16june2026409",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean-Philippe Mateta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.11,
+     "sharp": 2320,
+     "quality": null,
+     "lum": 51,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.30393147468566895,
+     "y": 0.1427983194589615,
+     "w": 0.2901543378829956,
+     "h": 0.19353996217250824,
+     "conf": 0.8204869031906128
+    },
+    "crop": {
+     "x": 0.1312,
+     "y": 0,
+     "s": 0.6908,
+     "side": 2303,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 7
+   }
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-03T18:24:13.067Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:31:57.861Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 13,
+  "pass": 7,
+  "clean": 3,
+  "best": "Jean-Philippe Mateta France v Senegal 16 June 2026-408.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:10.784Z"
+ }
+}

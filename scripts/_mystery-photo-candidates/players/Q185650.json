@@ -1,0 +1,576 @@
+{
+ "id": "Q185650",
+ "name": "Nigel de Jong",
+ "era": "stopped in 2015 or later",
+ "rank": 728,
+ "category": "Nigel de Jong",
+ "categoriesOnRecord": [
+  "Nigel de Jong"
+ ],
+ "p18": [
+  "Nigel de Jong 2011 (2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nigel de Jong"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Man City warmup Barry Vieira Johnson DeJong.jpg",
+   "another player's last name",
+   "barry"
+  ],
+  [
+   "Robin van Persie scored his first goal against Galatasaray (Intercontinental Derby - November 2016) - Pic1.png",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Robin van Persie scored his first goal against Galatasaray (Intercontinental Derby - November 2016) - Pic2.png",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Robin van Persie scored his second goal against Galatasaray (Intercontinental Derby - November 2016).png",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Sneijder, Robben and de Jong Netherlands-Germany Euro 2012.JPG",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Final Netherlands team.JPG",
+   "its text names another player",
+   "\"gregory van der wiel\""
+  ],
+  [
+   "NED-DEN Euro 2012 (17).jpg",
+   "its text names another player",
+   "\"dennis rommedahl\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nigel de Jong 2011 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_de_Jong_2011_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nigel_de_Jong_2011_%282%29.jpg/500px-Nigel_de_Jong_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 322,
+    "original": false
+   },
+   "original": {
+    "w": 2134,
+    "h": 1373,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nigel_de_Jong_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "ING Nederland",
+   "date": "2011-11-07 19:31:57",
+   "object": "Nigel de Jong 2011 (2)",
+   "desc": "Nigel de Jong at a training session of the Netherlands national team on 7 November 2011.",
+   "cats": [
+    "Nigel de Jong"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejong20112",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2134 x 1373: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.274,
+     "sharp": 700,
+     "quality": null,
+     "lum": 119,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 194
+    },
+    "face": {
+     "x": 0.2248583883047104,
+     "y": 0.23562991619110107,
+     "w": 0.3881796598434448,
+     "h": 0.6029377579689026,
+     "conf": 0.827608048915863
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Nigel de Jong 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_de_Jong_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Nigel_de_Jong_2011.jpg/500px-Nigel_de_Jong_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 1067,
+    "h": 1506,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Nigel_de_Jong_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "ING Nederland",
+   "date": "2011-11-07 19:31:57",
+   "object": "Nigel de Jong 2011",
+   "desc": "Nigel de Jong at a training session of the Netherlands national team on 7 November 2011.",
+   "cats": [
+    "Nigel de Jong"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejong2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1067 x 1506: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.293,
+     "sharp": 539,
+     "quality": null,
+     "lum": 115,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 395
+    },
+    "face": {
+     "x": 0,
+     "y": 0.242355614900589,
+     "w": 0.7902666926383972,
+     "h": 0.5599263906478882,
+     "conf": 0.8115688562393188
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Nigel De Jong (15300279239).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_De_Jong_(15300279239).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nigel_De_Jong_%2815300279239%29.jpg/500px-Nigel_De_Jong_%2815300279239%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Nigel_De_Jong_%2815300279239%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat",
+   "date": "2014-10-09 12:54",
+   "object": "Nigel De Jong (15300279239)",
+   "desc": "IMG_9343",
+   "cats": [
+    "Netherlands national football team training, 9 October 2014",
+    "Nigel de Jong"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejong15300279239",
+   "photoNumber": "15300279239",
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3456 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.071,
+     "sharp": 24,
+     "quality": null,
+     "lum": 137,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.5013903379440308,
+     "y": 0.4194351136684418,
+     "w": 0.04732269048690796,
+     "h": 0.07105821371078491,
+     "conf": 0.7630398273468018
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Cafe de Sport.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Cafe_de_Sport.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cafe_de_Sport.JPG/500px-Cafe_de_Sport.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Cafe_de_Sport.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fastprint",
+   "date": "2005-10-23",
+   "object": "Cafe de Sport",
+   "desc": "Jack Spijkerman, Humberto Tan, Nigel de Jong en Henk Spaan voorafgaand aan een uitzending van Cafe de Sport in Studio 1 op het Mediapark",
+   "cats": [
+    "Humberto Tan",
+    "Jack Spijkerman",
+    "Nigel de Jong",
+    "Sports television programmes",
+    "Tien (televisiezender)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "cafedesport",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "1280 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Nigel de Jong Vancouver Whitecaps-Manchester City.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_de_Jong_Vancouver_Whitecaps-Manchester_City.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Nigel_de_Jong_Vancouver_Whitecaps-Manchester_City.jpg/500px-Nigel_de_Jong_Vancouver_Whitecaps-Manchester_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Nigel_de_Jong_Vancouver_Whitecaps-Manchester_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Matt Boulton (Mafue)",
+   "date": "2012-11-11 15:08:13",
+   "object": "Nigel de Jong Vancouver Whitecaps-Manchester City",
+   "desc": "Nigel de Jong with the ball in friendly game Vancouver Whitecaps-Manchester City",
+   "cats": [
+    "Nigel de Jong"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejongvancouverwhitecapsmanchestercity",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Nigel de Jong.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_de_Jong.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Nigel_de_Jong.jpg/500px-Nigel_de_Jong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Nigel_de_Jong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Nigel de Jong",
+   "desc": "Nigel de Jong",
+   "cats": [
+    "Nigel de Jong"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejong",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.237,
+     "sharp": 1240,
+     "quality": null,
+     "lum": 175,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 185
+    },
+    "face": {
+     "x": 0.29433512687683105,
+     "y": 0.2534676194190979,
+     "w": 0.3696226477622986,
+     "h": 0.4928125739097595,
+     "conf": 0.7248018383979797
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T15:52:23.135Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:07:51.951Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q185650 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T21:32:42.635Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nigel de jong\" filetype:bitmap filew:>499"
+  ],
+  "found": 31,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "file name: a joining word": 1,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 13,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T00:50:34.947Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:01.039Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 29,
+  "removed": {
+   "already in his lists": 13,
+   "also in another person's category": 10,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 4,
+   "description: another player's last name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:36:27.561Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:28:24.050Z"
+ }
+}

@@ -1,0 +1,509 @@
+{
+ "id": "Q44788",
+ "name": "Matteo Darmian",
+ "era": "stopped in 2015 or later",
+ "rank": 1059,
+ "category": "Matteo Darmian",
+ "categoriesOnRecord": [
+  "Matteo Darmian"
+ ],
+ "p18": [
+  "20150616 - Portugal - Italie - Genève - Matteo Darmian 1.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 32
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matteo Darmian"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matteo Darmian",
+    "Matteo Darmian in 2010"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matteo Darmian",
+    "Matteo Darmian in 2015"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matteo Darmian",
+    "Matteo Darmian in 2016"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matteo Darmian",
+    "Matteo Darmian in 2017"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matteo Darmian",
+    "Matteo Darmian in 2018"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Matteo Darmian",
+    "Matteo Darmian in 2023"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 43,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20150616 - Portugal - Italie - Genève - Matteo Darmian 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_1.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 19:23:06",
+   "object": "20150616 - Portugal - Italie - Genève - Matteo Darmian 1",
+   "desc": "20150616 - Portugal - Italie - Genève - Matteo Darmian",
+   "cats": [
+    "Friendly association football match Italy vs Portugal (2015)",
+    "Matteo Darmian in 2015"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matteo Darmian",
+     "Matteo Darmian in 2015"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevematteodarmian1",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "600 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.255,
+     "sharp": 847,
+     "quality": null,
+     "lum": 106,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 170
+    },
+    "face": {
+     "x": 0.27537328004837036,
+     "y": 0.18416908383369446,
+     "w": 0.3398921489715576,
+     "h": 0.22651875019073486,
+     "conf": 0.887208878993988
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "20150616 - Portugal - Italie - Genève - Matteo Darmian 2 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_2_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_2_%28cropped%29.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 921,
+    "original": false
+   },
+   "original": {
+    "w": 1142,
+    "h": 2103,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 20:53:01",
+   "object": "20150616 - Portugal - Italie - Genève - Matteo Darmian 2 (cropped)",
+   "desc": "20150616 - Portugal - Italie - Genève - Matteo Darmian",
+   "cats": [
+    "Friendly association football match Italy vs Portugal (2015)",
+    "Matteo Darmian in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matteo Darmian",
+     "Matteo Darmian in 2015"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevematteodarmian2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matteo Darmian > Matteo Darmian in 2015\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "1142 x 2103: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.626,
+     "sharp": 478,
+     "quality": null,
+     "lum": 118,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.2394651472568512,
+     "y": 0.07326413691043854,
+     "w": 0.15917730331420898,
+     "h": 0.08643694221973419,
+     "conf": 0.7555857300758362
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "20150616 - Portugal - Italie - Genève - Matteo Darmian.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 765,
+    "h": 1148,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 19:22:48",
+   "object": "20150616 - Portugal - Italie - Genève - Matteo Darmian",
+   "desc": "20150616 - Portugal - Italie - Genève - Matteo Darmian",
+   "cats": [
+    "Friendly association football match Italy vs Portugal (2015)",
+    "Matteo Darmian in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matteo Darmian",
+     "Matteo Darmian in 2015"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevematteodarmian",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matteo Darmian > Matteo Darmian in 2015\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "765 x 1148: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.336,
+     "sharp": 711,
+     "quality": null,
+     "lum": 117,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.25915491580963135,
+     "y": 0.21430088579654694,
+     "w": 0.26597923040390015,
+     "h": 0.17728309333324432,
+     "conf": 0.8848525285720825
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "20150616 - Portugal - Italie - Genève - Matteo Darmian devant le but.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_devant_le_but.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_devant_le_but.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_devant_le_but.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4193,
+    "h": 2795,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_devant_le_but.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 20:53:56",
+   "object": "20150616 - Portugal - Italie - Genève - Matteo Darmian devant le but",
+   "desc": "20150616 - Portugal - Italie - Genève - Matteo Darmian devant le but",
+   "cats": [
+    "Friendly association football match Italy vs Portugal (2015)",
+    "Matteo Darmian in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matteo Darmian",
+     "Matteo Darmian in 2015"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevematteodarmiandevantlebut",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matteo Darmian > Matteo Darmian in 2015\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "4193 x 2795: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "20150616 - Portugal - Italie - Genève - Matteo Darmian 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_2.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3509,
+    "h": 2339,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Matteo_Darmian_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 20:53:01",
+   "object": "20150616 - Portugal - Italie - Genève - Matteo Darmian 2",
+   "desc": "20150616 - Portugal - Italie - Genève - Matteo Darmian",
+   "cats": [
+    "Friendly association football match Italy vs Portugal (2015)",
+    "Matteo Darmian in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Matteo Darmian",
+     "Matteo Darmian in 2015"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevematteodarmian2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Matteo Darmian > Matteo Darmian in 2015\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "3509 x 2339: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -51,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.559,
+     "sharp": 30,
+     "quality": null,
+     "lum": 111,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.5520455837249756,
+     "y": 0.11630919575691223,
+     "w": 0.054807186126708984,
+     "h": 0.08228906989097595,
+     "conf": 0.8954418897628784
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:11:46.123Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:01:41.846Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q44788 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:58:12.867Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"matteo darmian\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 32,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:14:21.161Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:47.026Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 43,
+  "removed": {
+   "already in his lists": 5,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 21,
+   "its text names another player": 2,
+   "description: another player's last name": 3,
+   "dated outside his playing years ±1": 9
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:55:45.907Z",
+  "sharpFloor": 300
+ }
+}

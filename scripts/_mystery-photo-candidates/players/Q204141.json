@@ -1,0 +1,217 @@
+{
+ "id": "Q204141",
+ "name": "Christian Poulsen",
+ "era": "stopped in 2015 or later",
+ "rank": 1770,
+ "category": "Christian Poulsen",
+ "categoriesOnRecord": [
+  "Christian Poulsen"
+ ],
+ "p18": [
+  "Schalke Poulsen02.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 10,
+  "licence or author": 3,
+  "under 400 px, or very wide": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christian Poulsen"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Portugal 2-3 Denmark, Deco.jpg",
+   "another player's last name",
+   "deco"
+  ],
+  [
+   "Portugal 2-3 Denmark, Poulsen vs. Danny.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 09.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Christian Poulsen 23-07-11 1.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Poulsen_23-07-11_1.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Christian_Poulsen_23-07-11_1.png/500px-Christian_Poulsen_23-07-11_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 549,
+    "h": 802,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Christian_Poulsen_23-07-11_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2011-07-23",
+   "object": "Christian Poulsen 23-07-11 1",
+   "desc": "Christian Poulsen",
+   "cats": [
+    "Christian Poulsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Poulsen"
+    ]
+   ],
+   "photoKey": "christianpoulsen2307111",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Poulsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "549 x 802: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 61,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.635,
+     "sharp": 19,
+     "quality": null,
+     "lum": 126,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.5272551774978638,
+     "y": 0.1158757135272026,
+     "w": 0.12114965915679932,
+     "h": 0.08299500495195389,
+     "conf": 0.7941010594367981
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:45:50.931Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:43:48.196Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "UEFA Euro-League FC Salzburg gegen AFC Ajax Amsterdam 48.jpg",
+   "depicts: also in a category of another player (\"Daley Blind\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q204141 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:43:12.023Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"christian poulsen\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "file name: another player's last name": 2,
+   "already in his list, or already set aside there": 5,
+   "outside his category: no football word in its categories or text": 1,
+   "outside his category: his whole name not in its file name or title": 11,
+   "under 400 px, or very wide": 8
+  },
+  "added": 0,
+  "at": "2026-12-05T02:02:10.661Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:25.444Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 24,
+  "removed": {
+   "already in his lists": 5,
+   "licence or author": 3,
+   "under 400 px, or very wide": 7,
+   "also in another person's category": 7,
+   "face: no face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:16:28.010Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,417 @@
+{
+ "id": "Q17350546",
+ "name": "Famara Diedhiou",
+ "era": "playing now",
+ "rank": 6004,
+ "category": "Famara Diédhiou",
+ "categoriesOnRecord": [
+  "Famara Diédhiou"
+ ],
+ "p18": [
+  "Famara Diédhiou 2019.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 42,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Famara Diédhiou"
+   ],
+   "files": 50,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 50,
+ "someoneElse": [
+  [
+   "Cafouillage entre sénégalais et guinéens.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Célébrations CAN 2021 au Cameroun, Aliou Cissé.jpg",
+   "another player's whole name",
+   "aliou cisse"
+  ],
+  [
+   "Entrée des équipes du Senegal et du Burkina.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Phase de match entre la Guinee Equatoriale et le Senegal.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Phase de match entre le Senegal et la Guinee Equatoriale.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Famara Diédhiou 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Famara_Di%C3%A9dhiou_2019.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Famara_Di%C3%A9dhiou_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 413,
+    "h": 540,
+    "original": true
+   },
+   "original": {
+    "w": 413,
+    "h": 540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Famara_Di%C3%A9dhiou_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "DAKARACTU TV HD",
+   "date": "2019-11-11",
+   "object": "Famara Diédhiou 2019",
+   "desc": "Famara Diédhiou in 2019",
+   "cats": [
+    "Famara Diédhiou"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Famara Diédhiou"
+    ]
+   ],
+   "photoKey": "famaradiedhiou2019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "413 x 540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Finales CAN 2021 (17).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(17).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Finales_CAN_2021_%2817%29.jpg/500px-Finales_CAN_2021_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 765,
+    "h": 1076,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Finales_CAN_2021_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (17)",
+   "desc": "phases de match",
+   "cats": [
+    "Famara Diédhiou",
+    "Mohamed Abou Gabal",
+    "Number 16 on association football kits",
+    "Senegal vs. Egypt, 6 February 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202117",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "765 x 1076: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Attaque placée.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Attaque_plac%C3%A9e.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Attaque_plac%C3%A9e.jpg/500px-Attaque_plac%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Attaque_plac%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 20:06:42",
+   "object": "Attaque placée",
+   "desc": "le joueur sénégalais attaque",
+   "cats": [
+    "Carlos Akapo",
+    "Famara Diédhiou",
+    "Senegal vs. Equatorial Guinea, 30 January 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "attaqueplacee",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Dribble arrière.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dribble_arri%C3%A8re.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Dribble_arri%C3%A8re.jpg/500px-Dribble_arri%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Dribble_arri%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 20:06:41",
+   "object": "Dribble arrière",
+   "desc": "joueur guinéen dribble en arrière",
+   "cats": [
+    "Carlos Akapo",
+    "Famara Diédhiou",
+    "Senegal vs. Equatorial Guinea, 30 January 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "dribblearriere",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Finales CAN 2021 (16).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(16).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Finales_CAN_2021_%2816%29.jpg/500px-Finales_CAN_2021_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 371,
+    "original": false
+   },
+   "original": {
+    "w": 1466,
+    "h": 1087,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Finales_CAN_2021_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (16)",
+   "desc": "phases de match",
+   "cats": [
+    "Famara Diédhiou",
+    "Mohamed Abou Gabal",
+    "Number 16 on association football kits",
+    "Number 19 on association football kits",
+    "Senegal vs. Egypt, 6 February 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202116",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1466 x 1087: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:34:34.546Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"famara diedhiou\" filetype:bitmap filew:>499"
+  ],
+  "found": 49,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 42,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:22:19.192Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:47.296Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 50,
+  "removed": {
+   "already in his lists": 6,
+   "also in another person's category": 38,
+   "under 400 px, or very wide": 2,
+   "face: smallFace": 1,
+   "face: no face": 3
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:21:05.305Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Finales CAN 2021 (62).jpg",
+   "depicts: also in a category of another player (\"Ismaïla Sarr\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17350546 filetype:bitmap filew:>499",
+  "found": 49,
+  "removed": {
+   "it depicts another player too": 39,
+   "already in his list, or already set aside there": 5,
+   "also in another person's category": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T23:17:58.208Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:50:09.890Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

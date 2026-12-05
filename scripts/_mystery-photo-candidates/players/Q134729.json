@@ -1,0 +1,467 @@
+{
+ "id": "Q134729",
+ "name": "Joselu",
+ "era": "playing now",
+ "rank": 1548,
+ "category": "Joselu",
+ "categoriesOnRecord": [
+  "Joselu"
+ ],
+ "p18": [
+  "Joselu, 16 September 2024.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 10,
+  "under 400 px, or very wide": 8,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joselu"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "Esteghlal FC vs Al-Gharafa FC, 16 September 2024 - 07.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Esteghlal FC vs Al-Gharafa FC, 16 September 2024 - 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joselu et Ozil.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "José Luis Sanmartín Mato, Celta de Vigo 2009.jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Ronaldo Adebayor Joselu.jpg",
+   "another player's last name",
+   "ronaldo"
+  ]
+ ],
+ "doubts": [
+  [
+   "Joselu.png",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "BHA 5 v Espanyol 1 pre season 30 07 2022 168.jpg",
+   "depicts: also in a category of another player (\"Neal Maupay\")",
+   ""
+  ],
+  [
+   "BHA 5 v Espanyol 1 pre season 30 07 2022 32.jpg",
+   "depicts: also in a category of another player (\"Danny Welbeck\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joselu, 16 September 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joselu,_16_September_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Joselu%2C_16_September_2024.jpg/500px-Joselu%2C_16_September_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 630,
+    "original": false
+   },
+   "original": {
+    "w": 573,
+    "h": 722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Joselu%2C_16_September_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2024-09-16",
+   "object": "Joselu, 16 September 2024",
+   "desc": "Joselu con la maglia dell'Al-Gharafa",
+   "cats": [
+    "Esteghlal FC vs Al-Gharafa FC, 16 September 2024",
+    "Joselu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joselu"
+    ]
+   ],
+   "photoKey": "joselu16september2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "573 x 722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.085,
+     "sharp": 897,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.42,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 143
+    },
+    "face": {
+     "x": 0.3176429271697998,
+     "y": 0.13131071627140045,
+     "w": 0.2866777181625366,
+     "h": 0.22750328481197357,
+     "conf": 0.8978363275527954
+    },
+    "crop": {
+     "x": 0.0978,
+     "y": 0,
+     "s": 0.6826,
+     "side": 391,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Joselu espanyol 2022 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joselu_espanyol_2022_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Joselu_espanyol_2022_%28cropped%29.jpg/500px-Joselu_espanyol_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 723,
+    "original": false
+   },
+   "original": {
+    "w": 925,
+    "h": 1337,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Joselu_espanyol_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 14:59:34",
+   "object": "Joselu espanyol 2022 (cropped)",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Joselu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joselu"
+    ]
+   ],
+   "photoKey": "joseluespanyol2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joselu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "925 x 1337: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -9,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.091,
+     "sharp": 1599,
+     "quality": null,
+     "lum": 153,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 127
+    },
+    "face": {
+     "x": 0.277648389339447,
+     "y": 0.10902963578701019,
+     "w": 0.25473451614379883,
+     "h": 0.17619971930980682,
+     "conf": 0.8821304440498352
+    },
+    "crop": {
+     "x": 0.1225,
+     "y": 0,
+     "s": 0.6065,
+     "side": 561,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "But de Joselu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:But_de_Joselu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/But_de_Joselu.jpg/500px-But_de_Joselu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 685,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/But_de_Joselu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2011-05-21",
+   "object": "But de Joselu",
+   "desc": "Joselu marquant un but lors d'un match entre le Real Madrid et l' UD Almería .",
+   "cats": [
+    "Joselu",
+    "Players of Real Madrid CF 2010/2011",
+    "Real Madrid CF vs UD Almería, 21 May, 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joselu"
+    ]
+   ],
+   "photoKey": "butdejoselu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joselu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 685: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 15 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_15_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/BHA_5_v_Espanyol_1_pre_season_30_07_2022_15_%28cropped%29.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_15_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 950,
+    "h": 1260,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/BHA_5_v_Espanyol_1_pre_season_30_07_2022_15_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 14:42:37",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 15 (cropped)",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Joselu"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason3007202215",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "950 x 1260: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 34.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_34.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/BHA_5_v_Espanyol_1_pre_season_30_07_2022_34.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/BHA_5_v_Espanyol_1_pre_season_30_07_2022_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 14:59:00",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 34",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Fernando Calero",
+    "Joselu",
+    "Omar El Hilali",
+    "Vinícius Souza",
+    "Óscar Gil Regaño"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason3007202234",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:34:58.808Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q134729 filetype:bitmap filew:>499",
+  "found": 33,
+  "removed": {
+   "it depicts another player too": 21,
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 2,
+   "the same photograph twice": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:29:06.061Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:29:02.709Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 2,
+  "clean": 2,
+  "best": "Joselu espanyol 2022 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:21.063Z"
+ }
+}

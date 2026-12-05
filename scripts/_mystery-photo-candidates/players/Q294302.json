@@ -1,0 +1,220 @@
+{
+ "id": "Q294302",
+ "name": "Walter Zenga",
+ "era": "everyone else",
+ "rank": 1969,
+ "category": "Walter Zenga",
+ "categoriesOnRecord": [
+  "Walter Zenga"
+ ],
+ "p18": [
+  "Walter Zenga (crop).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Walter Zenga"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Walter Zenga (crop).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walter_Zenga_(crop).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Walter_Zenga_%28crop%29.jpg/500px-Walter_Zenga_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 718,
+    "original": false
+   },
+   "original": {
+    "w": 712,
+    "h": 1022,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Walter_Zenga_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Neogeolegend ( talk )",
+   "date": "2011-11-10 05:52",
+   "object": "Walter Zenga (crop)",
+   "desc": "Walter Zenga",
+   "cats": [
+    "Walter Zenga"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Walter Zenga"
+    ]
+   ],
+   "photoKey": "walterzenga",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "712 x 1022: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.275,
+     "sharp": 210,
+     "quality": null,
+     "lum": 121,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.25284624099731445,
+     "y": 0.10700075328350067,
+     "w": 0.2478082776069641,
+     "h": 0.17257119715213776,
+     "conf": 0.9342983365058899
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Walter zenga.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walter_zenga.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Walter_zenga.jpg/500px-Walter_zenga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Walter_zenga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Neogeolegend ( talk )",
+   "date": "2011-11-10 05:52",
+   "object": "Walter zenga",
+   "desc": "Walter Zenga",
+   "cats": [
+    "Walter Zenga"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Walter Zenga"
+    ]
+   ],
+   "photoKey": "walterzenga",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Walter Zenga\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3872 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:03:39.659Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:02:34.032Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q294302 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:01:01.173Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"walter zenga\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:21:21.009Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:44.339Z"
+ }
+}

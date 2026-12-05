@@ -1,0 +1,235 @@
+{
+ "id": "Q3928977",
+ "name": "Rafael Tolói",
+ "era": "playing now",
+ "rank": 2646,
+ "category": "Rafael Tolói",
+ "categoriesOnRecord": [
+  "Rafael Tolói"
+ ],
+ "p18": [
+  "Rafael Tolói 01.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rafael Tolói"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rafael Tolói 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Tol%C3%B3i_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rafael_Tol%C3%B3i_01.JPG/500px-Rafael_Tol%C3%B3i_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 845,
+    "original": false
+   },
+   "original": {
+    "w": 545,
+    "h": 921,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Rafael_Tol%C3%B3i_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-05-08 15:23:08",
+   "object": "Rafael Tolói 01",
+   "desc": "Rafael Tolói, calciatore brasiliano",
+   "cats": [
+    "Rafael Tolói"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Rafael Tolói"
+    ]
+   ],
+   "photoKey": "rafaeltoloi01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "545 x 921: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.519,
+     "sharp": 190,
+     "quality": null,
+     "lum": 106,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.4507846236228943,
+     "y": 0.1561145782470703,
+     "w": 0.14093142747879028,
+     "h": 0.08339384198188782,
+     "conf": 0.7853882908821106
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Rafael Tolói 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Tol%C3%B3i_02.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rafael_Tol%C3%B3i_02.JPG/500px-Rafael_Tol%C3%B3i_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 760,
+    "original": false
+   },
+   "original": {
+    "w": 551,
+    "h": 837,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rafael_Tol%C3%B3i_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-05-08 15:04:57",
+   "object": "Rafael Tolói 02",
+   "desc": "Rafael Tolói, calciatore brasiliano",
+   "cats": [
+    "Rafael Tolói"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Tolói"
+    ]
+   ],
+   "photoKey": "rafaeltoloi02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Tolói\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "551 x 837: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.179,
+     "sharp": 29,
+     "quality": null,
+     "lum": 104,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.35621222853660583,
+     "y": 0.1303393542766571,
+     "w": 0.11573457717895508,
+     "h": 0.07611891627311707,
+     "conf": 0.9155691862106323
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:22:26.022Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:17:57.983Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rafael toloi\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:52:13.592Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:57.311Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3928977 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:07:21.218Z"
+ }
+}

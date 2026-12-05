@@ -1,0 +1,256 @@
+{
+ "id": "Q4724561",
+ "name": "Ali Adnan Kadhim",
+ "era": "playing now",
+ "rank": 5818,
+ "category": "Ali Adnan Kadhim",
+ "categoriesOnRecord": [
+  "Ali Adnan Kadhim"
+ ],
+ "p18": [
+  "Ali Adnan Kadhim.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ali Adnan Kadhim"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Futebol masculino da Dinamarca e Iraque se enfrentam em BSB (28151141703).jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ali Adnan Kadhim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ali_Adnan_Kadhim.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ali_Adnan_Kadhim.jpg/500px-Ali_Adnan_Kadhim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ali_Adnan_Kadhim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Al rasssam10",
+   "date": "2016-02-06",
+   "object": "Ali Adnan Kadhim",
+   "desc": "علي",
+   "cats": [
+    "Ali Adnan Kadhim"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ali Adnan Kadhim"
+    ]
+   ],
+   "photoKey": "aliadnankadhim",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "640 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.01,
+     "sharp": 255,
+     "quality": null,
+     "lum": 55,
+     "faceShare": 0.421,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.37981370091438293,
+     "y": 0.3456341326236725,
+     "w": 0.1655782163143158,
+     "h": 0.16556581854820251,
+     "conf": 0.9305540323257446
+    },
+    "crop": {
+     "x": 0.2658,
+     "y": 0.2106,
+     "s": 0.3942,
+     "side": 252,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 11,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "AliAdnan'13.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:AliAdnan%2713.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/AliAdnan%2713.JPG/500px-AliAdnan%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 1591,
+    "h": 2377,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/AliAdnan%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-09-28 19:27:42",
+   "object": "AliAdnan'13",
+   "desc": "Adnan against GS",
+   "cats": [
+    "Ali Adnan Kadhim"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "aliadnan13",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1591 x 2377: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:33:36.494Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ali adnan kadhim\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:21:45.090Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:44.264Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 4,
+  "removed": {
+   "already in his lists": 2,
+   "under 400 px, or very wide": 1,
+   "face: a scene, not a portrait (\"Ultras\")": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:20:06.832Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q4724561 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T23:17:26.184Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:50:04.227Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Ali Adnan Kadhim.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

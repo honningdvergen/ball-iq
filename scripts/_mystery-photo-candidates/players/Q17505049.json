@@ -1,0 +1,379 @@
+{
+ "id": "Q17505049",
+ "name": "Ante Budimir",
+ "era": "playing now",
+ "rank": 2174,
+ "category": "Ante Budimir",
+ "categoriesOnRecord": [
+  "Ante Budimir"
+ ],
+ "p18": [
+  "Ante Budimir Croatia v Portugal 2 July 2026-034.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ante Budimir"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ante Budimir Croatia v Portugal 2 July 2026-034.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Budimir_Croatia_v_Portugal_2_July_2026-034.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ante_Budimir_Croatia_v_Portugal_2_July_2026-034.jpg/500px-Ante_Budimir_Croatia_v_Portugal_2_July_2026-034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ante_Budimir_Croatia_v_Portugal_2_July_2026-034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:32:46",
+   "object": "Ante Budimir Croatia v Portugal 2 July 2026-034",
+   "desc": "Ante Budimir during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ante Budimir",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ante Budimir"
+    ]
+   ],
+   "photoKey": "antebudimircroatiavportugal2july2026034",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -13,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.098,
+     "sharp": 1235,
+     "quality": null,
+     "lum": 72,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.30946147441864014,
+     "y": 0.14596590399742126,
+     "w": 0.32644838094711304,
+     "h": 0.2176515758037567,
+     "conf": 0.9201310276985168
+    },
+    "crop": {
+     "x": 0.1211,
+     "y": 0,
+     "s": 0.7773,
+     "side": 2591,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 81,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ante Budimir Croatia v Portugal 2 July 2026-031.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Budimir_Croatia_v_Portugal_2_July_2026-031.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ante_Budimir_Croatia_v_Portugal_2_July_2026-031.jpg/500px-Ante_Budimir_Croatia_v_Portugal_2_July_2026-031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ante_Budimir_Croatia_v_Portugal_2_July_2026-031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:30:56",
+   "object": "Ante Budimir Croatia v Portugal 2 July 2026-031",
+   "desc": "Ante Budimir during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ante Budimir",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Budimir"
+    ]
+   ],
+   "photoKey": "antebudimircroatiavportugal2july2026031",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Budimir\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 1487,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 128
+    },
+    "face": {
+     "x": 0.3681516647338867,
+     "y": 0.15064983069896698,
+     "w": 0.25655120611190796,
+     "h": 0.17104609310626984,
+     "conf": 0.9438524842262268
+    },
+    "crop": {
+     "x": 0.2242,
+     "y": 0.0112,
+     "s": 0.6108,
+     "side": 2036,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Budimir, Ante FCSP 15-16 WP.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Budimir,_Ante_FCSP_15-16_WP.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Budimir%2C_Ante_FCSP_15-16_WP.jpg/500px-Budimir%2C_Ante_FCSP_15-16_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1798,
+    "h": 2397,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Budimir%2C_Ante_FCSP_15-16_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2015-11-13 13:27:05",
+   "object": "Budimir, Ante FCSP 15-16 WP",
+   "desc": "Ante Budimir FC St.Pauli",
+   "cats": [
+    "Ante Budimir"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Budimir"
+    ]
+   ],
+   "photoKey": "budimirantefcsp1516wp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Budimir\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1798 x 2397: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.404,
+     "sharp": 280,
+     "quality": null,
+     "lum": 135,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.5183780193328857,
+     "y": 0.13107360899448395,
+     "w": 0.1023709774017334,
+     "h": 0.0767248123884201,
+     "conf": 0.90897536277771
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Budimir, Ante FCSP 15-16 WP (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Budimir,_Ante_FCSP_15-16_WP_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Budimir%2C_Ante_FCSP_15-16_WP_%28cropped%29.jpg/500px-Budimir%2C_Ante_FCSP_15-16_WP_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 782,
+    "original": false
+   },
+   "original": {
+    "w": 575,
+    "h": 899,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Budimir%2C_Ante_FCSP_15-16_WP_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2015-11-13 13:27:05",
+   "object": "Budimir, Ante FCSP 15-16 WP (cropped)",
+   "desc": "Ante Budimir FC St.Pauli",
+   "cats": [
+    "Ante Budimir"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Budimir"
+    ]
+   ],
+   "photoKey": "budimirantefcsp1516wp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Budimir\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "575 x 899: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.377,
+     "sharp": 303,
+     "quality": null,
+     "lum": 95,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 137
+    },
+    "face": {
+     "x": 0.5636823177337646,
+     "y": 0.17529849708080292,
+     "w": 0.2741674780845642,
+     "h": 0.17529474198818207,
+     "conf": 0.6896167993545532
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:16:09.901Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:11:54.281Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Ante Budimir Croatia v Portugal 2 July 2026-034.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:34:50.384Z"
+ }
+}

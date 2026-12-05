@@ -1,0 +1,477 @@
+{
+ "id": "Q2067320",
+ "name": "Hannes Þór Halldórsson",
+ "era": "stopped in 2015 or later",
+ "rank": 1852,
+ "category": "Hannes Þór Halldórsson",
+ "categoriesOnRecord": [
+  "Hannes Þór Halldórsson"
+ ],
+ "p18": [
+  "Hannes Þór Halldórsson 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hannes Þór Halldórsson"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "FWC 2018 - Group D - ARG v ISL - Messi penalty kick.jpg",
+   "another player's last name",
+   "messi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hannes Þór Halldórsson.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson.JPG/500px-Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 365,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jarle Vines",
+   "date": "2014-03-29 13:21:19",
+   "object": "Hannes Þór Halldórsson",
+   "desc": "Hannes Þór Halldórsson foran 2014 sesongen for Sandnes Ulf",
+   "cats": [
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hannes Þór Halldórsson"
+    ]
+   ],
+   "photoKey": "hannesthorhalldorsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hannes Þór Halldórsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1600 x 1168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.196,
+     "sharp": 482,
+     "quality": null,
+     "lum": 140,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 232
+    },
+    "face": {
+     "x": 0.25235632061958313,
+     "y": 0.24271425604820251,
+     "w": 0.464614599943161,
+     "h": 0.6364089250564575,
+     "conf": 0.8102887272834778
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Hannes Þór Halldórsson 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson_2018.jpg/500px-Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 996,
+    "original": false
+   },
+   "original": {
+    "w": 556,
+    "h": 1108,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-26 20:16:47",
+   "object": "Hannes Þór Halldórsson 2018",
+   "desc": "Сборная Исландии уступает Хорватии и покидает ЧМ-2018",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hannes Þór Halldórsson"
+    ]
+   ],
+   "photoKey": "hannesthorhalldorsson2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hannes Þór Halldórsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "556 x 1108: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "ISL-HRV (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/ISL-HRV_%286%29.jpg/500px-ISL-HRV_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 317,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1142,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/ISL-HRV_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:46:43",
+   "object": "ISL-HRV (6)",
+   "desc": "Hannes Þór Halldórsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hannes Þór Halldórsson"
+    ]
+   ],
+   "photoKey": "islhrv6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hannes Þór Halldórsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1800 x 1142: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -56,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.685,
+     "sharp": 223,
+     "quality": null,
+     "lum": 123,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.07429090887308121,
+     "y": 0.30991291999816895,
+     "w": 0.09155497699975967,
+     "h": 0.14440715312957764,
+     "conf": 0.7428815364837646
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0765.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Hannes_Halld%C3%B3rsson_0765.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0765.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0765.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0765.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:43:42",
+   "object": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0765",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20140530austriaicelandfootballmatchhanneshalldorsson0765",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0766.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Hannes_Halld%C3%B3rsson_0766.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0766.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:43:42",
+   "object": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0766",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20140530austriaicelandfootballmatchhanneshalldorsson0766",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0805.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Hannes_Halld%C3%B3rsson_0805.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0805.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:45:41",
+   "object": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0805",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20140530austriaicelandfootballmatchhanneshalldorsson0805",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:51:57.006Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2067320 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "the same photograph twice": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:51:40.137Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:39:09.958Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hannes thor halldorsson\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "outside his category: his whole name not in its file name or title": 8
+  },
+  "added": 0,
+  "at": "2026-12-05T02:10:44.691Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:01.111Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 9,
+   "also in another person's category": 6,
+   "face: soft or blurred face": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:20:06.069Z",
+  "sharpFloor": 300
+ }
+}

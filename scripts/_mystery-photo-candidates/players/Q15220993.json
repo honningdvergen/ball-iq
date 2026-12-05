@@ -1,0 +1,323 @@
+{
+ "id": "Q15220993",
+ "name": "Federico Bernardeschi",
+ "era": "playing now",
+ "rank": 1061,
+ "category": "Federico Bernardeschi",
+ "categoriesOnRecord": [
+  "Federico Bernardeschi"
+ ],
+ "p18": [
+  "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 17 (Federico Bernardeschi).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Federico Bernardeschi"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 17 (Federico Bernardeschi).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 17.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 56.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Federico Bernardeschi and Andrey Mostovoy.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Federico Bernardeschi e Mattarella.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 16.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 17.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 18.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Federico Bernardeschi 2.jpg",
+   "description: another player's last name",
+   "under"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Federico Bernardeschi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Federico_Bernardeschi.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Federico_Bernardeschi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Federico_Bernardeschi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Violachioma",
+   "date": "2014-01-15 16:22:12",
+   "object": "Federico Bernardeschi",
+   "desc": "Federico Bernardeschi with U-21 Italy national football team shirt",
+   "cats": [
+    "Federico Bernardeschi",
+    "Men's association football players from Italy",
+    "Players of ACF Fiorentina"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Bernardeschi"
+    ]
+   ],
+   "photoKey": "federicobernardeschi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Bernardeschi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "500 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Bernardeschi Nazionale 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernardeschi_Nazionale_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bernardeschi_Nazionale_2021.jpg/500px-Bernardeschi_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 419,
+    "original": false
+   },
+   "original": {
+    "w": 1671,
+    "h": 1399,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bernardeschi_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 20:50:57",
+   "object": "Bernardeschi Nazionale 2021",
+   "desc": "Giocatore Federico Bernardeschi alla semifinale di UEFA Nations League 2021 Italia-Spagna.",
+   "cats": [
+    "Federico Bernardeschi",
+    "Italy - Spain, 6 October 2021 (Italy national association football team)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Bernardeschi"
+    ]
+   ],
+   "photoKey": "bernardeschinazionale2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Bernardeschi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1671 x 1399: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 5,
+     "quality": null,
+     "lum": 147,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 23
+    },
+    "face": {
+     "x": 0.45838844776153564,
+     "y": 0.3995247781276703,
+     "w": 0.0455438494682312,
+     "h": 0.05429992079734802,
+     "conf": 0.6028999090194702
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:45:58.924Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:05:25.720Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"federico bernardeschi\" filetype:bitmap filew:>499"
+  ],
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 8,
+   "under 400 px, or very wide": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:46:38.212Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:24.822Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:36:12.145Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 25,
+  "removed": {
+   "already in his lists": 14,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 3,
+   "no standard-width thumbnail": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:44:49.994Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15220993 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:58:16.924Z"
+ }
+}

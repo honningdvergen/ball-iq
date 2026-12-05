@@ -1,0 +1,281 @@
+{
+ "id": "Q1071098",
+ "name": "Frode Johnsen",
+ "era": "stopped in 2015 or later",
+ "rank": 1861,
+ "category": "Frode Johnsen",
+ "categoriesOnRecord": [
+  "Frode Johnsen"
+ ],
+ "p18": [
+  "Frode Johnsen.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Frode Johnsen"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Frode Johnsen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frode_Johnsen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Frode_Johnsen.jpg/500px-Frode_Johnsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 644,
+    "original": false
+   },
+   "original": {
+    "w": 3002,
+    "h": 3866,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Frode_Johnsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Løken",
+   "date": "2026-07-13 15:26:10",
+   "object": "Frode Johnsen",
+   "desc": "Before the chartity match Kamp mot Kreft in Molde in 2026",
+   "cats": [
+    "Frode Johnsen",
+    "Kamp mot Kreft"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Frode Johnsen"
+    ]
+   ],
+   "photoKey": "frodejohnsen",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3002 x 3866: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -46,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.43,
+     "sharp": 897,
+     "quality": null,
+     "lum": 174,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.21480955183506012,
+     "y": 0.21099169552326202,
+     "w": 0.3430456519126892,
+     "h": 0.26635026931762695,
+     "conf": 0.8250098824501038
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Frode Johnsen Nadderud.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frode_Johnsen_Nadderud.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Frode_Johnsen_Nadderud.jpg/500px-Frode_Johnsen_Nadderud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 540,
+    "original": false
+   },
+   "original": {
+    "w": 1704,
+    "h": 1840,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Frode_Johnsen_Nadderud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mr. Kjetil Ree",
+   "date": "2006-05-04",
+   "object": "Frode Johnsen Nadderud",
+   "desc": "Norwegian footballer Frode Johnsen .",
+   "cats": [
+    "Frode Johnsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Frode Johnsen"
+    ]
+   ],
+   "photoKey": "frodejohnsennadderud",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Frode Johnsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1704 x 1840: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.171,
+     "sharp": 13,
+     "quality": null,
+     "lum": 120,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.476423054933548,
+     "y": 0.15523375570774078,
+     "w": 0.08092150092124939,
+     "h": 0.07490769028663635,
+     "conf": 0.8365063071250916
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Frode Johnsen 2006-05-21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frode_Johnsen_2006-05-21.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Frode_Johnsen_2006-05-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 452,
+    "h": 1256,
+    "original": true
+   },
+   "original": {
+    "w": 452,
+    "h": 1256,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Frode_Johnsen_2006-05-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mr. Kjetil Ree",
+   "date": "2006-05-21",
+   "object": "Frode Johnsen 2006-05-21",
+   "desc": "Norwegian footballer Frode Johnsen .",
+   "cats": [
+    "Frode Johnsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Frode Johnsen"
+    ]
+   ],
+   "photoKey": "frodejohnsen20060521",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Frode Johnsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "452 x 1256: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:52:28.894Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:52:48.035Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1071098 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:52:15.223Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"frode johnsen\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:11:11.873Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:02.792Z"
+ }
+}

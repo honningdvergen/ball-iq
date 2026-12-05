@@ -1,0 +1,265 @@
+{
+ "id": "Q15627096",
+ "name": "Tim Kleindienst",
+ "era": "playing now",
+ "rank": 7804,
+ "category": "Tim Kleindienst",
+ "categoriesOnRecord": [
+  "Tim Kleindienst"
+ ],
+ "p18": [
+  "Kleindienst, Tim Heidenheim 16-17 (3) WP.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tim Kleindienst"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kleindienst, Tim Heidenheim 16-17 (3) WP.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kleindienst,_Tim_Heidenheim_16-17_(3)_WP.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP.jpg/500px-Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 2142,
+    "h": 2855,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2017-04-27 19:14:17",
+   "object": "Kleindienst, Tim Heidenheim 16-17 (3) WP",
+   "desc": "Tim Kleindienst im Trikot vom 1.FC Heidenheim",
+   "cats": [
+    "Men's association football players of 1. FC Heidenheim 1846",
+    "Tim Kleindienst"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tim Kleindienst"
+    ]
+   ],
+   "photoKey": "kleindiensttimheidenheim16173wp",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2142 x 2855: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 91,
+     "quality": null,
+     "lum": 94,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.45492178201675415,
+     "y": 0.07892679423093796,
+     "w": 0.09959524869918823,
+     "h": 0.07478959113359451,
+     "conf": 0.7826628088951111
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kleindienst, Tim Heidenheim 16-17 (3) WP (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kleindienst,_Tim_Heidenheim_16-17_(3)_WP_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP_%28cropped%29.jpg/500px-Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 951,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Kleindienst%2C_Tim_Heidenheim_16-17_%283%29_WP_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2017-04-27 19:14:17",
+   "object": "Kleindienst, Tim Heidenheim 16-17 (3) WP (cropped)",
+   "desc": "Tim Kleindienst im Trikot vom 1.FC Heidenheim",
+   "cats": [
+    "Men's association football players of 1. FC Heidenheim 1846",
+    "Tim Kleindienst"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Kleindienst"
+    ]
+   ],
+   "photoKey": "kleindiensttimheidenheim16173wp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Kleindienst\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "668 x 951: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.013,
+     "sharp": 666,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.42,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 182
+    },
+    "face": {
+     "x": 0.3279378414154053,
+     "y": 0.1992979198694229,
+     "w": 0.36360615491867065,
+     "h": 0.2553483247756958,
+     "conf": 0.9134044647216797
+    },
+    "crop": {
+     "x": 0.0722,
+     "y": 0,
+     "s": 0.8657,
+     "side": 578,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:07:28.881Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:01:38.735Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Kleindienst, Tim Heidenheim 16-17 (3) WP (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tim kleindienst\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:40:24.173Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:30.697Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 4,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:08:33.781Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15627096 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:06:42.356Z"
+ }
+}

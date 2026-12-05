@@ -1,0 +1,550 @@
+{
+ "id": "Q83498",
+ "name": "Danny Rose",
+ "era": "stopped in 2015 or later",
+ "rank": 660,
+ "category": "Danny Rose",
+ "categoriesOnRecord": [
+  "Danny Rose"
+ ],
+ "p18": [
+  "Danny Rose 2018-06-28 1.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 14
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Danny Rose"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Danny Rose vs Arsenal - 1 September 2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Theo Walcott vs Tottenham - 1 September 2013 01.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Danny Rose 02-05-2016 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danny_Rose_02-05-2016_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Danny_Rose_02-05-2016_1.jpg/500px-Danny_Rose_02-05-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 851,
+    "original": false
+   },
+   "original": {
+    "w": 1389,
+    "h": 2363,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Danny_Rose_02-05-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/cfcunofficial/",
+   "date": "2016-05-02 20:31:48",
+   "object": "Danny Rose 02-05-2016 1",
+   "desc": "Danny Rose playing for Tottenham Hotspur against Chelsea at Stamford Bridge , London on 2 May 2016",
+   "cats": [
+    "Danny Rose"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danny Rose"
+    ]
+   ],
+   "photoKey": "dannyrose020520161",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danny Rose\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1389 x 2363: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Danny Rose 20160502.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danny_Rose_20160502.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Danny_Rose_20160502.jpg/500px-Danny_Rose_20160502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Danny_Rose_20160502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2016-05-02 20:31",
+   "object": "Danny Rose 20160502",
+   "desc": "Chelsea 2 Spurs 2",
+   "cats": [
+    "Chelsea v Tottenham Hotspur, 2 May 2016",
+    "Danny Rose"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danny Rose"
+    ]
+   ],
+   "photoKey": "dannyrose20160502",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danny Rose\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3456 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Danny Rose.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danny_Rose.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Danny_Rose.jpg/500px-Danny_Rose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 672,
+    "h": 896,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Danny_Rose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 29 June 2018, 16:00:34",
+   "object": "Danny Rose",
+   "desc": "Второй состав сборной Бельгии оказался сильнее резерва англичан на ЧМ-2018",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Danny Rose"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danny Rose"
+    ]
+   ],
+   "photoKey": "dannyrose",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danny Rose\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "672 x 896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 1513,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.7673130631446838,
+     "y": 0.09773723781108856,
+     "w": 0.1444634199142456,
+     "h": 0.10831786692142487,
+     "conf": 0.7798921465873718
+    },
+    "crop": {
+     "x": 0.656,
+     "y": 0.0094,
+     "s": 0.344,
+     "side": 231,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "A54i6978.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A54i6978.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/A54i6978.jpg/500px-A54i6978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/A54i6978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 28 June 2018",
+   "object": "A54i6978",
+   "desc": "England v Belgium at the 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Danny Rose"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "a54i6978",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 068.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_068.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_068.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_068.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_068.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 23:46:50",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 068",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Danny Rose"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018roundof16colvengphoto068",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:38:36.862Z",
+ "doubts": [
+  [
+   "Danny Rose 15-11-2014 1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Danny Rose (footballer born 1988)\")"
+  ],
+  [
+   "Danny Rose 15-11-2014 2.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Danny Rose (footballer born 1988)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"danny rose\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 16,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T23:02:28.359Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:25.121Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 25,
+  "removed": {
+   "already in his lists": 5,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 7,
+   "under 400 px, or very wide": 4,
+   "its text names another player": 5,
+   "face: profile: not facing the camera": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:02:03.091Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: low face confidence": 1
+  },
+  "measured": 2,
+  "kept": 1,
+  "list": [
+   {
+    "order": 2,
+    "file": "Danny Rose 15-11-2014 2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Danny_Rose_15-11-2014_2.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Danny_Rose_15-11-2014_2.jpg/500px-Danny_Rose_15-11-2014_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1134,
+     "original": false
+    },
+    "original": {
+     "w": 609,
+     "h": 1381,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Danny_Rose_15-11-2014_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Mattythewhite",
+    "date": "2014-11-15",
+    "object": "Danny Rose 15-11-2014 2",
+    "desc": "Danny Rose playing for Oxford United against York City at Bootham Crescent , York on 15 November 2014",
+    "cats": [
+     "Danny Rose (footballer born 1988)",
+     "York City v Oxford United, 15 November 2014"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "dannyrose151120142",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: also in another person's category (also in a namesake's category (\"Danny Rose (footballer born 1988)\")); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2014, after he was 15",
+     "609 x 1381: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 8,
+      "roll": 3,
+      "eyes": 2,
+      "noseOffset": 0.066,
+      "sharp": 914,
+      "quality": null,
+      "lum": 104,
+      "faceShare": 0.42,
+      "pitch": -4,
+      "faces": 1,
+      "facePx": 162
+     },
+     "face": {
+      "x": 0.1767687201499939,
+      "y": 0.10894514620304108,
+      "w": 0.32408344745635986,
+      "h": 0.14289747178554535,
+      "conf": 0.7319870591163635
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 0.7716,
+      "side": 470,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 65,
+     "rank": 1
+    },
+    "setAside": "also in another person's category (also in a namesake's category (\"Danny Rose (footballer born 1988)\"))"
+   }
+  ],
+  "at": "2026-12-04T11:35:52.560Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q83498 filetype:bitmap filew:>499",
+  "found": 22,
+  "removed": {
+   "it depicts another player too": 15,
+   "already in his list, or already set aside there": 5
+  },
+  "added": 2,
+  "at": "2026-12-04T21:31:07.454Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:53:03.599Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Danny Rose.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

@@ -1,0 +1,463 @@
+{
+ "id": "Q84086",
+ "name": "Aleksandar Mitrovic",
+ "era": "playing now",
+ "rank": 417,
+ "category": "Aleksandar Mitrović (footballer)",
+ "categoriesOnRecord": [
+  "Aleksandar Mitrović (footballer)"
+ ],
+ "p18": [
+  "Aleksandar Mitrović with a fan.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 15,
+  "not a picture": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 6,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aleksandar Mitrović (footballer)"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 031.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 060.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 064.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 094.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (08).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (13).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (15).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (16).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (08).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (11).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (13).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (01).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (20).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (21).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Cos-Serb (1).jpg",
+   "its text names another player",
+   "\"david guzman\""
+  ],
+  [
+   "Cos-Serb (5).jpg",
+   "its text names another player",
+   "\"giancarlo gonzalez\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aleksandar Mitrović'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Mitrovi%C4%87%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Aleksandar_Mitrovi%C4%87%2714.JPG/500px-Aleksandar_Mitrovi%C4%87%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 1777,
+    "h": 2445,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Aleksandar_Mitrovi%C4%87%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-09-16 21:54:45",
+   "object": "Aleksandar Mitrović'14",
+   "desc": "Aleksandar Mitrović vs Galatasaray in 16.09.14",
+   "cats": [
+    "Aleksandar Mitrović (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Mitrović (footballer)"
+    ]
+   ],
+   "photoKey": "aleksandarmitrovic14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Mitrović (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1777 x 2445: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Aleksandar Mitrović na utakmici protiv Crne Gore 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg/500px-Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 21:46:46",
+   "object": "Aleksandar Mitrović na utakmici protiv Crne Gore 2",
+   "desc": "Aleksandar Mitrović in the Game between Montenegro and Serbia National Football Team, 27. march 2023.",
+   "cats": [
+    "Aleksandar Mitrović (footballer)",
+    "UEFA Euro 2024 qualifier Montenegro v Serbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Mitrović (footballer)"
+    ]
+   ],
+   "photoKey": "aleksandarmitrovicnautakmiciprotivcrnegore2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Mitrović (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.519,
+     "sharp": 342,
+     "quality": null,
+     "lum": 116,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.4065662622451782,
+     "y": 0.324753075838089,
+     "w": 0.0929003357887268,
+     "h": 0.06963485479354858,
+     "conf": 0.6780502796173096
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Aleksandar Mitrović na utakmici protiv Crne Gore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore.jpg/500px-Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Aleksandar_Mitrovi%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 20:23:20",
+   "object": "Aleksandar Mitrović na utakmici protiv Crne Gore",
+   "desc": "Aleksandar Mitrović ahead of the Game between Montenegro and Serbia National Football Team, 27. march 2023.",
+   "cats": [
+    "Aleksandar Mitrović (footballer)",
+    "UEFA Euro 2024 qualifier Montenegro v Serbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Mitrović (footballer)"
+    ]
+   ],
+   "photoKey": "aleksandarmitrovicnautakmiciprotivcrnegore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Mitrović (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Image of Aleksandar Mitrović at the Qatari club Al-Rayyan in 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Image_of_Aleksandar_Mitrovi%C4%87_at_the_Qatari_club_Al-Rayyan_in_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Image_of_Aleksandar_Mitrovi%C4%87_at_the_Qatari_club_Al-Rayyan_in_2026.jpg/500px-Image_of_Aleksandar_Mitrovi%C4%87_at_the_Qatari_club_Al-Rayyan_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 561,
+    "original": false
+   },
+   "original": {
+    "w": 717,
+    "h": 804,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Image_of_Aleksandar_Mitrovi%C4%87_at_the_Qatari_club_Al-Rayyan_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "AK38YV",
+   "date": "2026/11/12 7:38 AM",
+   "object": "Image of Aleksandar Mitrović at the Qatari club Al-Rayyan in 2026",
+   "desc": "Aleksandar Mitrović",
+   "cats": [
+    "Football"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "imageofaleksandarmitrovicattheqatariclubalrayyanin2026",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"aleksandar mitrovic\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "717 x 804: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.015,
+     "sharp": 1741,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.40158718824386597,
+     "y": 0.11762317270040512,
+     "w": 0.19858115911483765,
+     "h": 0.17698228359222412,
+     "conf": 0.887574315071106
+    },
+    "crop": {
+     "x": 0.2653,
+     "y": 0,
+     "s": 0.4728,
+     "side": 339,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:13:16.616Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aleksandar mitrovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 31,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its name": 1,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 1,
+  "at": "2026-12-02T22:42:07.489Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T23:33:38.953Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Image of Aleksandar Mitrović at the Qatari club Al-Rayyan in 2026.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:32.843Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:54.948Z"
+ }
+}

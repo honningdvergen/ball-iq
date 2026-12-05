@@ -1,0 +1,427 @@
+{
+ "id": "Q666506",
+ "name": "Ricardo Rodriguez",
+ "era": "playing now",
+ "rank": 868,
+ "category": "Ricardo Rodríguez (association football player)",
+ "categoriesOnRecord": [
+  "Ricardo Rodríguez (association football player)"
+ ],
+ "p18": [
+  "Ricardo Rodríguez 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ricardo Rodríguez (association football player)"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Lens - Torino FC (02-08-2023) 17.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 18.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 29.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lionel Messi (L), Ricardo Rodriguez (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Rodriguez (L), Eduardo Salvio (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Rodriguez (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Rodriguez - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Saelemaekers 2 Milan-Torino 2021-22.jpg",
+   "another player's last name",
+   "saelemaekers"
+  ],
+  [
+   "Saelemaekers Milan-Torino 2021-22.jpg",
+   "another player's last name",
+   "saelemaekers"
+  ],
+  [
+   "Sergio Agüero (L), Ricardo Rodriguez (C), Valentin Stocker (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Suisse vs Argentine - équipe de Suisse.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ricardo Rodríguez 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Rodr%C3%ADguez_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ricardo_Rodr%C3%ADguez_2018.jpg/500px-Ricardo_Rodr%C3%ADguez_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 760,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ricardo_Rodr%C3%ADguez_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-27 19:40:38",
+   "object": "Ricardo Rodríguez 2018",
+   "desc": "Швейцария играет вничью с Коста-Рикой и выходит в плей-офф ЧМ со второго места в группе",
+   "cats": [
+    "2018 FIFA World Cup Match 42, Switzerland v Costa Rica",
+    "Ricardo Rodríguez (association football player)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ricardo Rodríguez (association football player)"
+    ]
+   ],
+   "photoKey": "ricardorodriguez2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "760 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 38,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.367,
+     "sharp": 2412,
+     "quality": null,
+     "lum": 143,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.4619913697242737,
+     "y": 0.10699286311864853,
+     "w": 0.2218083143234253,
+     "h": 0.16858050227165222,
+     "conf": 0.7202555537223816
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ricardo Rodríguez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Rodr%C3%ADguez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ricardo_Rodr%C3%ADguez.jpg/500px-Ricardo_Rodr%C3%ADguez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 732,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 1072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ricardo_Rodr%C3%ADguez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-16 14:54:42",
+   "object": "Ricardo Rodríguez",
+   "desc": "Бразилия и Швейцария готовятся к очной встрече на «Ростов Арене»",
+   "cats": [
+    "2018 FIFA World Cup Match 9, Brazil v Switzerland",
+    "Ricardo Rodríguez (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Rodríguez (association football player)"
+    ]
+   ],
+   "photoKey": "ricardorodriguez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Rodríguez (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "732 x 1072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ricardo Rodríguez (football).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Rodr%C3%ADguez_(football).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ricardo_Rodr%C3%ADguez_%28football%29.JPG/500px-Ricardo_Rodr%C3%ADguez_%28football%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 827,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1429,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ricardo_Rodr%C3%ADguez_%28football%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2014-05-25 14:29:37",
+   "object": "Ricardo Rodríguez (football)",
+   "desc": "Le footballeur suisse Ricardo Rodríguez.",
+   "cats": [
+    "Ricardo Rodríguez (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Rodríguez (association football player)"
+    ]
+   ],
+   "photoKey": "ricardorodriguezfootball",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Rodríguez (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "864 x 1429: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.038,
+     "sharp": 916,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.639,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 320
+    },
+    "face": {
+     "x": 0.1093687117099762,
+     "y": 0.2069946676492691,
+     "w": 0.6392397880554199,
+     "h": 0.38663148880004883,
+     "conf": 0.8639043569564819
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0497,
+     "s": 1,
+     "side": 864,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 80,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:41:51.259Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:58:01.300Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Ricardo Rodríguez (football).JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Ricardo-rodriguez-wikipedia.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ricardo Rodríguez (association football coach)\")"
+  ],
+  [
+   "SWE-SWI (16).jpg",
+   "depicts: also in a category of another player (\"Viktor Claesson\")",
+   ""
+  ],
+  [
+   "Emirates Cup - Arsenal v Wolfsburg (20011186178).jpg",
+   "depicts: also in a category of another player (\"André Schürrle in 2015\")",
+   ""
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ricardo rodriguez\" filetype:bitmap filew:>499"
+  ],
+  "found": 119,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "file name: another player's last name": 31,
+   "file name: a joining word": 11,
+   "a scene, by its name": 1,
+   "file name: another player's whole name": 1,
+   "also in another person's category": 1,
+   "outside his category: his whole name not in its file name or title": 39,
+   "outside his category: no date, or a date outside his playing years": 6,
+   "outside his category: no football word in its categories or text": 4,
+   "licence or author": 2,
+   "under 400 px, or very wide": 7
+  },
+  "added": 0,
+  "at": "2026-12-03T19:13:11.539Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 15,
+   "also in another person's category": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:22:19.086Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:47.354Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:41:14.311Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q666506 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "it depicts another player too": 1,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:45:47.682Z"
+ }
+}

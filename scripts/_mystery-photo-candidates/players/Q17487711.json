@@ -1,0 +1,306 @@
+{
+ "id": "Q17487711",
+ "name": "Jakub Jankto",
+ "era": "playing now",
+ "rank": 4017,
+ "category": "Jakub Jankto",
+ "categoriesOnRecord": [
+  "Jakub Jankto"
+ ],
+ "p18": [
+  "Jankto Udinese (cropped).JPG"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jakub Jankto"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jakub Jankto, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakub_Jankto,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg/500px-Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1661,
+    "h": 2491,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 20:54",
+   "object": "Jakub Jankto, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019",
+   "desc": "Jakub Jankto at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Jakub Jankto",
+    "Number 14 on sports jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jakub Jankto"
+    ]
+   ],
+   "photoKey": "jakubjanktoczechrpmontenegroeuro2020qr10062019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jakub Jankto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1661 x 2491: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Jakub Jankto, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jakub_Jankto,_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg/500px-Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3330,
+    "h": 2220,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Jakub_Jankto%2C_Czech_Rp.-Montenegro_EURO_2020_QR_10-06-2019_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-06-10 20:54",
+   "object": "Jakub Jankto, Czech Rp.-Montenegro EURO 2020 QR 10-06-2019 (2)",
+   "desc": "Jakub Jankto at EURO 2020 Qualifying Round Czech Republic-Montenegro (10/6/2019, Ander Stadium, Olomouc)",
+   "cats": [
+    "Czech Republic v Montenegro (10 June 2019)",
+    "Jakub Jankto",
+    "Number 14 on sports jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jakub Jankto"
+    ]
+   ],
+   "photoKey": "jakubjanktoczechrpmontenegroeuro2020qr100620192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jakub Jankto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3330 x 2220: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.386,
+     "sharp": 26,
+     "quality": null,
+     "lum": 91,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 28
+    },
+    "face": {
+     "x": 0.3886725604534149,
+     "y": 0.09093782305717468,
+     "w": 0.055064499378204346,
+     "h": 0.08263888955116272,
+     "conf": 0.6666831374168396
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Jankto Udinese.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Jankto_Udinese.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Jankto_Udinese.JPG/500px-Jankto_Udinese.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 1073,
+    "h": 1463,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Jankto_Udinese.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fuarceudin1896",
+   "date": "2017-07-27",
+   "object": "Jankto Udinese",
+   "desc": "Jankto during 2017 preseason by Udinese in Sankt Veit an der Glan",
+   "cats": [
+    "Jakub Jankto"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "janktoudinese",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1073 x 1463: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.061,
+     "sharp": 2377,
+     "quality": null,
+     "lum": 114,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 191
+    },
+    "face": {
+     "x": 0.6185011863708496,
+     "y": 0.18185630440711975,
+     "w": 0.3814988136291504,
+     "h": 0.28639253973960876,
+     "conf": 0.9304662346839905
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:41:20.548Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jakub jankto\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:09:50.889Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:12.364Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 4,
+  "removed": {
+   "already in his lists": 2,
+   "the same photograph twice": 1,
+   "face: crop: tight": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:49:50.194Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17487711 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:31:31.671Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:37:58.930Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

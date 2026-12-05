@@ -1,0 +1,236 @@
+{
+ "id": "Q38245742",
+ "name": "Mile Svilar",
+ "era": "playing now",
+ "rank": 4971,
+ "category": "Mile Svilar",
+ "categoriesOnRecord": [
+  "Mile Svilar"
+ ],
+ "p18": [
+  "Web Summit 2017 - Press Conferences CG1 7321 (38213808892) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 6,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mile Svilar"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Web Summit 2017 - Press Conferences CG1 7321 (38213808892) (cropped).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences CG1 7321 (38213808892).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences COD 3448 (38213814152).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences COD 3471 (26469781279).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences COD 3474 (26469782609).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences COD 3482 (38213813562).jpg",
+   "another player's last name",
+   "press"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mile Svilar (cropped).jpeg",
+   "description: another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mile Svilar.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mile_Svilar.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mile_Svilar.jpeg/500px-Mile_Svilar.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 807,
+    "original": false
+   },
+   "original": {
+    "w": 2495,
+    "h": 4027,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mile_Svilar.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "LittleWhites",
+   "date": "2 ottobre 2025",
+   "object": "Mile Svilar",
+   "desc": "Mile Svilar nella fase di riscaldamento",
+   "cats": [
+    "AS Roma v Lille OSC, 2 October 2025",
+    "Mile Svilar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mile Svilar"
+    ]
+   ],
+   "photoKey": "milesvilar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mile Svilar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2495 x 4027: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 220,
+     "quality": null,
+     "lum": 176,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.5487092733383179,
+     "y": 0.4183861315250397,
+     "w": 0.10866034030914307,
+     "h": 0.06731811165809631,
+     "conf": 0.8784228563308716
+    },
+    "crop": {
+     "x": 0.4689,
+     "y": 0.3635,
+     "s": 0.2587,
+     "side": 645,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:31:14.463Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:28:29.432Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Mile Svilar.jpeg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mile svilar\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T07:02:37.843Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:36.089Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "already in his lists": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:38:40.179Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q38245742 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T23:15:29.350Z"
+ }
+}

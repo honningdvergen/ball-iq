@@ -1,0 +1,1963 @@
+{
+ "id": "Q284078",
+ "name": "Yevhen Konoplyanka",
+ "era": "stopped in 2015 or later",
+ "rank": 1689,
+ "category": "Yevhen Konoplyanka",
+ "categoriesOnRecord": [
+  "Yevhen Konoplyanka"
+ ],
+ "p18": [
+  "Sev tren 2016 (7).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 2,
+  "shown for another player": 5,
+  "description: another player's last name": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 13,
+  "his whole name is not in its name or description": 36
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yevhen Konoplyanka"
+   ],
+   "files": 67,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 67,
+ "someoneElse": [
+  [
+   "Mikael Lustig - Yevhen Konoplyanka 20120611.jpg",
+   "another player's whole name",
+   "mikael lustig"
+  ],
+  [
+   "Ukraine vs Luxembourg 14062015 UEFA EURO 2016 Qualifying round - Group C (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ukraine vs Luxembourg 14062015 UEFA EURO 2016 Qualifying round - Group C (6).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Yevhen Konoplyanka - Mikael Lustig 20120611.jpg",
+   "another player's whole name",
+   "mikael lustig"
+  ]
+ ],
+ "doubts": [
+  [
+   "Yevhen Konoplyanka 20120611.jpg",
+   "description: another player's last name",
+   "ibrahimovic"
+  ],
+  [
+   "Yevhen Konoplyanka 2016.jpg",
+   "its text names another player",
+   "\"unai emery\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sev tren 2016 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sev_tren_2016_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sev_tren_2016_%287%29.jpg/500px-Sev_tren_2016_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 465,
+    "original": false
+   },
+   "original": {
+    "w": 599,
+    "h": 557,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sev_tren_2016_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-04-30 21:35:17",
+   "object": "Sev tren 2016 (7)",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2016-04-27 Sevilla FC open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "sevtren20167",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "599 x 557: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.228,
+     "sharp": 273,
+     "quality": null,
+     "lum": 97,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 215
+    },
+    "face": {
+     "x": 0.45983749628067017,
+     "y": 0.3379954993724823,
+     "w": 0.43069761991500854,
+     "h": 0.4632593095302582,
+     "conf": 0.826078474521637
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yevhen Konoplyanka.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Yevhen_Konoplyanka.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Yevhen_Konoplyanka.JPG/500px-Yevhen_Konoplyanka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 1333,
+    "h": 1581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Yevhen_Konoplyanka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Ed1984",
+   "date": "2010-07-18",
+   "object": "Yevhen Konoplyanka",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2010-07-18 Dnipro Dnipropetrovsk vs Volyn Lutsk",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "yevhenkonoplyanka",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1333 x 1581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 31,
+     "quality": null,
+     "lum": 85,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.5208073258399963,
+     "y": 0.10126970708370209,
+     "w": 0.11187225580215454,
+     "h": 0.09433305263519287,
+     "conf": 0.8086333870887756
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Yevhen Konoplyanka (35609141196).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yevhen_Konoplyanka_(35609141196).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Yevhen_Konoplyanka_%2835609141196%29.jpg/500px-Yevhen_Konoplyanka_%2835609141196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 323,
+    "original": false
+   },
+   "original": {
+    "w": 3280,
+    "h": 2121,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Yevhen_Konoplyanka_%2835609141196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Oleg Dubyna from Poltava, Ukraine",
+   "date": "2016-09-05 22:00",
+   "object": "Yevhen Konoplyanka (35609141196)",
+   "desc": "Yevhen Konoplyanka (UKR) during the match selection to the FIFA World Cup 2018 European Qualifying Ukraine - Iceland at the NSC Olimpiyskiy Stadium in Kyiv, Ukraine",
+   "cats": [
+    "2016-09-05 Ukraine vs Iceland",
+    "2016 in association football in Europe",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "yevhenkonoplyanka35609141196",
+   "photoNumber": "35609141196",
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3280 x 2121: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.236,
+     "sharp": 181,
+     "quality": null,
+     "lum": 93,
+     "pitch": -29,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.29789242148399353,
+     "y": 0.2992696166038513,
+     "w": 0.096169114112854,
+     "h": 0.14889371395111084,
+     "conf": 0.8171738386154175
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Sev tren 2016 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sev_tren_2016_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Sev_tren_2016_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 450,
+    "h": 780,
+    "original": true
+   },
+   "original": {
+    "w": 450,
+    "h": 780,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Sev_tren_2016_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-04-30 21:34:31",
+   "object": "Sev tren 2016 (1)",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2016-04-27 Sevilla FC open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "sevtren20161",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "450 x 780: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Yevhen Konoplyanka 2010.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yevhen_Konoplyanka_2010.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Yevhen_Konoplyanka_2010.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 416,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 416,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Yevhen_Konoplyanka_2010.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станислав Ведмидь",
+   "date": "2010-05-06",
+   "object": "Yevhen Konoplyanka 2010",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2010-05-05 Dnipro Dnipropetrovsk vs Illichivets Mariupol",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "yevhenkonoplyanka2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "416 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Sev tren 2016 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sev_tren_2016_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sev_tren_2016_%289%29.jpg/500px-Sev_tren_2016_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 475,
+    "original": false
+   },
+   "original": {
+    "w": 569,
+    "h": 540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Sev_tren_2016_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-04-30 21:34:56",
+   "object": "Sev tren 2016 (9)",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2016-04-27 Sevilla FC open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "sevtren20169",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "569 x 540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 219,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 171
+    },
+    "face": {
+     "x": 0.37895074486732483,
+     "y": 0.2479373961687088,
+     "w": 0.3416888415813446,
+     "h": 0.3596794605255127,
+     "conf": 0.9080008864402771
+    },
+    "crop": {
+     "x": 0.0919,
+     "y": 0,
+     "s": 0.8135,
+     "side": 463,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "Sev tren 2016 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sev_tren_2016_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sev_tren_2016_%2810%29.jpg/500px-Sev_tren_2016_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Sev_tren_2016_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-04-30",
+   "object": "Sev tren 2016 (10)",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2016-04-27 Sevilla FC open training",
+    "Press conferences in sports",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "sevtren201610",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "900 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 409,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.419,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.42713117599487305,
+     "y": 0.2444712519645691,
+     "w": 0.16637271642684937,
+     "h": 0.24980852007865906,
+     "conf": 0.902289867401123
+    },
+    "crop": {
+     "x": 0.315,
+     "y": 0.0411,
+     "s": 0.3961,
+     "side": 357,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
+  },
+  {
+   "order": 8,
+   "file": "Открытая тренировка национальной сборной Украины. 8 ноября 2016 года — 723826.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723826.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723826.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2016-11-08",
+   "object": "Открытая тренировка национальной сборной Украины. 8 ноября 2016 года — 723826",
+   "desc": "Открытая тренировка национальной сборной Украины. 8 ноября 2016 года",
+   "cats": [
+    "2016-11-08 Ukraine national football team open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "82016723826",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Открытая тренировка национальной сборной Украины. 8 ноября 2016 года — 723830.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723830.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723830.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2016-11-08",
+   "object": "Открытая тренировка национальной сборной Украины. 8 ноября 2016 года — 723830",
+   "desc": "Открытая тренировка национальной сборной Украины. 8 ноября 2016 года",
+   "cats": [
+    "2016-11-08 Ukraine national football team open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "82016723830",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Открытая тренировка сборной Украины. 13 ноября 2018 года — 925644.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._13_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_925644.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._13_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_925644.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._13_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_925644.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._13_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_925644.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2018-11-13",
+   "object": "Открытая тренировка сборной Украины. 13 ноября 2018 года — 925644",
+   "desc": "Открытая тренировка сборной Украины. 13 ноября 2018 года",
+   "cats": [
+    "2018-11-13 Ukraine national football team open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "132018925644",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Открытая тренировка сборной Украины. 29 августа 2016 года — 705653.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._29_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_705653.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._29_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_705653.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._29_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_705653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._29_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_705653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2016-08-29",
+   "object": "Открытая тренировка сборной Украины. 29 августа 2016 года — 705653",
+   "desc": "Открытая тренировка сборной Украины. 29 августа 2016 года",
+   "cats": [
+    "2016-08-29 Ukraine national football team open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "292016705653",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Украина - Исландия 1-1. 5 сентября 2016 года — 707727.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_1-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_707727.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_1-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_707727.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_1-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_707727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_1-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_707727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2016-09-05",
+   "object": "Украина - Исландия 1-1. 5 сентября 2016 года — 707727",
+   "desc": "Украина - Исландия 1-1. 5 сентября 2016 года",
+   "cats": [
+    "2016-09-05 Ukraine vs Iceland",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "1152016707727",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Украина - Исландия 1-1. 5 сентября 2016 года — 707931.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_1-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_707931.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_1-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_707931.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_1-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_707931.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_1-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_707931.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2016-09-05",
+   "object": "Украина - Исландия 1-1. 5 сентября 2016 года — 707931",
+   "desc": "Украина - Исландия 1-1. 5 сентября 2016 года",
+   "cats": [
+    "2016-09-05 Ukraine vs Iceland",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "1152016707931",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Украина - Польша 0-1. 21 июня 2016 года — 692458.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0_0-1._21_%D0%B8%D1%8E%D0%BD%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_692458.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0_0-1._21_%D0%B8%D1%8E%D0%BD%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_692458.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0_0-1._21_%D0%B8%D1%8E%D0%BD%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_692458.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0_0-1._21_%D0%B8%D1%8E%D0%BD%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_692458.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2016-06-21",
+   "object": "Украина - Польша 0-1. 21 июня 2016 года — 692458",
+   "desc": "Украина - Польша 0-1. 21 июня 2016 года",
+   "cats": [
+    "2016-06-21 Ukraine vs Poland",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "01212016692458",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Украина - Северная Ирландия 0-2. 16 июня 2016 года — 691583.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_0-2._16_%D0%B8%D1%8E%D0%BD%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_691583.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_0-2._16_%D0%B8%D1%8E%D0%BD%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_691583.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_0-2._16_%D0%B8%D1%8E%D0%BD%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_691583.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%98%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F_0-2._16_%D0%B8%D1%8E%D0%BD%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_691583.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2016-06-16",
+   "object": "Украина - Северная Ирландия 0-2. 16 июня 2016 года — 691583",
+   "desc": "Украина - Северная Ирландия 0-2. 16 июня 2016 года",
+   "cats": [
+    "2016-06-16 Ukraine vs Northern Ireland",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02162016691583",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Украина - Хорватия 0-2. 9 октября 2017 года — 802336.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F_0-2._9_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_802336.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F_0-2._9_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_802336.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F_0-2._9_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_802336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F_0-2._9_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_802336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2017-10-09",
+   "object": "Украина - Хорватия 0-2. 9 октября 2017 года — 802336",
+   "desc": "Украина - Хорватия 0-2. 9 октября 2017 года",
+   "cats": [
+    "2017-10-09 Ukraine vs Croatia",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "0292017802336",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Украина - Хорватия 0-2. 9 октября 2017 года — 802440.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F_0-2._9_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_802440.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F_0-2._9_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_802440.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F_0-2._9_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_802440.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82%D0%B8%D1%8F_0-2._9_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_802440.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2017-10-09",
+   "object": "Украина - Хорватия 0-2. 9 октября 2017 года — 802440",
+   "desc": "Украина - Хорватия 0-2. 9 октября 2017 года",
+   "cats": [
+    "2017-10-09 Ukraine vs Croatia",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "0292017802440",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "Открытые тренировки сборных Украины и Испании. 11 октября 2015 года — 640133.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640133.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640133.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-10-11",
+   "object": "Открытые тренировки сборных Украины и Испании. 11 октября 2015 года — 640133",
+   "desc": "Открытые тренировки сборных Украины и Испании. 11 октября 2015 года",
+   "cats": [
+    "2015-10-11 Ukraine national football team open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "112015640133",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Открытые тренировки сборных Украины и Испании. 11 октября 2015 года — 640137.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640137.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640137.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-10-11",
+   "object": "Открытые тренировки сборных Украины и Испании. 11 октября 2015 года — 640137",
+   "desc": "Открытые тренировки сборных Украины и Испании. 11 октября 2015 года",
+   "cats": [
+    "2015-10-11 Ukraine national football team open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "112015640137",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "Украина - Испания 0-1. 12 октября 2015 года — 640980.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640980.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640980.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-10-12",
+   "object": "Украина - Испания 0-1. 12 октября 2015 года — 640980",
+   "desc": "Украина - Испания 0-1. 12 октября 2015 года",
+   "cats": [
+    "2015-10-12 Ukraine vs Spain",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "01122015640980",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Украина - Испания 0-1. 12 октября 2015 года — 641020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641020.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-10-12",
+   "object": "Украина - Испания 0-1. 12 октября 2015 года — 641020",
+   "desc": "Украина - Испания 0-1. 12 октября 2015 года",
+   "cats": [
+    "2015-10-12 Ukraine vs Spain",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "01122015641020",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Матч «Динамо» - «Днепр» 2-0. 27 апреля 2013 года — 322023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%BD%D0%B5%D0%BF%D1%80%C2%BB_2-0._27_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2013_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_322023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%BD%D0%B5%D0%BF%D1%80%C2%BB_2-0._27_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2013_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_322023.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%BD%D0%B5%D0%BF%D1%80%C2%BB_2-0._27_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2013_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_322023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 338,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%BD%D0%B5%D0%BF%D1%80%C2%BB_2-0._27_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2013_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_322023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2013-04-27",
+   "object": "Матч «Динамо» - «Днепр» 2-0. 27 апреля 2013 года — 322023",
+   "desc": "Матч «Динамо» - «Днепр» 2-0. 27 апреля 2013 года",
+   "cats": [
+    "2013-04-27 Dynamo Kyiv vs Dnipro",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20272013322023",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "600 x 406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "Матч «Динамо» - «Днепр» 2-0. 27 апреля 2013 года — 322031.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%BD%D0%B5%D0%BF%D1%80%C2%BB_2-0._27_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2013_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_322031.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%BD%D0%B5%D0%BF%D1%80%C2%BB_2-0._27_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2013_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_322031.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%BD%D0%B5%D0%BF%D1%80%C2%BB_2-0._27_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2013_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_322031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%BD%D0%B5%D0%BF%D1%80%C2%BB_2-0._27_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2013_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_322031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2013-04-27",
+   "object": "Матч «Динамо» - «Днепр» 2-0. 27 апреля 2013 года — 322031",
+   "desc": "Матч «Динамо» - «Днепр» 2-0. 27 апреля 2013 года",
+   "cats": [
+    "2013-04-27 Dynamo Kyiv vs Dnipro",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20272013322031",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 24,
+   "file": "2016-06-12 Euro-GERUKR.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-06-12_Euro-GERUKR.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2016-06-12_Euro-GERUKR.jpg/500px-2016-06-12_Euro-GERUKR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2560,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2016-06-12_Euro-GERUKR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ungry Young Man from Vienna, Austria",
+   "date": "2016-06-12 20:28",
+   "object": "2016-06-12 Euro-GERUKR",
+   "desc": "Deutschland - Ukraine 2:0 Euro 2016 Stade Pierre-Mauroy, Lille",
+   "cats": [
+    "2016 UEFA European Championship Match 7, Germany v Ukraine",
+    "Corner kick",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20160612eurogerukr",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2560 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 25,
+   "file": "Eugene weed.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eugene_weed.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Eugene_weed.jpg/500px-Eugene_weed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 340,
+    "original": false
+   },
+   "original": {
+    "w": 1004,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Eugene_weed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov",
+   "date": "2011-03-13 19:24:25",
+   "object": "Eugene weed",
+   "desc": "",
+   "cats": [
+    "2011-03-13 Metalist Kharkiv vs Dnipro Dnipropetrovsk",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eugeneweed",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1004 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 26,
+   "file": "2015 UEFA Super Cup 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_UEFA_Super_Cup_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2015_UEFA_Super_Cup_1.jpg/500px-2015_UEFA_Super_Cup_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 601,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/2015_UEFA_Super_Cup_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Дубина",
+   "date": "2015-08-11",
+   "object": "2015 UEFA Super Cup 1",
+   "desc": "Напередодні матчу за Суперкубок УЄФА у Тбілісі, Грузія.",
+   "cats": [
+    "2015-08-10 Sevilla FC open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015uefasupercup1",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 601: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 27,
+   "file": "2015 UEFA Super Cup 92.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_UEFA_Super_Cup_92.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2015_UEFA_Super_Cup_92.jpg/500px-2015_UEFA_Super_Cup_92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 601,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/2015_UEFA_Super_Cup_92.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Дубина",
+   "date": "2015-08-11",
+   "object": "2015 UEFA Super Cup 92",
+   "desc": "Матч за Суперкубок УЄФА 2015 року у Тбілісі. Грузія",
+   "cats": [
+    "2015 UEFA Super Cup",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015uefasupercup92",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 601: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 28,
+   "file": "Dnipro Dnipropetrovsk v AIK, 6 December 2012 - 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dnipro_Dnipropetrovsk_v_AIK,_6_December_2012_-_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Dnipro_Dnipropetrovsk_v_AIK%2C_6_December_2012_-_14.jpg/500px-Dnipro_Dnipropetrovsk_v_AIK%2C_6_December_2012_-_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 502,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 803,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Dnipro_Dnipropetrovsk_v_AIK%2C_6_December_2012_-_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Stanislav Vedmid'",
+   "date": "2012-12-06",
+   "object": "Dnipro Dnipropetrovsk v AIK, 6 December 2012 - 14",
+   "desc": "Дніпро Днепропетровськ перед матчем з АІКом",
+   "cats": [
+    "Dnipro Dnipropetrovsk v AIK, 6 December 2012",
+    "Martin Lorentzson",
+    "Mohamed Bangura",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "dniprodnipropetrovskvaik6december201214",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 803: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 29,
+   "file": "Открытая тренировка национальной сборной Украины. 8 ноября 2016 года — 723846.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723846.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723846.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._8_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_723846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2016-11-08",
+   "object": "Открытая тренировка национальной сборной Украины. 8 ноября 2016 года — 723846",
+   "desc": "Открытая тренировка национальной сборной Украины. 8 ноября 2016 года",
+   "cats": [
+    "2016-11-08 Ukraine national football team open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "82016723846",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 30,
+   "file": "Украина - Испания 0-1. 12 октября 2015 года — 641052.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641052.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641052.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-10-12",
+   "object": "Украина - Испания 0-1. 12 октября 2015 года — 641052",
+   "desc": "Украина - Испания 0-1. 12 октября 2015 года",
+   "cats": [
+    "2015-10-12 Ukraine vs Spain",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "01122015641052",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 31,
+   "file": "2015 UEFA Super Cup 96.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_UEFA_Super_Cup_96.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2015_UEFA_Super_Cup_96.jpg/500px-2015_UEFA_Super_Cup_96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 601,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/2015_UEFA_Super_Cup_96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Дубина",
+   "date": "2015-08-11",
+   "object": "2015 UEFA Super Cup 96",
+   "desc": "Матч за Суперкубок УЄФА 2015 року у Тбілісі. Грузія",
+   "cats": [
+    "2015 UEFA Super Cup",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015uefasupercup96",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 601: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 32,
+   "file": "2015 UEFA Super Cup 84.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_UEFA_Super_Cup_84.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2015_UEFA_Super_Cup_84.jpg/500px-2015_UEFA_Super_Cup_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/2015_UEFA_Super_Cup_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Дубина",
+   "date": "2015-08-11",
+   "object": "2015 UEFA Super Cup 84",
+   "desc": "Матч за Суперкубок УЄФА 2015 року у Тбілісі. Грузія",
+   "cats": [
+    "2015 UEFA Super Cup",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015uefasupercup84",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:42:04.908Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q284078 filetype:bitmap filew:>499",
+  "found": 42,
+  "removed": {
+   "it depicts another player too": 4,
+   "already in his list, or already set aside there": 10,
+   "under 400 px, or very wide": 3
+  },
+  "added": 25,
+  "at": "2026-12-04T22:38:18.105Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:33:03.383Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 30,
+  "pass": 2,
+  "clean": 0,
+  "best": "Sev tren 2016 (10).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yevhen konoplyanka\" filetype:bitmap filew:>499"
+  ],
+  "found": 55,
+  "removed": {
+   "already in his list, or already set aside there": 35,
+   "shown for another player": 4,
+   "outside his category: his whole name not in its file name or title": 9,
+   "under 400 px, or very wide": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T01:55:18.616Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:54.049Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 67,
+  "removed": {
+   "already in his lists": 40,
+   "shown for another player": 5,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 12,
+   "no standard-width thumbnail": 1,
+   "face: profile: not facing the camera": 2,
+   "face: more than one face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:14:04.708Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "no standard-width thumbnail": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:38:05.145Z"
+ }
+}

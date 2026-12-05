@@ -1,0 +1,970 @@
+{
+ "id": "Q192825",
+ "name": "Diniyar Bilyaletdinov",
+ "era": "stopped in 2015 or later",
+ "rank": 1765,
+ "category": "Diniyar Bilyaletdinov",
+ "categoriesOnRecord": [
+  "Diniyar Bilyaletdinov"
+ ],
+ "p18": [
+  "Билялетдинов Динияр.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "shown for another player": 1,
+  "his whole name is not in its name or description": 5,
+  "licence or author": 4,
+  "under 400 px, or very wide": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (08).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (44) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (44).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Diniyar Bilyaletdinov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diniyar_Bilyaletdinov.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Diniyar_Bilyaletdinov.jpg/500px-Diniyar_Bilyaletdinov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 639,
+    "h": 752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Diniyar_Bilyaletdinov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Мельников Александр",
+   "date": "2007-04-04",
+   "object": "Diniyar Bilyaletdinov",
+   "desc": "Diniyar Bilyaletdinov",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "diniyarbilyaletdinov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "639 x 752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.049,
+     "sharp": 35,
+     "quality": null,
+     "lum": 113,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.40969905257225037,
+     "y": 0.1839856654405594,
+     "w": 0.08930692076683044,
+     "h": 0.07593275606632233,
+     "conf": 0.6807971000671387
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "BilyaFaceLoko.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:BilyaFaceLoko.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/BilyaFaceLoko.JPG/500px-BilyaFaceLoko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 523,
+    "original": false
+   },
+   "original": {
+    "w": 1101,
+    "h": 1152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/BilyaFaceLoko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "19 July 2009",
+   "object": "BilyaFaceLoko",
+   "desc": "Diniyar Bilyaletdinov as a player of FC Lokomotiv Moscow",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "bilyafaceloko",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1101 x 1152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.302,
+     "sharp": 266,
+     "quality": null,
+     "lum": 156,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 211
+    },
+    "face": {
+     "x": 0.09948543459177017,
+     "y": 0.3154224455356598,
+     "w": 0.42208173871040344,
+     "h": 0.40353336930274963,
+     "conf": 0.8276801109313965
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Bilya2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilya2009.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Bilya2009.JPG/500px-Bilya2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 970,
+    "original": false
+   },
+   "original": {
+    "w": 546,
+    "h": 1059,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bilya2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "19 July 2009",
+   "object": "Bilya2009",
+   "desc": "Diniyar Bilyaletdinov in action for FC Lokomotiv Moscow",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "bilya2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "546 x 1059: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.446,
+     "sharp": 25,
+     "quality": null,
+     "lum": 104,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.6406781673431396,
+     "y": 0.07860646396875381,
+     "w": 0.15866470336914062,
+     "h": 0.08179103583097458,
+     "conf": 0.687688410282135
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "BilyaLoko.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:BilyaLoko.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/BilyaLoko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 1338,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 1338,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/BilyaLoko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "19 July 2009",
+   "object": "BilyaLoko",
+   "desc": "Diniyar Bilyaletdinov as a player of FC Lokomotiv Moscow",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "bilyaloko",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "420 x 1338: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Spar-Rub15 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spar-Rub15_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Spar-Rub15_%287%29.jpg/500px-Spar-Rub15_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 599,
+    "original": false
+   },
+   "original": {
+    "w": 629,
+    "h": 753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Spar-Rub15_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2015-08-04 20:21:30",
+   "object": "Spar-Rub15 (7)",
+   "desc": "Diniyar Bilyaletdinov",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "sparrub157",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "629 x 753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Rus-Por2012 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Por2012_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Rus-Por2012_%282%29.jpg/500px-Rus-Por2012_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 623,
+    "original": false
+   },
+   "original": {
+    "w": 606,
+    "h": 755,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Rus-Por2012_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-11-02 10:02:59",
+   "object": "Rus-Por2012 (2)",
+   "desc": "Diniyar Bilyaletdinov",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "ruspor20122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "606 x 755: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.19,
+     "sharp": 1429,
+     "quality": null,
+     "lum": 104,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 147
+    },
+    "face": {
+     "x": 0.23382353782653809,
+     "y": 0.17642322182655334,
+     "w": 0.2943266034126282,
+     "h": 0.2362358570098877,
+     "conf": 0.8900168538093567
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "BilyaCap.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:BilyaCap.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/BilyaCap.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 828,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 828,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/BilyaCap.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "19 July 2009",
+   "object": "BilyaCap",
+   "desc": "Diniyar Bilyaletdinov as a captain of FC Lokomotiv Moscow",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "bilyacap",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "400 x 828: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 8,
+   "file": "Diniyar Bilyaletdinov - autographs to wikipedians.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diniyar_Bilyaletdinov_-_autographs_to_wikipedians.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Diniyar_Bilyaletdinov_-_autographs_to_wikipedians.jpg/500px-Diniyar_Bilyaletdinov_-_autographs_to_wikipedians.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 648,
+    "h": 1152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Diniyar_Bilyaletdinov_-_autographs_to_wikipedians.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Marat Vagizov, press-service of FC \"Rubin\" (Kazan).",
+   "date": "2016-11-03",
+   "object": "Diniyar Bilyaletdinov - autographs to wikipedians",
+   "desc": "Diniyar Bilyaletdinov gives autographs to the authors of the articles of the year about football in Russian Wikipedia.",
+   "cats": [
+    "Diniyar Bilyaletdinov",
+    "November 2016 in Russia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "diniyarbilyaletdinovautographstowikipedians",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "648 x 1152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Dinamo-Torpedo (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Torpedo_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Dinamo-Torpedo_%285%29.jpg/500px-Dinamo-Torpedo_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 629,
+    "original": false
+   },
+   "original": {
+    "w": 591,
+    "h": 743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Dinamo-Torpedo_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-09-27 16:34:58",
+   "object": "Dinamo-Torpedo (5)",
+   "desc": "Diniyar Bilyaletdinov",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "dinamotorpedo5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "591 x 743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -60,
+     "roll": -26,
+     "eyes": 2,
+     "noseOffset": 0.589,
+     "sharp": 98,
+     "quality": null,
+     "lum": 103,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.3303140103816986,
+     "y": 0.10562976449728012,
+     "w": 0.10676327347755432,
+     "h": 0.0848759189248085,
+     "conf": 0.6896554231643677
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Torpedo-Kuban (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Torpedo-Kuban_(9).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Torpedo-Kuban_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 487,
+    "h": 730,
+    "original": true
+   },
+   "original": {
+    "w": 487,
+    "h": 730,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Torpedo-Kuban_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-11-02 10:36:03",
+   "object": "Torpedo-Kuban (9)",
+   "desc": "Diniyar Bilyaletdinov",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "torpedokuban9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "487 x 730: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 11,
+   "file": "Dinamo-Torpedo (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Torpedo_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dinamo-Torpedo_%284%29.jpg/500px-Dinamo-Torpedo_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 505,
+    "h": 671,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Dinamo-Torpedo_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-09-27 16:34:44",
+   "object": "Dinamo-Torpedo (4)",
+   "desc": "Diniyar Bilyaletdinov",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "dinamotorpedo4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "505 x 671: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.31,
+     "sharp": 514,
+     "quality": null,
+     "lum": 94,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 250
+    },
+    "face": {
+     "x": 0.09679490327835083,
+     "y": 0.1977580338716507,
+     "w": 0.4990091919898987,
+     "h": 0.37568074464797974,
+     "conf": 0.8999020457267761
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Diniyar Bilyaletdinov Bohemians V Everton (45 of 51).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diniyar_Bilyaletdinov_Bohemians_V_Everton_(45_of_51).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Diniyar_Bilyaletdinov_Bohemians_V_Everton_%2845_of_51%29.jpg/500px-Diniyar_Bilyaletdinov_Bohemians_V_Everton_%2845_of_51%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Diniyar_Bilyaletdinov_Bohemians_V_Everton_%2845_of_51%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "The Bohs",
+   "date": "2011-08-16 16:41:44",
+   "object": "Diniyar Bilyaletdinov Bohemians V Everton (45 of 51)",
+   "desc": "Diniyar Bilyaletdinov of Everton vs Bohemians FC.",
+   "cats": [
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diniyar Bilyaletdinov"
+    ]
+   ],
+   "photoKey": "diniyarbilyaletdinovbohemiansveverton45of51",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diniyar Bilyaletdinov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "533 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Biljaletdinow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Biljaletdinow.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Biljaletdinow.jpg/500px-Biljaletdinow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1103,
+    "original": false
+   },
+   "original": {
+    "w": 718,
+    "h": 1584,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Biljaletdinow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Chivista at German Wikipedia",
+   "date": "2008-07-27",
+   "object": "Biljaletdinow",
+   "desc": "Bild des russischen Fußballspielers",
+   "cats": [
+    "1985 births",
+    "Diniyar Bilyaletdinov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "biljaletdinow",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "718 x 1584: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Testspiel Red Bull Salzburg gegen Anschi Machatschkala 1. Juli 2014 21.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Testspiel_Red_Bull_Salzburg_gegen_Anschi_Machatschkala_1._Juli_2014_21.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Testspiel_Red_Bull_Salzburg_gegen_Anschi_Machatschkala_1._Juli_2014_21.JPG/500px-Testspiel_Red_Bull_Salzburg_gegen_Anschi_Machatschkala_1._Juli_2014_21.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 430,
+    "original": false
+   },
+   "original": {
+    "w": 1931,
+    "h": 1662,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Testspiel_Red_Bull_Salzburg_gegen_Anschi_Machatschkala_1._Juli_2014_21.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2014-07-01 18:53:45",
+   "object": "Testspiel Red Bull Salzburg gegen Anschi Machatschkala 1. Juli 2014 21",
+   "desc": "friendly match pre-season 2:1",
+   "cats": [
+    "Andre Ramalho Silva in 2014",
+    "Diniyar Bilyaletdinov",
+    "Testspiel FC Red Bull Salzburg gegen Anschi Machatschkala 1. Juli 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "testspielredbullsalzburggegenanschimachatschkala1juli201421",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1931 x 1662: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-04T16:45:34.964Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q192825 filetype:bitmap filew:>499",
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "shown for another player": 1,
+   "licence or author": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:42:48.065Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:35:49.977Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 11,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"diniyar bilyaletdinov\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "shown for another player": 1,
+   "already in his list, or already set aside there": 13,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:01:48.619Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:24.382Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 32,
+  "removed": {
+   "already in his lists": 17,
+   "shown for another player": 1,
+   "licence or author": 4,
+   "under 400 px, or very wide": 7,
+   "also in another person's category": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:16:04.057Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,535 @@
+{
+ "id": "Q3189078",
+ "name": "Julian Brandt",
+ "era": "playing now",
+ "rank": 1288,
+ "category": "Julian Brandt",
+ "categoriesOnRecord": [
+  "Julian Brandt"
+ ],
+ "p18": [
+  "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–054 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "a scene, by its name": 8,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 2,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Julian Brandt"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Brandt Hinteregger 850 1170.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Julian Brandt 850 0710.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Team Germany 850 0740.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Jelani Seedorf 2026.jpg",
+   "another player's last name",
+   "seedorf"
+  ],
+  [
+   "Julian Brandt vs Stanley Amuzie Rio 2016.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kai Havertz,Alex Gelzer und Julian Brandt.jpg",
+   "a joining word",
+   "und"
+  ]
+ ],
+ "doubts": [
+  [
+   "Julian Brandt Germany Austria June 2018.jpg",
+   "its text names another player",
+   "\"manuel neuer\""
+  ],
+  [
+   "Julian Brandt Rio 2016.jpg",
+   "description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Julian Brandt Rio2016 Penalty Final.jpg",
+   "description: another player's last name",
+   "fernando"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1631 by Stepro.jpg",
+   "its text names another player",
+   "\"christopher nkunku\""
+  ],
+  [
+   "Seleção masculina Alemã de futebol vence a Nigéria (28767848830).jpg",
+   "depicts: description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Portugal x Alemanha - Futebol masculino - Olimpíadas Rio 2016 (28342804553).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Julian-Brandt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian-Brandt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Julian-Brandt.jpg/500px-Julian-Brandt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 723,
+    "original": false
+   },
+   "original": {
+    "w": 2696,
+    "h": 3900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Julian-Brandt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2014-08-10 13:53:06",
+   "object": "Julian-Brandt",
+   "desc": "Julian Brandt, deutscher Fußballspieler",
+   "cats": [
+    "Julian Brandt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Brandt"
+    ]
+   ],
+   "photoKey": "julianbrandt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Brandt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2696 x 3900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.288,
+     "sharp": 363,
+     "quality": null,
+     "lum": 164,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 281
+    },
+    "face": {
+     "x": 0.230276957154274,
+     "y": 0.18571709096431732,
+     "w": 0.5610585808753967,
+     "h": 0.38786160945892334,
+     "conf": 0.7734813690185547
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "JulianBrandtBVB2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JulianBrandtBVB2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/JulianBrandtBVB2021.jpg/500px-JulianBrandtBVB2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 893,
+    "original": false
+   },
+   "original": {
+    "w": 1102,
+    "h": 1968,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/JulianBrandtBVB2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "JulianBrandtBVB2021",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Julian Brandt",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Julian Brandt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Brandt"
+    ]
+   ],
+   "photoKey": "julianbrandtbvb2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Brandt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1102 x 1968: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.098,
+     "sharp": 485,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 84
+    },
+    "face": {
+     "x": 0.4199206829071045,
+     "y": 0.08460518717765808,
+     "w": 0.16797029972076416,
+     "h": 0.09398075938224792,
+     "conf": 0.9294226169586182
+    },
+    "crop": {
+     "x": 0.2882,
+     "y": 0.0079,
+     "s": 0.3999,
+     "side": 441,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Rusu21vsGeru21 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rusu21vsGeru21_(5).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Rusu21vsGeru21_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 448,
+    "h": 654,
+    "original": true
+   },
+   "original": {
+    "w": 448,
+    "h": 654,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Rusu21vsGeru21_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2016-04-10",
+   "object": "Rusu21vsGeru21 (5)",
+   "desc": "Julian Brandt",
+   "cats": [
+    "Julian Brandt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Brandt"
+    ]
+   ],
+   "photoKey": "rusu21vsgeru215",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Brandt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "448 x 654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "2017 Confederations Cup - Final - Julian Brandt (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederations_Cup_-_Final_-_Julian_Brandt_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2017_Confederations_Cup_-_Final_-_Julian_Brandt_%282%29.jpg/500px-2017_Confederations_Cup_-_Final_-_Julian_Brandt_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1232,
+    "original": false
+   },
+   "original": {
+    "w": 840,
+    "h": 2070,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/2017_Confederations_Cup_-_Final_-_Julian_Brandt_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Voltmetro",
+   "date": "2017-07-02 20:41:47",
+   "object": "2017 Confederations Cup - Final - Julian Brandt (2)",
+   "desc": "Финал Кубка конфедераций 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 16, Chile v Germany",
+    "Julian Brandt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Brandt"
+    ]
+   ],
+   "photoKey": "2017confederationscupfinaljulianbrandt2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Brandt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "840 x 2070: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 81,
+     "quality": null,
+     "lum": 128,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 113
+    },
+    "face": {
+     "x": 0.14008712768554688,
+     "y": 0.09180615842342377,
+     "w": 0.2265947461128235,
+     "h": 0.09197963774204254,
+     "conf": 0.7722943425178528
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2066 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-06-11_Fu%C3%9Fball,_M%C3%A4nner,_L%C3%A4nderspiel,_Deutschland-Estland_StP_2066_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2066_LR10_by_Stepro.jpg/500px-2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2066_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2066_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-06-11",
+   "object": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2066 LR10 by Stepro",
+   "desc": "UEFA Euro 2020 qualifier Germany-Estonia",
+   "cats": [
+    "Julian Brandt",
+    "UEFA Euro 2020 qualifier Germany-Estonia"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20190611fussballmannerlanderspieldeutschlandestlandstp2066lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3162 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:22:30.395Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3189078 filetype:bitmap filew:>499",
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "it depicts another player too": 4,
+   "a scene, by its name": 7,
+   "description: another player's last name": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T22:14:21.883Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:25:03.295Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "JulianBrandtBVB2021.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"julian brandt\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "a scene, by its name": 8,
+   "already in his list, or already set aside there": 15,
+   "file name: another player's whole name": 9,
+   "file name: a joining word": 1,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:29:31.404Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:03.024Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 30,
+  "removed": {
+   "already in his lists": 17,
+   "a scene, by its name": 8,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 1,
+   "description: another player's last name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:02:53.910Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 4,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "playing now, and not dated 2020 or later": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:47.095Z"
+ }
+}

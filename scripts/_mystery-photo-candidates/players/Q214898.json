@@ -1,0 +1,356 @@
+{
+ "id": "Q214898",
+ "name": "Álvaro Pereira",
+ "era": "playing now",
+ "rank": 1922,
+ "category": "Álvaro Pereira",
+ "categoriesOnRecord": [
+  "Álvaro Pereira"
+ ],
+ "p18": [
+  "Álvaro Daniel Pereira 6306.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "not a picture": 26,
+  "file name: another player's whole name": 4,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 10,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Álvaro Pereira"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Álvaro Pereira",
+    "Álvaro Pereira in 2010"
+   ],
+   "files": 18,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Álvaro Pereira",
+    "Álvaro Pereira in 2014"
+   ],
+   "files": 22,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Álvaro Pereira",
+    "Álvaro Pereira in 2015"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 49,
+ "someoneElse": [
+  [
+   "Neftchi Baku - Inter Milan (16).jpg",
+   "another player's last name",
+   "baku"
+  ],
+  [
+   "1 James Rodríguez.jpg",
+   "another player's whole name",
+   "james rodriguez"
+  ],
+  [
+   "U06 Álvaro Pereira A03 Aleksandar Dragović 3346.jpg",
+   "another player's whole name",
+   "aleksandar dragovic"
+  ],
+  [
+   "U14 Nicolás Lodeiro 3515.jpg",
+   "another player's whole name",
+   "nicolas lodeiro"
+  ],
+  [
+   "U14 Nicolás Lodeiro A17 Florian Klein 3515.jpg",
+   "another player's whole name",
+   "nicolas lodeiro"
+  ],
+  [
+   "Uruguay and England match at the FIFA World Cup 2014-06-19 - jikatu (14307138939).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "U06 Álvaro Pereira 3474.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Diego Godín in 2014\")"
+  ],
+  [
+   "Gracias Muchachos por haber dejado todo! - Thanks guys for giving all! - 140628-8053-jikatu (14347237519).jpg",
+   "a relative",
+   "\"filho\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "U06 Álvaro Pereira 3372.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U06_%C3%81lvaro_Pereira_3372.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/U06_%C3%81lvaro_Pereira_3372.jpg/500px-U06_%C3%81lvaro_Pereira_3372.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1294,
+    "h": 1941,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/U06_%C3%81lvaro_Pereira_3372.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-03-05 22:02:43",
+   "object": "U06 Álvaro Pereira 3372",
+   "desc": "Freundschaftliches Länderspiel Österreich - Uruguay am 5. März 2014 in Klagenfurt: Álvaro Pereira.",
+   "cats": [
+    "Austria - Uruguay, March 5 2014",
+    "Álvaro Pereira in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Álvaro Pereira",
+     "Álvaro Pereira in 2014"
+    ]
+   ],
+   "photoKey": "u06alvaropereira3372",
+   "photoNumber": null,
+   "passed": [
+    "in \"Álvaro Pereira > Álvaro Pereira in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1294 x 1941: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 16,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.158,
+     "sharp": 281,
+     "quality": null,
+     "lum": 95,
+     "faceShare": 0.421,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.42304253578186035,
+     "y": 0.08496532589197159,
+     "w": 0.13063621520996094,
+     "h": 0.08707333356142044,
+     "conf": 0.8412808179855347
+    },
+    "crop": {
+     "x": 0.3151,
+     "y": 0.0139,
+     "s": 0.311,
+     "side": 402,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 36,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Urug tren (5) - копия.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Urug_tren_(5)_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Urug_tren_%285%29_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg/500px-Urug_tren_%285%29_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 906,
+    "original": false
+   },
+   "original": {
+    "w": 796,
+    "h": 1443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Urug_tren_%285%29_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Agencia de Noticias ANDES",
+   "date": "2015-11-09 17:16:36",
+   "object": "Urug tren (5) - копия",
+   "desc": "Guayaquil, 9 de noviembre de 2015 - El primer grupo de jugadores de la selección de Uruguay, llegó a Ecuador y realizó una práctica en el estadio Monumental. En la foto se observa al jugador uruguayo Álvaro Pereira . El partido entre las selecciones de Ecuador y Uruguay tuvo lugar el 13 de noviembre de 2015, con el resultado 2-1 a favor de los locales.",
+   "cats": [
+    "Álvaro Pereira in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Álvaro Pereira",
+     "Álvaro Pereira in 2015"
+    ]
+   ],
+   "photoKey": "urugtren5",
+   "photoNumber": null,
+   "passed": [
+    "in \"Álvaro Pereira > Álvaro Pereira in 2015\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "796 x 1443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:00:53.725Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:57:30.048Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "U06 Álvaro Pereira 3372.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q214898 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:57:13.156Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alvaro pereira\" filetype:bitmap filew:>499"
+  ],
+  "found": 47,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 12,
+   "file name: a joining word": 5,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 14,
+   "outside his category: no football word in its categories or text": 2,
+   "licence or author": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:15:38.704Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:17.984Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 49,
+  "removed": {
+   "already in his lists": 10,
+   "not a picture": 26,
+   "also in another person's category": 7,
+   "under 400 px, or very wide": 3,
+   "its text names another player": 1,
+   "no standard-width thumbnail": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:23:33.419Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:41:31.286Z"
+ }
+}

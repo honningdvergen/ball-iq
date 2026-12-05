@@ -1,0 +1,265 @@
+{
+ "id": "Q169005",
+ "name": "Daniel Schwaab",
+ "era": "playing now",
+ "rank": 6985,
+ "category": "Daniel Schwaab",
+ "categoriesOnRecord": [
+  "Daniel Schwaab"
+ ],
+ "p18": [
+  "Daniel Schwaab.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniel Schwaab"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Fortuna Köln vs. Bayer Leverkusen Ecke Fortuna.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "SK Rapid - Bayer Leverkusen, 25 October 2012 - 17.jpg",
+   "description: another player's last name",
+   "thomas"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daniel schwaab.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_schwaab.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Daniel_schwaab.jpg/500px-Daniel_schwaab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 663,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Daniel_schwaab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Daniel schwaab",
+   "desc": "Daniel Schwaab beim VfB-Training. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Daniel Schwaab"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Schwaab"
+    ]
+   ],
+   "photoKey": "danielschwaab",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Schwaab\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "663 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.203,
+     "sharp": 353,
+     "quality": null,
+     "lum": 134,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 160
+    },
+    "face": {
+     "x": 0.23667743802070618,
+     "y": 0.17534974217414856,
+     "w": 0.31976738572120667,
+     "h": 0.2651364505290985,
+     "conf": 0.8709973692893982
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Daniel Schwaab 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Schwaab_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Daniel_Schwaab_2012.jpg/500px-Daniel_Schwaab_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Daniel_Schwaab_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Johann Schwarz",
+   "date": "2012-10-25",
+   "object": "Daniel Schwaab 2012",
+   "desc": "Schwaab playing for Bayer Leverkusen",
+   "cats": [
+    "Christopher Drazan",
+    "Daniel Schwaab",
+    "SK Rapid - Bayer Leverkusen, 25 October 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniel Schwaab"
+    ]
+   ],
+   "photoKey": "danielschwaab2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniel Schwaab\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:05:20.908Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:55:28.541Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniel schwaab\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:37:14.112Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:07.157Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:05:54.763Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:31:37.608Z"
+ }
+}

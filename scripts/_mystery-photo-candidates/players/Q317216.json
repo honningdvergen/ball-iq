@@ -1,0 +1,897 @@
+{
+ "id": "Q317216",
+ "name": "Andoni Iraola",
+ "era": "stopped in 2015 or later",
+ "rank": 1429,
+ "category": "Andoni Iraola",
+ "categoriesOnRecord": [
+  "Andoni Iraola"
+ ],
+ "p18": [
+  "Andoni Iraola Liverpool FC 20261103 (3).JPG"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "a scene, by its text": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andoni Iraola"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andoni Iraola Liverpool FC 20261103 (3).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(3).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Andoni_Iraola_Liverpool_FC_20261103_%283%29.JPG/500px-Andoni_Iraola_Liverpool_FC_20261103_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 631,
+    "original": false
+   },
+   "original": {
+    "w": 4087,
+    "h": 5160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Andoni_Iraola_Liverpool_FC_20261103_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-03 19:34:05",
+   "object": "Andoni Iraola Liverpool FC 20261103 (3)",
+   "desc": "Andoni Iraola Liverpool FC 20261103",
+   "cats": [
+    "Andoni Iraola",
+    "Liverpool FC press conference 20261103"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraolaliverpoolfc202611033",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4087 x 5160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.197,
+     "sharp": 725,
+     "quality": null,
+     "lum": 67,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 173
+    },
+    "face": {
+     "x": 0.4570316970348358,
+     "y": 0.145862877368927,
+     "w": 0.3458665907382965,
+     "h": 0.2740997076034546,
+     "conf": 0.8167312145233154
+    },
+    "crop": {
+     "x": 0.1281,
+     "y": 0,
+     "s": 0.8235,
+     "side": 3366,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 20,
+    "rank": 5
+   }
+  },
+  {
+   "order": 2,
+   "file": "Andoni Iraola 27122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_27122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Andoni_Iraola_27122025_%281%29.jpg/500px-Andoni_Iraola_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 4284,
+    "h": 5712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Andoni_Iraola_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:56:18",
+   "object": "Andoni Iraola 27122025 (1)",
+   "desc": "Andoni Iraola pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Andoni Iraola",
+    "Brentford v AFC Bournemouth, 27 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraola271220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Iraola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4284 x 5712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": 27,
+     "eyes": 2,
+     "noseOffset": 0.208,
+     "sharp": 445,
+     "quality": null,
+     "lum": 121,
+     "pitch": 39,
+     "faces": 1,
+     "facePx": 112
+    },
+    "face": {
+     "x": 0.5493782758712769,
+     "y": 0.4039853811264038,
+     "w": 0.2238287329673767,
+     "h": 0.16776889562606812,
+     "conf": 0.7932937145233154
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Andoni Iraola 27122025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_27122025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Andoni_Iraola_27122025_%282%29.jpg/500px-Andoni_Iraola_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 4284,
+    "h": 5712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Andoni_Iraola_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:56:19",
+   "object": "Andoni Iraola 27122025 (2)",
+   "desc": "Andoni Iraola pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Andoni Iraola",
+    "Brentford v AFC Bournemouth, 27 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraola271220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Iraola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4284 x 5712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 21,
+     "eyes": 2,
+     "noseOffset": 0.194,
+     "sharp": 1381,
+     "quality": null,
+     "lum": 128,
+     "pitch": 42,
+     "faces": 1,
+     "facePx": 122
+    },
+    "face": {
+     "x": 0.5506359934806824,
+     "y": 0.42201584577560425,
+     "w": 0.24489963054656982,
+     "h": 0.18357235193252563,
+     "conf": 0.8554502725601196
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Andoni Iraola Liverpool FC 20261103 (1).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(1).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Andoni_Iraola_Liverpool_FC_20261103_%281%29.JPG/500px-Andoni_Iraola_Liverpool_FC_20261103_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Andoni_Iraola_Liverpool_FC_20261103_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-03 19:33:35",
+   "object": "Andoni Iraola Liverpool FC 20261103 (1)",
+   "desc": "Andoni Iraola Liverpool FC 20261103",
+   "cats": [
+    "Andoni Iraola",
+    "Liverpool FC press conference 20261103"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraolaliverpoolfc202611031",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Iraola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.155,
+     "sharp": 803,
+     "quality": null,
+     "lum": 62,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 156
+    },
+    "face": {
+     "x": 0.3584039807319641,
+     "y": 0.15252549946308136,
+     "w": 0.31194478273391724,
+     "h": 0.20789436995983124,
+     "conf": 0.8654147386550903
+    },
+    "crop": {
+     "x": 0.0933,
+     "y": 0,
+     "s": 0.7427,
+     "side": 3470,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 42,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Andoni Iraola Liverpool FC 20261103 (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Andoni_Iraola_Liverpool_FC_20261103_%282%29.JPG/500px-Andoni_Iraola_Liverpool_FC_20261103_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Andoni_Iraola_Liverpool_FC_20261103_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-03 19:33:51",
+   "object": "Andoni Iraola Liverpool FC 20261103 (2)",
+   "desc": "Andoni Iraola Liverpool FC 20261103",
+   "cats": [
+    "Andoni Iraola",
+    "Liverpool FC press conference 20261103"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraolaliverpoolfc202611032",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Iraola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.241,
+     "sharp": 732,
+     "quality": null,
+     "lum": 61,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 161
+    },
+    "face": {
+     "x": 0.3904404640197754,
+     "y": 0.17796088755130768,
+     "w": 0.3212795853614807,
+     "h": 0.214131698012352,
+     "conf": 0.7004313468933105
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Andoni Iraola 27122025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_27122025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Andoni_Iraola_27122025_%283%29.jpg/500px-Andoni_Iraola_27122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 779,
+    "original": false
+   },
+   "original": {
+    "w": 3668,
+    "h": 5712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Andoni_Iraola_27122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:56:20",
+   "object": "Andoni Iraola 27122025 (3)",
+   "desc": "Andoni Iraola pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Andoni Iraola",
+    "Brentford v AFC Bournemouth, 27 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraola271220253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Iraola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3668 x 5712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": 20,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 1561,
+     "quality": null,
+     "lum": 110,
+     "pitch": 38,
+     "faces": 1,
+     "facePx": 143
+    },
+    "face": {
+     "x": 0.6243264675140381,
+     "y": 0.4222642183303833,
+     "w": 0.28540968894958496,
+     "h": 0.18316864967346191,
+     "conf": 0.8049827814102173
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Andoni Iraola 27122025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_27122025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Andoni_Iraola_27122025_%284%29.jpg/500px-Andoni_Iraola_27122025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 3783,
+    "h": 5712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Andoni_Iraola_27122025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:56:22",
+   "object": "Andoni Iraola 27122025 (4)",
+   "desc": "Andoni Iraola pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Andoni Iraola",
+    "Brentford v AFC Bournemouth, 27 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraola271220254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Iraola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3783 x 5712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.148,
+     "sharp": 1700,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.42,
+     "pitch": 40,
+     "faces": 1,
+     "facePx": 150
+    },
+    "face": {
+     "x": 0.5974045991897583,
+     "y": 0.4135434627532959,
+     "w": 0.3007316589355469,
+     "h": 0.1991654634475708,
+     "conf": 0.8593888282775879
+    },
+    "crop": {
+     "x": 0.284,
+     "y": 0.2511,
+     "s": 0.716,
+     "side": 2709,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 4
+   }
+  },
+  {
+   "order": 8,
+   "file": "Andoni Iraola Liverpool FC 20261103 (4).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(4).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Andoni_Iraola_Liverpool_FC_20261103_%284%29.JPG/500px-Andoni_Iraola_Liverpool_FC_20261103_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Andoni_Iraola_Liverpool_FC_20261103_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-03 19:34:20",
+   "object": "Andoni Iraola Liverpool FC 20261103 (4)",
+   "desc": "Andoni Iraola Liverpool FC 20261103",
+   "cats": [
+    "Andoni Iraola",
+    "Liverpool FC press conference 20261103"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraolaliverpoolfc202611034",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Iraola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.24,
+     "sharp": 763,
+     "quality": null,
+     "lum": 69,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 150
+    },
+    "face": {
+     "x": 0.408399760723114,
+     "y": 0.14842122793197632,
+     "w": 0.30013418197631836,
+     "h": 0.20000410079956055,
+     "conf": 0.6865364909172058
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Andoni Iraola 29122024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_29122024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Andoni_Iraola_29122024_%281%29.jpg/500px-Andoni_Iraola_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1031,
+    "h": 1289,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Andoni_Iraola_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:36:56",
+   "object": "Andoni Iraola 29122024 (1)",
+   "desc": "Andoni Iraola arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Andoni Iraola",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraola291220241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Iraola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1031 x 1289: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.107,
+     "sharp": 465,
+     "quality": null,
+     "lum": 73,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 81
+    },
+    "face": {
+     "x": 0.07584024965763092,
+     "y": 0.6956538558006287,
+     "w": 0.16256581246852875,
+     "h": 0.1300438642501831,
+     "conf": 0.9007338285446167
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.5896,
+     "s": 0.3871,
+     "side": 399,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 3
+   }
+  },
+  {
+   "order": 10,
+   "file": "Andoni Iraola 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Andoni_Iraola_2023.jpg/500px-Andoni_Iraola_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 547,
+    "h": 753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Andoni_Iraola_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2023-07-02",
+   "object": "Andoni Iraola 2023",
+   "desc": "Andoni Iraola in his first interview as AFC Bournemouth manager",
+   "cats": [
+    "Andoni Iraola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Iraola"
+    ]
+   ],
+   "photoKey": "andoniiraola2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Iraola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "547 x 753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -23,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.189,
+     "sharp": 242,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.599,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 300
+    },
+    "face": {
+     "x": 0.09906826913356781,
+     "y": 0.21132983267307281,
+     "w": 0.599308967590332,
+     "h": 0.43545156717300415,
+     "conf": 0.795120894908905
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0114,
+     "s": 1,
+     "side": 547,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-04T16:28:00.535Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:28:26.416Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 10,
+  "pass": 5,
+  "clean": 1,
+  "best": "Andoni Iraola 2023.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q317216 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "not a picture": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:22:05.037Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andoni iraola\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "not a picture": 2,
+   "a scene, by its text": 2,
+   "outside his category: his whole name not in its file name or title": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:38:51.394Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "not a picture": 1,
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:48.364Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 10,
+   "not a picture": 2,
+   "a scene, by its text": 2,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:06:31.932Z",
+  "sharpFloor": 300
+ }
+}

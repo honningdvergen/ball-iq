@@ -1,0 +1,1426 @@
+{
+ "id": "Q24060309",
+ "name": "Keira Walsh",
+ "era": "playing now",
+ "rank": 6139,
+ "category": "Keira Walsh",
+ "categoriesOnRecord": [
+  "Keira Walsh"
+ ],
+ "p18": [
+  "20250510-Keira Walsh (cropped - portrait).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 4,
+  "file name: another player's last name": 4,
+  "under 400 px, or very wide": 9,
+  "its text names another player": 6,
+  "his whole name is not in its name or description": 72,
+  "also in another person's category": 1,
+  "its date and its subcategory's year disagree": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Keira Walsh"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Keira Walsh",
+    "Keira Walsh by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Keira Walsh",
+    "Keira Walsh by year",
+    "Keira Walsh in 2014"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Keira Walsh",
+    "Keira Walsh by year",
+    "Keira Walsh in 2017"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Keira Walsh",
+    "Keira Walsh by year",
+    "Keira Walsh in 2018"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Keira Walsh",
+    "Keira Walsh by year",
+    "Keira Walsh in 2019"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Keira Walsh",
+    "Keira Walsh by year",
+    "Keira Walsh in 2022"
+   ],
+   "files": 19,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Keira Walsh",
+    "Keira Walsh by year",
+    "Keira Walsh in 2023"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Keira Walsh",
+    "Keira Walsh by year",
+    "Keira Walsh in 2024"
+   ],
+   "files": 17,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Keira Walsh",
+    "Keira Walsh by year",
+    "Keira Walsh in 2025"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 112,
+ "someoneElse": [
+  [
+   "Manchester City vs. Paris St. Germain.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "England 2019 47986391577 James Boyes (cropped - Walsh).jpg",
+   "another player's last name",
+   "james"
+  ],
+  [
+   "England 2019 47986391577 James Boyes.jpg",
+   "another player's last name",
+   "james"
+  ],
+  [
+   "England vs Brazil 2019 SheBelieves Cup Leah Williamson warmup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Keira Walsh & Tobin Heath (32348431907) (cropped).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Keira Walsh & Tobin Heath (32348431907).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Downing Street reception 28 July 2025 England women's football team 19.jpg",
+   "another player's last name",
+   "downing"
+  ],
+  [
+   "Downing Street reception 28 July 2025 England women's football team 26.jpg",
+   "another player's last name",
+   "downing"
+  ]
+ ],
+ "doubts": [
+  [
+   "Keira Walsh Eng Women 0 Czech Rep 0 11 10 2022-699 (52427037120).jpg",
+   "its text names another player",
+   "\"mary earps\""
+  ],
+  [
+   "Keira Walsh Eng Women 0 Czech Rep 0 11 10 2022-93 (52427087208).jpg",
+   "its text names another player",
+   "\"lucy bronze\""
+  ],
+  [
+   "ManCity v PSG - 49611713333.jpg",
+   "its text names another player",
+   "\"jordyn huitema\""
+  ],
+  [
+   "Sport ManCity v PSG - 49612228471.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jordyn Huitema\")"
+  ],
+  [
+   "Eng Women 0 Czech Rep 0 11 10 2022-321 (52427095313).jpg",
+   "its text names another player",
+   "\"mary earps\""
+  ],
+  [
+   "Eng Women 0 Czech Rep 0 11 10 2022-580 (52426075167).jpg",
+   "its text names another player",
+   "\"mary earps\""
+  ],
+  [
+   "National Football Museum displays 57.jpg",
+   "its date and its subcategory's year disagree",
+   "2025 in \"Keira Walsh in 2022\""
+  ],
+  [
+   "Brann - Barça Femení CG3A7762.jpg",
+   "its text names another player",
+   "\"claudia pina\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20250510-Keira Walsh (cropped - portrait).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20250510-Keira_Walsh_(cropped_-_portrait).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/20250510-Keira_Walsh_%28cropped_-_portrait%29.jpg/500px-20250510-Keira_Walsh_%28cropped_-_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 643,
+    "original": false
+   },
+   "original": {
+    "w": 996,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/20250510-Keira_Walsh_%28cropped_-_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Katie Chan",
+   "date": "2025-05-10 10:50:34",
+   "object": "20250510-Keira Walsh (cropped - portrait)",
+   "desc": "Keira Walsh arriving for the Barclays Women's Super League football match between Chelsea and Liverpool at Stamford Bridge stadium on 10 May 2025.",
+   "cats": [
+    "Chelsea FC Women v Liverpool FC Women, 10 May 2025",
+    "Keira Walsh in 2025"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2025"
+    ]
+   ],
+   "photoKey": "20250510keirawalshportrait",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "996 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.234,
+     "sharp": 2926,
+     "quality": null,
+     "lum": 109,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 194
+    },
+    "face": {
+     "x": 0.42707693576812744,
+     "y": 0.2947476804256439,
+     "w": 0.38714760541915894,
+     "h": 0.3011314570903778,
+     "conf": 0.8666954040527344
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Keira Walsh 20181009 01 (cropped - portrait).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keira_Walsh_20181009_01_(cropped_-_portrait).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Keira_Walsh_20181009_01_%28cropped_-_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 468,
+    "h": 720,
+    "original": true
+   },
+   "original": {
+    "w": 468,
+    "h": 720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Keira_Walsh_20181009_01_%28cropped_-_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "EL Loko",
+   "date": "2018-10",
+   "object": "Keira Walsh 20181009 01 (cropped - portrait)",
+   "desc": "Keira Walsh vs Australia on 9 October 2018",
+   "cats": [
+    "England women vs Australia, 9 October, 2018",
+    "Keira Walsh in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2018"
+    ]
+   ],
+   "photoKey": "keirawalsh2018100901portrait",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "468 x 720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Keira Walsh (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keira_Walsh_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Keira_Walsh_%28cropped%29.jpg/500px-Keira_Walsh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 782,
+    "original": false
+   },
+   "original": {
+    "w": 684,
+    "h": 1070,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Keira_Walsh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-10-04 20:14:48",
+   "object": "Keira Walsh (cropped)",
+   "desc": "4/10/17, St. Poelten, Austria, sports, soccer, UEFA Women's Champions League - SKN St. Poelten vs Manchester City.",
+   "cats": [
+    "Keira Walsh in 2017",
+    "SKN St. Pölten - Manchester City W.F.C. 2017-10-04"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2017"
+    ]
+   ],
+   "photoKey": "keirawalsh",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "684 x 1070: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.029,
+     "sharp": 876,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.3938906192779541,
+     "y": 0.21376845240592957,
+     "w": 0.23556292057037354,
+     "h": 0.1506310999393463,
+     "conf": 0.8469740748405457
+    },
+    "crop": {
+     "x": 0.246,
+     "y": 0.091,
+     "s": 0.5609,
+     "side": 384,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "20250510-Keira Walsh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20250510-Keira_Walsh.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/20250510-Keira_Walsh.jpg/500px-20250510-Keira_Walsh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/20250510-Keira_Walsh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Katie Chan",
+   "date": "2025-05-10 10:50:34",
+   "object": "20250510-Keira Walsh",
+   "desc": "Keira Walsh arriving for the Barclays Women's Super League football match between Chelsea and Liverpool at Stamford Bridge stadium on 10 May 2025.",
+   "cats": [
+    "Chelsea FC Women v Liverpool FC Women, 10 May 2025",
+    "Keira Walsh in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2025"
+    ]
+   ],
+   "photoKey": "20250510keirawalsh",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.241,
+     "sharp": 1794,
+     "quality": null,
+     "lum": 76,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.4576444923877716,
+     "y": 0.2943936288356781,
+     "w": 0.19979998469352722,
+     "h": 0.2999514639377594,
+     "conf": 0.8609911203384399
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Keira Walsh 20181009 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keira_Walsh_20181009_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Keira_Walsh_20181009_01.jpg/500px-Keira_Walsh_20181009_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Keira_Walsh_20181009_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "EL Loko",
+   "date": "2018-10",
+   "object": "Keira Walsh 20181009 01",
+   "desc": "Keira Walsh vs Australia on 9 October 2018",
+   "cats": [
+    "England women vs Australia, 9 October, 2018",
+    "Keira Walsh in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2018"
+    ]
+   ],
+   "photoKey": "keirawalsh2018100901",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.286,
+     "sharp": 247,
+     "quality": null,
+     "lum": 50,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.4853212237358093,
+     "y": 0.21590611338615417,
+     "w": 0.12894952297210693,
+     "h": 0.19353270530700684,
+     "conf": 0.9181215167045593
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Brann - Barça Femení CG3A7183 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7183_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7183_%28cropped%29.jpg/500px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7183_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 721,
+    "original": false
+   },
+   "original": {
+    "w": 1199,
+    "h": 1728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7183_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MichaelEmilio",
+   "date": "2024-03-20 22:24:46",
+   "object": "Brann - Barça Femení CG3A7183 (cropped)",
+   "desc": "Keira Walsh jugant amb el FC Barcelona, març de 2024",
+   "cats": [
+    "Keira Walsh in 2024",
+    "SK Brann Kvinner v FC Barcelona Femení, 20 March 2024"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2024"
+    ]
+   ],
+   "photoKey": "brannbarcafemenicg3a7183",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2024\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15, agreeing with its subcategory's year",
+    "1199 x 1728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.216,
+     "sharp": 391,
+     "quality": null,
+     "lum": 117,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.49548816680908203,
+     "y": 0.17407546937465668,
+     "w": 0.2276933193206787,
+     "h": 0.15787838399410248,
+     "conf": 0.7542666792869568
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Brann - Barça Femení CG3A7638 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7638_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7638_%28cropped%29.jpg/500px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7638_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3119,
+    "h": 4158,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7638_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MichaelEmilio",
+   "date": "2024-03-20 22:44:47",
+   "object": "Brann - Barça Femení CG3A7638 (cropped)",
+   "desc": "Keira Walsh jugant amb el FC Barcelona, març de 2024",
+   "cats": [
+    "Keira Walsh in 2024",
+    "SK Brann Kvinner v FC Barcelona Femení, 20 March 2024"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2024"
+    ]
+   ],
+   "photoKey": "brannbarcafemenicg3a7638",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2024\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15, agreeing with its subcategory's year",
+    "3119 x 4158: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 57,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.561,
+     "sharp": 440,
+     "quality": null,
+     "lum": 76,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.42562323808670044,
+     "y": 0.10423484444618225,
+     "w": 0.1667766571044922,
+     "h": 0.12495669722557068,
+     "conf": 0.8992897272109985
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "ManCity v PSG - 49612226146.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ManCity_v_PSG_-_49612226146.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/ManCity_v_PSG_-_49612226146.jpg/500px-ManCity_v_PSG_-_49612226146.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 338,
+    "original": false
+   },
+   "original": {
+    "w": 4704,
+    "h": 3184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/ManCity_v_PSG_-_49612226146.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Dana K. O.",
+   "date": "2018-07-24 18:49:24",
+   "object": "ManCity v PSG - 49612226146",
+   "desc": "PSG No. 29 Anissa Lahmari and (I Think) MCW Keira Walsh",
+   "cats": [
+    "Anissa Lahmari",
+    "Keira Walsh in 2018",
+    "Manchester City W.F.C. vs Paris Saint-Germain F.C., 24 July 2018",
+    "Melike Pekel",
+    "Mie Leth Jans"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2018"
+    ]
+   ],
+   "photoKey": "mancityvpsg49612226146",
+   "photoNumber": "49612226146",
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "4704 x 3184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Keira Walsh Erin Cuthbert Kingsmeadow.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Keira_Walsh_Erin_Cuthbert_Kingsmeadow.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Keira_Walsh_Erin_Cuthbert_Kingsmeadow.png/500px-Keira_Walsh_Erin_Cuthbert_Kingsmeadow.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 362,
+    "original": false
+   },
+   "original": {
+    "w": 1103,
+    "h": 799,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Keira_Walsh_Erin_Cuthbert_Kingsmeadow.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "LHC88",
+   "date": "2025-04-23",
+   "object": "Keira Walsh Erin Cuthbert Kingsmeadow",
+   "desc": "Sunset at Kingsmeadow ahead of the April 23, 2025 clash between Chelsea and Crystal Palace.",
+   "cats": [
+    "Chelsea FCW v Crystal Palace FC (women), 23 April 2025",
+    "Erin Cuthbert",
+    "Keira Walsh in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2025"
+    ]
+   ],
+   "photoKey": "keirawalsherincuthbertkingsmeadow",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "1103 x 799: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Brann - Barça Femení CG3A6716.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A6716.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A6716.jpg/500px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A6716.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5040,
+    "h": 3360,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A6716.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MichaelEmilio",
+   "date": "2024-03-20 21:36:51",
+   "object": "Brann - Barça Femení CG3A6716",
+   "desc": "Keira Walsh jugant amb el FC Barcelona, març de 2024",
+   "cats": [
+    "Keira Walsh in 2024",
+    "Larissa Crummer",
+    "SK Brann Kvinner v FC Barcelona Femení, 20 March 2024"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2024"
+    ]
+   ],
+   "photoKey": "brannbarcafemenicg3a6716",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2024\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15, agreeing with its subcategory's year",
+    "5040 x 3360: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.232,
+     "sharp": 32,
+     "quality": null,
+     "lum": 77,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.26561465859413147,
+     "y": 0.20495018362998962,
+     "w": 0.058127790689468384,
+     "h": 0.08726787567138672,
+     "conf": 0.8151276111602783
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Brann - Barça Femení CG3A7183.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7183.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7183.jpg/500px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5420,
+    "h": 3613,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MichaelEmilio",
+   "date": "2024-03-20 22:24:46",
+   "object": "Brann - Barça Femení CG3A7183",
+   "desc": "Keira Walsh jugant amb el FC Barcelona, març de 2024",
+   "cats": [
+    "Justine Kielland",
+    "Keira Walsh in 2024",
+    "Players of SK Brann (women)",
+    "SK Brann Kvinner v FC Barcelona Femení, 20 March 2024",
+    "Signe Gaupset"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2024"
+    ]
+   ],
+   "photoKey": "brannbarcafemenicg3a7183",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2024\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15, agreeing with its subcategory's year",
+    "5420 x 3613: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.232,
+     "sharp": 50,
+     "quality": null,
+     "lum": 141,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 28
+    },
+    "face": {
+     "x": 0.3714759349822998,
+     "y": 0.1540553867816925,
+     "w": 0.05686295032501221,
+     "h": 0.08536028861999512,
+     "conf": 0.6678780317306519
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Keira Walsh 20181009 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keira_Walsh_20181009_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Keira_Walsh_20181009_02.jpg/500px-Keira_Walsh_20181009_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Keira_Walsh_20181009_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "EL Loko",
+   "date": "2018-10",
+   "object": "Keira Walsh 20181009 02",
+   "desc": "Keira Walsh vs Australia on 9 October 2018",
+   "cats": [
+    "England women vs Australia, 9 October, 2018",
+    "Keira Walsh in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2018"
+    ]
+   ],
+   "photoKey": "keirawalsh2018100902",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Brann - Barça Femení CG3A7638.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7638.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7638.jpg/500px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7638.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6236,
+    "h": 4158,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A7638.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MichaelEmilio",
+   "date": "2024-03-20 22:44:47",
+   "object": "Brann - Barça Femení CG3A7638",
+   "desc": "Keira Walsh jugant amb el FC Barcelona, març de 2024",
+   "cats": [
+    "Keira Walsh in 2024",
+    "SK Brann Kvinner v FC Barcelona Femení, 20 March 2024"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2024"
+    ]
+   ],
+   "photoKey": "brannbarcafemenicg3a7638",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2024\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15, agreeing with its subcategory's year",
+    "6236 x 4158: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.568,
+     "sharp": 136,
+     "quality": null,
+     "lum": 76,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.4004393219947815,
+     "y": 0.09230396151542664,
+     "w": 0.0941808819770813,
+     "h": 0.14144912362098694,
+     "conf": 0.8968364596366882
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Keira Walsh 20181009 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keira_Walsh_20181009_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Keira_Walsh_20181009_03.jpg/500px-Keira_Walsh_20181009_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Keira_Walsh_20181009_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "EL Loko",
+   "date": "2018-10",
+   "object": "Keira Walsh 20181009 03",
+   "desc": "Keira Walsh vs Australia on 9 October 2018",
+   "cats": [
+    "England women vs Australia, 9 October, 2018",
+    "Keira Walsh in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Keira Walsh",
+     "Keira Walsh by year",
+     "Keira Walsh in 2018"
+    ]
+   ],
+   "photoKey": "keirawalsh2018100903",
+   "photoNumber": null,
+   "passed": [
+    "in \"Keira Walsh > Keira Walsh by year > Keira Walsh in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": 18,
+     "eyes": 2,
+     "noseOffset": 0.446,
+     "sharp": 35,
+     "quality": null,
+     "lum": 91,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 32
+    },
+    "face": {
+     "x": 0.5319889783859253,
+     "y": 0.10448235273361206,
+     "w": 0.06364750862121582,
+     "h": 0.09564796090126038,
+     "conf": 0.7214028239250183
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 14,
+ "at": "2026-12-03T23:59:45.292Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:43:36.258Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 13,
+  "pass": 1,
+  "clean": 0,
+  "best": "Keira Walsh (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"keira walsh\" filetype:bitmap filew:>499"
+  ],
+  "found": 151,
+  "removed": {
+   "already in his list, or already set aside there": 29,
+   "file name: another player's last name": 10,
+   "file name: another player's whole name": 7,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 93,
+   "under 400 px, or very wide": 11
+  },
+  "added": 0,
+  "at": "2026-12-04T06:30:29.367Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:38.392Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 112,
+  "removed": {
+   "not a picture": 1,
+   "already in his lists": 31,
+   "also in another person's category": 57,
+   "under 400 px, or very wide": 8,
+   "its text names another player": 2,
+   "the same photograph twice": 1,
+   "face: soft or blurred face": 3,
+   "face: no face": 7
+  },
+  "measured": 12,
+  "kept": 2,
+  "list": [
+   {
+    "order": 3,
+    "file": "Eng Women 0 Czech Rep 0 11 10 2022-93 (52427087208) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eng_Women_0_Czech_Rep_0_11_10_2022-93_(52427087208)_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Eng_Women_0_Czech_Rep_0_11_10_2022-93_%2852427087208%29_%28cropped%29.jpg/500px-Eng_Women_0_Czech_Rep_0_11_10_2022-93_%2852427087208%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 726,
+     "original": false
+    },
+    "original": {
+     "w": 1147,
+     "h": 1665,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Eng_Women_0_Czech_Rep_0_11_10_2022-93_%2852427087208%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 2.0",
+    "author": "James Boyes from UK",
+    "date": "2022-10-11 19:24",
+    "object": "Eng Women 0 Czech Rep 0 11 10 2022-93 (52427087208) (cropped)",
+    "desc": "Eng Women 0 Czech Rep 0 11 10 2022-93.jpg",
+    "cats": [
+     "England vs Czech Republic, 11 October 2022",
+     "Keira Walsh in 2022"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Keira Walsh",
+      "Keira Walsh by year",
+      "Keira Walsh in 2022"
+     ]
+    ],
+    "photoKey": "engwomen0czechrep0111020229352427087208",
+    "photoNumber": "52427087208",
+    "passed": [
+     "in his own year folder \"Keira Walsh in 2022\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2022, after he was 15",
+     "1147 x 1665: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -9,
+      "roll": 3,
+      "eyes": 2,
+      "noseOffset": 0.067,
+      "sharp": 1832,
+      "quality": null,
+      "lum": 140,
+      "faceShare": 0.445,
+      "pitch": 4,
+      "faces": 1,
+      "facePx": 222
+     },
+     "face": {
+      "x": 0.25597721338272095,
+      "y": 0.25584033131599426,
+      "w": 0.44484198093414307,
+      "h": 0.3063589036464691,
+      "conf": 0.8702009320259094
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0263,
+      "s": 1,
+      "side": 1147,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 78,
+     "rank": 1
+    }
+   },
+   {
+    "order": 2,
+    "file": "Eng Women 0 Czech Rep 0 11 10 2022-1013 (52427104313) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eng_Women_0_Czech_Rep_0_11_10_2022-1013_(52427104313)_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Eng_Women_0_Czech_Rep_0_11_10_2022-1013_%2852427104313%29_%28cropped%29.jpg/500px-Eng_Women_0_Czech_Rep_0_11_10_2022-1013_%2852427104313%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 908,
+     "original": false
+    },
+    "original": {
+     "w": 1086,
+     "h": 1973,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Eng_Women_0_Czech_Rep_0_11_10_2022-1013_%2852427104313%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 2.0",
+    "author": "James Boyes from UK",
+    "date": "2022-10-11 21:26",
+    "object": "Eng Women 0 Czech Rep 0 11 10 2022-1013 (52427104313) (cropped)",
+    "desc": "Eng Women 0 Czech Rep 0 11 10 2022-1013.jpg",
+    "cats": [
+     "England vs Czech Republic, 11 October 2022",
+     "Keira Walsh in 2022",
+     "Number 4 on association football kits"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Keira Walsh",
+      "Keira Walsh by year",
+      "Keira Walsh in 2022"
+     ]
+    ],
+    "photoKey": "engwomen0czechrep011102022101352427104313",
+    "photoNumber": "52427104313",
+    "passed": [
+     "in his own year folder \"Keira Walsh in 2022\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2022, after he was 15",
+     "1086 x 1973: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 0,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.005,
+      "sharp": 1681,
+      "quality": null,
+      "lum": 132,
+      "faceShare": 0.42,
+      "pitch": 4,
+      "faces": 1,
+      "facePx": 96
+     },
+     "face": {
+      "x": 0.2813117206096649,
+      "y": 0.10620461404323578,
+      "w": 0.1928059458732605,
+      "h": 0.10618835687637329,
+      "conf": 0.7826753258705139
+     },
+     "crop": {
+      "x": 0.1476,
+      "y": 0.0197,
+      "s": 0.4591,
+      "side": 499,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 77,
+     "rank": 2
+    }
+   }
+  ],
+  "at": "2026-12-04T10:56:19.556Z",
+  "sharpFloor": 600
+ }
+}

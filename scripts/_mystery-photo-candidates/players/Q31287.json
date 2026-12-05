@@ -1,0 +1,529 @@
+{
+ "id": "Q31287",
+ "name": "Ivo Ulich",
+ "era": "everyone else",
+ "rank": 2026,
+ "category": "Ivo Ulich",
+ "categoriesOnRecord": [
+  "Ivo Ulich"
+ ],
+ "p18": [
+  "Ivo Ulich 3.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ivo Ulich"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Ulich Skácel 2019.jpg",
+   "another player's last name",
+   "skacel"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ivo Ulich 3.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivo_Ulich_3.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ivo_Ulich_3.JPG/500px-Ivo_Ulich_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 718,
+    "original": false
+   },
+   "original": {
+    "w": 1176,
+    "h": 1688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ivo_Ulich_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "X-Weinzar",
+   "date": "Taken on 9 August 2008",
+   "object": "Ivo Ulich 3",
+   "desc": "Ivo Ulich als Gast bei der Teampräsentation von Dynamo Dresden zum Start der Drittliga-Saison 2008/09",
+   "cats": [
+    "Ivo Ulich"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ivo Ulich"
+    ]
+   ],
+   "photoKey": "ivoulich3",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1176 x 1688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.177,
+     "sharp": 598,
+     "quality": null,
+     "lum": 88,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 283
+    },
+    "face": {
+     "x": 0.43390071392059326,
+     "y": 0.31429681181907654,
+     "w": 0.5660992860794067,
+     "h": 0.44060978293418884,
+     "conf": 0.9259811639785767
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ivo Ulich 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivo_Ulich_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ivo_Ulich_2016.jpg/500px-Ivo_Ulich_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 845,
+    "original": false
+   },
+   "original": {
+    "w": 2062,
+    "h": 3484,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Ivo_Ulich_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "David Sedlecký",
+   "date": "2016-12-31 13:59:26",
+   "object": "Ivo Ulich 2016",
+   "desc": "Ivo Ulich, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2016",
+    "Ivo Ulich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivo Ulich"
+    ]
+   ],
+   "photoKey": "ivoulich2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivo Ulich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2062 x 3484: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.283,
+     "sharp": 629,
+     "quality": null,
+     "lum": 150,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 400
+    },
+    "face": {
+     "x": 0,
+     "y": 0.2342507392168045,
+     "w": 0.8004530668258667,
+     "h": 0.47365838289260864,
+     "conf": 0.6543895602226257
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ivo Ulich 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivo_Ulich_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ivo_Ulich_2017.jpg/500px-Ivo_Ulich_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 716,
+    "original": false
+   },
+   "original": {
+    "w": 1840,
+    "h": 2635,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Ivo_Ulich_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "David Sedlecký",
+   "date": "2017-12-31 13:58:27",
+   "object": "Ivo Ulich 2017",
+   "desc": "Ivo Ulich, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2017",
+    "Ivo Ulich",
+    "Men of Czechia in 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivo Ulich"
+    ]
+   ],
+   "photoKey": "ivoulich2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivo Ulich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1840 x 2635: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.307,
+     "sharp": 635,
+     "quality": null,
+     "lum": 181,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 199
+    },
+    "face": {
+     "x": 0.14251963794231415,
+     "y": 0.17566123604774475,
+     "w": 0.39777976274490356,
+     "h": 0.277828186750412,
+     "conf": 0.8035444617271423
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ivo Ulich 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivo_Ulich_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Ivo_Ulich_2022.jpg/500px-Ivo_Ulich_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 1838,
+    "h": 2571,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ivo_Ulich_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "David Sedlecký",
+   "date": "2022-12-31 11:57:02",
+   "object": "Ivo Ulich 2022",
+   "desc": "Ivo Ulich, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2022",
+    "Ivo Ulich",
+    "People of Czechia in 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivo Ulich"
+    ]
+   ],
+   "photoKey": "ivoulich2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivo Ulich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1838 x 2571: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ivo Ulich 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivo_Ulich_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ivo_Ulich_2018.jpg/500px-Ivo_Ulich_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 793,
+    "h": 1089,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ivo_Ulich_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "David Sedlecký",
+   "date": "2018-12-31 12:45:49",
+   "object": "Ivo Ulich 2018",
+   "desc": "Ivo Ulich, Czech football player",
+   "cats": [
+    "Association football players from the Czech Republic in 2018",
+    "Ivo Ulich",
+    "Men of Czechia in 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivo Ulich"
+    ]
+   ],
+   "photoKey": "ivoulich2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivo Ulich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "793 x 1089: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.168,
+     "sharp": 1962,
+     "quality": null,
+     "lum": 190,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 345
+    },
+    "face": {
+     "x": 0.30983078479766846,
+     "y": 0.31559115648269653,
+     "w": 0.6901692152023315,
+     "h": 0.5044952630996704,
+     "conf": 0.931894838809967
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Ivo Ulich 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivo_Ulich_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ivo_Ulich_2023.jpg/500px-Ivo_Ulich_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 377,
+    "original": false
+   },
+   "original": {
+    "w": 2773,
+    "h": 2091,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ivo_Ulich_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "David Sedlecký",
+   "date": "2023-12-31 11:54:19",
+   "object": "Ivo Ulich 2023",
+   "desc": "Ivo Ulich, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2023",
+    "Ivo Ulich",
+    "People of Czechia in 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivo Ulich"
+    ]
+   ],
+   "photoKey": "ivoulich2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivo Ulich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2773 x 2091: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.045,
+     "sharp": 1570,
+     "quality": null,
+     "lum": 131,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 131
+    },
+    "face": {
+     "x": 0.3697717487812042,
+     "y": 0.21816150844097137,
+     "w": 0.26286569237709045,
+     "h": 0.3485201597213745,
+     "conf": 0.8706080317497253
+    },
+    "crop": {
+     "x": 0.1782,
+     "y": 0,
+     "s": 0.6259,
+     "side": 1736,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 80,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T17:06:43.875Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:05:52.194Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Ivo Ulich 2023.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q31287 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T23:04:59.265Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ivo ulich\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T02:26:05.116Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:36:05.359Z"
+ }
+}

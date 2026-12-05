@@ -1,0 +1,132 @@
+{
+ "id": "Q932907",
+ "name": "Daniel Opare",
+ "era": "stopped in 2015 or later",
+ "rank": 8076,
+ "category": "Daniel Opare",
+ "categoriesOnRecord": [
+  "Daniel Opare"
+ ],
+ "p18": [
+  "Daniel Opare 2014.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniel Opare"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 20.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 28.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 27.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:08:29.189Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:02:04.660Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniel opare\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:41:38.189Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:36.834Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 3,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:09:47.806Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q932907 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:07:41.271Z"
+ }
+}

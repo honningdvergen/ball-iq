@@ -1,0 +1,721 @@
+{
+ "id": "Q7665927",
+ "name": "Sébastien Haller",
+ "era": "playing now",
+ "rank": 1613,
+ "category": "Sébastien Haller",
+ "categoriesOnRecord": [
+  "Sébastien Haller"
+ ],
+ "p18": [
+  "Sébastien Haller 2.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 18,
+  "file name: a joining word": 13,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 31,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sébastien Haller"
+   ],
+   "files": 69,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 69,
+ "someoneElse": [
+  [
+   "Hertha BSC vs. West Ham United 20190731 (097).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (114).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (135).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (174).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (175).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (176).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (177).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (178).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (182).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (002).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (091).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (131) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (131).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "West Ham v Southampton (49604210761).jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sébastien Haller 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/S%C3%A9bastien_Haller_2.jpg/500px-S%C3%A9bastien_Haller_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1181,
+    "h": 1772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/S%C3%A9bastien_Haller_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Miensah02",
+   "date": "2024-01-12",
+   "object": "Sébastien Haller 2",
+   "desc": "Footballeur international ivoirien",
+   "cats": [
+    "Sébastien Haller"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1181 x 1772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.34,
+     "sharp": 656,
+     "quality": null,
+     "lum": 151,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 153
+    },
+    "face": {
+     "x": 0.42122989892959595,
+     "y": 0.15270650386810303,
+     "w": 0.30647748708724976,
+     "h": 0.2042407989501953,
+     "conf": 0.774299681186676
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Sébastien Haller (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/S%C3%A9bastien_Haller_%28cropped%29.jpg/500px-S%C3%A9bastien_Haller_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 589,
+    "original": false
+   },
+   "original": {
+    "w": 1307,
+    "h": 1540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/S%C3%A9bastien_Haller_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Effathéophile105",
+   "date": "2022-01-23",
+   "object": "Sébastien Haller (cropped)",
+   "desc": "seance d' échauffement cote d'ivoir",
+   "cats": [
+    "Ivory Coast vs Egypt, 26 January 2022",
+    "Sébastien Haller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sébastien Haller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1307 x 1540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.151,
+     "sharp": 75,
+     "quality": null,
+     "lum": 143,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.4935895800590515,
+     "y": 0.10726998001337051,
+     "w": 0.09790211915969849,
+     "h": 0.08312230557203293,
+     "conf": 0.8920319676399231
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Sébastien Haller 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/S%C3%A9bastien_Haller_1.jpg/500px-S%C3%A9bastien_Haller_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1181,
+    "h": 1772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/S%C3%A9bastien_Haller_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Miensah02",
+   "date": "2024-01-12",
+   "object": "Sébastien Haller 1",
+   "desc": "Footballeur international ivoirien",
+   "cats": [
+    "Sébastien Haller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sébastien Haller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1181 x 1772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.26,
+     "sharp": 59,
+     "quality": null,
+     "lum": 144,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.39438652992248535,
+     "y": 0.11963283270597458,
+     "w": 0.10004657506942749,
+     "h": 0.06668003648519516,
+     "conf": 0.730975866317749
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Sébastien Haller 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/S%C3%A9bastien_Haller_3.jpg/500px-S%C3%A9bastien_Haller_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1181,
+    "h": 1772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/S%C3%A9bastien_Haller_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Miensah02",
+   "date": "2024-01-12",
+   "object": "Sébastien Haller 3",
+   "desc": "Le footballeur international ivoirien Sébastien Haller à l'entrainement",
+   "cats": [
+    "Sébastien Haller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sébastien Haller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1181 x 1772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.214,
+     "sharp": 620,
+     "quality": null,
+     "lum": 177,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.34145766496658325,
+     "y": 0.18027043342590332,
+     "w": 0.28984344005584717,
+     "h": 0.19324636459350586,
+     "conf": 0.873248815536499
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Sébastien Haller 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/S%C3%A9bastien_Haller_2019.jpg/500px-S%C3%A9bastien_Haller_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/S%C3%A9bastien_Haller_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "-- Steindy ( talk ) 16:13, 29 August 2019 (UTC)",
+   "date": "2019-07-31 17:07:24",
+   "object": "Sébastien Haller 2019",
+   "desc": "Friendly match Hertha BSC (blue-white shirts) vs. West Ham United (red-blue shirts) at 31-07-2019 3-5 (3-2) in the Sonnenseestadium in Ritzing . – The photo shows Sébastien Haller (West Ham United).",
+   "cats": [
+    "Hertha BSC vs. West Ham United 20190731",
+    "Sébastien Haller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sébastien Haller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "750 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.027,
+     "sharp": 2842,
+     "quality": null,
+     "lum": 173,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 171
+    },
+    "face": {
+     "x": 0.30468612909317017,
+     "y": 0.16846869885921478,
+     "w": 0.34266287088394165,
+     "h": 0.2568809986114502,
+     "conf": 0.9249919652938843
+    },
+    "crop": {
+     "x": 0.0804,
+     "y": 0,
+     "s": 0.8159,
+     "side": 612,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 75,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Équipe football ivoirien 08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89quipe_football_ivoirien_08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/%C3%89quipe_football_ivoirien_08.jpg/500px-%C3%89quipe_football_ivoirien_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5760,
+    "h": 3840,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%C3%89quipe_football_ivoirien_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Anneprudence",
+   "date": "2024-02-12 20:01:43",
+   "object": "Équipe football ivoirien 08",
+   "desc": "Passage de l’ Équipe football ivoirien a la finale de la CAN 2024",
+   "cats": [
+    "2024 Ivory Coast's Africa Cup of Nations celebrations",
+    "Sébastien Haller"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "equipefootballivoirien08",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5760 x 3840: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Match cote d'ivoir (34).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Match_cote_d%27ivoir_(34).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Match_cote_d%27ivoir_%2834%29.jpg/500px-Match_cote_d%27ivoir_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3088,
+    "h": 2056,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Match_cote_d%27ivoir_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Effathéophile105",
+   "date": "2022-01-23",
+   "object": "Match cote d'ivoir (34)",
+   "desc": "seance d' échauffement cote d'ivoir",
+   "cats": [
+    "Ivory Coast vs Egypt, 26 January 2022",
+    "Sébastien Haller"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "matchcotedivoir34",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3088 x 2056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Match cote d'ivoir (37).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Match_cote_d%27ivoir_(37).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Match_cote_d%27ivoir_%2837%29.jpg/500px-Match_cote_d%27ivoir_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3088,
+    "h": 2056,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Match_cote_d%27ivoir_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Effathéophile105",
+   "date": "2022-01-23",
+   "object": "Match cote d'ivoir (37)",
+   "desc": "seance d' échauffement cote d'ivoir",
+   "cats": [
+    "Ivory Coast vs Egypt, 26 January 2022",
+    "Sébastien Haller"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "matchcotedivoir37",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3088 x 2056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:37:26.937Z",
+ "doubts": [
+  [
+   "Match cote d'ivoir (33).jpg",
+   "depicts: also in a category of another player (\"Emam Ashour\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q7665927 filetype:bitmap filew:>499",
+  "found": 56,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "it depicts another player too": 18,
+   "a scene, by its name": 16,
+   "also in another person's category": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:33:07.993Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:30:57.572Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 1,
+  "clean": 1,
+  "best": "Sébastien Haller 2019.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sebastien haller\" filetype:bitmap filew:>499"
+  ],
+  "found": 70,
+  "removed": {
+   "already in his list, or already set aside there": 23,
+   "a scene, by its name": 18,
+   "outside his category: his whole name not in its file name or title": 28,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:48:19.504Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:39.635Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 69,
+  "removed": {
+   "a scene, by its name": 18,
+   "already in his lists": 23,
+   "also in another person's category": 25,
+   "under 400 px, or very wide": 1,
+   "face: more than one face": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:10:58.164Z",
+  "sharpFloor": 600
+ }
+}

@@ -1,0 +1,440 @@
+{
+ "id": "Q982043",
+ "name": "Naohiro Ishikawa",
+ "era": "stopped in 2015 or later",
+ "rank": 999,
+ "category": "Naohiro Ishikawa",
+ "categoriesOnRecord": [
+  "Naohiro Ishikawa"
+ ],
+ "p18": [
+  "Naohiro Nishikawa FC Tokyo Nabisco Cup.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 2,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 2,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Naohiro Ishikawa"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Naohiro Ishikawa - Yuto Nagatomo.jpg",
+   "another player's whole name",
+   "yuto nagatomo"
+  ],
+  [
+   "Naohiro Nishikawa FC Tokyo Nabisco Cup.jpg",
+   "another player's last name",
+   "nishikawa"
+  ]
+ ],
+ "doubts": [
+  [
+   "Naohiro Ishikawa 2009.jpg",
+   "description: another player's last name",
+   "cabore"
+  ],
+  [
+   "Flickr - tpower1978 - Nabisco Cup.jpg",
+   "description: another player's last name",
+   "yamazaki"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Naohiro Ishikawa - corner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naohiro_Ishikawa_-_corner.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Naohiro_Ishikawa_-_corner.jpg/500px-Naohiro_Ishikawa_-_corner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 746,
+    "original": false
+   },
+   "original": {
+    "w": 1822,
+    "h": 2717,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Naohiro_Ishikawa_-_corner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-04 17:26",
+   "object": "Naohiro Ishikawa - corner",
+   "desc": "Naohiro Ishikawa - corner cropped from Kawasaki Frontale vs FC Tokyo",
+   "cats": [
+    "Kawasaki Frontale v FC Tokyo, 4 April 2010",
+    "Naohiro Ishikawa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Naohiro Ishikawa"
+    ]
+   ],
+   "photoKey": "naohiroishikawacorner",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Naohiro Ishikawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1822 x 2717: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.151,
+     "sharp": 85,
+     "quality": null,
+     "lum": 212,
+     "pitch": 31,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.4387255311012268,
+     "y": 0.24608542025089264,
+     "w": 0.09020054340362549,
+     "h": 0.06044800579547882,
+     "conf": 0.782315194606781
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Naohiro Ishikawa photographers.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naohiro_Ishikawa_photographers.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Naohiro_Ishikawa_photographers.jpg/500px-Naohiro_Ishikawa_photographers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 920,
+    "h": 1380,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Naohiro_Ishikawa_photographers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2007-10-06 16:03",
+   "object": "Naohiro Ishikawa photographers",
+   "desc": "P1060322",
+   "cats": [
+    "Naohiro Ishikawa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Naohiro Ishikawa"
+    ]
+   ],
+   "photoKey": "naohiroishikawaphotographers",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Naohiro Ishikawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "920 x 1380: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.052,
+     "sharp": 127,
+     "quality": null,
+     "lum": 104,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.4794026017189026,
+     "y": 0.09000431001186371,
+     "w": 0.10189622640609741,
+     "h": 0.06795404851436615,
+     "conf": 0.8411937952041626
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Naohiro Ishikawa - chasing.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naohiro_Ishikawa_-_chasing.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Naohiro_Ishikawa_-_chasing.jpg/500px-Naohiro_Ishikawa_-_chasing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 711,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Naohiro_Ishikawa_-_chasing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-10 20:41",
+   "object": "Naohiro Ishikawa - chasing",
+   "desc": "cropped from Tokyo 1 - 1 Kashima",
+   "cats": [
+    "2010 in J.League",
+    "Naohiro Ishikawa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Naohiro Ishikawa"
+    ]
+   ],
+   "photoKey": "naohiroishikawachasing",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Naohiro Ishikawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "711 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.1,
+     "sharp": 171,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.4833025336265564,
+     "y": 0.08803939819335938,
+     "w": 0.13897281885147095,
+     "h": 0.09883531928062439,
+     "conf": 0.8045303821563721
+    },
+    "crop": {
+     "x": 0.3695,
+     "y": 0.0075,
+     "s": 0.3309,
+     "side": 235,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 20,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Naohiro Ishikawa 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naohiro_Ishikawa_2008.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Naohiro_Ishikawa_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 499,
+    "h": 724,
+    "original": true
+   },
+   "original": {
+    "w": 499,
+    "h": 724,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Naohiro_Ishikawa_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy",
+   "date": "2008-08-28",
+   "object": "Naohiro Ishikawa 2008",
+   "desc": "en:Naohiro Ishikawa from en:FC Tokyo",
+   "cats": [
+    "Naohiro Ishikawa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Naohiro Ishikawa"
+    ]
+   ],
+   "photoKey": "naohiroishikawa2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Naohiro Ishikawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "499 x 724: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:09:16.100Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:55:43.917Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Naohiro Ishikawa - chasing.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q982043 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "a scene, by its name": 2,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:54:35.721Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"naohiro ishikawa\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "a scene, by its name": 2,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:11:35.039Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:25.445Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 12,
+  "removed": {
+   "already in his lists": 8,
+   "a scene, by its name": 2,
+   "a scene, by its text": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:53:45.777Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:31:03.322Z"
+ }
+}

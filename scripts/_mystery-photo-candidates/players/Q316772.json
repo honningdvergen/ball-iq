@@ -1,0 +1,261 @@
+{
+ "id": "Q316772",
+ "name": "Raúl García",
+ "era": "stopped in 2015 or later",
+ "rank": 1998,
+ "category": "Raúl García",
+ "categoriesOnRecord": [
+  "Raúl García"
+ ],
+ "p18": [
+  "Raúl García - 01 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Raúl García"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Raul Garcia Escudero 2011.jpg",
+   "another player's last name",
+   "escudero"
+  ],
+  [
+   "Raúl García y Hernán Pellerano - 01.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Raúl García - 01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Garc%C3%ADa_-_01_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ra%C3%BAl_Garc%C3%ADa_-_01_%28cropped%29.jpg/500px-Ra%C3%BAl_Garc%C3%ADa_-_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 803,
+    "original": false
+   },
+   "original": {
+    "w": 798,
+    "h": 1282,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ra%C3%BAl_Garc%C3%ADa_-_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 15:21:07",
+   "object": "Raúl García - 01 (cropped)",
+   "desc": "Raúl García, footballer of Atlético de Madrid.",
+   "cats": [
+    "Association football players in 2013",
+    "People of Spain in 2013",
+    "Raúl García"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Raúl García"
+    ]
+   ],
+   "photoKey": "raulgarcia01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "798 x 1282: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.433,
+     "sharp": 300,
+     "quality": null,
+     "lum": 160,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.42893919348716736,
+     "y": 0.13004560768604279,
+     "w": 0.20212343335151672,
+     "h": 0.12583522498607635,
+     "conf": 0.6872148513793945
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Raúl García - 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Garc%C3%ADa_-_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ra%C3%BAl_Garc%C3%ADa_-_01.jpg/500px-Ra%C3%BAl_Garc%C3%ADa_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ra%C3%BAl_Garc%C3%ADa_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 15:21:07",
+   "object": "Raúl García - 01",
+   "desc": "Raúl García, footballer of Atlético de Madrid.",
+   "cats": [
+    "Association football players in 2013",
+    "People of Spain in 2013",
+    "Raúl García"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Raúl García"
+    ]
+   ],
+   "photoKey": "raulgarcia01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Raúl García\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.492,
+     "sharp": 79,
+     "quality": null,
+     "lum": 122,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.44886136054992676,
+     "y": 0.15942734479904175,
+     "w": 0.10156971216201782,
+     "h": 0.06773588061332703,
+     "conf": 0.7655308842658997
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:05:21.692Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:04:22.111Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q316772 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:03:33.176Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"raul garcia\" filetype:bitmap filew:>499"
+  ],
+  "found": 86,
+  "removed": {
+   "file name: a joining word": 12,
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 12,
+   "outside his category: his whole name not in its file name or title": 38,
+   "outside his category: no football word in its categories or text": 8,
+   "outside his category: no date, or a date outside his playing years": 4,
+   "licence or author": 6,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:25:01.950Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:36:00.392Z"
+ }
+}

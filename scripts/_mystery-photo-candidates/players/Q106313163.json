@@ -1,0 +1,167 @@
+{
+ "id": "Q106313163",
+ "name": "Kristjan Asllani",
+ "era": "stopped in 2015 or later",
+ "rank": 3806,
+ "category": "Kristjan Asllani",
+ "categoriesOnRecord": [
+  "Kristjan Asllani"
+ ],
+ "p18": [
+  "Kristjan Asllani, FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08) 63 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kristjan Asllani"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kristjan Asllani, FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08) 63 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kristjan_Asllani,_FC_Salzburg_gegen_Inter_Mailand_(UEFA_Championsleague_2023-11-08)_63_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Kristjan_Asllani%2C_FC_Salzburg_gegen_Inter_Mailand_%28UEFA_Championsleague_2023-11-08%29_63_%28cropped%29.jpg/500px-Kristjan_Asllani%2C_FC_Salzburg_gegen_Inter_Mailand_%28UEFA_Championsleague_2023-11-08%29_63_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 787,
+    "original": false
+   },
+   "original": {
+    "w": 1951,
+    "h": 3069,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kristjan_Asllani%2C_FC_Salzburg_gegen_Inter_Mailand_%28UEFA_Championsleague_2023-11-08%29_63_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2023-11-08",
+   "object": "Kristjan Asllani, FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08) 63 (cropped)",
+   "desc": "UEFA-Championsleague, Gruppe D-4. Runde",
+   "cats": [
+    "FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08)",
+    "Kristjan Asllani",
+    "Pictures taken by Werner100359 in November 2023"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kristjan Asllani"
+    ]
+   ],
+   "photoKey": "kristjanasllanifcsalzburggegenintermailanduefachampionsleague2023110863",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1951 x 3069: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:27:58.430Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:24:35.444Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kristjan asllani\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T06:59:12.443Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:20.325Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:12:54.195Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q106313163 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:13:07.272Z"
+ }
+}

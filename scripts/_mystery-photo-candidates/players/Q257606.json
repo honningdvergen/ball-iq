@@ -1,0 +1,247 @@
+{
+ "id": "Q257606",
+ "name": "Gilmar",
+ "era": "everyone else",
+ "rank": 1963,
+ "category": "Gilmar dos Santos Neves",
+ "categoriesOnRecord": [
+  "Gilmar dos Santos Neves"
+ ],
+ "p18": [
+  "GILMAR - Gylmar dos Santos Neve - 1958.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's last name": 2,
+  "a scene, by its name": 1,
+  "licence or author": 1,
+  "description: another player's last name": 5,
+  "under 400 px, or very wide": 2,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 3,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gilmar dos Santos Neves"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Brazilian players Vavá, Gilmar, Garrincha and Moseir.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Djalma Santos, Gilmar Dos Santos Neves y Nilton Santos (Brasil) - El Gráfico 2062 (cropped) - 2.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Djalma Santos, Gilmar Dos Santos Neves y Nilton Santos (Brasil) - El Gráfico 2062.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Djalma Santos, Pelé and Gilmar 1958.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "GILMAR - Gylmar dos Santos Neve - 1958.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Gilmar and Agne Simonsson.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gilmar and Hamrin 1958 WC final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gilmar e Juscelino Kubitschek após a conquista da Copa do Mundo 1958.tif",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Gilmar, Vicente Feola e Belini com a taça da Copa do Mundo (1958).tif",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 2.jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Werner Haberkorn - Retrato de Gilmar dos Santos Neves - Goleiro da Seleção Brasileira de Futebol nas copas do mundo de 1954. 1958. 1962 e 1966 (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Werner Haberkorn - Retrato de Gilmar dos Santos Neves - Goleiro da Seleção Brasileira de Futebol nas copas do mundo de 1954. 1958. 1962 e 1966.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gilmar (cropped).jpg",
+   "description: another player's last name",
+   "santos"
+  ],
+  [
+   "Gilmar.jpg",
+   "description: another player's last name",
+   "santos"
+  ],
+  [
+   "Nederland tegen Brazilie 1-0 Gerard 'Pummie' Bergholtz belaagt keeper Gilmar, Bestanddeelnr 915-1108.jpg",
+   "description: another player's last name",
+   "koch"
+  ],
+  [
+   "Nederland tegen Brazilie 1-0 Keeper Gilmar plukt bal uit de lucht Groot en Dia, Bestanddeelnr 915-1122.jpg",
+   "description: another player's last name",
+   "dias"
+  ],
+  [
+   "Brasil v suecia equipo 1958.jpg",
+   "its text names another player",
+   "\"djalma santos\""
+  ],
+  [
+   "Winning brazilian National team 1958.jpg",
+   "description: another player's last name",
+   "zagallo"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:03:15.753Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:01:40.004Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q257606 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:00:29.167Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gilmar\" filetype:bitmap filew:>499",
+   "\"gilmar dos santos neves\" filetype:bitmap filew:>499"
+  ],
+  "found": 203,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "file name: a joining word": 61,
+   "file name: another player's last name": 104,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 18,
+   "licence or author": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:19:06.771Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:43.285Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 26,
+  "removed": {
+   "already in his lists": 18,
+   "a scene, by its name": 1,
+   "description: another player's last name": 1,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 2,
+   "licence or author": 1,
+   "art, by its text or categories": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:24:47.277Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 6,
+  "removed": {
+   "a one-word name with another name beside it in its file name": 3,
+   "his whole name is not in its file name": 2,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:42:07.273Z"
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "id": "Q184362",
+ "name": "Claude Makelélé",
+ "era": "everyone else",
+ "rank": 472,
+ "category": "Claude Makélélé",
+ "categoriesOnRecord": [
+  "Claude Makélélé"
+ ],
+ "p18": [
+  "Claude Makélélé (53557564951) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Claude Makélélé"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 45.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 47.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 59.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Joe Cole vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man U vs Chelsea ref.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Olimpia 2002-12-03.png",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex Makélélé.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Mak%C3%A9l%C3%A9l%C3%A9.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Alex_Mak%C3%A9l%C3%A9l%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 470,
+    "h": 538,
+    "original": true
+   },
+   "original": {
+    "w": 470,
+    "h": 538,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Alex_Mak%C3%A9l%C3%A9l%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Mark Freeman from Hornchurch, UK",
+   "date": "2008-01-12 14:57",
+   "object": "Alex Makélélé",
+   "desc": "Alex with Claude Makélélé",
+   "cats": [
+    "Alex Rodrigo Dias da Costa",
+    "Claude Makélélé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Claude Makélélé"
+    ]
+   ],
+   "photoKey": "alexmakelele",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Claude Makélélé\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "470 x 538: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Claude Makelele, staff PSG.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Claude_Makelele,_staff_PSG.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Claude_Makelele%2C_staff_PSG.JPG/500px-Claude_Makelele%2C_staff_PSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 883,
+    "original": false
+   },
+   "original": {
+    "w": 2214,
+    "h": 3912,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Claude_Makelele%2C_staff_PSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Liondartois",
+   "date": "2013-09-25 18:37:23",
+   "object": "Claude Makelele, staff PSG",
+   "desc": "Claude Makelele, staff PSG",
+   "cats": [
+    "Claude Makélélé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Claude Makélélé"
+    ]
+   ],
+   "photoKey": "claudemakelelestaffpsg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Claude Makélélé\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2214 x 3912: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.399,
+     "sharp": 25,
+     "quality": null,
+     "lum": 109,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.34759974479675293,
+     "y": 0.09385611861944199,
+     "w": 0.12965983152389526,
+     "h": 0.07343802601099014,
+     "conf": 0.7768213152885437
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T21:13:41.257Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:31:39.560Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"claude makelele\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 7,
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-02T23:12:00.017Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:48.024Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 23,
+  "removed": {
+   "already in his lists": 8,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "dated outside his playing years ±1": 10,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:54:20.068Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q184362 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 3,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:25:05.408Z"
+ }
+}

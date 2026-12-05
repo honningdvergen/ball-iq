@@ -1,0 +1,334 @@
+{
+ "id": "Q1859451",
+ "name": "Aleksandar Tonev",
+ "era": "playing now",
+ "rank": 7783,
+ "category": "Aleksandar Tonev",
+ "categoriesOnRecord": [
+  "Aleksandar Tonev"
+ ],
+ "p18": [
+  "Alex tonev.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aleksandar Tonev"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex tonev.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_tonev.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alex_tonev.jpg/500px-Alex_tonev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 1384,
+    "h": 2073,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alex_tonev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biso",
+   "date": "2010-11-24",
+   "object": "Alex tonev",
+   "desc": "Aleksandar Tonev (Bulgarian: Александър Тонев) (born 2 February 1990) is a Bulgarian footballer, currently playing for CSKA Sofia[1]. He is offensive midfielder and winger, but is sometimes employed in a secondary role as a striker.",
+   "cats": [
+    "Aleksandar Tonev"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Aleksandar Tonev"
+    ]
+   ],
+   "photoKey": "alextonev",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1384 x 2073: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.078,
+     "sharp": 1398,
+     "quality": null,
+     "lum": 172,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.3893830180168152,
+     "y": 0.19735491275787354,
+     "w": 0.2349887490272522,
+     "h": 0.15692216157913208,
+     "conf": 0.9207710027694702
+    },
+    "crop": {
+     "x": 0.2063,
+     "y": 0.0694,
+     "s": 0.5595,
+     "side": 774,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Aleksandar Tonev.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Tonev.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Aleksandar_Tonev.JPG/500px-Aleksandar_Tonev.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 834,
+    "original": false
+   },
+   "original": {
+    "w": 1861,
+    "h": 3103,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Aleksandar_Tonev.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Litexfan",
+   "date": "7 September 2010, 17:59:09 (according to",
+   "object": "Aleksandar Tonev",
+   "desc": "Aleksandar Tonev",
+   "cats": [
+    "Aleksandar Tonev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Tonev"
+    ]
+   ],
+   "photoKey": "aleksandartonev",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Tonev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1861 x 3103: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.153,
+     "sharp": 1655,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 132
+    },
+    "face": {
+     "x": 0.2598355710506439,
+     "y": 0.12676376104354858,
+     "w": 0.26345887780189514,
+     "h": 0.15794315934181213,
+     "conf": 0.8171461224555969
+    },
+    "crop": {
+     "x": 0.139,
+     "y": 0,
+     "s": 0.6273,
+     "side": 1167,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Aleksandar Tonev 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Tonev_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Aleksandar_Tonev_2011.jpg/500px-Aleksandar_Tonev_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 633,
+    "original": false
+   },
+   "original": {
+    "w": 897,
+    "h": 1136,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Aleksandar_Tonev_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gorączniak",
+   "date": "2011-10-15 00:17",
+   "object": "Aleksandar Tonev 2011",
+   "desc": "Bulgarian association football player Aleksandar Tonev",
+   "cats": [
+    "Aleksandar Tonev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Tonev"
+    ]
+   ],
+   "photoKey": "aleksandartonev2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Tonev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "897 x 1136: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": -24,
+     "eyes": 2,
+     "noseOffset": 0.421,
+     "sharp": 52,
+     "quality": null,
+     "lum": 108,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.4258558750152588,
+     "y": 0.14960595965385437,
+     "w": 0.09899777173995972,
+     "h": 0.07817769050598145,
+     "conf": 0.8598151206970215
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:42:04.129Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:33:56.467Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "Alex tonev.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aleksandar tonev\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T07:25:49.173Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:43:01.081Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 3,
+   "also in another person's category": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:23:42.582Z",
+  "sharpFloor": 600
+ }
+}

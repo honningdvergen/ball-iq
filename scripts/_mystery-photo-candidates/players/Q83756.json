@@ -1,0 +1,433 @@
+{
+ "id": "Q83756",
+ "name": "Wes Brown",
+ "era": "stopped in 2015 or later",
+ "rank": 842,
+ "category": "Wes Brown",
+ "categoriesOnRecord": [
+  "Wes Brown"
+ ],
+ "p18": [
+  "Brown Manchester - Old Trafford - Manchester United vs Crawley Town.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wes Brown"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "20100131 Arsenal vs Manchester United.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brown Manchester - Old Trafford - Manchester United vs Crawley Town.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chris Smalling and Wes Brown.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Man U vs Spurs 2006 - Jermain Defoe and Michael Carrick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man U vs Spurs 2006, Jenas taking a corner kick.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wes Brown - 53689574832.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wes_Brown_-_53689574832.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Wes_Brown_-_53689574832.jpg/500px-Wes_Brown_-_53689574832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2367,
+    "h": 3551,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Wes_Brown_-_53689574832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-04-30 22:09:37",
+   "object": "Wes Brown - 53689574832",
+   "desc": "Taken during Imagine Football Fiesta; DPMM FC vs EPL Legends on 30 April 2024.",
+   "cats": [
+    "Imagine Football Fiesta, 30 April 2024",
+    "Wes Brown"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wes Brown"
+    ]
+   ],
+   "photoKey": "wesbrown53689574832",
+   "photoNumber": "53689574832",
+   "passed": [
+    "in his own category \"Wes Brown\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2367 x 3551: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.245,
+     "sharp": 1612,
+     "quality": null,
+     "lum": 122,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 244
+    },
+    "face": {
+     "x": 0.15801507234573364,
+     "y": 0.25902312994003296,
+     "w": 0.48760801553726196,
+     "h": 0.3250272870063782,
+     "conf": 0.7531926035881042
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Wes Brown - 53690807519.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wes_Brown_-_53690807519.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Wes_Brown_-_53690807519.jpg/500px-Wes_Brown_-_53690807519.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 3431,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Wes_Brown_-_53690807519.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-04-30 22:09:35",
+   "object": "Wes Brown - 53690807519",
+   "desc": "Taken during Imagine Football Fiesta; DPMM FC vs EPL Legends on 30 April 2024.",
+   "cats": [
+    "Imagine Football Fiesta, 30 April 2024",
+    "Wes Brown"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wes Brown"
+    ]
+   ],
+   "photoKey": "wesbrown53690807519",
+   "photoNumber": "53690807519",
+   "passed": [
+    "in his own category \"Wes Brown\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2288 x 3431: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -18,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 1031,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.492,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 246
+    },
+    "face": {
+     "x": 0.19641143083572388,
+     "y": 0.263872891664505,
+     "w": 0.49217885732650757,
+     "h": 0.3281128704547882,
+     "conf": 0.8024752140045166
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0535,
+     "s": 1,
+     "side": 2288,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Wes Brown, Feb. 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wes_Brown,_Feb._2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wes_Brown%2C_Feb._2008.jpg/500px-Wes_Brown%2C_Feb._2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 371,
+    "original": false
+   },
+   "original": {
+    "w": 805,
+    "h": 597,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Wes_Brown%2C_Feb._2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2008-02-10 15:02",
+   "object": "Wes Brown, Feb. 2008",
+   "desc": "Wes Brown",
+   "cats": [
+    "Manchester United FC v Manchester City FC, 10 Feb 2008",
+    "Wes Brown"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wes Brown"
+    ]
+   ],
+   "photoKey": "wesbrownfeb2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wes Brown\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "805 x 597: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.014,
+     "sharp": 411,
+     "quality": null,
+     "lum": 109,
+     "faceShare": 0.42,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.3858168125152588,
+     "y": 0.20560333132743835,
+     "w": 0.21436333656311035,
+     "h": 0.28890305757522583,
+     "conf": 0.8194958567619324
+    },
+    "crop": {
+     "x": 0.2374,
+     "y": 0,
+     "s": 0.5104,
+     "side": 411,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Wes Brown, after Barca-match 29th of April 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wes_Brown,_after_Barca-match_29th_of_April_2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Wes_Brown%2C_after_Barca-match_29th_of_April_2008.jpg/500px-Wes_Brown%2C_after_Barca-match_29th_of_April_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 1248,
+    "h": 1780,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Wes_Brown%2C_after_Barca-match_29th_of_April_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Aloba Øyvind Vik",
+   "date": "2008-04-29",
+   "object": "Wes Brown, after Barca-match 29th of April 2008",
+   "desc": "Wes Brown, after Barca-match (1-0) 29th of april 2008",
+   "cats": [
+    "Wes Brown"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wes Brown"
+    ]
+   ],
+   "photoKey": "wesbrownafterbarcamatch29thofapril2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wes Brown\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1248 x 1780: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.039,
+     "sharp": 244,
+     "quality": null,
+     "lum": 123,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 374
+    },
+    "face": {
+     "x": 0.05346430838108063,
+     "y": 0.30287617444992065,
+     "w": 0.7475157380104065,
+     "h": 0.5242983102798462,
+     "conf": 0.7678808569908142
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:01:53.853Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:17:27.950Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Wes Brown - 53690807519.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Chelsea 1 Sunderland 2 (1).jpg",
+   "depicts: also in a category of another player (\"Demba Ba\")",
+   ""
+  ],
+  [
+   "Manchester United Legends v Barcelona Legends, 2 September 2017 (04).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q83756 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "also in another person's category": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:44:15.649Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:50.965Z"
+ }
+}

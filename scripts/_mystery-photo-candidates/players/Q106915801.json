@@ -1,0 +1,78 @@
+{
+ "id": "Q106915801",
+ "name": "Carney Chukwuemeka",
+ "era": "playing now",
+ "rank": 3807,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 0,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:39:22.546Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:01:00.637Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"carney chukwuemeka\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "file name: its name is about a club or a place, not him": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:08:46.175Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:07.535Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q106915801 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T20:31:10.762Z"
+ }
+}

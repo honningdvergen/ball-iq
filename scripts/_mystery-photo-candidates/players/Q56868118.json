@@ -1,0 +1,1481 @@
+{
+ "id": "Q56868118",
+ "name": "William Saliba",
+ "era": "playing now",
+ "rank": 1169,
+ "category": "William Saliba",
+ "categoriesOnRecord": [
+  "William Saliba"
+ ],
+ "p18": [
+  "William Saliba France v Paraguay 4 July 2026-183.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 18,
+  "file name: another player's last name": 7,
+  "also in another person's category": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "William Saliba"
+   ],
+   "files": 43,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 44,
+ "someoneElse": [
+  [
+   "Adrien Rabiot France v Senegal 16 June 2026-485.jpg",
+   "another player's whole name",
+   "adrien rabiot"
+  ],
+  [
+   "Adrien Rabiot France v Sweden 6.30.26-172.jpg",
+   "another player's whole name",
+   "adrien rabiot"
+  ],
+  [
+   "Adrien Rabiot France v Sweden 6.30.26-197.jpg",
+   "another player's whole name",
+   "adrien rabiot"
+  ],
+  [
+   "Chemsdine Talbi Desire Doue France v Morocco 9 July 2026-086.jpg",
+   "another player's whole name",
+   "chemsdine talbi"
+  ],
+  [
+   "Ismaila Sarr France v Senegal 16 June 2026-417.jpg",
+   "another player's whole name",
+   "ismaila sarr"
+  ],
+  [
+   "Kylian Mbappe Desire Doue France v Morocco 9 July 2026-178.jpg",
+   "another player's whole name",
+   "kylian mbappe"
+  ],
+  [
+   "Kylian Mbappe France v Senegal 16 June 2026-354.jpg",
+   "another player's whole name",
+   "kylian mbappe"
+  ],
+  [
+   "Kylian Mbappe Gustaf Lagerbielke France v Sweden 6.30.26-209.jpg",
+   "another player's whole name",
+   "kylian mbappe"
+  ],
+  [
+   "Lens - Marseille (22-01-2022) 15.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (22-01-2022) 22.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Nice (23-01-2021) 39.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Nice (23-01-2021) 44 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Nice (23-01-2021) 44.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Nicolas Jackson France v Senegal 16 June 2026-437.jpg",
+   "another player's whole name",
+   "nicolas jackson"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 13.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 22.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "William Saliba -17, Elliot Stroud -24 France v Sweden at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "elliot stroud"
+  ],
+  [
+   "William Saliba -17, Elliot Stroud -24 France v Sweden at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "elliot stroud"
+  ],
+  [
+   "William Saliba -17, Elliot Stroud -24 France v Sweden at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "another player's whole name",
+   "elliot stroud"
+  ],
+  [
+   "William Saliba -17, Elliot Stroud -24 France v Sweden at 2026 Fifa World Cup by YantsImages 04.jpg",
+   "another player's whole name",
+   "elliot stroud"
+  ],
+  [
+   "William Saliba -17, Elliot Stroud -24 France v Sweden at 2026 Fifa World Cup by YantsImages 05.jpg",
+   "another player's whole name",
+   "elliot stroud"
+  ],
+  [
+   "William Saliba -17, Elliot Stroud -24 France v Sweden at 2026 Fifa World Cup by YantsImages 06.jpg",
+   "another player's whole name",
+   "elliot stroud"
+  ],
+  [
+   "William Saliba -17, Elliot Stroud -24 France v Sweden at 2026 Fifa World Cup by YantsImages 07.jpg",
+   "another player's whole name",
+   "elliot stroud"
+  ],
+  [
+   "William Saliba -17, Elliot Stroud -24 France v Sweden at 2026 Fifa World Cup by YantsImages 08.jpg",
+   "another player's whole name",
+   "elliot stroud"
+  ],
+  [
+   "William Saliba Viktor Gyokeres France v Sweden 6.30.26-094.jpg",
+   "another player's whole name",
+   "viktor gyokeres"
+  ]
+ ],
+ "doubts": [
+  [
+   "William Saliba France v Senegal 16 June 2026-459.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Krépin Diatta\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "William Saliba France v Paraguay 4 July 2026-183.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Paraguay_4_July_2026-183.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/William_Saliba_France_v_Paraguay_4_July_2026-183.jpg/500px-William_Saliba_France_v_Paraguay_4_July_2026-183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/William_Saliba_France_v_Paraguay_4_July_2026-183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:50:13",
+   "object": "William Saliba France v Paraguay 4 July 2026-183",
+   "desc": "William Saliba during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "williamsalibafrancevparaguay4july2026183",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -10,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 1946,
+     "quality": null,
+     "lum": 85,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 180
+    },
+    "face": {
+     "x": 0.2857937812805176,
+     "y": 0.1421298086643219,
+     "w": 0.360992968082428,
+     "h": 0.24064093828201294,
+     "conf": 0.920409619808197
+    },
+    "crop": {
+     "x": 0.0664,
+     "y": 0,
+     "s": 0.8595,
+     "side": 2865,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "1 william saliba arsenal 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_william_saliba_arsenal_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1_william_saliba_arsenal_2025_%28cropped%29.jpg/500px-1_william_saliba_arsenal_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1892,
+    "h": 2842,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/1_william_saliba_arsenal_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2025-07-23 21:07:32",
+   "object": "1 william saliba arsenal 2025 (cropped)",
+   "desc": "William Saliba",
+   "cats": [
+    "Arsenal v AC Milan, 23 July 2025",
+    "Gigapixel retouched pictures",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "1williamsalibaarsenal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1892 x 2842: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.126,
+     "sharp": 811,
+     "quality": null,
+     "lum": 112,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 203
+    },
+    "face": {
+     "x": 0.22802212834358215,
+     "y": 0.1874491572380066,
+     "w": 0.40622207522392273,
+     "h": 0.27046164870262146,
+     "conf": 0.8921528458595276
+    },
+    "crop": {
+     "x": 0.0071,
+     "y": 0,
+     "s": 0.9672,
+     "side": 1830,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 4
+   }
+  },
+  {
+   "order": 3,
+   "file": "William Saliba France v Norway 26 June 26-044 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Norway_26_June_26-044_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/William_Saliba_France_v_Norway_26_June_26-044_%28cropped%29.jpg/500px-William_Saliba_France_v_Norway_26_June_26-044_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2668,
+    "h": 4003,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/William_Saliba_France_v_Norway_26_June_26-044_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-26 14:56:37",
+   "object": "William Saliba France v Norway 26 June 26-044 (cropped)",
+   "desc": "William Saliba during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 61, Norway v France",
+    "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "williamsalibafrancevnorway26june26044",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2668 x 4003: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.084,
+     "sharp": 1870,
+     "quality": null,
+     "lum": 135,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 200
+    },
+    "face": {
+     "x": 0.3379591107368469,
+     "y": 0.14725801348686218,
+     "w": 0.40005481243133545,
+     "h": 0.26669344305992126,
+     "conf": 0.9432421326637268
+    },
+    "crop": {
+     "x": 0.0246,
+     "y": 0,
+     "s": 0.9525,
+     "side": 2541,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 8
+   }
+  },
+  {
+   "order": 4,
+   "file": "William Saliba France v Senegal 16 June 2026-336 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Senegal_16_June_2026-336_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/William_Saliba_France_v_Senegal_16_June_2026-336_%28cropped%29.jpg/500px-William_Saliba_France_v_Senegal_16_June_2026-336_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1141,
+    "h": 1711,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/William_Saliba_France_v_Senegal_16_June_2026-336_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:19:37",
+   "object": "William Saliba France v Senegal 16 June 2026-336 (cropped)",
+   "desc": "William Saliba during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "williamsalibafrancevsenegal16june2026336",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1141 x 1711: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.3,
+     "sharp": 1432,
+     "quality": null,
+     "lum": 72,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 178
+    },
+    "face": {
+     "x": 0.25803083181381226,
+     "y": 0.1357193887233734,
+     "w": 0.35636115074157715,
+     "h": 0.2374899983406067,
+     "conf": 0.8757741451263428
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "1 william saliba arsenal 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_william_saliba_arsenal_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/1_william_saliba_arsenal_2025.jpg/500px-1_william_saliba_arsenal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 704,
+    "original": false
+   },
+   "original": {
+    "w": 7590,
+    "h": 10686,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/1_william_saliba_arsenal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2025-07-23 21:07:32",
+   "object": "1 william saliba arsenal 2025",
+   "desc": "William Saliba",
+   "cats": [
+    "Arsenal v AC Milan, 23 July 2025",
+    "Gigapixel retouched pictures",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "1williamsalibaarsenal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "7590 x 10686: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -16,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.119,
+     "sharp": 167,
+     "quality": null,
+     "lum": 162,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.5690770149230957,
+     "y": 0.14486317336559296,
+     "w": 0.10088831186294556,
+     "h": 0.07168145477771759,
+     "conf": 0.833186686038971
+    },
+    "crop": {
+     "x": 0.5137,
+     "y": 0.0864,
+     "s": 0.2402,
+     "side": 1823,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 6
+   }
+  },
+  {
+   "order": 6,
+   "file": "William Saliba France v Morocco 9 July 2026-155.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Morocco_9_July_2026-155.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/William_Saliba_France_v_Morocco_9_July_2026-155.jpg/500px-William_Saliba_France_v_Morocco_9_July_2026-155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/William_Saliba_France_v_Morocco_9_July_2026-155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 17:19:19",
+   "object": "William Saliba France v Morocco 9 July 2026-155",
+   "desc": "William Saliba during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "williamsalibafrancevmorocco9july2026155",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.007,
+     "sharp": 293,
+     "quality": null,
+     "lum": 158,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.419089674949646,
+     "y": 0.2184171825647354,
+     "w": 0.10986083745956421,
+     "h": 0.07321961224079132,
+     "conf": 0.9005324244499207
+    },
+    "crop": {
+     "x": 0.3423,
+     "y": 0.1587,
+     "s": 0.2616,
+     "side": 872,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 5
+   }
+  },
+  {
+   "order": 7,
+   "file": "William Saliba France v Norway 26 June 26-044.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Norway_26_June_26-044.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/William_Saliba_France_v_Norway_26_June_26-044.jpg/500px-William_Saliba_France_v_Norway_26_June_26-044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/William_Saliba_France_v_Norway_26_June_26-044.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-26 14:56:37",
+   "object": "William Saliba France v Norway 26 June 26-044",
+   "desc": "William Saliba during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 61, Norway v France",
+    "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "williamsalibafrancevnorway26june26044",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.085,
+     "sharp": 1874,
+     "quality": null,
+     "lum": 130,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 151
+    },
+    "face": {
+     "x": 0.33786219358444214,
+     "y": 0.181208074092865,
+     "w": 0.30195993185043335,
+     "h": 0.20126885175704956,
+     "conf": 0.8589495420455933
+    },
+    "crop": {
+     "x": 0.1032,
+     "y": 0.0171,
+     "s": 0.719,
+     "side": 2396,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 75,
+    "rank": 2
+   }
+  },
+  {
+   "order": 8,
+   "file": "William Saliba France v Senegal 16 June 2026-221.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Senegal_16_June_2026-221.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/William_Saliba_France_v_Senegal_16_June_2026-221.jpg/500px-William_Saliba_France_v_Senegal_16_June_2026-221.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/William_Saliba_France_v_Senegal_16_June_2026-221.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 14:24:53",
+   "object": "William Saliba France v Senegal 16 June 2026-221",
+   "desc": "William Saliba during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "williamsalibafrancevsenegal16june2026221",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.222,
+     "sharp": 465,
+     "quality": null,
+     "lum": 103,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 136
+    },
+    "face": {
+     "x": 0.39836978912353516,
+     "y": 0.1320282220840454,
+     "w": 0.27242809534072876,
+     "h": 0.1816158890724182,
+     "conf": 0.8408029079437256
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "William Saliba France v Senegal 16 June 2026-336.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Senegal_16_June_2026-336.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/William_Saliba_France_v_Senegal_16_June_2026-336.jpg/500px-William_Saliba_France_v_Senegal_16_June_2026-336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/William_Saliba_France_v_Senegal_16_June_2026-336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:19:37",
+   "object": "William Saliba France v Senegal 16 June 2026-336",
+   "desc": "William Saliba during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "williamsalibafrancevsenegal16june2026336",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.289,
+     "sharp": 314,
+     "quality": null,
+     "lum": 81,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.4174685478210449,
+     "y": 0.13678668439388275,
+     "w": 0.11934691667556763,
+     "h": 0.07955369353294373,
+     "conf": 0.9070349335670471
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "William Saliba France v Spain 7.24.26-071.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Spain_7.24.26-071.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/William_Saliba_France_v_Spain_7.24.26-071.jpg/500px-William_Saliba_France_v_Spain_7.24.26-071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/William_Saliba_France_v_Spain_7.24.26-071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 15:11:05",
+   "object": "William Saliba France v Spain 7.24.26-071",
+   "desc": "William Saliba during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "williamsalibafrancevspain72426071",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.274,
+     "sharp": 74,
+     "quality": null,
+     "lum": 109,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.48973560333251953,
+     "y": 0.07342472672462463,
+     "w": 0.07002389430999756,
+     "h": 0.10515815019607544,
+     "conf": 0.7405117154121399
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "William Saliba France v Senegal 16 June 2026-452.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Senegal_16_June_2026-452.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/William_Saliba_France_v_Senegal_16_June_2026-452.jpg/500px-William_Saliba_France_v_Senegal_16_June_2026-452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/William_Saliba_France_v_Senegal_16_June_2026-452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 16:36:51",
+   "object": "William Saliba France v Senegal 16 June 2026-452",
+   "desc": "William Saliba during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "williamsalibafrancevsenegal16june2026452",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 18,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.132,
+     "sharp": 1517,
+     "quality": null,
+     "lum": 110,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.3821237087249756,
+     "y": 0.1267833709716797,
+     "w": 0.20004022121429443,
+     "h": 0.13335192203521729,
+     "conf": 0.7758656740188599
+    },
+    "crop": {
+     "x": 0.2135,
+     "y": 0.018,
+     "s": 0.4763,
+     "side": 1587,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 3
+   }
+  },
+  {
+   "order": 12,
+   "file": "William Saliba France v Senegal 16 June 2026-470.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Senegal_16_June_2026-470.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/William_Saliba_France_v_Senegal_16_June_2026-470.jpg/500px-William_Saliba_France_v_Senegal_16_June_2026-470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/William_Saliba_France_v_Senegal_16_June_2026-470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 16:46:51",
+   "object": "William Saliba France v Senegal 16 June 2026-470",
+   "desc": "William Saliba during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "William Saliba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Saliba"
+    ]
+   ],
+   "photoKey": "williamsalibafrancevsenegal16june2026470",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Saliba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.084,
+     "sharp": 204,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.4384707808494568,
+     "y": 0.2240598052740097,
+     "w": 0.0915190577507019,
+     "h": 0.060993000864982605,
+     "conf": 0.8108184933662415
+    },
+    "crop": {
+     "x": 0.3847,
+     "y": 0.1743,
+     "s": 0.2179,
+     "side": 726,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 7
+   }
+  },
+  {
+   "order": 13,
+   "file": "William Saliba France v Paraguay 4 July 2026-139.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Paraguay_4_July_2026-139.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/William_Saliba_France_v_Paraguay_4_July_2026-139.jpg/500px-William_Saliba_France_v_Paraguay_4_July_2026-139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/William_Saliba_France_v_Paraguay_4_July_2026-139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:10:06",
+   "object": "William Saliba France v Paraguay 4 July 2026-139",
+   "desc": "William Saliba during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "williamsalibafrancevparaguay4july2026139",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.014,
+     "sharp": 75,
+     "quality": null,
+     "lum": 82,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.4289095997810364,
+     "y": 0.14017662405967712,
+     "w": 0.06157127022743225,
+     "h": 0.09243839979171753,
+     "conf": 0.6778109073638916
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "William Saliba France v Paraguay 4 July 2026-140.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Paraguay_4_July_2026-140.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/William_Saliba_France_v_Paraguay_4_July_2026-140.jpg/500px-William_Saliba_France_v_Paraguay_4_July_2026-140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/William_Saliba_France_v_Paraguay_4_July_2026-140.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:10:07",
+   "object": "William Saliba France v Paraguay 4 July 2026-140",
+   "desc": "William Saliba during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "williamsalibafrancevparaguay4july2026140",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.201,
+     "sharp": 71,
+     "quality": null,
+     "lum": 83,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.453290194272995,
+     "y": 0.12966248393058777,
+     "w": 0.05760064721107483,
+     "h": 0.08649355173110962,
+     "conf": 0.8103095293045044
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "William Saliba France v Paraguay 4 July 2026-153.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Paraguay_4_July_2026-153.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/William_Saliba_France_v_Paraguay_4_July_2026-153.jpg/500px-William_Saliba_France_v_Paraguay_4_July_2026-153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/William_Saliba_France_v_Paraguay_4_July_2026-153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:24:56",
+   "object": "William Saliba France v Paraguay 4 July 2026-153",
+   "desc": "William Saliba during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "williamsalibafrancevparaguay4july2026153",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.278,
+     "sharp": 245,
+     "quality": null,
+     "lum": 131,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.4671306312084198,
+     "y": 0.08969482779502869,
+     "w": 0.0994848906993866,
+     "h": 0.14935815334320068,
+     "conf": 0.8694890737533569
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "William Saliba France v Paraguay 4 July 2026-168.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Paraguay_4_July_2026-168.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/William_Saliba_France_v_Paraguay_4_July_2026-168.jpg/500px-William_Saliba_France_v_Paraguay_4_July_2026-168.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/William_Saliba_France_v_Paraguay_4_July_2026-168.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:41:31",
+   "object": "William Saliba France v Paraguay 4 July 2026-168",
+   "desc": "William Saliba during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "williamsalibafrancevparaguay4july2026168",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 154,
+     "roll": -117,
+     "eyes": 2,
+     "noseOffset": 0.027,
+     "sharp": 91,
+     "quality": null,
+     "lum": 76,
+     "pitch": 127,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.48257026076316833,
+     "y": 0.15797707438468933,
+     "w": 0.07999274134635925,
+     "h": 0.12013447284698486,
+     "conf": 0.6465681791305542
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "William Saliba France v Paraguay 4 July 2026-179.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Saliba_France_v_Paraguay_4_July_2026-179.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/William_Saliba_France_v_Paraguay_4_July_2026-179.jpg/500px-William_Saliba_France_v_Paraguay_4_July_2026-179.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/William_Saliba_France_v_Paraguay_4_July_2026-179.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:48:34",
+   "object": "William Saliba France v Paraguay 4 July 2026-179",
+   "desc": "William Saliba during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "williamsalibafrancevparaguay4july2026179",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-03T17:47:53.199Z",
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: another player's whole name": 3
+  },
+  "added": 5,
+  "at": "2026-12-04T07:28:54.098Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:34:08.910Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 17,
+  "pass": 8,
+  "clean": 7,
+  "best": "William Saliba France v Paraguay 4 July 2026-183.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

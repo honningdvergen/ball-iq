@@ -1,0 +1,645 @@
+{
+ "id": "Q115399505",
+ "name": "Yankuba Minteh",
+ "era": "playing now",
+ "rank": 8136,
+ "category": "Yankuba Minteh",
+ "categoriesOnRecord": [
+  "Yankuba Minteh"
+ ],
+ "p18": [
+  "Go Ahead Eagles - Feyenoord - 53679350805 (Yankuba Minteh).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: its name is about a club or a place, not him": 5,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yankuba Minteh"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Carlos Baleba and Yankuba Minteh 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Carlos Baleba and Yankuba Minteh 24012026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Charalampos Kostoulas, Yankuba Minteh and Diego Coppola 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Go Ahead Eagles - Feyenoord - 53679115783.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Go Ahead Eagles - Feyenoord - 53679115823.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Go Ahead Eagles - Feyenoord - 53679116013.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Go Ahead Eagles - Feyenoord - 53679350805.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Go Ahead Eagles - Feyenoord - 53679351015.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Joël Veltman and Yankuba Minteh 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Yankuba Minteh and Jack Hinshelwood 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Go Ahead Eagles - Feyenoord - 53679350805 (Yankuba Minteh).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679350805_(Yankuba_Minteh).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Go_Ahead_Eagles_-_Feyenoord_-_53679350805_%28Yankuba_Minteh%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679350805_%28Yankuba_Minteh%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 747,
+    "h": 772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Go_Ahead_Eagles_-_Feyenoord_-_53679350805_%28Yankuba_Minteh%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2024-04-25 22:25:02",
+   "object": "Go Ahead Eagles - Feyenoord - 53679350805 (Yankuba Minteh)",
+   "desc": "Deventer, donderdag 25 April 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Feyenoord, einduitslag 1-3 (1-2)",
+   "cats": [
+    "Go Ahead Eagles v Feyenoord, 25 April 2024",
+    "Yankuba Minteh"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yankuba Minteh"
+    ]
+   ],
+   "photoKey": "goaheadeaglesfeyenoord53679350805yankubaminteh",
+   "photoNumber": "53679350805",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "747 x 772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.248,
+     "sharp": 2743,
+     "quality": null,
+     "lum": 37,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 174
+    },
+    "face": {
+     "x": 0.19283689558506012,
+     "y": 0.2823495864868164,
+     "w": 0.3471692204475403,
+     "h": 0.33575141429901123,
+     "conf": 0.7869551181793213
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yankuba Minteh 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yankuba_Minteh_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Yankuba_Minteh_24012026_%281%29.jpg/500px-Yankuba_Minteh_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 486,
+    "original": false
+   },
+   "original": {
+    "w": 2869,
+    "h": 2790,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Yankuba_Minteh_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 14:22:17",
+   "object": "Yankuba Minteh 24012026 (1)",
+   "desc": "Yankuba Minteh training prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Yankuba Minteh"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yankuba Minteh"
+    ]
+   ],
+   "photoKey": "yankubaminteh240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yankuba Minteh\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2869 x 2790: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.411,
+     "sharp": 166,
+     "quality": null,
+     "lum": 97,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.4050487279891968,
+     "y": 0.13544625043869019,
+     "w": 0.13501447439193726,
+     "h": 0.13887295126914978,
+     "conf": 0.6839852333068848
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Yankuba Minteh 24012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yankuba_Minteh_24012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Yankuba_Minteh_24012026_%282%29.jpg/500px-Yankuba_Minteh_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 3314,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Yankuba_Minteh_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 14:22:28",
+   "object": "Yankuba Minteh 24012026 (2)",
+   "desc": "Yankuba Minteh training prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Yankuba Minteh"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yankuba Minteh"
+    ]
+   ],
+   "photoKey": "yankubaminteh240120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yankuba Minteh\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3314 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 16,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.122,
+     "sharp": 72,
+     "quality": null,
+     "lum": 109,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.16676607728004456,
+     "y": 0.3020228147506714,
+     "w": 0.11432543396949768,
+     "h": 0.10971587896347046,
+     "conf": 0.9093707799911499
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Yankuba Minteh 24012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yankuba_Minteh_24012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Yankuba_Minteh_24012026_%283%29.jpg/500px-Yankuba_Minteh_24012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 646,
+    "original": false
+   },
+   "original": {
+    "w": 2425,
+    "h": 3133,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Yankuba_Minteh_24012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 14:23:33",
+   "object": "Yankuba Minteh 24012026 (3)",
+   "desc": "Yankuba Minteh training prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Yankuba Minteh"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yankuba Minteh"
+    ]
+   ],
+   "photoKey": "yankubaminteh240120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yankuba Minteh\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2425 x 3133: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 38,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.392,
+     "sharp": 969,
+     "quality": null,
+     "lum": 106,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.5025660991668701,
+     "y": 0.2589944303035736,
+     "w": 0.2185916304588318,
+     "h": 0.169173926115036,
+     "conf": 0.8632050156593323
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Yankuba Minteh 24012026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yankuba_Minteh_24012026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Yankuba_Minteh_24012026_%284%29.jpg/500px-Yankuba_Minteh_24012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 758,
+    "original": false
+   },
+   "original": {
+    "w": 2977,
+    "h": 4512,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Yankuba_Minteh_24012026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 17:26:04",
+   "object": "Yankuba Minteh 24012026 (4)",
+   "desc": "Yankuba Minteh pictured after the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Yankuba Minteh"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yankuba Minteh"
+    ]
+   ],
+   "photoKey": "yankubaminteh240120264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yankuba Minteh\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2977 x 4512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -46,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.526,
+     "sharp": 563,
+     "quality": null,
+     "lum": 83,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 196
+    },
+    "face": {
+     "x": 0,
+     "y": 0.13318997621536255,
+     "w": 0.3911900222301483,
+     "h": 0.2579983174800873,
+     "conf": 0.731118381023407
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Yankuba Minteh 24012026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yankuba_Minteh_24012026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Yankuba_Minteh_24012026_%285%29.jpg/500px-Yankuba_Minteh_24012026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 4284,
+    "h": 5712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Yankuba_Minteh_24012026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 17:26:10",
+   "object": "Yankuba Minteh 24012026 (5)",
+   "desc": "Yankuba Minteh pictured after the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Yankuba Minteh"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yankuba Minteh"
+    ]
+   ],
+   "photoKey": "yankubaminteh240120265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yankuba Minteh\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4284 x 5712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 176,
+     "quality": null,
+     "lum": 73,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 125
+    },
+    "face": {
+     "x": 0.07041667401790619,
+     "y": 0.3028913736343384,
+     "w": 0.24929101765155792,
+     "h": 0.18685761094093323,
+     "conf": 0.6008478999137878
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Guinea v Gambie, 19 January 202412.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guinea_v_Gambie,_19_January_202412.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Guinea_v_Gambie%2C_19_January_202412.jpg/500px-Guinea_v_Gambie%2C_19_January_202412.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 458,
+    "original": false
+   },
+   "original": {
+    "w": 3586,
+    "h": 3287,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Guinea_v_Gambie%2C_19_January_202412.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "feguifoot",
+   "date": "2024-01-19 23:05:38",
+   "object": "Guinea v Gambie, 19 January 202412",
+   "desc": "Guinea v Gambie, 19 January 2024",
+   "cats": [
+    "Guinea vs Gambia, 19 January 2024",
+    "Jacob Mendy",
+    "José Kanté",
+    "Yankuba Minteh"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "guineavgambie19january202412",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3586 x 3287: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T00:08:57.273Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yankuba minteh\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:42:26.186Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:38.865Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 16,
+   "also in another person's category": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:10:10.318Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q115399505 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T21:08:17.270Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:42:12.098Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

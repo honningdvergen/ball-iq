@@ -1,0 +1,441 @@
+{
+ "id": "Q27476",
+ "name": "Florian Thauvin",
+ "era": "playing now",
+ "rank": 1623,
+ "category": "Florian Thauvin",
+ "categoriesOnRecord": [
+  "Florian Thauvin"
+ ],
+ "p18": [
+  "FRA-ARG (6).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 15,
+  "file name: another player's last name": 6,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 6,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Florian Thauvin"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "Argentina vs France 2018 World Cup 33.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 44.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ARS-OM 1314 Rosicky back defending.jpg",
+   "another player's last name",
+   "rosicky"
+  ],
+  [
+   "Cuisance (Lens) (Michał Skóraś).jpg",
+   "another player's whole name",
+   "michal skoras"
+  ],
+  [
+   "Cuisance (Lens).jpg",
+   "another player's last name",
+   "cuisance"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Florian Thauvin, Lens - Marseille (03-02-2021) 34 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 16.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 18.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 34.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Nacho Monreal and Florian Thauvin.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (07).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (08).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (21).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (23).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Sheffield Wednesday, 23 September 2015 (04).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Sheffield Wednesday, 23 September 2015 (08).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (06).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (07).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (16).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Florian Thauvin.jpg",
+   "its text names another player",
+   "\"nacho monreal\""
+  ],
+  [
+   "FC Salzburg versus Olympique Marseille (3. Mai 2018) 28.jpg",
+   "depicts: also in a category of another player (\"Andreas Ulmer in 2018\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FRA-ARG (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FRA-ARG_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/FRA-ARG_%286%29.jpg/500px-FRA-ARG_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 575,
+    "original": false
+   },
+   "original": {
+    "w": 726,
+    "h": 835,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/FRA-ARG_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-02 22:30:44",
+   "object": "FRA-ARG (6)",
+   "desc": "Florian Thauvin",
+   "cats": [
+    "2018 FIFA World Cup Match 50, France v Argentina",
+    "Florian Thauvin"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Florian Thauvin"
+    ]
+   ],
+   "photoKey": "fraarg6",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "726 x 835: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 59,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.625,
+     "sharp": 802,
+     "quality": null,
+     "lum": 122,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 87
+    },
+    "face": {
+     "x": 0.3929207921028137,
+     "y": 0.13545680046081543,
+     "w": 0.17403632402420044,
+     "h": 0.15131917595863342,
+     "conf": 0.8277808427810669
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Florian Thauvin 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Florian_Thauvin_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Florian_Thauvin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 969,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 969,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Florian_Thauvin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-07-09",
+   "object": "Florian Thauvin 2018",
+   "desc": "French footballer Florian Thauvin on 9 July 2018.",
+   "cats": [
+    "2018 FIFA World Cup Match 61, France v Belgium",
+    "Florian Thauvin",
+    "France at the 2018 FIFA World Cup"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Florian Thauvin"
+    ]
+   ],
+   "photoKey": "florianthauvin2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Florian Thauvin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "400 x 969: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "FC Salzburg versus Olympique Marseille (28. September 2017) 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_Olympique_Marseille_(28._September_2017)_11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/FC_Salzburg_versus_Olympique_Marseille_%2828._September_2017%29_11.jpg/500px-FC_Salzburg_versus_Olympique_Marseille_%2828._September_2017%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 565,
+    "original": false
+   },
+   "original": {
+    "w": 1495,
+    "h": 1689,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/FC_Salzburg_versus_Olympique_Marseille_%2828._September_2017%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-28 20:09:56",
+   "object": "FC Salzburg versus Olympique Marseille (28. September 2017) 11",
+   "desc": "UEFA Euroleage group stage 2nd round",
+   "cats": [
+    "FC Salzburg gegen Olympique Marseille (28. September 2017)",
+    "Florian Thauvin",
+    "Moanes Dabour in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgversusolympiquemarseille28september201711",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1495 x 1689: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:52:27.386Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"florian thauvin\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 25,
+   "outside his category: his whole name not in its file name or title": 8,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:48:04.226Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:41.893Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:36:30.152Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 40,
+  "removed": {
+   "already in his lists": 27,
+   "also in another person's category": 7,
+   "under 400 px, or very wide": 5,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:46:18.079Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27476 filetype:bitmap filew:>499",
+  "found": 29,
+  "removed": {
+   "it depicts another player too": 10,
+   "already in his list, or already set aside there": 17,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:33:33.972Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:31:09.734Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

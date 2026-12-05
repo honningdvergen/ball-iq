@@ -1,0 +1,338 @@
+{
+ "id": "Q201794",
+ "name": "Tomasz Frankowski",
+ "era": "everyone else",
+ "rank": 1657,
+ "category": "Tomasz Frankowski",
+ "categoriesOnRecord": [
+  "Tomasz Frankowski"
+ ],
+ "p18": [
+  "Tomasz Frankowski 2010.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "licence or author": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tomasz Frankowski"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "8152 March 2022 in Białystok.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tomasz Frankowski 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Frankowski_2010.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Tomasz_Frankowski_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 426,
+    "h": 676,
+    "original": true
+   },
+   "original": {
+    "w": 426,
+    "h": 676,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Tomasz_Frankowski_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gorączniak",
+   "date": "2010-01-15",
+   "object": "Tomasz Frankowski 2010",
+   "desc": "Polish football player Tomasz Frankowski",
+   "cats": [
+    "Tomasz Frankowski"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tomasz Frankowski"
+    ]
+   ],
+   "photoKey": "tomaszfrankowski2010",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "426 x 676: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Tomasz Frankowski wizerunek (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Frankowski_wizerunek_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tomasz_Frankowski_wizerunek_%28cropped%29.jpg/500px-Tomasz_Frankowski_wizerunek_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2659,
+    "h": 3545,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Tomasz_Frankowski_wizerunek_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tomasz Frankowski",
+   "date": "2020-11-10",
+   "object": "Tomasz Frankowski wizerunek (cropped)",
+   "desc": "Tomasz Frankowski",
+   "cats": [
+    "Tomasz Frankowski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Frankowski"
+    ]
+   ],
+   "photoKey": "tomaszfrankowskiwizerunek",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Frankowski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2659 x 3545: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.118,
+     "sharp": 809,
+     "quality": null,
+     "lum": 152,
+     "faceShare": 0.621,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 311
+    },
+    "face": {
+     "x": 0.1115356832742691,
+     "y": 0.19700214266777039,
+     "w": 0.6212740540504456,
+     "h": 0.46571382880210876,
+     "conf": 0.7987420558929443
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2659,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Tomasz Frankowski.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Frankowski.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tomasz_Frankowski.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 513,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 513,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tomasz_Frankowski.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original uploader was Jacaldinho1 at pl.wikipedia",
+   "date": "28 April 2007 (original upload date)",
+   "object": "Tomasz Frankowski",
+   "desc": "Tomasz Frankowski na rozgrzewce przed meczem Polska-Walia (wrzesień '05)",
+   "cats": [
+    "Tomasz Frankowski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Frankowski"
+    ]
+   ],
+   "photoKey": "tomaszfrankowski",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Frankowski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "454 x 513: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Tomasz Frankowski wizerunek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomasz_Frankowski_wizerunek.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tomasz_Frankowski_wizerunek.jpg/500px-Tomasz_Frankowski_wizerunek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 843,
+    "original": false
+   },
+   "original": {
+    "w": 3330,
+    "h": 5617,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Tomasz_Frankowski_wizerunek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tomasz Frankowski",
+   "date": "2020-11-10",
+   "object": "Tomasz Frankowski wizerunek",
+   "desc": "Tomasz Frankowski",
+   "cats": [
+    "Tomasz Frankowski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tomasz Frankowski"
+    ]
+   ],
+   "photoKey": "tomaszfrankowskiwizerunek",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tomasz Frankowski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "3330 x 5617: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.112,
+     "sharp": 832,
+     "quality": null,
+     "lum": 210,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 253
+    },
+    "face": {
+     "x": 0.08441585302352905,
+     "y": 0.1164802759885788,
+     "w": 0.5058171153068542,
+     "h": 0.30001091957092285,
+     "conf": 0.8743000030517578
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:39:56.873Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:32:00.830Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Tomasz Frankowski wizerunek (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q201794 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:35:53.091Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:48.387Z"
+ }
+}

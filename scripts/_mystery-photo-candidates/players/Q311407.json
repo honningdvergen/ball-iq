@@ -1,0 +1,197 @@
+{
+ "id": "Q311407",
+ "name": "Tostão",
+ "era": "everyone else",
+ "rank": 1797,
+ "category": "Tostão",
+ "categoriesOnRecord": [
+  "Tostão"
+ ],
+ "p18": [
+  "Tostão (Eduardo Gonçalves de Andrade, 1970).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "art, by its text or categories": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tostão"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Tostão (Eduardo Gonçalves de Andrade, 1970).jpg",
+   "another player's last name",
+   "goncalves"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tostão 1970.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tost%C3%A3o_1970.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tost%C3%A3o_1970.jpg/500px-Tost%C3%A3o_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 980,
+    "h": 1264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Tost%C3%A3o_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Getty Images",
+   "date": "1970",
+   "object": "Tostão 1970",
+   "desc": "A photograph of Tostão playing for Brazil in 1970",
+   "cats": [
+    "Association football in Brazil in 1970",
+    "Tostão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tostão"
+    ]
+   ],
+   "photoKey": "tostao1970",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tostão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1970, after he was 15",
+    "980 x 1264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 627,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 176
+    },
+    "face": {
+     "x": 0.308369517326355,
+     "y": 0.2547851502895355,
+     "w": 0.3516724109649658,
+     "h": 0.27261635661125183,
+     "conf": 0.8529796600341797
+    },
+    "crop": {
+     "x": 0.0656,
+     "y": 0.0324,
+     "s": 0.8373,
+     "side": 821,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:48:14.866Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:47:14.024Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Tostão 1970.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311407 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:47:06.085Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tostao\" filetype:bitmap filew:>499"
+  ],
+  "found": 142,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 8,
+   "file name: another player's last name": 38,
+   "art, by its name": 2,
+   "art, by its text or categories": 14,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 10,
+   "outside his category: his whole name not in its file name or title": 51,
+   "under 400 px, or very wide": 12,
+   "licence or author": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T02:05:36.905Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:42.088Z"
+ }
+}

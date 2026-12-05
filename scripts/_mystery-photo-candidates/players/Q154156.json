@@ -1,0 +1,385 @@
+{
+ "id": "Q154156",
+ "name": "Mehmet Scholl",
+ "era": "everyone else",
+ "rank": 1552,
+ "category": "Mehmet Scholl",
+ "categoriesOnRecord": [
+  "Mehmet Scholl"
+ ],
+ "p18": [
+  "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7057.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mehmet Scholl"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7043.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7054.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7057.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7066.jpg",
+   "a joining word",
+   "und"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mehmet+Reinhold.jpg",
+   "description: another player's last name",
+   "beckmann"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mehmet Scholl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Scholl.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mehmet_Scholl.jpg/500px-Mehmet_Scholl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 585,
+    "original": false
+   },
+   "original": {
+    "w": 890,
+    "h": 1042,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mehmet_Scholl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "circa 1999 date QS:P,+1999-00-00T00:00:0",
+   "object": "Mehmet Scholl",
+   "desc": "Mehmet Scholl bei einem Training der Nationalmannschaft bei Bonn",
+   "cats": [
+    "Mehmet Scholl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Scholl"
+    ]
+   ],
+   "photoKey": "mehmetscholl",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Scholl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1999, after he was 15",
+    "890 x 1042: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.517,
+     "sharp": 431,
+     "quality": null,
+     "lum": 125,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 199
+    },
+    "face": {
+     "x": 0.09722862392663956,
+     "y": 0.29626503586769104,
+     "w": 0.398528516292572,
+     "h": 0.34063395857810974,
+     "conf": 0.9114842414855957
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mehmet Scholl .jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Scholl_.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mehmet_Scholl_.jpg/500px-Mehmet_Scholl_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 992,
+    "h": 1242,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mehmet_Scholl_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Adrian Zawislak",
+   "date": "2011-05-25",
+   "object": "Mehmet Scholl",
+   "desc": "Mehmet Scholl für den WDR beim Relegationsspiel 2011 in Bochum",
+   "cats": [
+    "Association football journalists",
+    "Mehmet Scholl",
+    "Reporters of ARD"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Scholl"
+    ]
+   ],
+   "photoKey": "mehmetscholl",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Scholl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "992 x 1242: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"journalist\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Mehmet Scholl Trainer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Scholl_Trainer.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mehmet_Scholl_Trainer.jpg/500px-Mehmet_Scholl_Trainer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 357,
+    "original": false
+   },
+   "original": {
+    "w": 2680,
+    "h": 1914,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Mehmet_Scholl_Trainer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Helfmann",
+   "date": "2009-10-24",
+   "object": "Mehmet Scholl Trainer",
+   "desc": "Mehmet Scholl als Trainer der 2. Mannschaft des Vereins Bayern München im Stadion Rote Erde in Dortmund. Das Spiel gewannen die Bayern mit 2:0.",
+   "cats": [
+    "Mehmet Scholl",
+    "Stadion Rote Erde"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Scholl"
+    ]
+   ],
+   "photoKey": "mehmetscholltrainer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Scholl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2680 x 1914: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Scholl CL Medal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scholl_CL_Medal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Scholl_CL_Medal.jpg/500px-Scholl_CL_Medal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Scholl_CL_Medal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ArtVandelay13",
+   "date": "2013-01-09",
+   "object": "Scholl CL Medal",
+   "desc": "Mehmet Scholl's 2001 UEFA Champions League medal, in the Bayern Munich museum",
+   "cats": [
+    "Gold medals in sport",
+    "Mehmet Scholl",
+    "UEFA Champions League trophy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Scholl"
+    ]
+   ],
+   "photoKey": "schollclmedal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Scholl\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"trophy\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:35:14.744Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:22:11.494Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q154156 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T22:29:25.103Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mehmet scholl\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:44:58.701Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:21.781Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:47.139Z"
+ }
+}

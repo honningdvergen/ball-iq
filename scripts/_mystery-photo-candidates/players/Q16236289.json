@@ -1,0 +1,358 @@
+{
+ "id": "Q16236289",
+ "name": "Tom Lawrence",
+ "era": "playing now",
+ "rank": 6612,
+ "category": "Tom Lawrence",
+ "categoriesOnRecord": [
+  "Tom Lawrence"
+ ],
+ "p18": [
+  "Tom Lawrence.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tom Lawrence"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tom Lawrence.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Lawrence.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tom_Lawrence.jpg/500px-Tom_Lawrence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 507,
+    "original": false
+   },
+   "original": {
+    "w": 1406,
+    "h": 1426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Tom_Lawrence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2016-02-06 16:04",
+   "object": "Tom Lawrence",
+   "desc": "Tom Lawrence",
+   "cats": [
+    "Tom Lawrence"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tom Lawrence"
+    ]
+   ],
+   "photoKey": "tomlawrence",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1406 x 1426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.077,
+     "sharp": 424,
+     "quality": null,
+     "lum": 77,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 173
+    },
+    "face": {
+     "x": 0.35917678475379944,
+     "y": 0.2655078172683716,
+     "w": 0.3461249768733978,
+     "h": 0.34137433767318726,
+     "conf": 0.8230217695236206
+    },
+    "crop": {
+     "x": 0.0772,
+     "y": 0,
+     "s": 0.8241,
+     "side": 1159,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 36,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Tom Lawrence (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Lawrence_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Tom_Lawrence_%282%29.jpg/500px-Tom_Lawrence_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 1522,
+    "h": 2128,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tom_Lawrence_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2015-11-13 20:46:43",
+   "object": "Tom Lawrence (2)",
+   "desc": "Footballer Tom Lawrence playing for Wales.",
+   "cats": [
+    "Tom Lawrence",
+    "Wales v Netherlands, 13 November 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Lawrence"
+    ]
+   ],
+   "photoKey": "tomlawrence2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Lawrence\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1522 x 2128: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -19,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.141,
+     "sharp": 243,
+     "quality": null,
+     "lum": 107,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.4212607741355896,
+     "y": 0.14871534705162048,
+     "w": 0.11102086305618286,
+     "h": 0.0793936550617218,
+     "conf": 0.9284550547599792
+    },
+    "crop": {
+     "x": 0.3631,
+     "y": 0.084,
+     "s": 0.2643,
+     "side": 402,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 24,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:02:41.104Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:51:20.565Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 1,
+  "best": "Tom Lawrence (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tom lawrence\" filetype:bitmap filew:>499"
+  ],
+  "found": 39,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 35,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:34:03.059Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:00.305Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 11
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Lawrence at Yeovil 2014-05-04 17-44.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lawrence_at_Yeovil_2014-05-04_17-44.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Lawrence_at_Yeovil_2014-05-04_17-44.jpg/500px-Lawrence_at_Yeovil_2014-05-04_17-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 763,
+     "original": false
+    },
+    "original": {
+     "w": 1074,
+     "h": 1638,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Lawrence_at_Yeovil_2014-05-04_17-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 3.0",
+    "author": "User:TheWelshKopite",
+    "date": null,
+    "object": "Lawrence at Yeovil 2014-05-04 17-44",
+    "desc": "Lawrence at Yeovil",
+    "cats": [
+     "Tom Lawrence"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Tom Lawrence"
+     ]
+    ],
+    "photoKey": "lawrenceatyeovil201405041744",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Tom Lawrence\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "undated",
+     "1074 x 1638: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 2,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.013,
+      "sharp": 742,
+      "quality": null,
+      "lum": 171,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 162
+     },
+     "face": {
+      "x": 0.35404157638549805,
+      "y": 0.1578475385904312,
+      "w": 0.32447749376296997,
+      "h": 0.2126256376504898,
+      "conf": 0.8851519227027893
+     },
+     "crop": {
+      "x": 0.1246,
+      "y": 0,
+      "s": 0.7726,
+      "side": 830,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 67,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T11:01:25.005Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16236289 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:02:32.351Z"
+ }
+}

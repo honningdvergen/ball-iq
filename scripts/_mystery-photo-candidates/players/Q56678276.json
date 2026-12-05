@@ -1,0 +1,348 @@
+{
+ "id": "Q56678276",
+ "name": "Silas Katompa Mvumpa",
+ "era": "playing now",
+ "rank": 8041,
+ "category": "Silas Katompa Mvumpa",
+ "categoriesOnRecord": [
+  "Silas Katompa Mvumpa"
+ ],
+ "p18": [
+  "Silas Katompa Mvumpa.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Silas Katompa Mvumpa"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "RC Lens - Paris FC (28-09-2018) 1.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Paris FC (28-09-2018) 13.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Paris FC (28-09-2018) 24 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Paris FC (28-09-2018) 24.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "2018-09-28 Silas Katompa Mvumpa.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Silas Katompa Mvumpa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Silas_Katompa_Mvumpa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Silas_Katompa_Mvumpa.jpg/500px-Silas_Katompa_Mvumpa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 576,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Silas_Katompa_Mvumpa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "date": "2019-08-24",
+   "object": "Silas Katompa Mvumpa",
+   "desc": "Silas Katompa Mvumpa beim VfB-Training. Aufgenommen von https://www.vfb-exklusiv.de",
+   "cats": [
+    "Silas Katompa Mvumpa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Silas Katompa Mvumpa"
+    ]
+   ],
+   "photoKey": "silaskatompamvumpa",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "576 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -2,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.015,
+     "sharp": 233,
+     "quality": null,
+     "lum": 96,
+     "faceShare": 0.443,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 221
+    },
+    "face": {
+     "x": 0.2969634234905243,
+     "y": 0.21917442977428436,
+     "w": 0.4427153766155243,
+     "h": 0.31889432668685913,
+     "conf": 0.7607650756835938
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 576,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "0K8A0378 (53535514426).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:0K8A0378_(53535514426).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/0K8A0378_%2853535514426%29.jpg/500px-0K8A0378_%2853535514426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 459,
+    "original": false
+   },
+   "original": {
+    "w": 2823,
+    "h": 2590,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/0K8A0378_%2853535514426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fédération Guinéenne Football",
+   "date": "2024-02-02 21:40",
+   "object": "0K8A0378 (53535514426)",
+   "desc": "0K8A0378",
+   "cats": [
+    "Democratic Republic of the Congo vs Guinea, 2 February 2024",
+    "Issiaga Sylla in 2024",
+    "Silas Katompa Mvumpa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "0k8a037853535514426",
+   "photoNumber": "53535514426",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2823 x 2590: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "0K8A0380 (53535835489).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:0K8A0380_(53535835489).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/0K8A0380_%2853535835489%29.jpg/500px-0K8A0380_%2853535835489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 426,
+    "original": false
+   },
+   "original": {
+    "w": 2439,
+    "h": 2080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/0K8A0380_%2853535835489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fédération Guinéenne Football",
+   "date": "2024-02-02 21:44",
+   "object": "0K8A0380 (53535835489)",
+   "desc": "0K8A0380",
+   "cats": [
+    "Democratic Republic of the Congo vs Guinea, 2 February 2024",
+    "Issiaga Sylla in 2024",
+    "Silas Katompa Mvumpa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "0k8a038053535835489",
+   "photoNumber": "53535835489",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2439 x 2080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:08:19.247Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"silas katompa mvumpa\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:41:26.167Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:33.227Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 6,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:09:38.114Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:31:53.182Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56678276 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 2,
+  "at": "2026-12-04T21:07:23.253Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:42:06.383Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Silas Katompa Mvumpa.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

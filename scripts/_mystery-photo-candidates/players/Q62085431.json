@@ -1,0 +1,295 @@
+{
+ "id": "Q62085431",
+ "name": "Ayase Ueda",
+ "era": "playing now",
+ "rank": 1067,
+ "category": "Ayase Ueda",
+ "categoriesOnRecord": [
+  "Ayase Ueda"
+ ],
+ "p18": [
+  "Go Ahead Eagles - Feyenoord - 53679351240 (Ayase Ueda).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: its name is about a club or a place, not him": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ayase Ueda"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Football items signed by famous players, at Soccer Shop Kamo in Harajuku.jpg",
+   "another player's last name",
+   "kamo"
+  ],
+  [
+   "Go Ahead Eagles - Feyenoord - 53679115528.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Go Ahead Eagles - Feyenoord - 53679351240.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Go Ahead Eagles - Feyenoord - 53679351240 (Ayase Ueda).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 503,
+    "original": false
+   },
+   "original": {
+    "w": 2912,
+    "h": 2931,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2024-04-25 19:35:23",
+   "object": "Go Ahead Eagles - Feyenoord - 53679351240 (Ayase Ueda)",
+   "desc": "Deventer, donderdag 25 April 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Feyenoord, einduitslag 1-3 (1-2)",
+   "cats": [
+    "Ayase Ueda",
+    "Blue hoodies",
+    "Go Ahead Eagles v Feyenoord, 25 April 2024",
+    "Men wearing hoodies"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ayase Ueda"
+    ]
+   ],
+   "photoKey": "goaheadeaglesfeyenoord53679351240ayaseueda",
+   "photoNumber": "53679351240",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2912 x 2931: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.221,
+     "sharp": 429,
+     "quality": null,
+     "lum": 89,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 176
+    },
+    "face": {
+     "x": 0.4302175045013428,
+     "y": 0.22634513676166534,
+     "w": 0.35116565227508545,
+     "h": 0.3490804433822632,
+     "conf": 0.7887846231460571
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "AyaseUedaFrontPriorMatchCercleVsOHV.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AyaseUedaFrontPriorMatchCercleVsOHV.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/AyaseUedaFrontPriorMatchCercleVsOHV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 453,
+    "h": 1490,
+    "original": true
+   },
+   "original": {
+    "w": 453,
+    "h": 1490,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/AyaseUedaFrontPriorMatchCercleVsOHV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Marcel Dominic Bandowski",
+   "date": "2022-11-05 17:38:27",
+   "object": "AyaseUedaFrontPriorMatchCercleVsOHV",
+   "desc": "Ayase Ueda beim Aufwärmen vor einem Ligaspiel gg. OHV Löwen",
+   "cats": [
+    "Ayase Ueda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ayase Ueda"
+    ]
+   ],
+   "photoKey": "ayaseuedafrontpriormatchcerclevsohv",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ayase Ueda\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "453 x 1490: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Go Ahead Eagles - Feyenoord - 53679351240 (Ayase Ueda 02).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda_02).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda_02%29.jpg/500px-Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda_02%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1953,
+    "h": 2932,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Go_Ahead_Eagles_-_Feyenoord_-_53679351240_%28Ayase_Ueda_02%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2024-04-25 19:35:23",
+   "object": "Go Ahead Eagles - Feyenoord - 53679351240 (Ayase Ueda 02)",
+   "desc": "Deventer, donderdag 25 April 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Feyenoord, einduitslag 1-3 (1-2)",
+   "cats": [
+    "Ayase Ueda",
+    "Go Ahead Eagles v Feyenoord, 25 April 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ayase Ueda"
+    ]
+   ],
+   "photoKey": "goaheadeaglesfeyenoord53679351240ayaseueda02",
+   "photoNumber": "53679351240",
+   "passed": [
+    "in his own category \"Ayase Ueda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1953 x 2932: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.217,
+     "sharp": 352,
+     "quality": null,
+     "lum": 75,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 273
+    },
+    "face": {
+     "x": 0.3551909625530243,
+     "y": 0.2078770101070404,
+     "w": 0.546891450881958,
+     "h": 0.3641104996204376,
+     "conf": 0.8187509775161743
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:46:18.842Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:05:43.813Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ayase ueda\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T06:46:45.452Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:26.889Z"
+ }
+}

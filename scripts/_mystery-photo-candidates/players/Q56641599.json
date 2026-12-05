@@ -1,0 +1,347 @@
+{
+ "id": "Q56641599",
+ "name": "Max Aarons",
+ "era": "playing now",
+ "rank": 3781,
+ "category": "Max Aarons",
+ "categoriesOnRecord": [
+  "Max Aarons"
+ ],
+ "p18": [
+  "Max Aarons 2021-08-07 1.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: another player's last name": 1,
+  "not a picture": 1,
+  "description: another player's last name": 1,
+  "a scene, by its text": 4,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Max Aarons"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "-2019-10-05 Carrow Road, Norwich city V Aston Villa, (score 1-5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (4).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "doubts": [
+  [
+   "Max Aarons 2021-08-07 1.jpg",
+   "description: another player's last name",
+   "james"
+  ],
+  [
+   "Norwich 2 Chelsea 3 (48616829348).jpg",
+   "depicts: also in a category of another player (\"Grant Hanley\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Norwich 2 Chelsea 3 - Max Aarons.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_-_Max_Aarons.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Norwich_2_Chelsea_3_-_Max_Aarons.jpg/500px-Norwich_2_Chelsea_3_-_Max_Aarons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 885,
+    "original": false
+   },
+   "original": {
+    "w": 650,
+    "h": 1150,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Norwich_2_Chelsea_3_-_Max_Aarons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 12:00",
+   "object": "Norwich 2 Chelsea 3 - Max Aarons",
+   "desc": "24.8.19",
+   "cats": [
+    "Max Aarons",
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Max Aarons"
+    ]
+   ],
+   "photoKey": "norwich2chelsea3maxaarons",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Max Aarons\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "650 x 1150: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.056,
+     "sharp": 62,
+     "quality": null,
+     "lum": 102,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.3904154598712921,
+     "y": 0.07039975374937057,
+     "w": 0.1637187898159027,
+     "h": 0.09247807413339615,
+     "conf": 0.9216761589050293
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Norwich 2 Chelsea 3 (48617182001).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_(48617182001).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Norwich_2_Chelsea_3_%2848617182001%29.jpg/500px-Norwich_2_Chelsea_3_%2848617182001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4167,
+    "h": 2778,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Norwich_2_Chelsea_3_%2848617182001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 13:21",
+   "object": "Norwich 2 Chelsea 3 (48617182001)",
+   "desc": "24.8.19",
+   "cats": [
+    "Max Aarons",
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwich2chelsea348617182001",
+   "photoNumber": "48617182001",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4167 x 2778: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Norwich 2 Chelsea 3 (48617333052).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_(48617333052).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Norwich_2_Chelsea_3_%2848617333052%29.jpg/500px-Norwich_2_Chelsea_3_%2848617333052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5371,
+    "h": 3581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Norwich_2_Chelsea_3_%2848617333052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 12:00",
+   "object": "Norwich 2 Chelsea 3 (48617333052)",
+   "desc": "24.8.19",
+   "cats": [
+    "Max Aarons",
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwich2chelsea348617333052",
+   "photoNumber": "48617333052",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5371 x 3581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:38:32.647Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"max aarons\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 8,
+   "a scene, by its text": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:07:52.883Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:05.058Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 5,
+   "not a picture": 1,
+   "a scene, by its text": 4,
+   "also in another person's category": 5,
+   "face: no face": 3
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:47:54.062Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:27:37.639Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56641599 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 3,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T20:30:13.686Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:37:49.530Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

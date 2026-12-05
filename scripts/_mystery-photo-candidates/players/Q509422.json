@@ -1,0 +1,637 @@
+{
+ "id": "Q509422",
+ "name": "Leon Balogun",
+ "era": "playing now",
+ "rank": 4964,
+ "category": "Leon Balogun",
+ "categoriesOnRecord": [
+  "Leon Balogun"
+ ],
+ "p18": [
+  "Leon Balogun 2010.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 10,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Leon Balogun"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Rangers Glasgow 2025 04 17 Athletic Club (Rıdvan Yılmaz).jpg",
+   "another player's whole name",
+   "ridvan yilmaz"
+  ]
+ ],
+ "doubts": [
+  [
+   "Rangers Glasgow 2025 04 17 Athletic Club.jpg",
+   "its text names another player",
+   "\"john souttar\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Leon Balogun 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leon_Balogun_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Leon_Balogun_2010.jpg/500px-Leon_Balogun_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Leon_Balogun_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Benjamin Radzun",
+   "date": "2010-07-09 12:17:32",
+   "object": "Leon Balogun 2010",
+   "desc": "German football player Leon Balogun during training of Werder Bremen.",
+   "cats": [
+    "Leon Balogun"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Leon Balogun"
+    ]
+   ],
+   "photoKey": "leonbalogun2010",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 261,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 40,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.40743666887283325,
+     "y": 0.12808072566986084,
+     "w": 0.1221655011177063,
+     "h": 0.08141976594924927,
+     "conf": 0.8317214846611023
+    },
+    "crop": {
+     "x": 0.3335,
+     "y": 0.0617,
+     "s": 0.2909,
+     "side": 349,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 24,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Leon-Balogun-2014-07.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leon-Balogun-2014-07.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Leon-Balogun-2014-07.jpg/500px-Leon-Balogun-2014-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Leon-Balogun-2014-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2014-05-18",
+   "object": "Leon-Balogun-2014-07",
+   "desc": "Leon Balogun, deutsch-nigerianischer Fußballspieler",
+   "cats": [
+    "Leon Balogun",
+    "Men's association football players of 1. FSV Mainz 05"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leon Balogun"
+    ]
+   ],
+   "photoKey": "leonbalogun201407",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leon Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1500 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.384,
+     "sharp": 993,
+     "quality": null,
+     "lum": 106,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 237
+    },
+    "face": {
+     "x": 0.0600077360868454,
+     "y": 0.3720288574695587,
+     "w": 0.47400254011154175,
+     "h": 0.35526224970817566,
+     "conf": 0.6732526421546936
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Leon Balogun.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Leon_Balogun.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Leon_Balogun.JPG/500px-Leon_Balogun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 559,
+    "original": false
+   },
+   "original": {
+    "w": 1146,
+    "h": 1281,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Leon_Balogun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ina96",
+   "date": "2010-05-29",
+   "object": "Leon Balogun",
+   "desc": "Leon Balogun im Niedersachsenstadion",
+   "cats": [
+    "Leon Balogun"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leon Balogun"
+    ]
+   ],
+   "photoKey": "leonbalogun",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leon Balogun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1146 x 1281: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.393,
+     "sharp": 421,
+     "quality": null,
+     "lum": 112,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 148
+    },
+    "face": {
+     "x": 0,
+     "y": 0.26156479120254517,
+     "w": 0.29610976576805115,
+     "h": 0.264941930770874,
+     "conf": 0.6646460294723511
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "BHA v FC Nantes pre season 03 08 2018-165 (42044060160).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_v_FC_Nantes_pre_season_03_08_2018-165_(42044060160).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/BHA_v_FC_Nantes_pre_season_03_08_2018-165_%2842044060160%29.jpg/500px-BHA_v_FC_Nantes_pre_season_03_08_2018-165_%2842044060160%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 4999,
+    "h": 3294,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/BHA_v_FC_Nantes_pre_season_03_08_2018-165_%2842044060160%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:28",
+   "object": "BHA v FC Nantes pre season 03 08 2018-165 (42044060160)",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-165.jpg",
+   "cats": [
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018",
+    "Leon Balogun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bhavfcnantespreseason0308201816542044060160",
+   "photoNumber": "42044060160",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4999 x 3294: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "BHA v FC Nantes pre season 03 08 2018-168 (43852522421).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_v_FC_Nantes_pre_season_03_08_2018-168_(43852522421).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/BHA_v_FC_Nantes_pre_season_03_08_2018-168_%2843852522421%29.jpg/500px-BHA_v_FC_Nantes_pre_season_03_08_2018-168_%2843852522421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 313,
+    "original": false
+   },
+   "original": {
+    "w": 5211,
+    "h": 3257,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/BHA_v_FC_Nantes_pre_season_03_08_2018-168_%2843852522421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:28",
+   "object": "BHA v FC Nantes pre season 03 08 2018-168 (43852522421)",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-168.jpg",
+   "cats": [
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018",
+    "Leon Balogun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bhavfcnantespreseason0308201816843852522421",
+   "photoNumber": "43852522421",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5211 x 3257: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "BHA v FC Nantes pre season 03 08 2018-170 (29983117408).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_v_FC_Nantes_pre_season_03_08_2018-170_(29983117408).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/BHA_v_FC_Nantes_pre_season_03_08_2018-170_%2829983117408%29.jpg/500px-BHA_v_FC_Nantes_pre_season_03_08_2018-170_%2829983117408%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 357,
+    "original": false
+   },
+   "original": {
+    "w": 4668,
+    "h": 3337,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/BHA_v_FC_Nantes_pre_season_03_08_2018-170_%2829983117408%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:28",
+   "object": "BHA v FC Nantes pre season 03 08 2018-170 (29983117408)",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-170.jpg",
+   "cats": [
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018",
+    "Leon Balogun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bhavfcnantespreseason0308201817029983117408",
+   "photoNumber": "29983117408",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4668 x 3337: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "BHA v FC Nantes pre season 03 08 2018-171 (43804454632).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_v_FC_Nantes_pre_season_03_08_2018-171_(43804454632).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/BHA_v_FC_Nantes_pre_season_03_08_2018-171_%2843804454632%29.jpg/500px-BHA_v_FC_Nantes_pre_season_03_08_2018-171_%2843804454632%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 4781,
+    "h": 3161,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/BHA_v_FC_Nantes_pre_season_03_08_2018-171_%2843804454632%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:28",
+   "object": "BHA v FC Nantes pre season 03 08 2018-171 (43804454632)",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-171.jpg",
+   "cats": [
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018",
+    "Leon Balogun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bhavfcnantespreseason0308201817143804454632",
+   "photoNumber": "43804454632",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4781 x 3161: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "BHA v FC Nantes pre season 03 08 2018-242 (43135198134).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_v_FC_Nantes_pre_season_03_08_2018-242_(43135198134).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/BHA_v_FC_Nantes_pre_season_03_08_2018-242_%2843135198134%29.jpg/500px-BHA_v_FC_Nantes_pre_season_03_08_2018-242_%2843135198134%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/BHA_v_FC_Nantes_pre_season_03_08_2018-242_%2843135198134%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:31",
+   "object": "BHA v FC Nantes pre season 03 08 2018-242 (43135198134)",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-242.jpg",
+   "cats": [
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018",
+    "Leon Balogun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bhavfcnantespreseason0308201824243135198134",
+   "photoNumber": "43135198134",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:54:04.869Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"leon balogun\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 11
+  },
+  "added": 0,
+  "at": "2026-12-04T06:22:35.005Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:56.070Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 1,
+   "face: soft or blurred face": 2,
+   "face: profile: not facing the camera": 3
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:48:32.402Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:29:59.163Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q509422 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 2
+  },
+  "added": 5,
+  "at": "2026-12-04T20:55:33.200Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:38:48.586Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 1,
+  "clean": 0,
+  "best": "Leon Balogun 2010.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

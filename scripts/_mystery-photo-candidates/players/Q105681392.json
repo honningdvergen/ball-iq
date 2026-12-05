@@ -1,0 +1,118 @@
+{
+ "id": "Q105681392",
+ "name": "Alejandro Balde",
+ "era": "playing now",
+ "rank": 1634,
+ "category": "Alejandro Balde",
+ "categoriesOnRecord": [
+  "Alejandro Balde"
+ ],
+ "p18": [
+  "Esapana-inglaterra-74 (48899354493).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alejandro Balde"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Karamoko Dembele 2019.jpg",
+   "another player's last name",
+   "dembele"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:53:23.289Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:59:38.135Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alejandro balde\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T05:41:29.849Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:29:06.754Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 3,
+   "dated outside his playing years ±1": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:02:43.012Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q105681392 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:15:15.367Z"
+ }
+}

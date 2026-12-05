@@ -1,0 +1,236 @@
+{
+ "id": "Q83329",
+ "name": "Nílton Santos",
+ "era": "everyone else",
+ "rank": 964,
+ "category": "Nílton Santos",
+ "categoriesOnRecord": [
+  "Nílton Santos"
+ ],
+ "p18": [
+  "Nilton Santos 1 (1956).tif"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's last name": 2,
+  "art, by its name": 5,
+  "licence or author": 4,
+  "under 400 px, or very wide": 2,
+  "dated before he was 15": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nílton Santos"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Bebeto de Freitas e Renan Calheiros.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Carnaval 2002-Vila Isabel (48138111501).jpg",
+   "another player's last name",
+   "vila"
+  ],
+  [
+   "Djalma Santos, Gilmar Dos Santos Neves y Nilton Santos (Brasil) - El Gráfico 2062 (cropped) - 3.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Djalma Santos, Gilmar Dos Santos Neves y Nilton Santos (Brasil) - El Gráfico 2062.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Nilton Santos e Lula (Det).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Nilton Santos e Lula.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Santos, Castilho y Pinheiro, Estadio, 1952-04-26 (467).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 2.jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Álvarez, Williams y Santos, Estadio, 1955-09-24 (645).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Brasil - 1958.jpg",
+   "its text names another player",
+   "\"vicente feola\""
+  ],
+  [
+   "Brasil national football team before unofficial match against Malmö FF in 1960.jpg",
+   "its text names another player",
+   "\"djalma santos\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nilton Santos - 2004.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nilton_Santos_-_2004.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Nilton_Santos_-_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 475,
+    "h": 633,
+    "original": true
+   },
+   "original": {
+    "w": 475,
+    "h": 633,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Nilton_Santos_-_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Rose Brasil",
+   "date": null,
+   "object": "Nilton Santos - 2004",
+   "desc": "Nilton Santos 2004, on the occasion of a meeting with the President of Brazil, Lula.",
+   "cats": [
+    "Nílton Santos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nílton Santos"
+    ]
+   ],
+   "photoKey": "niltonsantos2004",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nílton Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "475 x 633: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:07:29.919Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:52:39.738Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q83329 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "it depicts another player too": 6,
+   "licence or author": 2,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:51:53.720Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nilton santos\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "art, by its name": 3,
+   "file name: a joining word": 8,
+   "file name: another player's last name": 7,
+   "file name: another player's whole name": 1,
+   "licence or author": 7,
+   "under 400 px, or very wide": 34,
+   "outside his category: no date, or a date outside his playing years": 12,
+   "outside his category: his whole name not in its file name or title": 126,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:09:35.365Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:03.499Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:45.435Z"
+ }
+}

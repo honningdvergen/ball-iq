@@ -1,0 +1,205 @@
+{
+ "id": "Q215358",
+ "name": "Lucas Neill",
+ "era": "everyone else",
+ "rank": 829,
+ "category": "Lucas Neill",
+ "categoriesOnRecord": [
+  "Lucas Neill"
+ ],
+ "p18": [
+  "Lucas Neill.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 1,
+  "art, by its text or categories": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lucas Neill"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Lucas Neil vs Stoke City.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Michael Owen Johnny Heitinga 2.jpg",
+   "another player's whole name",
+   "michael owen"
+  ],
+  [
+   "Michael Owen vs Everton 2009.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Michael Owen vs Johnny Heitinga.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Thea Slatyer and Lucas Neill (6210437573).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Thea Slatyer and Lucas Neill (6210437577).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lucas Neill.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Neill.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lucas_Neill.jpg/500px-Lucas_Neill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 577,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 887,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Lucas_Neill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "David Luu from Sydney, Australia",
+   "date": "2007-06-02 19:58",
+   "object": "Lucas Neill",
+   "desc": "",
+   "cats": [
+    "Lucas Neill",
+    "Sportspeople with hand over heart"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lucas Neill"
+    ]
+   ],
+   "photoKey": "lucasneill",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "768 x 887: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -41,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.434,
+     "sharp": 642,
+     "quality": null,
+     "lum": 144,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 137
+    },
+    "face": {
+     "x": 0.32914668321609497,
+     "y": 0.14483502507209778,
+     "w": 0.2730633616447449,
+     "h": 0.236575186252594,
+     "conf": 0.8564381003379822
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:59:21.143Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:16:01.404Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q215358 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:41:01.498Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lucas neill\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:58:22.955Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:45.624Z"
+ }
+}

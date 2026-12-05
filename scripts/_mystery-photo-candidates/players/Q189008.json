@@ -1,0 +1,459 @@
+{
+ "id": "Q189008",
+ "name": "Konstantin Zyryanov",
+ "era": "stopped in 2015 or later",
+ "rank": 937,
+ "category": "Konstantin Zyryanov",
+ "categoriesOnRecord": [
+  "Konstantin Zyryanov"
+ ],
+ "p18": [
+  "Konstantin Zyryanov 2022.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "licence or author": 2,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Konstantin Zyryanov"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "FC Zenit Saint Petersburg vs. FC Lokomotiv Moscow 12.09.2026 7.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. FC Lokomotiv Moscow 12.09.2026 8.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Konstantin Zyryanov 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Konstantin_Zyryanov_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Konstantin_Zyryanov_2022.jpg/500px-Konstantin_Zyryanov_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 548,
+    "original": false
+   },
+   "original": {
+    "w": 554,
+    "h": 607,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Konstantin_Zyryanov_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2022-07-08",
+   "object": "Konstantin Zyryanov 2022",
+   "desc": "Связка Кержаков — Аршавин, тактичный Романцев и не только. Фоторепортаж с матча легенд «Зенита» и «Спартака»",
+   "cats": [
+    "Konstantin Zyryanov",
+    "Match of legends FC Zenit vs. FC Spartak, 8 July 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Konstantin Zyryanov"
+    ]
+   ],
+   "photoKey": "konstantinzyryanov2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "554 x 607: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.126,
+     "sharp": 1181,
+     "quality": null,
+     "lum": 83,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 135
+    },
+    "face": {
+     "x": 0.3644830286502838,
+     "y": 0.12182939797639847,
+     "w": 0.2696501910686493,
+     "h": 0.24602293968200684,
+     "conf": 0.8662621378898621
+    },
+    "crop": {
+     "x": 0.2092,
+     "y": 0,
+     "s": 0.642,
+     "side": 356,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "ZyryanovK.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:ZyryanovK.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/ZyryanovK.JPG/500px-ZyryanovK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 881,
+    "original": false
+   },
+   "original": {
+    "w": 645,
+    "h": 1137,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/ZyryanovK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "15 August 2009",
+   "object": "ZyryanovK",
+   "desc": "Konstantin Zyryanov as a player of FC Zenit St. Petersburg",
+   "cats": [
+    "Konstantin Zyryanov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantin Zyryanov"
+    ]
+   ],
+   "photoKey": "zyryanovk",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantin Zyryanov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "645 x 1137: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.177,
+     "sharp": 106,
+     "quality": null,
+     "lum": 112,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.40870293974876404,
+     "y": 0.1708562821149826,
+     "w": 0.24264851212501526,
+     "h": 0.1377192884683609,
+     "conf": 0.8860545754432678
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Zyryanov.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Zyryanov.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Zyryanov.JPG/500px-Zyryanov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 528,
+    "h": 771,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Zyryanov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "15 August 2009",
+   "object": "Zyryanov",
+   "desc": "Konstantin Zyryanov in action for FC Zenit St. Petersburg",
+   "cats": [
+    "Konstantin Zyryanov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantin Zyryanov"
+    ]
+   ],
+   "photoKey": "zyryanov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantin Zyryanov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "528 x 771: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.258,
+     "sharp": 73,
+     "quality": null,
+     "lum": 175,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 146
+    },
+    "face": {
+     "x": 0.5375120639801025,
+     "y": 0.14305128157138824,
+     "w": 0.29152941703796387,
+     "h": 0.19969098269939423,
+     "conf": 0.7465575337409973
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Konstantin Zyryanov in 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Konstantin_Zyryanov_in_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Konstantin_Zyryanov_in_2022.jpg/500px-Konstantin_Zyryanov_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 550,
+    "original": false
+   },
+   "original": {
+    "w": 570,
+    "h": 627,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Konstantin_Zyryanov_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-09-02",
+   "object": "Konstantin Zyryanov in 2022",
+   "desc": "Радость Филимонова, приз для Онопко, Романцев и Тихонов с кубком. «Спартак» победил «Зенит» в Матче легенд",
+   "cats": [
+    "Konstantin Zyryanov",
+    "Match of legends FC Spartak vs. FC Zenit, 2 September 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Konstantin Zyryanov"
+    ]
+   ],
+   "photoKey": "konstantinzyryanovin2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Konstantin Zyryanov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "570 x 627: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Zenit-Pekin (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Pekin_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Zenit-Pekin_%281%29.jpg/500px-Zenit-Pekin_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 716,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Zenit-Pekin_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-03-04 19:42:19",
+   "object": "Zenit-Pekin (1)",
+   "desc": "04.03.2015. Турция, Белек. Товарищеский матч «Зенит»-2 - «Пекин Баси»",
+   "cats": [
+    "Konstantin Zyryanov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zenitpekin1",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "768 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:05:10.078Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q189008 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:49:09.698Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:11:08.181Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Konstantin Zyryanov 2022.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"konstantin zyryanov\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:04:27.051Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:29:50.008Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 7,
+   "also in another person's category": 4,
+   "licence or author": 2,
+   "under 400 px, or very wide": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:50:35.798Z",
+  "sharpFloor": 300
+ }
+}

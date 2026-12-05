@@ -1,0 +1,508 @@
+{
+ "id": "Q218063",
+ "name": "Phil Neville",
+ "era": "everyone else",
+ "rank": 1524,
+ "category": "Phil Neville",
+ "categoriesOnRecord": [
+  "Phil Neville"
+ ],
+ "p18": [
+  "Phil Neville Bohemians V Everton (43 of 51).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 9,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 15,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Phil Neville"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "1999 FA Cup Final Scholes goal celeb (cropped).jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "1999 FA Cup Final Scholes goal celeb.jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "MIA-NSH Phil Neville with Inter Subs (Neville cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "MIA-NSH Phil Neville with Inter Subs.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Pablo Daniel Osvaldo with Phil Neville.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Phil Neville & Jack Whitehall (14113589710).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Phil Neville & Lucy Bronze (Women's World Cup 2019).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Phil Neville & Olly Murs (14114371299).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Phil Neville & Olly Murs (14300494114).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Phil Neville, Phil Dowd & Louis Tomlinson (14091483109).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "University of Salford Fashion students design work presented in a catwalk show at Hotel Football, attended by Gary & Phil Neville, Ryan Giggs, Nicky Butt, Paul Scholes (Class of 92) during the Salford City FC 75th Anniversary Dinner.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Phil neville.jpg",
+   "description: another player's last name",
+   "john"
+  ],
+  [
+   "Fizzer.jpg",
+   "its text names another player",
+   "\"ryan giggs\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Phil Neville Bohemians V Everton (43 of 51).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phil_Neville_Bohemians_V_Everton_(43_of_51).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Phil_Neville_Bohemians_V_Everton_%2843_of_51%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 430,
+    "h": 645,
+    "original": true
+   },
+   "original": {
+    "w": 430,
+    "h": 645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Phil_Neville_Bohemians_V_Everton_%2843_of_51%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "The Bohs",
+   "date": "2011-08-16 16:41:51",
+   "object": "Phil Neville Bohemians V Everton (43 of 51)",
+   "desc": "Phil Neville of Everton.",
+   "cats": [
+    "Bohemian FC v Everton, 15 August 2011",
+    "Phil Neville"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Phil Neville"
+    ]
+   ],
+   "photoKey": "philnevillebohemiansveverton43of51",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "430 x 645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Phil Neville.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phil_Neville.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Phil_Neville.jpg/500px-Phil_Neville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Phil_Neville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ingy The Wingy",
+   "date": "0/07/2009",
+   "object": "Phil Neville",
+   "desc": "Everton FC midfielder Phil Neville during the warm up at Gigg Lane, home of Bury Football Club prior to the Bury vs. Everton friendly game. Friday 10th July 2009",
+   "cats": [
+    "Bury v Everton, 10 July 2009",
+    "Phil Neville",
+    "Sports warm-ups"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Phil Neville"
+    ]
+   ],
+   "photoKey": "philneville",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Phil Neville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "768 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Phil Neville 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phil_Neville_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Phil_Neville_2019.jpg/500px-Phil_Neville_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1888,
+    "h": 2516,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Phil_Neville_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2019-06-01 15:12",
+   "object": "Phil Neville 2019",
+   "desc": "England Women 0 New Zealand Women 1 01 06 2019-1360.jpg",
+   "cats": [
+    "England vs New Zealand, 1 June 2019",
+    "Phil Neville"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Phil Neville"
+    ]
+   ],
+   "photoKey": "philneville2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Phil Neville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1888 x 2516: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 12,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.12,
+     "sharp": 615,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.577,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 288
+    },
+    "face": {
+     "x": 0.2488810122013092,
+     "y": 0.22438888251781464,
+     "w": 0.5765396356582642,
+     "h": 0.4328111410140991,
+     "conf": 0.7505024075508118
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0115,
+     "s": 1,
+     "side": 1888,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Phil Neville, Wigan Athletic v Everton, 30th January 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phil_Neville,_Wigan_Athletic_v_Everton,_30th_January_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Phil_Neville%2C_Wigan_Athletic_v_Everton%2C_30th_January_2010.jpg/500px-Phil_Neville%2C_Wigan_Athletic_v_Everton%2C_30th_January_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 371,
+    "original": false
+   },
+   "original": {
+    "w": 907,
+    "h": 673,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Phil_Neville%2C_Wigan_Athletic_v_Everton%2C_30th_January_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Dan Farrimond",
+   "date": "2007-09-30 18:53:59",
+   "object": "Phil Neville, Wigan Athletic v Everton, 30th January 2010",
+   "desc": "en:Phil Neville of en:Everton F.C.",
+   "cats": [
+    "Phil Neville"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Phil Neville"
+    ]
+   ],
+   "photoKey": "philnevillewiganathleticveverton30thjanuary2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Phil Neville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "907 x 673: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Phil Neville 20181009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phil_Neville_20181009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Phil_Neville_20181009.jpg/500px-Phil_Neville_20181009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Phil_Neville_20181009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "EL Loko",
+   "date": "2018-10",
+   "object": "Phil Neville 20181009",
+   "desc": "Phil Neville after the game vs Australia on 9 October 2018",
+   "cats": [
+    "England women vs Australia, 9 October, 2018",
+    "People being interviewed",
+    "Phil Neville"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Phil Neville"
+    ]
+   ],
+   "photoKey": "philneville20181009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Phil Neville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.15,
+     "sharp": 407,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.3871014416217804,
+     "y": 0.429655522108078,
+     "w": 0.2131037414073944,
+     "h": 0.32001355290412903,
+     "conf": 0.8600689172744751
+    },
+    "crop": {
+     "x": 0.2059,
+     "y": 0.1691,
+     "s": 0.5074,
+     "side": 609,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 21,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:32:52.799Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:35:06.155Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Phil Neville 2019.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q218063 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:27:07.076Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:16.729Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "already in his lists": 1,
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:17.181Z"
+ }
+}

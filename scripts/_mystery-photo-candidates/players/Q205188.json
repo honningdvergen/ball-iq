@@ -1,0 +1,346 @@
+{
+ "id": "Q205188",
+ "name": "Nicolás Burdisso",
+ "era": "stopped in 2015 or later",
+ "rank": 1324,
+ "category": "Nicolás Burdisso",
+ "categoriesOnRecord": [
+  "Nicolás Burdisso"
+ ],
+ "p18": [
+  "Marcos Rojo (L), Nicolás Burdisso (M), Angel di Maria (R) – Portugal vs. Argentina, 9th February 2011 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nicolás Burdisso"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Marcos Rojo (L), Nicolás Burdisso (M), Angel di Maria (R) – Portugal vs. Argentina, 9th February 2011 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Marcos Rojo (L), Nicolás Burdisso (M), Angel di Maria (R) – Portugal vs. Argentina, 9th February 2011.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Nicolás Burdisso – Portugal vs. Argentina, 9th February 2011 (1) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Nicolás Burdisso – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Rosi, Tachtisidis, Taddei, Bradley, Pjanić, Burdisso, Lopez (cropped).jpg",
+   "another player's last name",
+   "taddei"
+  ],
+  [
+   "Rosi, Tachtisidis, Taddei, Bradley, Pjanić, Burdisso, Lopez.jpg",
+   "another player's last name",
+   "taddei"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nicolás Burdisso - 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Burdisso_-_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Nicol%C3%A1s_Burdisso_-_2011.jpg/500px-Nicol%C3%A1s_Burdisso_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 533,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 550,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Nicol%C3%A1s_Burdisso_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2011-02-09 21:59:14",
+   "object": "Nicolás Burdisso - 2011",
+   "desc": "Nicolás Burdisso",
+   "cats": [
+    "Nicolás Burdisso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolás Burdisso"
+    ]
+   ],
+   "photoKey": "nicolasburdisso2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolás Burdisso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "516 x 550: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.241,
+     "sharp": 135,
+     "quality": null,
+     "lum": 107,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 212
+    },
+    "face": {
+     "x": 0.21518665552139282,
+     "y": 0.28518104553222656,
+     "w": 0.42404377460479736,
+     "h": 0.39787042140960693,
+     "conf": 0.8396829962730408
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Nicolas Burdisso Argentina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Burdisso_Argentina.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nicolas_Burdisso_Argentina.jpg/500px-Nicolas_Burdisso_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Nicolas_Burdisso_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "sdhansay",
+   "date": "2010-07-03 16:46",
+   "object": "Nicolas Burdisso Argentina",
+   "desc": "Nicolás Burdisso",
+   "cats": [
+    "2010 FIFA World Cup Match 59, Argentina v Germany",
+    "Nicolás Burdisso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolás Burdisso"
+    ]
+   ],
+   "photoKey": "nicolasburdissoargentina",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolás Burdisso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Nicolás Burdisso practice Wrigley Field.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Burdisso_practice_Wrigley_Field.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Nicol%C3%A1s_Burdisso_practice_Wrigley_Field.jpg/500px-Nicol%C3%A1s_Burdisso_practice_Wrigley_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Nicol%C3%A1s_Burdisso_practice_Wrigley_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2012-07-22 14:22:10",
+   "object": "Nicolás Burdisso practice Wrigley Field",
+   "desc": "Nicolás Burdisso in Chicago, July 2012.",
+   "cats": [
+    "A.S. Roma vs Zagłębie Lubin (July 22, 2012)",
+    "AS Roma team jerseys (Kappa)",
+    "Action shots at Wrigley Field",
+    "Nicolás Burdisso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolás Burdisso"
+    ]
+   ],
+   "photoKey": "nicolasburdissopracticewrigleyfield",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolás Burdisso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 10,
+     "quality": null,
+     "lum": 111,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 25
+    },
+    "face": {
+     "x": 0.5481244325637817,
+     "y": 0.2220471054315567,
+     "w": 0.05030226707458496,
+     "h": 0.06704549491405487,
+     "conf": 0.6395208239555359
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:23:38.350Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:21:14.150Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q205188 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:16:05.016Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nicolas burdisso\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:31:19.344Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:15.345Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:03:41.891Z",
+  "sharpFloor": 300
+ }
+}

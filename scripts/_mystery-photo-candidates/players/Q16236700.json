@@ -1,0 +1,1244 @@
+{
+ "id": "Q16236700",
+ "name": "Ryan Christie",
+ "era": "playing now",
+ "rank": 4599,
+ "category": "Ryan Christie",
+ "categoriesOnRecord": [
+  "Ryan Christie"
+ ],
+ "p18": [
+  "Ryan Christie Scotland v Bolivia 6 June 2026-33.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 9,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryan Christie"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Edouard Goldson.jpg",
+   "another player's last name",
+   "edouard"
+  ],
+  [
+   "First Minister meets with Scottish National Football Team - 55168603663.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Marcus Tavernier and Ryan Christie 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (04).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (10).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (15).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (16).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Robson Matheus Scotland v Bolivia 6 June 2026-82.jpg",
+   "another player's last name",
+   "robson"
+  ],
+  [
+   "Ryan Christie and Will Dennis 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Christie and Will Dennis 27122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Timothy Castagne and Ryan Christie 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fulham Corner-Kick 09052026 (1).jpg",
+   "its text names another player",
+   "\"emile smith rowe\""
+  ],
+  [
+   "Rangers v Celtic 2982021 - 51411759880.jpg",
+   "depicts: also in a category of another player (\"Borna Barišić\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ryan Christie Scotland v Bolivia 6 June 2026-33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_Scotland_v_Bolivia_6_June_2026-33.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ryan_Christie_Scotland_v_Bolivia_6_June_2026-33.jpg/500px-Ryan_Christie_Scotland_v_Bolivia_6_June_2026-33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ryan_Christie_Scotland_v_Bolivia_6_June_2026-33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 15:39:41",
+   "object": "Ryan Christie Scotland v Bolivia 6 June 2026-33",
+   "desc": "Ryan Christie during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Ryan Christie",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristiescotlandvbolivia6june202633",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.154,
+     "sharp": 1964,
+     "quality": null,
+     "lum": 163,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.42524850368499756,
+     "y": 0.20169413089752197,
+     "w": 0.3343312740325928,
+     "h": 0.22288751602172852,
+     "conf": 0.8666031956672668
+    },
+    "crop": {
+     "x": 0.1351,
+     "y": 0.02,
+     "s": 0.796,
+     "side": 2653,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ryan Christie (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ryan_Christie_%28cropped%29.jpg/500px-Ryan_Christie_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 724,
+    "original": false
+   },
+   "original": {
+    "w": 843,
+    "h": 1220,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ryan_Christie_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jim Easton",
+   "date": "2021-08-29 13:15:17",
+   "object": "Ryan Christie (cropped)",
+   "desc": "Rangers 1 Celtic 0",
+   "cats": [
+    "Rangers v Celtic, 29 August 2021",
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristie",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "843 x 1220: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.276,
+     "sharp": 183,
+     "quality": null,
+     "lum": 117,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 210
+    },
+    "face": {
+     "x": 0.1891297996044159,
+     "y": 0.20267841219902039,
+     "w": 0.41916075348854065,
+     "h": 0.2894322872161865,
+     "conf": 0.795646071434021
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ryan Christie 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ryan_Christie_09052026_%281%29.jpg/500px-Ryan_Christie_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 768,
+    "original": false
+   },
+   "original": {
+    "w": 2335,
+    "h": 3586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ryan_Christie_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:16:41",
+   "object": "Ryan Christie 09052026 (1)",
+   "desc": "Ryan Christie during the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristie090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2335 x 3586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.474,
+     "sharp": 244,
+     "quality": null,
+     "lum": 122,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.41457557678222656,
+     "y": 0.07412398606538773,
+     "w": 0.23482376337051392,
+     "h": 0.15286952257156372,
+     "conf": 0.6158254146575928
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ryan Christie 09052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_09052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ryan_Christie_09052026_%282%29.jpg/500px-Ryan_Christie_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 587,
+    "original": false
+   },
+   "original": {
+    "w": 2679,
+    "h": 3144,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Ryan_Christie_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:41:51",
+   "object": "Ryan Christie 09052026 (2)",
+   "desc": "Ryan Christie leaving the pitch after being sent-off during the ongoing match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristie090520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2679 x 3144: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.216,
+     "sharp": 18,
+     "quality": null,
+     "lum": 135,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 131
+    },
+    "face": {
+     "x": 0.39792853593826294,
+     "y": 0.2049359232187271,
+     "w": 0.2618439793586731,
+     "h": 0.22300316393375397,
+     "conf": 0.7388147115707397
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ryan Christie Bournemouth (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_Bournemouth_(cropped).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ryan_Christie_Bournemouth_%28cropped%29.png/500px-Ryan_Christie_Bournemouth_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 792,
+    "h": 1050,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ryan_Christie_Bournemouth_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "AFC Bournemouth",
+   "date": "2023-11-10",
+   "object": "Ryan Christie Bournemouth (cropped)",
+   "desc": "Ryan Christie interview Bournemouth",
+   "cats": [
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristiebournemouth",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "792 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.069,
+     "sharp": 676,
+     "quality": null,
+     "lum": 66,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 329
+    },
+    "face": {
+     "x": 0.2697518467903137,
+     "y": 0.3312385082244873,
+     "w": 0.6575977206230164,
+     "h": 0.4958675503730774,
+     "conf": 0.7810062170028687
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Ryan Christie Bournemouth.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_Bournemouth.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ryan_Christie_Bournemouth.png/500px-Ryan_Christie_Bournemouth.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 325,
+    "original": false
+   },
+   "original": {
+    "w": 2940,
+    "h": 1912,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ryan_Christie_Bournemouth.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "AFC Bournemouth",
+   "date": "2023-11-10",
+   "object": "Ryan Christie Bournemouth",
+   "desc": "Ryan Christie interview Bournemouth",
+   "cats": [
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristiebournemouth",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2940 x 1912: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.069,
+     "sharp": 335,
+     "quality": null,
+     "lum": 41,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.25851303339004517,
+     "y": 0.24962133169174194,
+     "w": 0.1796056032180786,
+     "h": 0.2762336730957031,
+     "conf": 0.9014307260513306
+    },
+    "crop": {
+     "x": 0.1175,
+     "y": 0.0244,
+     "s": 0.4276,
+     "side": 1257,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 3
+   }
+  },
+  {
+   "order": 7,
+   "file": "Ryan Christie Scotland v Bolivia 6 June 2026-112.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_Scotland_v_Bolivia_6_June_2026-112.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Ryan_Christie_Scotland_v_Bolivia_6_June_2026-112.jpg/500px-Ryan_Christie_Scotland_v_Bolivia_6_June_2026-112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Ryan_Christie_Scotland_v_Bolivia_6_June_2026-112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 16:36:07",
+   "object": "Ryan Christie Scotland v Bolivia 6 June 2026-112",
+   "desc": "Ryan Christie during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Ryan Christie",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristiescotlandvbolivia6june2026112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.056,
+     "sharp": 363,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.5507676005363464,
+     "y": 0.1714133769273758,
+     "w": 0.11529785394668579,
+     "h": 0.07689160108566284,
+     "conf": 0.7534652352333069
+    },
+    "crop": {
+     "x": 0.4619,
+     "y": 0.1088,
+     "s": 0.2745,
+     "side": 915,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 1
+   }
+  },
+  {
+   "order": 8,
+   "file": "Ryan Christie Scotland v Bolivia 6 June 2026-122.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_Scotland_v_Bolivia_6_June_2026-122.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ryan_Christie_Scotland_v_Bolivia_6_June_2026-122.jpg/500px-Ryan_Christie_Scotland_v_Bolivia_6_June_2026-122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ryan_Christie_Scotland_v_Bolivia_6_June_2026-122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 16:44:19",
+   "object": "Ryan Christie Scotland v Bolivia 6 June 2026-122",
+   "desc": "Ryan Christie during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Ryan Christie",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristiescotlandvbolivia6june2026122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.209,
+     "sharp": 616,
+     "quality": null,
+     "lum": 103,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.4129040837287903,
+     "y": 0.1155705600976944,
+     "w": 0.12289106845855713,
+     "h": 0.08191114664077759,
+     "conf": 0.8064260482788086
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Ryan Christie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ryan_Christie.jpg/500px-Ryan_Christie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1045,
+    "original": false
+   },
+   "original": {
+    "w": 1552,
+    "h": 3244,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ryan_Christie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Timmy96",
+   "date": "2025-12-27 15:54:46",
+   "object": "Ryan Christie",
+   "desc": "Ryan Christie warming up at half-time between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristie",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1552 x 3244: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.206,
+     "sharp": 218,
+     "quality": null,
+     "lum": 121,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 134
+    },
+    "face": {
+     "x": 0.3537324070930481,
+     "y": 0.10565373301506042,
+     "w": 0.2685054540634155,
+     "h": 0.12843933701515198,
+     "conf": 0.8839689493179321
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Ryan Christie 09052026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_09052026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ryan_Christie_09052026_%283%29.jpg/500px-Ryan_Christie_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ryan_Christie_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:41:55",
+   "object": "Ryan Christie 09052026 (3)",
+   "desc": "Ryan Christie leaving the pitch after being sent-off during the ongoing match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristie090520263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.187,
+     "sharp": 132,
+     "quality": null,
+     "lum": 119,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.368625283241272,
+     "y": 0.24736346304416656,
+     "w": 0.17644786834716797,
+     "h": 0.2353328913450241,
+     "conf": 0.6590099334716797
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Ryan Christie 27122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_27122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ryan_Christie_27122025_%281%29.jpg/500px-Ryan_Christie_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ryan_Christie_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 14:46:50",
+   "object": "Ryan Christie 27122025 (1)",
+   "desc": "Ryan Christie warming up prior to the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristie271220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.598,
+     "sharp": 30,
+     "quality": null,
+     "lum": 125,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.24454259872436523,
+     "y": 0.2634536027908325,
+     "w": 0.12392494082450867,
+     "h": 0.1652127504348755,
+     "conf": 0.8228312134742737
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Ryan Christie 27122025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_27122025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ryan_Christie_27122025_%282%29.jpg/500px-Ryan_Christie_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Ryan_Christie_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 15:54:46",
+   "object": "Ryan Christie 27122025 (2)",
+   "desc": "Ryan Christie warming up at half-time between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristie271220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.193,
+     "sharp": 24,
+     "quality": null,
+     "lum": 126,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.4903562366962433,
+     "y": 0.15906895697116852,
+     "w": 0.08544006943702698,
+     "h": 0.11389254033565521,
+     "conf": 0.8347952365875244
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Ryan Christie 27122025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_27122025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ryan_Christie_27122025_%283%29.jpg/500px-Ryan_Christie_27122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ryan_Christie_27122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 15:54:47",
+   "object": "Ryan Christie 27122025 (3)",
+   "desc": "Ryan Christie warming up at half-time between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristie271220253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 61,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.556,
+     "sharp": 13,
+     "quality": null,
+     "lum": 114,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.30628326535224915,
+     "y": 0.22807802259922028,
+     "w": 0.07779884338378906,
+     "h": 0.10372839868068695,
+     "conf": 0.765102744102478
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Ryan Christie 27122025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_27122025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ryan_Christie_27122025_%284%29.jpg/500px-Ryan_Christie_27122025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ryan_Christie_27122025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 15:58:13",
+   "object": "Ryan Christie 27122025 (4)",
+   "desc": "Ryan Christie warming up at half-time between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Brentford v AFC Bournemouth, 27 December 2025",
+    "Ryan Christie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Christie"
+    ]
+   ],
+   "photoKey": "ryanchristie271220254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Christie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.437,
+     "sharp": 7,
+     "quality": null,
+     "lum": 93,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.11706557869911194,
+     "y": 0.18884731829166412,
+     "w": 0.05762162804603577,
+     "h": 0.0768452137708664,
+     "conf": 0.6165306568145752
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 14,
+ "at": "2026-12-03T23:46:58.795Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:24:45.499Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 14,
+  "pass": 3,
+  "clean": 1,
+  "best": "Ryan Christie Scotland v Bolivia 6 June 2026-112.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ryan christie\" filetype:bitmap filew:>499"
+  ],
+  "found": 43,
+  "removed": {
+   "already in his list, or already set aside there": 27,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 14,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:16:13.058Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:42.093Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 40,
+  "removed": {
+   "already in his lists": 27,
+   "also in another person's category": 12,
+   "face: wide": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:56:54.319Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:29:11.331Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16236700 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:52:39.157Z"
+ }
+}

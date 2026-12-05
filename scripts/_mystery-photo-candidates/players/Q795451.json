@@ -1,0 +1,240 @@
+{
+ "id": "Q795451",
+ "name": "Nacer Chadli",
+ "era": "stopped in 2015 or later",
+ "rank": 1111,
+ "category": "Nacer Chadli",
+ "categoriesOnRecord": [
+  "Nacer Chadli"
+ ],
+ "p18": [
+  "Nacer Chadli 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: its name is about a club or a place, not him": 1,
+  "description: another player's last name": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nacer Chadli"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Jan Vertonghen and Nacer Chadli vs Arsenal - 1 September 2013.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (09).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Theo Walcott vs Tottenham - 1 September 2013 01.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2017 RUS v BEL exhibition - Nacer Chadli.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Nacer Chadli - Belgium.jpg",
+   "its text names another player",
+   "\"ernst happel\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nacer Chadli 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nacer_Chadli_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nacer_Chadli_2014.jpg/500px-Nacer_Chadli_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 811,
+    "original": false
+   },
+   "original": {
+    "w": 1210,
+    "h": 1963,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Nacer_Chadli_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2014-01-04 18:17:47",
+   "object": "Nacer Chadli 2014",
+   "desc": "Nacer Chadli, Arsenal vs Tottenham, 2014.",
+   "cats": [
+    "FA Cup 2013-2014",
+    "Nacer Chadli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nacer Chadli"
+    ]
+   ],
+   "photoKey": "nacerchadli2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nacer Chadli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1210 x 1963: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.265,
+     "sharp": 208,
+     "quality": null,
+     "lum": 87,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.412321537733078,
+     "y": 0.09958440810441971,
+     "w": 0.15283825993537903,
+     "h": 0.09424371272325516,
+     "conf": 0.8733567595481873
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:14:38.141Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:07:21.784Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q795451 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T22:02:14.912Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nacer chadli\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:29.094Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:04.637Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 6,
+   "also in another person's category": 3,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 3,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:57:09.890Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "no standard-width thumbnail": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:31:59.306Z"
+ }
+}

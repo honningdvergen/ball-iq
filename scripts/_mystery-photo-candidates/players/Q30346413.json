@@ -1,0 +1,232 @@
+{
+ "id": "Q30346413",
+ "name": "Sergio Gómez",
+ "era": "playing now",
+ "rank": 3253,
+ "category": "Sergio Gómez Martín",
+ "categoriesOnRecord": [
+  "Sergio Gómez Martín"
+ ],
+ "p18": [
+  "Sergio-Gomez-2023.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sergio Gómez Martín"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Sergio Gómez Martín 2019-2-14 Espana-escocia-sub19-79 (40133186463).jpg",
+   "another player's last name",
+   "martin"
+  ],
+  [
+   "Spanish pre-match preparations - Japan vs. Spain, 2024 Summer Olympic men's association football, 2024-08-02.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Sergio Gómez in 2022.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sergio-Gomez-2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergio-Gomez-2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sergio-Gomez-2023.jpg/500px-Sergio-Gomez-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 559,
+    "h": 745,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Sergio-Gomez-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "pantkiewicz",
+   "date": "2023-07-23 21:04:56",
+   "object": "Sergio-Gomez-2023",
+   "desc": "Tokyo National Stadium",
+   "cats": [
+    "Sergio Gómez Martín",
+    "Yokohama F. Marinos vs Manchester City, 23 July 2023"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sergio Gómez Martín"
+    ]
+   ],
+   "photoKey": "sergiogomez2023",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "559 x 745: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 78,
+     "quality": null,
+     "lum": 118,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 129
+    },
+    "face": {
+     "x": 0.40653908252716064,
+     "y": 0.15811878442764282,
+     "w": 0.2578763961791992,
+     "h": 0.19365358352661133,
+     "conf": 0.9375157952308655
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:42:04.516Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:46:00.690Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sergio gomez\" filetype:bitmap filew:>499",
+   "\"sergio gomez martin\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 1,
+   "a scene, by its name": 2,
+   "file name: another player's last name": 7,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "outside his category: his whole name not in its file name or title": 9,
+   "outside his category: no football word in its categories or text": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:59:46.758Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:46.616Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:51:17.574Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: smallFace": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:26:47.647Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q30346413 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:23:38.547Z"
+ }
+}

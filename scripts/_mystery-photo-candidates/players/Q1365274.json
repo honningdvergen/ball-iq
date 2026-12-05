@@ -1,0 +1,145 @@
+{
+ "id": "Q1365274",
+ "name": "Tetsuji Hashiratani",
+ "era": "everyone else",
+ "rank": 901,
+ "category": "Tetsuji Hashiratani",
+ "categoriesOnRecord": [
+  "Tetsuji Hashiratani"
+ ],
+ "p18": [],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tetsuji Hashiratani"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tetsuji Hashiratani Autograph.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tetsuji_Hashiratani_Autograph.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tetsuji_Hashiratani_Autograph.jpg/500px-Tetsuji_Hashiratani_Autograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 727,
+    "original": false
+   },
+   "original": {
+    "w": 620,
+    "h": 902,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Tetsuji_Hashiratani_Autograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Tetsuji Hashiratani",
+   "date": "2023-07-21",
+   "object": "Tetsuji Hashiratani Autograph",
+   "desc": "Tetsuji Hashiratani Autograph",
+   "cats": [
+    "Signatures of people from Japan",
+    "Tetsuji Hashiratani"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tetsuji Hashiratani"
+    ]
+   ],
+   "photoKey": "tetsujihashirataniautograph",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tetsuji Hashiratani\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "620 x 902: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:04:01.851Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:43:42.508Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1365274 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:47:22.785Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tetsuji hashiratani\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:03:42.269Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:29:32.738Z"
+ }
+}

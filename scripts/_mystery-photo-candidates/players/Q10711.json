@@ -1,0 +1,179 @@
+{
+ "id": "Q10711",
+ "name": "Manuel Almunia",
+ "era": "everyone else",
+ "rank": 1051,
+ "category": "Manuel Almunia",
+ "categoriesOnRecord": [
+  "Manuel Almunia"
+ ],
+ "p18": [
+  "AlmuniaWHU.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Almunia"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Arsenal vs Porto.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Wojciech Szczesny and Almunia warming up.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "AlmuniaWHU.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AlmuniaWHU.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/AlmuniaWHU.jpg/500px-AlmuniaWHU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 891,
+    "original": false
+   },
+   "original": {
+    "w": 665,
+    "h": 1185,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/AlmuniaWHU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Egghead06",
+   "date": "2011-10-15 14:30:39",
+   "object": "AlmuniaWHU",
+   "desc": "Arsenal goalkeeper on loan for West Ham United, October 2011",
+   "cats": [
+    "2011 in the London Borough of Newham",
+    "Boleyn Ground",
+    "Manuel Almunia",
+    "October 2011 in London"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "almuniawhu",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "665 x 1185: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:10:56.078Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q10711 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {},
+  "added": 1,
+  "at": "2026-12-04T21:57:15.744Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:14:47.439Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"manuel almunia\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:13:53.097Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:39.465Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 3,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 2,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:55:03.990Z",
+  "sharpFloor": 300
+ }
+}

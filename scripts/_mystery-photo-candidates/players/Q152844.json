@@ -1,0 +1,1755 @@
+{
+ "id": "Q152844",
+ "name": "Oliver Bierhoff",
+ "era": "everyone else",
+ "rank": 1208,
+ "category": "Oliver Bierhoff",
+ "categoriesOnRecord": [
+  "Oliver Bierhoff"
+ ],
+ "p18": [
+  "Oliver Bierhoff, Germany national football team (03).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "licence or author": 1,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oliver Bierhoff"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Beckenbauer Loew Buchwald Bierhoff 2014 2 amk.jpg",
+   "another player's last name",
+   "beckenbauer"
+  ],
+  [
+   "Beckenbauer Loew Buchwald Bierhoff 2014 amk.jpg",
+   "another player's last name",
+   "beckenbauer"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oliver Bierhoff, Germany national football team (03).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Bierhoff,_Germany_national_football_team_(03).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Oliver_Bierhoff%2C_Germany_national_football_team_%2803%29.jpg/500px-Oliver_Bierhoff%2C_Germany_national_football_team_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Oliver_Bierhoff%2C_Germany_national_football_team_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 10:07, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Oliver Bierhoff, Germany national football team (03)",
+   "desc": "Oliver Bierhoff , business manager of the german national football team",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "oliverbierhoffgermanynationalfootballteam03",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.053,
+     "sharp": 1340,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 207
+    },
+    "face": {
+     "x": 0.3165352940559387,
+     "y": 0.24068410694599152,
+     "w": 0.41410917043685913,
+     "h": 0.27603936195373535,
+     "conf": 0.8829168677330017
+    },
+    "crop": {
+     "x": 0.0121,
+     "y": 0.0155,
+     "s": 0.986,
+     "side": 1183,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Oliver Bierhoff 2006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Bierhoff_2006.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Oliver_Bierhoff_2006.jpg/500px-Oliver_Bierhoff_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 476,
+    "original": false
+   },
+   "original": {
+    "w": 1731,
+    "h": 1648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Oliver_Bierhoff_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Tomukas - Thomas Holbach",
+   "date": "2006-08-24",
+   "object": "Oliver Bierhoff 2006",
+   "desc": "Oliver Bierhoff during a press conference in August 2006",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "oliverbierhoff2006",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1731 x 1648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -23,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.179,
+     "sharp": 925,
+     "quality": null,
+     "lum": 133,
+     "faceShare": 0.547,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 261
+    },
+    "face": {
+     "x": 0.11933371424674988,
+     "y": 0.3398749828338623,
+     "w": 0.5210614204406738,
+     "h": 0.5475683808326721,
+     "conf": 0.8819643259048462
+    },
+    "crop": {
+     "x": 0.0059,
+     "y": 0,
+     "s": 0.9521,
+     "side": 1648,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Oliver Bierhoff.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Bierhoff.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Oliver_Bierhoff.JPG/500px-Oliver_Bierhoff.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 850,
+    "original": false
+   },
+   "original": {
+    "w": 506,
+    "h": 860,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Oliver_Bierhoff.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "2006-05-27",
+   "object": "Oliver Bierhoff",
+   "desc": "Oliver Bierhoff (cropped version of original file)",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "oliverbierhoff",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "506 x 860: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.034,
+     "sharp": 2233,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.528,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 264
+    },
+    "face": {
+     "x": 0.09688529372215271,
+     "y": 0.16146767139434814,
+     "w": 0.5279273986816406,
+     "h": 0.3106482923030853,
+     "conf": 0.9133628010749817
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 506,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 11
+   }
+  },
+  {
+   "order": 4,
+   "file": "Oliver Bierhoff, Germany national football team (02).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Bierhoff,_Germany_national_football_team_(02).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Oliver_Bierhoff%2C_Germany_national_football_team_%2802%29.jpg/500px-Oliver_Bierhoff%2C_Germany_national_football_team_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Oliver_Bierhoff%2C_Germany_national_football_team_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 10:07, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Oliver Bierhoff, Germany national football team (02)",
+   "desc": "Oliver Bierhoff , business manager of the german national football team",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "oliverbierhoffgermanynationalfootballteam02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 901,
+     "quality": null,
+     "lum": 123,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 342
+    },
+    "face": {
+     "x": 0.03341212868690491,
+     "y": 0.24325165152549744,
+     "w": 0.6836972236633301,
+     "h": 0.4557971656322479,
+     "conf": 0.8804953098297119
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4805.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4805.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4805.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 1808,
+    "h": 2574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 14:16:03",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4805",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4805",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1808 x 2574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.084,
+     "sharp": 270,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.44095247983932495,
+     "y": 0.14132876694202423,
+     "w": 0.16989463567733765,
+     "h": 0.11929698288440704,
+     "conf": 0.8616695404052734
+    },
+    "crop": {
+     "x": 0.3415,
+     "y": 0.044,
+     "s": 0.4045,
+     "side": 731,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 8
+   }
+  },
+  {
+   "order": 6,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4819.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4819.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4819.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 1821,
+    "h": 2140,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 14:16:39",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4819",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4819",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1821 x 2140: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -3,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.037,
+     "sharp": 157,
+     "quality": null,
+     "lum": 122,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.4010506272315979,
+     "y": 0.12874016165733337,
+     "w": 0.16517853736877441,
+     "h": 0.14043986797332764,
+     "conf": 0.9528171420097351
+    },
+    "crop": {
+     "x": 0.2915,
+     "y": 0.0141,
+     "s": 0.3933,
+     "side": 716,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 42,
+    "rank": 7
+   }
+  },
+  {
+   "order": 7,
+   "file": "2018-11-30 DFB presentation of the new head coach of the National Womens Team StP 6851 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6851_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6851_LR10_by_Stepro.jpg/500px-2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6851_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2581,
+    "h": 3872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6851_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2018-11-30",
+   "object": "2018-11-30 DFB presentation of the new head coach of the National Womens Team StP 6851 LR10 by Stepro",
+   "desc": "Oliver Bierhoff, DFB-Direktor Nationalmannschaften und Akademie",
+   "cats": [
+    "DFB presentation of the new head coach of the National Womens Team",
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20181130dfbpresentationofthenewheadcoachofthenationalwomensteamstp6851lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2581 x 3872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.321,
+     "sharp": 549,
+     "quality": null,
+     "lum": 128,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 245
+    },
+    "face": {
+     "x": 0.37546420097351074,
+     "y": 0.26454776525497437,
+     "w": 0.490917444229126,
+     "h": 0.3272765278816223,
+     "conf": 0.8039634227752686
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "2018-11-30 DFB presentation of the new head coach of the National Womens Team StP 6868 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6868_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6868_LR10_by_Stepro.jpg/500px-2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6868_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6868_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2018-11-30",
+   "object": "2018-11-30 DFB presentation of the new head coach of the National Womens Team StP 6868 LR10 by Stepro",
+   "desc": "Oliver Bierhoff, DFB-Direktor Nationalmannschaften und Akademie",
+   "cats": [
+    "DFB presentation of the new head coach of the National Womens Team",
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20181130dfbpresentationofthenewheadcoachofthenationalwomensteamstp6868lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3162 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.156,
+     "sharp": 838,
+     "quality": null,
+     "lum": 170,
+     "faceShare": 0.582,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 291
+    },
+    "face": {
+     "x": 0.13299894332885742,
+     "y": 0.2993656098842621,
+     "w": 0.5819240212440491,
+     "h": 0.5816777944564819,
+     "conf": 0.7606757283210754
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3162,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 2
+   }
+  },
+  {
+   "order": 9,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4827.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4827.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4827.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4827.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 615,
+    "original": false
+   },
+   "original": {
+    "w": 1824,
+    "h": 2243,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4827.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 14:16:49",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4827",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4827",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1824 x 2243: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.255,
+     "sharp": 80,
+     "quality": null,
+     "lum": 98,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.4737837314605713,
+     "y": 0.13434669375419617,
+     "w": 0.14314597845077515,
+     "h": 0.11636462807655334,
+     "conf": 0.8607081770896912
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Oliver Bierhoff, Germany national football team (01).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Bierhoff,_Germany_national_football_team_(01).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Oliver_Bierhoff%2C_Germany_national_football_team_%2801%29.jpg/500px-Oliver_Bierhoff%2C_Germany_national_football_team_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Oliver_Bierhoff%2C_Germany_national_football_team_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 10:06, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Oliver Bierhoff, Germany national football team (01)",
+   "desc": "Oliver Bierhoff , business manager of the german national football team",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "oliverbierhoffgermanynationalfootballteam01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.267,
+     "sharp": 1596,
+     "quality": null,
+     "lum": 100,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.29629918932914734,
+     "y": 0.33716532588005066,
+     "w": 0.32626357674598694,
+     "h": 0.4898809492588043,
+     "conf": 0.7692657709121704
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "2018-11-30 DFB presentation of the new head coach of the National Womens Team StP 6973 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6973_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6973_LR10_by_Stepro.jpg/500px-2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6973_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2581,
+    "h": 3871,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/2018-11-30_DFB_presentation_of_the_new_head_coach_of_the_National_Womens_Team_StP_6973_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2018-11-30",
+   "object": "2018-11-30 DFB presentation of the new head coach of the National Womens Team StP 6973 LR10 by Stepro",
+   "desc": "Oliver Bierhoff, DFB-Direktor Nationalmannschaften und Akademie",
+   "cats": [
+    "DFB presentation of the new head coach of the National Womens Team",
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20181130dfbpresentationofthenewheadcoachofthenationalwomensteamstp6973lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2581 x 3871: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.362,
+     "sharp": 621,
+     "quality": null,
+     "lum": 142,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 188
+    },
+    "face": {
+     "x": 0.2864357829093933,
+     "y": 0.14755366742610931,
+     "w": 0.3769506812095642,
+     "h": 0.2512962222099304,
+     "conf": 0.8674343228340149
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4829.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4829.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4829.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4829.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 1808,
+    "h": 2574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4829.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 14:16:56",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4829",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4829",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1808 x 2574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -5,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.044,
+     "sharp": 206,
+     "quality": null,
+     "lum": 130,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.38069337606430054,
+     "y": 0.11707152426242828,
+     "w": 0.1597834825515747,
+     "h": 0.11219972372055054,
+     "conf": 0.9255024790763855
+    },
+    "crop": {
+     "x": 0.2772,
+     "y": 0.0255,
+     "s": 0.3804,
+     "side": 688,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 5
+   }
+  },
+  {
+   "order": 13,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4832.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4832.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4832.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 1808,
+    "h": 2574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 14:16:56",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4832",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4832",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1808 x 2574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.241,
+     "sharp": 257,
+     "quality": null,
+     "lum": 135,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.44406068325042725,
+     "y": 0.17880867421627045,
+     "w": 0.17015540599822998,
+     "h": 0.11945535242557526,
+     "conf": 0.9646537899971008
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4834.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4834.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4834.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4834.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 1808,
+    "h": 2574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4834.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 14:17:29",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4834",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4834",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1808 x 2574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.017,
+     "sharp": 284,
+     "quality": null,
+     "lum": 118,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 84
+    },
+    "face": {
+     "x": 0.4650445580482483,
+     "y": 0.1386183500289917,
+     "w": 0.16857147216796875,
+     "h": 0.11837312579154968,
+     "conf": 0.925980269908905
+    },
+    "crop": {
+     "x": 0.3506,
+     "y": 0.042,
+     "s": 0.4014,
+     "side": 726,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 4
+   }
+  },
+  {
+   "order": 15,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4841.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4841.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4841.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 704,
+    "original": false
+   },
+   "original": {
+    "w": 1494,
+    "h": 2103,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 14:17:30",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4841",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4841",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1494 x 2103: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 461,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 97
+    },
+    "face": {
+     "x": 0.37262773513793945,
+     "y": 0.13187427818775177,
+     "w": 0.19422417879104614,
+     "h": 0.13793863356113434,
+     "conf": 0.8878368735313416
+    },
+    "crop": {
+     "x": 0.2664,
+     "y": 0.0193,
+     "s": 0.4624,
+     "side": 691,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 15
+   }
+  },
+  {
+   "order": 16,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4845.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4845.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4845.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 623,
+    "original": false
+   },
+   "original": {
+    "w": 1746,
+    "h": 2177,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 14:17:31",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4845",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4845",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1746 x 2177: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -2,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.028,
+     "sharp": 289,
+     "quality": null,
+     "lum": 131,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.4270078241825104,
+     "y": 0.12065926939249039,
+     "w": 0.17227348685264587,
+     "h": 0.13827505707740784,
+     "conf": 0.8990424275398254
+    },
+    "crop": {
+     "x": 0.3112,
+     "y": 0.008,
+     "s": 0.4102,
+     "side": 716,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 6
+   }
+  },
+  {
+   "order": 17,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4873.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4873.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4873.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 15:29:33",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4873",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4873",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.087,
+     "sharp": 679,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.489,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.28347909450531006,
+     "y": 0.29464128613471985,
+     "w": 0.3261154294013977,
+     "h": 0.48967716097831726,
+     "conf": 0.9353051781654358
+    },
+    "crop": {
+     "x": 0.1438,
+     "y": 0,
+     "s": 0.6667,
+     "side": 3456,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 12
+   }
+  },
+  {
+   "order": 18,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4877.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4877.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4877.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 15:29:34",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4877",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4877",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 779,
+     "quality": null,
+     "lum": 79,
+     "faceShare": 0.489,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.28493598103523254,
+     "y": 0.29000672698020935,
+     "w": 0.3260267674922943,
+     "h": 0.4896245300769806,
+     "conf": 0.8499465584754944
+    },
+    "crop": {
+     "x": 0.1387,
+     "y": 0,
+     "s": 0.6667,
+     "side": 3456,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 70,
+    "rank": 10
+   }
+  },
+  {
+   "order": 19,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4879.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4879.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4879.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 15:29:49",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4879",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4879",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 743,
+     "quality": null,
+     "lum": 73,
+     "faceShare": 0.494,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 165
+    },
+    "face": {
+     "x": 0.361662894487381,
+     "y": 0.2389226257801056,
+     "w": 0.32946357131004333,
+     "h": 0.4946764409542084,
+     "conf": 0.8431426882743835
+    },
+    "crop": {
+     "x": 0.1793,
+     "y": 0,
+     "s": 0.6667,
+     "side": 3456,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 9
+   }
+  },
+  {
+   "order": 20,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4882.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4882.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4882.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 15:29:51",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4882",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4882",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.148,
+     "sharp": 712,
+     "quality": null,
+     "lum": 66,
+     "faceShare": 0.463,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 154
+    },
+    "face": {
+     "x": 0.33882179856300354,
+     "y": 0.2733002007007599,
+     "w": 0.30859437584877014,
+     "h": 0.46327444911003113,
+     "conf": 0.7741197943687439
+    },
+    "crop": {
+     "x": 0.1111,
+     "y": 0,
+     "s": 0.6667,
+     "side": 3456,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 13
+   }
+  },
+  {
+   "order": 21,
+   "file": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4884.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4884.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4884.jpg/500px-2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/2019-09-27_DFB_Bundestag_Oliver_Bierhoff_by_OlafKosinsky_MG_4884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2019-09-27 15:29:51",
+   "object": "2019-09-27 DFB Bundestag Oliver Bierhoff by OlafKosinsky MG 4884",
+   "desc": "Oliver Bierhoff am 27. September 2019 beim DFB Bundestag in Frankfurt am Main .",
+   "cats": [
+    "Oliver Bierhoff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Bierhoff"
+    ]
+   ],
+   "photoKey": "20190927dfbbundestagoliverbierhoffbyolafkosinskymg4884",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Bierhoff\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.169,
+     "sharp": 601,
+     "quality": null,
+     "lum": 64,
+     "faceShare": 0.478,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 159
+    },
+    "face": {
+     "x": 0.31174811720848083,
+     "y": 0.2957023084163666,
+     "w": 0.31851890683174133,
+     "h": 0.47832778096199036,
+     "conf": 0.7116747498512268
+    },
+    "crop": {
+     "x": 0.0817,
+     "y": 0,
+     "s": 0.6667,
+     "side": 3456,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 14
+   }
+  }
+ ],
+ "measuredOnMac": 21,
+ "at": "2026-12-04T16:20:30.339Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:15:29.818Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 21,
+  "pass": 15,
+  "clean": 8,
+  "best": "Oliver Bierhoff, Germany national football team (03).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q152844 filetype:bitmap filew:>499",
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "under 400 px, or very wide": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T22:10:23.871Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:35.403Z"
+ }
+}

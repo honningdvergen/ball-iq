@@ -1,0 +1,256 @@
+{
+ "id": "Q714067",
+ "name": "Nathaniel Clyne",
+ "era": "stopped in 2015 or later",
+ "rank": 1720,
+ "category": "Nathaniel Clyne",
+ "categoriesOnRecord": [
+  "Nathaniel Clyne"
+ ],
+ "p18": [
+  "Nathaniel Clyne 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nathaniel Clyne"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "England's Nathaniel Clyne takes a throw-in in front of England flags marked with \"Still believe Paris\" (23100234832).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Gervinho on the attack 1.jpg",
+   "another player's last name",
+   "gervinho"
+  ],
+  [
+   "Gervinho on the attack 2.jpg",
+   "another player's last name",
+   "gervinho"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nathaniel Clyne (cropped).jpg",
+   "description: another player's last name",
+   "gervinho"
+  ],
+  [
+   "Manchester United v Crystal Palace, 5 December 2021 (29).jpg",
+   "depicts: also in a category of another player (\"James Tomkins (association football player)\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nathaniel Clyne 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Clyne_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nathaniel_Clyne_2018_%28cropped%29.jpg/500px-Nathaniel_Clyne_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 574,
+    "h": 812,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Nathaniel_Clyne_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "kyivcity.gov.ua",
+   "date": "2018-05-25 05:06:01",
+   "object": "Nathaniel Clyne 2018 (cropped)",
+   "desc": "Команда ФК «Ливерпуль» прибыла в Киев, 2018",
+   "cats": [
+    "2018 at Kyiv International Airport (Zhuliany)",
+    "Nathaniel Clyne",
+    "UEFA Champions League Final 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nathaniel Clyne"
+    ]
+   ],
+   "photoKey": "nathanielclyne2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "574 x 812: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 207,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.3088746666908264,
+     "y": 0.1540471911430359,
+     "w": 0.34390902519226074,
+     "h": 0.24318110942840576,
+     "conf": 0.9315123558044434
+    },
+    "crop": {
+     "x": 0.1059,
+     "y": 0,
+     "s": 0.8188,
+     "side": 470,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:44:14.891Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:40:39.997Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Nathaniel Clyne 2018 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q714067 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:40:40.002Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nathaniel clyne\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's whole name": 2,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 10,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:59:18.633Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 1,
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:15.687Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "already in his lists": 6,
+   "under 400 px, or very wide": 4,
+   "also in another person's category": 9,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:14:50.226Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:38:55.160Z"
+ }
+}

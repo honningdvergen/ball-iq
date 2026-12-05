@@ -1,0 +1,109 @@
+{
+ "id": "Q212854",
+ "name": "Brian Laudrup",
+ "era": "everyone else",
+ "rank": 1648,
+ "category": "Brian Laudrup",
+ "categoriesOnRecord": [
+  "Brian Laudrup"
+ ],
+ "p18": [
+  "Brian-Laudrup-Darren-Laver-Lars-Hogh (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Brian Laudrup"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Brian-Laudrup-Darren-Laver-Lars-Hogh (cropped).jpg",
+   "another player's last name",
+   "hogh"
+  ],
+  [
+   "Brian-Laudrup-Darren-Laver-Lars-Hogh.jpg",
+   "another player's last name",
+   "hogh"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:39:10.744Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:31:34.765Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q212854 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:35:11.080Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"brian laudrup\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "shown for another player": 3,
+   "file name: another player's whole name": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:50:42.671Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:43.913Z"
+ }
+}

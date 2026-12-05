@@ -1,0 +1,418 @@
+{
+ "id": "Q9354",
+ "name": "Gianfranco Zola",
+ "era": "everyone else",
+ "rank": 1162,
+ "category": "Gianfranco Zola",
+ "categoriesOnRecord": [
+  "Gianfranco Zola"
+ ],
+ "p18": [
+  "Zola 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 4,
+  "description: another player's last name": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gianfranco Zola"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Chelsea 3 West Brom 0 (40261746821).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 24.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Zola & Benitez Upton Park 09May09 - crop.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Zola & Benitez Upton Park 09May09.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gianfranco Zola (Rest of the World).jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "BoaZola.jpg",
+   "its text names another player",
+   "\"luis boa morte\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zola at Lazio.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Zola_at_Lazio.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Zola_at_Lazio.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 439,
+    "h": 752,
+    "original": true
+   },
+   "original": {
+    "w": 439,
+    "h": 752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Zola_at_Lazio.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Rusty8",
+   "date": null,
+   "object": "Zola at Lazio",
+   "desc": "Photo of Gianfranco Zola",
+   "cats": [
+    "Gianfranco Zola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gianfranco Zola"
+    ]
+   ],
+   "photoKey": "zolaatlazio",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gianfranco Zola\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "439 x 752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gianfranco Zola - Cagliari 2015.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Gianfranco_Zola_-_Cagliari_2015.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Gianfranco_Zola_-_Cagliari_2015.png/500px-Gianfranco_Zola_-_Cagliari_2015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 387,
+    "original": false
+   },
+   "original": {
+    "w": 617,
+    "h": 478,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gianfranco_Zola_-_Cagliari_2015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gigidelneri at Italian Wikipedia",
+   "date": "10 January 2015 (original upload date)",
+   "object": "Gianfranco Zola - Cagliari 2015",
+   "desc": "Gianfranco Zola in conferenza stampa il 10 gennaio 2015 ad Assemini Licensing 2015",
+   "cats": [
+    "Gianfranco Zola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gianfranco Zola"
+    ]
+   ],
+   "photoKey": "gianfrancozolacagliari2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gianfranco Zola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "617 x 478: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.31,
+     "sharp": 31,
+     "quality": null,
+     "lum": 108,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.46324363350868225,
+     "y": 0.3888161778450012,
+     "w": 0.10246196389198303,
+     "h": 0.1323508620262146,
+     "conf": 0.8044338226318359
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "G Zola signing autographs Upton Park 09May09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G_Zola_signing_autographs_Upton_Park_09May09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/G_Zola_signing_autographs_Upton_Park_09May09.jpg/500px-G_Zola_signing_autographs_Upton_Park_09May09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 368,
+    "original": false
+   },
+   "original": {
+    "w": 2742,
+    "h": 2016,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/G_Zola_signing_autographs_Upton_Park_09May09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "hilton1949 (Hilton Teper)",
+   "date": "9 May 2009",
+   "object": "G Zola signing autographs Upton Park 09May09",
+   "desc": "Gianfranco Zola signing autographs, Upton Park, 9 May 2009.",
+   "cats": [
+    "Gianfranco Zola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gianfranco Zola"
+    ]
+   ],
+   "photoKey": "gzolasigningautographsuptonpark09may09",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gianfranco Zola\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2742 x 2016: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "G Zola signing autographs Upton Park 09May09 (edited).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G_Zola_signing_autographs_Upton_Park_09May09_(edited).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/G_Zola_signing_autographs_Upton_Park_09May09_%28edited%29.jpg/500px-G_Zola_signing_autographs_Upton_Park_09May09_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 570,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/G_Zola_signing_autographs_Upton_Park_09May09_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original: Hilton1949 (Hilton Teper) / Derivative work: Danyele",
+   "date": "2009-05-09 19:49:28",
+   "object": "G Zola signing autographs Upton Park 09May09 (edited)",
+   "desc": "Gianfranco Zola signing autographs, Upton Park, 9 May 2009.",
+   "cats": [
+    "Gianfranco Zola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gianfranco Zola"
+    ]
+   ],
+   "photoKey": "gzolasigningautographsuptonpark09may09",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gianfranco Zola\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "570 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.216,
+     "sharp": 692,
+     "quality": null,
+     "lum": 91,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 279
+    },
+    "face": {
+     "x": 0.08810418844223022,
+     "y": 0.2958219051361084,
+     "w": 0.557563841342926,
+     "h": 0.4099832773208618,
+     "conf": 0.6835092306137085
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:16:20.182Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:10:35.982Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q9354 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "no date, or a date outside his playing years": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:05:19.866Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gianfranco zola\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:01.120Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:15.823Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 11,
+   "dated outside his playing years ±1": 8
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:58:33.935Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:11.397Z"
+ }
+}

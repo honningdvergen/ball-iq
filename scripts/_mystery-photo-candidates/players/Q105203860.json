@@ -1,0 +1,154 @@
+{
+ "id": "Q105203860",
+ "name": "Anass Zaroury",
+ "era": "playing now",
+ "rank": 8131,
+ "category": "Anass Zaroury",
+ "categoriesOnRecord": [
+  "Anass Zaroury"
+ ],
+ "p18": [
+  "Anass Zaroury.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Anass Zaroury"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Anass Zaroury.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anass_Zaroury.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Anass_Zaroury.jpg/500px-Anass_Zaroury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 708,
+    "h": 928,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Anass_Zaroury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Biso",
+   "date": "2026-09-11 07:42:57",
+   "object": "Anass Zaroury",
+   "desc": "Anass Zaroury - professional footballer who plays as a left winger for Major League Soccer side Columbus Crew, on loan from Greek Super League club Panathinaikos.",
+   "cats": [
+    "Anass Zaroury"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Anass Zaroury"
+    ]
+   ],
+   "photoKey": "anasszaroury",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "708 x 928: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -13,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 1022,
+     "quality": null,
+     "lum": 158,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.31716465950012207,
+     "y": 0.2531256675720215,
+     "w": 0.33358311653137207,
+     "h": 0.25464755296707153,
+     "conf": 0.9123588800430298
+    },
+    "crop": {
+     "x": 0.1252,
+     "y": 0.0456,
+     "s": 0.7942,
+     "side": 562,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:42:46.071Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:34:18.392Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Anass Zaroury.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:43:13.549Z"
+ }
+}

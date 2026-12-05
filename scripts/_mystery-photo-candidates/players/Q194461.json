@@ -1,0 +1,385 @@
+{
+ "id": "Q194461",
+ "name": "Guti",
+ "era": "everyone else",
+ "rank": 944,
+ "category": "José María Gutiérrez",
+ "categoriesOnRecord": [
+  "José María Gutiérrez"
+ ],
+ "p18": [
+  "JM Guti.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 3,
+  "description: another player's last name": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José María Gutiérrez"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Guti por Kaká (3869052664).jpg",
+   "another player's last name",
+   "kaka"
+  ],
+  [
+   "Guti vs Athletic Bilbao.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Guti vs Valencia 2008 Supercopa.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "José María Gutiérrez.png",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Pase Guti Granero.jpg",
+   "another player's last name",
+   "granero"
+  ],
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "JM Guti (cropped).jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Beşiktaş J.K.JPG",
+   "its text names another player",
+   "\"mehmet aurelio\""
+  ],
+  [
+   "Gutti.jpg",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "JM Guti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JM_Guti.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/JM_Guti.jpg/500px-JM_Guti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 939,
+    "original": false
+   },
+   "original": {
+    "w": 828,
+    "h": 1555,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/JM_Guti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Juan Fernández",
+   "date": "2008-08-24 21:30:27",
+   "object": "JM Guti",
+   "desc": "This image has been extracted from another file",
+   "cats": [
+    "August 2008 in Madrid",
+    "José María Gutiérrez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "José María Gutiérrez"
+    ]
+   ],
+   "photoKey": "jmguti",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "828 x 1555: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -7,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 197,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.47001874446868896,
+     "y": 0.09673532098531723,
+     "w": 0.15934550762176514,
+     "h": 0.08484069257974625,
+     "conf": 0.8174079060554504
+    },
+    "crop": {
+     "x": 0.3692,
+     "y": 0.0275,
+     "s": 0.3794,
+     "side": 314,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Guti (4535227060).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guti_(4535227060).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Guti_%284535227060%29.jpg/500px-Guti_%284535227060%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 338,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 676,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Guti_%284535227060%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2010-04-19 17:59",
+   "object": "Guti (4535227060)",
+   "desc": "guti",
+   "cats": [
+    "José María Gutiérrez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José María Gutiérrez"
+    ]
+   ],
+   "photoKey": "guti4535227060",
+   "photoNumber": "4535227060",
+   "passed": [
+    "in his own category \"José María Gutiérrez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1000 x 676: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Guti - Flickr - Jan S0L0 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guti_-_Flickr_-_Jan_S0L0_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Guti_-_Flickr_-_Jan_S0L0_%285%29.jpg/500px-Guti_-_Flickr_-_Jan_S0L0_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 666,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Guti_-_Flickr_-_Jan_S0L0_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "Taken on 18 April 2010, 22:34",
+   "object": "Guti - Flickr - Jan S0L0 (5)",
+   "desc": "Guti",
+   "cats": [
+    "Real Madrid v Valencia CF, 18 April 2010"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gutiflickrjans0l05",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1000 x 666: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:05:37.894Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q194461 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:49:51.696Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:11:21.208Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "JM Guti.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"guti\" filetype:bitmap filew:>499",
+   "\"jose maria gutierrez\" filetype:bitmap filew:>499"
+  ],
+  "found": 215,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: another player's last name": 28,
+   "file name: a joining word": 16,
+   "shown for another player": 3,
+   "not a picture": 1,
+   "art, by its name": 7,
+   "outside his category: his whole name not in its file name or title": 105,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1,
+   "under 400 px, or very wide": 20,
+   "art, by its text or categories": 18,
+   "a scene, by its text": 1,
+   "licence or author": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:05:51.371Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:51.326Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 11,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:51:07.774Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "already in his lists": 1,
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:01.250Z"
+ }
+}

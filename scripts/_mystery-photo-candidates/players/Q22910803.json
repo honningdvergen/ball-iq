@@ -1,0 +1,332 @@
+{
+ "id": "Q22910803",
+ "name": "Kōki Machida",
+ "era": "playing now",
+ "rank": 4638,
+ "category": "Kōki Machida",
+ "categoriesOnRecord": [
+  "Kōki Machida"
+ ],
+ "p18": [
+  "Koki Machida USG 2024.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kōki Machida"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Go Ahead Eagles - Royale Union Saint-Gillloise - 53852531601.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Koki Machida USG 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koki_Machida_USG_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Koki_Machida_USG_2024.jpg/500px-Koki_Machida_USG_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 630,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 922,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koki_Machida_USG_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sidney.Cortez",
+   "date": "2024-05-26",
+   "object": "Koki Machida USG 2024",
+   "desc": "Japanese football player Kōki Machida at Union SG in 2024",
+   "cats": [
+    "Kōki Machida"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kōki Machida"
+    ]
+   ],
+   "photoKey": "kokimachidausg2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "732 x 922: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 4245,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.505,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 252
+    },
+    "face": {
+     "x": 0.29049110412597656,
+     "y": 0.30195850133895874,
+     "w": 0.5048482418060303,
+     "h": 0.4005811810493469,
+     "conf": 0.7089509963989258
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0552,
+     "s": 1,
+     "side": 732,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Koki Machida 2024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koki_Machida_2024_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Koki_Machida_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 775,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Koki_Machida_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2024-01-01 13:59:25",
+   "object": "Koki Machida 2024 (cropped)",
+   "desc": "2024年1月1日、東京都新宿区の国立競技場で行われた、サッカー男子日本代表対タイ代表の国際親善試合、国歌斉唱時の日本代表",
+   "cats": [
+    "Japan vs. Thailand, International Friendly Match 2024.1.1",
+    "Kōki Machida"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kōki Machida"
+    ]
+   ],
+   "photoKey": "kokimachida2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kōki Machida\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "500 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Koki Machida USG 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koki_Machida_USG_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Koki_Machida_USG_2023.jpg/500px-Koki_Machida_USG_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 811,
+    "original": false
+   },
+   "original": {
+    "w": 1286,
+    "h": 2086,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Koki_Machida_USG_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sidney.Cortez",
+   "date": "2023-06-04",
+   "object": "Koki Machida USG 2023",
+   "desc": "Japanese football player Koki Machida",
+   "cats": [
+    "Kōki Machida"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kōki Machida"
+    ]
+   ],
+   "photoKey": "kokimachidausg2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kōki Machida\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1286 x 2086: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.153,
+     "sharp": 2704,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 151
+    },
+    "face": {
+     "x": 0.28847160935401917,
+     "y": 0.2470322549343109,
+     "w": 0.30132290720939636,
+     "h": 0.18569695949554443,
+     "conf": 0.9050761461257935
+    },
+    "crop": {
+     "x": 0.1382,
+     "y": 0.0955,
+     "s": 0.7174,
+     "side": 923,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:47:57.138Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:24:53.476Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 0,
+  "best": "Koki Machida USG 2024.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"koki machida\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:17:08.959Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:42.684Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:07:07.071Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q22910803 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:54:04.299Z"
+ }
+}

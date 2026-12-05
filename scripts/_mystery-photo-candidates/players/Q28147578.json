@@ -1,0 +1,386 @@
+{
+ "id": "Q28147578",
+ "name": "Morgan Gibbs-White",
+ "era": "playing now",
+ "rank": 4642,
+ "category": "Morgan Gibbs-White",
+ "categoriesOnRecord": [
+  "Morgan Gibbs-White"
+ ],
+ "p18": [
+  "Morgan Gibbs-White - Nottingham Forest - 2025.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 4,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Morgan Gibbs-White"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Bernd Leno 22122025 (1).jpg",
+   "another player's whole name",
+   "bernd leno"
+  ],
+  [
+   "Chris Wood, Nottingham Forest, 2025.jpg",
+   "another player's whole name",
+   "chris wood"
+  ],
+  [
+   "Emile Smith Rowe and Morgan Gibbs-White 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Morgan Gibbs-White and Igor Jesus 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Morgan Gibbs-White and Nikola Milenković 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Neco Williams and Morgan Gibbs-White 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "2025, Morgan Gibbs-White playing for Nottingham Forest.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Chris Wood (footballer, born 1991)\")"
+  ],
+  [
+   "Morgan Gibbs-White - Nottingham Forest - 2025.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Chris Wood (footballer, born 1991)\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Morgan Gibbs-White 22122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Gibbs-White_22122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Morgan_Gibbs-White_22122025_%281%29.jpg/500px-Morgan_Gibbs-White_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 809,
+    "original": false
+   },
+   "original": {
+    "w": 2136,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Morgan_Gibbs-White_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 19:35:14",
+   "object": "Morgan Gibbs-White 22122025 (1)",
+   "desc": "Morgan Gibbs-White warming up prior to the match between Fulham and Nottingham Forest",
+   "cats": [
+    "Fulham v Nottingham Forest, 22 December 2025",
+    "Morgan Gibbs-White"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Morgan Gibbs-White"
+    ]
+   ],
+   "photoKey": "morgangibbswhite221220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Morgan Gibbs-White\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2136 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 8,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.054,
+     "sharp": 164,
+     "quality": null,
+     "lum": 81,
+     "faceShare": 0.42,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 146
+    },
+    "face": {
+     "x": 0.4772733449935913,
+     "y": 0.109830342233181,
+     "w": 0.292011022567749,
+     "h": 0.18046048283576965,
+     "conf": 0.6916512250900269
+    },
+    "crop": {
+     "x": 0.2548,
+     "y": 0,
+     "s": 0.6953,
+     "side": 1485,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Morgan Gibbs-White 22122025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Gibbs-White_22122025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Morgan_Gibbs-White_22122025_%282%29.jpg/500px-Morgan_Gibbs-White_22122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Morgan_Gibbs-White_22122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 19:45:49",
+   "object": "Morgan Gibbs-White 22122025 (2)",
+   "desc": "Morgan Gibbs-White warming up prior to the match between Fulham and Nottingham Forest",
+   "cats": [
+    "Fulham v Nottingham Forest, 22 December 2025",
+    "Morgan Gibbs-White"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Morgan Gibbs-White"
+    ]
+   ],
+   "photoKey": "morgangibbswhite221220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Morgan Gibbs-White\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 57,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.602,
+     "sharp": 124,
+     "quality": null,
+     "lum": 111,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.5582966804504395,
+     "y": 0.2876417934894562,
+     "w": 0.11307144165039062,
+     "h": 0.1697462797164917,
+     "conf": 0.6167430281639099
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Morgan Gibbs-White 22122025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Gibbs-White_22122025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Morgan_Gibbs-White_22122025_%283%29.jpg/500px-Morgan_Gibbs-White_22122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Morgan_Gibbs-White_22122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 19:45:49",
+   "object": "Morgan Gibbs-White 22122025 (3)",
+   "desc": "Morgan Gibbs-White warming up prior to the match between Fulham and Nottingham Forest",
+   "cats": [
+    "Fulham v Nottingham Forest, 22 December 2025",
+    "Morgan Gibbs-White"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Morgan Gibbs-White"
+    ]
+   ],
+   "photoKey": "morgangibbswhite221220253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Morgan Gibbs-White\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:48:05.220Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:25:19.556Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Morgan Gibbs-White 22122025 (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"morgan gibbs white\" filetype:bitmap filew:>499"
+  ],
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T06:17:18.950Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:43.084Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 21,
+  "removed": {
+   "already in his lists": 11,
+   "also in another person's category": 10
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:07:17.090Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: more than one face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:29:17.335Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q28147578 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:54:08.286Z"
+ }
+}

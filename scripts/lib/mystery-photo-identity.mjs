@@ -26,6 +26,25 @@ export function wholeNames(player, category) {
 }
 export const namesWhole = (text, names) => { const t = normaliseName(text); return names.some((n) => has(t, n)); };
 
+/**
+ * A one-word name (Oscar, Pepe, Marta, Hulk) found OUTSIDE his own category is
+ * no proof: "Oscar Verhoeven Red Bulls v San Diego" is another player, and so
+ * would be "Pepe Reina". So where every name of his that the text carries is
+ * one word, at least one place it stands must have no other name word beside
+ * it: the word before and the word after are missing, a number, or in `safe`
+ * (normalised words: nations, his clubs, football words, months). A name of
+ * two words or more passes as namesWhole does. Used by the candidate search
+ * for files outside his category; pass 3's own rules do not call it.
+ */
+export function oneWordNameAlone(text, names, safe) {
+  const t = normaliseName(text).split(' ').filter(Boolean);
+  const hit = names.filter((n) => has(t.join(' '), n));
+  if (!hit.length) return false;
+  if (hit.some((n) => n.includes(' '))) return true;
+  const ok = (w) => w == null || /^\d/.test(w) || safe.has(w);
+  return hit.some((n) => t.some((w, i) => w === n && ok(t[i - 1]) && ok(t[i + 1])));
+}
+
 // A name carried on into a son, a father or a younger namesake.
 const CARRIED_ON = /^(jr|junior|sr|senior|ii|iii|iv|filho|neto|fils|hijo|figlio|sobrinho|the younger|the elder)\b/;
 export function nameCarriedOn(text, names) {

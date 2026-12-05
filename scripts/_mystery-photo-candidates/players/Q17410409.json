@@ -1,0 +1,216 @@
+{
+ "id": "Q17410409",
+ "name": "Emil Audero Mulyadi",
+ "era": "playing now",
+ "rank": 5165,
+ "category": "Emil Audero",
+ "categoriesOnRecord": [
+  "Emil Audero"
+ ],
+ "p18": [
+  "Emil Audero (Indonesia-China 5 June 2025).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 5,
+  "a scene, by its text": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emil Audero"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Indonesia vs. China (AFC Asian Qualifiers Road to 26) (Emil Audero 2).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Indonesia vs. China (AFC Asian Qualifiers Road to 26) (Emil Audero).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Indonesia vs. China (AFC Asian Qualifiers Road to 26).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Indonesia-Bahrain 25 March 2025 05.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Indonesia-Bahrain 25 March 2025 09.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Indonesia-Bahrain 25 March 2025 10 (Emil Audero).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Indonesia-Bahrain 25 March 2025 10.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Indonesia-Bahrain 25 March 2025 11.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emil Audero (Indonesia-China 5 June 2025).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emil_Audero_(Indonesia-China_5_June_2025).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Emil_Audero_%28Indonesia-China_5_June_2025%29.jpg/500px-Emil_Audero_%28Indonesia-China_5_June_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 1365,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Emil_Audero_%28Indonesia-China_5_June_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "BPMI Sekretariat Presiden/Muchlis Jr",
+   "date": "2025-06-05",
+   "object": "Emil Audero (Indonesia-China 5 June 2025)",
+   "desc": "President Prabowo Subianto said that the Indonesia national football team's victory against the People's Republic of China (PRC) on the Asian Qualification for the 2026 FIFA World Cup was a big step further. Nevertheless, the head of state emphasized that the struggle for the Garuda Squad to the World Cup is not over yet.",
+   "cats": [
+    "Emil Audero",
+    "Indonesia v China, 5 June 2025"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emil Audero"
+    ]
+   ],
+   "photoKey": "emilauderoindonesiachina5june2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1024 x 1365: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:31:46.535Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:28:45.388Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"emil audero mulyadi\" filetype:bitmap filew:>499",
+   "\"emil audero\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "a scene, by its text": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:03:18.636Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:38.089Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 9,
+   "a scene, by its text": 3,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:17:48.328Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17410409 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:15:52.192Z"
+ }
+}

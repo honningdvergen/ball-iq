@@ -1,0 +1,618 @@
+{
+ "id": "Q17505113",
+ "name": "Joe Gomez",
+ "era": "playing now",
+ "rank": 1297,
+ "category": "Joe Gomez (footballer)",
+ "categoriesOnRecord": [
+  "Joe Gomez (footballer)"
+ ],
+ "p18": [
+  "Joe Gomez 04012026 (1).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 14,
+  "description: another player's last name": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joe Gomez (footballer)"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 33.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 13.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Liver-SM 2017 (1).jpg",
+   "description: another player's last name",
+   "lorenzo"
+  ],
+  [
+   "Liver-SM 2017 (12).jpg",
+   "its text names another player",
+   "\"georgi dzhikiya\""
+  ],
+  [
+   "France - England U19, 20150331 70.jpg",
+   "depicts: description: another player's last name",
+   "joseph"
+  ],
+  [
+   "France - England U19, 20150331 67.JPG",
+   "depicts: its text names another player",
+   "neal maupay"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joe Gomez 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Gomez_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Joe_Gomez_04012026_%281%29.jpg/500px-Joe_Gomez_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 1706,
+    "h": 2447,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Joe_Gomez_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:40:33",
+   "object": "Joe Gomez 04012026 (1)",
+   "desc": "Joe Gomez arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Joe Gomez (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joe Gomez (footballer)"
+    ]
+   ],
+   "photoKey": "joegomez040120261",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1706 x 2447: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 16,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.081,
+     "sharp": 214,
+     "quality": null,
+     "lum": 102,
+     "faceShare": 0.42,
+     "pitch": 39,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.5000517964363098,
+     "y": 0.20408450067043304,
+     "w": 0.2284197211265564,
+     "h": 0.15927262604236603,
+     "conf": 0.9200859069824219
+    },
+    "crop": {
+     "x": 0.3101,
+     "y": 0.0742,
+     "s": 0.5439,
+     "side": 928,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 25,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Joe Gomez 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Gomez_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Joe_Gomez_04012026_%282%29.jpg/500px-Joe_Gomez_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Joe_Gomez_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 15:47:20",
+   "object": "Joe Gomez 04012026 (2)",
+   "desc": "Joe Gomez warming up during the ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Joe Gomez (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Gomez (footballer)"
+    ]
+   ],
+   "photoKey": "joegomez040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Gomez (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.245,
+     "sharp": 55,
+     "quality": null,
+     "lum": 113,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.4017636775970459,
+     "y": 0.29383036494255066,
+     "w": 0.13353145122528076,
+     "h": 0.2004028558731079,
+     "conf": 0.9325217008590698
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Liver-SM 2017 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liver-SM_2017_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Liver-SM_2017_%289%29.jpg/500px-Liver-SM_2017_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 856,
+    "original": false
+   },
+   "original": {
+    "w": 578,
+    "h": 989,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Liver-SM_2017_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2018-01-07 15:05:48",
+   "object": "Liver-SM 2017 (9)",
+   "desc": "Joe Gomez",
+   "cats": [
+    "Joe Gomez (footballer)",
+    "Liverpool VS. Spartak Moscow 6 December 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Gomez (footballer)"
+    ]
+   ],
+   "photoKey": "liversm20179",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Gomez (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "578 x 989: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -46,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.363,
+     "sharp": 38,
+     "quality": null,
+     "lum": 96,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.3202425241470337,
+     "y": 0.09233873337507248,
+     "w": 0.15631842613220215,
+     "h": 0.09132836014032364,
+     "conf": 0.7277154922485352
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "LFC Parade 2019 01 Joe Gomez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LFC_Parade_2019_01_Joe_Gomez.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/LFC_Parade_2019_01_Joe_Gomez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 414,
+    "h": 552,
+    "original": true
+   },
+   "original": {
+    "w": 414,
+    "h": 552,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/LFC_Parade_2019_01_Joe_Gomez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Eric The Fish from UK",
+   "date": "2019-06-02 18:59",
+   "object": "LFC Parade 2019 01 Joe Gomez",
+   "desc": "DSC_4798",
+   "cats": [
+    "2019 Liverpool F.C. Champions League victory parade",
+    "Joe Gomez (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Gomez (footballer)"
+    ]
+   ],
+   "photoKey": "lfcparade201901joegomez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Gomez (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "414 x 552: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Joe Gomez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Gomez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Joe_Gomez.jpg/500px-Joe_Gomez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 971,
+    "original": false
+   },
+   "original": {
+    "w": 512,
+    "h": 994,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Joe_Gomez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2017-12-07 01:39:15",
+   "object": "Joe Gomez",
+   "desc": "Прощание с Лигой чемпионов и грандиозное фиаско",
+   "cats": [
+    "Joe Gomez (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Gomez (footballer)"
+    ]
+   ],
+   "photoKey": "joegomez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Gomez (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "512 x 994: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 601,
+     "quality": null,
+     "lum": 122,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.5119357109069824,
+     "y": 0.0775354728102684,
+     "w": 0.1822698712348938,
+     "h": 0.09384012967348099,
+     "conf": 0.8894321322441101
+    },
+    "crop": {
+     "x": 0.3913,
+     "y": 0.001,
+     "s": 0.434,
+     "side": 222,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Joe Gomez 2.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Gomez_2.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Joe_Gomez_2.png/500px-Joe_Gomez_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 717,
+    "h": 481,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Joe_Gomez_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kyle Andrews",
+   "date": "2015-02-28",
+   "object": "Joe Gomez 2",
+   "desc": "Joe Gomez",
+   "cats": [
+    "Joe Gomez (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Gomez (footballer)"
+    ]
+   ],
+   "photoKey": "joegomez2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Gomez (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "717 x 481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.316,
+     "sharp": 3,
+     "quality": null,
+     "lum": 98,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 28
+    },
+    "face": {
+     "x": 0.40269550681114197,
+     "y": 0.1347256302833557,
+     "w": 0.05504190921783447,
+     "h": 0.08216419816017151,
+     "conf": 0.6895714998245239
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:12:29.591Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:55:18.271Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 2,
+  "clean": 0,
+  "best": "Joe Gomez.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joe gomez\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: a joining word": 171,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 16,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:38:57.839Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:29:02.374Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 31,
+  "removed": {
+   "already in his lists": 13,
+   "a scene, by its name": 1,
+   "also in another person's category": 11,
+   "its text names another player": 2,
+   "description: another player's last name": 1,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T07:46:58.830Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:23:38.706Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17505113 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 7,
+   "description: another player's last name": 1,
+   "its text names another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:13:33.366Z"
+ }
+}

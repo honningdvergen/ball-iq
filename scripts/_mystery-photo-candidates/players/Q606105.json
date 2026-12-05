@@ -1,0 +1,151 @@
+{
+ "id": "Q606105",
+ "name": "Antonio de la Cruz",
+ "era": "everyone else",
+ "rank": 1986,
+ "category": "Antonio de la Cruz",
+ "categoriesOnRecord": [
+  "Antonio de la Cruz"
+ ],
+ "p18": [],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio de la Cruz"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "AZ67 tegen Barcelona (UEFA-cup) 1-1, elftal Barcelona en Cruijff en Van Hanegem , Bestanddeelnr 929-3987.jpg",
+   "another player's last name",
+   "hanegem"
+  ]
+ ],
+ "doubts": [
+  [
+   "Halve finale Uefa-cup PSV tegen Barcelona 3-0, elftal Barcelona, Bestanddeelnr 929-6484.jpg",
+   "its text names another player",
+   "\"juan manuel asensi\""
+  ],
+  [
+   "Het elftal van Barcelona, Bestanddeelnr 928-0927.jpg",
+   "its text names another player",
+   "\"juan manuel asensi\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:04:43.687Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:03:40.463Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q606105 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T23:02:39.250Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"antonio de la cruz\" filetype:bitmap filew:>499"
+  ],
+  "found": 54,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 37,
+   "art, by its name": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 6,
+   "under 400 px, or very wide": 1,
+   "a scene, by its text": 1,
+   "art, by its text or categories": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:23:29.855Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:49.077Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 4,
+  "removed": {
+   "already in his lists": 3,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:26:37.290Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:42:21.262Z"
+ }
+}

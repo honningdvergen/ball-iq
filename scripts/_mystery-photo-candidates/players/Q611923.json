@@ -1,0 +1,272 @@
+{
+ "id": "Q611923",
+ "name": "Pizzi",
+ "era": "playing now",
+ "rank": 5626,
+ "category": "Luís Miguel Afonso Fernandes",
+ "categoriesOnRecord": [
+  "Luís Miguel Afonso Fernandes"
+ ],
+ "p18": [
+  "Pizzi Celta-Depor.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luís Miguel Afonso Fernandes"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Benf-Zen 2016 (6).jpg",
+   "description: another player's last name",
+   "luis"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pizzi 2 Benfica-Zenit UCL201920.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pizzi_2_Benfica-Zenit_UCL201920.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pizzi_2_Benfica-Zenit_UCL201920.jpg/500px-Pizzi_2_Benfica-Zenit_UCL201920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 318,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 954,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Pizzi_2_Benfica-Zenit_UCL201920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Anton Zaitsev",
+   "date": "2019-12-10",
+   "object": "Pizzi 2 Benfica-Zenit UCL201920",
+   "desc": "Benfica-Zenit UEFA Champions League 2019/20 (10/12/2019)",
+   "cats": [
+    "Players of SL Benfica",
+    "SL Benfica v FC Zenit St. Petersburg, 10 December 2019"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "pizzi2benficazenitucl201920",
+   "photoNumber": null,
+   "query": "luis miguel afonso fernandes",
+   "passed": [
+    "found by a search of all of Commons for \"luis miguel afonso fernandes\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1500 x 954: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.031,
+     "sharp": 2164,
+     "quality": null,
+     "lum": 88,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.3198075294494629,
+     "y": 0.07896429300308228,
+     "w": 0.3728497624397278,
+     "h": 0.5860574245452881,
+     "conf": 0.7801125645637512
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Partido Celta Depor 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Celta_Depor_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Partido_Celta_Depor_2.jpg/500px-Partido_Celta_Depor_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 377,
+    "original": false
+   },
+   "original": {
+    "w": 796,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Partido_Celta_Depor_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Zelia García",
+   "date": "2012-10-27 20:30:51",
+   "object": "Partido Celta Depor 2",
+   "desc": "Celebración do gol do Deportivo no partido Celta-Dépor do 27 de outubro do 2012.",
+   "cats": [
+    "Deportivo da Coruña Vs Celta Vigo, 27 October 2012",
+    "Luís Miguel Afonso Fernandes"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoceltadepor2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "796 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:33:08.606Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pizzi\" filetype:bitmap filew:>499",
+   "\"luis miguel afonso fernandes\" filetype:bitmap filew:>499"
+  ],
+  "found": 202,
+  "removed": {
+   "file name: another player's last name": 14,
+   "file name: a joining word": 8,
+   "file name: another player's whole name": 3,
+   "already in his list, or already set aside there": 1,
+   "art, by its name": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 24,
+   "under 400 px, or very wide": 3,
+   "licence or author": 9,
+   "outside his category: his whole name not in its file name or title": 136,
+   "art, by its text or categories": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T07:21:20.097Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:42.671Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:39:00.209Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1,
+   "no standard-width thumbnail": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:19:42.598Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q611923 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T23:17:04.196Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:50:01.455Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

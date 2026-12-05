@@ -1,0 +1,299 @@
+{
+ "id": "Q1937",
+ "name": "William Gallas",
+ "era": "everyone else",
+ "rank": 534,
+ "category": "William Gallas",
+ "categoriesOnRecord": [
+  "William Gallas"
+ ],
+ "p18": [
+  "William Gallas 2018 (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 9,
+  "its text names another player": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "William Gallas"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "Assou-Ekotto, Song et Gallas.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Gallas vs West Brom.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gallas, Sagnol Euro 2008.png",
+   "another player's last name",
+   "sagnol"
+  ],
+  [
+   "Kaboul and Gallas 2010.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kolo Touré Carlos Bocanegra.jpg",
+   "another player's whole name",
+   "kolo toure"
+  ],
+  [
+   "Marouane Chamakh & William Gallas (5194467143).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "William Gallas & Cesc Fabregas.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "William Gallas & Cesc Fàbregas 1 (5195016074).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "William Gallas & Cesc Fàbregas 2 (5195045788).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "France Irlande William Gallas But.jpg",
+   "its text names another player",
+   "\"kevin kilbane\""
+  ],
+  [
+   "William Gallas.jpg",
+   "description: another player's last name",
+   "henry"
+  ],
+  [
+   "KL 2018 (6).jpg",
+   "its text names another player",
+   "\"stipe pletikosa\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "William Gallas 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:William_Gallas_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/William_Gallas_2018.jpg/500px-William_Gallas_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 605,
+    "h": 908,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/William_Gallas_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-03-26 16:16:39",
+   "object": "William Gallas 2018",
+   "desc": "Черчесов показал Галласу, как тренируется сборная России",
+   "cats": [
+    "People with Adidas Telstar 18",
+    "Russia vs. France, 27 March 2018",
+    "William Gallas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "William Gallas"
+    ]
+   ],
+   "photoKey": "williamgallas2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"William Gallas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "605 x 908: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.186,
+     "sharp": 491,
+     "quality": null,
+     "lum": 90,
+     "faceShare": 0.421,
+     "pitch": -13,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.5084249973297119,
+     "y": 0.05037785694003105,
+     "w": 0.1155053973197937,
+     "h": 0.07694211602210999,
+     "conf": 0.9198673367500305
+    },
+    "crop": {
+     "x": 0.4444,
+     "y": 0,
+     "s": 0.275,
+     "side": 166,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:14:01.029Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:32:35.604Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "William Gallas 2018.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"william gallas\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 12,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-02T23:12:58.024Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:52.060Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 28,
+  "removed": {
+   "already in his lists": 13,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "dated outside his playing years ±1": 6,
+   "under 400 px, or very wide": 6,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:11:13.121Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:35:09.243Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1937 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "it depicts another player too": 2,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:26:37.449Z"
+ }
+}

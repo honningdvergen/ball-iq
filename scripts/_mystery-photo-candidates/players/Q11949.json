@@ -1,0 +1,854 @@
+{
+ "id": "Q11949",
+ "name": "Dick Advocaat",
+ "era": "everyone else",
+ "rank": 1052,
+ "category": "Dick Advocaat",
+ "categoriesOnRecord": [
+  "Dick Advocaat"
+ ],
+ "p18": [
+  "Dick Advocaat 2011 Russia.jpg"
+ ],
+ "removed": {
+  "not a picture": 3,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 5,
+  "description: another player's last name": 2,
+  "its text names another player": 2,
+  "also in another person's category": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dick Advocaat"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "Nederland tegen Hongarije 1-2 trainers Kees Rijvers (l) en Dick Advocaat, Bestanddeelnr 933-1192.jpg",
+   "another player's whole name",
+   "kees rijvers"
+  ]
+ ],
+ "doubts": [
+  [
+   "FC Den Bosch - FC Den Haag 2-1 spelmomenten, Bestanddeelnr 926-3918.jpg",
+   "description: another player's last name",
+   "peters"
+  ],
+  [
+   "NEC-ADO Den Haag 1-2. Doelpunt ADO, Bestanddeelnr 923-9343.jpg",
+   "description: another player's last name",
+   "koch"
+  ],
+  [
+   "Nederlands elftal oefent in Zeist voor wedstrijd tegen Cyprus bondscoach Rinus , Bestanddeelnr 933-8448.jpg",
+   "its text names another player",
+   "\"rinus michels\""
+  ],
+  [
+   "Nederlands elftal speelt oefenwedstrijd tegen Feyenoord ivm interland tegen Oost, Bestanddeelnr 933-3085.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Leo Beenhakker\")"
+  ],
+  [
+   "Nederlands elftal speelt oefenwedstrijd tegen Feyenoord ivm interland tegen Oost, Bestanddeelnr 933-3086.jpg",
+   "its text names another player",
+   "\"leo beenhakker\""
+  ],
+  [
+   "Training Nederlands elftal in Bosschenhoof ivm WE-interland tegen Hongarije, Bestanddeelnr 933-1066.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Erwin Koeman\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dick Advocaat 1 (18352963006).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dick_Advocaat_1_(18352963006).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Dick_Advocaat_1_%2818352963006%29.jpg/500px-Dick_Advocaat_1_%2818352963006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3516,
+    "h": 2344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Dick_Advocaat_1_%2818352963006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2015-05-26 08:39",
+   "object": "Dick Advocaat 1 (18352963006)",
+   "desc": "Dick Advocaat 1",
+   "cats": [
+    "Arsenal FC vs Sunderland AFC, 20 May, 2015",
+    "Dick Advocaat"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dick Advocaat"
+    ]
+   ],
+   "photoKey": "dickadvocaat118352963006",
+   "photoNumber": "18352963006",
+   "passed": [
+    "in his own category \"Dick Advocaat\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3516 x 2344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Dick Advocaat 2 (18375288832).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dick_Advocaat_2_(18375288832).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Dick_Advocaat_2_%2818375288832%29.jpg/500px-Dick_Advocaat_2_%2818375288832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4215,
+    "h": 2810,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Dick_Advocaat_2_%2818375288832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2015-05-26 08:39",
+   "object": "Dick Advocaat 2 (18375288832)",
+   "desc": "Dick Advocaat on the touchline as a manager of Sunderland AFC in May 2015.",
+   "cats": [
+    "Arsenal FC vs Sunderland AFC, 20 May, 2015",
+    "Dick Advocaat"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dick Advocaat"
+    ]
+   ],
+   "photoKey": "dickadvocaat218375288832",
+   "photoNumber": "18375288832",
+   "passed": [
+    "in his own category \"Dick Advocaat\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4215 x 2810: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.514,
+     "sharp": 25,
+     "quality": null,
+     "lum": 69,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.33887726068496704,
+     "y": 0.08409705758094788,
+     "w": 0.058281898498535156,
+     "h": 0.08750912547111511,
+     "conf": 0.751257061958313
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Dick Advocaat in 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dick_Advocaat_in_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dick_Advocaat_in_2021.jpg/500px-Dick_Advocaat_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 795,
+    "original": false
+   },
+   "original": {
+    "w": 567,
+    "h": 902,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Dick_Advocaat_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Мейер",
+   "date": "2021-10-20 11:14:18",
+   "object": "Dick Advocaat in 2021",
+   "desc": "20.10.2021.Россия, Санкт-Петербург. Дик Адвокаат в «Газпром»-Академии.",
+   "cats": [
+    "Dick Advocaat"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dick Advocaat"
+    ]
+   ],
+   "photoKey": "dickadvocaatin2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dick Advocaat\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "567 x 902: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.072,
+     "sharp": 851,
+     "quality": null,
+     "lum": 109,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 125
+    },
+    "face": {
+     "x": 0.3754374384880066,
+     "y": 0.08965931087732315,
+     "w": 0.2508355975151062,
+     "h": 0.15772637724876404,
+     "conf": 0.8732016086578369
+    },
+    "crop": {
+     "x": 0.1871,
+     "y": 0,
+     "s": 0.5972,
+     "side": 339,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "AdvocaatZenit.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:AdvocaatZenit.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/AdvocaatZenit.JPG/500px-AdvocaatZenit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 409,
+    "original": false
+   },
+   "original": {
+    "w": 744,
+    "h": 608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/AdvocaatZenit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "9 November 2008",
+   "object": "AdvocaatZenit",
+   "desc": "Dick Advocaat as a coach of FC Zenit St.Petersburg",
+   "cats": [
+    "Dick Advocaat"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dick Advocaat"
+    ]
+   ],
+   "photoKey": "advocaatzenit",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dick Advocaat\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "744 x 608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.151,
+     "sharp": 22,
+     "quality": null,
+     "lum": 140,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 37
+    },
+    "face": {
+     "x": 0.4663493037223816,
+     "y": 0.0997253879904747,
+     "w": 0.07330286502838135,
+     "h": 0.08954168111085892,
+     "conf": 0.8656896352767944
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Houwaart (links) in duel met Dick Advocaat, Bestanddeelnr 921-6686.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Houwaart_(links)_in_duel_met_Dick_Advocaat,_Bestanddeelnr_921-6686.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Houwaart_%28links%29_in_duel_met_Dick_Advocaat%2C_Bestanddeelnr_921-6686.jpg/500px-Houwaart_%28links%29_in_duel_met_Dick_Advocaat%2C_Bestanddeelnr_921-6686.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 3631,
+    "h": 2386,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Houwaart_%28links%29_in_duel_met_Dick_Advocaat%2C_Bestanddeelnr_921-6686.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Anefo",
+   "date": "1968-09-08",
+   "object": "Houwaart (links) in duel met Dick Advocaat, Bestanddeelnr 921-6686",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : Twente-ADO Beschrijving : Houwaart (links) in duel met Dick Advocaat Annotatie : Randnummers negatiefstrook nr 3 - Houwaart (zwarte broek) in actie; nr 0 - J. Jochems Datum : 8 september 1968 Locatie : Enschede, Overijssel Trefwoorden : voetbal Persoonsnaam : Advocaat, Dick Fotograaf : Fotograaf Onbekend / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 921-6686",
+   "cats": [
+    "1968 in Enschede",
+    "Dick Advocaat",
+    "Henk Houwaart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dick Advocaat"
+    ]
+   ],
+   "photoKey": "houwaartlinksinduelmetdickadvocaatbestanddeelnr9216686",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dick Advocaat\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1968, after he was 15",
+    "3631 x 2386: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Dick Advocaat 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dick_Advocaat_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Dick_Advocaat_2021.jpg/500px-Dick_Advocaat_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 576,
+    "h": 764,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Dick_Advocaat_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Мейер",
+   "date": "2021-10-20 11:30:38",
+   "object": "Dick Advocaat 2021",
+   "desc": "20.10.2021.Россия, Санкт-Петербург. Дик Адвокаат в «Газпром»-Академии.",
+   "cats": [
+    "Dick Advocaat"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dick Advocaat"
+    ]
+   ],
+   "photoKey": "dickadvocaat2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dick Advocaat\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "576 x 764: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.196,
+     "sharp": 817,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 207
+    },
+    "face": {
+     "x": 0.35425716638565063,
+     "y": 0.15891514718532562,
+     "w": 0.41450005769729614,
+     "h": 0.31269514560699463,
+     "conf": 0.8551790118217468
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9869,
+     "side": 568,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 5
+   }
+  },
+  {
+   "order": 7,
+   "file": "Dick Advocaat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dick_Advocaat.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dick_Advocaat.jpg/500px-Dick_Advocaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 816,
+    "h": 612,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Dick_Advocaat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Голубев Андрей",
+   "date": "2008-07-26",
+   "object": "Dick Advocaat",
+   "desc": "Dick Advocaat",
+   "cats": [
+    "Dick Advocaat"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dick Advocaat"
+    ]
+   ],
+   "photoKey": "dickadvocaat",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dick Advocaat\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "816 x 612: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.087,
+     "sharp": 1363,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.491,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 184
+    },
+    "face": {
+     "x": 0.358706533908844,
+     "y": 0.2175791710615158,
+     "w": 0.36839866638183594,
+     "h": 0.49119627475738525,
+     "conf": 0.9077475070953369
+    },
+    "crop": {
+     "x": 0.1417,
+     "y": 0,
+     "s": 0.75,
+     "side": 612,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
+  },
+  {
+   "order": 8,
+   "file": "Dick Advocaat1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dick_Advocaat1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dick_Advocaat1.jpg/500px-Dick_Advocaat1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Dick_Advocaat1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/anders-h-foto/",
+   "date": "2014-02-19 12:42:14",
+   "object": "Dick Advocaat1",
+   "desc": "Dick Advocaat (2012-11-08 AIK - PSV Eindhoven 1 - 0)",
+   "cats": [
+    "AIK v PSV Eindhoven, 8 November 2012",
+    "Dick Advocaat"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dick Advocaat"
+    ]
+   ],
+   "photoKey": "dickadvocaat1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dick Advocaat\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "800 x 536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 16,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.152,
+     "sharp": 1974,
+     "quality": null,
+     "lum": 109,
+     "faceShare": 0.54,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 181
+    },
+    "face": {
+     "x": 0.36590775847435,
+     "y": 0.25307705998420715,
+     "w": 0.3615470230579376,
+     "h": 0.5396554470062256,
+     "conf": 0.8308574557304382
+    },
+    "crop": {
+     "x": 0.1619,
+     "y": 0,
+     "s": 0.67,
+     "side": 536,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 3
+   }
+  },
+  {
+   "order": 9,
+   "file": "Dick Advocaat2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dick_Advocaat2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Dick_Advocaat2.jpg/500px-Dick_Advocaat2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Dick_Advocaat2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/anders-h-foto/",
+   "date": "2014-02-19 12:42:17",
+   "object": "Dick Advocaat2",
+   "desc": "Dick Advocaat (2012-11-08 AIK - PSV Eindhoven 1 - 0)",
+   "cats": [
+    "AIK v PSV Eindhoven, 8 November 2012",
+    "Dick Advocaat"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dick Advocaat"
+    ]
+   ],
+   "photoKey": "dickadvocaat2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dick Advocaat\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "800 x 536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.17,
+     "sharp": 2397,
+     "quality": null,
+     "lum": 79,
+     "faceShare": 0.502,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 168
+    },
+    "face": {
+     "x": 0.38397276401519775,
+     "y": 0.27343741059303284,
+     "w": 0.3361649513244629,
+     "h": 0.5017335414886475,
+     "conf": 0.6795269846916199
+    },
+    "crop": {
+     "x": 0.1655,
+     "y": 0,
+     "s": 0.67,
+     "side": 536,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 4
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:11:00.188Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:00:05.991Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 5,
+  "clean": 0,
+  "best": "Dick Advocaat.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q11949 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:57:21.744Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dick advocaat\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T01:13:57.091Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:44.627Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 28,
+  "removed": {
+   "already in his lists": 17,
+   "not a picture": 3,
+   "also in another person's category": 1,
+   "dated outside his playing years ±1": 5,
+   "its text names another player": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:55:10.741Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 6,
+  "removed": {
+   "his whole name is not in its file name": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:31:35.313Z"
+ }
+}

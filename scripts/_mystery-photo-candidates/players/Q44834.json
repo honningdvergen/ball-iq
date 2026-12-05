@@ -1,0 +1,402 @@
+{
+ "id": "Q44834",
+ "name": "Thomas Kraft",
+ "era": "stopped in 2015 or later",
+ "rank": 5826,
+ "category": "Thomas Kraft",
+ "categoriesOnRecord": [
+  "Thomas Kraft"
+ ],
+ "p18": [
+  "Hertha BSC vs. West Ham United 20190731 (020).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Thomas Kraft"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Hertha BSC vs. West Ham United 20190731 (016).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (017).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (018).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (019).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (020).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (021).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Thomas Kraft 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Kraft_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Thomas_Kraft_2011.jpg/500px-Thomas_Kraft_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1030,
+    "original": false
+   },
+   "original": {
+    "w": 933,
+    "h": 1922,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Thomas_Kraft_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "User:Amy.Leonie",
+   "date": "2011-08-16",
+   "object": "Thomas Kraft 2011",
+   "desc": "Thomas Kraft, 2011",
+   "cats": [
+    "People with Nike association football shoes",
+    "Thomas Kraft"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Kraft"
+    ]
+   ],
+   "photoKey": "thomaskraft2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Kraft\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "933 x 1922: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -16,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.123,
+     "sharp": 330,
+     "quality": null,
+     "lum": 170,
+     "faceShare": 0.421,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.43022972345352173,
+     "y": 0.1929304599761963,
+     "w": 0.1699155569076538,
+     "h": 0.08249467611312866,
+     "conf": 0.8507593274116516
+    },
+    "crop": {
+     "x": 0.337,
+     "y": 0.1257,
+     "s": 0.4046,
+     "side": 377,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "2019-03-30 Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC StP 3644 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-03-30_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Hertha_BSC_StP_3644_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3644_LR10_by_Stepro.jpg/500px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3644_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2582,
+    "h": 3873,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3644_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-03-30",
+   "object": "2019-03-30 Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC StP 3644 LR10 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Hertha BSC; Thomas Kraft (Hertha BSC, 1, Torwart, goalkeeper); Porträt, Einzelbild",
+   "cats": [
+    "2018/19 Bundesliga Match RB Leipzig - Hertha BSC",
+    "Thomas Kraft"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Kraft"
+    ]
+   ],
+   "photoKey": "20190330fussballmanner1bundesligarbleipzigherthabscstp3644lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Kraft\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2582 x 3873: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.597,
+     "sharp": 159,
+     "quality": null,
+     "lum": 134,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.3366169333457947,
+     "y": 0.0726199671626091,
+     "w": 0.1174694299697876,
+     "h": 0.07831225544214249,
+     "conf": 0.777225136756897
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "BSC01 - Thomas Kraft 0838b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BSC01_-_Thomas_Kraft_0838b.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BSC01_-_Thomas_Kraft_0838b.jpg/500px-BSC01_-_Thomas_Kraft_0838b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/BSC01_-_Thomas_Kraft_0838b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "-- Steindy ( talk ) 22:36, 13 October 2019 (UTC)",
+   "date": "2019-07-31 16:32:10",
+   "object": "BSC01 - Thomas Kraft 0838b",
+   "desc": "Friendly match Hertha BSC (blue-white shirts) vs. West Ham United (red-blue shirts) at 31-07-2019 3-5 (3-2) in the Sonnenseestadium in Roitzing . – The photo shwos .",
+   "cats": [
+    "Hertha BSC vs. West Ham United 20190731"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "bsc01thomaskraft0838b",
+   "photoNumber": null,
+   "uploader": "Steindy",
+   "passed": [
+    "found among the uploads of Commons user \"Steindy\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.233,
+     "sharp": 609,
+     "quality": null,
+     "lum": 112,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 253
+    },
+    "face": {
+     "x": 0.12996834516525269,
+     "y": 0.21900691092014313,
+     "w": 0.5057768225669861,
+     "h": 0.33718764781951904,
+     "conf": 0.8470766544342041
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "BSC01 - Thomas Kraft 1377b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BSC01_-_Thomas_Kraft_1377b.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BSC01_-_Thomas_Kraft_1377b.jpg/500px-BSC01_-_Thomas_Kraft_1377b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/BSC01_-_Thomas_Kraft_1377b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "-- Steindy ( talk ) 22:36, 13 October 2019 (UTC)",
+   "date": "2019-07-31 17:39:53",
+   "object": "BSC01 - Thomas Kraft 1377b",
+   "desc": "Friendly match Hertha BSC (blue-white shirts) vs. West Ham United (red-blue shirts) at 31-07-2019 3-5 (3-2) in the Sonnenseestadium in Roitzing . – The photo shwos .",
+   "cats": [
+    "Hertha BSC vs. West Ham United 20190731"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "bsc01thomaskraft1377b",
+   "photoNumber": null,
+   "uploader": "Steindy",
+   "passed": [
+    "found among the uploads of Commons user \"Steindy\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.53,
+     "sharp": 1008,
+     "quality": null,
+     "lum": 102,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 169
+    },
+    "face": {
+     "x": 0.4893072843551636,
+     "y": 0.1611204743385315,
+     "w": 0.3377997875213623,
+     "h": 0.22518056631088257,
+     "conf": 0.8765234351158142
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:33:40.461Z",
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {},
+  "added": 2,
+  "at": "2026-12-04T07:42:45.614Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:43:57.956Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Thomas Kraft 2011.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q44834 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T23:17:29.422Z"
+ }
+}

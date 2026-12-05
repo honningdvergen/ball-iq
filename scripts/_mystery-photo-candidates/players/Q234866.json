@@ -1,0 +1,453 @@
+{
+ "id": "Q234866",
+ "name": "Marco Amelia",
+ "era": "stopped in 2015 or later",
+ "rank": 1684,
+ "category": "Marco Amelia",
+ "categoriesOnRecord": [
+  "Marco Amelia"
+ ],
+ "p18": [
+  "Marco Amelia 2008.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marco Amelia"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Croce rossa in campo 4 wikicommons.jpg",
+   "another player's last name",
+   "campo"
+  ],
+  [
+   "Marco Amelia vs Real Madrid.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Valerio Fiori and Marco Amelia.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marco Amelia 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Amelia_2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Marco_Amelia_2008.jpg/500px-Marco_Amelia_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 575,
+    "h": 816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Marco_Amelia_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2008",
+   "object": "Marco Amelia 2008",
+   "desc": "Marco Amelia in 2008",
+   "cats": [
+    "Marco Amelia"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marco Amelia"
+    ]
+   ],
+   "photoKey": "marcoamelia2008",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "575 x 816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.045,
+     "sharp": 648,
+     "quality": null,
+     "lum": 127,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 327
+    },
+    "face": {
+     "x": 0.15974968671798706,
+     "y": 0.23379205167293549,
+     "w": 0.654923141002655,
+     "h": 0.461125910282135,
+     "conf": 0.8114168047904968
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marco Amelia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Amelia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Marco_Amelia.jpg/500px-Marco_Amelia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 560,
+    "original": false
+   },
+   "original": {
+    "w": 536,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Marco_Amelia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-09-29",
+   "object": "Marco Amelia",
+   "desc": "Marco Amelia",
+   "cats": [
+    "Marco Amelia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Amelia"
+    ]
+   ],
+   "photoKey": "marcoamelia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Amelia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "536 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.253,
+     "sharp": 141,
+     "quality": null,
+     "lum": 104,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.3462928831577301,
+     "y": 0.2556289732456207,
+     "w": 0.18263915181159973,
+     "h": 0.16308248043060303,
+     "conf": 0.9230276346206665
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Marco Amelia, August 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Amelia,_August_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marco_Amelia%2C_August_2012.jpg/500px-Marco_Amelia%2C_August_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 419,
+    "original": false
+   },
+   "original": {
+    "w": 3582,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Marco_Amelia%2C_August_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2012-08-08 20:04:29",
+   "object": "Marco Amelia, August 2012",
+   "desc": "Marco Amelia before match Real Madrid CF-AC Milan, August 2012",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Marco Amelia",
+    "Real Madrid C.F. vs A.C. Milan, August 8, 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Amelia"
+    ]
+   ],
+   "photoKey": "marcoameliaaugust2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Amelia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3582 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Marco Amelia – A.C. Milan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Amelia_%E2%80%93_A.C._Milan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Marco_Amelia_%E2%80%93_A.C._Milan.jpg/500px-Marco_Amelia_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1322,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 1983,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Marco_Amelia_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "8 August 2012 (according to Exif data)",
+   "object": "Marco Amelia – A.C. Milan",
+   "desc": "Marco Amelia of A.C. Milan playing for A.C. Milan at the 2012 World Football Challenge",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Marco Amelia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Amelia"
+    ]
+   ],
+   "photoKey": "marcoameliaacmilan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Amelia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "750 x 1983: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -46,
+     "roll": -22,
+     "eyes": 2,
+     "noseOffset": 0.322,
+     "sharp": 712,
+     "quality": null,
+     "lum": 88,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 112
+    },
+    "face": {
+     "x": 0.34011542797088623,
+     "y": 0.07310465723276138,
+     "w": 0.22323524951934814,
+     "h": 0.08442605286836624,
+     "conf": 0.694195032119751
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Marco Amelia – A.C. Milan 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Amelia_%E2%80%93_A.C._Milan_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Marco_Amelia_%E2%80%93_A.C._Milan_2.jpg/500px-Marco_Amelia_%E2%80%93_A.C._Milan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1566,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 1926,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Marco_Amelia_%E2%80%93_A.C._Milan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": null,
+   "object": "Marco Amelia – A.C. Milan 2",
+   "desc": "Marco Amelia of A.C. Milan playing for A.C. Milan at the 2012 World Football Challenge",
+   "cats": [
+    "Marco Amelia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Amelia"
+    ]
+   ],
+   "photoKey": "marcoameliaacmilan2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Amelia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "615 x 1926: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:41:46.786Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:34:30.447Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q234866 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:37:51.184Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marco amelia\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:53:46.557Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:53.154Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 8,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:13:39.963Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,475 @@
+[
+ {
+  "id": "Q27736107",
+  "name": "Édouard Mendy",
+  "file": "Mendy Edouard, gardien de but sénégalais.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mendy_Edouard,_gardien_de_but_s%C3%A9n%C3%A9galais.jpg",
+  "crop": {
+   "x": 0.0987,
+   "y": 0.087,
+   "s": 0.7354
+  },
+  "face": {
+   "x": 0.31451624631881714,
+   "y": 0.22148464620113373,
+   "w": 0.3130375146865845,
+   "h": 0.20868466794490814
+  },
+  "how": "commons depicts",
+  "names": true,
+  "look": null,
+  "date": "2022-01-30 19:55:20",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q270767",
+  "name": "Mana Iwabuchi",
+  "file": "Iwabuchi-03-JPN-2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iwabuchi-03-JPN-2019.jpg",
+  "crop": {
+   "x": 0.1259,
+   "y": 0,
+   "s": 0.6783
+  },
+  "face": {
+   "x": 0.3865405023097992,
+   "y": 0.1376427561044693,
+   "w": 0.25433120131492615,
+   "h": 0.21302123367786407
+  },
+  "how": "commons depicts",
+  "names": true,
+  "look": null,
+  "date": "2019-10-01",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q29047921",
+  "name": "Merih Demiral",
+  "file": "Merih Demiral 2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Merih_Demiral_2026.jpg",
+  "crop": {
+   "x": 0.282,
+   "y": 0.0079,
+   "s": 0.4218
+  },
+  "face": {
+   "x": 0.36918970942497253,
+   "y": 0.0965922549366951,
+   "w": 0.1849065124988556,
+   "h": 0.14863118529319763
+  },
+  "how": "third look",
+  "names": false,
+  "look": "third look: a name check set this aside; check it is him",
+  "date": "2026-05-17",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q175303",
+  "name": "Aaron Lennon",
+  "file": "Lennon Chelsea 3 Spurs 0 (15333040844).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lennon_Chelsea_3_Spurs_0_(15333040844).jpg",
+  "crop": {
+   "x": 0.254,
+   "y": 0.0195,
+   "s": 0.527
+  },
+  "face": {
+   "x": 0.4477176070213318,
+   "y": 0.13217519223690033,
+   "w": 0.22320950031280518,
+   "h": 0.17248158156871796
+  },
+  "how": "commons depicts",
+  "names": true,
+  "look": null,
+  "date": "2014-12-03 20:38",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q1944",
+  "name": "Jérémy Toulalan",
+  "file": "Toulalan.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Toulalan.JPG",
+  "crop": {
+   "x": 0,
+   "y": 0.02,
+   "s": 1
+  },
+  "face": {
+   "x": 0.12953020632266998,
+   "y": 0.20787502825260162,
+   "w": 0.5210813283920288,
+   "h": 0.3827391266822815
+  },
+  "how": "commons depicts",
+  "names": true,
+  "look": null,
+  "date": "2009",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q201776",
+  "name": "Vasilis Torosidis",
+  "file": "20130814 AT-GR Vassilis Torosidis 2361 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20130814_AT-GR_Vassilis_Torosidis_2361_(cropped).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0429,
+   "s": 1
+  },
+  "face": {
+   "x": 0.18291893601417542,
+   "y": 0.2552069425582886,
+   "w": 0.5369237661361694,
+   "h": 0.47102266550064087
+  },
+  "how": "commons depicts",
+  "names": true,
+  "look": null,
+  "date": "2013-08-14 19:27:43",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q357844",
+  "name": "Renato Augusto",
+  "file": "Renato Augusto - Rio 2016.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Renato_Augusto_-_Rio_2016.jpg",
+  "crop": {
+   "x": 0.1465,
+   "y": 0.0091,
+   "s": 0.5855
+  },
+  "face": {
+   "x": 0.30619171261787415,
+   "y": 0.13895156979560852,
+   "w": 0.24708446860313416,
+   "h": 0.19703102111816406
+  },
+  "how": "third look",
+  "names": false,
+  "look": "third look: a name check set this aside; check it is him",
+  "date": "2016-08-20 20:56:14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q455611",
+  "name": "Rafinha",
+  "file": "Rafinha 2016.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rafinha_2016.jpg",
+  "crop": {
+   "x": 0.1785,
+   "y": 0,
+   "s": 0.5329
+  },
+  "face": {
+   "x": 0.370600163936615,
+   "y": 0.1002112552523613,
+   "w": 0.21461284160614014,
+   "h": 0.14618948101997375
+  },
+  "how": "third look",
+  "names": false,
+  "look": "third look: a name check set this aside; check it is him",
+  "date": "2016-11-23",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q132056",
+  "name": "Sebastián Abreu",
+  "file": "SEBASTIAN ABREU (16846564431) (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SEBASTIAN_ABREU_(16846564431)_(cropped).jpg",
+  "crop": {
+   "x": 0.1757,
+   "y": 0.0215,
+   "s": 0.7023
+  },
+  "face": {
+   "x": 0.4174264669418335,
+   "y": 0.18045811355113983,
+   "w": 0.3161911964416504,
+   "h": 0.2863842844963074
+  },
+  "how": "third look",
+  "names": false,
+  "look": "third look: a name check set this aside; check it is him",
+  "date": "2015-03-17 13:40",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q508010",
+  "name": "Hugo Campagnaro",
+  "file": "Hugo Campagnaro - SSC Neapel (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hugo_Campagnaro_-_SSC_Neapel_(1).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0803,
+   "s": 1
+  },
+  "face": {
+   "x": 0.2841210961341858,
+   "y": 0.25934475660324097,
+   "w": 0.5117813944816589,
+   "h": 0.34118473529815674
+  },
+  "how": "third look",
+  "names": false,
+  "look": "third look: a name check set this aside; check it is him",
+  "date": "2009-07-21",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q346945",
+  "name": "Alessandro Altobelli",
+  "file": "Alessandro Altobelli - 1982 - Inter Milan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alessandro_Altobelli_-_1982_-_Inter_Milan.jpg",
+  "crop": {
+   "x": 0.0456,
+   "y": 0,
+   "s": 0.8772
+  },
+  "face": {
+   "x": 0.2827470302581787,
+   "y": 0.1842173933982849,
+   "w": 0.3412564992904663,
+   "h": 0.2609981894493103
+  },
+  "how": "third look",
+  "names": false,
+  "look": "third look: a name check set this aside; check it is him",
+  "date": "Taken on 19 October 1982",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q311403",
+  "name": "Teófilo Cubillas",
+  "file": "Teófilo Cubillas.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Te%C3%B3filo_Cubillas.JPG",
+  "crop": {
+   "x": 0.1462,
+   "y": 0.1551,
+   "s": 0.7264
+  },
+  "face": {
+   "x": 0.36248645186424255,
+   "y": 0.33670246601104736,
+   "w": 0.31971457600593567,
+   "h": 0.30740249156951904
+  },
+  "how": "third look",
+  "names": false,
+  "look": "third look: a name check set this aside; check it is him",
+  "date": "2009-11-03 07:36:54",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q17074511",
+  "name": "Ederson",
+  "file": "Ederson Brazil V Morocco 13 June 2026-14.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ederson_Brazil_V_Morocco_13_June_2026-14.jpg",
+  "crop": {
+   "x": 0.1092,
+   "y": 0.019,
+   "s": 0.8148
+  },
+  "face": {
+   "x": 0.3049558997154236,
+   "y": 0.17877066135406494,
+   "w": 0.3307633399963379,
+   "h": 0.22049984335899353
+  },
+  "how": "commons depicts",
+  "names": true,
+  "look": null,
+  "date": "2026-06-13 17:25:06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q517192",
+  "name": "Radja Nainggolan",
+  "file": "Radja Naingollan bij Patro Eisden 17-01-2026 20-31-23.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Radja_Naingollan_bij_Patro_Eisden_17-01-2026_20-31-23.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0166,
+   "s": 1
+  },
+  "face": {
+   "x": 0.29461669921875,
+   "y": 0.19926738739013672,
+   "w": 0.4751228094100952,
+   "h": 0.3572235703468323
+  },
+  "how": "second look",
+  "names": false,
+  "look": "second look",
+  "date": "2026-01-17 20:31:23",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q219884",
+  "name": "Stefan Savić",
+  "file": "Warta Poznań 2023 Stefan Savić.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warta_Pozna%C5%84_2023_Stefan_Savi%C4%87.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0257,
+   "s": 1
+  },
+  "face": {
+   "x": 0.28885456919670105,
+   "y": 0.22409512102603912,
+   "w": 0.4321683943271637,
+   "h": 0.2806376814842224
+  },
+  "how": "commons search",
+  "names": true,
+  "look": null,
+  "date": "2023-07-18 18:26:47",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q105887",
+  "name": "Hugo Almeida",
+  "file": "Hugo Almeida - SV Werder Bremen (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hugo_Almeida_-_SV_Werder_Bremen_(1).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.1017,
+   "s": 1
+  },
+  "face": {
+   "x": 0.24724677205085754,
+   "y": 0.251101553440094,
+   "w": 0.5284035205841064,
+   "h": 0.35226601362228394
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2009-07-15",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q318119",
+  "name": "Miranda",
+  "file": "20141118 AUTBRA 5076.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5076.jpg",
+  "crop": {
+   "x": 0.0929,
+   "y": 0.1293,
+   "s": 0.8786
+  },
+  "face": {
+   "x": 0.33233681321144104,
+   "y": 0.27245888113975525,
+   "w": 0.3999623954296112,
+   "h": 0.2662583887577057
+  },
+  "how": "commons depicts",
+  "names": true,
+  "look": null,
+  "date": "2014-11-18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q493081",
+  "name": "Paco Gento",
+  "file": "Real Madrid tegen Partizan 2-1 te Brussel, aanvoerder Gento met de beker, Bestanddeelnr 919-1274.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Real_Madrid_tegen_Partizan_2-1_te_Brussel,_aanvoerder_Gento_met_de_beker,_Bestanddeelnr_919-1274.jpg",
+  "crop": {
+   "x": 0.2777,
+   "y": 0.3536,
+   "s": 0.2658
+  },
+  "face": {
+   "x": 0.3472290635108948,
+   "y": 0.40211477875709534,
+   "w": 0.11397337913513184,
+   "h": 0.07669252157211304
+  },
+  "how": "second look",
+  "names": false,
+  "look": "second look",
+  "date": "1966-05-11",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q210491",
+  "name": "Cristian Chivu",
+  "file": "Chivu in national team (11.08.2010) (cropped).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Chivu_in_national_team_(11.08.2010)_(cropped).JPG",
+  "crop": {
+   "x": 0.1495,
+   "y": 0.0065,
+   "s": 0.6225
+  },
+  "face": {
+   "x": 0.3330705165863037,
+   "y": 0.10167775303125381,
+   "w": 0.2334476113319397,
+   "h": 0.10979317873716354
+  },
+  "how": "second look",
+  "names": false,
+  "look": "second look",
+  "date": null,
+  "dateFits": null,
+  "wholeHead": true
+ },
+ {
+  "id": "Q27920148",
+  "name": "Ao Tanaka",
+  "file": "Fumio Kishida with Japan National Football Team after Qatar World Cup (5).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_with_Japan_National_Football_Team_after_Qatar_World_Cup_(5).jpg",
+  "crop": {
+   "x": 0.7896,
+   "y": 0.0675,
+   "s": 0.1388
+  },
+  "face": null,
+  "how": "government photo, face match",
+  "names": false,
+  "look": "Japanese Prime Minister's Office photo (a government source), the squad's visit after the 2022 World Cup. A group photo, so his face was matched to his own photos: distance 0.03, nearest other player 0.65 away. In a suit, not a kit.",
+  "date": "2022",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q43744",
+  "name": "Gerd Müller",
+  "file": "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3080.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Finale_wereldkampioenschap_voetbal_1974_in_Munchen,_West_Duitsland_tegen_Nederla,_Bestanddeelnr_927-3080.jpg",
+  "crop": {
+   "x": 0.6231,
+   "y": 0.4361,
+   "s": 0.3101
+  },
+  "face": null,
+  "how": "original of a crop",
+  "names": false,
+  "look": "The full original (Dutch National Archive, CC0) of the small cropped photo on his Commons page: the 1974 World Cup final. Face matched to that crop at distance 0.08. A photographer's face shows at the right edge.",
+  "date": "1974",
+  "dateFits": true,
+  "wholeHead": true
+ }
+]

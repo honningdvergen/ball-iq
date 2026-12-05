@@ -1,0 +1,344 @@
+{
+ "id": "Q166285",
+ "name": "Fabian Delph",
+ "era": "stopped in 2015 or later",
+ "rank": 1344,
+ "category": "Fabian Delph",
+ "categoriesOnRecord": [
+  "Fabian Delph"
+ ],
+ "p18": [
+  "Fabian Delph 2018-06-28 3.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 15
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fabian Delph"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Mesut Özil on the ball 2 (16235408149).jpg",
+   "another player's whole name",
+   "mesut ozil"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fabian Delph 2017.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Everton, 7 August 2021 (43).jpg",
+   "depicts: also in a category of another player (\"James Garner (footballer)\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FabianDelph.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FabianDelph.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FabianDelph.JPG/500px-FabianDelph.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2448,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/FabianDelph.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Qside",
+   "date": "2013-08-04 14:33:38",
+   "object": "FabianDelph",
+   "desc": "Fabian Delph playing for Aston Villa v Shamrock Rovers 04/08/2013",
+   "cats": [
+    "Fabian Delph",
+    "Players of Aston Villa FC"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Delph"
+    ]
+   ],
+   "photoKey": "fabiandelph",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Delph\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2448 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -49,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.419,
+     "sharp": 52,
+     "quality": null,
+     "lum": 151,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 42
+    },
+    "face": {
+     "x": 0.4842658042907715,
+     "y": 0.15475612878799438,
+     "w": 0.08415800333023071,
+     "h": 0.06308108568191528,
+     "conf": 0.7375727295875549
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Fabian Delph.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabian_Delph.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Fabian_Delph.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Fabian_Delph.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vilnietis",
+   "date": "2009-11-17",
+   "object": "Fabian Delph",
+   "desc": "Fabian Delph playing for England U21 national team.",
+   "cats": [
+    "Fabian Delph",
+    "Number 8 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Delph"
+    ]
+   ],
+   "photoKey": "fabiandelph",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Delph\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "480 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Fabian Delph York City v. Leeds United 1.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabian_Delph_York_City_v._Leeds_United_1.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Fabian_Delph_York_City_v._Leeds_United_1.png/500px-Fabian_Delph_York_City_v._Leeds_United_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 575,
+    "original": false
+   },
+   "original": {
+    "w": 712,
+    "h": 819,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Fabian_Delph_York_City_v._Leeds_United_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2009-07-12",
+   "object": "Fabian Delph York City v. Leeds United 1",
+   "desc": "Fabian Delph",
+   "cats": [
+    "Fabian Delph"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Delph"
+    ]
+   ],
+   "photoKey": "fabiandelphyorkcityvleedsunited1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Delph\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "712 x 819: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 28,
+     "quality": null,
+     "lum": 128,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.349501371383667,
+     "y": 0.15227875113487244,
+     "w": 0.33331888914108276,
+     "h": 0.2897830009460449,
+     "conf": 0.8064199686050415
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:25:48.470Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:24:48.167Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q166285 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "it depicts another player too": 7,
+   "already in his list, or already set aside there": 3,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:17:45.949Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fabian delph\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 14,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:32:29.412Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:19.994Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 25,
+  "removed": {
+   "already in his lists": 6,
+   "also in another person's category": 14,
+   "under 400 px, or very wide": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:04:17.930Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: low face confidence": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:33:13.335Z"
+ }
+}

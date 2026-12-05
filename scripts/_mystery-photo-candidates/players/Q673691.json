@@ -1,0 +1,400 @@
+{
+ "id": "Q673691",
+ "name": "Fabian Schär",
+ "era": "playing now",
+ "rank": 991,
+ "category": "Fabian Schär",
+ "categoriesOnRecord": [
+  "Fabian Schär"
+ ],
+ "p18": [
+  "Fabian Schär.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fabian Schär"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "AUT vs. SUI 2015-11-17 (252).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (13).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (14).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (18).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Premier League Newcastle-Arsenal 2023-05-07 36 (Gabriel Martinelli, Fabian Schaar, Kieran Trippier, Gabriel Jesus and Bruno Guimarães)).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fabian Schär.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabian_Sch%C3%A4r.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fabian_Sch%C3%A4r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 494,
+    "h": 740,
+    "original": true
+   },
+   "original": {
+    "w": 494,
+    "h": 740,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fabian_Sch%C3%A4r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-16 15:30:48",
+   "object": "Fabian Schär",
+   "desc": "Бразилия и Швейцария готовятся к очной встрече на «Ростов Арене»",
+   "cats": [
+    "2018 FIFA World Cup Match 9, Brazil v Switzerland",
+    "Fabian Schär"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Fabian Schär"
+    ]
+   ],
+   "photoKey": "fabianschar",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "494 x 740: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Fabian Schär 07112026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabian_Sch%C3%A4r_07112026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Fabian_Sch%C3%A4r_07112026_%281%29.jpg/500px-Fabian_Sch%C3%A4r_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3463,
+    "h": 3463,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Fabian_Sch%C3%A4r_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 14:43:26",
+   "object": "Fabian Schär 07112026 (1)",
+   "desc": "Fabian Schär prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fabian Schär",
+    "Fulham v Newcastle United, 7 November 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Schär"
+    ]
+   ],
+   "photoKey": "fabianschar071120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Schär\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3463 x 3463: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.137,
+     "sharp": 83,
+     "quality": null,
+     "lum": 116,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 139
+    },
+    "face": {
+     "x": 0.45897090435028076,
+     "y": 0.2272905558347702,
+     "w": 0.2782329320907593,
+     "h": 0.27827972173690796,
+     "conf": 0.846003532409668
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Premier League Newcastle-Arsenal 2023-05-07 36 (cropped Fabian Schär).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Premier_League_Newcastle-Arsenal_2023-05-07_36_(cropped_Fabian_Sch%C3%A4r).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Premier_League_Newcastle-Arsenal_2023-05-07_36_%28cropped_Fabian_Sch%C3%A4r%29.jpg/500px-Premier_League_Newcastle-Arsenal_2023-05-07_36_%28cropped_Fabian_Sch%C3%A4r%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1111,
+    "original": false
+   },
+   "original": {
+    "w": 720,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Premier_League_Newcastle-Arsenal_2023-05-07_36_%28cropped_Fabian_Sch%C3%A4r%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2023-05-07 22:25:30",
+   "object": "Premier League Newcastle-Arsenal 2023-05-07 36 (cropped Fabian Schär)",
+   "desc": "Fabian Schär",
+   "cats": [
+    "Fabian Schär",
+    "Newcastle United vs Arsenal, 7 May 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Schär"
+    ]
+   ],
+   "photoKey": "premierleaguenewcastlearsenal2023050736fabianschar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Schär\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "720 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.132,
+     "sharp": 41,
+     "quality": null,
+     "lum": 83,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.28530627489089966,
+     "y": 0.09960316121578217,
+     "w": 0.23563241958618164,
+     "h": 0.10608656704425812,
+     "conf": 0.9490945339202881
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Premier League Newcastle-Arsenal 2023-05-07 31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Premier_League_Newcastle-Arsenal_2023-05-07_31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Premier_League_Newcastle-Arsenal_2023-05-07_31.jpg/500px-Premier_League_Newcastle-Arsenal_2023-05-07_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1071,
+    "original": false
+   },
+   "original": {
+    "w": 747,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Premier_League_Newcastle-Arsenal_2023-05-07_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2023-05-07",
+   "object": "Premier League Newcastle-Arsenal 2023-05-07 31",
+   "desc": "Premier League match between Newcastle-Arsenal 2023-05-07",
+   "cats": [
+    "Fabian Schär",
+    "Newcastle United vs Arsenal, 7 May 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "premierleaguenewcastlearsenal2023050731",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "747 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:44:52.944Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fabian schar\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "outside his category: his whole name not in its file name or title": 6,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T05:36:49.779Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:28:38.255Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 9,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 4,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T07:44:15.108Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Premier League Newcastle-Arsenal 2023-05-07 25.jpg",
+   "depicts: also in a category of another player (\"Sven Botman\")",
+   ""
+  ],
+  [
+   "Premier League Newcastle-Arsenal 2023-05-07 26.jpg",
+   "depicts: also in a category of another player (\"Bruno Guimarães\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q673691 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 3,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:12:23.376Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:23:30.413Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

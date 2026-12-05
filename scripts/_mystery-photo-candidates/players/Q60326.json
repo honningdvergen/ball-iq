@@ -1,0 +1,535 @@
+{
+ "id": "Q60326",
+ "name": "Christian Benteke",
+ "era": "playing now",
+ "rank": 1495,
+ "category": "Christian Benteke",
+ "categoriesOnRecord": [
+  "Christian Benteke"
+ ],
+ "p18": [
+  "Christian Benteke NYCFC vs DC United on Aug 30 2025-027 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 20,
+  "a scene, by its name": 1,
+  "description: another player's last name": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christian Benteke"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "Benteke Aston Villa 2013.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Christian Benteke Aiden O'Neill NYCFC vs DC United on Aug 30 2025-155.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke Aiden O'Neill NYCFC vs DC United on Aug 30 2025-156.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke goal vs. Brad Guzan USA vs Belgium (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Christian Benteke goal vs. Brad Guzan USA vs Belgium.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Christian Benteke Justin Haak NYCFC vs DC United on Aug 30 2025-152.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke NYCFC vs DC United on Aug 30 2025-023.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke NYCFC vs DC United on Aug 30 2025-027 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke NYCFC vs DC United on Aug 30 2025-027.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke NYCFC vs DC United on Aug 30 2025-114.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke NYCFC vs DC United on Aug 30 2025-123.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke NYCFC vs DC United on Aug 30 2025-127.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke vs Carl Jenkinson, Arsenal vs Aston Villa.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Christian Benteke vs USA 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nicolás Fernández NYCFC vs DC United on Aug 30 2025-101.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "NYCFC vs DC United on Aug 30 2025-109.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "NYCFC vs DC United on Aug 30 2025-124.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "NYCFC vs DC United on Aug 30 2025-143.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tayvon Gray NYCFC vs DC United on Aug 30 2025-096.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tayvon Gray NYCFC vs DC United on Aug 30 2025-097.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Thiago Martins NYCFC vs DC United on Aug 30 2025-163.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2017 RUS v BEL exhibition - Christian Benteke (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "2017 RUS v BEL exhibition - Christian Benteke.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Christian Benteke, Aston Villa 2013 (cropped).jpg",
+   "description: another player's last name",
+   "villa"
+  ],
+  [
+   "Christian Benteke, Aston Villa 2013.jpg",
+   "description: another player's last name",
+   "villa"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Christian Benteke 17-12-2016 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Benteke_17-12-2016_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Christian_Benteke_17-12-2016_1.jpg/500px-Christian_Benteke_17-12-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1007,
+    "original": false
+   },
+   "original": {
+    "w": 818,
+    "h": 1648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Christian_Benteke_17-12-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/cfcunofficial/",
+   "date": "17 December 2016, 12:51:31",
+   "object": "Christian Benteke 17-12-2016 1",
+   "desc": "Christian Benteke playing for Crystal Palace against Chelsea at Selhurst Park , London on 17 December 2016",
+   "cats": [
+    "Christian Benteke",
+    "Crystal Palace v Chelsea, 17 December 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Benteke"
+    ]
+   ],
+   "photoKey": "christianbenteke171220161",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Benteke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "818 x 1648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Christian Benteke AV.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Benteke_AV.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Christian_Benteke_AV.jpg/500px-Christian_Benteke_AV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4320,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Christian_Benteke_AV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker from London, United Kingdom",
+   "date": "2013-08-17 14:28",
+   "object": "Christian Benteke AV",
+   "desc": "Christian Benteke playing for Aston Villa in 2013.",
+   "cats": [
+    "Arsenal v Aston Villa, 17 August 2013",
+    "Christian Benteke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Benteke"
+    ]
+   ],
+   "photoKey": "christianbentekeav",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Benteke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4320 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 10,
+     "quality": null,
+     "lum": 107,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.4163379967212677,
+     "y": 0.22274501621723175,
+     "w": 0.047650545835494995,
+     "h": 0.063535675406456,
+     "conf": 0.6017441153526306
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Christian Benteke.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Benteke.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Christian_Benteke.JPG/500px-Christian_Benteke.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 471,
+    "original": false
+   },
+   "original": {
+    "w": 893,
+    "h": 841,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Christian_Benteke.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Delval Loïc",
+   "date": "2006-01-01 17:55:46",
+   "object": "Christian Benteke",
+   "desc": "Christian Benteke during a training session with the belgian Red Devils",
+   "cats": [
+    "Christian Benteke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Benteke"
+    ]
+   ],
+   "photoKey": "christianbenteke",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Benteke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "893 x 841: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.278,
+     "sharp": 166,
+     "quality": null,
+     "lum": 108,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.3561077415943146,
+     "y": 0.17129015922546387,
+     "w": 0.2102278769016266,
+     "h": 0.22309616208076477,
+     "conf": 0.8694674372673035
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Christian Benteke, Aston Villa striker (10679803106).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Benteke,_Aston_Villa_striker_(10679803106).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Christian_Benteke%2C_Aston_Villa_striker_%2810679803106%29.jpg/500px-Christian_Benteke%2C_Aston_Villa_striker_%2810679803106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 638,
+    "original": false
+   },
+   "original": {
+    "w": 2040,
+    "h": 2605,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Christian_Benteke%2C_Aston_Villa_striker_%2810679803106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2013-11-02 16:29",
+   "object": "Christian Benteke, Aston Villa striker (10679803106)",
+   "desc": "Christian Benteke, Aston Villa striker",
+   "cats": [
+    "Christian Benteke",
+    "West Ham United v Aston Villa, 2 November 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Benteke"
+    ]
+   ],
+   "photoKey": "christianbentekeastonvillastriker10679803106",
+   "photoNumber": "10679803106",
+   "passed": [
+    "in his own category \"Christian Benteke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2040 x 2605: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.318,
+     "sharp": 32,
+     "quality": null,
+     "lum": 81,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.4293712377548218,
+     "y": 0.08376079797744751,
+     "w": 0.1025506854057312,
+     "h": 0.08038105070590973,
+     "conf": 0.7725322842597961
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:31:00.588Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:32:34.138Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q60326 filetype:bitmap filew:>499",
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:24:49.168Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"christian benteke\" filetype:bitmap filew:>499"
+  ],
+  "found": 30,
+  "removed": {
+   "already in his list, or already set aside there": 28,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:40:47.393Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 12
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:05.859Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 31,
+  "removed": {
+   "already in his lists": 29,
+   "a scene, by its name": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:07:23.898Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 4,
+  "removed": {
+   "playing now, and not dated 2020 or later": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:34:45.213Z"
+ }
+}

@@ -1,0 +1,527 @@
+{
+ "id": "Q214734",
+ "name": "Sol Campbell",
+ "era": "everyone else",
+ "rank": 948,
+ "category": "Sol Campbell",
+ "categoriesOnRecord": [
+  "Sol Campbell"
+ ],
+ "p18": [
+  "Sol Campbell2014.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 3,
+  "description: another player's last name": 11,
+  "its text names another player": 6,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sol Campbell"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Newcastle United FC vs Chelsea FC, 28 November 2010 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United FC vs Chelsea FC, 28 November 2010 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle vs Chelsea 28 Nov 2010 - 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle vs Chesea 28 Nov 2010 - 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Shawcross Stoke City FC V Arsenal 38.jpg",
+   "another player's whole name",
+   "ryan shawcross"
+  ],
+  [
+   "Sol Campbell Carlos Tevez Arsenal vs. Man City @ Emirates.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Sol Campbell Ricardo Fuller (cropped).jpg",
+   "another player's whole name",
+   "ricardo fuller"
+  ],
+  [
+   "Sol Campbell Ricardo Fuller.jpg",
+   "another player's whole name",
+   "ricardo fuller"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sol Campbell (53332507700).jpg",
+   "description: another player's last name",
+   "press"
+  ],
+  [
+   "Sol Campbell (54921202604) (cropped).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Sol Campbell (54921202604).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Behind the scenes EN6 3297 (51648285612).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Behind the scenes ENX 8385 (51649752974).jpg",
+   "description: another player's last name",
+   "meijer"
+  ],
+  [
+   "2021 - Behind the scenes ENX 8435 (51649105351).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3402 (51649923500).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3414 (51649067916).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3419 (51649730289).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3425 (51648236572).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade EN6 3432 (51649295203).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3436 (51649924055).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8450 (51649075096).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8452 (51648243022).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8454 (51649075021).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8459 (51649736849).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "Sol Campbell2014.jpg",
+   "description: another player's last name",
+   "young"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sol-Campbell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sol-Campbell.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sol-Campbell.jpg/500px-Sol-Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 697,
+    "original": false
+   },
+   "original": {
+    "w": 1188,
+    "h": 1655,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sol-Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Original by Thom32 at English Wikipedia , modifications only by Yottanesia",
+   "date": "Original 2007-05-27 , Modified 2008-10-0",
+   "object": "Sol-Campbell",
+   "desc": "Sol Campbell, English footballer",
+   "cats": [
+    "Sol Campbell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sol Campbell"
+    ]
+   ],
+   "photoKey": "solcampbell",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sol Campbell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1188 x 1655: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.255,
+     "sharp": 595,
+     "quality": null,
+     "lum": 120,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 267
+    },
+    "face": {
+     "x": 0.30909842252731323,
+     "y": 0.22849810123443604,
+     "w": 0.5338698029518127,
+     "h": 0.3829014301300049,
+     "conf": 0.7232270240783691
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Sol Campbell - newcastle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sol_Campbell_-_newcastle.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sol_Campbell_-_newcastle.jpg/500px-Sol_Campbell_-_newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 785,
+    "h": 1090,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sol_Campbell_-_newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Axel Steenberg from Ripon, United Kingdom",
+   "date": "2010-11-28 14:58",
+   "object": "Sol Campbell - newcastle",
+   "desc": "Sol Campbell - newcastle, cropped. et al prepare for incoming football",
+   "cats": [
+    "Newcastle United FC vs Chelsea FC, 28 November, 2010",
+    "Sol Campbell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sol Campbell"
+    ]
+   ],
+   "photoKey": "solcampbellnewcastle",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sol Campbell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "785 x 1090: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.233,
+     "sharp": 63,
+     "quality": null,
+     "lum": 121,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.2605874240398407,
+     "y": 0.05737889185547829,
+     "w": 0.1267702877521515,
+     "h": 0.09131231904029846,
+     "conf": 0.7565501928329468
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Sol Campbell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sol_Campbell.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sol_Campbell.jpg/500px-Sol_Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 800,
+    "original": false
+   },
+   "original": {
+    "w": 503,
+    "h": 805,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Sol_Campbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "chelmsfordblue",
+   "date": "2008-01-05",
+   "object": "Sol Campbell",
+   "desc": "English footballer Sol Campbell",
+   "cats": [
+    "Sol Campbell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sol Campbell"
+    ]
+   ],
+   "photoKey": "solcampbell",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sol Campbell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "503 x 805: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 8,
+     "quality": null,
+     "lum": 128,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.3850618600845337,
+     "y": 0.09615452587604523,
+     "w": 0.10995930433273315,
+     "h": 0.06873011589050293,
+     "conf": 0.7789053916931152
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Solman.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Solman.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Solman.JPG/500px-Solman.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 1406,
+    "h": 1819,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Solman.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Thom32 at English Wikipedia",
+   "date": "27 May 2007 (original upload date)",
+   "object": "Solman",
+   "desc": "I took this photo",
+   "cats": [
+    "Sol Campbell"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "solman",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1406 x 1819: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:05:53.958Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q214734 filetype:bitmap filew:>499",
+  "found": 29,
+  "removed": {
+   "already in his list, or already set aside there": 27,
+   "art, by its name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:50:13.755Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:11:23.687Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sol campbell\" filetype:bitmap filew:>499"
+  ],
+  "found": 36,
+  "removed": {
+   "already in his list, or already set aside there": 29,
+   "art, by its name": 1,
+   "a scene, by its text": 3,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:06:07.154Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:29:54.906Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 29,
+  "removed": {
+   "already in his lists": 29
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:51:14.850Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 17,
+  "removed": {
+   "his whole name is not in its file name": 14,
+   "dated outside his playing years ±1": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:07.092Z"
+ }
+}

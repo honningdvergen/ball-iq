@@ -1,0 +1,507 @@
+{
+ "id": "Q313250",
+ "name": "Joe Allen",
+ "era": "stopped in 2015 or later",
+ "rank": 1541,
+ "category": "Joe Allen",
+ "categoriesOnRecord": [
+  "Joe Allen"
+ ],
+ "p18": [
+  "AUT vs. WAL 2016-10-06 (135) 02.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 19,
+  "file name: another player's whole name": 1,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joe Allen"
+   ],
+   "files": 39,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "20151113 WAL NED Cillessen 2.jpg",
+   "another player's last name",
+   "cillessen"
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (007).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (057).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (058).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (132).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (133).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (135) 02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (135).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (136).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (137).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (138).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (139).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (140).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Emmanuel Frimpong & Joe Allen (6141640007).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Joe Allen & Aaron Ramsey 2011.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Joe Allen vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joe Allen, Mikel Arteta & Ashley Wlliams.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Kick-Off, Great Britain Vs Uruguay (7725901130).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Liverpool FC warm-up before the game vs Roma 2014 (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mikel Arteta free kick.jpg",
+   "another player's whole name",
+   "mikel arteta"
+  ],
+  [
+   "Sallai vs Allen.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Joe Allen (2).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Lucas Leiva\")"
+  ],
+  [
+   "Joe Allen, 11 September 2011.jpg",
+   "its text names another player",
+   "\"ashley williams\""
+  ],
+  [
+   "Welsh starting team for match against Austria 2016-10-06.jpg",
+   "its text names another player",
+   "\"ernst happel\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joe Allen 2016-12-31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Allen_2016-12-31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Joe_Allen_2016-12-31.jpg/500px-Joe_Allen_2016-12-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 825,
+    "original": false
+   },
+   "original": {
+    "w": 1406,
+    "h": 2320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Joe_Allen_2016-12-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2016-12-31 16:51",
+   "object": "Joe Allen 2016-12-31",
+   "desc": "Joe Allen playing for Stoke City in 2016",
+   "cats": [
+    "Chelsea v Stoke City, 31 December 2016",
+    "Joe Allen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Allen"
+    ]
+   ],
+   "photoKey": "joeallen20161231",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Allen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1406 x 2320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.261,
+     "sharp": 614,
+     "quality": null,
+     "lum": 106,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.26100954413414,
+     "y": 0.0983516126871109,
+     "w": 0.19780153036117554,
+     "h": 0.11987005174160004,
+     "conf": 0.8695671558380127
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Joe Allen - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Allen_-_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Joe_Allen_-_2.jpg/500px-Joe_Allen_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 626,
+    "h": 844,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Joe_Allen_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2010-11-07 13:35",
+   "object": "Joe Allen - 2",
+   "desc": "07/11/10 Cardiff V Swansea, Championship, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Cardiff City v Swansea City, 7 November 2010",
+    "Joe Allen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Allen"
+    ]
+   ],
+   "photoKey": "joeallen2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Allen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "626 x 844: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 14,
+     "quality": null,
+     "lum": 105,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.39171069860458374,
+     "y": 0.10744858533143997,
+     "w": 0.0987061858177185,
+     "h": 0.07323756068944931,
+     "conf": 0.6668263673782349
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Joe Allen Wales.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Allen_Wales.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Joe_Allen_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 413,
+    "h": 618,
+    "original": true
+   },
+   "original": {
+    "w": 413,
+    "h": 618,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Joe_Allen_Wales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Biser Todorov",
+   "date": "2011-10-11",
+   "object": "Joe Allen Wales",
+   "desc": "Wales national football team in 2011",
+   "cats": [
+    "Joe Allen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Allen"
+    ]
+   ],
+   "photoKey": "joeallenwales",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Allen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "413 x 618: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Joe Allen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Allen.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Joe_Allen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 404,
+    "h": 550,
+    "original": true
+   },
+   "original": {
+    "w": 404,
+    "h": 550,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Joe_Allen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2010-11-07 13:42",
+   "object": "Joe Allen",
+   "desc": "07/11/10 Cardiff V Swansea, Championship, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Cardiff City v Swansea City, 7 November 2010",
+    "Joe Allen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Allen"
+    ]
+   ],
+   "photoKey": "joeallen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Allen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "404 x 550: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:34:18.914Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:07:25.916Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q313250 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:28:35.226Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joe allen\" filetype:bitmap filew:>499"
+  ],
+  "found": 69,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "file name: another player's last name": 6,
+   "file name: a joining word": 4,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 26,
+   "under 400 px, or very wide": 4,
+   "licence or author": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:44:37.503Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:19.813Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "already in his lists": 28,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 9,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:09:24.571Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "already in his lists": 1,
+   "his whole name is not in its file name": 1,
+   "face: lookingDown": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:37.178Z"
+ }
+}

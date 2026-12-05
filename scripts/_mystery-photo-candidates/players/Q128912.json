@@ -1,0 +1,626 @@
+{
+ "id": "Q128912",
+ "name": "Daley Blind",
+ "era": "playing now",
+ "rank": 453,
+ "category": "Daley Blind",
+ "categoriesOnRecord": [
+  "Daley Blind"
+ ],
+ "p18": [
+  "Zarya-MU (6) — копия.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 12,
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 52,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daley Blind"
+   ],
+   "files": 73,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Daley Blind",
+    "Daley Blind in 2018"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 81,
+ "someoneElse": [
+  [
+   "Ajax at the White House.jpg",
+   "another player's last name",
+   "white"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (02).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (06).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (09).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (13).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (17).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v FC Rostov, March 2017 (27).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (05).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (16).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Memphis Depay - July 2015.jpg",
+   "another player's whole name",
+   "memphis depay"
+  ],
+  [
+   "Press Tren CSKA - MU (1).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Robben, Blind, Sneijder (15300610487).jpg",
+   "another player's last name",
+   "robben"
+  ],
+  [
+   "Robben, Blind, Sneijder (15300612527).jpg",
+   "another player's last name",
+   "robben"
+  ],
+  [
+   "Sneijder Blind (15300328879) crop.jpg",
+   "another player's last name",
+   "sneijder"
+  ],
+  [
+   "Sneijder Blind (15300328879).jpg",
+   "another player's last name",
+   "sneijder"
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euroleague FC Salzburg vs. AFC Ajax Amsterdam 36.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Netherlands national football team (51100879753).jpg",
+   "its text names another player",
+   "\"matthijs de ligt\""
+  ],
+  [
+   "Manchester United v Leicester City, 26 August 2017 (06).JPG",
+   "depicts: also in a category of another player (\"Anthony Martial in 2017\")",
+   ""
+  ],
+  [
+   "Man Utd v Everton, August 2016 (20).JPG",
+   "depicts: its text names another player",
+   "wayne rooney"
+  ],
+  [
+   "Manchester United v Leicester City, 26 August 2017 (02).JPG",
+   "depicts: also in a category of another player (\"Phil Jones in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Burton Albion, 20 September 2017 (09).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Feyenoord, November 2016 (01).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v FC Basel, 12 September 2017 (13).jpg",
+   "depicts: also in a category of another player (\"Anthony Martial in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v AS Saint-Étienne, February 2017 (19).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Leicester City, September 2016 (11).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v FC Basel, 12 September 2017 (03).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v RC Celta de Vigo, 11 May 2017 (06).jpg",
+   "depicts: also in a category of another player (\"Antonio Valencia in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Watford, February 2017 (10).JPG",
+   "depicts: also in a category of another player (\"Antonio Valencia in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Manchester City, October 2016 (10).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Man Utd v Everton, August 2016 (15).JPG",
+   "depicts: its text names another player",
+   "wayne rooney"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daley Blind 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daley_Blind_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Daley_Blind_17.jpg/500px-Daley_Blind_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 853,
+    "original": false
+   },
+   "original": {
+    "w": 604,
+    "h": 1030,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Daley_Blind_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2017-03-12 10:24:38",
+   "object": "Daley Blind 17",
+   "desc": "Daley Blind",
+   "cats": [
+    "Daley Blind"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daley Blind"
+    ]
+   ],
+   "photoKey": "daleyblind17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daley Blind\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "604 x 1030: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.002,
+     "sharp": 588,
+     "quality": null,
+     "lum": 149,
+     "faceShare": 0.42,
+     "pitch": -14,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.1482175886631012,
+     "y": 0.11672588437795639,
+     "w": 0.13362175226211548,
+     "h": 0.07834769040346146,
+     "conf": 0.8693510293960571
+    },
+    "crop": {
+     "x": 0.0559,
+     "y": 0.0528,
+     "s": 0.3181,
+     "side": 192,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Daley Blind (15464130806).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daley_Blind_(15464130806).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Daley_Blind_%2815464130806%29.jpg/500px-Daley_Blind_%2815464130806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Daley_Blind_%2815464130806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat",
+   "date": "2014-10-09 11:44",
+   "object": "Daley Blind (15464130806)",
+   "desc": "IMG_9031",
+   "cats": [
+    "Daley Blind",
+    "Netherlands national football team training, 9 October 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daley Blind"
+    ]
+   ],
+   "photoKey": "daleyblind15464130806",
+   "photoNumber": "15464130806",
+   "passed": [
+    "in his own category \"Daley Blind\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3456 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.186,
+     "sharp": 21,
+     "quality": null,
+     "lum": 136,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 28
+    },
+    "face": {
+     "x": 0.5374540090560913,
+     "y": 0.19552239775657654,
+     "w": 0.05665290355682373,
+     "h": 0.08508950471878052,
+     "conf": 0.7756443619728088
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "CSKA-MU 2017 (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-MU_2017_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/CSKA-MU_2017_%2813%29.jpg/500px-CSKA-MU_2017_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 432,
+    "original": false
+   },
+   "original": {
+    "w": 1157,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/CSKA-MU_2017_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-09-28 11:33:00",
+   "object": "CSKA-MU 2017 (13)",
+   "desc": "Daley Blind",
+   "cats": [
+    "CSKA Moscow v Manchester United, 27 September 2017",
+    "Daley Blind"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daley Blind"
+    ]
+   ],
+   "photoKey": "cskamu201713",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daley Blind\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1157 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Daley Blind 71.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daley_Blind_71.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Daley_Blind_71.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 850,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Daley_Blind_71.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2017-03-12 10:24:56",
+   "object": "Daley Blind 71",
+   "desc": "Daley Blind",
+   "cats": [
+    "Daley Blind"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daley Blind"
+    ]
+   ],
+   "photoKey": "daleyblind71",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daley Blind\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "442 x 850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Daley Blind 6013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daley_Blind_6013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Daley_Blind_6013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 406,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 406,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Daley_Blind_6013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2011-03-17",
+   "object": "Daley Blind 6013",
+   "desc": "Daley Blind",
+   "cats": [
+    "Daley Blind",
+    "Spartak Moscow v Ajax, 17 March 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daley Blind"
+    ]
+   ],
+   "photoKey": "daleyblind6013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daley Blind\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "406 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T20:13:37.283Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:35:25.716Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Daley Blind 17.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daley blind\" filetype:bitmap filew:>499"
+  ],
+  "found": 81,
+  "removed": {
+   "already in his list, or already set aside there": 21,
+   "art, by its name": 1,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 52,
+   "under 400 px, or very wide": 4,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:42:37.539Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:33.767Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 81,
+  "removed": {
+   "already in his lists": 23,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 5,
+   "its text names another player": 5,
+   "description: another player's last name": 6,
+   "also in another person's category": 38,
+   "face: profile: not facing the camera": 1,
+   "face: more than one face": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:39:56.781Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:54.950Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q128912 filetype:bitmap filew:>499",
+  "found": 49,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "it depicts another player too": 21,
+   "also in another person's category": 5,
+   "its text names another player": 2,
+   "description: another player's last name": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T21:24:11.440Z"
+ }
+}

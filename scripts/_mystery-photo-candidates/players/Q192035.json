@@ -1,0 +1,450 @@
+{
+ "id": "Q192035",
+ "name": "Iván Zamorano",
+ "era": "everyone else",
+ "rank": 1177,
+ "category": "Iván Zamorano",
+ "categoriesOnRecord": [
+  "Iván Zamorano"
+ ],
+ "p18": [
+  "Iván Zamorano.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 3,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Iván Zamorano"
+   ],
+   "files": 16,
+   "skipped": [
+    [
+     "Iván Zamorano shirts",
+     "shirts or signatures (\"shirts\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "10-03-29 Irarrazaval - Clínica de fútbol de Zamorano, Davis y Montero (4474617430).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Clínica de fútbol de Zamorano, Davids y Montero.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Iván Zamorano y Magdalena Montes - Teletón 2011 - Plaza de Maipú.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ministro Elizalde participa e la gala del COCH (15818138846).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Presentacion Libro Sergio Livingstone (11223591155).jpg",
+   "another player's last name",
+   "sergio"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ivan Zamorano in 2016.jpg",
+   "its text names another player",
+   "\"marcelo salas\""
+  ],
+  [
+   "11-06-2013 Partido Chile-Bolivia.jpg",
+   "description: another player's last name",
+   "sergio"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "ZamoranoFCSG cropped.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:ZamoranoFCSG_cropped.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/ZamoranoFCSG_cropped.JPG/500px-ZamoranoFCSG_cropped.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 532,
+    "original": false
+   },
+   "original": {
+    "w": 770,
+    "h": 819,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/ZamoranoFCSG_cropped.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "ZamoranoFCSG.JPG : MLatzer at de.wikipedia derivative work: Rec79",
+   "date": "2012-12-04 03:36",
+   "object": "ZamoranoFCSG cropped",
+   "desc": "Iván Zamorano",
+   "cats": [
+    "Iván Zamorano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iván Zamorano"
+    ]
+   ],
+   "photoKey": "zamoranofcsg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iván Zamorano\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "770 x 819: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.335,
+     "sharp": 1375,
+     "quality": null,
+     "lum": 93,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 189
+    },
+    "face": {
+     "x": 0.25497692823410034,
+     "y": 0.20139488577842712,
+     "w": 0.3771149516105652,
+     "h": 0.35436251759529114,
+     "conf": 0.8511125445365906
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Teletón 2018 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Telet%C3%B3n_2018_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Telet%C3%B3n_2018_14.jpg/500px-Telet%C3%B3n_2018_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Telet%C3%B3n_2018_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Carlos Figueroa Rojas",
+   "date": "2018-12-01 02:10:07",
+   "object": "Teletón 2018 14",
+   "desc": "Iván Zamorano y Felipe Avello, Teletón 2018, Teatro Teletón, Santiago, Chile.",
+   "cats": [
+    "Felipe Avello",
+    "Iván Zamorano",
+    "Teletón 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iván Zamorano"
+    ]
+   ],
+   "photoKey": "teleton201814",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iván Zamorano\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "6000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.111,
+     "sharp": 259,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.6786097884178162,
+     "y": 0.39288005232810974,
+     "w": 0.10389202833175659,
+     "h": 0.1560465395450592,
+     "conf": 0.9023261070251465
+    },
+    "crop": {
+     "x": 0.5955,
+     "y": 0.2659,
+     "s": 0.2474,
+     "side": 1484,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Teletón 2018 15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Telet%C3%B3n_2018_15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Telet%C3%B3n_2018_15.jpg/500px-Telet%C3%B3n_2018_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 401,
+    "original": false
+   },
+   "original": {
+    "w": 4288,
+    "h": 3435,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Telet%C3%B3n_2018_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Carlos Figueroa Rojas",
+   "date": "2018-12-01 02:10:09",
+   "object": "Teletón 2018 15",
+   "desc": "Iván Zamorano y Felipe Avello, Teletón 2018, Teatro Teletón, Santiago, Chile.",
+   "cats": [
+    "Felipe Avello",
+    "Iván Zamorano",
+    "Teletón 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iván Zamorano"
+    ]
+   ],
+   "photoKey": "teleton201815",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iván Zamorano\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4288 x 3435: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "ZamoranoFCSG.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:ZamoranoFCSG.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/ZamoranoFCSG.JPG/500px-ZamoranoFCSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/ZamoranoFCSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "MLatzer at German Wikipedia",
+   "date": "2008-06",
+   "object": "ZamoranoFCSG",
+   "desc": "Iván Zamorano",
+   "cats": [
+    "Iván Zamorano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iván Zamorano"
+    ]
+   ],
+   "photoKey": "zamoranofcsg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iván Zamorano\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:17:14.170Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:11:49.812Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Teletón 2018 14.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q192035 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:06:33.822Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ivan zamorano\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: a joining word": 3,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:57.125Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:19.054Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 11,
+   "dated outside his playing years ±1": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:59:27.878Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:19.085Z"
+ }
+}

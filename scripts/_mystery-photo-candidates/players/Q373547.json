@@ -1,0 +1,568 @@
+{
+ "id": "Q373547",
+ "name": "Diego Lugano",
+ "era": "stopped in 2015 or later",
+ "rank": 1223,
+ "category": "Diego Lugano",
+ "categoriesOnRecord": [
+  "Diego Lugano"
+ ],
+ "p18": [
+  "U02 Diego Lugano 7557.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "a scene, by its name": 3,
+  "not a picture": 23,
+  "file name: another player's whole name": 1,
+  "file name: its name is about a club or a place, not him": 2,
+  "under 400 px, or very wide": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 6,
+  "its text names another player": 1,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Diego Lugano"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Lugano",
+    "Diego Lugano by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Lugano",
+    "Diego Lugano by year",
+    "Diego Lugano in 2007"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Lugano",
+    "Diego Lugano by year",
+    "Diego Lugano in 2010"
+   ],
+   "files": 17,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Lugano",
+    "Diego Lugano by year",
+    "Diego Lugano in 2011"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Lugano",
+    "Diego Lugano by year",
+    "Diego Lugano in 2012"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Diego Lugano",
+    "Diego Lugano by year",
+    "Diego Lugano in 2014"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Argentina vs. Uruguay - 2011 Copa América (8).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "BeIN Sports sunucu ve eski futbolcular (Fenerbahçe-Galatasaray derbi maç öncesi - 2021-22 Süper Lig Sezonu).png",
+   "another player's last name",
+   "bein"
+  ],
+  [
+   "Lugano in a header duel with Nobre (5th Matchday of the 2010-11 Süper Lig).png",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Lugano in a header duel with Pino (9th Matchday of the 2010-11 Süper Lig).png",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Uruguay, histórico campeón, la selección más laureada de la Copa América con 15 títulos 110724-9474-jikatu-Edit (5986118539).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "World Football Challenge - Chelsea FC vs Paris Saint-Germain FC.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "A10 Zlatko Junuzović U02 Diego Lugano 3095.jpg",
+   "another player's whole name",
+   "zlatko junuzovic"
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (8).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Entrevista a Diego Lugano en el Estadio Centenario (Montevideo, Uruguay).jpg",
+   "description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Uruguay 1 - Venezuela 1 - 120602-1751.jpg",
+   "its text names another player",
+   "\"egidio arevalo rios\""
+  ],
+  [
+   "Gracias Muchachos por haber dejado todo! - Thanks guys for giving all! - 140628-8053-jikatu (14347237519).jpg",
+   "a relative",
+   "\"filho\""
+  ],
+  [
+   "CHE-FB Başlangıç.jpg",
+   "depicts: also in a category of another player (\"Colin Kazim-Richards\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "U02 Diego Lugano 7557.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U02_Diego_Lugano_7557.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/U02_Diego_Lugano_7557.jpg/500px-U02_Diego_Lugano_7557.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 923,
+    "h": 1385,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/U02_Diego_Lugano_7557.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-03-05 20:28:55",
+   "object": "U02 Diego Lugano 7557",
+   "desc": "Freundschaftliches Länderspiel Österreich - Uruguay am 5. März 2014 in Klagenfurt: Diego Lugano",
+   "cats": [
+    "Austria - Uruguay, March 5 2014",
+    "Diego Lugano in 2014"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Diego Lugano",
+     "Diego Lugano by year",
+     "Diego Lugano in 2014"
+    ]
+   ],
+   "photoKey": "u02diegolugano7557",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "923 x 1385: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.047,
+     "sharp": 1517,
+     "quality": null,
+     "lum": 85,
+     "faceShare": 0.476,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 238
+    },
+    "face": {
+     "x": 0.30469655990600586,
+     "y": 0.26872724294662476,
+     "w": 0.4758661985397339,
+     "h": 0.31726735830307007,
+     "conf": 0.9140753746032715
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0545,
+     "s": 1,
+     "side": 923,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "U02 Diego Lugano 2990.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U02_Diego_Lugano_2990.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/U02_Diego_Lugano_2990.jpg/500px-U02_Diego_Lugano_2990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1985,
+    "h": 1985,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/U02_Diego_Lugano_2990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-03-05 20:40:01",
+   "object": "U02 Diego Lugano 2990",
+   "desc": "Freundschaftliches Länderspiel Österreich - Uruguay am 5. März 2014 in Klagenfurt: Diego Lugano",
+   "cats": [
+    "Austria - Uruguay, March 5 2014",
+    "Diego Lugano in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Lugano",
+     "Diego Lugano by year",
+     "Diego Lugano in 2014"
+    ]
+   ],
+   "photoKey": "u02diegolugano2990",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Lugano > Diego Lugano by year > Diego Lugano in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1985 x 1985: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Diego Lugano 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Lugano_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Diego_Lugano_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 419,
+    "h": 659,
+    "original": true
+   },
+   "original": {
+    "w": 419,
+    "h": 659,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Diego_Lugano_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "jikatu Diego Lugano against Chile.jpg : Nuno93 derivative work: MDBR ( talk )",
+   "date": "2011-11-11",
+   "object": "Diego Lugano 2011",
+   "desc": "Diego Lugano against Chile 2011-11-11",
+   "cats": [
+    "Diego Lugano in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Lugano",
+     "Diego Lugano by year",
+     "Diego Lugano in 2011"
+    ]
+   ],
+   "photoKey": "diegolugano2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Lugano > Diego Lugano by year > Diego Lugano in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "419 x 659: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Diego Lugano 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Lugano_2007.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Diego_Lugano_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 410,
+    "h": 582,
+    "original": true
+   },
+   "original": {
+    "w": 410,
+    "h": 582,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Diego_Lugano_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Мельников Александр",
+   "date": "2.10.2007",
+   "object": "Diego Lugano 2007",
+   "desc": "Diego Lugano",
+   "cats": [
+    "Diego Lugano in 2007"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Lugano",
+     "Diego Lugano by year",
+     "Diego Lugano in 2007"
+    ]
+   ],
+   "photoKey": "diegolugano2007",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Lugano > Diego Lugano by year > Diego Lugano in 2007\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15, agreeing with its subcategory's year",
+    "410 x 582: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Diego Lugano against Chile.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Lugano_against_Chile.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Diego_Lugano_against_Chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 468,
+    "h": 1276,
+    "original": true
+   },
+   "original": {
+    "w": 468,
+    "h": 1276,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Diego_Lugano_against_Chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "jikatu",
+   "date": "2011-11-11",
+   "object": "Diego Lugano against Chile",
+   "desc": "Uruguayan football player, Diego Lugano, singing the uruguayan national anthem before playing for the national team against Chile in the 3rd matchday of the 2014 FIFA World Cup southamerican qualifiers in the Estadio Centenario of Montevideo.",
+   "cats": [
+    "Diego Lugano in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Lugano",
+     "Diego Lugano by year",
+     "Diego Lugano in 2011"
+    ]
+   ],
+   "photoKey": "diegoluganoagainstchile",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Lugano > Diego Lugano by year > Diego Lugano in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "468 x 1276: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "U02 Diego Lugano 3036.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U02_Diego_Lugano_3036.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/U02_Diego_Lugano_3036.jpg/500px-U02_Diego_Lugano_3036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/U02_Diego_Lugano_3036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-03-05 20:47:08",
+   "object": "U02 Diego Lugano 3036",
+   "desc": "Freundschaftliches Länderspiel Österreich - Uruguay am 5. März 2014 in Klagenfurt: Diego Lugano",
+   "cats": [
+    "Austria - Uruguay, March 5 2014",
+    "Diego Lugano in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Diego Lugano",
+     "Diego Lugano by year",
+     "Diego Lugano in 2014"
+    ]
+   ],
+   "photoKey": "u02diegolugano3036",
+   "photoNumber": null,
+   "passed": [
+    "in \"Diego Lugano > Diego Lugano by year > Diego Lugano in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1000 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:21:46.456Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:18:28.068Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "U02 Diego Lugano 7557.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q373547 filetype:bitmap filew:>499",
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "a scene, by its name": 1,
+   "it depicts another player too": 6,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:11:43.863Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:50.355Z"
+ }
+}

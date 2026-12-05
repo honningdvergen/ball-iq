@@ -1,0 +1,93 @@
+{
+ "id": "Q283706",
+ "name": "Dodô",
+ "era": "everyone else",
+ "rank": 1688,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Dodô SoccerAcademy.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:41:58.761Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:34:44.671Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q283706 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:38:05.103Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dodo\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: another player's last name": 11,
+   "file name: a joining word": 42,
+   "art, by its name": 8,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 29,
+   "art, by its text or categories": 46,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "licence or author": 22,
+   "outside his category: his whole name not in its file name or title": 27,
+   "under 400 px, or very wide": 10,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:55:12.916Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "art, by its name": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:53.870Z"
+ }
+}

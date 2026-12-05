@@ -1,0 +1,288 @@
+{
+ "id": "Q59870",
+ "name": "Emerson Sheik",
+ "era": "stopped in 2015 or later",
+ "rank": 1632,
+ "category": "Emerson Sheik",
+ "categoriesOnRecord": [
+  "Emerson Sheik"
+ ],
+ "p18": [
+  "Emerson Sheik, October 2024 (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "also in another person's category": 1,
+  "description: another player's last name": 6,
+  "his whole name is not in its name or description": 10,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emerson Sheik"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Paolo Guerrero with Corinthians celebrate FIFA Club World Cup win (cropped).jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Emerson Sheik 2012 FIFA Club World Cup.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"David Luiz in 2012\")"
+  ],
+  [
+   "Emerson Sheik, October 2024 (2).jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "Emerson Sheik, October 2024.jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "16.10.2024 - Dia Mundial da Alimentação (54071363121).jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "16.10.2024 - Dia Mundial da Alimentação (54071615278).jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "16.10.2024 - Dia Mundial da Alimentação (54071615393).jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "16.10.2024 - Dia Mundial da Alimentação (54071816770).jpg",
+   "description: another player's last name",
+   "luiz"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Brasileiro 2009 (3749834696).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brasileiro_2009_(3749834696).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Brasileiro_2009_%283749834696%29.jpg/500px-Brasileiro_2009_%283749834696%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Brasileiro_2009_%283749834696%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alex Carvalho from Rio de Janeiro, Brasil",
+   "date": "2009-07-19 21:21",
+   "object": "Brasileiro 2009 (3749834696)",
+   "desc": "Flamengo 2 x 2 Botafogo",
+   "cats": [
+    "Emerson Sheik",
+    "Flamengo v Botafogo, 19 July 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "brasileiro20093749834696",
+   "photoNumber": "3749834696",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Emerson 2012 FIFA Club World Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emerson_2012_FIFA_Club_World_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Emerson_2012_FIFA_Club_World_Cup.jpg/500px-Emerson_2012_FIFA_Club_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 511,
+    "original": false
+   },
+   "original": {
+    "w": 1938,
+    "h": 1979,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Emerson_2012_FIFA_Club_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Christopher Johnson",
+   "date": "2012-12-16 20:30:07",
+   "object": "Emerson 2012 FIFA Club World Cup",
+   "desc": "Emerson of Corinthians",
+   "cats": [
+    "Association football balls on grass",
+    "Emerson Sheik",
+    "Final of the 2012 FIFA Club World Cup",
+    "People with Adidas Cafusa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "emerson2012fifaclubworldcup",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1938 x 1979: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:37:58.829Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q59870 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T22:34:05.972Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:31:16.435Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"emerson sheik\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "outside his category: his whole name not in its file name or title": 6,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:49:39.476Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:41.259Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 11,
+   "dated outside his playing years ±1": 3,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:11:28.008Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 7,
+  "removed": {
+   "his whole name is not in its file name": 4,
+   "dated outside his playing years ±1": 2,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:35.117Z"
+ }
+}

@@ -1,0 +1,1439 @@
+{
+ "id": "Q203781",
+ "name": "Roy Hodgson",
+ "era": "everyone else",
+ "rank": 1335,
+ "category": "Roy Hodgson",
+ "categoriesOnRecord": [
+  "Roy Hodgson"
+ ],
+ "p18": [
+  "RoyH.JPG"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 4,
+  "description: another player's last name": 1,
+  "a scene, by its text": 3,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roy Hodgson"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "Genève Indoors 2014 - 20140114 - Oliver Neuville 2.jpg",
+   "another player's whole name",
+   "oliver neuville"
+  ],
+  [
+   "Igho Sanomi and Roy Hodgson, England Football Coach at Bobby More Fund for Cancer Research Event, London.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Roy Hodgson and Graham.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Roy Hodgson Euro 2012 vs Italy (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Roy Hodgson Euro 2012 vs Italy.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Malmo FF trainer Roy Hodgson , aankomst Ajax tegenstand Malmo FF op Schiphol v., Bestanddeelnr 933-9225.jpg",
+   "description: another player's last name",
+   "larsson"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "RoyH.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:RoyH.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/RoyH.JPG/500px-RoyH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 654,
+    "original": false
+   },
+   "original": {
+    "w": 819,
+    "h": 1071,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/RoyH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "26 August 2009",
+   "object": "RoyH",
+   "desc": "Roy Hodgson as a head coach of Fulham F.C.",
+   "cats": [
+    "Roy Hodgson"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royh",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "819 x 1071: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.092,
+     "sharp": 977,
+     "quality": null,
+     "lum": 210,
+     "faceShare": 0.614,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 307
+    },
+    "face": {
+     "x": 0.25219956040382385,
+     "y": 0.2594466507434845,
+     "w": 0.613793134689331,
+     "h": 0.4692707359790802,
+     "conf": 0.8669567108154297
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0531,
+     "s": 1,
+     "side": 819,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Roy Hodgson (1987).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Hodgson_(1987).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Roy_Hodgson_%281987%29.jpg/500px-Roy_Hodgson_%281987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2100,
+    "h": 2800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Roy_Hodgson_%281987%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1987-03-17",
+   "object": "Roy Hodgson (1987)",
+   "desc": "Malmo FF trainer Roy Hodgson , kop 17 maart 1987",
+   "cats": [
+    "Portraits by Rob Bogaerts",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royhodgson1987",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1987, after he was 15",
+    "2100 x 2800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.049,
+     "sharp": 1178,
+     "quality": null,
+     "lum": 92,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 334
+    },
+    "face": {
+     "x": 0.12217415869235992,
+     "y": 0.2754099369049072,
+     "w": 0.6679050922393799,
+     "h": 0.5008761286735535,
+     "conf": 0.7934038639068604
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Roy Hodgson 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Hodgson_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Roy_Hodgson_09052026_%281%29.jpg/500px-Roy_Hodgson_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 935,
+    "original": false
+   },
+   "original": {
+    "w": 2821,
+    "h": 5276,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Roy_Hodgson_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 13:34:41",
+   "object": "Roy Hodgson 09052026 (1)",
+   "desc": "Roy Hodgson arriving at Craven Cottage prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royhodgson090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2821 x 5276: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "HodgsonRoy.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:HodgsonRoy.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/HodgsonRoy.JPG/500px-HodgsonRoy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 483,
+    "original": false
+   },
+   "original": {
+    "w": 1032,
+    "h": 996,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/HodgsonRoy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "26 August 2009",
+   "object": "HodgsonRoy",
+   "desc": "Roy Hodgson as a head coach of Fulham F.C.",
+   "cats": [
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "hodgsonroy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1032 x 996: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.145,
+     "sharp": 758,
+     "quality": null,
+     "lum": 159,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 320
+    },
+    "face": {
+     "x": 0.2782541811466217,
+     "y": 0.19367623329162598,
+     "w": 0.6402019262313843,
+     "h": 0.6627358198165894,
+     "conf": 0.820559561252594
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "HappyHodgson.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:HappyHodgson.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/HappyHodgson.JPG/500px-HappyHodgson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 601,
+    "original": false
+   },
+   "original": {
+    "w": 804,
+    "h": 966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/HappyHodgson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "27 August 2009",
+   "object": "HappyHodgson",
+   "desc": "Roy Hodgson as a head coach of Fulham F.C.",
+   "cats": [
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "happyhodgson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "804 x 966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.031,
+     "sharp": 829,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.614,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 307
+    },
+    "face": {
+     "x": 0.20031094551086426,
+     "y": 0.24119386076927185,
+     "w": 0.6135515570640564,
+     "h": 0.5104390382766724,
+     "conf": 0.8420907258987427
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0165,
+     "s": 1,
+     "side": 804,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 4
+   }
+  },
+  {
+   "order": 6,
+   "file": "Hodgson2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hodgson2009.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Hodgson2009.JPG/500px-Hodgson2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 599,
+    "original": false
+   },
+   "original": {
+    "w": 802,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Hodgson2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "26 August 2009",
+   "object": "Hodgson2009",
+   "desc": "Roy Hodgson as a head coach of Fulham F.C.",
+   "cats": [
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "hodgson2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "802 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.073,
+     "sharp": 419,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.556,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 278
+    },
+    "face": {
+     "x": 0.13484446704387665,
+     "y": 0.2720543444156647,
+     "w": 0.5561689734458923,
+     "h": 0.46410849690437317,
+     "conf": 0.8056364059448242
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0284,
+     "s": 1,
+     "side": 802,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 11
+   }
+  },
+  {
+   "order": 7,
+   "file": "RoyHodgson.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:RoyHodgson.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/RoyHodgson.JPG/500px-RoyHodgson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 602,
+    "h": 838,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/RoyHodgson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "26 August 2009",
+   "object": "RoyHodgson",
+   "desc": "Roy Hodgson as a head coach of Fulham F.C.",
+   "cats": [
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royhodgson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "602 x 838: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.029,
+     "sharp": 722,
+     "quality": null,
+     "lum": 151,
+     "faceShare": 0.532,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 266
+    },
+    "face": {
+     "x": 0.18464168906211853,
+     "y": 0.231526717543602,
+     "w": 0.5315816402435303,
+     "h": 0.3817408084869385,
+     "conf": 0.9125179648399353
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0155,
+     "s": 1,
+     "side": 602,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 6
+   }
+  },
+  {
+   "order": 8,
+   "file": "Genève Indoors 2014 - 20140114 - Roy Hodgson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_Indoors_2014_-_20140114_-_Roy_Hodgson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Roy_Hodgson.jpg/500px-Gen%C3%A8ve_Indoors_2014_-_20140114_-_Roy_Hodgson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 2969,
+    "h": 4483,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Roy_Hodgson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-01-14 22:18:45",
+   "object": "Genève Indoors 2014 - 20140114 - Roy Hodgson",
+   "desc": "Genève Indoors 2014 - 20140114 - Roy Hodgson",
+   "cats": [
+    "Genève indoors, 14th January 2014",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "geneveindoors201420140114royhodgson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2969 x 4483: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 789,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.638,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 319
+    },
+    "face": {
+     "x": 0.2213386595249176,
+     "y": 0.28233709931373596,
+     "w": 0.6382023096084595,
+     "h": 0.42265453934669495,
+     "conf": 0.7275083065032959
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.1097,
+     "s": 1,
+     "side": 2969,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 5
+   }
+  },
+  {
+   "order": 9,
+   "file": "Roy in Fulham.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_in_Fulham.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Roy_in_Fulham.JPG/500px-Roy_in_Fulham.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 612,
+    "original": false
+   },
+   "original": {
+    "w": 696,
+    "h": 852,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Roy_in_Fulham.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "27 August 2009",
+   "object": "Roy in Fulham",
+   "desc": "Roy Hodgson as a head coach of Fulham F.C.",
+   "cats": [
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royinfulham",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "696 x 852: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": -17,
+     "eyes": 2,
+     "noseOffset": 0.104,
+     "sharp": 578,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.586,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 293
+    },
+    "face": {
+     "x": 0.2908325791358948,
+     "y": 0.294982373714447,
+     "w": 0.586453914642334,
+     "h": 0.4791411757469177,
+     "conf": 0.7021290063858032
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0662,
+     "s": 1,
+     "side": 696,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 39,
+    "rank": 9
+   }
+  },
+  {
+   "order": 10,
+   "file": "Roy Hodgson (LBS SR04-033938).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Hodgson_(LBS_SR04-033938).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Roy_Hodgson_%28LBS_SR04-033938%29.jpg/500px-Roy_Hodgson_%28LBS_SR04-033938%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 3508,
+    "h": 2306,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Roy_Hodgson_%28LBS_SR04-033938%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Swissair",
+   "date": "1992–1995",
+   "object": "Roy Hodgson (LBS SR04-033938)",
+   "desc": "Roy Hodgson. Fussballtrainer der Nationalmannschaft Schweiz von 1992 bis 1995",
+   "cats": [
+    "Photographs by Swissair",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royhodgsonlbssr04033938",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1992, after he was 15",
+    "3508 x 2306: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.131,
+     "sharp": 436,
+     "quality": null,
+     "lum": 158,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.5551034212112427,
+     "y": 0.5724657773971558,
+     "w": 0.159828782081604,
+     "h": 0.24285650253295898,
+     "conf": 0.8848302364349365
+    },
+    "crop": {
+     "x": 0.4715,
+     "y": 0.3741,
+     "s": 0.3805,
+     "side": 1335,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 10
+   }
+  },
+  {
+   "order": 11,
+   "file": "Roy Hodgson (LBS SR04-033939).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Hodgson_(LBS_SR04-033939).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Roy_Hodgson_%28LBS_SR04-033939%29.jpg/500px-Roy_Hodgson_%28LBS_SR04-033939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 3508,
+    "h": 2306,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Roy_Hodgson_%28LBS_SR04-033939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Swissair",
+   "date": "1992–1995",
+   "object": "Roy Hodgson (LBS SR04-033939)",
+   "desc": "Roy Hodgson. Fussballtrainer der Nationalmannschaft Schweiz von 1992 bis 1995",
+   "cats": [
+    "Photographs by Swissair",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royhodgsonlbssr04033939",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1992, after he was 15",
+    "3508 x 2306: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.092,
+     "sharp": 1199,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.489,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 161
+    },
+    "face": {
+     "x": 0.4262256324291229,
+     "y": 0.3139587342739105,
+     "w": 0.32113996148109436,
+     "h": 0.4880388081073761,
+     "conf": 0.855496346950531
+    },
+    "crop": {
+     "x": 0.3306,
+     "y": 0,
+     "s": 0.6574,
+     "side": 2306,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 7
+   }
+  },
+  {
+   "order": 12,
+   "file": "Malmo FF trainer Roy Hodgson , kop, Bestanddeelnr 933-9224.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malmo_FF_trainer_Roy_Hodgson_,_kop,_Bestanddeelnr_933-9224.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Malmo_FF_trainer_Roy_Hodgson_%2C_kop%2C_Bestanddeelnr_933-9224.jpg/500px-Malmo_FF_trainer_Roy_Hodgson_%2C_kop%2C_Bestanddeelnr_933-9224.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 754,
+    "original": false
+   },
+   "original": {
+    "w": 2481,
+    "h": 3739,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Malmo_FF_trainer_Roy_Hodgson_%2C_kop%2C_Bestanddeelnr_933-9224.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1987-03-17",
+   "object": "Malmo FF trainer Roy Hodgson , kop, Bestanddeelnr 933-9224",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Malmo FF trainer Roy Hodgson , kop Datum : 17 maart 1987 Trefwoorden : sport, trainers, voetbal Fotograaf : Bogaerts, Rob / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 933-9224",
+   "cats": [
+    "1987 photographs by Rob Bogaerts",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "malmofftrainerroyhodgsonkopbestanddeelnr9339224",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1987, after he was 15",
+    "2481 x 3739: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.045,
+     "sharp": 1538,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.552,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 276
+    },
+    "face": {
+     "x": 0.16563719511032104,
+     "y": 0.33959460258483887,
+     "w": 0.5520247220993042,
+     "h": 0.3662061095237732,
+     "conf": 0.8517096042633057
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.1451,
+     "s": 1,
+     "side": 2481,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 3
+   }
+  },
+  {
+   "order": 13,
+   "file": "ETH-BIB-Swissair-News, Persönlichkeiten - Roy Hodgson-LBS SR04-033939.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Swissair-News,_Pers%C3%B6nlichkeiten_-_Roy_Hodgson-LBS_SR04-033939.tif",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/ETH-BIB-Swissair-News%2C_Pers%C3%B6nlichkeiten_-_Roy_Hodgson-LBS_SR04-033939.tif/lossy-page1-500px-ETH-BIB-Swissair-News%2C_Pers%C3%B6nlichkeiten_-_Roy_Hodgson-LBS_SR04-033939.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 3508,
+    "h": 2306,
+    "mime": "image/tiff",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/ETH-BIB-Swissair-News%2C_Pers%C3%B6nlichkeiten_-_Roy_Hodgson-LBS_SR04-033939.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Swissair",
+   "date": "between 1994 and 2001",
+   "object": "Swissair-News, Persönlichkeiten : Roy Hodgson",
+   "desc": "Fussballtrainer der Nationalmannschaft Schweiz von 1992 bis 1995",
+   "cats": [
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "ethbibswissairnewspersonlichkeitenroyhodgsonlbssr04033939",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1994, after he was 15",
+    "3508 x 2306: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 14,
+   "file": "Roy Hodgson 09052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Hodgson_09052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Roy_Hodgson_09052026_%282%29.jpg/500px-Roy_Hodgson_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 2658,
+    "h": 3722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Roy_Hodgson_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 13:34:42",
+   "object": "Roy Hodgson 09052026 (2)",
+   "desc": "Roy Hodgson arriving at Craven Cottage prior to the match between Fulham and AFC Bournemouth. There's also a picture of me. Can you find me?",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royhodgson090520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2658 x 3722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 59,
+     "roll": 17,
+     "eyes": 2,
+     "noseOffset": 0.628,
+     "sharp": 2993,
+     "quality": null,
+     "lum": 108,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 131
+    },
+    "face": {
+     "x": 0.6623362302780151,
+     "y": 0.16978049278259277,
+     "w": 0.26273149251937866,
+     "h": 0.1876927614212036,
+     "conf": 0.7551665902137756
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Roy Hodgson 11042026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Hodgson_11042026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Roy_Hodgson_11042026_%281%29.jpg/500px-Roy_Hodgson_11042026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 1340,
+    "h": 1943,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Roy_Hodgson_11042026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-04-11 10:57:43",
+   "object": "Roy Hodgson 11042026 (1)",
+   "desc": "Roy Hodgson arriving at Loftus Road prior to a match between Queens Park Rangers and Bristol City.",
+   "cats": [
+    "Queens Park Rangers v Bristol City, 11 April 2026",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royhodgson110420261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1340 x 1943: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.057,
+     "sharp": 405,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 138
+    },
+    "face": {
+     "x": 0.16625188291072845,
+     "y": 0.3034858703613281,
+     "w": 0.27561628818511963,
+     "h": 0.19009187817573547,
+     "conf": 0.8693885803222656
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.1485,
+     "s": 0.6562,
+     "side": 879,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 2
+   }
+  },
+  {
+   "order": 16,
+   "file": "Roy Hodgson 11042026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Hodgson_11042026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Roy_Hodgson_11042026_%282%29.jpg/500px-Roy_Hodgson_11042026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 559,
+    "original": false
+   },
+   "original": {
+    "w": 1927,
+    "h": 2154,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Roy_Hodgson_11042026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-04-11 10:57:45",
+   "object": "Roy Hodgson 11042026 (2)",
+   "desc": "Roy Hodgson arriving at Loftus Road prior to a match between Queens Park Rangers and Bristol City.",
+   "cats": [
+    "Queens Park Rangers v Bristol City, 11 April 2026",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royhodgson110420262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1927 x 2154: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 669,
+     "quality": null,
+     "lum": 74,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 115
+    },
+    "face": {
+     "x": 0.2571266293525696,
+     "y": 0.1741262674331665,
+     "w": 0.2309342622756958,
+     "h": 0.20659595727920532,
+     "conf": 0.8536895513534546
+    },
+    "crop": {
+     "x": 0.1202,
+     "y": 0.0057,
+     "s": 0.5498,
+     "side": 1060,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 8
+   }
+  },
+  {
+   "order": 17,
+   "file": "Roy Hodgson 11042026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Hodgson_11042026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Roy_Hodgson_11042026_%283%29.jpg/500px-Roy_Hodgson_11042026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 489,
+    "original": false
+   },
+   "original": {
+    "w": 2389,
+    "h": 2335,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Roy_Hodgson_11042026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-04-11 10:57:45",
+   "object": "Roy Hodgson 11042026 (3)",
+   "desc": "Roy Hodgson arriving at Loftus Road prior to a match between Queens Park Rangers and Bristol City.",
+   "cats": [
+    "Queens Park Rangers v Bristol City, 11 April 2026",
+    "Roy Hodgson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Hodgson"
+    ]
+   ],
+   "photoKey": "royhodgson110420263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Hodgson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2389 x 2335: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.154,
+     "sharp": 451,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.42,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.1525791734457016,
+     "y": 0.1970285028219223,
+     "w": 0.20345132052898407,
+     "h": 0.2080274075269699,
+     "conf": 0.8889114260673523
+    },
+    "crop": {
+     "x": 0.0565,
+     "y": 0.0272,
+     "s": 0.4844,
+     "side": 1157,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 24,
+    "rank": 12
+   }
+  }
+ ],
+ "measuredOnMac": 17,
+ "at": "2026-12-04T16:24:42.479Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:23:12.292Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 16,
+  "pass": 12,
+  "clean": 2,
+  "best": "RoyH.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q203781 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:16:59.113Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:18.337Z"
+ }
+}

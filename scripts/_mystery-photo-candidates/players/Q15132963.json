@@ -1,0 +1,193 @@
+{
+ "id": "Q15132963",
+ "name": "Rúben Vezo",
+ "era": "playing now",
+ "rank": 7117,
+ "category": "Ruben Vezo",
+ "categoriesOnRecord": [
+  "Ruben Vezo"
+ ],
+ "p18": [
+  "Rubén Vezo.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ruben Vezo"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rubén Vezo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rub%C3%A9n_Vezo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Rub%C3%A9n_Vezo.jpg/500px-Rub%C3%A9n_Vezo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 824,
+    "original": false
+   },
+   "original": {
+    "w": 1207,
+    "h": 1989,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Rub%C3%A9n_Vezo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "DSanchez17 from St Albans, England",
+   "date": "2014-08-03 15:16",
+   "object": "Rubén Vezo",
+   "desc": "Emirates Cup, 3 d'agost de 2014.",
+   "cats": [
+    "Benfica - Valencia, 3-VIII-2014",
+    "Ruben Vezo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ruben Vezo"
+    ]
+   ],
+   "photoKey": "rubenvezo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1207 x 1989: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.81,
+     "sharp": 134,
+     "quality": null,
+     "lum": 145,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.3565935492515564,
+     "y": 0.08710620552301407,
+     "w": 0.13583773374557495,
+     "h": 0.08241686969995499,
+     "conf": 0.885094404220581
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:05:28.929Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:55:48.587Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ruben vezo\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 3,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T06:37:24.156Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:07.592Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:06:02.805Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Audi- quattro-Cup 08.JPG",
+   "depicts: also in a category of another player (\"Javi Fuego\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15132963 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "it depicts another player too": 6,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:04:43.247Z"
+ }
+}

@@ -1,0 +1,433 @@
+{
+ "id": "Q215831",
+ "name": "Fabricio Coloccini",
+ "era": "stopped in 2015 or later",
+ "rank": 1780,
+ "category": "Fabricio Coloccini",
+ "categoriesOnRecord": [
+  "Fabricio Coloccini"
+ ],
+ "p18": [
+  "Coloccini 2015.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 24,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fabricio Coloccini"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (06).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (11).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (16).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (19).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (20).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (23).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (25).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (26).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (30).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (36).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (04).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (06).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (07).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (09).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (11).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (12).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (16).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (17).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (20).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (24).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FabricioColoccini May2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FabricioColoccini_May2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/FabricioColoccini_May2015.jpg/500px-FabricioColoccini_May2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 576,
+    "original": false
+   },
+   "original": {
+    "w": 1368,
+    "h": 1575,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/FabricioColoccini_May2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff- London Pixels",
+   "date": "2015-05-16 16:12:32",
+   "object": "FabricioColoccini May2015",
+   "desc": "Fabricio Coloccini v QPR at Loftus Road May 2015",
+   "cats": [
+    "Fabricio Coloccini",
+    "Queens Park Rangers v Newcastle United, 16 May 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabricio Coloccini"
+    ]
+   ],
+   "photoKey": "fabriciocoloccinimay2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabricio Coloccini\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1368 x 1575: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 83,
+     "quality": null,
+     "lum": 119,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.3756023645401001,
+     "y": 0.22793808579444885,
+     "w": 0.060820072889328,
+     "h": 0.052784502506256104,
+     "conf": 0.6394007802009583
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Fabricio Coloccini v Ipswich.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabricio_Coloccini_v_Ipswich.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Fabricio_Coloccini_v_Ipswich.jpg/500px-Fabricio_Coloccini_v_Ipswich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 851,
+    "original": false
+   },
+   "original": {
+    "w": 888,
+    "h": 1512,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Fabricio_Coloccini_v_Ipswich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "mikebrown59",
+   "date": "2010-04-24 16:32",
+   "object": "Fabricio Coloccini v Ipswich",
+   "desc": "Colo",
+   "cats": [
+    "Fabricio Coloccini",
+    "Men with curls"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabricio Coloccini"
+    ]
+   ],
+   "photoKey": "fabriciocoloccinivipswich",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabricio Coloccini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "888 x 1512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -59,
+     "roll": 22,
+     "eyes": 2,
+     "noseOffset": 0.606,
+     "sharp": 86,
+     "quality": null,
+     "lum": 138,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.37960994243621826,
+     "y": 0.10593374073505402,
+     "w": 0.11085343360900879,
+     "h": 0.06512723863124847,
+     "conf": 0.7937565445899963
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Captain Colo v Cardiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Captain_Colo_v_Cardiff.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Captain_Colo_v_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 405,
+    "h": 845,
+    "original": true
+   },
+   "original": {
+    "w": 405,
+    "h": 845,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Captain_Colo_v_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2012-08-11",
+   "object": "Captain Colo v Cardiff",
+   "desc": "Fabricio Coloccini playing for Newcastle",
+   "cats": [
+    "Fabricio Coloccini",
+    "Men with curls"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabricio Coloccini"
+    ]
+   ],
+   "photoKey": "captaincolovcardiff",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabricio Coloccini\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "405 x 845: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:46:32.864Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:45:06.242Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Coloccini 2015.jpg",
+   "depicts: description: another player's last name",
+   "james"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q215831 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:44:12.042Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fabricio coloccini\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 27,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:03:08.623Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:30.452Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 31,
+  "removed": {
+   "already in his lists": 28,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:17:09.986Z",
+  "sharpFloor": 300
+ }
+}

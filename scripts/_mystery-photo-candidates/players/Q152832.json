@@ -1,0 +1,498 @@
+{
+ "id": "Q152832",
+ "name": "Kevin Keegan",
+ "era": "everyone else",
+ "rank": 176,
+ "category": "Kevin Keegan",
+ "categoriesOnRecord": [
+  "Kevin Keegan"
+ ],
+ "p18": [
+  "Kevin keegan panini card (cropped).jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 4,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 1,
+  "licence or author": 2,
+  "art, by its text or categories": 1,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Keegan"
+   ],
+   "files": 19,
+   "skipped": [
+    [
+     "G-KKEV (aircraft)",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "doubts": [
+  [
+   "FC Zürich against Liverpool - Kevin Keegan (cropped).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joey Jones\")"
+  ],
+  [
+   "FC Zürich against Liverpool - Kevin Keegan.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joey Jones\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kevin Keegan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Keegan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Kevin_Keegan.jpg/500px-Kevin_Keegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 995,
+    "original": false
+   },
+   "original": {
+    "w": 521,
+    "h": 1037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kevin_Keegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "scartinho",
+   "date": "2008-04-26",
+   "object": "Kevin Keegan",
+   "desc": "English football (soccer) manager en:Kevin Keegan",
+   "cats": [
+    "Kevin Keegan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Keegan"
+    ]
+   ],
+   "photoKey": "kevinkeegan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Keegan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "521 x 1037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.266,
+     "sharp": 71,
+     "quality": null,
+     "lum": 69,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.5132415294647217,
+     "y": 0.10390760749578476,
+     "w": 0.18480396270751953,
+     "h": 0.09285343438386917,
+     "conf": 0.8860295414924622
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "FC Zürich against Liverpool - Kevin Keegan (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%282%29.jpg/500px-FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2039,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Comet Photo AG (Zürich) / Com_LC1432-000-007 / CC BY-SA 4.0",
+   "date": "1977-04-06",
+   "object": "FC Zürich against Liverpool - Kevin Keegan (2)",
+   "desc": "Kevin Keegan training for Liverpool",
+   "cats": [
+    "Kevin Keegan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Keegan"
+    ]
+   ],
+   "photoKey": "fczurichagainstliverpoolkevinkeegan2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Keegan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1977, after he was 15",
+    "3072 x 2039: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Azzopardi keegan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Azzopardi_keegan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Azzopardi_keegan.jpg/500px-Azzopardi_keegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 363,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 435,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Azzopardi_keegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Titinu1985",
+   "date": "circa 1999 date QS:P,+1999-00-00T00:00:0",
+   "object": "Azzopardi keegan",
+   "desc": "Louis Azzopardi together with former Newcastle Manager Kevin Keegan",
+   "cats": [
+    "Kevin Keegan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Keegan"
+    ]
+   ],
+   "photoKey": "azzopardikeegan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Keegan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1999, after he was 15",
+    "600 x 435: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Kevin Keegan speaks at the 2016 GroceryAid Sporting Heroes Luncheon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Keegan_speaks_at_the_2016_GroceryAid_Sporting_Heroes_Luncheon.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kevin_Keegan_speaks_at_the_2016_GroceryAid_Sporting_Heroes_Luncheon.jpg/500px-Kevin_Keegan_speaks_at_the_2016_GroceryAid_Sporting_Heroes_Luncheon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Kevin_Keegan_speaks_at_the_2016_GroceryAid_Sporting_Heroes_Luncheon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bingham28",
+   "date": "2016-11-11",
+   "object": "Kevin Keegan speaks at the 2016 GroceryAid Sporting Heroes Luncheon",
+   "desc": "Kevin Keegan speaks at the 2016 GroceryAid Sporting Heroes Luncheon",
+   "cats": [
+    "Charity",
+    "Groceryaid",
+    "Kevin Keegan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Keegan"
+    ]
+   ],
+   "photoKey": "kevinkeeganspeaksatthe2016groceryaidsportingheroesluncheon",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Keegan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": 26,
+     "eyes": 2,
+     "noseOffset": 0.56,
+     "sharp": 1489,
+     "quality": null,
+     "lum": 99,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.45203790068626404,
+     "y": 0.22962987422943115,
+     "w": 0.17294266819953918,
+     "h": 0.25965115427970886,
+     "conf": 0.8080821633338928
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T21:12:21.074Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:29:59.476Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kevin keegan\" filetype:bitmap filew:>499"
+  ],
+  "found": 51,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "a scene, by its name": 1,
+   "art, by its name": 1,
+   "file name: another player's last name": 3,
+   "file name: another player's whole name": 1,
+   "file name: a joining word": 2,
+   "art, by its text or categories": 1,
+   "outside his category: his whole name not in its file name or title": 20,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 10,
+   "licence or author": 1,
+   "outside his category: no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T23:06:12.401Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:29:34.833Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 6,
+   "art, by its name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 2,
+   "licence or author": 2,
+   "art, by its text or categories": 1,
+   "dated outside his playing years ±1": 2,
+   "a scene, by its text": 1,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:53:16.037Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "the same photograph twice": 1
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "FC Zürich against Liverpool - Kevin Keegan (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%28cropped%29.jpg/500px-FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 639,
+     "original": false
+    },
+    "original": {
+     "w": 1169,
+     "h": 1495,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/FC_Z%C3%BCrich_against_Liverpool_-_Kevin_Keegan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Comet Photo AG (Zürich) / Com_LC1432-000-012 / CC BY-SA 4.0",
+    "date": "1977-04-06",
+    "object": "FC Zürich against Liverpool - Kevin Keegan (cropped)",
+    "desc": "Kevin Keegan",
+    "cats": [
+     "Joey Jones",
+     "Kevin Keegan"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "fczurichagainstliverpoolkevinkeegan",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: also in another person's category (also in a category of another player (\"Joey Jones\")); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 1977, after he was 15",
+     "1169 x 1495: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 19,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.143,
+      "sharp": 1224,
+      "quality": null,
+      "lum": 149,
+      "faceShare": 0.42,
+      "pitch": 9,
+      "faces": 1,
+      "facePx": 122
+     },
+     "face": {
+      "x": 0.5674809813499451,
+      "y": 0.158321350812912,
+      "w": 0.24442905187606812,
+      "h": 0.19125688076019287,
+      "conf": 0.8385937809944153
+     },
+     "crop": {
+      "x": 0.3588,
+      "y": 0.0025,
+      "s": 0.582,
+      "side": 680,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 55,
+     "rank": 1
+    },
+    "setAside": "also in another person's category (also in a category of another player (\"Joey Jones\"))"
+   }
+  ],
+  "at": "2026-12-04T11:33:40.629Z"
+ }
+}

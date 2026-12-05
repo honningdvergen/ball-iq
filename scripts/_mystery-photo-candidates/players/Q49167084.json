@@ -1,0 +1,209 @@
+{
+ "id": "Q49167084",
+ "name": "Miro Muheim",
+ "era": "playing now",
+ "rank": 5723,
+ "category": "Miro Muheim",
+ "categoriesOnRecord": [
+  "Miro Muheim"
+ ],
+ "p18": [
+  "2025-05-16 Hamburger SV Miro Muheim.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Miro Muheim"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2025-05-16 Hamburger SV Miro Muheim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-05-16_Hamburger_SV_Miro_Muheim.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2025-05-16_Hamburger_SV_Miro_Muheim.jpg/500px-2025-05-16_Hamburger_SV_Miro_Muheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 341,
+    "original": false
+   },
+   "original": {
+    "w": 4864,
+    "h": 3322,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/2025-05-16_Hamburger_SV_Miro_Muheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Lanthan2003",
+   "date": "2025-05-16 15:16:57",
+   "object": "2025-05-16 Hamburger SV Miro Muheim",
+   "desc": "Association football player Miro Muheim",
+   "cats": [
+    "Miro Muheim"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Miro Muheim"
+    ]
+   ],
+   "photoKey": "20250516hamburgersvmiromuheim",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4864 x 3322: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "2025-05-16 Hamburger SV Miro Muheim (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-05-16_Hamburger_SV_Miro_Muheim_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2025-05-16_Hamburger_SV_Miro_Muheim_%28cropped%29.jpg/500px-2025-05-16_Hamburger_SV_Miro_Muheim_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 778,
+    "original": false
+   },
+   "original": {
+    "w": 1595,
+    "h": 2482,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/2025-05-16_Hamburger_SV_Miro_Muheim_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Lanthan2003",
+   "date": "2025-05-16 15:16:57",
+   "object": "2025-05-16 Hamburger SV Miro Muheim (cropped)",
+   "desc": "Association football player Miro Muheim",
+   "cats": [
+    "Miro Muheim"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miro Muheim"
+    ]
+   ],
+   "photoKey": "20250516hamburgersvmiromuheim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miro Muheim\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1595 x 2482: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -7,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.07,
+     "sharp": 1141,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.507,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 253
+    },
+    "face": {
+     "x": 0.262105256319046,
+     "y": 0.23122413456439972,
+     "w": 0.5066319704055786,
+     "h": 0.3256092667579651,
+     "conf": 0.826788067817688
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.032,
+     "s": 1,
+     "side": 1595,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 87,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:57:40.756Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:40:54.464Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "2025-05-16 Hamburger SV Miro Muheim (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:26.842Z"
+ }
+}

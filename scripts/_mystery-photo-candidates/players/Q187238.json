@@ -1,0 +1,716 @@
+{
+ "id": "Q187238",
+ "name": "Tim Cahill",
+ "era": "stopped in 2015 or later",
+ "rank": 268,
+ "category": "Tim Cahill",
+ "categoriesOnRecord": [
+  "Tim Cahill"
+ ],
+ "p18": [
+  "Tim Cahill, New York Red Bulls vs CD FAS 2014.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 17,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 4,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tim Cahill"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "20180601 FIFA Friendly Match Czech Republic vs. Australia Timothy Cahill 850 0195.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Michael Owen Johnny Heitinga 2.jpg",
+   "another player's whole name",
+   "michael owen"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15078087859).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15078128680).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15078265597).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15078265857).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15078267627).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15078270737).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15078275028).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15261740421).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15264443492).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15264446332).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15264447152).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15264450902).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15264451332).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15264840195).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "New York Red Bulls vs CD FAS (15264841075).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Prime Minister Andy Burnham meets Mark Carney (55531779542).jpg",
+   "another player's last name",
+   "carney"
+  ],
+  [
+   "Prime Minister Andy Burnham meets Mark Carney (55532796801).jpg",
+   "another player's last name",
+   "carney"
+  ],
+  [
+   "Ryan Giggs free kick vs Everton.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tim Cahill talks to Mike Petke.jpg",
+   "another player's last name",
+   "mike"
+  ],
+  [
+   "Van Persie free kick.jpg",
+   "another player's last name",
+   "persie"
+  ]
+ ],
+ "doubts": [
+  [
+   "Tim Cahill (53556699172).jpg",
+   "description: another player's last name",
+   "ramsey"
+  ],
+  [
+   "Tim Cahill (53557484101).jpg",
+   "description: another player's last name",
+   "ramsey"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tim Cahill.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Cahill.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tim_Cahill.jpg/500px-Tim_Cahill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 666,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Tim_Cahill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-22 19:18:43",
+   "object": "Tim Cahill",
+   "desc": "Камерун - Австралия",
+   "cats": [
+    "Tim Cahill"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Cahill"
+    ]
+   ],
+   "photoKey": "timcahill",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Cahill\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "666 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 1322,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.596,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 298
+    },
+    "face": {
+     "x": 0.17390906810760498,
+     "y": 0.21574172377586365,
+     "w": 0.5960381031036377,
+     "h": 0.396840900182724,
+     "conf": 0.8773526549339294
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0316,
+     "s": 1,
+     "side": 666,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Tim Cahill.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Cahill.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Tim_Cahill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 968,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 968,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Tim_Cahill.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "law_keven",
+   "date": "2007-12-15",
+   "object": "Tim Cahill",
+   "desc": "Tim Cahill . Image cropped from original at flickr.",
+   "cats": [
+    "Number 17 on sportswear",
+    "Tim Cahill"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Cahill"
+    ]
+   ],
+   "photoKey": "timcahill",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Cahill\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "442 x 968: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Tim Cahill-31.03.09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Cahill-31.03.09.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Tim_Cahill-31.03.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 492,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 492,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Tim_Cahill-31.03.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2009-03-31",
+   "object": "Tim Cahill-31.03.09",
+   "desc": "Tim Cahill after a training session at ANZ Stadium the day before a World Cup Qualifying game against Uzbekistan.",
+   "cats": [
+    "Tim Cahill"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Cahill"
+    ]
+   ],
+   "photoKey": "timcahill310309",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Cahill\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "492 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Saër Sène.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%ABr_S%C3%A8ne.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sa%C3%ABr_S%C3%A8ne.jpg/500px-Sa%C3%ABr_S%C3%A8ne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 835,
+    "original": false
+   },
+   "original": {
+    "w": 893,
+    "h": 1491,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sa%C3%ABr_S%C3%A8ne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Bill Twomey",
+   "date": "2014-08-26 20:17:33",
+   "object": "Saër Sène",
+   "desc": "Saër Sène with team mate Tim Cahill in August 2014",
+   "cats": [
+    "2014 New York Red Bulls season",
+    "August 2014 in New Jersey",
+    "Saër Sène",
+    "Tim Cahill"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Cahill"
+    ]
+   ],
+   "photoKey": "saersene",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Cahill\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "893 x 1491: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.038,
+     "sharp": 66,
+     "quality": null,
+     "lum": 118,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.7057695388793945,
+     "y": 0.2648759186267853,
+     "w": 0.10618817806243896,
+     "h": 0.06357613205909729,
+     "conf": 0.7968018651008606
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Tim cahill everton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_cahill_everton.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Tim_cahill_everton.jpg/500px-Tim_cahill_everton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 721,
+    "original": false
+   },
+   "original": {
+    "w": 511,
+    "h": 737,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Tim_cahill_everton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "nicksarebi",
+   "date": "2009-04-24",
+   "object": "Tim cahill everton",
+   "desc": "Tim Cahill, Everton FC player",
+   "cats": [
+    "Tim Cahill"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Cahill"
+    ]
+   ],
+   "photoKey": "timcahilleverton",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Cahill\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "511 x 737: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Tim Cahill Australian football player.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Cahill_Australian_football_player.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Tim_Cahill_Australian_football_player.JPG/500px-Tim_Cahill_Australian_football_player.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 702,
+    "original": false
+   },
+   "original": {
+    "w": 938,
+    "h": 1317,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tim_Cahill_Australian_football_player.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Daniblue21",
+   "date": "2014-06-12 13:37:19",
+   "object": "Tim Cahill Australian football player",
+   "desc": "Tim Cahill in 2014",
+   "cats": [
+    "Tim Cahill"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Cahill"
+    ]
+   ],
+   "photoKey": "timcahillaustralianfootballplayer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Cahill\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "938 x 1317: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.023,
+     "sharp": 76,
+     "quality": null,
+     "lum": 96,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 193
+    },
+    "face": {
+     "x": 0.3849554657936096,
+     "y": 0.32537829875946045,
+     "w": 0.38533276319503784,
+     "h": 0.2743915319442749,
+     "conf": 0.7810975909233093
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Tim Cahill in his Bugatti Veyron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Cahill_in_his_Bugatti_Veyron.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tim_Cahill_in_his_Bugatti_Veyron.jpg/500px-Tim_Cahill_in_his_Bugatti_Veyron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 383,
+    "original": false
+   },
+   "original": {
+    "w": 649,
+    "h": 497,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Tim_Cahill_in_his_Bugatti_Veyron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Danausi",
+   "date": "2008-08-07",
+   "object": "Tim Cahill in his Bugatti Veyron",
+   "desc": "Tim Cahill in his Bugatti Veyron outside Finch Farm in August 2008.",
+   "cats": [
+    "Tim Cahill"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Cahill"
+    ]
+   ],
+   "photoKey": "timcahillinhisbugattiveyron",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Cahill\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "649 x 497: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 115,
+     "quality": null,
+     "lum": 81,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.2724699378013611,
+     "y": 0.28838181495666504,
+     "w": 0.28204745054244995,
+     "h": 0.3683159351348877,
+     "conf": 0.7862102389335632
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:31:20.804Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:03:17.066Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Tim Cahill.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tim cahill\" filetype:bitmap filew:>499"
+  ],
+  "found": 65,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 29,
+   "file name: another player's last name": 11,
+   "file name: a joining word": 2,
+   "outside his category: his whole name not in its file name or title": 19,
+   "a scene, by its text": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:52:45.659Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:28:25.017Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 35,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his lists": 31,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:56:10.818Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "dated outside his playing years ±1": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:02.844Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q187238 filetype:bitmap filew:>499",
+  "found": 30,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 27,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:18:38.620Z"
+ }
+}

@@ -1,0 +1,583 @@
+{
+ "id": "Q357844",
+ "name": "Renato Augusto",
+ "era": "stopped in 2015 or later",
+ "rank": 1363,
+ "category": "Renato Augusto",
+ "categoriesOnRecord": [
+  "Renato Augusto"
+ ],
+ "p18": [
+  "Renato Augusto - Rio 2016.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 4,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 14
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Renato Augusto"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "someoneElse": [
+  [
+   "Brasileirão A- Corinthians 1 x 1 São Paulo FC - Léo Pelé e Renato Augusto disputando a bola.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Brasileirão A- Corinthians 2 x 0 Juventude - Eduardo Baptista.jpg",
+   "another player's last name",
+   "baptista"
+  ],
+  [
+   "Brasileirão A- Corinthians 2 x 0 Juventude - Paulo Henrique.jpg",
+   "another player's last name",
+   "paulo"
+  ],
+  [
+   "ECUADOR vs BRASIL - ARCO SUR (29359465226).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR vs BRASIL - ARCO SUR (29393654375) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR vs BRASIL - ARCO SUR (29393654375).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 026.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 027.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 028.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 052.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 056.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 096.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Renato Augusto - Rio 2016.jpg",
+   "description: another player's last name",
+   "fernando"
+  ],
+  [
+   "Renato-Augusto-Corinthians-2022.jpg",
+   "description: another player's last name",
+   "fabio"
+  ],
+  [
+   "Renato-Augusto-Corinthians-Juventude-jul-2022.jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Renato-Augusto-Corinthians.jpg",
+   "description: another player's last name",
+   "fabio"
+  ],
+  [
+   "SÉRIE A - CORINTHIANS 1 X 0 GOIÁS - IMG 2179.jpg",
+   "depicts: description: another player's last name",
+   "fabio"
+  ],
+  [
+   "Brasil conquista primeiro ouro olímpico nos penaltis 1039269-20082016- mg 4494.jpg",
+   "depicts: description: another player's last name",
+   "fernando"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Renato Augusto 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Renato_Augusto_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Renato_Augusto_2022.jpg/500px-Renato_Augusto_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 463,
+    "original": false
+   },
+   "original": {
+    "w": 978,
+    "h": 905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Renato_Augusto_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Cris Sevieri",
+   "date": "2022-09-05 20:08:48",
+   "object": "Renato Augusto 2022",
+   "desc": "Renato Augusto em partida pelo Corinthians",
+   "cats": [
+    "Renato Augusto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Renato Augusto"
+    ]
+   ],
+   "photoKey": "renatoaugusto2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Renato Augusto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "978 x 905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.23,
+     "sharp": 1115,
+     "quality": null,
+     "lum": 132,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.4254973232746124,
+     "y": 0.11595737189054489,
+     "w": 0.20424267649650574,
+     "h": 0.2205534279346466,
+     "conf": 0.8457425832748413
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "RENATO AUGUSTO2010.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:RENATO_AUGUSTO2010.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/RENATO_AUGUSTO2010.JPG/500px-RENATO_AUGUSTO2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 946,
+    "original": false
+   },
+   "original": {
+    "w": 799,
+    "h": 1512,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/RENATO_AUGUSTO2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "User:Amy.Leonie",
+   "date": "2012-03-04",
+   "object": "RENATO AUGUSTO2010",
+   "desc": "Renato Augusto,2010",
+   "cats": [
+    "Renato Augusto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Renato Augusto"
+    ]
+   ],
+   "photoKey": "renatoaugusto2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Renato Augusto\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "799 x 1512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -48,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.387,
+     "sharp": 61,
+     "quality": null,
+     "lum": 151,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.26953789591789246,
+     "y": 0.07951486110687256,
+     "w": 0.18220984935760498,
+     "h": 0.09631727635860443,
+     "conf": 0.8992334604263306
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Metallist-Bayer-04 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metallist-Bayer-04_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Metallist-Bayer-04_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 497,
+    "h": 438,
+    "original": true
+   },
+   "original": {
+    "w": 497,
+    "h": 438,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Metallist-Bayer-04_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Неймырок",
+   "date": "2015-01-30 20:36:15",
+   "object": "Metallist-Bayer-04 (2)",
+   "desc": "Renato Augusto",
+   "cats": [
+    "2012-11-22 Metalist Kharkiv vs Bayer Leverkusen",
+    "Renato Augusto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Renato Augusto"
+    ]
+   ],
+   "photoKey": "metallistbayer042",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Renato Augusto\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "497 x 438: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Brasileirão 2022- Corinthians 1x0 Ceará - Renato Augusto tenta roubar a bola de Richard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brasileir%C3%A3o_2022-_Corinthians_1x0_Cear%C3%A1_-_Renato_Augusto_tenta_roubar_a_bola_de_Richard.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Brasileir%C3%A3o_2022-_Corinthians_1x0_Cear%C3%A1_-_Renato_Augusto_tenta_roubar_a_bola_de_Richard.jpg/500px-Brasileir%C3%A3o_2022-_Corinthians_1x0_Cear%C3%A1_-_Renato_Augusto_tenta_roubar_a_bola_de_Richard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 351,
+    "original": false
+   },
+   "original": {
+    "w": 3068,
+    "h": 2156,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Brasileir%C3%A3o_2022-_Corinthians_1x0_Cear%C3%A1_-_Renato_Augusto_tenta_roubar_a_bola_de_Richard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2022-11-05 20:44:08",
+   "object": "Brasileirão 2022- Corinthians 1x0 Ceará - Renato Augusto tenta roubar a bola de Richard",
+   "desc": "Renato Augusto e Richard em Corinthians x Ceará no Brasileirão de 2022",
+   "cats": [
+    "Corinthians v Ceará, 5 November 2022",
+    "Renato Augusto",
+    "Richard (footballer, born 1994)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Renato Augusto"
+    ]
+   ],
+   "photoKey": "brasileirao2022corinthians1x0ceararenatoaugustotentaroubaraboladerichard",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Renato Augusto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3068 x 2156: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.488,
+     "sharp": 37,
+     "quality": null,
+     "lum": 61,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 25
+    },
+    "face": {
+     "x": 0.47799262404441833,
+     "y": 0.19925102591514587,
+     "w": 0.04979869723320007,
+     "h": 0.07091915607452393,
+     "conf": 0.6877265572547913
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:27:20.944Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:26:48.247Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q357844 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "it depicts another player too": 6,
+   "description: another player's last name": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:19:23.923Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"renato augusto\" filetype:bitmap filew:>499"
+  ],
+  "found": 126,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 5,
+   "outside his category: his whole name not in its file name or title": 94,
+   "under 400 px, or very wide": 6,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:34:39.712Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:32.933Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 36,
+  "removed": {
+   "already in his lists": 22,
+   "also in another person's category": 7,
+   "description: another player's last name": 3,
+   "under 400 px, or very wide": 2,
+   "face: no face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:05:46.032Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 4,
+  "removed": {
+   "face: profile: not facing the camera": 1,
+   "face: no face": 1,
+   "below the top level (turn, tilt, sharpness or face size)": 1
+  },
+  "measured": 4,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Renato Augusto - Rio 2016.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Renato_Augusto_-_Rio_2016.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Renato_Augusto_-_Rio_2016.jpg/500px-Renato_Augusto_-_Rio_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 627,
+     "original": false
+    },
+    "original": {
+     "w": 1917,
+     "h": 2405,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Renato_Augusto_-_Rio_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 3.0 br",
+    "author": "Fernando Frazão/Agência Brasil",
+    "date": "2016-08-20 20:56:14",
+    "object": "Renato Augusto - Rio 2016",
+    "desc": "Rio de Janeiro - Brasil vence Alemanha e conquista primeiro ouro olímpico do futebol (Fernando Frazão/Agência Brasil)",
+    "cats": [
+     "2016 Summer Olympics, Brazil v Germany, 20 August 2016",
+     "Renato Augusto"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "renatoaugustorio2016",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (fernando); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2016, after he was 15",
+     "1917 x 2405: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -5,
+      "roll": -10,
+      "eyes": 2,
+      "noseOffset": 0.032,
+      "sharp": 2059,
+      "quality": null,
+      "lum": 84,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 123
+     },
+     "face": {
+      "x": 0.3065301179885864,
+      "y": 0.13911454379558563,
+      "w": 0.2467043399810791,
+      "h": 0.19672615826129913,
+      "conf": 0.9066559076309204
+     },
+     "crop": {
+      "x": 0.1467,
+      "y": 0,
+      "s": 0.5874,
+      "side": 1126,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 75,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (fernando)"
+   }
+  ],
+  "at": "2026-12-05T03:33:45.310Z"
+ }
+}

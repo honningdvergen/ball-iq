@@ -1,0 +1,163 @@
+{
+ "id": "Q16234741",
+ "name": "Lee Jae-sung",
+ "era": "playing now",
+ "rank": 4596,
+ "category": "Lee Jae-sung",
+ "categoriesOnRecord": [
+  "Lee Jae-sung"
+ ],
+ "p18": [
+  "이재성 (축구 선수).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "a scene, by its name": 1,
+  "not a picture": 4,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 1,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lee Jae-sung"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Asian Nations Cup - Jordan and South Korea (74) (cropped) 2.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (74).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 25.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 27.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 30.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 32.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 43.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:46:54.685Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:24:17.574Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lee jae sung\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "shown for another player": 2,
+   "already in his list, or already set aside there": 6,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 9,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:16:06.968Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:40.886Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 24,
+  "removed": {
+   "already in his lists": 7,
+   "a scene, by its name": 1,
+   "not a picture": 4,
+   "shown for another player": 1,
+   "licence or author": 1,
+   "description: another player's last name": 1,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1,
+   "face: profile: not facing the camera": 2,
+   "face: more than one face": 1,
+   "face: no face": 3
+  },
+  "measured": 6,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:56:46.375Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16234741 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T20:52:32.257Z"
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "id": "Q4712133",
+ "name": "Alberto Moreno",
+ "era": "playing now",
+ "rank": 1145,
+ "category": "Alberto Moreno Pérez",
+ "categoriesOnRecord": [
+  "Alberto Moreno Pérez"
+ ],
+ "p18": [
+  "Alberto Moreno (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alberto Moreno Pérez"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Spartak Moscow VS. Liverpool (4).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alberto Moreno (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alberto_Moreno_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Alberto_Moreno_%28cropped%29.jpg/500px-Alberto_Moreno_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1133,
+    "original": false
+   },
+   "original": {
+    "w": 966,
+    "h": 2189,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Alberto_Moreno_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Gabriel Corbacho",
+   "date": "2013-09-25 20:44:35",
+   "object": "Alberto Moreno (cropped)",
+   "desc": "Futbolista del Sevilla FC",
+   "cats": [
+    "Alberto Moreno Pérez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alberto Moreno Pérez"
+    ]
+   ],
+   "photoKey": "albertomoreno",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "966 x 2189: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -56,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.535,
+     "sharp": 257,
+     "quality": null,
+     "lum": 131,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.26915276050567627,
+     "y": 0.07170183956623077,
+     "w": 0.17617714405059814,
+     "h": 0.07774141430854797,
+     "conf": 0.649847149848938
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Alberto Moreno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alberto_Moreno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alberto_Moreno.jpg/500px-Alberto_Moreno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 477,
+    "original": false
+   },
+   "original": {
+    "w": 2874,
+    "h": 2742,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Alberto_Moreno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Gabriel Corbacho",
+   "date": "2013-09-25 20:44:35",
+   "object": "Alberto Moreno",
+   "desc": "Futbolista del Sevilla FC",
+   "cats": [
+    "Alberto Moreno Pérez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alberto Moreno Pérez"
+    ]
+   ],
+   "photoKey": "albertomoreno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alberto Moreno Pérez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2874 x 2742: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.622,
+     "sharp": 30,
+     "quality": null,
+     "lum": 123,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.656534731388092,
+     "y": 0.1618746519088745,
+     "w": 0.06191718578338623,
+     "h": 0.06488990783691406,
+     "conf": 0.718330442905426
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:46:48.863Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:05:59.857Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alberto moreno\" filetype:bitmap filew:>499",
+   "\"alberto moreno perez\" filetype:bitmap filew:>499"
+  ],
+  "found": 63,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 6,
+   "file name: a joining word": 14,
+   "file name: another player's whole name": 11,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 18,
+   "under 400 px, or very wide": 8,
+   "outside his category: no football word in its categories or text": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:47:02.635Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:27.433Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 3,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:45:11.715Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q4712133 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:04:08.897Z"
+ }
+}

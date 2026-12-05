@@ -1,0 +1,293 @@
+{
+ "id": "Q231348",
+ "name": "Iván Córdoba",
+ "era": "everyone else",
+ "rank": 1960,
+ "category": "Iván Córdoba",
+ "categoriesOnRecord": [
+  "Iván Córdoba"
+ ],
+ "p18": [
+  "Ivan Cordoba - Inter Mailand (1).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Iván Córdoba"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Cordoba with scudetto 2008.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ivan Cordoba - Inter Mailand (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Cordoba_-_Inter_Mailand_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Ivan_Cordoba_-_Inter_Mailand_%281%29.jpg/500px-Ivan_Cordoba_-_Inter_Mailand_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Ivan_Cordoba_-_Inter_Mailand_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 19:24, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Ivan Cordoba - Inter Mailand (1)",
+   "desc": "Ivan Cordoba - F.C. Internazionale Milano",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "Iván Córdoba"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Iván Córdoba"
+    ]
+   ],
+   "photoKey": "ivancordobaintermailand1",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.078,
+     "sharp": 647,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.643,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 322
+    },
+    "face": {
+     "x": 0.2195201814174652,
+     "y": 0.23931971192359924,
+     "w": 0.64349365234375,
+     "h": 0.42899927496910095,
+     "conf": 0.7609822750091553
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0669,
+     "s": 1,
+     "side": 2000,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ivan Cordoba - Inter Mailand (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Cordoba_-_Inter_Mailand_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ivan_Cordoba_-_Inter_Mailand_%282%29.jpg/500px-Ivan_Cordoba_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ivan_Cordoba_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 19:24, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Ivan Cordoba - Inter Mailand (2)",
+   "desc": "Ivan Cordoba - F.C. Internazionale Milano",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Iván Córdoba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iván Córdoba"
+    ]
+   ],
+   "photoKey": "ivancordobaintermailand2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iván Córdoba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.329,
+     "sharp": 111,
+     "quality": null,
+     "lum": 130,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.28479158878326416,
+     "y": 0.10426583886146545,
+     "w": 0.14144420623779297,
+     "h": 0.09430482983589172,
+     "conf": 0.9156472682952881
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ivan Cordoba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Cordoba.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ivan_Cordoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 474,
+    "h": 607,
+    "original": true
+   },
+   "original": {
+    "w": 474,
+    "h": 607,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ivan_Cordoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pasquale Valente",
+   "date": "2016-04-30",
+   "object": "Ivan Cordoba",
+   "desc": "Ivan Cordoba (2016)",
+   "cats": [
+    "Iván Córdoba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iván Córdoba"
+    ]
+   ],
+   "photoKey": "ivancordoba",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iván Córdoba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "474 x 607: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T17:03:03.671Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:01:12.087Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Ivan Cordoba - Inter Mailand (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q231348 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T23:00:11.193Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:39.706Z"
+ }
+}

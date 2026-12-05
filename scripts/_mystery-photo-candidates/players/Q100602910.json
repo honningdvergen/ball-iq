@@ -1,0 +1,314 @@
+{
+ "id": "Q100602910",
+ "name": "Hugo Ekitike",
+ "era": "playing now",
+ "rank": 2877,
+ "category": "Hugo Ekitike",
+ "categoriesOnRecord": [
+  "Hugo Ekitike"
+ ],
+ "p18": [
+  "Hugo Ekitike (PSG 2023).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hugo Ekitike"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Renato Sanches (PSG 2023).jpg",
+   "another player's whole name",
+   "renato sanches"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hugo Ekitike (PSG 2023).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugo_Ekitike_(PSG_2023).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Hugo_Ekitike_%28PSG_2023%29.jpg/500px-Hugo_Ekitike_%28PSG_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 936,
+    "original": false
+   },
+   "original": {
+    "w": 1303,
+    "h": 2439,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Hugo_Ekitike_%28PSG_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2023-01-23 22:29:55",
+   "object": "Hugo Ekitike (PSG 2023)",
+   "desc": "Hugo Ekitike (PSG 2023)",
+   "cats": [
+    "Hugo Ekitike",
+    "US Pays de Cassel v Paris Saint-Germain, 23 January 2023"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hugo Ekitike"
+    ]
+   ],
+   "photoKey": "hugoekitikepsg2023",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1303 x 2439: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.271,
+     "sharp": 27,
+     "quality": null,
+     "lum": 128,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.43999573588371277,
+     "y": 0.12628325819969177,
+     "w": 0.12389817833900452,
+     "h": 0.06618855893611908,
+     "conf": 0.7871718406677246
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Hugo Ekitike (PSG 2023) (cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugo_Ekitike_(PSG_2023)_(cropped2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Hugo_Ekitike_%28PSG_2023%29_%28cropped2%29.jpg/500px-Hugo_Ekitike_%28PSG_2023%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 1042,
+    "h": 1479,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Hugo_Ekitike_%28PSG_2023%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2023-01-23 22:29:55",
+   "object": "Hugo Ekitike (PSG 2023) (cropped2)",
+   "desc": "Hugo Ekitike (PSG 2023)",
+   "cats": [
+    "Hugo Ekitike",
+    "US Pays de Cassel v Paris Saint-Germain, 23 January 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hugo Ekitike"
+    ]
+   ],
+   "photoKey": "hugoekitikepsg2023cropped2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hugo Ekitike\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1042 x 1479: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": 17,
+     "eyes": 2,
+     "noseOffset": 0.277,
+     "sharp": 58,
+     "quality": null,
+     "lum": 145,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.4107688367366791,
+     "y": 0.1102331131696701,
+     "w": 0.1594811975955963,
+     "h": 0.11230280995368958,
+     "conf": 0.7947282791137695
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Hugo Ekitike (PSG 2023) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugo_Ekitike_(PSG_2023)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hugo_Ekitike_%28PSG_2023%29_%28cropped%29.jpg/500px-Hugo_Ekitike_%28PSG_2023%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 413,
+    "original": false
+   },
+   "original": {
+    "w": 1126,
+    "h": 929,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hugo_Ekitike_%28PSG_2023%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2023-01-23 22:29:55",
+   "object": "Hugo Ekitike (PSG 2023) (cropped)",
+   "desc": "Hugo Ekitike (PSG 2023)",
+   "cats": [
+    "Hugo Ekitike"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hugo Ekitike"
+    ]
+   ],
+   "photoKey": "hugoekitikepsg2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hugo Ekitike\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1126 x 929: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.31,
+     "sharp": 50,
+     "quality": null,
+     "lum": 139,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.4101680815219879,
+     "y": 0.2222784161567688,
+     "w": 0.14975520968437195,
+     "h": 0.18130207061767578,
+     "conf": 0.7849363088607788
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:37:55.599Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:36:20.137Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hugo ekitike\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T05:56:37.469Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:35:26.588Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q100602910 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:22:12.519Z"
+ }
+}

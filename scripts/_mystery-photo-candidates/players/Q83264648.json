@@ -1,0 +1,307 @@
+{
+ "id": "Q83264648",
+ "name": "Nathan Patterson",
+ "era": "playing now",
+ "rank": 5351,
+ "category": "Nathan Patterson",
+ "categoriesOnRecord": [
+  "Nathan Patterson"
+ ],
+ "p18": [
+  "Nathan Patterson (2026).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nathan Patterson"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "First Minister meets with Scottish National Football Team - 55168603663.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nathan Patterson (2026).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Patterson_(2026).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nathan_Patterson_%282026%29.jpg/500px-Nathan_Patterson_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 2879,
+    "h": 3837,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Nathan_Patterson_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 15:59:40",
+   "object": "Nathan Patterson (2026)",
+   "desc": "Nathan Patterson during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Nathan Patterson",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nathan Patterson"
+    ]
+   ],
+   "photoKey": "nathanpatterson2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2879 x 3837: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.38,
+     "sharp": 1075,
+     "quality": null,
+     "lum": 114,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 223
+    },
+    "face": {
+     "x": 0.364704430103302,
+     "y": 0.16617588698863983,
+     "w": 0.4456772804260254,
+     "h": 0.3346015214920044,
+     "conf": 0.7341920733451843
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Nathan Patterson Scotland v Bolivia 6 June 2026-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Patterson_Scotland_v_Bolivia_6_June_2026-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Nathan_Patterson_Scotland_v_Bolivia_6_June_2026-1.jpg/500px-Nathan_Patterson_Scotland_v_Bolivia_6_June_2026-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3750,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Nathan_Patterson_Scotland_v_Bolivia_6_June_2026-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 14:50:25",
+   "object": "Nathan Patterson Scotland v Bolivia 6 June 2026-1",
+   "desc": "Nathan Patterson during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Nathan Patterson",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Patterson"
+    ]
+   ],
+   "photoKey": "nathanpattersonscotlandvbolivia6june20261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Patterson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3750 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 1425,
+     "quality": null,
+     "lum": 177,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 196
+    },
+    "face": {
+     "x": 0.3133862614631653,
+     "y": 0.20158405601978302,
+     "w": 0.39166098833084106,
+     "h": 0.2935836911201477,
+     "conf": 0.8647900819778442
+    },
+    "crop": {
+     "x": 0.0254,
+     "y": 0,
+     "s": 0.9325,
+     "side": 3497,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 81,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Nathan Patterson Scotland v Bolivia 6 June 2026-58.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Patterson_Scotland_v_Bolivia_6_June_2026-58.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Nathan_Patterson_Scotland_v_Bolivia_6_June_2026-58.jpg/500px-Nathan_Patterson_Scotland_v_Bolivia_6_June_2026-58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Nathan_Patterson_Scotland_v_Bolivia_6_June_2026-58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 15:59:40",
+   "object": "Nathan Patterson Scotland v Bolivia 6 June 2026-58",
+   "desc": "Nathan Patterson during Scotland v Bolivia 6 June 2026",
+   "cats": [
+    "Nathan Patterson",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nathan Patterson"
+    ]
+   ],
+   "photoKey": "nathanpattersonscotlandvbolivia6june202658",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nathan Patterson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.402,
+     "sharp": 1234,
+     "quality": null,
+     "lum": 199,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 184
+    },
+    "face": {
+     "x": 0.4180600643157959,
+     "y": 0.1537194550037384,
+     "w": 0.36776864528656006,
+     "h": 0.24516618251800537,
+     "conf": 0.9080442190170288
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:32:32.709Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:29:57.583Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Nathan Patterson Scotland v Bolivia 6 June 2026-1.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:40.630Z"
+ }
+}

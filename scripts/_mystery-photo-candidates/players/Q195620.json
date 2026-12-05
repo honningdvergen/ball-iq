@@ -1,0 +1,671 @@
+{
+ "id": "Q195620",
+ "name": "Yuya Osako",
+ "era": "playing now",
+ "rank": 271,
+ "category": "Yuya Osako",
+ "categoriesOnRecord": [
+  "Yuya Osako"
+ ],
+ "p18": [
+  "Yuya Osako 20140804.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 15,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuya Osako"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yuya Osako.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuya_Osako.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Yuya_Osako.jpg/500px-Yuya_Osako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 656,
+    "original": false
+   },
+   "original": {
+    "w": 716,
+    "h": 940,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Yuya_Osako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-29 15:11:10",
+   "object": "Yuya Osako",
+   "desc": "Япония проиграла Польше, но вышла в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 47, Japan v Poland",
+    "Yuya Osako"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuya Osako"
+    ]
+   ],
+   "photoKey": "yuyaosako",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuya Osako\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "716 x 940: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.035,
+     "sharp": 1080,
+     "quality": null,
+     "lum": 97,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.5308524370193481,
+     "y": 0.08440721780061722,
+     "w": 0.15943318605422974,
+     "h": 0.12150975316762924,
+     "conf": 0.9062245488166809
+    },
+    "crop": {
+     "x": 0.4147,
+     "y": 0,
+     "s": 0.3796,
+     "side": 272,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "YuyaOsako.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:YuyaOsako.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/YuyaOsako.jpg/500px-YuyaOsako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 987,
+    "original": false
+   },
+   "original": {
+    "w": 1171,
+    "h": 2311,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/YuyaOsako.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 16:09:10",
+   "object": "YuyaOsako",
+   "desc": "Der Fussballprofi Yūya Ōsako im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen die TSG 1899 Hoffenheim am 11.05.2019.",
+   "cats": [
+    "Yuya Osako"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuya Osako"
+    ]
+   ],
+   "photoKey": "yuyaosako",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuya Osako\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1171 x 2311: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.164,
+     "sharp": 156,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.4519582688808441,
+     "y": 0.11249372363090515,
+     "w": 0.1855091154575348,
+     "h": 0.0939474105834961,
+     "conf": 0.8531398773193359
+    },
+    "crop": {
+     "x": 0.2934,
+     "y": 0.0358,
+     "s": 0.4417,
+     "side": 517,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Yuya Osako 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuya_Osako_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Yuya_Osako_2018.jpg/500px-Yuya_Osako_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 935,
+    "original": false
+   },
+   "original": {
+    "w": 552,
+    "h": 1032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Yuya_Osako_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-07-02 03:27:53",
+   "object": "Yuya Osako 2018",
+   "desc": "Потрясающий камбэк сборной Бельгии в матче с Японией",
+   "cats": [
+    "2018 FIFA World Cup Match 54, Belgium v Japan",
+    "Yuya Osako"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuya Osako"
+    ]
+   ],
+   "photoKey": "yuyaosako2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuya Osako\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "552 x 1032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "IRN-JPN by Amir Ostovari 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-JPN_by_Amir_Ostovari_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/IRN-JPN_by_Amir_Ostovari_1.jpg/500px-IRN-JPN_by_Amir_Ostovari_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/IRN-JPN_by_Amir_Ostovari_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-01-28",
+   "object": "IRN-JPN by Amir Ostovari 1",
+   "desc": "Iran-Japan, 2019 AFC Asian Cup Semi-final",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Yuya Osako"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnjpnbyamirostovari1",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "IRN-JPN by Amir Ostovari 9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-JPN_by_Amir_Ostovari_9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/IRN-JPN_by_Amir_Ostovari_9.jpg/500px-IRN-JPN_by_Amir_Ostovari_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 852,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/IRN-JPN_by_Amir_Ostovari_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-01-28",
+   "object": "IRN-JPN by Amir Ostovari 9",
+   "desc": "Iran-Japan, 2019 AFC Asian Cup Semi-final",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Yuya Osako"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnjpnbyamirostovari9",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1280 x 852: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Iran - Japan, AFC Asian Cup 2019 07.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Japan,_AFC_Asian_Cup_2019_07.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Iran_-_Japan%2C_AFC_Asian_Cup_2019_07.jpg/500px-Iran_-_Japan%2C_AFC_Asian_Cup_2019_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Iran_-_Japan%2C_AFC_Asian_Cup_2019_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Parto Joghataee",
+   "date": "2019-01-28",
+   "object": "Iran - Japan, AFC Asian Cup 2019 07",
+   "desc": "دیدار تیم‌های ملی فوتبال ایران و ژاپن دیدار تیم های ملی فوتبال ایران و ژاپن در مرحله نیمه نهایی هفدهمین دوره جام ملت های آسیا ۲۰۱۹ امارات ، با برتری ۳ بر صفر ژاپن در ورزشگاه بن زاید شهر العین برگزار شد.",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Yuya Osako"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranjapanafcasiancup201907",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Iran - Japan, AFC Asian Cup 2019 22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Japan,_AFC_Asian_Cup_2019_22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Iran_-_Japan%2C_AFC_Asian_Cup_2019_22.jpg/500px-Iran_-_Japan%2C_AFC_Asian_Cup_2019_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Iran_-_Japan%2C_AFC_Asian_Cup_2019_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Parto Joghataee",
+   "date": "2019-01-28",
+   "object": "Iran - Japan, AFC Asian Cup 2019 22",
+   "desc": "دیدار تیم‌های ملی فوتبال ایران و ژاپن دیدار تیم های ملی فوتبال ایران و ژاپن در مرحله نیمه نهایی هفدهمین دوره جام ملت های آسیا ۲۰۱۹ امارات ، با برتری ۳ بر صفر ژاپن در ورزشگاه بن زاید شهر العین برگزار شد.",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Yuya Osako"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranjapanafcasiancup201922",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Iran - Japan, AFC Asian Cup 2019 23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Japan,_AFC_Asian_Cup_2019_23.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_-_Japan%2C_AFC_Asian_Cup_2019_23.jpg/500px-Iran_-_Japan%2C_AFC_Asian_Cup_2019_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Iran_-_Japan%2C_AFC_Asian_Cup_2019_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Parto Joghataee",
+   "date": "2019-01-28",
+   "object": "Iran - Japan, AFC Asian Cup 2019 23",
+   "desc": "دیدار تیم‌های ملی فوتبال ایران و ژاپن دیدار تیم های ملی فوتبال ایران و ژاپن در مرحله نیمه نهایی هفدهمین دوره جام ملت های آسیا ۲۰۱۹ امارات ، با برتری ۳ بر صفر ژاپن در ورزشگاه بن زاید شهر العین برگزار شد.",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Yuya Osako"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranjapanafcasiancup201923",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Iran - Japan, AFC Asian Cup 2019 45.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Japan,_AFC_Asian_Cup_2019_45.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Iran_-_Japan%2C_AFC_Asian_Cup_2019_45.jpg/500px-Iran_-_Japan%2C_AFC_Asian_Cup_2019_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Iran_-_Japan%2C_AFC_Asian_Cup_2019_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Parto Joghataee",
+   "date": "2019-01-28",
+   "object": "Iran - Japan, AFC Asian Cup 2019 45",
+   "desc": "دیدار تیم‌های ملی فوتبال ایران و ژاپن دیدار تیم های ملی فوتبال ایران و ژاپن در مرحله نیمه نهایی هفدهمین دوره جام ملت های آسیا ۲۰۱۹ امارات ، با برتری ۳ بر صفر ژاپن در ورزشگاه بن زاید شهر العین برگزار شد.",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Yuya Osako"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranjapanafcasiancup201945",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:37:08.755Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yuya osako\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 15,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:04:43.686Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his lists": 3,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 1,
+   "face: no face": 3,
+   "face: dark, wide, lookingDown": 1,
+   "face: more than one face": 4,
+   "face: profile: not facing the camera": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 10,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:16:39.480Z",
+  "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 0,
+  "listed": 0,
+  "removed": {},
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:49:16.740Z",
+  "none": "no reference photo of his face to match (none by name, or two that disagree with no Wikidata image to settle it)"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:47.166Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q195620 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 6,
+  "at": "2026-12-04T21:18:45.450Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:49:33.410Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 2,
+  "clean": 1,
+  "best": "YuyaOsako.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

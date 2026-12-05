@@ -1,0 +1,908 @@
+{
+ "id": "Q27967807",
+ "name": "Aaron Ramsdale",
+ "era": "playing now",
+ "rank": 1884,
+ "category": "Aaron Ramsdale",
+ "categoriesOnRecord": [
+  "Aaron Ramsdale"
+ ],
+ "p18": [
+  "Aaron Ramsdale 2019 (cropped).png"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 15
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aaron Ramsdale"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 7.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aaron Ramsdale 2019 (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_2019_(cropped).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Aaron_Ramsdale_2019_%28cropped%29.png/500px-Aaron_Ramsdale_2019_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 1098,
+    "h": 1250,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Aaron_Ramsdale_2019_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2019-10-10",
+   "object": "Aaron Ramsdale 2019 (cropped)",
+   "desc": "Aaron Ramsdale as he collects his Premier League debut ball in 2019",
+   "cats": [
+    "Aaron Ramsdale"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdale2019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1098 x 1250: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.016,
+     "sharp": 312,
+     "quality": null,
+     "lum": 169,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 198
+    },
+    "face": {
+     "x": 0.30348798632621765,
+     "y": 0.1933179795742035,
+     "w": 0.3964499533176422,
+     "h": 0.34837761521339417,
+     "conf": 0.9207261800765991
+    },
+    "crop": {
+     "x": 0.0228,
+     "y": 0,
+     "s": 0.9439,
+     "side": 1036,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Aaron Ramsdale 22122024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_22122024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Aaron_Ramsdale_22122024_%281%29.jpg/500px-Aaron_Ramsdale_22122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 740,
+    "original": false
+   },
+   "original": {
+    "w": 1272,
+    "h": 1883,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Aaron_Ramsdale_22122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-22 13:03:49",
+   "object": "Aaron Ramsdale 22122024 (1)",
+   "desc": "Aaron Ramsdale training prior to the Premier League match between Fulham FC and Southampton at Craven Cottage.",
+   "cats": [
+    "Aaron Ramsdale",
+    "Fulham v Southampton, 22 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdale221220241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Ramsdale\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1272 x 1883: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.189,
+     "sharp": 72,
+     "quality": null,
+     "lum": 110,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4935513734817505,
+     "y": 0.06796190142631531,
+     "w": 0.11492282152175903,
+     "h": 0.0776507705450058,
+     "conf": 0.8207674026489258
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Aaron Ramsdale 22122024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_22122024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Aaron_Ramsdale_22122024_%282%29.jpg/500px-Aaron_Ramsdale_22122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 727,
+    "original": false
+   },
+   "original": {
+    "w": 2096,
+    "h": 3046,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Aaron_Ramsdale_22122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-22 13:03:53",
+   "object": "Aaron Ramsdale 22122024 (2)",
+   "desc": "Aaron Ramsdale training prior to the Premier League match between Fulham FC and Southampton at Craven Cottage.",
+   "cats": [
+    "Aaron Ramsdale",
+    "Fulham v Southampton, 22 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdale221220242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Ramsdale\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2096 x 3046: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.348,
+     "sharp": 58,
+     "quality": null,
+     "lum": 69,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.27158623933792114,
+     "y": 0.13000017404556274,
+     "w": 0.11098766326904297,
+     "h": 0.07629673182964325,
+     "conf": 0.8898372650146484
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Aaron Ramsdale February 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_February_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Aaron_Ramsdale_February_2020.jpg/500px-Aaron_Ramsdale_February_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 589,
+    "original": false
+   },
+   "original": {
+    "w": 626,
+    "h": 738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Aaron_Ramsdale_February_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2020-02-29 16:38",
+   "object": "Aaron Ramsdale February 2020",
+   "desc": "AFC Bournemouth vs. Chelsea on 29 February 2020",
+   "cats": [
+    "Aaron Ramsdale",
+    "Bournemouth v Chelsea, 29 February 2020"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdalefebruary2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Ramsdale\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "626 x 738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -26,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.194,
+     "sharp": 616,
+     "quality": null,
+     "lum": 161,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 127
+    },
+    "face": {
+     "x": 0.32684457302093506,
+     "y": 0.21822094917297363,
+     "w": 0.2547149658203125,
+     "h": 0.21622005105018616,
+     "conf": 0.8244104385375977
+    },
+    "crop": {
+     "x": 0.2066,
+     "y": 0.0421,
+     "s": 0.6065,
+     "side": 380,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Aaron Ramsdale 22122024 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_22122024_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Aaron_Ramsdale_22122024_%283%29.jpg/500px-Aaron_Ramsdale_22122024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Aaron_Ramsdale_22122024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-22 13:03:55",
+   "object": "Aaron Ramsdale 22122024 (3)",
+   "desc": "Aaron Ramsdale training prior to the Premier League match between Fulham FC and Southampton at Craven Cottage.",
+   "cats": [
+    "Aaron Ramsdale",
+    "Fulham v Southampton, 22 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdale221220243",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Ramsdale\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.098,
+     "sharp": 181,
+     "quality": null,
+     "lum": 92,
+     "faceShare": 0.42,
+     "pitch": 32,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.42551112174987793,
+     "y": 0.17938828468322754,
+     "w": 0.11664575338363647,
+     "h": 0.08744543790817261,
+     "conf": 0.7865867018699646
+    },
+    "crop": {
+     "x": 0.3227,
+     "y": 0.108,
+     "s": 0.2777,
+     "side": 840,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 17,
+    "rank": 4
+   }
+  },
+  {
+   "order": 6,
+   "file": "Aaron Ramsdale 22122024 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_22122024_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Aaron_Ramsdale_22122024_%284%29.jpg/500px-Aaron_Ramsdale_22122024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1048,
+    "original": false
+   },
+   "original": {
+    "w": 1132,
+    "h": 2372,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Aaron_Ramsdale_22122024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-22 13:04:12",
+   "object": "Aaron Ramsdale 22122024 (4)",
+   "desc": "Aaron Ramsdale training prior to the Premier League match between Fulham FC and Southampton at Craven Cottage.",
+   "cats": [
+    "Aaron Ramsdale",
+    "Fulham v Southampton, 22 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdale221220244",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Ramsdale\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1132 x 2372: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.152,
+     "sharp": 358,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.4615125060081482,
+     "y": 0.2259431630373001,
+     "w": 0.1462087631225586,
+     "h": 0.06974540650844574,
+     "conf": 0.6959090828895569
+    },
+    "crop": {
+     "x": 0.3364,
+     "y": 0.169,
+     "s": 0.3481,
+     "side": 394,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 27,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "Aaron Ramsdale 22122024 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_22122024_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Aaron_Ramsdale_22122024_%285%29.jpg/500px-Aaron_Ramsdale_22122024_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 947,
+    "original": false
+   },
+   "original": {
+    "w": 1266,
+    "h": 2397,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Aaron_Ramsdale_22122024_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-22 13:04:35",
+   "object": "Aaron Ramsdale 22122024 (5)",
+   "desc": "Aaron Ramsdale training prior to the Premier League match between Fulham FC and Southampton at Craven Cottage.",
+   "cats": [
+    "Aaron Ramsdale",
+    "Fulham v Southampton, 22 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdale221220245",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Ramsdale\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1266 x 2397: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.355,
+     "sharp": 37,
+     "quality": null,
+     "lum": 102,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.4158788323402405,
+     "y": 0.0752127543091774,
+     "w": 0.14386063814163208,
+     "h": 0.0759708508849144,
+     "conf": 0.7169862985610962
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Aaron Ramsdale 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aaron_Ramsdale_24052026_%281%29.jpg/500px-Aaron_Ramsdale_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 627,
+    "original": false
+   },
+   "original": {
+    "w": 2703,
+    "h": 3390,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Aaron_Ramsdale_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 15:01:40",
+   "object": "Aaron Ramsdale 24052026 (1)",
+   "desc": "Aaron Ramsdale warming up prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Aaron Ramsdale",
+    "Fulham v Newcastle United, 24 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdale240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Ramsdale\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2703 x 3390: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.535,
+     "sharp": 332,
+     "quality": null,
+     "lum": 122,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.4713838994503021,
+     "y": 0.15706421434879303,
+     "w": 0.2411600649356842,
+     "h": 0.1922716349363327,
+     "conf": 0.7666910886764526
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Aaron Ramsdale 24052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_24052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Aaron_Ramsdale_24052026_%282%29.jpg/500px-Aaron_Ramsdale_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 525,
+    "original": false
+   },
+   "original": {
+    "w": 3411,
+    "h": 3580,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Aaron_Ramsdale_24052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 15:01:46",
+   "object": "Aaron Ramsdale 24052026 (2)",
+   "desc": "Aaron Ramsdale warming up prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Aaron Ramsdale",
+    "Fulham v Newcastle United, 24 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdale240520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Ramsdale\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3411 x 3580: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -58,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.641,
+     "sharp": 89,
+     "quality": null,
+     "lum": 113,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.35556861758232117,
+     "y": 0.15298150479793549,
+     "w": 0.16521736979484558,
+     "h": 0.15731258690357208,
+     "conf": 0.7837333679199219
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Aaron Ramsdale 24052026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Ramsdale_24052026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Aaron_Ramsdale_24052026_%283%29.jpg/500px-Aaron_Ramsdale_24052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 2580,
+    "h": 3110,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Aaron_Ramsdale_24052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 15:14:08",
+   "object": "Aaron Ramsdale 24052026 (3)",
+   "desc": "Aaron Ramsdale warming up prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Aaron Ramsdale",
+    "Fulham v Newcastle United, 24 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Ramsdale"
+    ]
+   ],
+   "photoKey": "aaronramsdale240520263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Ramsdale\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2580 x 3110: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 247,
+     "quality": null,
+     "lum": 132,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 125
+    },
+    "face": {
+     "x": 0.2528134882450104,
+     "y": 0.17977482080459595,
+     "w": 0.25058355927467346,
+     "h": 0.20778614282608032,
+     "conf": 0.7328486442565918
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Bournemouth 2 Chelsea 2 (49617101218).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bournemouth_2_Chelsea_2_(49617101218).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bournemouth_2_Chelsea_2_%2849617101218%29.jpg/500px-Bournemouth_2_Chelsea_2_%2849617101218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3184,
+    "h": 3184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bournemouth_2_Chelsea_2_%2849617101218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2020-02-29 16:38",
+   "object": "Bournemouth 2 Chelsea 2 (49617101218)",
+   "desc": "AFC Bournemouth vs. Chelsea on 29 February 2020",
+   "cats": [
+    "Aaron Ramsdale",
+    "Bournemouth v Chelsea, 29 February 2020"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bournemouth2chelsea249617101218",
+   "photoNumber": "49617101218",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "3184 x 3184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-04T16:53:49.114Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27967807 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T22:54:04.206Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:41:08.742Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 11,
+  "pass": 4,
+  "clean": 2,
+  "best": "Aaron Ramsdale February 2020.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:10.196Z"
+ }
+}

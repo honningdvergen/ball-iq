@@ -1,0 +1,102 @@
+{
+ "id": "Q17159642",
+ "name": "Daniel Schmidt",
+ "era": "playing now",
+ "rank": 1732,
+ "category": "Daniel Schmidt (footballer)",
+ "categoriesOnRecord": [
+  "Daniel Schmidt (footballer)"
+ ],
+ "p18": [
+  "シュミットダニエル.jpg"
+ ],
+ "removed": {
+  "shown for another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniel Schmidt (footballer)"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:44:45.924Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:41:33.996Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17159642 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "shown for another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:41:23.142Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniel schmidt\" filetype:bitmap filew:>499"
+  ],
+  "found": 75,
+  "removed": {
+   "shown for another player": 1,
+   "file name: another player's last name": 9,
+   "file name: a joining word": 5,
+   "art, by its name": 1,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 50,
+   "art, by its text or categories": 5,
+   "under 400 px, or very wide": 2,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:00:20.733Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:18.744Z"
+ }
+}

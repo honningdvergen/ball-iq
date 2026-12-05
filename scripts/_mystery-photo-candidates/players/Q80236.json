@@ -1,0 +1,393 @@
+{
+ "id": "Q80236",
+ "name": "Robin Knoche",
+ "era": "playing now",
+ "rank": 4780,
+ "category": "Robin Knoche",
+ "categoriesOnRecord": [
+  "Robin Knoche"
+ ],
+ "p18": [
+  "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro-2.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Robin Knoche"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-03-09_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2700_by_Stepro-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2700_by_Stepro-2.jpg/500px-2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2700_by_Stepro-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2236,
+    "h": 3354,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2700_by_Stepro-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-03-09",
+   "object": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro-2",
+   "desc": "Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg: Robin Knoche (VfL Wolfsburg, 31); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg",
+    "Robin Knoche"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Robin Knoche"
+    ]
+   ],
+   "photoKey": "20190309fussballmanner1bundesligafcbayernmunchenvflwolfsburgstp2700bystepro2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2236 x 3354: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 444,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.47195976972579956,
+     "y": 0.0999588742852211,
+     "w": 0.12454259395599365,
+     "h": 0.08301462978124619,
+     "conf": 0.9186437129974365
+    },
+    "crop": {
+     "x": 0.383,
+     "y": 0.0322,
+     "s": 0.2965,
+     "side": 663,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Knoche, Robin WOL 12-13 WP.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Knoche,_Robin_WOL_12-13_WP.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Knoche%2C_Robin_WOL_12-13_WP.JPG/500px-Knoche%2C_Robin_WOL_12-13_WP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2159,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Knoche%2C_Robin_WOL_12-13_WP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2012-10-27",
+   "object": "Knoche, Robin WOL 12-13 WP",
+   "desc": "Robin Knoche as a player from VfL Wolfsburg",
+   "cats": [
+    "Robin Knoche"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Knoche"
+    ]
+   ],
+   "photoKey": "knocherobinwol1213wp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Knoche\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2159 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.187,
+     "sharp": 716,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.5018075108528137,
+     "y": 0.13484109938144684,
+     "w": 0.13574302196502686,
+     "h": 0.0904490053653717,
+     "conf": 0.8081681728363037
+    },
+    "crop": {
+     "x": 0.3754,
+     "y": 0.0611,
+     "s": 0.3232,
+     "side": 698,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 28,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2699 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-03-09_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2699_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2699_by_Stepro.jpg/500px-2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2699_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2699_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-03-09",
+   "object": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2699 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg: Robin Knoche (VfL Wolfsburg, 31); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg",
+    "Robin Knoche"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Knoche"
+    ]
+   ],
+   "photoKey": "20190309fussballmanner1bundesligafcbayernmunchenvflwolfsburgstp2699bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Knoche\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.403,
+     "sharp": 35,
+     "quality": null,
+     "lum": 128,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.4700011610984802,
+     "y": 0.06322628259658813,
+     "w": 0.0617755651473999,
+     "h": 0.0927533507347107,
+     "conf": 0.7594993710517883
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-03-09_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2700_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2700_by_Stepro.jpg/500px-2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2700_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2700_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-03-09",
+   "object": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg: Robin Knoche (VfL Wolfsburg, 31); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg",
+    "Robin Knoche"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Knoche"
+    ]
+   ],
+   "photoKey": "20190309fussballmanner1bundesligafcbayernmunchenvflwolfsburgstp2700bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Knoche\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 99,
+     "quality": null,
+     "lum": 117,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.43620237708091736,
+     "y": 0.07643565535545349,
+     "w": 0.06970247626304626,
+     "h": 0.10465428233146667,
+     "conf": 0.7396508455276489
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:49:47.999Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:27:00.238Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro-2.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"robin knoche\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "a scene, by its name": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:19:22.208Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:48.317Z"
+ }
+}

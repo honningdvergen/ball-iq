@@ -1,0 +1,389 @@
+{
+ "id": "Q130215",
+ "name": "Pablo Aimar",
+ "era": "stopped in 2015 or later",
+ "rank": 1093,
+ "category": "Pablo Aimar",
+ "categoriesOnRecord": [
+  "Pablo Aimar"
+ ],
+ "p18": [
+  "Pablo Aimar Argentina v Egypt 7 July 2026-080.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pablo Aimar"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Aimar and Tiago Pinto.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Malbec - València.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Malbec València.jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pablo Aimar Argentina v Egypt 7 July 2026-080.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pablo_Aimar_Argentina_v_Egypt_7_July_2026-080.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pablo_Aimar_Argentina_v_Egypt_7_July_2026-080.jpg/500px-Pablo_Aimar_Argentina_v_Egypt_7_July_2026-080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Pablo_Aimar_Argentina_v_Egypt_7_July_2026-080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-07 11:53:41",
+   "object": "Pablo Aimar Argentina v Egypt 7 July 2026-080",
+   "desc": "Pablo Aimar during Argentina v Egypt at the 2026 FIFA World Cup",
+   "cats": [
+    "Pablo Aimar",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Egypt, 7 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pablo Aimar"
+    ]
+   ],
+   "photoKey": "pabloaimarargentinavegypt7july2026080",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -48,
+     "roll": 20,
+     "eyes": 2,
+     "noseOffset": 0.404,
+     "sharp": 1591,
+     "quality": null,
+     "lum": 88,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 191
+    },
+    "face": {
+     "x": 0.2542925477027893,
+     "y": 0.22937612235546112,
+     "w": 0.3813319802284241,
+     "h": 0.2543272376060486,
+     "conf": 0.8510302901268005
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Zenit-Benfica2012 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Benfica2012_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Zenit-Benfica2012_%288%29.jpg/500px-Zenit-Benfica2012_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 487,
+    "original": false
+   },
+   "original": {
+    "w": 888,
+    "h": 865,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Zenit-Benfica2012_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2012-02-15 21:37:25",
+   "object": "Zenit-Benfica2012 (8)",
+   "desc": "Pablo Aimar",
+   "cats": [
+    "Pablo Aimar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pablo Aimar"
+    ]
+   ],
+   "photoKey": "zenitbenfica20128",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pablo Aimar\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "888 x 865: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -7,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.067,
+     "sharp": 2130,
+     "quality": null,
+     "lum": 102,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.48864424228668213,
+     "y": 0.15645448863506317,
+     "w": 0.19195467233657837,
+     "h": 0.19708813726902008,
+     "conf": 0.9056412577629089
+    },
+    "crop": {
+     "x": 0.368,
+     "y": 0,
+     "s": 0.457,
+     "side": 406,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Pablo Aimar playing against.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pablo_Aimar_playing_against.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pablo_Aimar_playing_against.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 449,
+    "h": 674,
+    "original": true
+   },
+   "original": {
+    "w": 449,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pablo_Aimar_playing_against.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Swleo",
+   "date": "2014-01-11",
+   "object": "Pablo Aimar playing against",
+   "desc": "Pablo Aimar playing against Home United in a Charity Drive Match on 11 January 2014.",
+   "cats": [
+    "Pablo Aimar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pablo Aimar"
+    ]
+   ],
+   "photoKey": "pabloaimarplayingagainst",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pablo Aimar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "449 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Match legends 2017 CC (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Match_legends_2017_CC_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Match_legends_2017_CC_%284%29.jpg/500px-Match_legends_2017_CC_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 673,
+    "original": false
+   },
+   "original": {
+    "w": 1188,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Match_legends_2017_CC_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-05-23",
+   "object": "Match legends 2017 CC (4)",
+   "desc": "Pablo Aimar",
+   "cats": [
+    "Pablo Aimar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pablo Aimar"
+    ]
+   ],
+   "photoKey": "matchlegends2017cc4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pablo Aimar\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1188 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.068,
+     "sharp": 305,
+     "quality": null,
+     "lum": 122,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.4546753466129303,
+     "y": 0.1616935133934021,
+     "w": 0.13543018698692322,
+     "h": 0.10063877701759338,
+     "conf": 0.9271855354309082
+    },
+    "crop": {
+     "x": 0.3771,
+     "y": 0.0797,
+     "s": 0.3225,
+     "side": 383,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:13:38.134Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:05:17.897Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "Zenit-Benfica2012 (8).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q130215 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:00:57.774Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:57.302Z"
+ }
+}

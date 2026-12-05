@@ -1,0 +1,333 @@
+{
+ "id": "Q57152",
+ "name": "Thomas Hitzlsperger",
+ "era": "everyone else",
+ "rank": 1494,
+ "category": "Thomas Hitzlsperger",
+ "categoriesOnRecord": [
+  "Thomas Hitzlsperger"
+ ],
+ "p18": [
+  "Hart aber fair - 2022-11-14-4140.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 4,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Thomas Hitzlsperger"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "20180423 FIFA Fußball-WM 2018, Pressevorstellung ARD und ZDF by Stepro StP 4040 (cropped).jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "20180423 FIFA Fußball-WM 2018, Pressevorstellung ARD und ZDF by Stepro StP 4040.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Hart aber fair - 2022-11-14-4124.jpg",
+   "another player's last name",
+   "hart"
+  ],
+  [
+   "Hart aber fair - 2022-11-14-4127.jpg",
+   "another player's last name",
+   "hart"
+  ],
+  [
+   "Hart aber fair - 2022-11-14-4140 (cropped).jpg",
+   "another player's last name",
+   "hart"
+  ],
+  [
+   "Hart aber fair - 2022-11-14-4140.jpg",
+   "another player's last name",
+   "hart"
+  ]
+ ],
+ "doubts": [
+  [
+   "Der Hammer.jpg",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Thomas Hitzlsperger 2014-01-03 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Hitzlsperger_2014-01-03_001.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Thomas_Hitzlsperger_2014-01-03_001.jpg/500px-Thomas_Hitzlsperger_2014-01-03_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 2136,
+    "h": 3216,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Thomas_Hitzlsperger_2014-01-03_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Dictum Media",
+   "date": "2014-01-03 15:39:19",
+   "object": "Thomas Hitzlsperger 2014-01-03 001",
+   "desc": "Former German football player Thomas Hitzlsperger.",
+   "cats": [
+    "Thomas Hitzlsperger"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Hitzlsperger"
+    ]
+   ],
+   "photoKey": "thomashitzlsperger20140103001",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Hitzlsperger\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2136 x 3216: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -7,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.053,
+     "sharp": 1053,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 160
+    },
+    "face": {
+     "x": 0.2943534851074219,
+     "y": 0.23298387229442596,
+     "w": 0.32034921646118164,
+     "h": 0.21268685162067413,
+     "conf": 0.9288387298583984
+    },
+    "crop": {
+     "x": 0.0916,
+     "y": 0.0594,
+     "s": 0.7627,
+     "side": 1629,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 87,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Thomas Hitzlsperger Meisterfeier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Hitzlsperger_Meisterfeier.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Thomas_Hitzlsperger_Meisterfeier.jpg/500px-Thomas_Hitzlsperger_Meisterfeier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Thomas_Hitzlsperger_Meisterfeier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Stefan Baudy from Stuttgart, Germany http://bast-photo.com/",
+   "date": "2007-05-27 14:25",
+   "object": "Thomas Hitzlsperger Meisterfeier",
+   "desc": "Thomas Hitzlsperger bei der Meisterfeier des VfB Stuttgart",
+   "cats": [
+    "Events at Schlossplatz Stuttgart",
+    "Players of VfB Stuttgart 2006/2007",
+    "Thomas Hitzlsperger"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Hitzlsperger"
+    ]
+   ],
+   "photoKey": "thomashitzlspergermeisterfeier",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Hitzlsperger\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2000 x 3008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.253,
+     "sharp": 595,
+     "quality": null,
+     "lum": 59,
+     "pitch": -15,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.45952603220939636,
+     "y": 0.4285809099674225,
+     "w": 0.16613832116127014,
+     "h": 0.11045262217521667,
+     "conf": 0.9403728246688843
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Unterschrift Thomas Hitzlsperger (Autogramm) deutscher Fußballspieler.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Unterschrift_Thomas_Hitzlsperger_(Autogramm)_deutscher_Fu%C3%9Fballspieler.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Unterschrift_Thomas_Hitzlsperger_%28Autogramm%29_deutscher_Fu%C3%9Fballspieler.png/500px-Unterschrift_Thomas_Hitzlsperger_%28Autogramm%29_deutscher_Fu%C3%9Fballspieler.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 376,
+    "original": false
+   },
+   "original": {
+    "w": 754,
+    "h": 567,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Unterschrift_Thomas_Hitzlsperger_%28Autogramm%29_deutscher_Fu%C3%9Fballspieler.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Birkho",
+   "date": "2024-07-06",
+   "object": "Unterschrift Thomas Hitzlsperger (Autogramm) deutscher Fußballspieler",
+   "desc": "Signature Thomas Hitzlsperger (autograph) German football player",
+   "cats": [
+    "Thomas Hitzlsperger"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Hitzlsperger"
+    ]
+   ],
+   "photoKey": "unterschriftthomashitzlspergerautogrammdeutscherfussballspieler",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Hitzlsperger\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "754 x 567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:30:56.559Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:32:26.225Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Thomas Hitzlsperger 2014-01-03 001.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q57152 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T22:24:45.090Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:05.677Z"
+ }
+}

@@ -1,0 +1,623 @@
+{
+ "id": "Q15113616",
+ "name": "André Silva",
+ "era": "playing now",
+ "rank": 1309,
+ "category": "André Silva",
+ "categoriesOnRecord": [
+  "André Silva"
+ ],
+ "p18": [
+  "André Silva 2021.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 10,
+  "file name: a joining word": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 13,
+  "under 400 px, or very wide": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "André Silva"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "Iran vs Portugal 2018 by Mehrnews 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Portugal and Iran match at the FIFA World Cup 2018 8.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "André Silva 2021.jpg",
+   "description: another player's last name",
+   "valente"
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2633 by Stepro.jpg",
+   "depicts: description: another player's last name",
+   "valente"
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2749 by Stepro.jpg",
+   "depicts: also in a category of another player (\"Zack Steffen\")",
+   ""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2750 by Stepro.jpg",
+   "depicts: also in a category of another player (\"Zack Steffen\")",
+   ""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2634 by Stepro.jpg",
+   "depicts: description: another player's last name",
+   "valente"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "AndreSilva (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AndreSilva_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/AndreSilva_%28cropped%29.jpg/500px-AndreSilva_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 815,
+    "original": false
+   },
+   "original": {
+    "w": 848,
+    "h": 1383,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/AndreSilva_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-10-06 18:52:58",
+   "object": "AndreSilva (cropped)",
+   "desc": "Der Fussballprofi André Silva im Trikot von Eintracht Frankfurt beim Heimspiel gegen den SV Werder Bremen am 06.10.2019.",
+   "cats": [
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "andresilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "848 x 1383: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 489,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.38194510340690613,
+     "y": 0.0903465673327446,
+     "w": 0.2669279873371124,
+     "h": 0.1636868119239807,
+     "conf": 0.9458917379379272
+    },
+    "crop": {
+     "x": 0.174,
+     "y": 0,
+     "s": 0.6355,
+     "side": 539,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "André Silva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Silva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Andr%C3%A9_Silva.jpg/500px-Andr%C3%A9_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 595,
+    "original": false
+   },
+   "original": {
+    "w": 829,
+    "h": 987,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Andr%C3%A9_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-06-21",
+   "object": "André Silva",
+   "desc": "Russia VS. Portugal 0 - 1, 21 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 5, Russia v Portugal",
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "andresilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "829 x 987: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "AndreSilva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AndreSilva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/AndreSilva.jpg/500px-AndreSilva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 991,
+    "original": false
+   },
+   "original": {
+    "w": 1385,
+    "h": 2746,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/AndreSilva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-10-06 18:52:58",
+   "object": "AndreSilva",
+   "desc": "Der Fussballprofi André Silva im Trikot von Eintracht Frankfurt beim Heimspiel gegen den SV Werder Bremen am 06.10.2019.",
+   "cats": [
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "andresilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1385 x 2746: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 128,
+     "quality": null,
+     "lum": 120,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.46850255131721497,
+     "y": 0.10111843049526215,
+     "w": 0.15074726939201355,
+     "h": 0.0760604590177536,
+     "conf": 0.8308660387992859
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "New Zealand-Portugal André Silva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Zealand-Portugal_Andr%C3%A9_Silva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/New_Zealand-Portugal_Andr%C3%A9_Silva.jpg/500px-New_Zealand-Portugal_Andr%C3%A9_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 848,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 957,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/New_Zealand-Portugal_Andr%C3%A9_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-24",
+   "object": "New Zealand-Portugal André Silva",
+   "desc": "New Zealand VS. Portugal 0 - 4, 24 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 10, New Zealand v Portugal",
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "newzealandportugalandresilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "564 x 957: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.179,
+     "sharp": 61,
+     "quality": null,
+     "lum": 105,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.4469657838344574,
+     "y": 0.08552593737840652,
+     "w": 0.12993088364601135,
+     "h": 0.07659982889890671,
+     "conf": 0.8996297121047974
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "André Silva na formação do Salgueiros.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Silva_na_forma%C3%A7%C3%A3o_do_Salgueiros.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Andr%C3%A9_Silva_na_forma%C3%A7%C3%A3o_do_Salgueiros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 447,
+    "h": 645,
+    "original": true
+   },
+   "original": {
+    "w": 447,
+    "h": 645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Andr%C3%A9_Silva_na_forma%C3%A7%C3%A3o_do_Salgueiros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Historiadorporto09",
+   "date": "2026-06-26",
+   "object": "André Silva na formação do Salgueiros",
+   "desc": "André Silva na formação do Salgueiros",
+   "cats": [
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "andresilvanaformacaodosalgueiros",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "447 x 645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Russia-Portugal CC2017 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-Portugal_CC2017_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Russia-Portugal_CC2017_%288%29.jpg/500px-Russia-Portugal_CC2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Russia-Portugal_CC2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-06-21",
+   "object": "Russia-Portugal CC2017 (8)",
+   "desc": "Russia VS. Portugal 0 - 1, 21 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 5, Russia v Portugal",
+    "André Silva",
+    "Viktor Vasin"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "russiaportugalcc20178",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "FC Salzburg gegen SG Eintracht Frankfurt (28. Februar 2020 EL Sechzehntelfinale Rückspiel) 66.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_SG_Eintracht_Frankfurt_(28._Februar_2020_EL_Sechzehntelfinale_R%C3%BCckspiel)_66.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/FC_Salzburg_gegen_SG_Eintracht_Frankfurt_%2828._Februar_2020_EL_Sechzehntelfinale_R%C3%BCckspiel%29_66.jpg/500px-FC_Salzburg_gegen_SG_Eintracht_Frankfurt_%2828._Februar_2020_EL_Sechzehntelfinale_R%C3%BCckspiel%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 637,
+    "original": false
+   },
+   "original": {
+    "w": 2168,
+    "h": 2764,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/FC_Salzburg_gegen_SG_Eintracht_Frankfurt_%2828._Februar_2020_EL_Sechzehntelfinale_R%C3%BCckspiel%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-02-28 18:00:23",
+   "object": "FC Salzburg gegen SG Eintracht Frankfurt (28. Februar 2020 EL Sechzehntelfinale Rückspiel) 66",
+   "desc": "EL Sechzehntelfinale Rückspiel 2:2",
+   "cats": [
+    "Andre Ramalho Silva in 2020",
+    "André Silva",
+    "FC Salzburg gegen SG Eintracht Frankfurt (28. Februar 2020 EL Sechzehntelfinale Rückspiel)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegensgeintrachtfrankfurt28februar2020elsechzehntelfinaleruckspiel66",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2168 x 2764: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:23:06.489Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15113616 filetype:bitmap filew:>499",
+  "found": 35,
+  "removed": {
+   "it depicts another player too": 21,
+   "already in his list, or already set aside there": 6,
+   "a scene, by its name": 1,
+   "description: another player's last name": 2,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:15:21.947Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:25:14.609Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "AndreSilva (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andre silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "a scene, by its name": 10,
+   "file name: another player's last name": 26,
+   "file name: a joining word": 6,
+   "under 400 px, or very wide": 12,
+   "outside his category: his whole name not in its file name or title": 125,
+   "outside his category: no football word in its categories or text": 4,
+   "art, by its text or categories": 3,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:30:43.627Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:05.257Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 40,
+  "removed": {
+   "already in his lists": 14,
+   "a scene, by its name": 10,
+   "its text names another player": 5,
+   "under 400 px, or very wide": 9,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:03:23.985Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: offCentre": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:55.229Z"
+ }
+}

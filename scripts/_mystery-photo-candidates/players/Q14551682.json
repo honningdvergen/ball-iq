@@ -1,0 +1,275 @@
+{
+ "id": "Q14551682",
+ "name": "Levin Öztunalı",
+ "era": "playing now",
+ "rank": 5393,
+ "category": "Levin Öztunali",
+ "categoriesOnRecord": [
+  "Levin Öztunali"
+ ],
+ "p18": [
+  "Levin-Oeztunali.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "his whole name is not in its name or description": 15,
+  "under 400 px, or very wide": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Levin Öztunali"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "2017083210643 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0617 - DV3P6943 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083210802 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0644 - DV3P6970 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083210802 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0645 - DV3P6971 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083211145 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0241 - AK8I3054 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083211455 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0335 - AK8I3148 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083213009 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0840 - DV3P7166 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083213239 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X - 0843 - DV3P7169 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083214020 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0497 - AK8I3310 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083214021 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0500 - AK8I3313 mod.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2017083215132 2017-03-24 Fussball U21 Deutschland vs England - Sven - 1D X II - 0513 - AK8I3326 mod.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Levin-Oeztunali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Levin-Oeztunali.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Levin-Oeztunali.jpg/500px-Levin-Oeztunali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Levin-Oeztunali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2014-08-10 13:52:55",
+   "object": "Levin-Oeztunali",
+   "desc": "Levin Öztunali, deutscher Fußballspieler",
+   "cats": [
+    "Levin Öztunali"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Levin Öztunali"
+    ]
+   ],
+   "photoKey": "levinoeztunali",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 751,
+     "quality": null,
+     "lum": 169,
+     "faceShare": 0.445,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 222
+    },
+    "face": {
+     "x": 0.3795338273048401,
+     "y": 0.26083290576934814,
+     "w": 0.44482922554016113,
+     "h": 0.3334633708000183,
+     "conf": 0.816473126411438
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0109,
+     "s": 1,
+     "side": 3000,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 75,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:56:25.002Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:39:54.195Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Levin-Oeztunali.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"levin oztunali\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: a joining word": 165,
+   "outside his category: his whole name not in its file name or title": 15,
+   "under 400 px, or very wide": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T06:26:07.047Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:20.138Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 35,
+  "removed": {
+   "already in his lists": 11,
+   "also in another person's category": 11,
+   "description: another player's last name": 3,
+   "under 400 px, or very wide": 9,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:51:15.149Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "20161011 U21 AUT GER 9309 (cropped).jpg",
+   "depicts: description: another player's last name",
+   "under"
+  ],
+  [
+   "20161011 U21 AUT GER 9610.jpg",
+   "depicts: also in a category of another player (\"Valentino Lazaro in 2016\")",
+   ""
+  ],
+  [
+   "20161011 U21 AUT GER 9309.jpg",
+   "depicts: description: another player's last name",
+   "under"
+  ],
+  [
+   "20161011 U21 AUT GER 9539.jpg",
+   "depicts: description: another player's last name",
+   "under"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q14551682 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1,
+   "description: another player's last name": 3,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:57:29.229Z"
+ }
+}

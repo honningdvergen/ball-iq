@@ -1,0 +1,688 @@
+{
+ "id": "Q318119",
+ "name": "Miranda",
+ "era": "stopped in 2015 or later",
+ "rank": 1716,
+ "category": "Miranda (footballer born 1984)",
+ "categoriesOnRecord": [
+  "Miranda (footballer born 1984)"
+ ],
+ "p18": [
+  "20180610 FIFA Friendly Match Austria vs. Brazil Miranda 850 1585.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Miranda (footballer born 1984)"
+   ],
+   "files": 0,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Miranda 850 1585.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20141118 AUTBRA 5077.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5077.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/20141118_AUTBRA_5077.jpg/500px-20141118_AUTBRA_5077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 558,
+    "h": 839,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20141118_AUTBRA_5077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5077",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Miranda",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Miranda (footballer, born 1984)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20141118autbra5077",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "558 x 839: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -3,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.029,
+     "sharp": 302,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 188
+    },
+    "face": {
+     "x": 0.36381182074546814,
+     "y": 0.2553761303424835,
+     "w": 0.37668243050575256,
+     "h": 0.2503972351551056,
+     "conf": 0.8663949966430664
+    },
+    "crop": {
+     "x": 0.1031,
+     "y": 0.051,
+     "s": 0.8969,
+     "side": 500,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "20141118 AUTBRA 5076.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5076.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/20141118_AUTBRA_5076.jpg/500px-20141118_AUTBRA_5076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 551,
+    "h": 828,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/20141118_AUTBRA_5076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5076",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Miranda",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Miranda (footballer, born 1984)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20141118autbra5076",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "551 x 828: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.002,
+     "sharp": 336,
+     "quality": null,
+     "lum": 118,
+     "faceShare": 0.42,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 200
+    },
+    "face": {
+     "x": 0.3321603238582611,
+     "y": 0.2723129391670227,
+     "w": 0.40039125084877014,
+     "h": 0.26654326915740967,
+     "conf": 0.9587525129318237
+    },
+    "crop": {
+     "x": 0.0467,
+     "y": 0.0551,
+     "s": 0.9533,
+     "side": 525,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Selccion 8 mav (29358167316).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Selccion_8_mav_(29358167316).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Selccion_8_mav_%2829358167316%29.jpg/500px-Selccion_8_mav_%2829358167316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Selccion_8_mav_%2829358167316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Agencia de Noticias ANDES",
+   "date": "2016-09-01 18:35",
+   "object": "Selccion 8 mav (29358167316)",
+   "desc": "selccion 8 mav",
+   "cats": [
+    "Association football cards",
+    "Ecuador v Brazil, 1 September 2016",
+    "Miranda (footballer, born 1984)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "selccion8mav29358167316",
+   "photoNumber": "29358167316",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "FWC 2018 - Group E - SRB v BRA - Photo 035.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_035.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_035.jpg/500px-FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-27",
+   "object": "FWC 2018 - Group E - SRB v BRA - Photo 035",
+   "desc": "FIFA World Cup 2018, Group E, Serbia vs. Brazil",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Miranda (footballer, born 1984)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupesrbvbraphoto035",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "FWC 2018 - Group E - SRB v BRA - Photo 036.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_036.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_036.jpg/500px-FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-27",
+   "object": "FWC 2018 - Group E - SRB v BRA - Photo 036",
+   "desc": "FIFA World Cup 2018, Group E, Serbia vs. Brazil",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Miranda (footballer, born 1984)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupesrbvbraphoto036",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "20141118 AUTBRA 5064.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5064.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/20141118_AUTBRA_5064.jpg/500px-20141118_AUTBRA_5064.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 544,
+    "h": 817,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/20141118_AUTBRA_5064.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5064",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Miranda",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Miranda (footballer, born 1984)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20141118autbra5064",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "544 x 817: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.386,
+     "sharp": 357,
+     "quality": null,
+     "lum": 126,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 198
+    },
+    "face": {
+     "x": 0.4085892140865326,
+     "y": 0.24793559312820435,
+     "w": 0.3957611620426178,
+     "h": 0.26349586248397827,
+     "conf": 0.8000970482826233
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "FWC 2018 - Group E - SRB v BRA - Photo 074.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_074.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_074.jpg/500px-FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_074.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/FWC_2018_-_Group_E_-_SRB_v_BRA_-_Photo_074.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-27",
+   "object": "FWC 2018 - Group E - SRB v BRA - Photo 074",
+   "desc": "FIFA World Cup 2018, Group E, Serbia vs. Brazil",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Alireza Faghani",
+    "Miranda (footballer, born 1984)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupesrbvbraphoto074",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "20141118 AUTBRA 5026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/20141118_AUTBRA_5026.jpg/500px-20141118_AUTBRA_5026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 530,
+    "h": 796,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/20141118_AUTBRA_5026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5026",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Miranda",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Miranda (footballer, born 1984)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20141118autbra5026",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "530 x 796: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 38,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.372,
+     "sharp": 373,
+     "quality": null,
+     "lum": 123,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 201
+    },
+    "face": {
+     "x": 0.4372532069683075,
+     "y": 0.2639344334602356,
+     "w": 0.4018689692020416,
+     "h": 0.26762497425079346,
+     "conf": 0.8404558300971985
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "20141118 AUTBRA 5041.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5041.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/20141118_AUTBRA_5041.jpg/500px-20141118_AUTBRA_5041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 507,
+    "h": 762,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/20141118_AUTBRA_5041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5041",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Miranda",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Miranda (footballer, born 1984)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20141118autbra5041",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "507 x 762: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.396,
+     "sharp": 367,
+     "quality": null,
+     "lum": 118,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 200
+    },
+    "face": {
+     "x": 0.3741205036640167,
+     "y": 0.2883038818836212,
+     "w": 0.39955922961235046,
+     "h": 0.2659265100955963,
+     "conf": 0.8582841157913208
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:43:57.869Z",
+ "doubts": [
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Arnautović Miranda 850 1946.jpg",
+   "depicts: its text names another player",
+   "ernst happel"
+  ],
+  [
+   "Miranda Brazil Austria June 2018.jpg",
+   "depicts: its text names another player",
+   "ernst happel"
+  ],
+  [
+   "Miranda v Real Madrid 2013.jpg",
+   "depicts: description: another player's last name",
+   "isco"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q318119 filetype:bitmap filew:>499",
+  "found": 45,
+  "removed": {
+   "it depicts another player too": 26,
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 4,
+   "its text names another player": 2,
+   "under 400 px, or very wide": 1,
+   "a relative": 1,
+   "description: another player's last name": 1
+  },
+  "added": 9,
+  "at": "2026-12-04T22:40:18.085Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:34:32.263Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 2,
+  "clean": 2,
+  "best": "20141118 AUTBRA 5076.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 35,
+  "removed": {
+   "file name: another player's last name": 6,
+   "art, by its name": 2,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 4,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 17,
+   "art, by its text or categories": 1,
+   "licence or author": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:14.958Z"
+ }
+}

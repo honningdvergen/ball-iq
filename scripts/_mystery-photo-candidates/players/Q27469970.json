@@ -1,0 +1,530 @@
+{
+ "id": "Q27469970",
+ "name": "Robin Le Normand",
+ "era": "playing now",
+ "rank": 2020,
+ "category": "Robin Le Normand",
+ "categoriesOnRecord": [
+  "Robin Le Normand"
+ ],
+ "p18": [
+  "Le Normand (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "his whole name is not in its name or description": 22,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Robin Le Normand"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 56 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 56.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 67.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 76.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "PSG attacking vs Atletico Madrid Club World Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Robin Le Normand, FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 56 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Robin Le Normand 2122.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Le_Normand_2122.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Robin_Le_Normand_2122.jpg/500px-Robin_Le_Normand_2122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1639,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Robin_Le_Normand_2122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Basara001",
+   "date": "2023-10-18",
+   "object": "Robin Le Normand 2122",
+   "desc": "Le Normand with Real Sociedad in 2022",
+   "cats": [
+    "Robin Le Normand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Le Normand"
+    ]
+   ],
+   "photoKey": "robinlenormand2122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Le Normand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1639 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 65,
+     "roll": 24,
+     "eyes": 2,
+     "noseOffset": 0.791,
+     "sharp": 454,
+     "quality": null,
+     "lum": 109,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.48138874769210815,
+     "y": 0.10633356869220734,
+     "w": 0.1790524125099182,
+     "h": 0.14318382740020752,
+     "conf": 0.7126964330673218
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Robin Le Normand 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Le_Normand_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Robin_Le_Normand_2018.jpg/500px-Robin_Le_Normand_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 863,
+    "original": false
+   },
+   "original": {
+    "w": 807,
+    "h": 1393,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Robin_Le_Normand_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-12-31 12:55",
+   "object": "Robin Le Normand 2018",
+   "desc": "Entrenamiento Real Sociedad 31/12/18",
+   "cats": [
+    "Entrenamiento Real Sociedad 31/12/18",
+    "Robin Le Normand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robin Le Normand"
+    ]
+   ],
+   "photoKey": "robinlenormand2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robin Le Normand\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "807 x 1393: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 163,
+     "quality": null,
+     "lum": 118,
+     "faceShare": 0.42,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.46337708830833435,
+     "y": 0.08307398855686188,
+     "w": 0.1518094837665558,
+     "h": 0.08795800805091858,
+     "conf": 0.8828586935997009
+    },
+    "crop": {
+     "x": 0.3724,
+     "y": 0.0114,
+     "s": 0.3615,
+     "side": 292,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 20,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "DSC 2469 (51299266343).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DSC_2469_(51299266343).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/DSC_2469_%2851299266343%29.jpg/500px-DSC_2469_%2851299266343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/DSC_2469_%2851299266343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2021-07-08 11:41",
+   "object": "DSC 2469 (51299266343)",
+   "desc": "DSC_2469",
+   "cats": [
+    "Entrenamiento Real Sociedad 08/07/2021",
+    "Mikel Labaka",
+    "Robin Le Normand"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "dsc246951299266343",
+   "photoNumber": "51299266343",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "CSC 0116 (46493941942).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSC_0116_(46493941942).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/CSC_0116_%2846493941942%29.jpg/500px-CSC_0116_%2846493941942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/CSC_0116_%2846493941942%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-12-31 12:55",
+   "object": "CSC 0116 (46493941942)",
+   "desc": "Entrenamiento Real Sociedad 31/12/18",
+   "cats": [
+    "Entrenamiento Real Sociedad 31/12/18",
+    "Robin Le Normand"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "csc011646493941942",
+   "photoNumber": "46493941942",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03) 40.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Real_Sociedad_(Championsleague_Gruppe_D_2023-10-03)_40.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/FC_Salzburg_gegen_Real_Sociedad_%28Championsleague_Gruppe_D_2023-10-03%29_40.jpg/500px-FC_Salzburg_gegen_Real_Sociedad_%28Championsleague_Gruppe_D_2023-10-03%29_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 524,
+    "original": false
+   },
+   "original": {
+    "w": 3596,
+    "h": 3769,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/FC_Salzburg_gegen_Real_Sociedad_%28Championsleague_Gruppe_D_2023-10-03%29_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2023-10-03 18:02:45",
+   "object": "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03) 40",
+   "desc": "2. Runde Gruppe D",
+   "cats": [
+    "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03)",
+    "Robin Le Normand",
+    "Roko Šimić in 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenrealsociedadchampionsleaguegrupped2023100340",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3596 x 3769: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03) 44.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Real_Sociedad_(Championsleague_Gruppe_D_2023-10-03)_44.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/FC_Salzburg_gegen_Real_Sociedad_%28Championsleague_Gruppe_D_2023-10-03%29_44.jpg/500px-FC_Salzburg_gegen_Real_Sociedad_%28Championsleague_Gruppe_D_2023-10-03%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 543,
+    "original": false
+   },
+   "original": {
+    "w": 2609,
+    "h": 2832,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/FC_Salzburg_gegen_Real_Sociedad_%28Championsleague_Gruppe_D_2023-10-03%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2023-10-03 18:02:45",
+   "object": "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03) 44",
+   "desc": "2. Runde Gruppe D",
+   "cats": [
+    "Aihen Muñoz",
+    "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03)",
+    "Mads Bidstrup in 2023",
+    "Robin Le Normand",
+    "Roko Šimić in 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenrealsociedadchampionsleaguegrupped2023100344",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2609 x 2832: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:14:22.004Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"robin le normand\" filetype:bitmap filew:>499"
+  ],
+  "found": 30,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "outside his category: his whole name not in its file name or title": 22
+  },
+  "added": 0,
+  "at": "2026-12-04T05:46:47.961Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:34:44.068Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 31,
+  "removed": {
+   "already in his lists": 8,
+   "also in another person's category": 18,
+   "under 400 px, or very wide": 1,
+   "face: more than one face": 2,
+   "face: soft or blurred face": 1,
+   "face: no face": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:29:25.999Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03) 45.jpg",
+   "depicts: also in a category of another player (\"Ander Barrenetxea Muguruza\")",
+   ""
+  ],
+  [
+   "CSC 0059 (45822080384).jpg",
+   "depicts: also in a category of another player (\"Adnan Januzaj\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27469970 filetype:bitmap filew:>499",
+  "found": 23,
+  "removed": {
+   "it depicts another player too": 15,
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 2
+  },
+  "added": 4,
+  "at": "2026-12-04T20:17:27.422Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:29:01.846Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Robin Le Normand 2018.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

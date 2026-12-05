@@ -1,0 +1,820 @@
+{
+ "id": "Q271557",
+ "name": "Grzegorz Lato",
+ "era": "everyone else",
+ "rank": 969,
+ "category": "Grzegorz Lato",
+ "categoriesOnRecord": [
+  "Grzegorz Lato"
+ ],
+ "p18": [
+  "Grzegorz Lato Kancelaria Senatu Senat Rzeczypospolitej Polskiej V kadencji.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 9,
+  "not a picture": 3,
+  "art, by its name": 2,
+  "licence or author": 7,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 2,
+  "its text names another player": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Grzegorz Lato"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "Belgische voetbalclub Lokeren in Nederland, Europacup-III wedstrijd tegen AZ67, Lato (l) en Lubanski tijdens lunch na aankomst in Nederland, Bestanddeelnr 931-3523 (Lato cropped).jpg",
+   "another player's last name",
+   "lubanski"
+  ],
+  [
+   "Belgische voetbalclub Lokeren in Nederland, Europacup-III wedstrijd tegen AZ67, Lato (l) en Lubanski tijdens lunch na aankomst in Nederland, Bestanddeelnr 931-3523.jpg",
+   "another player's last name",
+   "lubanski"
+  ],
+  [
+   "Michel Platinis visit (3760721123).jpg",
+   "another player's last name",
+   "michel"
+  ],
+  [
+   "Michel Platinis visit (3761530808).jpg",
+   "another player's last name",
+   "michel"
+  ],
+  [
+   "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4928 (Lato cropped).jpg",
+   "another player's last name",
+   "boniek"
+  ],
+  [
+   "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4928.jpg",
+   "another player's last name",
+   "boniek"
+  ],
+  [
+   "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4929 (Lato cropped).jpg",
+   "another player's last name",
+   "boniek"
+  ],
+  [
+   "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4929.jpg",
+   "another player's last name",
+   "boniek"
+  ],
+  [
+   "Wroclaw-Platini-visit.jpg",
+   "another player's last name",
+   "platini"
+  ]
+ ],
+ "doubts": [
+  [
+   "Bundesarchiv Bild 183-N0706-0039, Fußball-WM, VR Polen - Brasilien 1-0.jpg",
+   "its text names another player",
+   "\"kazimierz deyna\""
+  ],
+  [
+   "Bundesarchiv Bild 183-N0706-0040, Fußball-WM, VR Polen - Brasilien 1-0.jpg",
+   "description: another player's last name",
+   "mittelstadt"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Grzegorz Lato Kancelaria Senatu Senat Rzeczypospolitej Polskiej V kadencji.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Lato_Kancelaria_Senatu_Senat_Rzeczypospolitej_Polskiej_V_kadencji.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Grzegorz_Lato_Kancelaria_Senatu_Senat_Rzeczypospolitej_Polskiej_V_kadencji.jpg/500px-Grzegorz_Lato_Kancelaria_Senatu_Senat_Rzeczypospolitej_Polskiej_V_kadencji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 3674,
+    "h": 5548,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Grzegorz_Lato_Kancelaria_Senatu_Senat_Rzeczypospolitej_Polskiej_V_kadencji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 pl",
+   "author": "Sławomir Kaczorek",
+   "date": "2001",
+   "object": "Grzegorz Lato Kancelaria Senatu Senat Rzeczypospolitej Polskiej V kadencji",
+   "desc": "Senator V kadencji Grzegorz Lato",
+   "cats": [
+    "Grzegorz Lato"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "grzegorzlatokancelariasenatusenatrzeczypospolitejpolskiejvkadencji",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2001, after he was 15",
+    "3674 x 5548: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -5,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.05,
+     "sharp": 1511,
+     "quality": null,
+     "lum": 133,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 164
+    },
+    "face": {
+     "x": 0.3311344087123871,
+     "y": 0.1682063639163971,
+     "w": 0.32844486832618713,
+     "h": 0.21752172708511353,
+     "conf": 0.9402551651000977
+    },
+    "crop": {
+     "x": 0.1196,
+     "y": 0,
+     "s": 0.782,
+     "side": 2873,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 80,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Grzegorz Lato (28478756371) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Lato_(28478756371)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Grzegorz_Lato_%2828478756371%29_%28cropped%29.jpg/500px-Grzegorz_Lato_%2828478756371%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1792,
+    "h": 2389,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Grzegorz_Lato_%2828478756371%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Fryta 73",
+   "date": "2016-07-21 10:27",
+   "object": "Grzegorz Lato (28478756371) (cropped)",
+   "desc": "Grzegorz Lato",
+   "cats": [
+    "Grzegorz Lato"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "grzegorzlato28478756371",
+   "photoNumber": "28478756371",
+   "passed": [
+    "in his own category \"Grzegorz Lato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1792 x 2389: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.065,
+     "sharp": 3404,
+     "quality": null,
+     "lum": 103,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 151
+    },
+    "face": {
+     "x": 0.5410973429679871,
+     "y": 0.0866035744547844,
+     "w": 0.301425576210022,
+     "h": 0.22599264979362488,
+     "conf": 0.906109631061554
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Grzegorz Lato (6255090914).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Lato_(6255090914).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Grzegorz_Lato_%286255090914%29.jpg/500px-Grzegorz_Lato_%286255090914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Grzegorz_Lato_%286255090914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:35",
+   "object": "Grzegorz Lato (6255090914)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "Grzegorz Lato",
+    "UEFA Euro 2012 qualifying play-offs draw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "grzegorzlato6255090914",
+   "photoNumber": "6255090914",
+   "passed": [
+    "in his own category \"Grzegorz Lato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "768 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.234,
+     "sharp": 1126,
+     "quality": null,
+     "lum": 125,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 350
+    },
+    "face": {
+     "x": 0.05496975779533386,
+     "y": 0.20844615995883942,
+     "w": 0.700833797454834,
+     "h": 0.5252476334571838,
+     "conf": 0.8035044074058533
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Grzegorz Lato 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Lato_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Grzegorz_Lato_2011.jpg/500px-Grzegorz_Lato_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Grzegorz_Lato_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik",
+   "date": "2011-10-13 11:34:53",
+   "object": "Grzegorz Lato 2011",
+   "desc": "Grzegorz Lato after UEFA EURO 2012 qualifying play-offs draw, that took place in Sheraton Hotel in Cracow.",
+   "cats": [
+    "Grzegorz Lato",
+    "UEFA Euro 2012 qualifying play-offs draw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "grzegorzlato2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Lato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "768 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": -19,
+     "eyes": 2,
+     "noseOffset": 0.181,
+     "sharp": 1183,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 168
+    },
+    "face": {
+     "x": 0.32420891523361206,
+     "y": 0.17654818296432495,
+     "w": 0.335635781288147,
+     "h": 0.2516016662120819,
+     "conf": 0.8050490021705627
+    },
+    "crop": {
+     "x": 0.1425,
+     "y": 0,
+     "s": 0.7991,
+     "side": 614,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Grzegorz Lato by Slawek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Lato_by_Slawek.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Grzegorz_Lato_by_Slawek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 481,
+    "h": 529,
+    "original": true
+   },
+   "original": {
+    "w": 481,
+    "h": 529,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Grzegorz_Lato_by_Slawek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Sławek",
+   "date": "2010",
+   "object": "Grzegorz Lato by Slawek",
+   "desc": "Grzegorz Lato",
+   "cats": [
+    "Grzegorz Lato"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "grzegorzlatobyslawek",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Lato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "481 x 529: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Aleja Gwiazd Piłki Nożnej Stadion Narodowy Grzegorz Lato.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleja_Gwiazd_Pi%C5%82ki_No%C5%BCnej_Stadion_Narodowy_Grzegorz_Lato.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Aleja_Gwiazd_Pi%C5%82ki_No%C5%BCnej_Stadion_Narodowy_Grzegorz_Lato.jpg/500px-Aleja_Gwiazd_Pi%C5%82ki_No%C5%BCnej_Stadion_Narodowy_Grzegorz_Lato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 7360,
+    "h": 4912,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Aleja_Gwiazd_Pi%C5%82ki_No%C5%BCnej_Stadion_Narodowy_Grzegorz_Lato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 pl",
+   "author": "Adrian Grycuk",
+   "date": "2018-06-15 18:06:46",
+   "object": "Aleja Gwiazd Piłki Nożnej Stadion Narodowy Grzegorz Lato",
+   "desc": "Aleja Gwiazd Piłki Nożnej na promenadzie Stadionu Narodowego w Warszawie. Wmurowana tablica z odciskami stóp Grzegorza Lato",
+   "cats": [
+    "Aleja Gwiazd Piłki Nożnej",
+    "Grzegorz Lato"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "alejagwiazdpilkinoznejstadionnarodowygrzegorzlato",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Lato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "7360 x 4912: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Grzegorz Lato (6255110716).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Lato_(6255110716).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Grzegorz_Lato_%286255110716%29.jpg/500px-Grzegorz_Lato_%286255110716%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 962,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Grzegorz_Lato_%286255110716%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:35",
+   "object": "Grzegorz Lato (6255110716)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "Grzegorz Lato",
+    "UEFA Euro 2012 qualifying play-offs draw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "grzegorzlato6255110716",
+   "photoNumber": "6255110716",
+   "passed": [
+    "in his own category \"Grzegorz Lato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "768 x 962: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.076,
+     "sharp": 1930,
+     "quality": null,
+     "lum": 108,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 155
+    },
+    "face": {
+     "x": 0.2660835385322571,
+     "y": 0.13854125142097473,
+     "w": 0.3102818727493286,
+     "h": 0.24781718850135803,
+     "conf": 0.880917489528656
+    },
+    "crop": {
+     "x": 0.072,
+     "y": 0,
+     "s": 0.7388,
+     "side": 567,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 3
+   }
+  },
+  {
+   "order": 8,
+   "file": "Grzegorz Lato (28478756371).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Lato_(28478756371).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Grzegorz_Lato_%2828478756371%29.jpg/500px-Grzegorz_Lato_%2828478756371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 343,
+    "original": false
+   },
+   "original": {
+    "w": 4216,
+    "h": 2888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Grzegorz_Lato_%2828478756371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Fryta 73",
+   "date": "2016-07-21 10:27",
+   "object": "Grzegorz Lato (28478756371)",
+   "desc": "Grzegorz Lato",
+   "cats": [
+    "Grzegorz Lato",
+    "Selfies with celebrities"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "grzegorzlato28478756371",
+   "photoNumber": "28478756371",
+   "passed": [
+    "in his own category \"Grzegorz Lato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4216 x 2888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Grzegorz Lato 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Lato_2010.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Grzegorz_Lato_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 403,
+    "h": 529,
+    "original": true
+   },
+   "original": {
+    "w": 403,
+    "h": 529,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Grzegorz_Lato_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Sławek",
+   "date": "2010",
+   "object": "Grzegorz Lato 2010",
+   "desc": "Grzegorz Lato",
+   "cats": [
+    "Grzegorz Lato"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "grzegorzlato2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Grzegorz Lato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "403 x 529: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 10,
+   "file": "Grzegorz Lato (6255089650).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grzegorz_Lato_(6255089650).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Grzegorz_Lato_%286255089650%29.jpg/500px-Grzegorz_Lato_%286255089650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Grzegorz_Lato_%286255089650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:35",
+   "object": "Grzegorz Lato (6255089650)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "Grzegorz Lato",
+    "UEFA Euro 2012 qualifying play-offs draw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Grzegorz Lato"
+    ]
+   ],
+   "photoKey": "grzegorzlato6255089650",
+   "photoNumber": "6255089650",
+   "passed": [
+    "in his own category \"Grzegorz Lato\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-04T16:08:00.067Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:53:58.050Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 3,
+  "clean": 2,
+  "best": "Grzegorz Lato Kancelaria Senatu Senat Rzeczypospolitej Polskiej V kadencji.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q271557 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:52:44.903Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:05.418Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:45.437Z"
+ }
+}

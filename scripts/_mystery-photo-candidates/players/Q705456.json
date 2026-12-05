@@ -1,0 +1,337 @@
+{
+ "id": "Q705456",
+ "name": "Matthew Spiranovic",
+ "era": "playing now",
+ "rank": 1596,
+ "category": "Matthew Spiranovic",
+ "categoriesOnRecord": [
+  "Matthew Spiranovic"
+ ],
+ "p18": [
+  "Matthew Špiranović (4).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matthew Spiranovic"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "doubts": [
+  [
+   "Matthew Špiranović (2).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović (3).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović (4) (cropped).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović (4).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović (5).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović.jpg",
+   "description: another player's last name",
+   "arabi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matthew Spiranovic 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Spiranovic_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Matthew_Spiranovic_2011.jpg/500px-Matthew_Spiranovic_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 825,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Matthew_Spiranovic_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Eva Rinaldi",
+   "date": "2011-10-04 19:09:01",
+   "object": "Matthew Spiranovic 2011",
+   "desc": "",
+   "cats": [
+    "2011 Australian Football Awards",
+    "Athletes from Geelong",
+    "Matthew Spiranovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthew Spiranovic"
+    ]
+   ],
+   "photoKey": "matthewspiranovic2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthew Spiranovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "550 x 825: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Award\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Matthew Spiranovic 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Spiranovic_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Matthew_Spiranovic_2.jpg/500px-Matthew_Spiranovic_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 646,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 711,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Matthew_Spiranovic_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kevin Airs",
+   "date": null,
+   "object": "Matthew Spiranovic 2",
+   "desc": "Matthew Spiranovic at Socceroos training",
+   "cats": [
+    "Athletes from Geelong",
+    "Matthew Spiranovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthew Spiranovic"
+    ]
+   ],
+   "photoKey": "matthewspiranovic2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthew Spiranovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "550 x 711: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.132,
+     "sharp": 274,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.42,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.36017656326293945,
+     "y": 0.16891349852085114,
+     "w": 0.2651829719543457,
+     "h": 0.20526330173015594,
+     "conf": 0.8548074960708618
+    },
+    "crop": {
+     "x": 0.1285,
+     "y": 0.0017,
+     "s": 0.6314,
+     "side": 347,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 7,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Matthew Spiranovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Spiranovic.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Matthew_Spiranovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 488,
+    "h": 784,
+    "original": true
+   },
+   "original": {
+    "w": 488,
+    "h": 784,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Matthew_Spiranovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kevin Airs",
+   "date": null,
+   "object": "Matthew Spiranovic",
+   "desc": "Matthew Spiranovic at Socceroos training",
+   "cats": [
+    "Athletes from Geelong",
+    "Matthew Spiranovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthew Spiranovic"
+    ]
+   ],
+   "photoKey": "matthewspiranovic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthew Spiranovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "488 x 784: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:37:02.783Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:23:59.340Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Matthew Spiranovic 2.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q705456 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T22:32:03.141Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"matthew spiranovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 0,
+  "at": "2026-12-05T01:47:32.686Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:36.573Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 6,
+  "removed": {
+   "already in his lists": 2,
+   "playing now, and not dated 2020 or later": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:09.117Z"
+ }
+}

@@ -1,0 +1,613 @@
+{
+ "id": "Q299244",
+ "name": "Seydou Doumbia",
+ "era": "stopped in 2015 or later",
+ "rank": 738,
+ "category": "Seydou Doumbia",
+ "categoriesOnRecord": [
+  "Seydou Doumbia"
+ ],
+ "p18": [
+  "Seydou Doumbia 2013.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 16,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Seydou Doumbia"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Vágner Love & Seydou Doumbia.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Seydou Doumbia 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Seydou_Doumbia_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Seydou_Doumbia_2013.jpg/500px-Seydou_Doumbia_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 506,
+    "original": false
+   },
+   "original": {
+    "w": 704,
+    "h": 713,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Seydou_Doumbia_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Soccer.ru",
+   "date": "2013-11-23 20:11:51",
+   "object": "Seydou Doumbia 2013",
+   "desc": "ЦСКА - Спартак",
+   "cats": [
+    "Seydou Doumbia"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Seydou Doumbia"
+    ]
+   ],
+   "photoKey": "seydoudoumbia2013",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "704 x 713: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.196,
+     "sharp": 739,
+     "quality": null,
+     "lum": 130,
+     "faceShare": 0.42,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.5000777244567871,
+     "y": 0.0884167030453682,
+     "w": 0.17947763204574585,
+     "h": 0.1773594617843628,
+     "conf": 0.8408520221710205
+    },
+    "crop": {
+     "x": 0.3442,
+     "y": 0,
+     "s": 0.4273,
+     "side": 301,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 42,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "ЦСКА-Уфа (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_%281%29.jpg/500px-%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 532,
+    "original": false
+   },
+   "original": {
+    "w": 648,
+    "h": 689,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-11-30 11:41:45",
+   "object": "ЦСКА-Уфа (1)",
+   "desc": "Seydou Doumbia",
+   "cats": [
+    "Seydou Doumbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Seydou Doumbia"
+    ]
+   ],
+   "photoKey": "1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Seydou Doumbia\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "648 x 689: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.185,
+     "sharp": 1370,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.3903455436229706,
+     "y": 0.09693150222301483,
+     "w": 0.17956671118736267,
+     "h": 0.16875870525836945,
+     "conf": 0.8021122813224792
+    },
+    "crop": {
+     "x": 0.2389,
+     "y": 0,
+     "s": 0.4275,
+     "side": 277,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Seydou Doumbia IMG 2539.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Seydou_Doumbia_IMG_2539.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Seydou_Doumbia_IMG_2539.jpg/500px-Seydou_Doumbia_IMG_2539.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 568,
+    "h": 668,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Seydou_Doumbia_IMG_2539.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Amarhgil",
+   "date": "2010-08-01",
+   "object": "Seydou Doumbia IMG 2539",
+   "desc": "Seydou Doumbia",
+   "cats": [
+    "Seydou Doumbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Seydou Doumbia"
+    ]
+   ],
+   "photoKey": "seydoudoumbiaimg2539",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Seydou Doumbia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "568 x 668: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.326,
+     "sharp": 60,
+     "quality": null,
+     "lum": 145,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.4251123070716858,
+     "y": 0.1544424295425415,
+     "w": 0.13123542070388794,
+     "h": 0.11157193779945374,
+     "conf": 0.7882203459739685
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Seydou Doumbia 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Seydou_Doumbia_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Seydou_Doumbia_2014.jpg/500px-Seydou_Doumbia_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 407,
+    "original": false
+   },
+   "original": {
+    "w": 724,
+    "h": 590,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Seydou_Doumbia_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-05-17 14:50:43",
+   "object": "Seydou Doumbia 2014",
+   "desc": "Seydou Doumbia 2014",
+   "cats": [
+    "Seydou Doumbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Seydou Doumbia"
+    ]
+   ],
+   "photoKey": "seydoudoumbia2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Seydou Doumbia\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "724 x 590: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Zen-Baz16 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Baz16_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Zen-Baz16_%285%29.jpg/500px-Zen-Baz16_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1014,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 1046,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Zen-Baz16_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-13 20:32:48",
+   "object": "Zen-Baz16 (5)",
+   "desc": "Seydou Doumbia",
+   "cats": [
+    "Seydou Doumbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Seydou Doumbia"
+    ]
+   ],
+   "photoKey": "zenbaz165",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Seydou Doumbia\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "516 x 1046: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.298,
+     "sharp": 71,
+     "quality": null,
+     "lum": 119,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.4143664240837097,
+     "y": 0.062392283231019974,
+     "w": 0.18624937534332275,
+     "h": 0.09187056124210358,
+     "conf": 0.8113894462585449
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Dinamo-cska (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-cska_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Dinamo-cska_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 687,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 687,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Dinamo-cska_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-15 16:54:02",
+   "object": "Dinamo-cska (8)",
+   "desc": "Seydou Doumbia",
+   "cats": [
+    "Seydou Doumbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Seydou Doumbia"
+    ]
+   ],
+   "photoKey": "dinamocska8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Seydou Doumbia\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "489 x 687: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Doumbia 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Doumbia_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Doumbia_2014.jpg/500px-Doumbia_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 543,
+    "original": false
+   },
+   "original": {
+    "w": 563,
+    "h": 611,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Doumbia_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Soccer.ru",
+   "date": "2014-04-16 20:04:37",
+   "object": "Doumbia 2014",
+   "desc": "ЦСКА - Краснодар",
+   "cats": [
+    "Seydou Doumbia"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "doumbia2014",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "563 x 611: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 990,
+     "quality": null,
+     "lum": 157,
+     "faceShare": 0.419,
+     "pitch": -23,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.371940016746521,
+     "y": 0.09429328143596649,
+     "w": 0.20852112770080566,
+     "h": 0.1919965296983719,
+     "conf": 0.8330414295196533
+    },
+    "crop": {
+     "x": 0.2448,
+     "y": 0,
+     "s": 0.4965,
+     "side": 280,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T15:53:15.160Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q299244 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:33:37.478Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:53:31.192Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 3,
+  "clean": 0,
+  "best": "Doumbia 2014.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"seydou doumbia\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:51:46.926Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:09.057Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 24,
+  "removed": {
+   "already in his lists": 8,
+   "under 400 px, or very wide": 16
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:37:15.664Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "id": "Q54105",
+ "name": "Aritz Aduriz",
+ "era": "stopped in 2015 or later",
+ "rank": 1493,
+ "category": "Aritz Aduriz",
+ "categoriesOnRecord": [
+  "Aritz Aduriz"
+ ],
+ "p18": [
+  "Aduriz València CF.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aritz Aduriz"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Aduriz València CF.jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Aritz Aduriz 2011.jpg",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SM-AB 2018 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-AB_2018_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/SM-AB_2018_%284%29.jpg/500px-SM-AB_2018_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 640,
+    "original": false
+   },
+   "original": {
+    "w": 675,
+    "h": 864,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/SM-AB_2018_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-02-22 22:28:14",
+   "object": "SM-AB 2018 (4)",
+   "desc": "Aritz Aduriz",
+   "cats": [
+    "Aritz Aduriz",
+    "Spartak Moscow VS. Athletic 15 February 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aritz Aduriz"
+    ]
+   ],
+   "photoKey": "smab20184",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aritz Aduriz\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "675 x 864: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.284,
+     "sharp": 530,
+     "quality": null,
+     "lum": 101,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.7260637879371643,
+     "y": 0.10081657767295837,
+     "w": 0.11477291584014893,
+     "h": 0.08964742720127106,
+     "conf": 0.7421826124191284
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "SM-AB 2018 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-AB_2018_(7).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/SM-AB_2018_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 464,
+    "h": 943,
+    "original": true
+   },
+   "original": {
+    "w": 464,
+    "h": 943,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/SM-AB_2018_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-02-22 22:30:18",
+   "object": "SM-AB 2018 (7)",
+   "desc": "Aritz Aduriz",
+   "cats": [
+    "Aritz Aduriz",
+    "Spartak Moscow VS. Athletic 15 February 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aritz Aduriz"
+    ]
+   ],
+   "photoKey": "smab20187",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aritz Aduriz\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "464 x 943: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "SM-AB 2018 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-AB_2018_(10).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/SM-AB_2018_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 449,
+    "h": 555,
+    "original": true
+   },
+   "original": {
+    "w": 449,
+    "h": 555,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/SM-AB_2018_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-02-22 22:27:15",
+   "object": "SM-AB 2018 (10)",
+   "desc": "Aritz Aduriz",
+   "cats": [
+    "Aritz Aduriz",
+    "Spartak Moscow VS. Athletic 15 February 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aritz Aduriz"
+    ]
+   ],
+   "photoKey": "smab201810",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aritz Aduriz\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "449 x 555: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:30:52.562Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:32:20.103Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q54105 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:24:41.032Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aritz aduriz\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:40:42.624Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:05.459Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:34:43.217Z"
+ }
+}

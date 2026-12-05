@@ -1,0 +1,435 @@
+{
+ "id": "Q376394",
+ "name": "Rodrigo",
+ "era": "playing now",
+ "rank": 1696,
+ "category": "Rodrigo Moreno Machado",
+ "categoriesOnRecord": [
+  "Rodrigo Moreno Machado"
+ ],
+ "p18": [
+  "Valencia-Zenit (7).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 7,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 9,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rodrigo Moreno Machado"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Emirates Cup - Benfica v Valencia (14675462480).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14839156696).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Florent Malouda free kick - Chelsea vs Bolton Wanderers.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Iran vs Spain 2018 World Cup 40.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Rodrigo Moreno Machado.jpg",
+   "another player's last name",
+   "moreno"
+  ],
+  [
+   "Rodrigo Moreno.jpg",
+   "another player's last name",
+   "moreno"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 133.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 147.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 190.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 191.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 49.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Valencia-Zenit (7).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Russia-Spain 2017 (2).jpg",
+   "description: another player's last name",
+   "moreno"
+  ],
+  [
+   "Audi- quattro-Cup 06.JPG",
+   "depicts: description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rodrigo VCF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodrigo_VCF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rodrigo_VCF.jpg/500px-Rodrigo_VCF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1114,
+    "original": false
+   },
+   "original": {
+    "w": 673,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodrigo_VCF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "DSanchez17 from St Albans, England",
+   "date": "2014-08-03 15:20",
+   "object": "Rodrigo VCF",
+   "desc": "Emirates Cup, 3 d'agost de 2014.",
+   "cats": [
+    "Benfica - Valencia, 3-VIII-2014",
+    "Rodrigo Moreno Machado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rodrigo Moreno Machado"
+    ]
+   ],
+   "photoKey": "rodrigovcf",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rodrigo Moreno Machado\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "673 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.066,
+     "sharp": 60,
+     "quality": null,
+     "lum": 98,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.46623140573501587,
+     "y": 0.09624061733484268,
+     "w": 0.17779254913330078,
+     "h": 0.07979730516672134,
+     "conf": 0.9024673104286194
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Rodrigo 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodrigo_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Rodrigo_2018.jpg/500px-Rodrigo_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 941,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 971,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Rodrigo_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-01 13:49:49",
+   "object": "Rodrigo 2018",
+   "desc": "История творится на наших глазах! Россия бьет Испанию в серии пенальти",
+   "cats": [
+    "2018 FIFA World Cup Match 51, Spain v Russia",
+    "Rodrigo Moreno Machado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rodrigo Moreno Machado"
+    ]
+   ],
+   "photoKey": "rodrigo2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rodrigo Moreno Machado\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "516 x 971: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 34,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.256,
+     "sharp": 635,
+     "quality": null,
+     "lum": 137,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.46648308634757996,
+     "y": 0.07986719161272049,
+     "w": 0.21839943528175354,
+     "h": 0.11603447049856186,
+     "conf": 0.7221783399581909
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Rodrigo 2018 World Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodrigo_2018_World_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Rodrigo_2018_World_Cup.jpg/500px-Rodrigo_2018_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1499,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Rodrigo_2018_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-01",
+   "object": "Rodrigo 2018 World Cup",
+   "desc": "Rodrigo at the 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 51, Spain v Russia"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "rodrigo2018worldcup",
+   "photoNumber": null,
+   "uploader": "Samtheman9934",
+   "passed": [
+    "found among the uploads of Commons user \"Samtheman9934\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1499 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 34,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.28,
+     "sharp": 101,
+     "quality": null,
+     "lum": 131,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.24628178775310516,
+     "y": 0.10482552647590637,
+     "w": 0.07263858616352081,
+     "h": 0.109078049659729,
+     "conf": 0.7990514039993286
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:42:32.824Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q376394 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:38:47.994Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rodrigo\" filetype:bitmap filew:>499",
+   "\"rodrigo moreno machado\" filetype:bitmap filew:>499"
+  ],
+  "found": 223,
+  "removed": {
+   "file name: another player's last name": 28,
+   "file name: a joining word": 46,
+   "a scene, by its name": 8,
+   "already in his list, or already set aside there": 13,
+   "under 400 px, or very wide": 11,
+   "outside his category: his whole name not in its file name or title": 49,
+   "art, by its text or categories": 7,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 60,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:57:04.836Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 56,
+  "removed": {
+   "file name: another player's last name": 10,
+   "file name: another player's whole name": 23,
+   "already in his list, or already set aside there": 1,
+   "file name: a joining word": 2,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 11,
+   "under 400 px, or very wide": 7,
+   "art, by its text or categories": 1
+  },
+  "added": 1,
+  "at": "2026-12-05T02:34:01.542Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T02:36:16.756Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 27,
+  "removed": {
+   "already in his lists": 16,
+   "also in another person's category": 8,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:14:24.012Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:38:09.163Z"
+ }
+}

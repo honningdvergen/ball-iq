@@ -1,0 +1,127 @@
+{
+ "id": "Q205967",
+ "name": "Kazuya Yamamura",
+ "era": "playing now",
+ "rank": 602,
+ "category": "Kazuya Yamamura",
+ "categoriesOnRecord": [
+  "Kazuya Yamamura"
+ ],
+ "p18": [],
+ "removed": {
+  "his whole name is not in its name or description": 143
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kazuya Yamamura"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Kazuya Yamamura",
+    "Kazuya Yamamura in 2023"
+   ],
+   "files": 143,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 143,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:39:52.134Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:54:05.110Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kazuya yamamura\" filetype:bitmap filew:>499"
+  ],
+  "found": 142,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 142
+  },
+  "added": 0,
+  "at": "2026-12-03T19:08:25.976Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 143,
+  "removed": {
+   "also in another person's category": 132,
+   "face: no face": 9,
+   "face: low face confidence": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 11,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:20:05.929Z",
+  "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 0,
+  "listed": 0,
+  "removed": {},
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:51:42.174Z",
+  "none": "no reference photo of his face to match (none by name, or two that disagree with no Wikidata image to settle it)"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:39:00.352Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q205967 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:28:38.564Z"
+ }
+}

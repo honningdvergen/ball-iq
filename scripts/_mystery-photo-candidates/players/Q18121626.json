@@ -1,0 +1,265 @@
+{
+ "id": "Q18121626",
+ "name": "Yui Hasegawa",
+ "era": "stopped in 2015 or later",
+ "rank": 1877,
+ "category": "Yui Hasegawa",
+ "categoriesOnRecord": [
+  "Yui Hasegawa"
+ ],
+ "p18": [
+  "Yui Hasegawa Lewes FC Women 2 West Ham Utd Women 2 Pre season 22 08 2021-340 (51395930921) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yui Hasegawa"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Yui Hasegawa Lewes FC Women 2 West Ham Utd Women 2 Pre season 22 08 2021-340 (51395930921) (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Yui Hasegawa Lewes FC Women 2 West Ham Utd Women 2 Pre season 22 08 2021-340 (51395930921).jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20250905-Yui Hasegawa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20250905-Yui_Hasegawa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/20250905-Yui_Hasegawa.jpg/500px-20250905-Yui_Hasegawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/20250905-Yui_Hasegawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Katie Chan",
+   "date": "2025-09-05 17:57:17",
+   "object": "20250905-Yui Hasegawa",
+   "desc": "Yui Hasegawa arriving for the Barclays Women's Super League football match between Chelsea and Manchester City at Stamford Bridge stadium on 5 September 2025.",
+   "cats": [
+    "Chelsea FC Women v Manchester City WFC, 5 September 2025",
+    "Yui Hasegawa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yui Hasegawa"
+    ]
+   ],
+   "photoKey": "20250905yuihasegawa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yui Hasegawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 1706,
+     "quality": null,
+     "lum": 81,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 199
+    },
+    "face": {
+     "x": 0.3345091938972473,
+     "y": 0.25280845165252686,
+     "w": 0.39844197034835815,
+     "h": 0.2656296491622925,
+     "conf": 0.9264829158782959
+    },
+    "crop": {
+     "x": 0.0251,
+     "y": 0.0362,
+     "s": 0.9487,
+     "side": 1138,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 71,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yui Hasegawa 20240228tokyo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yui_Hasegawa_20240228tokyo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Yui_Hasegawa_20240228tokyo.jpg/500px-Yui_Hasegawa_20240228tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2597,
+    "h": 3463,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Yui_Hasegawa_20240228tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Shimura19",
+   "date": "Taken on 28 February 2024",
+   "object": "Yui Hasegawa 20240228tokyo",
+   "desc": "インタビューがあったので一人でグラウンドを回っていた",
+   "cats": [
+    "Association football players in 2024",
+    "Japan vs. North Korea, 2024 Summer Olympics women's association football qualifying, 2024-02-28",
+    "Sportspeople from Japan in 2024",
+    "Women of Japan in 2024",
+    "Yui Hasegawa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yui Hasegawa"
+    ]
+   ],
+   "photoKey": "yuihasegawa20240228tokyo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yui Hasegawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2597 x 3463: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -24,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.192,
+     "sharp": 301,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.5548466444015503,
+     "y": 0.26095253229141235,
+     "w": 0.14192628860473633,
+     "h": 0.10638990998268127,
+     "conf": 0.8967057466506958
+    },
+    "crop": {
+     "x": 0.4859,
+     "y": 0.1741,
+     "s": 0.3379,
+     "side": 878,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:53:36.971Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:54:43.962Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 2,
+  "best": "20250905-Yui Hasegawa.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18121626 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:53:41.245Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:09.641Z"
+ }
+}

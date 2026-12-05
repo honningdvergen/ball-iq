@@ -1,0 +1,103 @@
+{
+ "id": "Q552917",
+ "name": "Toninho Cerezo",
+ "era": "everyone else",
+ "rank": 1705,
+ "category": "Toninho Cerezo",
+ "categoriesOnRecord": [
+  "Toninho Cerezo"
+ ],
+ "p18": [
+  "Toninho cerezo in 1982.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "licence or author": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Toninho Cerezo"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Antônio Carlos Cerezo (Toninho Cerezo) 01.jpg",
+   "another player's last name",
+   "antonio"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:43:08.766Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:36:08.236Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q552917 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:39:23.128Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"toninho cerezo\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:58:34.598Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:03.167Z"
+ }
+}

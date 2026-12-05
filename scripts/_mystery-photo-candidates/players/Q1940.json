@@ -1,0 +1,843 @@
+{
+ "id": "Q1940",
+ "name": "André-Pierre Gignac",
+ "era": "stopped in 2015 or later",
+ "rank": 1161,
+ "category": "André-Pierre Gignac",
+ "categoriesOnRecord": [
+  "André-Pierre Gignac"
+ ],
+ "p18": [
+  "Final CONCACAF 23 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 16,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "André-Pierre Gignac"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "ARS-OM 1314 Mario Lemina, André-Pierre Gignac and Gilbert Imbula.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Benoit Cheyrou, Josué, Morgan Amalfitano et Alex Sandro.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Gignac, Abdullah, Amalfitano.jpg",
+   "another player's last name",
+   "abdullah"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Otamendi et André-Pierre Gignac.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Rassemblement autour de Fucile et Jérémy Morel avant l'expulsion du deuxième.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Souleymane Diawara.jpg",
+   "another player's whole name",
+   "souleymane diawara"
+  ]
+ ],
+ "doubts": [
+  [
+   "Match-OM-velodrome-soiree-vip 173 (10795619493).jpg",
+   "description: another player's last name",
+   "mathieu"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "André-Pierre Gignac 2008-07-09.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9-Pierre_Gignac_2008-07-09.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Andr%C3%A9-Pierre_Gignac_2008-07-09.JPG/500px-Andr%C3%A9-Pierre_Gignac_2008-07-09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Andr%C3%A9-Pierre_Gignac_2008-07-09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Luc-Éric Manneville",
+   "date": "2008-07-09",
+   "object": "André-Pierre Gignac 2008-07-09",
+   "desc": "French soccer player",
+   "cats": [
+    "André-Pierre Gignac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André-Pierre Gignac"
+    ]
+   ],
+   "photoKey": "andrepierregignac20080709",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André-Pierre Gignac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "750 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 78,
+     "quality": null,
+     "lum": 109,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.36380159854888916,
+     "y": 0.11256124079227448,
+     "w": 0.12191587686538696,
+     "h": 0.0914088785648346,
+     "conf": 0.7460523843765259
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "André-Pierre Gignac 2008-10-05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9-Pierre_Gignac_2008-10-05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Andr%C3%A9-Pierre_Gignac_2008-10-05.jpg/500px-Andr%C3%A9-Pierre_Gignac_2008-10-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Andr%C3%A9-Pierre_Gignac_2008-10-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Lucio fr – Luc-Éric Manneville",
+   "date": "2008-10-25",
+   "object": "André-Pierre Gignac 2008-10-05",
+   "desc": "French soccer player (striker)",
+   "cats": [
+    "André-Pierre Gignac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André-Pierre Gignac"
+    ]
+   ],
+   "photoKey": "andrepierregignac20081005",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André-Pierre Gignac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "750 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.026,
+     "sharp": 2088,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.536,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 268
+    },
+    "face": {
+     "x": 0.287733793258667,
+     "y": 0.24595166742801666,
+     "w": 0.5362290143966675,
+     "h": 0.4020040035247803,
+     "conf": 0.9147149324417114
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0217,
+     "s": 1,
+     "side": 750,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 71,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "OM - FC Porto - Valais Cup 2013 - André-Pierre Gignac (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OM_-_FC_Porto_-_Valais_Cup_2013_-_Andr%C3%A9-Pierre_Gignac_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/OM_-_FC_Porto_-_Valais_Cup_2013_-_Andr%C3%A9-Pierre_Gignac_%28cropped%29.jpg/500px-OM_-_FC_Porto_-_Valais_Cup_2013_-_Andr%C3%A9-Pierre_Gignac_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 2226,
+    "h": 3426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/OM_-_FC_Porto_-_Valais_Cup_2013_-_Andr%C3%A9-Pierre_Gignac_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2013-07-13 20:16:33",
+   "object": "OM - FC Porto - Valais Cup 2013 - André-Pierre Gignac (cropped)",
+   "desc": "Gignac, 2013 yılında, Olympique de Marseille formasıyla.",
+   "cats": [
+    "André-Pierre Gignac",
+    "OM vs FC Porto 13 july 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André-Pierre Gignac"
+    ]
+   ],
+   "photoKey": "omfcportovalaiscup2013andrepierregignac",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André-Pierre Gignac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2226 x 3426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 18,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.131,
+     "sharp": 500,
+     "quality": null,
+     "lum": 155,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.43545517325401306,
+     "y": 0.08909498900175095,
+     "w": 0.17840948700904846,
+     "h": 0.11588012427091599,
+     "conf": 0.8905667662620544
+    },
+    "crop": {
+     "x": 0.2844,
+     "y": 0,
+     "s": 0.4248,
+     "side": 946,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "OM - FC Porto - Valais Cup 2013 - André-Pierre Gignac.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OM_-_FC_Porto_-_Valais_Cup_2013_-_Andr%C3%A9-Pierre_Gignac.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/OM_-_FC_Porto_-_Valais_Cup_2013_-_Andr%C3%A9-Pierre_Gignac.jpg/500px-OM_-_FC_Porto_-_Valais_Cup_2013_-_Andr%C3%A9-Pierre_Gignac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2690,
+    "h": 4035,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/OM_-_FC_Porto_-_Valais_Cup_2013_-_Andr%C3%A9-Pierre_Gignac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2013-07-13 20:16:33",
+   "object": "OM - FC Porto - Valais Cup 2013 - André-Pierre Gignac",
+   "desc": "OM - FC Porto - Valais Cup 2013 - André-Pierre Gignac",
+   "cats": [
+    "André-Pierre Gignac",
+    "OM vs FC Porto 13 july 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André-Pierre Gignac"
+    ]
+   ],
+   "photoKey": "omfcportovalaiscup2013andrepierregignac",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André-Pierre Gignac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2690 x 4035: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.158,
+     "sharp": 329,
+     "quality": null,
+     "lum": 142,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.44932395219802856,
+     "y": 0.19430546462535858,
+     "w": 0.14586031436920166,
+     "h": 0.09721975028514862,
+     "conf": 0.8172542452812195
+    },
+    "crop": {
+     "x": 0.3235,
+     "y": 0.115,
+     "s": 0.3473,
+     "side": 934,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 3
+   }
+  },
+  {
+   "order": 5,
+   "file": "Valais Cup 2013 - OM-FC Porto 13-07-2013 - André-Pierre Gignac à l'échauffement.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Andr%C3%A9-Pierre_Gignac_%C3%A0_l%27%C3%A9chauffement.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Andr%C3%A9-Pierre_Gignac_%C3%A0_l%27%C3%A9chauffement.jpg/500px-Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Andr%C3%A9-Pierre_Gignac_%C3%A0_l%27%C3%A9chauffement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 2444,
+    "h": 3690,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Andr%C3%A9-Pierre_Gignac_%C3%A0_l%27%C3%A9chauffement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2013-07-13 19:04:13",
+   "object": "Valais Cup 2013 - OM-FC Porto 13-07-2013 - André-Pierre Gignac à l'échauffement",
+   "desc": "Valais Cup 2013 - OM-FC Porto - 20130713 - André-Pierre Gignac à l'échauffement",
+   "cats": [
+    "André-Pierre Gignac",
+    "OM vs FC Porto 13 july 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André-Pierre Gignac"
+    ]
+   ],
+   "photoKey": "valaiscup2013omfcporto13072013andrepierregignacalechauffement",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André-Pierre Gignac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2444 x 3690: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 122,
+     "quality": null,
+     "lum": 126,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.3517581522464752,
+     "y": 0.13660435378551483,
+     "w": 0.11208724975585938,
+     "h": 0.07423396408557892,
+     "conf": 0.7439061403274536
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Match-OM-velodrome-soiree-vip 184 (10795327045).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Match-OM-velodrome-soiree-vip_184_(10795327045).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Match-OM-velodrome-soiree-vip_184_%2810795327045%29.jpg/500px-Match-OM-velodrome-soiree-vip_184_%2810795327045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 4928,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Match-OM-velodrome-soiree-vip_184_%2810795327045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Patrick Gaudin from Marseille, France",
+   "date": "2013-11-10 19:59",
+   "object": "Match-OM-velodrome-soiree-vip 184 (10795327045)",
+   "desc": "André-Pierre Gignac Olympique de Marseille - FC Sochaux, 10 Nov 2013",
+   "cats": [
+    "André-Pierre Gignac",
+    "Olympique de Marseille - FC Sochaux, 10 Nov 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André-Pierre Gignac"
+    ]
+   ],
+   "photoKey": "matchomvelodromesoireevip18410795327045",
+   "photoNumber": "10795327045",
+   "passed": [
+    "in his own category \"André-Pierre Gignac\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4928 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "André-Pierre Gignac 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9-Pierre_Gignac_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Andr%C3%A9-Pierre_Gignac_2013.jpg/500px-Andr%C3%A9-Pierre_Gignac_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 554,
+    "original": false
+   },
+   "original": {
+    "w": 511,
+    "h": 566,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Andr%C3%A9-Pierre_Gignac_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2013-07-13 20:28:46",
+   "object": "André-Pierre Gignac 2013",
+   "desc": "André-Pierre Gignac en 2013",
+   "cats": [
+    "André-Pierre Gignac"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André-Pierre Gignac"
+    ]
+   ],
+   "photoKey": "andrepierregignac2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André-Pierre Gignac\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "511 x 566: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 474,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 204
+    },
+    "face": {
+     "x": 0.3709084987640381,
+     "y": 0.28825512528419495,
+     "w": 0.4085911512374878,
+     "h": 0.3687726557254791,
+     "conf": 0.8156588673591614
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9728,
+     "side": 497,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 4
+   }
+  },
+  {
+   "order": 8,
+   "file": "Final CONCACAF 19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Final_CONCACAF_19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Final_CONCACAF_19.jpg/500px-Final_CONCACAF_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 337,
+    "original": false
+   },
+   "original": {
+    "w": 3320,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Final_CONCACAF_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Los ruidos del deporte",
+   "date": "2016-04-27 21:49:35",
+   "object": "Final CONCACAF 19",
+   "desc": "Final CONCACAF 2016",
+   "cats": [
+    "André-Pierre Gignac"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalconcacaf19",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3320 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Final CONCACAF 23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Final_CONCACAF_23.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Final_CONCACAF_23.jpg/500px-Final_CONCACAF_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 348,
+    "original": false
+   },
+   "original": {
+    "w": 4400,
+    "h": 3064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Final_CONCACAF_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Los ruidos del deporte",
+   "date": "2016-04-27 22:36:33",
+   "object": "Final CONCACAF 23",
+   "desc": "Final CONCACAF 2016",
+   "cats": [
+    "André-Pierre Gignac"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalconcacaf23",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4400 x 3064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Gignac desde la tribuna.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Gignac_desde_la_tribuna.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Gignac_desde_la_tribuna.png/500px-Gignac_desde_la_tribuna.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 402,
+    "original": false
+   },
+   "original": {
+    "w": 595,
+    "h": 478,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Gignac_desde_la_tribuna.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MasterFUT",
+   "date": "2016-04-05",
+   "object": "Gignac desde la tribuna",
+   "desc": "Foto tomada por un servidor en el festejo del gol de Gignac.",
+   "cats": [
+    "André-Pierre Gignac"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gignacdesdelatribuna",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "595 x 478: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.098,
+     "sharp": 3,
+     "quality": null,
+     "lum": 115,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.31745651364326477,
+     "y": 0.1855778694152832,
+     "w": 0.05854782462120056,
+     "h": 0.07278245687484741,
+     "conf": 0.7761030793190002
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:16:16.354Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1940 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "the same photograph twice": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:05:13.836Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:19:03.711Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 10,
+  "pass": 4,
+  "clean": 2,
+  "best": "André-Pierre Gignac 2008-10-05.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:15.639Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:07.088Z"
+ }
+}

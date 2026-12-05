@@ -1,0 +1,972 @@
+{
+ "id": "Q220593",
+ "name": "Lucas Leiva",
+ "era": "stopped in 2015 or later",
+ "rank": 1519,
+ "category": "Lucas Leiva",
+ "categoriesOnRecord": [
+  "Lucas Leiva"
+ ],
+ "p18": [
+  "Lazio team line-up before the Europa League match v Dynamo Kyiv (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 13,
+  "file name: another player's last name": 5,
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 1,
+  "a scene, by its text": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lucas Leiva"
+   ],
+   "files": 45,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 45,
+ "someoneElse": [
+  [
+   "2009-3-14 ManUtd vs LFC Red Card Vidic.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2009-3-14 ManUtd vs LFC Ronaldo Freekick Back.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Hendo, Agger, Enrique, Ward, Lucas, Adorjan, Wisdom US Tour 2012.jpg",
+   "another player's last name",
+   "agger"
+  ],
+  [
+   "Joe Allen (2).jpg",
+   "another player's whole name",
+   "joe allen"
+  ],
+  [
+   "Leiva, Pacheco, Bradley.jpg",
+   "another player's last name",
+   "pacheco"
+  ],
+  [
+   "Liverpool players celebrate vs Bolton 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lucas Leiva playing for Lazio during a UEFA Europa League game v Dynamo Kyiv, 15 March 2018.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Lucas Leiva, Neymar and Ramires celebrate Neymars goal 2 (5575110815).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lucas Leiva, Neymar and Ramires celebrate Neymars goal 3 (5575693380).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lucas, Shelvey, Carroll, Henderson, Johnson, Eccleston, Borini.jpg",
+   "another player's last name",
+   "shelvey"
+  ],
+  [
+   "Martin Skrtel and Lucas Leiva Liverpool FC v-s Roma @ Fenway Park.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Os Brasileiros da Lazio (Felipe Anderson e Lucas Leiva).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Shelvey, Robinson, Lucas Leiva.jpg",
+   "another player's last name",
+   "shelvey"
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 005.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 010.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 016.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 025.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 033.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 039.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Lucas Leiva subbed in.jpg",
+   "description: another player's last name",
+   "spearing"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lucas Leiva 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Leiva_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Lucas_Leiva_2011.jpg/500px-Lucas_Leiva_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 1172,
+    "h": 1621,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Lucas_Leiva_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2011-03-27 13:41:40",
+   "object": "Lucas Leiva 2011",
+   "desc": "Lucas Leiva during frendly match between Brazil and Scotland",
+   "cats": [
+    "2011 in association football",
+    "Lucas Leiva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Leiva"
+    ]
+   ],
+   "photoKey": "lucasleiva2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Leiva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1172 x 1621: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.073,
+     "sharp": 370,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.40252259373664856,
+     "y": 0.09876106679439545,
+     "w": 0.14548274874687195,
+     "h": 0.10510796308517456,
+     "conf": 0.9006317853927612
+    },
+    "crop": {
+     "x": 0.291,
+     "y": 0.013,
+     "s": 0.3464,
+     "side": 406,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Lucas Leiva.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Leiva.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Lucas_Leiva.png/500px-Lucas_Leiva.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 462,
+    "original": false
+   },
+   "original": {
+    "w": 1330,
+    "h": 1230,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Lucas_Leiva.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Fubo",
+   "date": "2024-10-18",
+   "object": "Lucas Leiva",
+   "desc": "Lucas Leiva in 2024",
+   "cats": [
+    "Lucas Leiva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Leiva"
+    ]
+   ],
+   "photoKey": "lucasleiva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Leiva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1330 x 1230: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.069,
+     "sharp": 66,
+     "quality": null,
+     "lum": 110,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 131
+    },
+    "face": {
+     "x": 0.3319741487503052,
+     "y": 0.2264772355556488,
+     "w": 0.2614436149597168,
+     "h": 0.28283801674842834,
+     "conf": 0.8976981043815613
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "LucasLeiva1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:LucasLeiva1.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/LucasLeiva1.JPG/500px-LucasLeiva1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 1360,
+    "h": 1873,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/LucasLeiva1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Elemaki",
+   "date": "2009-08-02",
+   "object": "LucasLeiva1",
+   "desc": "Lucas Leiva con la camiseta del Liverpool regateando a un contrario en el partido de presentación del Estadio de Cornella-El Prat disputado ante el RCD Español de Barcelona",
+   "cats": [
+    "Lucas Leiva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Leiva"
+    ]
+   ],
+   "photoKey": "lucasleiva1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Leiva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1360 x 1873: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.11,
+     "sharp": 37,
+     "quality": null,
+     "lum": 97,
+     "pitch": 34,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.3941822648048401,
+     "y": 0.11019687354564667,
+     "w": 0.1106310486793518,
+     "h": 0.08028280735015869,
+     "conf": 0.8025876879692078
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Lucas Leiva US Tour 2012 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Leiva_US_Tour_2012_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lucas_Leiva_US_Tour_2012_%28cropped%29.jpg/500px-Lucas_Leiva_US_Tour_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 743,
+    "original": false
+   },
+   "original": {
+    "w": 830,
+    "h": 1233,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Lucas_Leiva_US_Tour_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "cady ϟ from my bed, nowhereland",
+   "date": "2012-07-26 00:00",
+   "object": "Lucas Leiva US Tour 2012 (cropped)",
+   "desc": "Lucas Leiva signing autographs in Boston",
+   "cats": [
+    "LFC Tour 2012",
+    "Lucas Leiva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Leiva"
+    ]
+   ],
+   "photoKey": "lucasleivaustour2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Leiva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "830 x 1233: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.092,
+     "sharp": 733,
+     "quality": null,
+     "lum": 97,
+     "faceShare": 0.643,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 321
+    },
+    "face": {
+     "x": 0.14054657518863678,
+     "y": 0.2354261428117752,
+     "w": 0.642520546913147,
+     "h": 0.4323667883872986,
+     "conf": 0.7180714011192322
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.061,
+     "s": 1,
+     "side": 830,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Lucas Leiva US Tour 2012 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Leiva_US_Tour_2012_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Lucas_Leiva_US_Tour_2012_%281%29.jpg/500px-Lucas_Leiva_US_Tour_2012_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Lucas_Leiva_US_Tour_2012_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "cady ϟ from my bed, nowhereland",
+   "date": "2012-07-26 00:00",
+   "object": "Lucas Leiva US Tour 2012 (1)",
+   "desc": "Lucas Leiva signing autographs in Boston",
+   "cats": [
+    "LFC Tour 2012",
+    "Lucas Leiva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Leiva"
+    ]
+   ],
+   "photoKey": "lucasleivaustour20121",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Leiva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": -26,
+     "eyes": 2,
+     "noseOffset": 0.3,
+     "sharp": 132,
+     "quality": null,
+     "lum": 99,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.23512902855873108,
+     "y": 0.19459225237369537,
+     "w": 0.1055791974067688,
+     "h": 0.1407434195280075,
+     "conf": 0.8720928430557251
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Lucas Leiva US Tour 2012 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Leiva_US_Tour_2012_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Lucas_Leiva_US_Tour_2012_%282%29.jpg/500px-Lucas_Leiva_US_Tour_2012_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lucas_Leiva_US_Tour_2012_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "cady ϟ from my bed, nowhereland",
+   "date": "2012-07-26 00:00",
+   "object": "Lucas Leiva US Tour 2012 (2)",
+   "desc": "Lucas Leiva signing autographs in Boston",
+   "cats": [
+    "LFC Tour 2012",
+    "Lucas Leiva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Leiva"
+    ]
+   ],
+   "photoKey": "lucasleivaustour20122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Leiva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -58,
+     "roll": -29,
+     "eyes": 2,
+     "noseOffset": 0.501,
+     "sharp": 73,
+     "quality": null,
+     "lum": 96,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.21235917508602142,
+     "y": 0.22671179473400116,
+     "w": 0.10069938004016876,
+     "h": 0.13420619070529938,
+     "conf": 0.7519123554229736
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "DK-Lazio (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DK-Lazio_(9).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/DK-Lazio_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 559,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 559,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/DK-Lazio_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Батрак",
+   "date": "2018-04-06 23:46:26",
+   "object": "DK-Lazio (9)",
+   "desc": "Lucas Leiva",
+   "cats": [
+    "2018-03-15 Dynamo Kyiv vs Lazio",
+    "Lucas Leiva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Leiva"
+    ]
+   ],
+   "photoKey": "dklazio9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Leiva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "420 x 559: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 8,
+   "file": "Lucas Leiva-2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Leiva-2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lucas_Leiva-2013.jpg/500px-Lucas_Leiva-2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Lucas_Leiva-2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kev Ruscoe from Sandbach, UK",
+   "date": "2013-08-05 10:51",
+   "object": "Lucas Leiva-2013",
+   "desc": "Lucas Leiva during open training session at Anfield in August 2013.",
+   "cats": [
+    "Lucas Leiva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Leiva"
+    ]
+   ],
+   "photoKey": "lucasleiva2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Leiva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.281,
+     "sharp": 42,
+     "quality": null,
+     "lum": 159,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.42273902893066406,
+     "y": 0.27590227127075195,
+     "w": 0.10126817226409912,
+     "h": 0.13498646020889282,
+     "conf": 0.7945914268493652
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Lucas Leiva US Tour 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Leiva_US_Tour_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Lucas_Leiva_US_Tour_2012.jpg/500px-Lucas_Leiva_US_Tour_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Lucas_Leiva_US_Tour_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "cady ϟ from my bed, nowhereland",
+   "date": "2012-07-26 00:00",
+   "object": "Lucas Leiva US Tour 2012",
+   "desc": "Lucas Leiva signing autographs in Boston",
+   "cats": [
+    "LFC Tour 2012",
+    "Lucas Leiva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Leiva"
+    ]
+   ],
+   "photoKey": "lucasleivaustour2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Leiva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.084,
+     "sharp": 296,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.2984467148780823,
+     "y": 0.25304943323135376,
+     "w": 0.131269633769989,
+     "h": 0.17505091428756714,
+     "conf": 0.9672595858573914
+    },
+    "crop": {
+     "x": 0.2196,
+     "y": 0.1103,
+     "s": 0.3125,
+     "side": 1250,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 3
+   }
+  },
+  {
+   "order": 10,
+   "file": "\"SHOOOTTT!!\" (34829032035).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22SHOOOTTT!!%22_(34829032035).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%22SHOOOTTT%21%21%22_%2834829032035%29.jpg/500px-%22SHOOOTTT%21%21%22_%2834829032035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1998,
+    "h": 1332,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%22SHOOOTTT%21%21%22_%2834829032035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ruaraidh Gillies",
+   "date": "2017-05-21 15:41",
+   "object": "\"SHOOOTTT!!\" (34829032035)",
+   "desc": "\"SHOOOTTT!!\"",
+   "cats": [
+    "Liverpool v Middlesbrough, 21 May 2017",
+    "Lucas Leiva"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "shooottt34829032035",
+   "photoNumber": "34829032035",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1998 x 1332: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16390783925) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_lLiverpool_0_(2-1_agg)_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley!_(16390783925)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816390783925%29_%28cropped%29.jpg/500px-Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816390783925%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1402,
+    "original": false
+   },
+   "original": {
+    "w": 803,
+    "h": 2252,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816390783925%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-27 21:04",
+   "object": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16390783925) (cropped)",
+   "desc": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley!",
+   "cats": [
+    "Association football players in 2015",
+    "Chelsea v Liverpool, 27 January 2015",
+    "Lucas Leiva"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1lliverpool021aggcapitalonecupsemifinal2ndlegonourwaytowembley16390783925",
+   "photoNumber": "16390783925",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "803 x 2252: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:32:32.744Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q220593 filetype:bitmap filew:>499",
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "it depicts another player too": 4,
+   "a scene, by its text": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:26:39.950Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:28:33.782Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 10,
+  "pass": 3,
+  "clean": 2,
+  "best": "Lucas Leiva US Tour 2012 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "a scene, by its name": 1,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:15.819Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:17.176Z"
+ }
+}

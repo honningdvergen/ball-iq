@@ -1,0 +1,82 @@
+{
+ "id": "Q2464437",
+ "name": "Takuya Yamada",
+ "era": "stopped in 2015 or later",
+ "rank": 907,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Yamada.jpg"
+ ],
+ "removed": {
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:04:07.847Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:43:42.511Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2464437 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:47:36.800Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takuya yamada\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:03:56.997Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:29:33.842Z"
+ }
+}

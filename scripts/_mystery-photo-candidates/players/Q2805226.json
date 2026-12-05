@@ -1,0 +1,124 @@
+{
+ "id": "Q2805226",
+ "name": "Yūki Mutō",
+ "era": "playing now",
+ "rank": 712,
+ "category": "Yuki Muto",
+ "categoriesOnRecord": [
+  "Yuki Muto"
+ ],
+ "p18": [
+  "JFA-Japan-Football-Emperorscup-Final--2023-12-09 5989.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 39
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuki Muto"
+   ],
+   "files": 39,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:41:03.742Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:55:01.145Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yuki muto\" filetype:bitmap filew:>499"
+  ],
+  "found": 39,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 39
+  },
+  "added": 0,
+  "at": "2026-12-03T19:11:13.403Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "also in another person's category": 28,
+   "face: profile: not facing the camera": 9,
+   "face: no face": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 11,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:20:58.074Z",
+  "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 39,
+  "removed": {
+   "face: no face": 29,
+   "face: profile: not facing the camera": 9,
+   "face: low face confidence": 1
+  },
+  "measured": 39,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:54:26.804Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:12.638Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2805226 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:32:22.565Z"
+ }
+}

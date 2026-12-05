@@ -1,0 +1,198 @@
+{
+ "id": "Q299768",
+ "name": "Eduardo Carvalho",
+ "era": "stopped in 2015 or later",
+ "rank": 1667,
+ "category": "Eduardo dos Reis Carvalho",
+ "categoriesOnRecord": [
+  "Eduardo dos Reis Carvalho"
+ ],
+ "p18": [
+  "Eduardo dos Reis Carvalho, Portugal - Argentina, 9th February 2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eduardo dos Reis Carvalho"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Argentine - Portugal - Portugal et enfants.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Eduardo Carvalho - Croatia vs. Portugal, 10th June 2013.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Eduardo dos Reis Carvalho, Portugal - Argentina, 9th February 2011.jpg",
+   "another player's last name",
+   "reis"
+  ],
+  [
+   "Eduardo recebe o Alvará da concessão da Ordem do Mérito das mãos de Marcelo Rebelo de Sousa.png",
+   "another player's last name",
+   "sousa"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Goal, Portugal - Argentina, 9th February 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goal,_Portugal_-_Argentina,_9th_February_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Goal%2C_Portugal_-_Argentina%2C_9th_February_2011.jpg/500px-Goal%2C_Portugal_-_Argentina%2C_9th_February_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Goal%2C_Portugal_-_Argentina%2C_9th_February_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fanny Schertzer",
+   "date": "2011-02-09 22:22:13",
+   "object": "Goal, Portugal - Argentina, 9th February 2011",
+   "desc": "Goal, Portugal - Argentina, 9th February 2011.",
+   "cats": [
+    "Association football scoring",
+    "Eduardo dos Reis Carvalho",
+    "Portugal - Argentina, 9 February 2011"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "goalportugalargentina9thfebruary2011",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:40:32.781Z",
+ "doubts": [
+  [
+   "20160824 RBS DIN 7147.jpg",
+   "depicts: also in a category of another player (\"Junior Fernandes\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q299768 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:36:40.021Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:31:52.508Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"eduardo carvalho\" filetype:bitmap filew:>499",
+   "\"eduardo dos reis carvalho\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 7,
+   "outside his category: his whole name not in its file name or title": 12,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:52:08.644Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:50.224Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:13:01.032Z",
+  "sharpFloor": 300
+ }
+}

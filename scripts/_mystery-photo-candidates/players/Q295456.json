@@ -1,0 +1,167 @@
+{
+ "id": "Q295456",
+ "name": "Fernando Redondo",
+ "era": "everyone else",
+ "rank": 1973,
+ "category": "Fernando Redondo",
+ "categoriesOnRecord": [
+  "Fernando Redondo"
+ ],
+ "p18": [
+  "Фернандо Редондо 2019.png"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fernando Redondo"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Retrat de Fernando Redondo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Retrat_de_Fernando_Redondo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Retrat_de_Fernando_Redondo.jpg/500px-Retrat_de_Fernando_Redondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1440,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Retrat_de_Fernando_Redondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Alzinous",
+   "date": "2022-06-06",
+   "object": "Retrat de Fernando Redondo",
+   "desc": "Dibuix fet amb bolígraf i retolador",
+   "cats": [
+    "Esperanto",
+    "Fernando Redondo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Redondo"
+    ]
+   ],
+   "photoKey": "retratdefernandoredondo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Redondo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1080 x 1440: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 11807,
+     "quality": null,
+     "lum": 221,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 311
+    },
+    "face": {
+     "x": 0.06761601567268372,
+     "y": 0.23913104832172394,
+     "w": 0.6214821338653564,
+     "h": 0.4659562110900879,
+     "conf": 0.6697360277175903
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:04:13.676Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:03:05.990Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q295456 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T23:01:57.189Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fernando redondo\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:22:13.833Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:46.056Z"
+ }
+}

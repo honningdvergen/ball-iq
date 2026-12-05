@@ -1,0 +1,451 @@
+{
+ "id": "Q150921",
+ "name": "Marko Marin",
+ "era": "stopped in 2015 or later",
+ "rank": 663,
+ "category": "Marko Marin",
+ "categoriesOnRecord": [
+  "Marko Marin"
+ ],
+ "p18": [
+  "Marko Marin - SV Werder Bremen (1).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marko Marin"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Messi Podolski Boateng bench 2010.jpg",
+   "another player's last name",
+   "messi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marko Marin (Sevilla).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marko_Marin_(Sevilla).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Marko_Marin_%28Sevilla%29.jpg/500px-Marko_Marin_%28Sevilla%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1661,
+    "h": 2490,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Marko_Marin_%28Sevilla%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Gabriel Corbacho",
+   "date": "2013-09-25 21:37:33",
+   "object": "Marko Marin (Sevilla)",
+   "desc": "Futbolista del Sevilla FC cedido por el Chelsea FC",
+   "cats": [
+    "Marko Marin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marko Marin"
+    ]
+   ],
+   "photoKey": "markomarinsevilla",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marko Marin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1661 x 2490: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.283,
+     "sharp": 134,
+     "quality": null,
+     "lum": 137,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.44880497455596924,
+     "y": 0.14139418303966522,
+     "w": 0.12228536605834961,
+     "h": 0.08145979046821594,
+     "conf": 0.8544323444366455
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marko Marin (Sevilla) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marko_Marin_(Sevilla)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Marko_Marin_%28Sevilla%29_%28cropped%29.jpg/500px-Marko_Marin_%28Sevilla%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 675,
+    "original": false
+   },
+   "original": {
+    "w": 529,
+    "h": 714,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Marko_Marin_%28Sevilla%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Gabriel Corbacho",
+   "date": "2013-09-25 21:37:33",
+   "object": "Marko Marin (Sevilla) (cropped)",
+   "desc": "Futbolista del Sevilla FC cedido por el Chelsea FC",
+   "cats": [
+    "Marko Marin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marko Marin"
+    ]
+   ],
+   "photoKey": "markomarinsevilla",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marko Marin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "529 x 714: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.238,
+     "sharp": 183,
+     "quality": null,
+     "lum": 182,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 216
+    },
+    "face": {
+     "x": 0.39136338233947754,
+     "y": 0.1752711683511734,
+     "w": 0.43101274967193604,
+     "h": 0.3192062973976135,
+     "conf": 0.8260470032691956
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Marko Marin - SV Werder Bremen (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marko_Marin_-_SV_Werder_Bremen_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Marko_Marin_-_SV_Werder_Bremen_%283%29.jpg/500px-Marko_Marin_-_SV_Werder_Bremen_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2100,
+    "h": 2100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Marko_Marin_-_SV_Werder_Bremen_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 15:06, 21 July 2009 (UTC)",
+   "date": "2009-07-15",
+   "object": "Marko Marin - SV Werder Bremen (3)",
+   "desc": "de:Marko Marin - de:SV Werder Bremen (3)",
+   "cats": [
+    "Marko Marin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marko Marin"
+    ]
+   ],
+   "photoKey": "markomarinsvwerderbremen3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marko Marin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2100 x 2100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Marko Marin - SV Werder Bremen (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marko_Marin_-_SV_Werder_Bremen_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Marko_Marin_-_SV_Werder_Bremen_%282%29.jpg/500px-Marko_Marin_-_SV_Werder_Bremen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Marko_Marin_-_SV_Werder_Bremen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 15:06, 21 July 2009 (UTC)",
+   "date": "2009-07-15",
+   "object": "Marko Marin - SV Werder Bremen (2)",
+   "desc": "de:Marko Marin - de:SV Werder Bremen (2)",
+   "cats": [
+    "Marko Marin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marko Marin"
+    ]
+   ],
+   "photoKey": "markomarinsvwerderbremen2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marko Marin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.125,
+     "sharp": 400,
+     "quality": null,
+     "lum": 148,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 110
+    },
+    "face": {
+     "x": 0.3936913013458252,
+     "y": 0.2703532874584198,
+     "w": 0.22088265419006348,
+     "h": 0.33155444264411926,
+     "conf": 0.8868893384933472
+    },
+    "crop": {
+     "x": 0.2004,
+     "y": 0.0003,
+     "s": 0.5259,
+     "side": 1578,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Marko Marin (SV Werder Bremen), Pavel Drsek (FK Jablonec).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marko_Marin_(SV_Werder_Bremen),_Pavel_Drsek_(FK_Jablonec).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Marko_Marin_%28SV_Werder_Bremen%29%2C_Pavel_Drsek_%28FK_Jablonec%29.jpg/500px-Marko_Marin_%28SV_Werder_Bremen%29%2C_Pavel_Drsek_%28FK_Jablonec%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2400,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Marko_Marin_%28SV_Werder_Bremen%29%2C_Pavel_Drsek_%28FK_Jablonec%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 15:08, 21 July 2009 (UTC)",
+   "date": "2009-07-15",
+   "object": "Marko Marin (SV Werder Bremen), Pavel Drsek (FK Jablonec)",
+   "desc": "de:Marko Marin ( de:SV Werder Bremen ) gegen de:Pavel Drsek ( de:FK Jablonec )",
+   "cats": [
+    "Marko Marin",
+    "Pavel Drsek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marko Marin"
+    ]
+   ],
+   "photoKey": "markomarinsvwerderbremenpaveldrsekfkjablonec",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marko Marin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2400 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.33,
+     "sharp": 8,
+     "quality": null,
+     "lum": 112,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.2815088629722595,
+     "y": 0.25284332036972046,
+     "w": 0.06942868232727051,
+     "h": 0.06950688362121582,
+     "conf": 0.705529510974884
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T20:38:40.801Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:19:45.576Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Marko Marin - SV Werder Bremen (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marko marin\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 6,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 3,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:02:32.330Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:25.338Z"
+ }
+}

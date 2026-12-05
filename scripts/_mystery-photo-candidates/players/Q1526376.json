@@ -1,0 +1,201 @@
+{
+ "id": "Q1526376",
+ "name": "Giovanni Sio",
+ "era": "playing now",
+ "rank": 7796,
+ "category": "Giovanni Sio",
+ "categoriesOnRecord": [
+  "Giovanni Sio"
+ ],
+ "p18": [
+  "Stade rennais - Le Havre AC 20150708 12.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 12,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giovanni Sio"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - 03.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Echauffement 4.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Giovanni Sio 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Giovanni Sio 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Giovanni Sio 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Sio Armand.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Sio Koudri Henrique.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 42.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 47.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 06.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 07.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 10.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Stade rennais - Le Havre AC 20150708 12.JPG",
+   "description: another player's last name",
+   "paul"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:42:08.048Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:33:56.469Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"giovanni sio\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:25:53.144Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:43:01.276Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:39:30.375Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 13,
+   "also in another person's category": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:23:46.579Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1526376 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:19:51.416Z"
+ }
+}

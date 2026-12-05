@@ -1,0 +1,741 @@
+{
+ "id": "Q180462",
+ "name": "Salomon Kalou",
+ "era": "stopped in 2015 or later",
+ "rank": 569,
+ "category": "Salomon Kalou",
+ "categoriesOnRecord": [
+  "Salomon Kalou"
+ ],
+ "p18": [
+  "Hertha BSC vs. West Ham United 20190731 (044).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "file name: another player's last name": 6,
+  "a scene, by its name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 14,
+  "licence or author": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 11,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Salomon Kalou"
+   ],
+   "files": 54,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Arsenal vs Chelsea goalmouth melee 5.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Chelsea goalmouth Torres.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bosingwa Kalou Meireles Mikel Lampard.jpg",
+   "another player's last name",
+   "bosingwa"
+  ],
+  [
+   "Bosingwa Kalou Mikel.jpg",
+   "another player's last name",
+   "bosingwa"
+  ],
+  [
+   "Chelsea starters vs Arsenal 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Colombia and Ivory Coast match at the FIFA World Cup 2014-06-19 (18) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Colombia and Ivory Coast match at the FIFA World Cup 2014-06-19 (18).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Colombia and Ivory Coast match at the FIFA World Cup 2014-06-19 (39).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Diego Contento & Salomon Kalou.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "McCulloch Cole Terry Bosingwa Meireles Kalou.jpg",
+   "another player's last name",
+   "cole"
+  ],
+  [
+   "McCulloch Terry Bosingwa Meireles Kalou.jpg",
+   "another player's last name",
+   "terry"
+  ],
+  [
+   "Newcastle United FC vs Chelsea FC, 28 November 2010 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle vs Chesea 28 Nov 2010 - 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ribery Kalou Contento.jpg",
+   "another player's last name",
+   "ribery"
+  ],
+  [
+   "Terry Bosingwa Kalou Mikel.jpg",
+   "another player's last name",
+   "terry"
+  ]
+ ],
+ "doubts": [
+  [
+   "Salomon Kalou 2007.jpg",
+   "description: another player's last name",
+   "robert"
+  ],
+  [
+   "Chelseaplayers.jpg",
+   "its text names another player",
+   "\"shaun wright phillips\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Salomon Kalou 18-10-2008 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomon_Kalou_18-10-2008_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Salomon_Kalou_18-10-2008_1.jpg/500px-Salomon_Kalou_18-10-2008_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1218,
+    "original": false
+   },
+   "original": {
+    "w": 519,
+    "h": 1264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Salomon_Kalou_18-10-2008_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2008-10-18",
+   "object": "Salomon Kalou 18-10-2008 1",
+   "desc": "Salomon Kalou .",
+   "cats": [
+    "Number 21 on sports jerseys",
+    "Salomon Kalou"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Salomon Kalou"
+    ]
+   ],
+   "photoKey": "salomonkalou181020081",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Salomon Kalou\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "519 x 1264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -48,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.59,
+     "sharp": 495,
+     "quality": null,
+     "lum": 102,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.17039114236831665,
+     "y": 0.009035628288984299,
+     "w": 0.28285568952560425,
+     "h": 0.11614595353603363,
+     "conf": 0.7174656987190247
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Salomon Kalou 4545.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomon_Kalou_4545.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Salomon_Kalou_4545.jpg/500px-Salomon_Kalou_4545.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 524,
+    "original": false
+   },
+   "original": {
+    "w": 572,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Salomon_Kalou_4545.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-10-19",
+   "object": "Salomon Kalou 4545",
+   "desc": "Salomon Kalou",
+   "cats": [
+    "Salomon Kalou"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Salomon Kalou"
+    ]
+   ],
+   "photoKey": "salomonkalou4545",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Salomon Kalou\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "572 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.224,
+     "sharp": 60,
+     "quality": null,
+     "lum": 132,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.5291708707809448,
+     "y": 0.16289718449115753,
+     "w": 0.0829702615737915,
+     "h": 0.07914376258850098,
+     "conf": 0.7611727714538574
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kalou Chelsea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalou_Chelsea.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kalou_Chelsea.jpg/500px-Kalou_Chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 523,
+    "h": 773,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Kalou_Chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "wonker from London, United Kingdom",
+   "date": "2007-05-01 16:16",
+   "object": "Kalou Chelsea",
+   "desc": "Salomon Kalou",
+   "cats": [
+    "Salomon Kalou"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Salomon Kalou"
+    ]
+   ],
+   "photoKey": "kalouchelsea",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Salomon Kalou\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "523 x 773: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 41,
+     "quality": null,
+     "lum": 129,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.637423574924469,
+     "y": 0.09261958301067352,
+     "w": 0.13331973552703857,
+     "h": 0.09019121527671814,
+     "conf": 0.6918222308158875
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Salomon Kalou warming up for Chelsea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomon_Kalou_warming_up_for_Chelsea.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Salomon_Kalou_warming_up_for_Chelsea.jpg/500px-Salomon_Kalou_warming_up_for_Chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 891,
+    "original": false
+   },
+   "original": {
+    "w": 614,
+    "h": 1094,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Salomon_Kalou_warming_up_for_Chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "John Dobson",
+   "date": "2008-11-30 15:30:43",
+   "object": "Salomon Kalou warming up for Chelsea",
+   "desc": "Salomon Kalou warming up for Chelsea",
+   "cats": [
+    "Salomon Kalou"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Salomon Kalou"
+    ]
+   ],
+   "photoKey": "salomonkalouwarmingupforchelsea",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Salomon Kalou\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "614 x 1094: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.119,
+     "sharp": 114,
+     "quality": null,
+     "lum": 103,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.3901858925819397,
+     "y": 0.0488245002925396,
+     "w": 0.17163491249084473,
+     "h": 0.09632404148578644,
+     "conf": 0.8087344169616699
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Salomon Kalou 4640.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomon_Kalou_4640.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Salomon_Kalou_4640.jpg/500px-Salomon_Kalou_4640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 571,
+    "original": false
+   },
+   "original": {
+    "w": 525,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Salomon_Kalou_4640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-10-19",
+   "object": "Salomon Kalou 4640",
+   "desc": "Salomon Kalou",
+   "cats": [
+    "Salomon Kalou"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Salomon Kalou"
+    ]
+   ],
+   "photoKey": "salomonkalou4640",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Salomon Kalou\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "525 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 16,
+     "quality": null,
+     "lum": 114,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.4918207824230194,
+     "y": 0.11498820781707764,
+     "w": 0.11970356106758118,
+     "h": 0.10479164123535156,
+     "conf": 0.8505973219871521
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Salomon Kalou 4551.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomon_Kalou_4551.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Salomon_Kalou_4551.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 496,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 496,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Salomon_Kalou_4551.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-10-19",
+   "object": "Salomon Kalou 4551",
+   "desc": "Salomon Kalou",
+   "cats": [
+    "Salomon Kalou"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Salomon Kalou"
+    ]
+   ],
+   "photoKey": "salomonkalou4551",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Salomon Kalou\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "496 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Salomon Kalou 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salomon_Kalou_2017.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Salomon_Kalou_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 411,
+    "h": 617,
+    "original": true
+   },
+   "original": {
+    "w": 411,
+    "h": 617,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Salomon_Kalou_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "БОГДАН ЗАЯЦ",
+   "date": "2017-10-20 03:05:24",
+   "object": "Salomon Kalou 2017",
+   "desc": "Заря - Герта 2:1",
+   "cats": [
+    "2017-10-19 Zorya Luhansk vs Hertha",
+    "Salomon Kalou"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Salomon Kalou"
+    ]
+   ],
+   "photoKey": "salomonkalou2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Salomon Kalou\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "411 x 617: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 8,
+   "file": "Portsmouth players center circle FA Cup Final 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portsmouth_players_center_circle_FA_Cup_Final_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Portsmouth_players_center_circle_FA_Cup_Final_2010.jpg/500px-Portsmouth_players_center_circle_FA_Cup_Final_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4416,
+    "h": 3312,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Portsmouth_players_center_circle_FA_Cup_Final_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Glenn Merrett",
+   "date": "2010-05-15 15:00:38",
+   "object": "Portsmouth players center circle FA Cup Final 2010",
+   "desc": "Players of Portsmouth F.C. awaiting the kickoff of the 2010 FA Cup Final.",
+   "cats": [
+    "FA Cup Final 2010",
+    "Players of Portsmouth FC",
+    "Salomon Kalou"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "portsmouthplayerscentercirclefacupfinal2010",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4416 x 3312: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-02T20:37:23.190Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"salomon kalou\" filetype:bitmap filew:>499"
+  ],
+  "found": 39,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 21,
+   "a scene, by its name": 1,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 11,
+   "licence or author": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:00:11.769Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:12.160Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 54,
+  "removed": {
+   "already in his lists": 24,
+   "a scene, by its name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 10,
+   "under 400 px, or very wide": 14,
+   "licence or author": 2,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:51:14.232Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:35:23.591Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q180462 filetype:bitmap filew:>499",
+  "found": 37,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "it depicts another player too": 12,
+   "already in his list, or already set aside there": 21,
+   "licence or author": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:27:57.454Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:34.143Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

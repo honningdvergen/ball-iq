@@ -1,0 +1,635 @@
+{
+ "id": "Q20090225",
+ "name": "Nicolò Barella",
+ "era": "playing now",
+ "rank": 919,
+ "category": "Nicolò Barella",
+ "categoriesOnRecord": [
+  "Nicolò Barella"
+ ],
+ "p18": [
+  "Nicolò Barella in 2021.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 37
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nicolò Barella"
+   ],
+   "files": 49,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 49,
+ "someoneElse": [
+  [
+   "FC Internazionale Milano v US Sassuolo Calcio, 21 September 2025 - 08 (Tarik Muharemović).jpg",
+   "another player's whole name",
+   "tarik muharemovic"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 21.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Cameraman football.jpg",
+   "its text names another player",
+   "\"francesco acerbi\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nicolò Barella in 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%B2_Barella_in_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Nicol%C3%B2_Barella_in_2021.jpg/500px-Nicol%C3%B2_Barella_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 695,
+    "original": false
+   },
+   "original": {
+    "w": 2055,
+    "h": 2855,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Nicol%C3%B2_Barella_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2021-03-28 22:58:24",
+   "object": "Nicolò Barella in 2021",
+   "desc": "Nicolò Barella (Italian pronunciation: [nikoˈlɔ bbaˈrɛlla]; born 7 February 1997) is an Italian professional footballer who plays as a midfielder for Serie A club Inter Milan and the Italy national team.",
+   "cats": [
+    "Bulgaria v Italy, 28 March 2021",
+    "Nicolò Barella",
+    "Number 18 on association football kits"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nicolò Barella"
+    ]
+   ],
+   "photoKey": "nicolobarellain2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2055 x 2855: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -13,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.109,
+     "sharp": 166,
+     "quality": null,
+     "lum": 144,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.41913604736328125,
+     "y": 0.08343872427940369,
+     "w": 0.12501990795135498,
+     "h": 0.08993491530418396,
+     "conf": 0.9469560384750366
+    },
+    "crop": {
+     "x": 0.3468,
+     "y": 0.01,
+     "s": 0.2977,
+     "side": 612,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Nicolò Barella in 2021 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%B2_Barella_in_2021_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Nicol%C3%B2_Barella_in_2021_%28cropped%29.jpg/500px-Nicol%C3%B2_Barella_in_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 528,
+    "original": false
+   },
+   "original": {
+    "w": 778,
+    "h": 821,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Nicol%C3%B2_Barella_in_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2021-03-28 22:58:24",
+   "object": "Nicolò Barella in 2021 (cropped)",
+   "desc": "Nicolò Barella (Italian pronunciation: [nikoˈlɔ bbaˈrɛlla]; born 7 February 1997) is an Italian professional footballer who plays as a midfielder for Serie A club Inter Milan and the Italy national team.",
+   "cats": [
+    "Bulgaria v Italy, 28 March 2021",
+    "Nicolò Barella"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolò Barella"
+    ]
+   ],
+   "photoKey": "nicolobarellain2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolò Barella\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "778 x 821: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.114,
+     "sharp": 492,
+     "quality": null,
+     "lum": 186,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 180
+    },
+    "face": {
+     "x": 0.26992613077163696,
+     "y": 0.19106604158878326,
+     "w": 0.3602805733680725,
+     "h": 0.34119248390197754,
+     "conf": 0.779640257358551
+    },
+    "crop": {
+     "x": 0.0621,
+     "y": 0,
+     "s": 0.8578,
+     "side": 667,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Nicolò Barella in 2021 (cropped 2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%B2_Barella_in_2021_(cropped_2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Nicol%C3%B2_Barella_in_2021_%28cropped_2%29.jpg/500px-Nicol%C3%B2_Barella_in_2021_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 628,
+    "h": 942,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Nicol%C3%B2_Barella_in_2021_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2021-03-28 22:58:24",
+   "object": "Nicolò Barella in 2021 (cropped 2)",
+   "desc": "Nicolò Barella (Italian pronunciation: [nikoˈlɔ bbaˈrɛlla]; born 7 February 1997) is an Italian professional footballer who plays as a midfielder for Serie A club Inter Milan and the Italy national team.",
+   "cats": [
+    "Bulgaria v Italy, 28 March 2021",
+    "Nicolò Barella"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolò Barella"
+    ]
+   ],
+   "photoKey": "nicolobarellain2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolò Barella\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "628 x 942: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -13,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.114,
+     "sharp": 418,
+     "quality": null,
+     "lum": 185,
+     "faceShare": 0.433,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 216
+    },
+    "face": {
+     "x": 0.2500109076499939,
+     "y": 0.17004625499248505,
+     "w": 0.4328952431678772,
+     "h": 0.2885743975639343,
+     "conf": 0.8883689641952515
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 628,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (222) - Nicolò Barella (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(222)_-_Nicol%C3%B2_Barella_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28222%29_-_Nicol%C3%B2_Barella_%28cropped%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28222%29_-_Nicol%C3%B2_Barella_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 734,
+    "original": false
+   },
+   "original": {
+    "w": 1445,
+    "h": 2120,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28222%29_-_Nicol%C3%B2_Barella_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original: Sakhalinio / Derivative work: Danyele",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (222) - Nicolò Barella (cropped)",
+   "desc": "Italian footballer Nicolò Barella playing for Cagliari Calcio in the summer of 2017 during a preseason friendly game versus Fenerbahçe SK.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Nicolò Barella"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolò Barella"
+    ]
+   ],
+   "photoKey": "fenerbahcecagliaricalcio20170807222nicolobarella",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolò Barella\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1445 x 2120: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.307,
+     "sharp": 43,
+     "quality": null,
+     "lum": 111,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.31419837474823,
+     "y": 0.13315899670124054,
+     "w": 0.11011910438537598,
+     "h": 0.07500395178794861,
+     "conf": 0.8024595975875854
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (222) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(222)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28222%29_%28cropped%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28222%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 950,
+    "original": false
+   },
+   "original": {
+    "w": 922,
+    "h": 1751,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28222%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original: Sakhalinio Derivative work: Lorenzo De Leonardis2",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (222) (cropped)",
+   "desc": "Italian footballer Nicolò Barella playing for Cagliari Calcio in the summer of 2017 during a preseason friendly game versus Fenerbahçe SK.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Nicolò Barella"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolò Barella"
+    ]
+   ],
+   "photoKey": "fenerbahcecagliaricalcio20170807222",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolò Barella\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "922 x 1751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.296,
+     "sharp": 77,
+     "quality": null,
+     "lum": 109,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.22994843125343323,
+     "y": 0.06657134741544724,
+     "w": 0.17062479257583618,
+     "h": 0.08977856487035751,
+     "conf": 0.8835200071334839
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (222).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(222).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28222%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28222%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28222%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sakhalinio",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (222)",
+   "desc": "Italian footballer Nicolò Barella playing for Cagliari Calcio in the summer of 2017 during a preseason friendly game versus Fenerbahçe SK.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Nicolò Barella"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nicolò Barella"
+    ]
+   ],
+   "photoKey": "fenerbahcecagliaricalcio20170807222",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nicolò Barella\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.288,
+     "sharp": 47,
+     "quality": null,
+     "lum": 105,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 34
+    },
+    "face": {
+     "x": 0.3913675546646118,
+     "y": 0.35509559512138367,
+     "w": 0.06883019208908081,
+     "h": 0.04585254192352295,
+     "conf": 0.7258492708206177
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:42:47.348Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:59:11.302Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 3,
+  "clean": 2,
+  "best": "Nicolò Barella in 2021 (cropped 2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nicolo barella\" filetype:bitmap filew:>499"
+  ],
+  "found": 48,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "outside his category: his whole name not in its file name or title": 37,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T19:13:47.401Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 49,
+  "removed": {
+   "already in his lists": 9,
+   "also in another person's category": 30,
+   "under 400 px, or very wide": 3,
+   "face: profile: not facing the camera": 3,
+   "face: soft or blurred face": 1,
+   "face: more than one face": 2,
+   "face: low face confidence": 1
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:23:35.629Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:53.356Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 5,
+  "listed": 49,
+  "removed": {
+   "file name: another player's whole name": 1,
+   "already in his lists": 6,
+   "file name: a joining word": 1,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 3,
+   "face: more than one face": 10,
+   "face: profile: not facing the camera": 9,
+   "face: lookingDown": 1,
+   "face: soft or blurred face": 5,
+   "face: no face": 10,
+   "face: a scene, not a portrait (\"supporters\")": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 37,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:55:50.464Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:14.946Z"
+ }
+}

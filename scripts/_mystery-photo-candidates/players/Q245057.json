@@ -1,0 +1,186 @@
+{
+ "id": "Q245057",
+ "name": "Anders Lindegaard",
+ "era": "stopped in 2015 or later",
+ "rank": 1822,
+ "category": "Anders Lindegaard",
+ "categoriesOnRecord": [
+  "Anders Lindegaard"
+ ],
+ "p18": [
+  "Anders Lindegaard 2016.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Anders Lindegaard"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Anders Lindegaard MLS vs MUTD.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Anders Lindegaard 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anders_Lindegaard_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Anders_Lindegaard_2016.jpg/500px-Anders_Lindegaard_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Anders_Lindegaard_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Preston North End F.C.",
+   "date": "2016-07-25 14:49:38",
+   "object": "Anders Lindegaard 2016",
+   "desc": "Anders Lindegaard in Preston North End F.C. keeper kit, 2016",
+   "cats": [
+    "Anders Lindegaard"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Anders Lindegaard"
+    ]
+   ],
+   "photoKey": "anderslindegaard2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1800 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 1392,
+     "quality": null,
+     "lum": 90,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.3342301845550537,
+     "y": 0.17724736034870148,
+     "w": 0.3333624601364136,
+     "h": 0.24990637600421906,
+     "conf": 0.9449799656867981
+    },
+    "crop": {
+     "x": 0.0979,
+     "y": 0,
+     "s": 0.7937,
+     "side": 1429,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:50:12.888Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:49:24.162Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Anders Lindegaard 2016.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q245057 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:49:17.242Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"anders lindegaard\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:08:39.878Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:53.907Z"
+ }
+}

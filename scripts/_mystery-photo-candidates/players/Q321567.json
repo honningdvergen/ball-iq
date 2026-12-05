@@ -1,0 +1,556 @@
+{
+ "id": "Q321567",
+ "name": "Antonio Rukavina",
+ "era": "stopped in 2015 or later",
+ "rank": 1790,
+ "category": "Antonio Rukavina",
+ "categoriesOnRecord": [
+  "Antonio Rukavina"
+ ],
+ "p18": [
+  "Antonio Rukavina 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Rukavina"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 065.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 066.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Serbian team.jpg",
+   "its text names another player",
+   "\"danko lazovic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Antonio Rukavina 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Rukavina_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Antonio_Rukavina_2018.jpg/500px-Antonio_Rukavina_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 569,
+    "h": 784,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Antonio_Rukavina_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-27",
+   "object": "Antonio Rukavina 2018",
+   "desc": "Serbian footballer Antonio Rukavina on 27 June 2018, during the 2018 FIFA World Cup group stage match between Serbia and Brazil.",
+   "cats": [
+    "Antonio Rukavina",
+    "Number 2 on association football kits"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Antonio Rukavina"
+    ]
+   ],
+   "photoKey": "antoniorukavina2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "569 x 784: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.277,
+     "sharp": 550,
+     "quality": null,
+     "lum": 101,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 187
+    },
+    "face": {
+     "x": 0.3972403407096863,
+     "y": 0.14143753051757812,
+     "w": 0.37318146228790283,
+     "h": 0.2708357870578766,
+     "conf": 0.9053823351860046
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Antonio Rukavina 1860 2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Rukavina_1860_2009.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Antonio_Rukavina_1860_2009.JPG/500px-Antonio_Rukavina_1860_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 731,
+    "original": false
+   },
+   "original": {
+    "w": 1119,
+    "h": 1635,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Antonio_Rukavina_1860_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ampfinger",
+   "date": "2009-10-02",
+   "object": "Antonio Rukavina 1860 2009",
+   "desc": "Antonio Rukavina, 1860 munich, training",
+   "cats": [
+    "Antonio Rukavina"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Rukavina"
+    ]
+   ],
+   "photoKey": "antoniorukavina18602009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Rukavina\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1119 x 1635: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.056,
+     "sharp": 77,
+     "quality": null,
+     "lum": 92,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.3663298487663269,
+     "y": 0.11356256157159805,
+     "w": 0.22848838567733765,
+     "h": 0.1562647819519043,
+     "conf": 0.9282759428024292
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Antonio Rukavina 1860 2011 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Rukavina_1860_2011_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Antonio_Rukavina_1860_2011_2.JPG/500px-Antonio_Rukavina_1860_2011_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1209,
+    "original": false
+   },
+   "original": {
+    "w": 825,
+    "h": 1995,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Antonio_Rukavina_1860_2011_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ampfinger",
+   "date": "2011-06-20",
+   "object": "Antonio Rukavina 1860 2011 2",
+   "desc": "Antonio Rukavina, 1860 München, Training Grünwalder Straße",
+   "cats": [
+    "Antonio Rukavina"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Rukavina"
+    ]
+   ],
+   "photoKey": "antoniorukavina186020112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Rukavina\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "825 x 1995: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 731,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.403922975063324,
+     "y": 0.08600448071956635,
+     "w": 0.21813631057739258,
+     "h": 0.09016487002372742,
+     "conf": 0.9660354256629944
+    },
+    "crop": {
+     "x": 0.2573,
+     "y": 0.0124,
+     "s": 0.5194,
+     "side": 428,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Antonio Rukavina 1860 2010.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Rukavina_1860_2010.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Antonio_Rukavina_1860_2010.JPG/500px-Antonio_Rukavina_1860_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 878,
+    "original": false
+   },
+   "original": {
+    "w": 504,
+    "h": 885,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Antonio_Rukavina_1860_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ampfinger",
+   "date": "2010-10-29",
+   "object": "Antonio Rukavina 1860 2010",
+   "desc": "Antonio Rukavina, 1860 munich, training",
+   "cats": [
+    "Antonio Rukavina"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Rukavina"
+    ]
+   ],
+   "photoKey": "antoniorukavina18602010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Rukavina\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "504 x 885: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.187,
+     "sharp": 273,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 131
+    },
+    "face": {
+     "x": 0.4632028341293335,
+     "y": 0.13567662239074707,
+     "w": 0.2611374855041504,
+     "h": 0.14867299795150757,
+     "conf": 0.8464288711547852
+    },
+    "crop": {
+     "x": 0.219,
+     "y": 0.0144,
+     "s": 0.6218,
+     "side": 313,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 8,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Antonio Rukavina 1860 2011 3.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Rukavina_1860_2011_3.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Antonio_Rukavina_1860_2011_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 660,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 660,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Antonio_Rukavina_1860_2011_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ampfinger",
+   "date": "2011-06-20",
+   "object": "Antonio Rukavina 1860 2011 3",
+   "desc": "Antonio Rukavina, 1860 München, Training Grünwalder Straße",
+   "cats": [
+    "Antonio Rukavina",
+    "Number 2 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Rukavina"
+    ]
+   ],
+   "photoKey": "antoniorukavina186020113",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Rukavina\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "480 x 660: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Antonio Rukavina 1860 2010 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Rukavina_1860_2010_1.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Antonio_Rukavina_1860_2010_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 435,
+    "h": 585,
+    "original": true
+   },
+   "original": {
+    "w": 435,
+    "h": 585,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Antonio_Rukavina_1860_2010_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ampfinger",
+   "date": "2010-10-29",
+   "object": "Antonio Rukavina 1860 2010 1",
+   "desc": "Antonio Rukavina, 1860 munich, training",
+   "cats": [
+    "Antonio Rukavina"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Rukavina"
+    ]
+   ],
+   "photoKey": "antoniorukavina186020101",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Rukavina\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "435 x 585: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:47:12.890Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:46:11.990Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 0,
+  "best": "Antonio Rukavina 1860 2011 2.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q321567 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:44:58.028Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"antonio rukavina\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:04:50.629Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:40.755Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 12,
+  "removed": {
+   "already in his lists": 9,
+   "under 400 px, or very wide": 1,
+   "face: soft or blurred face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:17:34.077Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:39:55.223Z"
+ }
+}

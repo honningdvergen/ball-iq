@@ -1,0 +1,159 @@
+{
+ "id": "Q554513",
+ "name": "Patrick Herrmann",
+ "era": "playing now",
+ "rank": 4848,
+ "category": "Patrick Herrmann",
+ "categoriesOnRecord": [
+  "Patrick Herrmann"
+ ],
+ "p18": [
+  "Patrickherrmann.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Patrick Herrmann"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "2022128172107 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2165 - B70I8276 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128172107 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2165 - B70I8276.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128172112 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2171 - B70I8282.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:50:03.974Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:27:23.488Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Patrick Herrmann (cropped).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Patrick Herrmann (footballer, born 1988)\")"
+  ],
+  [
+   "Patrick Herrmann.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Patrick Herrmann (footballer, born 1988)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"patrick herrmann\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 1,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:19:34.977Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:49.129Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 4,
+  "removed": {
+   "already in his lists": 3,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:17:58.652Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "playing now, and not dated 2020 or later": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:29:49.164Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q554513 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:54:49.171Z"
+ }
+}

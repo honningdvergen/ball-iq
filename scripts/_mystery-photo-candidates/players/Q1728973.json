@@ -1,0 +1,282 @@
+{
+ "id": "Q1728973",
+ "name": "Stefan Šćepović",
+ "era": "playing now",
+ "rank": 5321,
+ "category": "Stefan Šćepović",
+ "categoriesOnRecord": [
+  "Stefan Šćepović"
+ ],
+ "p18": [
+  "Stefan Scepovic.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan Šćepović"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Stefan Scepovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Scepovic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Stefan_Scepovic.jpg/500px-Stefan_Scepovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2560,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Stefan_Scepovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Asturkian",
+   "date": "2017-12-03 21:27:24",
+   "object": "Stefan Scepovic",
+   "desc": "Stefan Šćepović, Serbian footballer.",
+   "cats": [
+    "Stefan Šćepović"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stefan Šćepović"
+    ]
+   ],
+   "photoKey": "stefanscepovic",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2560 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.116,
+     "sharp": 45,
+     "quality": null,
+     "lum": 100,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.3905973434448242,
+     "y": 0.24152664840221405,
+     "w": 0.10109543800354004,
+     "h": 0.1347750574350357,
+     "conf": 0.9291197657585144
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Stefan Scepovic (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Scepovic_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Stefan_Scepovic_%28cropped%29.jpg/500px-Stefan_Scepovic_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 1373,
+    "h": 1808,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Stefan_Scepovic_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Asturkian",
+   "date": "2017-12-03 21:27:24",
+   "object": "Stefan Scepovic (cropped)",
+   "desc": "Stefan Šćepović, Serbian footballer.",
+   "cats": [
+    "Stefan Šćepović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefan Šćepović"
+    ]
+   ],
+   "photoKey": "stefanscepovic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefan Šćepović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1373 x 1808: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.135,
+     "sharp": 154,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.30582767724990845,
+     "y": 0.18582087755203247,
+     "w": 0.1993774175643921,
+     "h": 0.15149575471878052,
+     "conf": 0.8215369582176208
+    },
+    "crop": {
+     "x": 0.1254,
+     "y": 0.0624,
+     "s": 0.4747,
+     "side": 652,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 10,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:55:46.778Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:39:00.176Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Stefan Scepovic (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stefan scepovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T06:25:17.008Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:16.959Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 9
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:50:32.124Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC Salzburg gegen Celtic Glasgow 25.JPG",
+   "depicts: also in a category of another player (\"Christoph Leitgeb in 2014\")",
+   ""
+  ],
+  [
+   "FC RBS gegen Celtic Glasgow 21.JPG",
+   "depicts: also in a category of another player (\"Aleksandar Tonev\")",
+   ""
+  ],
+  [
+   "FC Salzburg gegen Celtic Glasgow 29.JPG",
+   "depicts: also in a category of another player (\"Craig Gordon\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1728973 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "it depicts another player too": 5,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:56:53.205Z"
+ }
+}

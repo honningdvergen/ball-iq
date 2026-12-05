@@ -1,0 +1,462 @@
+{
+ "id": "Q311368",
+ "name": "Nikola Kalinić",
+ "era": "stopped in 2015 or later",
+ "rank": 959,
+ "category": "Nikola Kalinić",
+ "categoriesOnRecord": [
+  "Nikola Kalinić"
+ ],
+ "p18": [
+  "Nikola Kalinic 2.jpeg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nikola Kalinić"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Nikola Kalinic - Croatia vs. Portugal, 10th June 2013 (crop).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Nikola Kalinic - Croatia vs. Portugal, 10th June 2013.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nikola Kalinic 2.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Kalinic_2.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nikola_Kalinic_2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 439,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 439,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nikola_Kalinic_2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станислав Ведмидь",
+   "date": "2011-12-10",
+   "object": "Nikola Kalinic 2",
+   "desc": "Перед матчем с ФК \"Черноморец\"",
+   "cats": [
+    "2011-12-10 Dnipro Dnipropetrovsk vs Chornomorets Odesa",
+    "Nikola Kalinić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nikola Kalinić"
+    ]
+   ],
+   "photoKey": "nikolakalinic2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "439 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kalinich.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalinich.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kalinich.jpg/500px-Kalinich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 741,
+    "original": false
+   },
+   "original": {
+    "w": 675,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kalinich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Denos07",
+   "date": "2011-09-24",
+   "object": "Kalinich",
+   "desc": "Nikola kalinic",
+   "cats": [
+    "2011-09-24 Metalist Kharkiv vs Dnipro Dnipropetrovsk",
+    "Nikola Kalinić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Kalinić"
+    ]
+   ],
+   "photoKey": "kalinich",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Kalinić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "675 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.115,
+     "sharp": 100,
+     "quality": null,
+     "lum": 137,
+     "pitch": -13,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.4308682680130005,
+     "y": 0.1096634790301323,
+     "w": 0.11651474237442017,
+     "h": 0.07864782959222794,
+     "conf": 0.8617677092552185
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "AIK vs Dnipro Dnipropetrovsk 2012 27.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AIK_vs_Dnipro_Dnipropetrovsk_2012_27.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AIK_vs_Dnipro_Dnipropetrovsk_2012_27.jpg/500px-AIK_vs_Dnipro_Dnipropetrovsk_2012_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 623,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/AIK_vs_Dnipro_Dnipropetrovsk_2012_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "anders-h-foto",
+   "date": "2012-10-04 21:08:22",
+   "object": "AIK vs Dnipro Dnipropetrovsk 2012 27",
+   "desc": "2012–13 UEFA Europa League group stage game between AIK and Dnipro Dnipropetrovsk (2–3), Råsunda Stadium , Solna, Sweden",
+   "cats": [
+    "AIK v Dnipro Dnipropetrovsk, 4 October 2012"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "aikvsdniprodnipropetrovsk201227",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "623 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Dnipro Dnipropetrovsk v AIK, 6 December 2012 - 09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dnipro_Dnipropetrovsk_v_AIK,_6_December_2012_-_09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Dnipro_Dnipropetrovsk_v_AIK%2C_6_December_2012_-_09.jpg/500px-Dnipro_Dnipropetrovsk_v_AIK%2C_6_December_2012_-_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 436,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 698,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Dnipro_Dnipropetrovsk_v_AIK%2C_6_December_2012_-_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Stanislav Vedmid'",
+   "date": "2012-12-06",
+   "object": "Dnipro Dnipropetrovsk v AIK, 6 December 2012 - 09",
+   "desc": "Дніпро Днепропетровськ перед матчем з АІКом",
+   "cats": [
+    "Dnipro Dnipropetrovsk v AIK, 6 December 2012",
+    "Niklas Backman",
+    "Nikola Kalinić"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "dniprodnipropetrovskvaik6december201209",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 698: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:07:13.913Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311368 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 3
+  },
+  "added": 2,
+  "at": "2026-12-04T21:51:23.730Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:11:32.894Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Nikola Kalinić 33 - FB Dogus 20171219.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (5).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180126 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (3).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 Fenerbahçe Men's Basketball 20180209.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 33 Fenerbahçe Men's Basketball 20171219 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić 33 Fenerbahçe men's basketball Euroleague 20161201 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180126 (3).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180209.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180209 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (4).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (1).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić 33 Fenerbahçe men's basketball Euroleague 20161201.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180126.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 33 Fenerbahçe Men's Basketball 20171219.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nikola kalinic\" filetype:bitmap filew:>499"
+  ],
+  "found": 59,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: a joining word": 14,
+   "file name: another player's last name": 1,
+   "outside his category: no football word in its categories or text": 12,
+   "also in another person's category": 16,
+   "outside his category: his whole name not in its file name or title": 8,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:07:19.246Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:29:57.595Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 5,
+   "shown for another player": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:52:49.786Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 16,
+  "removed": {
+   "face: offCentre": 1,
+   "face: profile: not facing the camera": 8,
+   "below the top level (turn, tilt, sharpness or face size)": 3,
+   "face: more than one face": 2,
+   "face: soft or blurred face": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 16,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:45.429Z"
+ }
+}

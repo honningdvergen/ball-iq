@@ -1,0 +1,427 @@
+{
+ "id": "Q295265",
+ "name": "Sándor Kocsis",
+ "era": "everyone else",
+ "rank": 851,
+ "category": "Sándor Kocsis",
+ "categoriesOnRecord": [
+  "Sándor Kocsis"
+ ],
+ "p18": [
+  "Kocsis Sándor Fortepan 261526.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 2,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 4,
+  "licence or author": 10,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sándor Kocsis"
+   ],
+   "files": 23,
+   "skipped": [
+    [
+     "Grave of Sándor Kocsis",
+     "art or objects (\"grave\")"
+    ],
+    [
+     "Kocsis Sándor Sportközpont Ihász utcai sporttelep",
+     "its title does not name him"
+    ],
+    [
+     "Relief of Sándor Kocsis (Kálvária Square, Budapest)",
+     "its title could be a namesake"
+    ],
+    [
+     "Statue of Sándor Kocsis (Budapest)",
+     "its title could be a namesake"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Az Aranycsapat. Lóránt Gyula, Buzánszky Jenő, Hidegkúti Nándor, Kocsis Sándor, Zakariás József, Czibor Zoltán, Bozsik József, Budai II László, guggol- Lantos Mihály, Puskás Ferenc, Grosics Gyula. Fortepan 6671.jpg",
+   "another player's last name",
+   "lorant"
+  ],
+  [
+   "Az Aranycsapat. Lóránt Gyula, Buzánszky Jenő, Hidegkúti Nándor, Kocsis Sándor, Zakariás József, Czibor Zoltán, Bozsik József, Budai II László, guggol- Lantos Mihály, Puskás Ferenc, Grosics Gyula. Fortepan 6671 (cropped).jpg",
+   "another player's last name",
+   "lorant"
+  ],
+  [
+   "Stadio dei Centomila, December 12, 1956 AS Roma - Honvéd 3-2.jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "doubts": [
+  [
+   "Golden Team 1953.jpg",
+   "its text names another player",
+   "\"mihaly lantos\""
+  ],
+  [
+   "Stadio Olimpico, May 17, 1953, Italy - Hungary 0-3.jpg",
+   "depicts: also in a category of another player (\"Gyula Grosics\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sándor Kocsis ai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A1ndor_Kocsis_ai.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/S%C3%A1ndor_Kocsis_ai.jpg/500px-S%C3%A1ndor_Kocsis_ai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 548,
+    "h": 786,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/S%C3%A1ndor_Kocsis_ai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ANEFO",
+   "date": "1960-08-23",
+   "object": "Sándor Kocsis ai",
+   "desc": "Sándor Kocsis",
+   "cats": [
+    "Sándor Kocsis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sándor Kocsis"
+    ]
+   ],
+   "photoKey": "sandorkocsisai",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sándor Kocsis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "548 x 786: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 502,
+     "quality": null,
+     "lum": 135,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 358
+    },
+    "face": {
+     "x": 0.15941208600997925,
+     "y": 0.28334277868270874,
+     "w": 0.7160047888755798,
+     "h": 0.4994032382965088,
+     "conf": 0.824501633644104
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Aankomst elftal van Barcelona op Schiphol, De ex-Hongaar Sándor Kocsis, Bestanddeelnr 911-5238.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aankomst_elftal_van_Barcelona_op_Schiphol,_De_ex-Hongaar_S%C3%A1ndor_Kocsis,_Bestanddeelnr_911-5238.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Aankomst_elftal_van_Barcelona_op_Schiphol%2C_De_ex-Hongaar_S%C3%A1ndor_Kocsis%2C_Bestanddeelnr_911-5238.jpg/500px-Aankomst_elftal_van_Barcelona_op_Schiphol%2C_De_ex-Hongaar_S%C3%A1ndor_Kocsis%2C_Bestanddeelnr_911-5238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 622,
+    "original": false
+   },
+   "original": {
+    "w": 2654,
+    "h": 3304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Aankomst_elftal_van_Barcelona_op_Schiphol%2C_De_ex-Hongaar_S%C3%A1ndor_Kocsis%2C_Bestanddeelnr_911-5238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Joop van Bilsen for Anefo",
+   "date": "1960-08-23",
+   "object": "Aankomst elftal van Barcelona op Schiphol, De ex-Hongaar Sándor Kocsis, Bestanddeelnr 911-5238",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Aankomst elftal van Barcelona op Schiphol, De ex-Hongaar Sándor Kocsis Annotatie : Bijnaam: \"Het Gouden Hoofd\" Datum : 23 augustus 1960 Locatie : Schiphol Trefwoorden : vliegvelden, voetballers Persoonsnaam : Kocsis, Sándor Instellingsnaam : Schiphol Fotograaf : Bilsen, Joop van / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.04 Bestanddeelnummer : 911-5238",
+   "cats": [
+    "Photographs by Joop van Bilsen at Schiphol Airport (1960)",
+    "Sándor Kocsis",
+    "Vickers Viscount of KLM"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sándor Kocsis"
+    ]
+   ],
+   "photoKey": "aankomstelftalvanbarcelonaopschipholdeexhongaarsandorkocsisbestanddeelnr9115238",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sándor Kocsis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "2654 x 3304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0,
+     "sharp": 621,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.3241356611251831,
+     "y": 0.3082832992076874,
+     "w": 0.18332576751708984,
+     "h": 0.14733022451400757,
+     "conf": 0.8541160821914673
+    },
+    "crop": {
+     "x": 0.1962,
+     "y": 0.1882,
+     "s": 0.4365,
+     "side": 1158,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kocsis Sándor Fortepan 261526.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kocsis_S%C3%A1ndor_Fortepan_261526.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Kocsis_S%C3%A1ndor_Fortepan_261526.jpg/500px-Kocsis_S%C3%A1ndor_Fortepan_261526.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 5792,
+    "h": 8631,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Kocsis_S%C3%A1ndor_Fortepan_261526.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fortepan/Faragó György",
+   "date": "1954",
+   "object": "Kocsis Sándor Fortepan 261526",
+   "desc": "Kocsis Sándor, a Budapesti Honvéd SE csapatának labdarúgója",
+   "cats": [
+    "Hungary national football team 1954",
+    "Photographs by György Faragó",
+    "Sándor Kocsis"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "kocsissandorfortepan261526",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1954, after he was 15",
+    "5792 x 8631: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.028,
+     "sharp": 771,
+     "quality": null,
+     "lum": 161,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 183
+    },
+    "face": {
+     "x": 0.28825050592422485,
+     "y": 0.23709633946418762,
+     "w": 0.3654748797416687,
+     "h": 0.24528729915618896,
+     "conf": 0.9141325950622559
+    },
+    "crop": {
+     "x": 0.0244,
+     "y": 0.0371,
+     "s": 0.8702,
+     "side": 5040,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:02:37.948Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q295265 filetype:bitmap filew:>499",
+  "found": 19,
+  "removed": {
+   "it depicts another player too": 12,
+   "already in his list, or already set aside there": 5,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:44:49.677Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:09:17.129Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "Kocsis Sándor Fortepan 261526.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sandor kocsis\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "art, by its name": 9,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 6,
+   "licence or author": 10,
+   "art, by its text or categories": 5,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:00:37.044Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:57.121Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 23,
+  "removed": {
+   "already in his lists": 8,
+   "also in another person's category": 2,
+   "licence or author": 10,
+   "under 400 px, or very wide": 2,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:49:45.802Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:29:39.084Z"
+ }
+}

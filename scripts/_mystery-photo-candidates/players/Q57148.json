@@ -1,0 +1,563 @@
+{
+ "id": "Q57148",
+ "name": "Cacau",
+ "era": "stopped in 2015 or later",
+ "rank": 366,
+ "category": "Cacau (footballer)",
+ "categoriesOnRecord": [
+  "Cacau (footballer)"
+ ],
+ "p18": [
+  "Werkstattreihe gemeinsam für ein starkes Deutschland, Köln-3523.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cacau (footballer)"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "doubts": [
+  [
+   "Werkstattreihe gemeinsam für ein starkes Deutschland, Köln-3523.jpg",
+   "description: another player's last name",
+   "barreto"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cacau (4764584740).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cacau_(4764584740).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cacau_%284764584740%29.jpg/500px-Cacau_%284764584740%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Cacau_%284764584740%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Christliches Medienmagazin pro",
+   "date": "2007-05-22 11:46",
+   "object": "Cacau (4764584740)",
+   "desc": "Der Fußballer Cacau bei der Verleihung des Medienpreises \"Goldener Kompass\" am 24. Mai 2007",
+   "cats": [
+    "Cacau (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cacau (footballer)"
+    ]
+   ],
+   "photoKey": "cacau4764584740",
+   "photoNumber": "4764584740",
+   "passed": [
+    "in his own category \"Cacau (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2000 x 3008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 413,
+     "quality": null,
+     "lum": 131,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 499
+    },
+    "face": {
+     "x": 0,
+     "y": 0.23328648507595062,
+     "w": 0.9972513914108276,
+     "h": 0.6630399823188782,
+     "conf": 0.8600876927375793
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Cacau (4764590354).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cacau_(4764590354).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Cacau_%284764590354%29.jpg/500px-Cacau_%284764590354%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Cacau_%284764590354%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Christliches Medienmagazin pro",
+   "date": "2007-05-22 11:57",
+   "object": "Cacau (4764590354)",
+   "desc": "Der Fußballer Cacau bei der Verleihung des Medienpreises \"Goldener Kompass\" am 24. Mai 2007",
+   "cats": [
+    "Cacau (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cacau (footballer)"
+    ]
+   ],
+   "photoKey": "cacau4764590354",
+   "photoNumber": "4764590354",
+   "passed": [
+    "in his own category \"Cacau (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.206,
+     "sharp": 902,
+     "quality": null,
+     "lum": 138,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 183
+    },
+    "face": {
+     "x": 0.2767161726951599,
+     "y": 0.19822150468826294,
+     "w": 0.3651673197746277,
+     "h": 0.5501174330711365,
+     "conf": 0.8443902730941772
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Cacau Meisterfeier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cacau_Meisterfeier.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cacau_Meisterfeier.jpg/500px-Cacau_Meisterfeier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Cacau_Meisterfeier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Stefan Baudy from Stuttgart, Germany http://bast-photo.com/",
+   "date": "2007-05-27 14:16",
+   "object": "Cacau Meisterfeier",
+   "desc": "Cacau bei der Meisterschaftsfeier des VfB Stuttgart.",
+   "cats": [
+    "Cacau (footballer)",
+    "Players of VfB Stuttgart 2006/2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cacau (footballer)"
+    ]
+   ],
+   "photoKey": "cacaumeisterfeier",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cacau (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 650,
+     "quality": null,
+     "lum": 97,
+     "faceShare": 0.421,
+     "pitch": 40,
+     "faces": 1,
+     "facePx": 140
+    },
+    "face": {
+     "x": 0.34242600202560425,
+     "y": 0.40106579661369324,
+     "w": 0.2801855802536011,
+     "h": 0.42195644974708557,
+     "conf": 0.6707413792610168
+    },
+    "crop": {
+     "x": 0.1004,
+     "y": 0,
+     "s": 0.6649,
+     "side": 2000,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Cacau 2011 VfB Stuttgart.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cacau_2011_VfB_Stuttgart.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Cacau_2011_VfB_Stuttgart.jpg/500px-Cacau_2011_VfB_Stuttgart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 672,
+    "h": 892,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Cacau_2011_VfB_Stuttgart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franconia",
+   "date": "2011-10-22",
+   "object": "Cacau 2011 VfB Stuttgart",
+   "desc": "Cacau, football player for German side VfB Stuttgart, 2011/12 season",
+   "cats": [
+    "Cacau (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cacau (footballer)"
+    ]
+   ],
+   "photoKey": "cacau2011vfbstuttgart",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cacau (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "672 x 892: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.466,
+     "sharp": 177,
+     "quality": null,
+     "lum": 108,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.37719693779945374,
+     "y": 0.2499638795852661,
+     "w": 0.1651040017604828,
+     "h": 0.12434479594230652,
+     "conf": 0.8395377993583679
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Cacau 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cacau_2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Cacau_2007.jpg/500px-Cacau_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Cacau_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Christliches Medienmagazin pro",
+   "date": "2007-05-24",
+   "object": "Cacau 2007",
+   "desc": "Der Fußballer Cacau bei der Verleihung des Medienpreises „Goldener Kompass“ am 24. Mai 2007.",
+   "cats": [
+    "Cacau (footballer)",
+    "Players of VfB Stuttgart 2006/2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cacau (footballer)"
+    ]
+   ],
+   "photoKey": "cacau2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cacau (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.295,
+     "sharp": 639,
+     "quality": null,
+     "lum": 126,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.3939080238342285,
+     "y": 0.2187642753124237,
+     "w": 0.4286814332008362,
+     "h": 0.6455777883529663,
+     "conf": 0.6087764501571655
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Cacau 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cacau_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Cacau_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Cacau_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2011-11-10",
+   "object": "Cacau 2011",
+   "desc": "Украина - Германия. Накануне.",
+   "cats": [
+    "2011-11-10 Germany national football team open training",
+    "Cacau (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cacau (footballer)"
+    ]
+   ],
+   "photoKey": "cacau2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cacau (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "465 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:37:44.991Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:52:41.266Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Cacau Meisterfeier.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"cacau\" filetype:bitmap filew:>499"
+  ],
+  "found": 190,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's last name": 10,
+   "file name: a joining word": 10,
+   "art, by its name": 3,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 131,
+   "art, by its text or categories": 13,
+   "licence or author": 5,
+   "under 400 px, or very wide": 10,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:05:46.152Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:13.345Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 6,
+  "listed": 9,
+  "removed": {
+   "already in his lists": 6,
+   "under 400 px, or very wide": 2,
+   "passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:49:40.874Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:52.945Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q57148 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T21:21:36.528Z"
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "id": "Q23899393",
+ "name": "Manuel Locatelli",
+ "era": "playing now",
+ "rank": 925,
+ "category": "Manuel Locatelli",
+ "categoriesOnRecord": [
+  "Manuel Locatelli"
+ ],
+ "p18": [
+  "MANUEL LOCATELLI - ZENIT vs JUVENTUS.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Locatelli"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 08.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 34 (Manuel Locatelli).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 34.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "MANUEL LOCATELLI - ZENIT vs JUVENTUS.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 14.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Locatelli Nazionale 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Locatelli_Nazionale_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Locatelli_Nazionale_2021.jpg/500px-Locatelli_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 438,
+    "original": false
+   },
+   "original": {
+    "w": 2549,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Locatelli_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 22:12:54",
+   "object": "Locatelli Nazionale 2021",
+   "desc": "Giocatore Manuel Locatelli alla semifinale di UEFA Nations League 2021 Italia-Spagna.",
+   "cats": [
+    "Italy - Spain, 6 October 2021 (Italy national association football team)",
+    "Manuel Locatelli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Locatelli"
+    ]
+   ],
+   "photoKey": "locatellinazionale2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Locatelli\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2549 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 4,
+     "quality": null,
+     "lum": 75,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 25
+    },
+    "face": {
+     "x": 0.3976103663444519,
+     "y": 0.28439241647720337,
+     "w": 0.050375908613204956,
+     "h": 0.05752229690551758,
+     "conf": 0.803297758102417
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:43:03.164Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:59:23.068Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"manuel locatelli\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-03T19:13:58.576Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 7,
+  "removed": {
+   "file name: a joining word": 5,
+   "already in his lists": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:55:58.145Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:15.338Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q23899393 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:48:24.830Z"
+ }
+}

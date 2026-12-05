@@ -1,0 +1,554 @@
+{
+ "id": "Q39082413",
+ "name": "Lukas Nmecha",
+ "era": "playing now",
+ "rank": 6266,
+ "category": "Lukas Nmecha",
+ "categoriesOnRecord": [
+  "Lukas Nmecha"
+ ],
+ "p18": [
+  "Youth League FC Salzburg gegen Manchester City FC (8. Februar 2017) 01.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 10,
+  "under 400 px, or very wide": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lukas Nmecha"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Daniel James, Lukas Nmecha, Brenden Aaronson and Anton Stach 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gabriel Gudmundsson and Lukas Nmecha 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gabriel Gudmundsson and Lukas Nmecha 13092025 (2).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Youth League FC Salzburg gegen Manchester City FC (8. Februar 2017) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(8._Februar_2017)_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%288._Februar_2017%29_01.jpg/500px-Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%288._Februar_2017%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 1523,
+    "h": 2017,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%288._Februar_2017%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 21:10:59",
+   "object": "Youth League FC Salzburg gegen Manchester City FC (8. Februar 2017) 01",
+   "desc": "UEFA Youth League Play off match. Lukas Nmecha",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Lukas Nmecha"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "youthleaguefcsalzburggegenmanchestercityfc8februar201701",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1523 x 2017: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 22,
+     "eyes": 2,
+     "noseOffset": 0.194,
+     "sharp": 53,
+     "quality": null,
+     "lum": 81,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.43238508701324463,
+     "y": 0.09936340898275375,
+     "w": 0.1065782904624939,
+     "h": 0.08052139729261398,
+     "conf": 0.7797143459320068
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Lukas Nmecha 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Nmecha_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lukas_Nmecha_13092025_%281%29.jpg/500px-Lukas_Nmecha_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 870,
+    "original": false
+   },
+   "original": {
+    "w": 1489,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Lukas_Nmecha_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:50:18",
+   "object": "Lukas Nmecha 13092025 (1)",
+   "desc": "Lukas Nmecha arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Lukas Nmecha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "lukasnmecha130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1489 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.309,
+     "sharp": 221,
+     "quality": null,
+     "lum": 98,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.7079819440841675,
+     "y": 0.13250002264976501,
+     "w": 0.1308746337890625,
+     "h": 0.07524719834327698,
+     "conf": 0.8649574518203735
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Lukas Nmecha 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Nmecha_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lukas_Nmecha_13092025_%282%29.jpg/500px-Lukas_Nmecha_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 535,
+    "original": false
+   },
+   "original": {
+    "w": 1688,
+    "h": 1805,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Lukas_Nmecha_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:48:01",
+   "object": "Lukas Nmecha 13092025 (2)",
+   "desc": "Lukas Nmecha training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Lukas Nmecha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "lukasnmecha130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1688 x 1805: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.41,
+     "sharp": 254,
+     "quality": null,
+     "lum": 126,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.5692519545555115,
+     "y": 0.09919825196266174,
+     "w": 0.11991983652114868,
+     "h": 0.11207851767539978,
+     "conf": 0.8569828867912292
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Lukas Nmecha 13092025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Nmecha_13092025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Lukas_Nmecha_13092025_%283%29.jpg/500px-Lukas_Nmecha_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 3597,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Lukas_Nmecha_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 18:01:36",
+   "object": "Lukas Nmecha 13092025 (3)",
+   "desc": "Lukas Nmecha signing autographs after the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Lukas Nmecha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "lukasnmecha130920253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3597 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.425,
+     "sharp": 35,
+     "quality": null,
+     "lum": 88,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.1552686095237732,
+     "y": 0.25165945291519165,
+     "w": 0.0712202787399292,
+     "h": 0.09891071915626526,
+     "conf": 0.9075827598571777
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Lukas Nmecha 13092025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Nmecha_13092025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Lukas_Nmecha_13092025_%284%29.jpg/500px-Lukas_Nmecha_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 444,
+    "original": false
+   },
+   "original": {
+    "w": 2918,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lukas_Nmecha_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 18:01:37",
+   "object": "Lukas Nmecha 13092025 (4)",
+   "desc": "Lukas Nmecha signing autographs after the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Lukas Nmecha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lukas Nmecha"
+    ]
+   ],
+   "photoKey": "lukasnmecha130920254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lukas Nmecha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2918 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.417,
+     "sharp": 56,
+     "quality": null,
+     "lum": 87,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.4169439673423767,
+     "y": 0.28829506039619446,
+     "w": 0.09316837787628174,
+     "h": 0.10496297478675842,
+     "conf": 0.8732157945632935
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 95.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_VfL_Wolfsburg_(CL-Gruppenphase_20._Oktober_2021)_95.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_95.jpg/500px-FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1996,
+    "h": 1334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-10-20 19:18:16",
+   "object": "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 95",
+   "desc": "3. Runde Gruppenphase 2021/22",
+   "cats": [
+    "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021)",
+    "Lukas Nmecha"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenvflwolfsburgclgruppenphase20oktober202195",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1996 x 1334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T00:00:54.907Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lukas nmecha\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 10,
+   "under 400 px, or very wide": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T06:32:03.027Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:52.255Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 26,
+  "removed": {
+   "already in his lists": 8,
+   "also in another person's category": 9,
+   "under 400 px, or very wide": 8,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:57:11.267Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 73.jpg",
+   "depicts: also in a category of another player (\"Aster Vranckx\")",
+   ""
+  ],
+  [
+   "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 105.jpg",
+   "depicts: also in a category of another player (\"Maximilian Wöber in 2021\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q39082413 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "it depicts another player too": 5,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:00:51.244Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:39:24.955Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

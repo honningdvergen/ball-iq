@@ -1,0 +1,314 @@
+{
+ "id": "Q29558961",
+ "name": "Manuel Lazzari",
+ "era": "everyone else",
+ "rank": 8828,
+ "category": "Manuel Lazzari",
+ "categoriesOnRecord": [
+  "Manuel Lazzari"
+ ],
+ "p18": [
+  "Manuel Lazzari02 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 16,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Lazzari"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "Alessandro Bellemo e Manuel Lazzari.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "CFR Cluj - Lazio 0-0 (52708190375) (Lazio Players) (Luis Alberto).png",
+   "another player's whole name",
+   "luis alberto"
+  ],
+  [
+   "CFR Cluj - Lazio 0-0 (52708190375) (Luis Alberto).png",
+   "another player's whole name",
+   "luis alberto"
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 005.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 035.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 041.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 048.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Manuel Lazzari02 (cropped).jpg",
+   "description: another player's last name",
+   "meazza"
+  ],
+  [
+   "Manuel Lazzari02.jpg",
+   "description: another player's last name",
+   "meazza"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Manuel Lazzari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Lazzari.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Manuel_Lazzari.jpg/500px-Manuel_Lazzari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Manuel_Lazzari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-08-31 09:30:55",
+   "object": "Manuel Lazzari",
+   "desc": "Manuel Lazzari",
+   "cats": [
+    "Manuel Lazzari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Lazzari"
+    ]
+   ],
+   "photoKey": "manuellazzari",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Lazzari\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 53,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.425,
+     "sharp": 15,
+     "quality": null,
+     "lum": 126,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.519584596157074,
+     "y": 0.2548220753669739,
+     "w": 0.051590800285339355,
+     "h": 0.06877028942108154,
+     "conf": 0.7791541218757629
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Manuel Lazzari01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Lazzari01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Manuel_Lazzari01.jpg/500px-Manuel_Lazzari01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Manuel_Lazzari01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-09-05 14:26:59",
+   "object": "Manuel Lazzari01",
+   "desc": "Manuel Lazzari giocatore della Spal",
+   "cats": [
+    "Manuel Lazzari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Lazzari"
+    ]
+   ],
+   "photoKey": "manuellazzari01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Lazzari\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:43:14.211Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:34:36.514Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"manuel lazzari\" filetype:bitmap filew:>499"
+  ],
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 15,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:27:51.255Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:43:16.540Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:39:34.417Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 28,
+  "removed": {
+   "already in his lists": 11,
+   "also in another person's category": 14,
+   "under 400 px, or very wide": 1,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:25:26.881Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q29558961 filetype:bitmap filew:>499",
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 15,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:21:08.206Z"
+ }
+}

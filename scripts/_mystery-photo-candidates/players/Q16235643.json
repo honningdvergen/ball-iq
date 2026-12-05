@@ -1,0 +1,481 @@
+{
+ "id": "Q16235643",
+ "name": "Tyrone Mings",
+ "era": "playing now",
+ "rank": 2657,
+ "category": "Tyrone Mings",
+ "categoriesOnRecord": [
+  "Tyrone Mings"
+ ],
+ "p18": [
+  "Tyrone Mings at 2026 SXSW London.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 12,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "file name: another player's last name": 4,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tyrone Mings"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "-2019-10-05 Carrow Road, Norwich city V Aston Villa, (score 1-5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Danny Ings 2021 (cropped).jpg",
+   "another player's whole name",
+   "danny ings"
+  ],
+  [
+   "Free kick wall with man on ground Manchester United v Aston Villa, 25 Septemxber 2021 (13) (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Issa Diop and Kevin Mbabu.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (11).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (32).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (37).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (39).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (40) (cropped).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (40).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (45).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (03).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (29).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (31).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (42).JPG",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tyrone Mings at 2026 SXSW London.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tyrone_Mings_at_2026_SXSW_London.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Tyrone_Mings_at_2026_SXSW_London.jpg/500px-Tyrone_Mings_at_2026_SXSW_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 4299,
+    "h": 5732,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Tyrone_Mings_at_2026_SXSW_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "DavidPMaynard",
+   "date": "2026-06-04 15:56:59",
+   "object": "Tyrone Mings at 2026 SXSW London",
+   "desc": "Tyrone Mings, English footballer, at the SXSW London festival hosted in London, England during June 2026.",
+   "cats": [
+    "People at South by Southwest London 2026",
+    "Photographs by David Maynard",
+    "Tyrone Mings"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tyrone Mings"
+    ]
+   ],
+   "photoKey": "tyronemingsat2026sxswlondon",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4299 x 5732: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -14,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.173,
+     "sharp": 1719,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 165
+    },
+    "face": {
+     "x": 0.3405296206474304,
+     "y": 0.24854806065559387,
+     "w": 0.33068346977233887,
+     "h": 0.24786999821662903,
+     "conf": 0.874288022518158
+    },
+    "crop": {
+     "x": 0.1532,
+     "y": 0.0462,
+     "s": 0.7873,
+     "side": 3385,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 76,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Tyrone Mings 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tyrone_Mings_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Tyrone_Mings_2014.jpg/500px-Tyrone_Mings_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 732,
+    "original": false
+   },
+   "original": {
+    "w": 812,
+    "h": 1188,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Tyrone_Mings_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2014-10-21 20:06",
+   "object": "Tyrone Mings 2014",
+   "desc": "Tyrone Mings playing for Ipswich Town",
+   "cats": [
+    "Tyrone Mings"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tyrone Mings"
+    ]
+   ],
+   "photoKey": "tyronemings2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tyrone Mings\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "812 x 1188: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 14,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.119,
+     "sharp": 1331,
+     "quality": null,
+     "lum": 80,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.39117807149887085,
+     "y": 0.10925667732954025,
+     "w": 0.18768829107284546,
+     "h": 0.12820658087730408,
+     "conf": 0.9025631546974182
+    },
+    "crop": {
+     "x": 0.2387,
+     "y": 0.0046,
+     "s": 0.4469,
+     "side": 363,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Tyrone Mings.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tyrone_Mings.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tyrone_Mings.jpg/500px-Tyrone_Mings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6960,
+    "h": 4640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tyrone_Mings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Amy Martin Photography",
+   "date": "2026-06-04 15:56:48",
+   "object": "Tyrone Mings",
+   "desc": "Tyrone Mings at SXSW London 2026",
+   "cats": [
+    "People at South by Southwest London 2026",
+    "Tyrone Mings"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tyrone Mings"
+    ]
+   ],
+   "photoKey": "tyronemings",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tyrone Mings\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "6960 x 4640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -39,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.461,
+     "sharp": 814,
+     "quality": null,
+     "lum": 113,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.3589858412742615,
+     "y": 0.14817732572555542,
+     "w": 0.16307538747787476,
+     "h": 0.24485263228416443,
+     "conf": 0.801134467124939
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Tyrone Mings at SXSW London 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tyrone_Mings_at_SXSW_London_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Tyrone_Mings_at_SXSW_London_2026.jpg/500px-Tyrone_Mings_at_SXSW_London_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Tyrone_Mings_at_SXSW_London_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Photographer.JuliaMustard",
+   "date": "2026-06-04",
+   "object": "Tyrone Mings at SXSW London 2026",
+   "desc": "Tyrone Mings at SXSW London 2026",
+   "cats": [
+    "People at South by Southwest London 2026",
+    "Tyrone Mings"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tyrone Mings"
+    ]
+   ],
+   "photoKey": "tyronemingsatsxswlondon2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tyrone Mings\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.335,
+     "sharp": 1424,
+     "quality": null,
+     "lum": 104,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 108
+    },
+    "face": {
+     "x": 0.3341793119907379,
+     "y": 0.18587669730186462,
+     "w": 0.2165222465991974,
+     "h": 0.21650826930999756,
+     "conf": 0.9183763265609741
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:22:48.144Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:26:41.854Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Tyrone Mings at 2026 SXSW London.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:35:09.982Z"
+ }
+}

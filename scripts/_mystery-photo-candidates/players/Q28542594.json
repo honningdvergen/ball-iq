@@ -1,0 +1,543 @@
+{
+ "id": "Q28542594",
+ "name": "Martin Hongla",
+ "era": "playing now",
+ "rank": 7329,
+ "category": "Martin Hongla",
+ "categoriesOnRecord": [
+  "Martin Hongla"
+ ],
+ "p18": [
+  "Martin Hongla.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 25,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 19
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Martin Hongla"
+   ],
+   "files": 49,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 49,
+ "someoneElse": [
+  [
+   "1-2 finale Cameroun vs Egypte-10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1-2 finale Cameroun vs Egypte-11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1-2 finale Cameroun vs Egypte-14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1-2 finale Cameroun vs Egypte-15.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1-2 finale Cameroun vs Egypte-18.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1-2 finale Cameroun vs Egypte-19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1-2 finale Cameroun vs Egypte-29.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1-2 finale Cameroun vs Egypte-30.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-103.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-104.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-121.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-18.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-26.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-31.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-32.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-33.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-34.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-37.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-38.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-98.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroon Vs Ethiopia-99.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cameroun vs Comores.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joueurs et remplaçants en fin de match.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Jérome Onguéné.jpg",
+   "another player's last name",
+   "jerome"
+  ],
+  [
+   "Match Camr vs Comr.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Onze entrant Macth Cameroun vs Comores.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Martin Hongla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Hongla.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Martin_Hongla.jpg/500px-Martin_Hongla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 546,
+    "original": false
+   },
+   "original": {
+    "w": 916,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Martin_Hongla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-01-24",
+   "object": "Martin Hongla",
+   "desc": "Cmr vs Comr",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Martin Hongla"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Martin Hongla"
+    ]
+   ],
+   "photoKey": "martinhongla",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "916 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.066,
+     "sharp": 1286,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.3604148328304291,
+     "y": 0.1083296686410904,
+     "w": 0.21196767687797546,
+     "h": 0.19411607086658478,
+     "conf": 0.7217273116111755
+    },
+    "crop": {
+     "x": 0.2007,
+     "y": 0,
+     "s": 0.5047,
+     "side": 462,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Martin Hongla, 2022 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Hongla,_2022_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Martin_Hongla%2C_2022_%28cropped%29.jpg/500px-Martin_Hongla%2C_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 565,
+    "original": false
+   },
+   "original": {
+    "w": 2602,
+    "h": 2939,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Martin_Hongla%2C_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-01-24",
+   "object": "Martin Hongla, 2022 (cropped)",
+   "desc": "22-12-1997 Fc Red Buull Salzburg (Aut)",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Martin Hongla"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Hongla"
+    ]
+   ],
+   "photoKey": "martinhongla2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Hongla\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2602 x 2939: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.064,
+     "sharp": 1910,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.3374350666999817,
+     "y": 0.15308065712451935,
+     "w": 0.3501063585281372,
+     "h": 0.30983203649520874,
+     "conf": 0.7370984554290771
+    },
+    "crop": {
+     "x": 0.0729,
+     "y": 0,
+     "s": 0.8336,
+     "side": 2169,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 86,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Martin Hongla2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Hongla2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Martin_Hongla2022.jpg/500px-Martin_Hongla2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2602,
+    "h": 3903,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Martin_Hongla2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-01-24",
+   "object": "Martin Hongla2022",
+   "desc": "Martin Hongla vs. Comores 2022",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Martin Hongla"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Hongla"
+    ]
+   ],
+   "photoKey": "martinhongla2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Hongla\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2602 x 3903: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 8,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 1933,
+     "quality": null,
+     "lum": 92,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.34352242946624756,
+     "y": 0.18878336250782013,
+     "w": 0.344765841960907,
+     "h": 0.22984041273593903,
+     "conf": 0.8803919553756714
+    },
+    "crop": {
+     "x": 0.0829,
+     "y": 0.0013,
+     "s": 0.8209,
+     "side": 2136,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 86,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Onguéné.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ongu%C3%A9n%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ongu%C3%A9n%C3%A9.jpg/500px-Ongu%C3%A9n%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1937,
+    "h": 2905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ongu%C3%A9n%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-01-24",
+   "object": "Onguéné",
+   "desc": "Martin Hongla",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Martin Hongla"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Martin Hongla"
+    ]
+   ],
+   "photoKey": "onguene",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Martin Hongla\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1937 x 2905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.026,
+     "sharp": 474,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.42,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.46679723262786865,
+     "y": 0.09435635805130005,
+     "w": 0.14465177059173584,
+     "h": 0.09643766283988953,
+     "conf": 0.8851844668388367
+    },
+    "crop": {
+     "x": 0.3636,
+     "y": 0.0157,
+     "s": 0.3444,
+     "side": 667,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 4
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T00:06:23.051Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:56:28.744Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 4,
+  "clean": 1,
+  "best": "Martin Hongla2022.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:24.908Z"
+ }
+}

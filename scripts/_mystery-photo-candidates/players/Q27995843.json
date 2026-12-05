@@ -1,0 +1,444 @@
+{
+ "id": "Q27995843",
+ "name": "Mark McKenzie",
+ "era": "playing now",
+ "rank": 5667,
+ "category": "Mark McKenzie",
+ "categoriesOnRecord": [
+  "Mark McKenzie"
+ ],
+ "p18": [
+  "Mark McKenzie USMNT v Belgium Mar 28 2026-53 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 5,
+  "description: another player's last name": 6,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mark McKenzie"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Charles De Ketelaere USMNT v Belgium Mar 28 2026-167.jpg",
+   "another player's whole name",
+   "charles de ketelaere"
+  ],
+  [
+   "Johnny Cardoso USMNT v Belgium Mar 28 2026-115.jpg",
+   "another player's whole name",
+   "johnny cardoso"
+  ],
+  [
+   "Jérémy Doku USMNT v Belgium Mar 28 2026-169.jpg",
+   "another player's whole name",
+   "jeremy doku"
+  ],
+  [
+   "Jérémy Doku USMNT v Belgium Mar 28 2026-171.jpg",
+   "another player's whole name",
+   "jeremy doku"
+  ],
+  [
+   "Loïs Openda USMNT v Belgium Mar 28 2026-204.jpg",
+   "another player's whole name",
+   "lois openda"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mark McKenzie USMNT v Belgium Mar 28 2026-228.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Mark McKenzie USMNT v Belgium Mar 28 2026-229.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Mark McKenzie USMNT v Belgium Mar 28 2026-234.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Mark McKenzie USMNT v Belgium Mar 28 2026-53 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Mark McKenzie USMNT v Belgium Mar 28 2026-53.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Mark McKenzie USMNT v Belgium Mar 28 2026-71.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mark McKenzie Belgium v USA 6 July 2026-279.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_McKenzie_Belgium_v_USA_6_July_2026-279.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mark_McKenzie_Belgium_v_USA_6_July_2026-279.jpg/500px-Mark_McKenzie_Belgium_v_USA_6_July_2026-279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Mark_McKenzie_Belgium_v_USA_6_July_2026-279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 22:10:17",
+   "object": "Mark McKenzie Belgium v USA 6 July 2026-279",
+   "desc": "Mark McKenzie during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Mark McKenzie",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark McKenzie"
+    ]
+   ],
+   "photoKey": "markmckenziebelgiumvusa6july2026279",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark McKenzie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.099,
+     "sharp": 1743,
+     "quality": null,
+     "lum": 147,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.3472314476966858,
+     "y": 0.14114025235176086,
+     "w": 0.2904229164123535,
+     "h": 0.1935947835445404,
+     "conf": 0.8657213449478149
+    },
+    "crop": {
+     "x": 0.1193,
+     "y": 0,
+     "s": 0.6915,
+     "side": 2305,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mark McKenzie Belgium v USA 6 July 2026-280.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_McKenzie_Belgium_v_USA_6_July_2026-280.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mark_McKenzie_Belgium_v_USA_6_July_2026-280.jpg/500px-Mark_McKenzie_Belgium_v_USA_6_July_2026-280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mark_McKenzie_Belgium_v_USA_6_July_2026-280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 22:10:20",
+   "object": "Mark McKenzie Belgium v USA 6 July 2026-280",
+   "desc": "Mark McKenzie during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Mark McKenzie",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark McKenzie"
+    ]
+   ],
+   "photoKey": "markmckenziebelgiumvusa6july2026280",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark McKenzie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.034,
+     "sharp": 1700,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 148
+    },
+    "face": {
+     "x": 0.35867899656295776,
+     "y": 0.12745700776576996,
+     "w": 0.2954738140106201,
+     "h": 0.19702781736850739,
+     "conf": 0.9040313363075256
+    },
+    "crop": {
+     "x": 0.1475,
+     "y": 0,
+     "s": 0.7035,
+     "side": 2345,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 91,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Mark McKenzie Philadelphia Union 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_McKenzie_Philadelphia_Union_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Mark_McKenzie_Philadelphia_Union_2019.jpg/500px-Mark_McKenzie_Philadelphia_Union_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1295,
+    "h": 1943,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mark_McKenzie_Philadelphia_Union_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Morgan Tencza",
+   "date": "2019-07-16 20:23:45",
+   "object": "Mark McKenzie Philadelphia Union 2019",
+   "desc": "Mark McKenzie playing for Philadelphia Union.",
+   "cats": [
+    "2019 Philadelphia Union season",
+    "Mark McKenzie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark McKenzie"
+    ]
+   ],
+   "photoKey": "markmckenziephiladelphiaunion2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark McKenzie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1295 x 1943: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.28,
+     "sharp": 216,
+     "quality": null,
+     "lum": 93,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.504435658454895,
+     "y": 0.0856957882642746,
+     "w": 0.1259492039680481,
+     "h": 0.08388106524944305,
+     "conf": 0.9397978186607361
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "MMcKenzie union profile02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MMcKenzie_union_profile02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/MMcKenzie_union_profile02.jpg/500px-MMcKenzie_union_profile02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4004,
+    "h": 2669,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/MMcKenzie_union_profile02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Morgan Tencza",
+   "date": "2019-07-16 20:23:45",
+   "object": "MMcKenzie union profile02",
+   "desc": "Mark McKenzie playing for Philadelphia Union.",
+   "cats": [
+    "2019 Philadelphia Union season",
+    "Mark McKenzie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark McKenzie"
+    ]
+   ],
+   "photoKey": "mmckenzieunionprofile02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark McKenzie\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4004 x 2669: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.231,
+     "sharp": 31,
+     "quality": null,
+     "lum": 89,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.5388301014900208,
+     "y": 0.19954177737236023,
+     "w": 0.04788404703140259,
+     "h": 0.07190883159637451,
+     "conf": 0.7824022173881531
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T02:33:16.591Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:30:35.684Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Mark McKenzie Belgium v USA 6 July 2026-280.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:43.062Z"
+ }
+}

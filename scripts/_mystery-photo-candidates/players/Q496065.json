@@ -1,0 +1,184 @@
+{
+ "id": "Q496065",
+ "name": "Jade North",
+ "era": "everyone else",
+ "rank": 2002,
+ "category": "Jade North",
+ "categoriesOnRecord": [
+  "Jade North"
+ ],
+ "p18": [
+  "JadeNorth.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jade North"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jade North-Australia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jade_North-Australia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Jade_North-Australia.jpg/500px-Jade_North-Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 675,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Jade_North-Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "9 October 2010",
+   "object": "Jade North-Australia",
+   "desc": "Jade North representing the Australian national football team against Paraguay at the Sydney Football Stadium.",
+   "cats": [
+    "Jade North"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jade North"
+    ]
+   ],
+   "photoKey": "jadenorthaustralia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jade North\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "675 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 53,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.44,
+     "sharp": 150,
+     "quality": null,
+     "lum": 99,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.5797646045684814,
+     "y": 0.09710907191038132,
+     "w": 0.11429113149642944,
+     "h": 0.09639158099889755,
+     "conf": 0.7935149073600769
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:05:33.764Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:04:26.015Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q496065 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:03:54.084Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jade north\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:25:23.899Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:36:01.138Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 3,
+  "removed": {
+   "already in his lists": 1,
+   "under 400 px, or very wide": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:27:05.536Z",
+  "sharpFloor": 300
+ }
+}

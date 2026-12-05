@@ -1,0 +1,138 @@
+{
+ "id": "Q154390",
+ "name": "Ricardo Costa",
+ "era": "stopped in 2015 or later",
+ "rank": 1958,
+ "category": "Ricardo Costa",
+ "categoriesOnRecord": [
+  "Ricardo Costa"
+ ],
+ "p18": [
+  "Ricardo Costa - Croatia vs. Portugal, 10th June 2013 (crop).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ricardo Costa"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Ivo Ilicevic (L), Ricardo Costa (R) - Croatia vs. Portugal, 10th June 2013.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ozil - Flickr - Jan S0L0 (1).jpg",
+   "another player's last name",
+   "ozil"
+  ],
+  [
+   "Red card shown to Ricardo Costa at Spain and Portugal match at the FIFA World Cup 2010.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ricardo Costa - Croatia vs. Portugal, 10th June 2013 (crop).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Costa - Croatia vs. Portugal, 10th June 2013 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Costa - Croatia vs. Portugal, 10th June 2013.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:02:55.708Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:00:54.277Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q154390 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T23:00:03.222Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ricardo costa\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's last name": 85,
+   "file name: a joining word": 13,
+   "file name: another player's whole name": 2,
+   "outside his category: no football word in its categories or text": 3,
+   "outside his category: his whole name not in its file name or title": 54,
+   "art, by its text or categories": 4,
+   "outside his category: no date, or a date outside his playing years": 18,
+   "under 400 px, or very wide": 15
+  },
+  "added": 0,
+  "at": "2026-12-05T02:18:50.951Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "file name: another player's last name": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:39.340Z"
+ }
+}

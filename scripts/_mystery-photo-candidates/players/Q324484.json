@@ -1,0 +1,154 @@
+{
+ "id": "Q324484",
+ "name": "Valeriy Lobanovskyi",
+ "era": "everyone else",
+ "rank": 1527,
+ "category": "Valeriy Lobanovskyi",
+ "categoriesOnRecord": [
+  "Valeriy Lobanovskyi"
+ ],
+ "p18": [
+  "Valeri Lobanovsky.jpg"
+ ],
+ "removed": {
+  "art, by its name": 3,
+  "file name: another player's last name": 1,
+  "not a picture": 3,
+  "shown for another player": 2,
+  "art, by its text or categories": 2,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Valeriy Lobanovskyi"
+   ],
+   "files": 17,
+   "skipped": [
+    [
+     "Grave of Valeriy Lobanovskyi",
+     "art or objects (\"grave\")"
+    ],
+    [
+     "Statue of Valeriy Lobanovskyi at Mykhaila Hrushevskoho Street, Kyiv",
+     "art or objects (\"statue\")"
+    ],
+    [
+     "Valeriy Lobanovskyi Memorial Day, 13 May 2015",
+     "art or objects (\"memorial\")"
+    ],
+    [
+     "Valeriy Lobanovskyi Memorial Tournament",
+     "art or objects (\"memorial\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Valeri Lobanovsky.jpg",
+   "another player's last name",
+   "valeri"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:33:04.678Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:35:20.545Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q324484 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "art, by its name": 3,
+   "no date, or a date outside his playing years": 2,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:27:23.943Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"valeriy lobanovskyi\" filetype:bitmap filew:>499"
+  ],
+  "found": 186,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "art, by its name": 3,
+   "file name: a joining word": 7,
+   "a scene, by its name": 7,
+   "shown for another player": 19,
+   "outside his category: his whole name not in its file name or title": 50,
+   "art, by its text or categories": 36,
+   "under 400 px, or very wide": 6,
+   "outside his category: no date, or a date outside his playing years": 57
+  },
+  "added": 0,
+  "at": "2026-12-05T01:43:23.705Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "art, by its name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:17.281Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "art, by its name": 3,
+   "already in his lists": 1,
+   "not a picture": 3,
+   "shown for another player": 2,
+   "art, by its text or categories": 2,
+   "dated outside his playing years ±1": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:08:49.973Z",
+  "sharpFloor": 300
+ }
+}

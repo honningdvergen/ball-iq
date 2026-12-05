@@ -1,0 +1,961 @@
+{
+ "id": "Q994561",
+ "name": "Jonas Hector",
+ "era": "stopped in 2015 or later",
+ "rank": 1022,
+ "category": "Jonas Hector",
+ "categoriesOnRecord": [
+  "Jonas Hector"
+ ],
+ "p18": [
+  "20180602 FIFA Friendly Match Austria vs. Germany Jonas Hector 850 0692.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 51,
+  "file name: a joining word": 3,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jonas Hector"
+   ],
+   "files": 69,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 69,
+ "someoneElse": [
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Jonas Hector 850 0692.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Siebenhandl Hector Lainer 850 1010.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Team Germany 850 0740.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Jonas Hector Germany Austria June 2018.jpg",
+   "its text names another player",
+   "\"manuel neuer\""
+  ],
+  [
+   "Empfang für den 1. FC Köln im Rathaus-8974.jpg",
+   "its text names another player",
+   "\"timo horn\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jonas Hector 1. FC Köln (25691776478).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas_Hector_1._FC_K%C3%B6ln_(25691776478).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Jonas_Hector_1._FC_K%C3%B6ln_%2825691776478%29.jpg/500px-Jonas_Hector_1._FC_K%C3%B6ln_%2825691776478%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3483,
+    "h": 5224,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Jonas_Hector_1._FC_K%C3%B6ln_%2825691776478%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2017-08-14 16:07",
+   "object": "Jonas Hector 1. FC Köln (25691776478)",
+   "desc": "Jonas Hector Nationalspieler 1. Fc Köln",
+   "cats": [
+    "Jonas Hector",
+    "Köln-Lindenthal (District)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonas Hector"
+    ]
+   ],
+   "photoKey": "jonashector1fckoln25691776478",
+   "photoNumber": "25691776478",
+   "passed": [
+    "in his own category \"Jonas Hector\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3483 x 5224: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 43,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.387,
+     "sharp": 210,
+     "quality": null,
+     "lum": 134,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.3858303427696228,
+     "y": 0.1600281149148941,
+     "w": 0.1059410572052002,
+     "h": 0.07063308358192444,
+     "conf": 0.7580898404121399
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Jonas Hector 1. FC Köln (33947835278).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas_Hector_1._FC_K%C3%B6ln_(33947835278).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Jonas_Hector_1._FC_K%C3%B6ln_%2833947835278%29.jpg/500px-Jonas_Hector_1._FC_K%C3%B6ln_%2833947835278%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2766,
+    "h": 4149,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Jonas_Hector_1._FC_K%C3%B6ln_%2833947835278%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 14:40",
+   "object": "Jonas Hector 1. FC Köln (33947835278)",
+   "desc": "Jonas Hector 1. FC Köln",
+   "cats": [
+    "Jonas Hector"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonas Hector"
+    ]
+   ],
+   "photoKey": "jonashector1fckoln33947835278",
+   "photoNumber": "33947835278",
+   "passed": [
+    "in his own category \"Jonas Hector\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2766 x 4149: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.1,
+     "sharp": 472,
+     "quality": null,
+     "lum": 200,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.2524225115776062,
+     "y": 0.23808516561985016,
+     "w": 0.23551267385482788,
+     "h": 0.15698380768299103,
+     "conf": 0.9295744299888611
+    },
+    "crop": {
+     "x": 0.1118,
+     "y": 0.11,
+     "s": 0.5607,
+     "side": 1551,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Jonas Hector Training 1. Fc Köln (25691763098).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas_Hector_Training_1._Fc_K%C3%B6ln_(25691763098).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Jonas_Hector_Training_1._Fc_K%C3%B6ln_%2825691763098%29.jpg/500px-Jonas_Hector_Training_1._Fc_K%C3%B6ln_%2825691763098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 815,
+    "original": false
+   },
+   "original": {
+    "w": 3423,
+    "h": 5578,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Jonas_Hector_Training_1._Fc_K%C3%B6ln_%2825691763098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2017-08-14 15:54",
+   "object": "Jonas Hector Training 1. Fc Köln (25691763098)",
+   "desc": "Jonas Hector Training 1. Fc Köln 1. Fc Köln",
+   "cats": [
+    "Association football training",
+    "Jonas Hector"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonas Hector"
+    ]
+   ],
+   "photoKey": "jonashectortraining1fckoln25691763098",
+   "photoNumber": "25691763098",
+   "passed": [
+    "in his own category \"Jonas Hector\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3423 x 5578: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "2017 Confederations Cup - Final - Jonas Hector (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederations_Cup_-_Final_-_Jonas_Hector_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2017_Confederations_Cup_-_Final_-_Jonas_Hector_%282%29.jpg/500px-2017_Confederations_Cup_-_Final_-_Jonas_Hector_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1130,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 2034,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/2017_Confederations_Cup_-_Final_-_Jonas_Hector_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Voltmetro",
+   "date": "2017-07-02 20:37:44",
+   "object": "2017 Confederations Cup - Final - Jonas Hector (2)",
+   "desc": "Финал Кубка конфедераций 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 16, Chile v Germany",
+    "Jonas Hector"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonas Hector"
+    ]
+   ],
+   "photoKey": "2017confederationscupfinaljonashector2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonas Hector\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "900 x 2034: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.483,
+     "sharp": 114,
+     "quality": null,
+     "lum": 133,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.3290214538574219,
+     "y": 0.06689862906932831,
+     "w": 0.18531829118728638,
+     "h": 0.08200794458389282,
+     "conf": 0.76365727186203
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "2017 Confederations Cup - Final - Jonas Hector (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederations_Cup_-_Final_-_Jonas_Hector_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/2017_Confederations_Cup_-_Final_-_Jonas_Hector_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 440,
+    "h": 1110,
+    "original": true
+   },
+   "original": {
+    "w": 440,
+    "h": 1110,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/2017_Confederations_Cup_-_Final_-_Jonas_Hector_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Voltmetro",
+   "date": "2017-07-02 23:29:12",
+   "object": "2017 Confederations Cup - Final - Jonas Hector (1)",
+   "desc": "Финал Кубка конфедераций 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 16, Chile v Germany",
+    "Jonas Hector"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonas Hector"
+    ]
+   ],
+   "photoKey": "2017confederationscupfinaljonashector1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonas Hector\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "440 x 1110: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Empfang für den 1. FC Köln im Rathaus-8975.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8975.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8975.jpg/500px-Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 570,
+    "original": false
+   },
+   "original": {
+    "w": 2267,
+    "h": 2584,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Raimond Spekking",
+   "date": "2014-05-13 16:01:56",
+   "object": "Empfang für den 1. FC Köln im Rathaus-8975",
+   "desc": "Empfang für den 1. FC Köln im Rathaus; Jonas Hector",
+   "cats": [
+    "Empfang für den 1. FC Köln im Rathaus",
+    "Jonas Hector"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonas Hector"
+    ]
+   ],
+   "photoKey": "empfangfurden1fckolnimrathaus8975",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonas Hector\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2267 x 2584: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.421,
+     "sharp": 361,
+     "quality": null,
+     "lum": 140,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 232
+    },
+    "face": {
+     "x": 0.24545511603355408,
+     "y": 0.23972387611865997,
+     "w": 0.46368929743766785,
+     "h": 0.4067315459251404,
+     "conf": 0.9051719903945923
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Jonas Hector 1. FC Köln (46908252525).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas_Hector_1._FC_K%C3%B6ln_(46908252525).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Jonas_Hector_1._FC_K%C3%B6ln_%2846908252525%29.jpg/500px-Jonas_Hector_1._FC_K%C3%B6ln_%2846908252525%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2766,
+    "h": 4149,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Jonas_Hector_1._FC_K%C3%B6ln_%2846908252525%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 14:40",
+   "object": "Jonas Hector 1. FC Köln (46908252525)",
+   "desc": "Jonas Hector.",
+   "cats": [
+    "Jonas Hector"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonas Hector"
+    ]
+   ],
+   "photoKey": "jonashector1fckoln46908252525",
+   "photoNumber": "46908252525",
+   "passed": [
+    "in his own category \"Jonas Hector\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2766 x 4149: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.1,
+     "sharp": 472,
+     "quality": null,
+     "lum": 200,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.2524225115776062,
+     "y": 0.23808516561985016,
+     "w": 0.23551267385482788,
+     "h": 0.15698380768299103,
+     "conf": 0.9295744299888611
+    },
+    "crop": {
+     "x": 0.1118,
+     "y": 0.11,
+     "s": 0.5607,
+     "side": 1551,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 3
+   }
+  },
+  {
+   "order": 8,
+   "file": "Jonas Hector 1. FC Köln (48569245266).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas_Hector_1._FC_K%C3%B6ln_(48569245266).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jonas_Hector_1._FC_K%C3%B6ln_%2848569245266%29.jpg/500px-Jonas_Hector_1._FC_K%C3%B6ln_%2848569245266%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2766,
+    "h": 4149,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Jonas_Hector_1._FC_K%C3%B6ln_%2848569245266%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 14:40",
+   "object": "Jonas Hector 1. FC Köln (48569245266)",
+   "desc": "1. FC Köln",
+   "cats": [
+    "Jonas Hector"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonas Hector"
+    ]
+   ],
+   "photoKey": "jonashector1fckoln48569245266",
+   "photoNumber": "48569245266",
+   "passed": [
+    "in his own category \"Jonas Hector\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2766 x 4149: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.093,
+     "sharp": 475,
+     "quality": null,
+     "lum": 200,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.2524335980415344,
+     "y": 0.23798881471157074,
+     "w": 0.23572403192520142,
+     "h": 0.157124862074852,
+     "conf": 0.930404007434845
+    },
+    "crop": {
+     "x": 0.1106,
+     "y": 0.1098,
+     "s": 0.5612,
+     "side": 1552,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
+  },
+  {
+   "order": 9,
+   "file": "Jonas Hector 1. Fc Köln (39532529562).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonas_Hector_1._Fc_K%C3%B6ln_(39532529562).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Jonas_Hector_1._Fc_K%C3%B6ln_%2839532529562%29.jpg/500px-Jonas_Hector_1._Fc_K%C3%B6ln_%2839532529562%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3721,
+    "h": 5581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Jonas_Hector_1._Fc_K%C3%B6ln_%2839532529562%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2017-08-14 16:06",
+   "object": "Jonas Hector 1. Fc Köln (39532529562)",
+   "desc": "Jonas Hector 1. Fc Köln 1. Fc Köln",
+   "cats": [
+    "Jonas Hector"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonas Hector"
+    ]
+   ],
+   "photoKey": "jonashector1fckoln39532529562",
+   "photoNumber": "39532529562",
+   "passed": [
+    "in his own category \"Jonas Hector\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3721 x 5581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 76,
+     "quality": null,
+     "lum": 123,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.542131245136261,
+     "y": 0.19511377811431885,
+     "w": 0.10516655445098877,
+     "h": 0.07012808322906494,
+     "conf": 0.8198512196540833
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2111 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-06-11_Fu%C3%9Fball,_M%C3%A4nner,_L%C3%A4nderspiel,_Deutschland-Estland_StP_2111_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2111_LR10_by_Stepro.jpg/500px-2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2111_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2111_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-06-11",
+   "object": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2111 LR10 by Stepro",
+   "desc": "UEFA Euro 2020 qualifier Germany-Estonia",
+   "cats": [
+    "Jonas Hector",
+    "UEFA Euro 2020 qualifier Germany-Estonia"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20190611fussballmannerlanderspieldeutschlandestlandstp2111lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3162 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2061 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-06-11_Fu%C3%9Fball,_M%C3%A4nner,_L%C3%A4nderspiel,_Deutschland-Estland_StP_2061_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2061_LR10_by_Stepro.jpg/500px-2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2061_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2061_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-06-11",
+   "object": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2061 LR10 by Stepro",
+   "desc": "UEFA Euro 2020 qualifier Germany-Estonia",
+   "cats": [
+    "Jonas Hector",
+    "UEFA Euro 2020 qualifier Germany-Estonia"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20190611fussballmannerlanderspieldeutschlandestlandstp2061lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3872 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2062 LR10 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-06-11_Fu%C3%9Fball,_M%C3%A4nner,_L%C3%A4nderspiel,_Deutschland-Estland_StP_2062_LR10_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2062_LR10_by_Stepro.jpg/500px-2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2062_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3873,
+    "h": 2582,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2062_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-06-11",
+   "object": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2062 LR10 by Stepro",
+   "desc": "UEFA Euro 2020 qualifier Germany-Estonia",
+   "cats": [
+    "Jonas Hector",
+    "UEFA Euro 2020 qualifier Germany-Estonia"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20190611fussballmannerlanderspieldeutschlandestlandstp2062lr10bystepro",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3873 x 2582: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:09:46.041Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q994561 filetype:bitmap filew:>499",
+  "found": 66,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "a scene, by its name": 38,
+   "it depicts another player too": 14
+  },
+  "added": 3,
+  "at": "2026-12-04T21:55:37.726Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:13:28.935Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 11,
+  "pass": 3,
+  "clean": 0,
+  "best": "Jonas Hector 1. FC Köln (48569245266).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jonas hector\" filetype:bitmap filew:>499"
+  ],
+  "found": 81,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "a scene, by its name": 51,
+   "file name: another player's whole name": 9,
+   "file name: a joining word": 2,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:12:31.048Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:30.568Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 69,
+  "removed": {
+   "already in his lists": 17,
+   "a scene, by its name": 51,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:53:55.783Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: offCentre": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:31:11.250Z"
+ }
+}

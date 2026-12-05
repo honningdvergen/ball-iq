@@ -1,0 +1,331 @@
+{
+ "id": "Q311586",
+ "name": "Lionel Scaloni",
+ "era": "stopped in 2015 or later",
+ "rank": 615,
+ "category": "Lionel Scaloni",
+ "categoriesOnRecord": [
+  "Lionel Scaloni"
+ ],
+ "p18": [
+  "Lionel Scaloni Argentina v Spain 19 July 2026-239 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lionel Scaloni"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "ECUADOR VS ARGENTINA (23773843528).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR VS ARGENTINA (37594550212).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lionel Scaloni 2022 vs Colombia.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lionel Scaloni.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lionel_Scaloni.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lionel_Scaloni.JPG/500px-Lionel_Scaloni.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1141,
+    "h": 1521,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Lionel_Scaloni.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ago76",
+   "date": "2014-04-05 09:51:45",
+   "object": "Lionel Scaloni",
+   "desc": "Lionel Scaloni, calciatore argentino",
+   "cats": [
+    "Lionel Scaloni"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lionel Scaloni"
+    ]
+   ],
+   "photoKey": "lionelscaloni",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lionel Scaloni\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1141 x 1521: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.387,
+     "sharp": 210,
+     "quality": null,
+     "lum": 114,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.2952094078063965,
+     "y": 0.14257410168647766,
+     "w": 0.201979398727417,
+     "h": 0.15135502815246582,
+     "conf": 0.8901777863502502
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Scaloni.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scaloni.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Scaloni.jpg/500px-Scaloni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 1469,
+    "h": 1729,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Scaloni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Romean2",
+   "date": "2016-08-21 16:28:38",
+   "object": "Scaloni",
+   "desc": "Leo Scaloni",
+   "cats": [
+    "Lionel Scaloni",
+    "Players of Deportivo de La Coruña",
+    "Portrait photographs of men"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "scaloni",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1469 x 1729: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 602,
+     "quality": null,
+     "lum": 102,
+     "pitch": 38,
+     "faces": 1,
+     "facePx": 240
+    },
+    "face": {
+     "x": 0.01334495097398758,
+     "y": 0.2863197922706604,
+     "w": 0.4808569550514221,
+     "h": 0.408922016620636,
+     "conf": 0.7269366979598999
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Homenajeascaloni.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Homenajeascaloni.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Homenajeascaloni.jpg/500px-Homenajeascaloni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Homenajeascaloni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jenócrates",
+   "date": "2008-11-05 01:40:09",
+   "object": "Homenajeascaloni",
+   "desc": "Homenaxe a Leo Scaloni en Riazor, Coruña, Galicia, España",
+   "cats": [
+    "Estadio de Riazor",
+    "Lionel Scaloni"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "homenajeascaloni",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:37:54.734Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lionel scaloni\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:00:49.800Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:18.875Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "already in his lists": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "dated outside his playing years ±1": 7,
+   "face: crop: face at the side edge": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:51:42.072Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311586 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T21:29:25.458Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:36.489Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

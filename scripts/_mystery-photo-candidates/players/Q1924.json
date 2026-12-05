@@ -1,0 +1,666 @@
+{
+ "id": "Q1924",
+ "name": "Steve Mandanda",
+ "era": "stopped in 2015 or later",
+ "rank": 584,
+ "category": "Steve Mandanda",
+ "categoriesOnRecord": [
+  "Steve Mandanda"
+ ],
+ "p18": [
+  "Steve Mandanda 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 5,
+  "file name: a joining word": 1,
+  "a scene, by its name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 3,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Steve Mandanda"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Antes del penalty a Cristiano Ronaldo.jpg",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "Celebration goal Ronaldo.jpg",
+   "another player's last name",
+   "ronaldo"
+  ],
+  [
+   "Eric Abidal & Steve Mandanda (France 2010).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 32.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 40.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Ocasion de Benzema.jpg",
+   "another player's last name",
+   "benzema"
+  ],
+  [
+   "Tacle Rodriguez Kaka.jpg",
+   "another player's last name",
+   "rodriguez"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Steve Mandanda 5307.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Mandanda_5307.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Steve_Mandanda_5307.jpg/500px-Steve_Mandanda_5307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 842,
+    "original": false
+   },
+   "original": {
+    "w": 1057,
+    "h": 1781,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Steve_Mandanda_5307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Steve Mandanda 5307",
+   "desc": "Steve Mandanda",
+   "cats": [
+    "Steve Mandanda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Mandanda"
+    ]
+   ],
+   "photoKey": "stevemandanda5307",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Mandanda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1057 x 1781: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 66,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.766,
+     "sharp": 66,
+     "quality": null,
+     "lum": 136,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.6271570324897766,
+     "y": 0.12396339327096939,
+     "w": 0.1048772931098938,
+     "h": 0.062312908470630646,
+     "conf": 0.8478718400001526
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Steve Mandanda-2009-10-12.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Mandanda-2009-10-12.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Steve_Mandanda-2009-10-12.JPG/500px-Steve_Mandanda-2009-10-12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1102,
+    "original": false
+   },
+   "original": {
+    "w": 692,
+    "h": 1525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Steve_Mandanda-2009-10-12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Steve_mandanda.JPG : Antares.37 derivative work: Mamad ( talk )",
+   "date": "2009-12-10 13:19",
+   "object": "Steve Mandanda-2009-10-12",
+   "desc": "Steve Mandanda à l'échauffement lors du match Stade rennais-Olympique de Marseille le 22/08/2009",
+   "cats": [
+    "Steve Mandanda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Mandanda"
+    ]
+   ],
+   "photoKey": "stevemandanda20091012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Mandanda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "692 x 1525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.27,
+     "sharp": 84,
+     "quality": null,
+     "lum": 145,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.4315698742866516,
+     "y": 0.0740855485200882,
+     "w": 0.1552290916442871,
+     "h": 0.0704185962677002,
+     "conf": 0.7914690375328064
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Steve Mandanda Strasbourg OM.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Mandanda_Strasbourg_OM.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Steve_Mandanda_Strasbourg_OM.jpg/500px-Steve_Mandanda_Strasbourg_OM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3840,
+    "h": 5120,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Steve_Mandanda_Strasbourg_OM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "FiReBlaZeFR",
+   "date": "2019-05-03 22:34:17",
+   "object": "Steve Mandanda Strasbourg OM",
+   "desc": "Mandanda",
+   "cats": [
+    "Steve Mandanda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Mandanda"
+    ]
+   ],
+   "photoKey": "stevemandandastrasbourgom",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Mandanda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3840 x 5120: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Steve Mandanda (Real Madrid-Olympique de Marseille).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Mandanda_(Real_Madrid-Olympique_de_Marseille).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Steve_Mandanda_%28Real_Madrid-Olympique_de_Marseille%29.jpg/500px-Steve_Mandanda_%28Real_Madrid-Olympique_de_Marseille%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 634,
+    "original": false
+   },
+   "original": {
+    "w": 602,
+    "h": 763,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Steve_Mandanda_%28Real_Madrid-Olympique_de_Marseille%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2009-09-30 22:23:00",
+   "object": "Steve Mandanda (Real Madrid-Olympique de Marseille)",
+   "desc": "Champions League Real Madrid 3 - O.Marsella 0 30/09/09 Steve Mandanda",
+   "cats": [
+    "Real Madrid v Olympique de Marseille, 30 September 2009",
+    "Steve Mandanda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Mandanda"
+    ]
+   ],
+   "photoKey": "stevemandandarealmadridolympiquedemarseille",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Mandanda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "602 x 763: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Steve mandanda.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_mandanda.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Steve_mandanda.JPG/500px-Steve_mandanda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Steve_mandanda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Antares.37",
+   "date": "2009-08-22",
+   "object": "Steve mandanda",
+   "desc": "steve mandanda à l'echauffement lors du match rennes-marseille le 22/08/2009",
+   "cats": [
+    "Stade rennais - Olympique de Marseille 2009.08.22",
+    "Steve Mandanda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Mandanda"
+    ]
+   ],
+   "photoKey": "stevemandanda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Mandanda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3456 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Steve Mandanda 5304.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Mandanda_5304.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Steve_Mandanda_5304.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 449,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 449,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Steve_Mandanda_5304.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Steve Mandanda 5304",
+   "desc": "Steve Mandanda",
+   "cats": [
+    "Steve Mandanda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Mandanda"
+    ]
+   ],
+   "photoKey": "stevemandanda5304",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Mandanda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "449 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Steve Mandanda 5312.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Mandanda_5312.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Steve_Mandanda_5312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 423,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 423,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Steve_Mandanda_5312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Steve Mandanda 5312",
+   "desc": "Steve Mandanda",
+   "cats": [
+    "Steve Mandanda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Mandanda"
+    ]
+   ],
+   "photoKey": "stevemandanda5312",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Mandanda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "423 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 8,
+   "file": "Steve Mandanda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Mandanda.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Steve_Mandanda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 406,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 406,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Steve_Mandanda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Steve Mandanda",
+   "desc": "Steve Mandanda",
+   "cats": [
+    "Steve Mandanda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Mandanda"
+    ]
+   ],
+   "photoKey": "stevemandanda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Mandanda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "406 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 9,
+   "file": "Steve Mandanda 5306.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Mandanda_5306.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Steve_Mandanda_5306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 467,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 467,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Steve_Mandanda_5306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Steve Mandanda 5306",
+   "desc": "Steve Mandanda",
+   "cats": [
+    "Steve Mandanda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Mandanda"
+    ]
+   ],
+   "photoKey": "stevemandanda5306",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Mandanda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "500 x 467: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-02T20:37:27.077Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:16:45.649Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"steve mandanda\" filetype:bitmap filew:>499"
+  ],
+  "found": 23,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 14,
+   "a scene, by its name": 2,
+   "under 400 px, or very wide": 1,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T23:00:15.748Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:12.388Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 30,
+  "removed": {
+   "already in his lists": 17,
+   "a scene, by its name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 6,
+   "a scene, by its text": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:51:22.321Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1924 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:28:24.684Z"
+ }
+}

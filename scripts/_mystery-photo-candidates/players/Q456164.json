@@ -1,0 +1,382 @@
+{
+ "id": "Q456164",
+ "name": "Davide Astori",
+ "era": "stopped in 2015 or later",
+ "rank": 1102,
+ "category": "Davide Astori",
+ "categoriesOnRecord": [
+  "Davide Astori"
+ ],
+ "p18": [
+  "20150616 - Portugal - Italie - Genève - Davide Astori (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Davide Astori"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "CSKA-Roma (6) (Kostas Manolas).jpg",
+   "another player's whole name",
+   "kostas manolas"
+  ],
+  [
+   "CSKA-Roma (6).jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "doubts": [
+  [
+   "Davide Astori 20140802.jpg",
+   "description: another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20150616 - Portugal - Italie - Genève - Davide Astori (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Davide_Astori_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Davide_Astori_%28cropped%29.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Davide_Astori_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 592,
+    "original": false
+   },
+   "original": {
+    "w": 1101,
+    "h": 1304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Davide_Astori_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 19:20:59",
+   "object": "20150616 - Portugal - Italie - Genève - Davide Astori (cropped)",
+   "desc": "20150616 - Portugal - Italie - Genève - Davide Astori",
+   "cats": [
+    "Davide Astori",
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Davide Astori"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevedavideastori",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1101 x 1304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.007,
+     "sharp": 1868,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.503,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 251
+    },
+    "face": {
+     "x": 0.2172546088695526,
+     "y": 0.20926915109157562,
+     "w": 0.5028983354568481,
+     "h": 0.42465561628341675,
+     "conf": 0.8214782476425171
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1101,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 88,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "20150616 - Portugal - Italie - Genève - Davide Astori.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Davide_Astori.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Davide_Astori.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Davide_Astori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 748,
+    "original": false
+   },
+   "original": {
+    "w": 1376,
+    "h": 2058,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Davide_Astori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 19:20:59",
+   "object": "20150616 - Portugal - Italie - Genève - Davide Astori",
+   "desc": "20150616 - Portugal - Italie - Genève - Davide Astori",
+   "cats": [
+    "Davide Astori",
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Davide Astori"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevedavideastori",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Davide Astori\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1376 x 2058: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.005,
+     "sharp": 2177,
+     "quality": null,
+     "lum": 95,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 206
+    },
+    "face": {
+     "x": 0.27656984329223633,
+     "y": 0.18844753503799438,
+     "w": 0.4120931625366211,
+     "h": 0.27546554803848267,
+     "conf": 0.9054201245307922
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9812,
+     "side": 1350,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 89,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ciao Capitano Florence.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ciao_Capitano_Florence.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ciao_Capitano_Florence.jpg/500px-Ciao_Capitano_Florence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 1296,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ciao_Capitano_Florence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Corvus",
+   "date": "2018-07-01",
+   "object": "Ciao Capitano Florence",
+   "desc": "A memorial wall dedicated to Davide Astori. Stadio Artemio Franchi , Florence.",
+   "cats": [
+    "Davide Astori",
+    "Stadio Artemio Franchi (Florence)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Davide Astori"
+    ]
+   ],
+   "photoKey": "ciaocapitanoflorence",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Davide Astori\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1728 x 1296: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Stadio Comunale Davide Astori di Rignano sull'Arno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stadio_Comunale_Davide_Astori_di_Rignano_sull%27Arno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Stadio_Comunale_Davide_Astori_di_Rignano_sull%27Arno.jpg/500px-Stadio_Comunale_Davide_Astori_di_Rignano_sull%27Arno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 6016,
+    "h": 4016,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Stadio_Comunale_Davide_Astori_di_Rignano_sull%27Arno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "andtrap",
+   "date": "2019-11-16 12:38:59",
+   "object": "Stadio Comunale Davide Astori di Rignano sull'Arno",
+   "desc": "Stadio Comunale Davide Astori di Rignano sull'Arno",
+   "cats": [
+    "Davide Astori",
+    "Rignano sull’Arno stadium"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Davide Astori"
+    ]
+   ],
+   "photoKey": "stadiocomunaledavideastoridirignanosullarno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Davide Astori\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "6016 x 4016: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:14:06.127Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:06:29.866Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "20150616 - Portugal - Italie - Genève - Davide Astori.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q456164 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:01:32.907Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:59.011Z"
+ }
+}

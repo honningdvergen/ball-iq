@@ -1,0 +1,412 @@
+{
+ "id": "Q131529",
+ "name": "Hans Krankl",
+ "era": "everyone else",
+ "rank": 1679,
+ "category": "Hans Krankl",
+ "categoriesOnRecord": [
+  "Hans Krankl"
+ ],
+ "p18": [
+  "Hans Krankl.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hans Krankl"
+   ],
+   "files": 1,
+   "skipped": [
+    [
+     "Gedenktafel für Hans Krankl (Wien, Meiereistraße 7, Ernst-Happel-Stadion)",
+     "its title could be a namesake"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Hans Krankl",
+    "Hans Krankl in 1981"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Hans Krankl",
+    "Hans Krankl in 2008"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Hans Krankl",
+    "Hans Krankl in 2009"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Hans Krankl",
+    "Hans Krankl in 2021"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Hans Krankl",
+    "Hans Krankl in 2022"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Shooting with Hans Krankl for fashion company Kleider Bauer - backstage picture.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 17a.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (2022-09-18) 17b.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Sterspeler Hans Krankl, Bestanddeelnr 931-7809.jpg",
+   "description: another player's last name",
+   "dijk"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hans Krankl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Krankl.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Hans_Krankl.jpg/500px-Hans_Krankl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 3072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Hans_Krankl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Steindy 12:31, 26. Jul. 2008 (CEST)",
+   "date": "2008-07-25",
+   "object": "Hans Krankl",
+   "desc": "de:Hans Krankl",
+   "cats": [
+    "Hans Krankl in 2008"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hans Krankl",
+     "Hans Krankl in 2008"
+    ]
+   ],
+   "photoKey": "hanskrankl",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "2048 x 3072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 20,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.168,
+     "sharp": 780,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.59,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 295
+    },
+    "face": {
+     "x": 0.3168491721153259,
+     "y": 0.3174373209476471,
+     "w": 0.590002715587616,
+     "h": 0.39339694380760193,
+     "conf": 0.6915037631988525
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.1316,
+     "s": 1,
+     "side": 2048,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Hans Krankl - Trainer LASK Linz (hoch).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Krankl_-_Trainer_LASK_Linz_(hoch).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hans_Krankl_-_Trainer_LASK_Linz_%28hoch%29.jpg/500px-Hans_Krankl_-_Trainer_LASK_Linz_%28hoch%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2112,
+    "h": 3168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Hans_Krankl_-_Trainer_LASK_Linz_%28hoch%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Σ τ ε ι ν δ υ 14:07, 9. Jun. 2009 (CEST).",
+   "date": "2009-05-31",
+   "object": "Hans Krankl - Trainer LASK Linz (hoch)",
+   "desc": "Hans Krankl - österreichischer Fußballtrainer in Diensten des LASK Linz (hoch)",
+   "cats": [
+    "Hans Krankl in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Hans Krankl",
+     "Hans Krankl in 2009"
+    ]
+   ],
+   "photoKey": "hanskrankltrainerlasklinzhoch",
+   "photoNumber": null,
+   "passed": [
+    "in \"Hans Krankl > Hans Krankl in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "2112 x 3168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.399,
+     "sharp": 679,
+     "quality": null,
+     "lum": 134,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 323
+    },
+    "face": {
+     "x": 0.3530474305152893,
+     "y": 0.316643625497818,
+     "w": 0.6469525694847107,
+     "h": 0.5376133918762207,
+     "conf": 0.7081829905509949
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Hans Krankl - Trainer LASK Linz (quer).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans_Krankl_-_Trainer_LASK_Linz_(quer).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Hans_Krankl_-_Trainer_LASK_Linz_%28quer%29.jpg/500px-Hans_Krankl_-_Trainer_LASK_Linz_%28quer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3900,
+    "h": 2600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Hans_Krankl_-_Trainer_LASK_Linz_%28quer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Σ τ ε ι ν δ υ 14:05, 9. Jun. 2009 (CEST).",
+   "date": "2009-05-31",
+   "object": "Hans Krankl - Trainer LASK Linz (quer)",
+   "desc": "Hans Krankl - österreichischer Fußballtrainer in Diensten des LASK Linz (quer)",
+   "cats": [
+    "Hans Krankl in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Hans Krankl",
+     "Hans Krankl in 2009"
+    ]
+   ],
+   "photoKey": "hanskrankltrainerlasklinzquer",
+   "photoNumber": null,
+   "passed": [
+    "in \"Hans Krankl > Hans Krankl in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "3900 x 2600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.14,
+     "sharp": 1039,
+     "quality": null,
+     "lum": 165,
+     "faceShare": 0.58,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 193
+    },
+    "face": {
+     "x": 0.3742107152938843,
+     "y": 0.28074243664741516,
+     "w": 0.38685697317123413,
+     "h": 0.5808368921279907,
+     "conf": 0.8621464371681213
+    },
+    "crop": {
+     "x": 0.2938,
+     "y": 0,
+     "s": 0.6667,
+     "side": 2600,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:41:26.861Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:33:12.844Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "Hans Krankl.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q131529 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:37:31.110Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:52.262Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: dark": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:38:01.264Z"
+ }
+}

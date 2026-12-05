@@ -1,0 +1,45 @@
+{
+ "id": "Q1835",
+ "name": "Zinedine Zidane",
+ "query": "\"Zinedine Zidane\"",
+ "licences": "by,by-sa,cc0,pdm",
+ "searched": "2026-12-03T12:41:34.500Z",
+ "resultCount": 1,
+ "results": [
+  {
+   "id": "d7eb8d13-a92b-4b9b-b99b-f9f18ed54fcb",
+   "title": "Ne pas regardé en arrière",
+   "creator": "Fan.D & Dav.C Photgraphy",
+   "creator_url": "https://www.flickr.com/photos/98815931@N07",
+   "license": "by",
+   "license_version": "2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "provider": "flickr",
+   "source": "flickr",
+   "url": "https://live.staticflickr.com/65535/51784517037_971a909eec_b.jpg",
+   "thumbnail": "https://api.openverse.org/v1/images/d7eb8d13-a92b-4b9b-b99b-f9f18ed54fcb/thumb/",
+   "width": 460,
+   "height": 1024,
+   "filetype": "jpg",
+   "foreign_landing_url": "https://www.flickr.com/photos/98815931@N07/51784517037",
+   "tags": [
+    "archarchitecturalfeature",
+    "architecture",
+    "blackandwhite",
+    "builtstructures",
+    "corridor",
+    "day",
+    "inarow",
+    "indoors",
+    "oneperson",
+    "photography",
+    "street",
+    "streetbnw",
+    "thewayforward",
+    "vanishingpoint",
+    "vertical"
+   ],
+   "attribution": "\"Ne pas regardé en arrière\" by Fan.D & Dav.C Photgraphy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "Q134513932",
+ "name": "Hamza Abdelmoneem",
+ "era": "playing now",
+ "rank": 9030,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Hamza Abdelkarim Argentina v Egypt 7 July 2026-005.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "Hamza Abdelkarim Argentina v Egypt 7 July 2026-005.jpg",
+   "another player's last name",
+   "abdelkarim"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:11:39.191Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:05:13.655Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hamza abdelmoneem\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T06:46:09.435Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:45.975Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q134513932 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:09:58.386Z"
+ }
+}

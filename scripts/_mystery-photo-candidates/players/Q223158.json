@@ -1,0 +1,727 @@
+{
+ "id": "Q223158",
+ "name": "Josef Masopust",
+ "era": "everyone else",
+ "rank": 1355,
+ "category": "Josef Masopust",
+ "categoriesOnRecord": [
+  "Josef Masopust"
+ ],
+ "p18": [
+  "Josef Masopust (2011).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 2,
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 4,
+  "art, by its text or categories": 9,
+  "licence or author": 1,
+  "a scene, by its text": 1,
+  "description: another player's last name": 4,
+  "his whole name is not in its name or description": 6,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Josef Masopust"
+   ],
+   "files": 10,
+   "skipped": [
+    [
+     "Statue of Josef Masopust",
+     "art or objects (\"statue\")"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Josef Masopust",
+    "Josef Masopust by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Josef Masopust",
+    "Josef Masopust by year",
+    "Josef Masopust in 1962"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Josef Masopust",
+    "Josef Masopust by year",
+    "Josef Masopust in 1963"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Josef Masopust",
+    "Josef Masopust by year",
+    "Josef Masopust in 1967"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Josef Masopust",
+    "Josef Masopust by year",
+    "Josef Masopust in 1974"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Josef Masopust",
+    "Josef Masopust by year",
+    "Josef Masopust in 2003"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Josef Masopust",
+    "Josef Masopust by year",
+    "Josef Masopust in 2011"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Josef Masopust",
+    "Josef Masopust by year",
+    "Josef Masopust in 2012"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "Bobby Moore vs Josef Masopust 1963.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Voetbal Engeland tegen Rest van de Wereld 2-1 Bobby Moore in duel met linkshalf, Bestanddeelnr 915-6620.jpg",
+   "another player's whole name",
+   "bobby moore"
+  ],
+  [
+   "Joseph Masopust en 1967.jpg",
+   "another player's last name",
+   "joseph"
+  ],
+  [
+   "Nehoda, Masopust, Viktor.jpg",
+   "another player's last name",
+   "nehoda"
+  ],
+  [
+   "Masopust Sobotka.jpg",
+   "another player's last name",
+   "sobotka"
+  ]
+ ],
+ "doubts": [
+  [
+   "Aankomst Dukla Praag op Schiphol, Josef Masopust, Bestanddeelnr 920-1176.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Aankomst Dukla Praag op Schiphol, kijkend in de camera Josef Masopust, rechts tr, Bestanddeelnr 920-1173.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Echtpaar Masopust wandelde door Amsterdam, Bestanddeelnr 920-1241.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Echtpaar Masopust wandelde door Amsterdam, hier bij de Amstel, Bestanddeelnr 920-1240.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "MVF 2012.JPG",
+   "its text names another player",
+   "\"ivo viktor\""
+  ],
+  [
+   "Wereldelftal. Masopust, Bestanddeelnr 915-6600.jpg",
+   "depicts: also in a category of another player (\"Adolf Scherer\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Josef Masopust (1974).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Josef_Masopust_(1974).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Josef_Masopust_%281974%29.jpg/500px-Josef_Masopust_%281974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Josef_Masopust_%281974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Bert Verhoeff for Anefo",
+   "date": "1974-12-10",
+   "object": "Josef Masopust (1974)",
+   "desc": "Dukla Praag op Schiphol voor Europacup III tegen FC Twente ; Dukla-trainer Masopust na aankomst (kop) 10 december 1974",
+   "cats": [
+    "1974 at Amsterdam Airport Schiphol",
+    "Josef Masopust in 1974",
+    "Photographs by Bert Verhoeff at Schiphol Airport (1974)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Josef Masopust",
+     "Josef Masopust by year",
+     "Josef Masopust in 1974"
+    ]
+   ],
+   "photoKey": "josefmasopust1974",
+   "photoNumber": null,
+   "passed": [
+    "in \"Josef Masopust > Josef Masopust by year > Josef Masopust in 1974\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1974, after he was 15, agreeing with its subcategory's year",
+    "1800 x 2700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.09,
+     "sharp": 933,
+     "quality": null,
+     "lum": 98,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 375
+    },
+    "face": {
+     "x": 0.09329205751419067,
+     "y": 0.3162608742713928,
+     "w": 0.7500625252723694,
+     "h": 0.5000166893005371,
+     "conf": 0.8768134117126465
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "J Masopust (2012).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:J_Masopust_(2012).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/J_Masopust_%282012%29.JPG/500px-J_Masopust_%282012%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2736,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/J_Masopust_%282012%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "David Sedlecký",
+   "date": "2012-05-31",
+   "object": "J Masopust (2012)",
+   "desc": "Josef Masopust, Czech footballer (2012)",
+   "cats": [
+    "Josef Masopust in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Josef Masopust",
+     "Josef Masopust by year",
+     "Josef Masopust in 2012"
+    ]
+   ],
+   "photoKey": "jmasopust2012",
+   "photoNumber": null,
+   "passed": [
+    "in \"Josef Masopust > Josef Masopust by year > Josef Masopust in 2012\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "2736 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.265,
+     "sharp": 1326,
+     "quality": null,
+     "lum": 132,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 324
+    },
+    "face": {
+     "x": 0.08098958432674408,
+     "y": 0.17176873981952667,
+     "w": 0.6474064588546753,
+     "h": 0.48530644178390503,
+     "conf": 0.7718833684921265
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "JM 2012.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:JM_2012.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/JM_2012.JPG/500px-JM_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1704,
+    "h": 2272,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/JM_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "David Sedlecký",
+   "date": "2012-05-31",
+   "object": "JM 2012",
+   "desc": "Josef Masopust, Czech footballer (2012)",
+   "cats": [
+    "Josef Masopust in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Josef Masopust",
+     "Josef Masopust by year",
+     "Josef Masopust in 2012"
+    ]
+   ],
+   "photoKey": "jm2012",
+   "photoNumber": null,
+   "passed": [
+    "in \"Josef Masopust > Josef Masopust by year > Josef Masopust in 2012\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "1704 x 2272: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.093,
+     "sharp": 991,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.589,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 294
+    },
+    "face": {
+     "x": 0.17650388181209564,
+     "y": 0.20147164165973663,
+     "w": 0.5887362957000732,
+     "h": 0.4413338303565979,
+     "conf": 0.7081459760665894
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1704,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Vondra Masopust.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Vondra_Masopust.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Vondra_Masopust.JPG/500px-Vondra_Masopust.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Vondra_Masopust.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "David Sedlecký",
+   "date": "2012-05-31",
+   "object": "Vondra Masopust",
+   "desc": "Alexandr Vondra, Minister of Defence of the Czech Rep. (center); Jan Kodeš, Czech tennis player; Jan Železný, Czech javelin thrower (both behind Mr.Vondra) and Josef Masopust, Czech football player (standing on the right) (2012)",
+   "cats": [
+    "Alexandr Vondra in 2012",
+    "Jan Kodeš",
+    "Jan Železný in 2012",
+    "Josef Masopust in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Josef Masopust",
+     "Josef Masopust by year",
+     "Josef Masopust in 2012"
+    ]
+   ],
+   "photoKey": "vondramasopust",
+   "photoNumber": null,
+   "passed": [
+    "in \"Josef Masopust > Josef Masopust by year > Josef Masopust in 2012\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 5
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Voetbalelftal Dukla Praag op Schiphol, Bestanddeelnr 913-5694.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Voetbalelftal_Dukla_Praag_op_Schiphol,_Bestanddeelnr_913-5694.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Voetbalelftal_Dukla_Praag_op_Schiphol%2C_Bestanddeelnr_913-5694.jpg/500px-Voetbalelftal_Dukla_Praag_op_Schiphol%2C_Bestanddeelnr_913-5694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 503,
+    "original": false
+   },
+   "original": {
+    "w": 2591,
+    "h": 2608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Voetbalelftal_Dukla_Praag_op_Schiphol%2C_Bestanddeelnr_913-5694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jack de Nijs for Anefo / Anefo",
+   "date": "1962-02-27",
+   "object": "Voetbalelftal Dukla Praag op Schiphol, Bestanddeelnr 913-5694",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Voetbalelftal Dukla Praag op Schiphol. Annotatie : Enkele spelers doden de tijd met kaartspelen. Sterspeler Josef Masopust kijkt toe (1e staande links) Datum : 27 februari 1962 Locatie : Schiphol Trefwoorden : aankomst- en vertrekhallen, voetballers Persoonsnaam : Masopust, Josef Instellingsnaam : Dukla Fotograaf : Nijs, Jac. de / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.03 Bestanddeelnummer : 913-5694",
+   "cats": [
+    "Josef Masopust in 1962",
+    "Photographs by Jack de Nijs at Schiphol Airport (1962)"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Josef Masopust",
+     "Josef Masopust by year",
+     "Josef Masopust in 1962"
+    ]
+   ],
+   "photoKey": "voetbalelftalduklapraagopschipholbestanddeelnr9135694",
+   "photoNumber": null,
+   "passed": [
+    "in \"Josef Masopust > Josef Masopust by year > Josef Masopust in 1962\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15, agreeing with its subcategory's year",
+    "2591 x 2608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 113,
+     "quality": null,
+     "lum": 108,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.22503754496574402,
+     "y": 0.3941211402416229,
+     "w": 0.09033310413360596,
+     "h": 0.08978354930877686,
+     "conf": 0.6768699884414673
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Dukla Praag tegen Ajax 2-1, Cruijff maakt het de Dukla verdediging moeilijk, Bestanddeelnr 920-1436.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dukla_Praag_tegen_Ajax_2-1,_Cruijff_maakt_het_de_Dukla_verdediging_moeilijk,_Bestanddeelnr_920-1436.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Dukla_Praag_tegen_Ajax_2-1%2C_Cruijff_maakt_het_de_Dukla_verdediging_moeilijk%2C_Bestanddeelnr_920-1436.jpg/500px-Dukla_Praag_tegen_Ajax_2-1%2C_Cruijff_maakt_het_de_Dukla_verdediging_moeilijk%2C_Bestanddeelnr_920-1436.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Dukla_Praag_tegen_Ajax_2-1%2C_Cruijff_maakt_het_de_Dukla_verdediging_moeilijk%2C_Bestanddeelnr_920-1436.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jack de Nijs for Anefo",
+   "date": "1967-03-08",
+   "object": "Dukla Praag tegen Ajax 2-1, Cruijff maakt het de Dukla verdediging moeilijk, Bestanddeelnr 920-1436",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Dukla Praag tegen Ajax 2-1, Cruijff maakt het de Dukla verdediging moeilijk Annotatie : Kwartfinale Europacup 1. Uitwedstrijd. In de achtergrond Josef Masopust (dan 36 jaar) Datum : 8 maart 1967 Locatie : Praag Trefwoorden : sport, voetbal Persoonsnaam : Cruijff, Johan Instellingsnaam : Dukla Fotograaf : Nijs, Jac. de / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 920-1436",
+   "cats": [
+    "Black and white images of men wearing shorts",
+    "Black and white photographs in the 1960s",
+    "Black and white photographs of Prague",
+    "Black and white photographs of association football",
+    "Black and white photographs of men's sports",
+    "Dukla Praha v Ajax, 8 March 1967",
+    "Football photography by Jack de Nijs",
+    "Josef Masopust in 1967",
+    "March 1967 in Europe"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Josef Masopust",
+     "Josef Masopust by year",
+     "Josef Masopust in 1967"
+    ]
+   ],
+   "photoKey": "duklapraagtegenajax21cruijffmaakthetdeduklaverdedigingmoeilijkbestanddeelnr9201436",
+   "photoNumber": null,
+   "passed": [
+    "in \"Josef Masopust > Josef Masopust by year > Josef Masopust in 1967\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1967, after he was 15, agreeing with its subcategory's year",
+    "3648 x 2406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:26:48.816Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:25:58.322Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "JM 2012.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q223158 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1,
+   "art, by its text or categories": 8,
+   "under 400 px, or very wide": 2,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:18:45.954Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"josef masopust\" filetype:bitmap filew:>499"
+  ],
+  "found": 109,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "art, by its name": 2,
+   "file name: another player's whole name": 9,
+   "file name: another player's last name": 6,
+   "a scene, by its name": 2,
+   "art, by its text or categories": 23,
+   "under 400 px, or very wide": 3,
+   "licence or author": 1,
+   "a scene, by its text": 3,
+   "outside his category: his whole name not in its file name or title": 44
+  },
+  "added": 0,
+  "at": "2026-12-05T01:33:47.512Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:31.317Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "already in his lists": 17,
+   "a scene, by its name": 2,
+   "dated outside his playing years ±1": 6,
+   "art, by its text or categories": 9,
+   "licence or author": 1,
+   "a scene, by its text": 1,
+   "description: another player's last name": 1,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:05:20.606Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 5,
+  "removed": {
+   "his whole name is not in its file name": 3,
+   "face: no face": 1,
+   "face: more than one face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:33:31.223Z"
+ }
+}

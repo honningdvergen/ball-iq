@@ -1,0 +1,522 @@
+{
+ "id": "Q132056",
+ "name": "Sebastián Abreu",
+ "era": "stopped in 2015 or later",
+ "rank": 1814,
+ "category": "Sebastián Abreu",
+ "categoriesOnRecord": [
+  "Sebastián Abreu"
+ ],
+ "p18": [
+  "SEBASTIAN ABREU (16821761936) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "a scene, by its name": 1,
+  "description: another player's last name": 9,
+  "his whole name is not in its name or description": 2,
+  "licence or author": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sebastián Abreu"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Argentina vs. Uruguay - 2011 Copa América (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Argentina vs. Uruguay - 2011 Copa América (8).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "SEBASTIAN ABREU (16640310417).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16660039538).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16821761936) (cropped).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16821761936).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16821762076).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16846564431) (cropped).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16846564431).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16847620555).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "Visita a Lavalleja (5621730429).jpg",
+   "description: another player's last name",
+   "nelson"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sebastian Abreu 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Abreu_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sebastian_Abreu_2011.jpg/500px-Sebastian_Abreu_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 725,
+    "h": 1091,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sebastian_Abreu_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius",
+   "date": "2011-06-08 19:35:01",
+   "object": "Sebastian Abreu 2011",
+   "desc": "Sebastián Abreu, association football player at the warm-up before match Uruguay v. Netherlands",
+   "cats": [
+    "Netherlands - Uruguay, 8 June 2011",
+    "Sebastián Abreu",
+    "Sports warm-ups"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastián Abreu"
+    ]
+   ],
+   "photoKey": "sebastianabreu2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastián Abreu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "725 x 1091: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 157,
+     "roll": 152,
+     "eyes": 2,
+     "noseOffset": 0.183,
+     "sharp": 112,
+     "quality": null,
+     "lum": 103,
+     "pitch": 156,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.23234862089157104,
+     "y": 0.1469515711069107,
+     "w": 0.1038496196269989,
+     "h": 0.06905966997146606,
+     "conf": 0.768531858921051
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Sebastián Abreu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebasti%C3%A1n_Abreu.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Sebasti%C3%A1n_Abreu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 451,
+    "h": 542,
+    "original": true
+   },
+   "original": {
+    "w": 451,
+    "h": 542,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Sebasti%C3%A1n_Abreu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius",
+   "date": "2010-07-02 18:11:00",
+   "object": "Sebastián Abreu",
+   "desc": "Sebastián Abreu taking a penalty at the 2010 World Cup against Ghana.",
+   "cats": [
+    "2010 FIFA World Cup Match 58, Uruguay v Ghana",
+    "Association football players in 2010",
+    "Sebastián Abreu",
+    "Sportspeople from Uruguay in 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastián Abreu"
+    ]
+   ],
+   "photoKey": "sebastianabreu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastián Abreu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "451 x 542: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "FIFA World Cup 2010 Uruguay Ghana2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_2010_Uruguay_Ghana2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/FIFA_World_Cup_2010_Uruguay_Ghana2.jpg/500px-FIFA_World_Cup_2010_Uruguay_Ghana2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 887,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/FIFA_World_Cup_2010_Uruguay_Ghana2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius",
+   "date": "2010-07-02 18:11:00",
+   "object": "FIFA World Cup 2010 Uruguay Ghana2",
+   "desc": "Sebastián Abreu takes the decisive penalty kick during the FIFA World Cup 2010 quaterfinal between Uruguay and Ghana , 2 July 2010, Soccer City , Johannesburg",
+   "cats": [
+    "2010 FIFA World Cup Match 58, Uruguay v Ghana",
+    "Sebastián Abreu",
+    "Sportspeople from Uruguay in 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastián Abreu"
+    ]
+   ],
+   "photoKey": "fifaworldcup2010uruguayghana2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastián Abreu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1280 x 887: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Abreu en Boston River - foto desde la cancha.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abreu_en_Boston_River_-_foto_desde_la_cancha.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Abreu_en_Boston_River_-_foto_desde_la_cancha.jpg/500px-Abreu_en_Boston_River_-_foto_desde_la_cancha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Abreu_en_Boston_River_-_foto_desde_la_cancha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Locominuano",
+   "date": "2019-12-04",
+   "object": "Abreu en Boston River - foto desde la cancha",
+   "desc": "Abreu con una placa de reconocimiento",
+   "cats": [
+    "Boston River S.A.D.",
+    "Sebastián Abreu",
+    "Sportspeople from Uruguay in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "abreuenbostonriverfotodesdelacancha",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1080 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:49:42.934Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q132056 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "it depicts another player too": 1,
+   "licence or author": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:48:34.109Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:37:12.764Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sebastian abreu\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "a scene, by its name": 1,
+   "file name: a joining word": 4,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:08:22.650Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:52.645Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 15,
+   "a scene, by its name": 1,
+   "licence or author": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:18:56.011Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 9,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "the same photograph twice": 2,
+   "no standard-width thumbnail": 1,
+   "face: more than one face": 3,
+   "face: wide": 1
+  },
+  "measured": 5,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "SEBASTIAN ABREU (16846564431) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SEBASTIAN_ABREU_(16846564431)_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/SEBASTIAN_ABREU_%2816846564431%29_%28cropped%29.jpg/500px-SEBASTIAN_ABREU_%2816846564431%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 552,
+     "original": false
+    },
+    "original": {
+     "w": 1190,
+     "h": 1313,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SEBASTIAN_ABREU_%2816846564431%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 2.0",
+    "author": "Agencia de Noticias ANDES",
+    "date": "2015-03-17 13:40",
+    "object": "SEBASTIAN ABREU (16846564431) (cropped)",
+    "desc": "Quito, 17 mar (ANDES).- El delantero uruguayo Sebastián Abreu es la nueva contratación del Club Sociedad Deportiva Aucas. Foto: Micaela Ayala V./ANDES",
+    "cats": [
+     "Sebastián Abreu"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "sebastianabreu16846564431",
+    "photoNumber": "16846564431",
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (ayala); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2015, after he was 15",
+     "1190 x 1313: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 18,
+      "roll": 6,
+      "eyes": 2,
+      "noseOffset": 0.176,
+      "sharp": 2199,
+      "quality": null,
+      "lum": 146,
+      "faceShare": 0.42,
+      "pitch": -7,
+      "faces": 1,
+      "facePx": 160
+     },
+     "face": {
+      "x": 0.4129517674446106,
+      "y": 0.17191465198993683,
+      "w": 0.3193303346633911,
+      "h": 0.289225697517395,
+      "conf": 0.8890023231506348
+     },
+     "crop": {
+      "x": 0.1423,
+      "y": 0,
+      "s": 0.7603,
+      "side": 905,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 61,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (ayala)"
+   }
+  ],
+  "at": "2026-12-05T03:40:19.294Z"
+ }
+}

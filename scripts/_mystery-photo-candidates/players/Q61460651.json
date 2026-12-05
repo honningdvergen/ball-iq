@@ -1,0 +1,641 @@
+{
+ "id": "Q61460651",
+ "name": "Gabriel Martinelli",
+ "era": "playing now",
+ "rank": 816,
+ "category": "Gabriel Martinelli",
+ "categoriesOnRecord": [
+  "Gabriel Martinelli"
+ ],
+ "p18": [
+  "Gabriel Martinelli Brazil V Morocco 13 June 2026-144.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 10,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 15
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gabriel Martinelli"
+   ],
+   "files": 38,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Bruno Guimarães, Ismael Saibari and Ayyoub Bouaddi at 2026 FIFA World Cup by YantsImages 01.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Bruno Guimarães, Ismael Saibari and Ayyoub Bouaddi at 2026 FIFA World Cup by YantsImages.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Danilo Santos Brazil V Morocco 13 June 2026-140 (cropped).jpg",
+   "another player's last name",
+   "danilo"
+  ],
+  [
+   "Danilo Santos Brazil V Morocco 13 June 2026-140.jpg",
+   "another player's last name",
+   "danilo"
+  ],
+  [
+   "Premier League Newcastle-Arsenal 2023-05-07 36 (Gabriel Martinelli, Fabian Schaar, Kieran Trippier, Gabriel Jesus and Bruno Guimarães)).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gabriel Martinelli Brazil V Morocco 13 June 2026-144.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Martinelli_Brazil_V_Morocco_13_June_2026-144.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gabriel_Martinelli_Brazil_V_Morocco_13_June_2026-144.jpg/500px-Gabriel_Martinelli_Brazil_V_Morocco_13_June_2026-144.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Gabriel_Martinelli_Brazil_V_Morocco_13_June_2026-144.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 18:54:10",
+   "object": "Gabriel Martinelli Brazil V Morocco 13 June 2026-144",
+   "desc": "Gabriel Martinelli during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Gabriel Martinelli",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gabriel Martinelli"
+    ]
+   ],
+   "photoKey": "gabrielmartinellibrazilvmorocco13june2026144",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.111,
+     "sharp": 1012,
+     "quality": null,
+     "lum": 171,
+     "faceShare": 0.42,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.31800419092178345,
+     "y": 0.17003527283668518,
+     "w": 0.3497980833053589,
+     "h": 0.23317581415176392,
+     "conf": 0.8092957735061646
+    },
+    "crop": {
+     "x": 0.1092,
+     "y": 0,
+     "s": 0.8329,
+     "side": 2776,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "1 Gabriel Martinelli arsenal 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Gabriel_Martinelli_arsenal_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/1_Gabriel_Martinelli_arsenal_2025_%28cropped%29.jpg/500px-1_Gabriel_Martinelli_arsenal_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 1378,
+    "h": 1878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/1_Gabriel_Martinelli_arsenal_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2025-07-23 19:20:01",
+   "object": "1 Gabriel Martinelli arsenal 2025 (cropped)",
+   "desc": "Gabriel Martinelli",
+   "cats": [
+    "Arsenal v AC Milan, 23 July 2025",
+    "Gabriel Martinelli",
+    "Gigapixel retouched pictures"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Martinelli"
+    ]
+   ],
+   "photoKey": "1gabrielmartinelliarsenal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Martinelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1378 x 1878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.205,
+     "sharp": 552,
+     "quality": null,
+     "lum": 190,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 243
+    },
+    "face": {
+     "x": 0.3173489570617676,
+     "y": 0.20118075609207153,
+     "w": 0.48689913749694824,
+     "h": 0.35735392570495605,
+     "conf": 0.787198007106781
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Gabriel Martinelli 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Martinelli_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Gabriel_Martinelli_2020.jpg/500px-Gabriel_Martinelli_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 816,
+    "h": 1223,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gabriel_Martinelli_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2020-01-21 21:43",
+   "object": "Gabriel Martinelli 2020",
+   "desc": "21.1.20",
+   "cats": [
+    "Gabriel Martinelli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Martinelli"
+    ]
+   ],
+   "photoKey": "gabrielmartinelli2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Martinelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "816 x 1223: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.038,
+     "sharp": 1737,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.42,
+     "pitch": 34,
+     "faces": 1,
+     "facePx": 130
+    },
+    "face": {
+     "x": 0.41030633449554443,
+     "y": 0.13930261135101318,
+     "w": 0.259937584400177,
+     "h": 0.1735227108001709,
+     "conf": 0.9033940434455872
+    },
+    "crop": {
+     "x": 0.2177,
+     "y": 0,
+     "s": 0.6189,
+     "side": 505,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 4
+   }
+  },
+  {
+   "order": 4,
+   "file": "1 Gabriel Martinelli arsenal 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Gabriel_Martinelli_arsenal_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/1_Gabriel_Martinelli_arsenal_2025.jpg/500px-1_Gabriel_Martinelli_arsenal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 794,
+    "original": false
+   },
+   "original": {
+    "w": 5424,
+    "h": 8616,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/1_Gabriel_Martinelli_arsenal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2025-07-23 19:20:01",
+   "object": "1 Gabriel Martinelli arsenal 2025",
+   "desc": "Gabriel Martinelli",
+   "cats": [
+    "Arsenal v AC Milan, 23 July 2025",
+    "Gabriel Martinelli",
+    "Gigapixel retouched pictures"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Martinelli"
+    ]
+   ],
+   "photoKey": "1gabrielmartinelliarsenal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Martinelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5424 x 8616: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.221,
+     "sharp": 200,
+     "quality": null,
+     "lum": 176,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.46632567048072815,
+     "y": 0.11356739699840546,
+     "w": 0.11826393008232117,
+     "h": 0.074465811252594,
+     "conf": 0.8801862597465515
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Gabriel Martinelli Brazil V Morocco 13 June 2026-141.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Martinelli_Brazil_V_Morocco_13_June_2026-141.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gabriel_Martinelli_Brazil_V_Morocco_13_June_2026-141.jpg/500px-Gabriel_Martinelli_Brazil_V_Morocco_13_June_2026-141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Gabriel_Martinelli_Brazil_V_Morocco_13_June_2026-141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 18:54:09",
+   "object": "Gabriel Martinelli Brazil V Morocco 13 June 2026-141",
+   "desc": "Gabriel Martinelli during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Beniamino Fulco",
+    "Gabriel Martinelli",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Martinelli"
+    ]
+   ],
+   "photoKey": "gabrielmartinellibrazilvmorocco13june2026141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Martinelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.001,
+     "sharp": 1065,
+     "quality": null,
+     "lum": 176,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 156
+    },
+    "face": {
+     "x": 0.3433176875114441,
+     "y": 0.14360380172729492,
+     "w": 0.3119087219238281,
+     "h": 0.2079193890094757,
+     "conf": 0.8446310758590698
+    },
+    "crop": {
+     "x": 0.127,
+     "y": 0,
+     "s": 0.7426,
+     "side": 2475,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 95,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "POST-CARD-MONTAGEM-gabriel-martinelli.png",
+   "page": "https://commons.wikimedia.org/wiki/File:POST-CARD-MONTAGEM-gabriel-martinelli.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/POST-CARD-MONTAGEM-gabriel-martinelli.png/500px-POST-CARD-MONTAGEM-gabriel-martinelli.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1350,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/POST-CARD-MONTAGEM-gabriel-martinelli.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-06-05",
+   "object": "POST-CARD-MONTAGEM-gabriel-martinelli",
+   "desc": "Gabriel Martinelli na Seleção Brasileira",
+   "cats": [
+    "Brazil national association football team",
+    "Gabriel Martinelli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Martinelli"
+    ]
+   ],
+   "photoKey": "postcardmontagemgabrielmartinelli",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Martinelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1080 x 1350: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -2,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.009,
+     "sharp": 206,
+     "quality": null,
+     "lum": 175,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.448819637298584,
+     "y": 0.28974825143814087,
+     "w": 0.13002145290374756,
+     "h": 0.1040157675743103,
+     "conf": 0.931891918182373
+    },
+    "crop": {
+     "x": 0.3612,
+     "y": 0.2049,
+     "s": 0.3096,
+     "side": 334,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 3
+   }
+  },
+  {
+   "order": 7,
+   "file": "POST-CARD-MONTAGEM-gabriel-martinelli (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:POST-CARD-MONTAGEM-gabriel-martinelli_(cropped).png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/POST-CARD-MONTAGEM-gabriel-martinelli_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 476,
+    "h": 547,
+    "original": true
+   },
+   "original": {
+    "w": 476,
+    "h": 547,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/POST-CARD-MONTAGEM-gabriel-martinelli_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SOCCER DIGITAL",
+   "date": "2023-06-05",
+   "object": "POST-CARD-MONTAGEM-gabriel-martinelli (cropped)",
+   "desc": "Gabriel Martinelli na Seleção Brasileira",
+   "cats": [
+    "Brazil national association football team",
+    "Gabriel Martinelli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Martinelli"
+    ]
+   ],
+   "photoKey": "postcardmontagemgabrielmartinelli",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Martinelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "476 x 547: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T15:58:27.352Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:15:03.598Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 4,
+  "clean": 3,
+  "best": "Gabriel Martinelli Brazil V Morocco 13 June 2026-141.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q61460651 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T21:39:44.619Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:37.192Z"
+ }
+}

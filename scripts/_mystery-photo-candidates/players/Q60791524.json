@@ -1,0 +1,150 @@
+{
+ "id": "Q60791524",
+ "name": "Pavel Sulc",
+ "era": "playing now",
+ "rank": 6219,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Pavel Šulc (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pavel Šulc (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavel_%C5%A0ulc_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Pavel_%C5%A0ulc_%28cropped%29.jpg/500px-Pavel_%C5%A0ulc_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 914,
+    "original": false
+   },
+   "original": {
+    "w": 1118,
+    "h": 2044,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pavel_%C5%A0ulc_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Patourek",
+   "date": "2019-05-12",
+   "object": "Pavel Šulc (cropped)",
+   "desc": "Pavel Šulc v jihlavském dresu.",
+   "cats": [
+    "Pavel Šulc"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "pavelsulc",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1118 x 2044: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.5,
+     "sharp": 92,
+     "quality": null,
+     "lum": 115,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.5538849234580994,
+     "y": 0.0843244418501854,
+     "w": 0.1601904034614563,
+     "h": 0.087610624730587,
+     "conf": 0.8271563649177551
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:39:51.990Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:31:55.531Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pavel sulc\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:22:51.136Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:50.170Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q60791524 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T23:18:15.301Z"
+ }
+}

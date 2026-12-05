@@ -1,0 +1,173 @@
+{
+ "id": "Q27909473",
+ "name": "Musa Al-Taamari",
+ "era": "playing now",
+ "rank": 3067,
+ "category": "Musa Al-Taamari",
+ "categoriesOnRecord": [
+  "Musa Al-Taamari"
+ ],
+ "p18": [
+  "Al taamari asse mhsc 2425.png"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Musa Al-Taamari"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Asian Nations Cup - Jordan and South Korea (10).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (21).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (26).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (33) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (43).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Asian Nations Cup - Jordan and South Korea (67).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Musa Al-Taamari 1.png",
+   "description: another player's last name",
+   "jordan"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:40:15.815Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:19:39.793Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"musa al taamari\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: a joining word": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:54:59.581Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:11.814Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:37:46.771Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 7,
+   "under 400 px, or very wide": 2,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:54:15.841Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27909473 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T23:09:21.239Z"
+ }
+}

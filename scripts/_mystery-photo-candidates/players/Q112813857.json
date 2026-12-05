@@ -1,0 +1,591 @@
+{
+ "id": "Q112813857",
+ "name": "Jarell Quansah",
+ "era": "playing now",
+ "rank": 3799,
+ "category": "Jarell Quansah",
+ "categoriesOnRecord": [
+  "Jarell Quansah"
+ ],
+ "p18": [
+  "Jarell Quansah England v Panama 27 June 26-046.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 3,
+  "a scene, by its text": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jarell Quansah"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Abdul Fatawu 7 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "abdul fatawu"
+  ],
+  [
+   "Jarell Quansah Jose Luis Rodriguez England v Panama 27 June 26-139.jpg",
+   "another player's whole name",
+   "jose luis rodriguez"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jarell Quansah England v Panama 27 June 26-046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jarell_Quansah_England_v_Panama_27_June_26-046.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jarell_Quansah_England_v_Panama_27_June_26-046.jpg/500px-Jarell_Quansah_England_v_Panama_27_June_26-046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Jarell_Quansah_England_v_Panama_27_June_26-046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 16:55:51",
+   "object": "Jarell Quansah England v Panama 27 June 26-046",
+   "desc": "Jarell Quansah during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Jarell Quansah",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jarell Quansah"
+    ]
+   ],
+   "photoKey": "jarellquansahenglandvpanama27june26046",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Jarell Quansah 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jarell_Quansah_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Jarell_Quansah_06042025_%281%29.jpg/500px-Jarell_Quansah_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 818,
+    "original": false
+   },
+   "original": {
+    "w": 943,
+    "h": 1543,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Jarell_Quansah_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:43:18",
+   "object": "Jarell Quansah 06042025 (1)",
+   "desc": "Jarell Quansah arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Jarell Quansah"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jarell Quansah"
+    ]
+   ],
+   "photoKey": "jarellquansah060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jarell Quansah\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "943 x 1543: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.364,
+     "sharp": 861,
+     "quality": null,
+     "lum": 104,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 81
+    },
+    "face": {
+     "x": 0.5359123349189758,
+     "y": 0.09033273905515671,
+     "w": 0.16280364990234375,
+     "h": 0.0995318666100502,
+     "conf": 0.8003964424133301
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Jarell Quansah England v Ghana 23 June 2026-045.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jarell_Quansah_England_v_Ghana_23_June_2026-045.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Jarell_Quansah_England_v_Ghana_23_June_2026-045.jpg/500px-Jarell_Quansah_England_v_Ghana_23_June_2026-045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Jarell_Quansah_England_v_Ghana_23_June_2026-045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:27:54",
+   "object": "Jarell Quansah England v Ghana 23 June 2026-045",
+   "desc": "Jarell Quansah during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Jarell Quansah",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jarell Quansah"
+    ]
+   ],
+   "photoKey": "jarellquansahenglandvghana23june2026045",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jarell Quansah\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 1067,
+     "quality": null,
+     "lum": 149,
+     "faceShare": 0.42,
+     "pitch": -16,
+     "faces": 1,
+     "facePx": 127
+    },
+    "face": {
+     "x": 0.40692996978759766,
+     "y": 0.1482534259557724,
+     "w": 0.2533348798751831,
+     "h": 0.16889233887195587,
+     "conf": 0.9264457821846008
+    },
+    "crop": {
+     "x": 0.2099,
+     "y": 0.0105,
+     "s": 0.6032,
+     "side": 2010,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Jarell Quansah England v Ghana 23 June 2026-056.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jarell_Quansah_England_v_Ghana_23_June_2026-056.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Jarell_Quansah_England_v_Ghana_23_June_2026-056.jpg/500px-Jarell_Quansah_England_v_Ghana_23_June_2026-056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Jarell_Quansah_England_v_Ghana_23_June_2026-056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:29:04",
+   "object": "Jarell Quansah England v Ghana 23 June 2026-056",
+   "desc": "Jarell Quansah during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Jarell Quansah",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jarell Quansah"
+    ]
+   ],
+   "photoKey": "jarellquansahenglandvghana23june2026056",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jarell Quansah\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 1148,
+     "quality": null,
+     "lum": 157,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 129
+    },
+    "face": {
+     "x": 0.40977275371551514,
+     "y": 0.13551603257656097,
+     "w": 0.25815266370773315,
+     "h": 0.17209495604038239,
+     "conf": 0.8885425925254822
+    },
+    "crop": {
+     "x": 0.1898,
+     "y": 0,
+     "s": 0.6146,
+     "side": 2049,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Jarell Quansah England v Panama 27 June 26-100.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jarell_Quansah_England_v_Panama_27_June_26-100.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jarell_Quansah_England_v_Panama_27_June_26-100.jpg/500px-Jarell_Quansah_England_v_Panama_27_June_26-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jarell_Quansah_England_v_Panama_27_June_26-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:16:32",
+   "object": "Jarell Quansah England v Panama 27 June 26-100",
+   "desc": "Jarell Quansah during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Jarell Quansah",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jarell Quansah"
+    ]
+   ],
+   "photoKey": "jarellquansahenglandvpanama27june26100",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jarell Quansah\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 34,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.26,
+     "sharp": 187,
+     "quality": null,
+     "lum": 162,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.5088879466056824,
+     "y": 0.14347951114177704,
+     "w": 0.10942363739013672,
+     "h": 0.07294607162475586,
+     "conf": 0.7583565711975098
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Jarell Quansah England v Panama 27 June 26-126.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jarell_Quansah_England_v_Panama_27_June_26-126.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jarell_Quansah_England_v_Panama_27_June_26-126.jpg/500px-Jarell_Quansah_England_v_Panama_27_June_26-126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Jarell_Quansah_England_v_Panama_27_June_26-126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:33:02",
+   "object": "Jarell Quansah England v Panama 27 June 26-126",
+   "desc": "Jarell Quansah during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Jarell Quansah",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jarell Quansah"
+    ]
+   ],
+   "photoKey": "jarellquansahenglandvpanama27june26126",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jarell Quansah\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -7,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.044,
+     "sharp": 469,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.4339445233345032,
+     "y": 0.11375144124031067,
+     "w": 0.12440627813339233,
+     "h": 0.08294054865837097,
+     "conf": 0.9107269048690796
+    },
+    "crop": {
+     "x": 0.3551,
+     "y": 0.0461,
+     "s": 0.2962,
+     "side": 987,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 3
+   }
+  },
+  {
+   "order": 7,
+   "file": "Jarell Quansah England v Panama 27 June 26-093.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jarell_Quansah_England_v_Panama_27_June_26-093.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Jarell_Quansah_England_v_Panama_27_June_26-093.jpg/500px-Jarell_Quansah_England_v_Panama_27_June_26-093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jarell_Quansah_England_v_Panama_27_June_26-093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:12:55",
+   "object": "Jarell Quansah England v Panama 27 June 26-093",
+   "desc": "Jarell Quansah during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Jarell Quansah",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jarell Quansah"
+    ]
+   ],
+   "photoKey": "jarellquansahenglandvpanama27june26093",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jarell Quansah\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T23:39:18.622Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:00:56.840Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 3,
+  "clean": 3,
+  "best": "Jarell Quansah England v Ghana 23 June 2026-045.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:07.139Z"
+ }
+}

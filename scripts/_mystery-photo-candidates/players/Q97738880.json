@@ -1,0 +1,3849 @@
+{
+ "id": "Q97738880",
+ "name": "Jule Brand",
+ "era": "everyone else",
+ "rank": 9009,
+ "category": "Jule Brand",
+ "categoriesOnRecord": [
+  "Jule Brand"
+ ],
+ "p18": [
+  "2023-07-03 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6570 by Stepro-2.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 8,
+  "its text names another player": 5,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jule Brand"
+   ],
+   "files": 79,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 79,
+ "someoneElse": [
+  [
+   "Österreich vs. Deutschland (2026-04-18 WM-Qualifikation Europa Frauen) 28.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "2021-06-15 Fussball, Frauen, Länderspiel, Deutschland - Chile 1DX 4890 by Stepro.jpg",
+   "description: another player's last name",
+   "guerrero"
+  ],
+  [
+   "2021-06-15 Fussball, Frauen, Länderspiel, Deutschland - Chile 1DX 4924 by Stepro.jpg",
+   "description: another player's last name",
+   "zamora"
+  ],
+  [
+   "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4882 by Stepro.jpg",
+   "its text names another player",
+   "\"lea schuller\""
+  ],
+  [
+   "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4883 by Stepro.jpg",
+   "its text names another player",
+   "\"lea schuller\""
+  ],
+  [
+   "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4885 by Stepro.jpg",
+   "its text names another player",
+   "\"lea schuller\""
+  ],
+  [
+   "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4886 by Stepro.jpg",
+   "its text names another player",
+   "\"lea schuller\""
+  ],
+  [
+   "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4923 by Stepro.jpg",
+   "description: another player's last name",
+   "kostic"
+  ],
+  [
+   "2023-04-11 Fussball, Frauen, Länderspiel, Deutschland - Brasilien 1DX 0270 by Stepro.jpg",
+   "description: another player's last name",
+   "costa"
+  ],
+  [
+   "2023-04-11 Fussball, Frauen, Länderspiel, Deutschland - Brasilien 1DX 0272 by Stepro.jpg",
+   "description: another player's last name",
+   "costa"
+  ],
+  [
+   "2023-04-11 Fussball, Frauen, Länderspiel, Deutschland - Brasilien 1DX 0273 by Stepro.jpg",
+   "description: another player's last name",
+   "costa"
+  ],
+  [
+   "2023-07-07 Fussball, Frauen, Länderspiel, Deutschland - Sambia 1DX 7167 by Stepro.jpg",
+   "its text names another player",
+   "\"klara buhl\""
+  ],
+  [
+   "2024-09-14 Fußball, Frauen-Bundesliga, FC Carl Zeiss Jena - VfL Wolfsburg STP 4756 by Stepro.jpg",
+   "description: another player's last name",
+   "strasser"
+  ],
+  [
+   "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich IMG 6379.jpg",
+   "description: another player's last name",
+   "fuller"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2023-07-03 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6570 by Stepro-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6570_by_Stepro-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6570_by_Stepro-2.jpg/500px-2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6570_by_Stepro-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 3872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6570_by_Stepro-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-07-03",
+   "object": "2023-07-03 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6570 by Stepro-2",
+   "desc": "Fussball, Frauen, Deutsche Nationalmannschaft, Media Day: Jule Brand (GER, 22); Porträt, Einzelbild",
+   "cats": [
+    "Jule Brand",
+    "Media Day DFB Women 2023"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230703fussballfrauendeutschenationalmannschaftmediaday1dx6570bystepro2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3872 x 3872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.001,
+     "sharp": 1931,
+     "quality": null,
+     "lum": 57,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 191
+    },
+    "face": {
+     "x": 0.29888877272605896,
+     "y": 0.2795424163341522,
+     "w": 0.3821108043193817,
+     "h": 0.3821185529232025,
+     "conf": 0.9071992039680481
+    },
+    "crop": {
+     "x": 0.0319,
+     "y": 0,
+     "s": 0.9098,
+     "side": 3523,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 11
+   }
+  },
+  {
+   "order": 2,
+   "file": "2023-04-11 Fussball, Frauen, Länderspiel, Deutschland - Brasilien 1DX 0215 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-04-11_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Brasilien_1DX_0215_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2023-04-11_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Brasilien_1DX_0215_by_Stepro.jpg/500px-2023-04-11_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Brasilien_1DX_0215_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2160,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/2023-04-11_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Brasilien_1DX_0215_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-04-11",
+   "object": "2023-04-11 Fussball, Frauen, Länderspiel, Deutschland - Brasilien 1DX 0215 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Brasilien: Jule Brand (GER, 22); Porträt, Einzelbild",
+   "cats": [
+    "2023-04-11 Women Soccer Germany - Brazil",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230411fussballfrauenlanderspieldeutschlandbrasilien1dx0215bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2160 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 16,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.145,
+     "sharp": 721,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.471,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 235
+    },
+    "face": {
+     "x": 0.3575400114059448,
+     "y": 0.1710001826286316,
+     "w": 0.4708545207977295,
+     "h": 0.3139118552207947,
+     "conf": 0.8165976405143738
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2160,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "2023-06-26 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6284 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-06-26_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6284_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2023-06-26_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6284_by_Stepro.jpg/500px-2023-06-26_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6284_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 4743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2023-06-26_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6284_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-06-26",
+   "object": "2023-06-26 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6284 by Stepro",
+   "desc": "Fussball, Frauen, Deutsche Nationalmannschaft, Media Day: Jule Brand; Porträt, Einzelbild",
+   "cats": [
+    "Jule Brand",
+    "Media Day DFB Women 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230626fussballfrauendeutschenationalmannschaftmediaday1dx6284bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3162 x 4743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.017,
+     "sharp": 1156,
+     "quality": null,
+     "lum": 148,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 155
+    },
+    "face": {
+     "x": 0.32075709104537964,
+     "y": 0.23839479684829712,
+     "w": 0.30992627143859863,
+     "h": 0.20663177967071533,
+     "conf": 0.9580923318862915
+    },
+    "crop": {
+     "x": 0.1092,
+     "y": 0.0699,
+     "s": 0.7379,
+     "side": 2333,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 83,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "2023-07-03 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6568 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6568_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6568_by_Stepro.jpg/500px-2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6568_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 4743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6568_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-07-03",
+   "object": "2023-07-03 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6568 by Stepro",
+   "desc": "Fussball, Frauen, Deutsche Nationalmannschaft, Media Day: Jule Brand (GER, 22); Porträt, Einzelbild",
+   "cats": [
+    "Jule Brand",
+    "Media Day DFB Women 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230703fussballfrauendeutschenationalmannschaftmediaday1dx6568bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3162 x 4743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 1069,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.40842074155807495,
+     "y": 0.11626117676496506,
+     "w": 0.19027972221374512,
+     "h": 0.1268569827079773,
+     "conf": 0.9298863410949707
+    },
+    "crop": {
+     "x": 0.2746,
+     "y": 0.0128,
+     "s": 0.453,
+     "side": 1433,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 75,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "2023-07-07 Fussball, Frauen, Länderspiel, Deutschland - Sambia 1DX 7027 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-07-07_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Sambia_1DX_7027_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2023-07-07_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Sambia_1DX_7027_by_Stepro_%28cropped%29.jpg/500px-2023-07-07_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Sambia_1DX_7027_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 853,
+    "original": false
+   },
+   "original": {
+    "w": 1256,
+    "h": 2143,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/2023-07-07_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Sambia_1DX_7027_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-07-07",
+   "object": "2023-07-07 Fussball, Frauen, Länderspiel, Deutschland - Sambia 1DX 7027 by Stepro (cropped)",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Sambia: von links: Ochumba Lubanji Oseke (ZAM, 23), Jule Brand (GER, 22)",
+   "cats": [
+    "2023-07-07 Women Soccer Germany - Zambia",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230707fussballfrauenlanderspieldeutschlandsambia1dx7027bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1256 x 2143: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.201,
+     "sharp": 1140,
+     "quality": null,
+     "lum": 147,
+     "pitch": 32,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.424447625875473,
+     "y": 0.09195705503225327,
+     "w": 0.15654554963111877,
+     "h": 0.09172264486551285,
+     "conf": 0.7372362613677979
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0909 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0909_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0909_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0909_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0909_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0909 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22); Porträt, Einzelbild",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx0909bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.098,
+     "sharp": 707,
+     "quality": null,
+     "lum": 163,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.37333592772483826,
+     "y": 0.25637319684028625,
+     "w": 0.17197468876838684,
+     "h": 0.25815293192863464,
+     "conf": 0.9588161706924438
+    },
+    "crop": {
+     "x": 0.272,
+     "y": 0.046,
+     "s": 0.4095,
+     "side": 1373,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 12
+   }
+  },
+  {
+   "order": 7,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0913 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0913_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0913_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0913_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0913_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0913 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22); Porträt, Einzelbild",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx0913bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -53,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.648,
+     "sharp": 491,
+     "quality": null,
+     "lum": 154,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.3095020353794098,
+     "y": 0.20611196756362915,
+     "w": 0.16533249616622925,
+     "h": 0.2482093870639801,
+     "conf": 0.8197908401489258
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "2023-04-11 Fussball, Frauen, Länderspiel, Deutschland - Brasilien 1DX 0222 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-04-11_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Brasilien_1DX_0222_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2023-04-11_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Brasilien_1DX_0222_by_Stepro.jpg/500px-2023-04-11_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Brasilien_1DX_0222_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/2023-04-11_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Brasilien_1DX_0222_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-04-11",
+   "object": "2023-04-11 Fussball, Frauen, Länderspiel, Deutschland - Brasilien 1DX 0222 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Brasilien: Jule Brand (GER, 22); Porträt, Einzelbild",
+   "cats": [
+    "2023-04-11 Women Soccer Germany - Brazil",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230411fussballfrauenlanderspieldeutschlandbrasilien1dx0222bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.053,
+     "sharp": 1915,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.3753305673599243,
+     "y": 0.22948259115219116,
+     "w": 0.2283487319946289,
+     "h": 0.34286922216415405,
+     "conf": 0.796271800994873
+    },
+    "crop": {
+     "x": 0.2318,
+     "y": 0,
+     "s": 0.5437,
+     "side": 1762,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 80,
+    "rank": 5
+   }
+  },
+  {
+   "order": 9,
+   "file": "2021-06-15 Fussball, Frauen, Länderspiel, Deutschland - Chile 1DX 4924 2 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-06-15_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Chile_1DX_4924_2_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2021-06-15_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Chile_1DX_4924_2_by_Stepro.jpg/500px-2021-06-15_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Chile_1DX_4924_2_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2581,
+    "h": 3872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/2021-06-15_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Chile_1DX_4924_2_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-06-15",
+   "object": "2021-06-15 Fussball, Frauen, Länderspiel, Deutschland - Chile 1DX 4924 2 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Chile: Jule Brand (GER, 28)",
+   "cats": [
+    "2021-06-15 Women Soccer Germany - Chile",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20210615fussballfrauenlanderspieldeutschlandchile1dx49242bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2581 x 3872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -56,
+     "roll": -17,
+     "eyes": 2,
+     "noseOffset": 0.506,
+     "sharp": 154,
+     "quality": null,
+     "lum": 193,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.38014793395996094,
+     "y": 0.157484233379364,
+     "w": 0.12280648946762085,
+     "h": 0.08188124001026154,
+     "conf": 0.681195855140686
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4946 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-09-21_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Serbien_1DX_4946_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4946_by_Stepro.jpg/500px-2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4946_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4946_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-09-21",
+   "object": "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4946 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Serbien: Jule Brand (GER, 19) beim Kopfball",
+   "cats": [
+    "2021-09-21 Women Soccer Germany - Serbia",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20210921fussballfrauenlanderspieldeutschlandserbien1dx4946bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "2021-10-26 Fussball, Frauen, Länderspiel, Deutschland - Israel 1DX 1061 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-10-26_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Israel_1DX_1061_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2021-10-26_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Israel_1DX_1061_by_Stepro.jpg/500px-2021-10-26_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Israel_1DX_1061_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/2021-10-26_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Israel_1DX_1061_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-10-26",
+   "object": "2021-10-26 Fussball, Frauen, Länderspiel, Deutschland - Israel 1DX 1061 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Israel: von links: Jule Brand (GER, 19), Irena Kuznezov (ISR, 12); Zweikampf, Duell, Aktion, action",
+   "cats": [
+    "2021-10-26 Women Soccer Germany - Israel",
+    "Irena Kuznezov",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20211026fussballfrauenlanderspieldeutschlandisrael1dx1061bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "2021-10-26 Fussball, Frauen, Länderspiel, Deutschland - Israel 1DX 1096 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-10-26_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Israel_1DX_1096_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2021-10-26_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Israel_1DX_1096_by_Stepro.jpg/500px-2021-10-26_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Israel_1DX_1096_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/2021-10-26_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Israel_1DX_1096_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-10-26",
+   "object": "2021-10-26 Fussball, Frauen, Länderspiel, Deutschland - Israel 1DX 1096 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Israel: Rahel Shtainshnaider (ISR, 20) in der Abwehr gegen Jule Brand (GER, 19)",
+   "cats": [
+    "2021-10-26 Women Soccer Germany - Israel",
+    "Jule Brand",
+    "Rahel Shtainshnaider"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20211026fussballfrauenlanderspieldeutschlandisrael1dx1096bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0265.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0265.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0265.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0265.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2160,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0265.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0265",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2160 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.049,
+     "sharp": 856,
+     "quality": null,
+     "lum": 156,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.4783802032470703,
+     "y": 0.08181338012218475,
+     "w": 0.13753128051757812,
+     "h": 0.09168295562267303,
+     "conf": 0.8665598034858704
+    },
+    "crop": {
+     "x": 0.3912,
+     "y": 0.007,
+     "s": 0.3275,
+     "side": 707,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 4
+   }
+  },
+  {
+   "order": 14,
+   "file": "2025-04-08 Fussball, UEFA Women's Nations League, Deutschland - Schottland STP 2126.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-04-08_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_Schottland_STP_2126.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2025-04-08_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_Schottland_STP_2126.jpg/500px-2025-04-08_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_Schottland_STP_2126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2645,
+    "h": 2645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/2025-04-08_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_Schottland_STP_2126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-04-08",
+   "object": "2025-04-08 Fussball, UEFA Women's Nations League, Deutschland - Schottland STP 2126",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Schottland: Jule Brand (GER, 22); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2025-04-08 Women Soccer Germany - Scotland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250408fussballuefawomensnationsleaguedeutschlandschottlandstp2126",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2645 x 2645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.311,
+     "sharp": 120,
+     "quality": null,
+     "lum": 146,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.39352017641067505,
+     "y": 0.10660792887210846,
+     "w": 0.09283691644668579,
+     "h": 0.09281539916992188,
+     "conf": 0.7654896378517151
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4870 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-09-21_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Serbien_1DX_4870_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4870_by_Stepro.jpg/500px-2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4870_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4870_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-09-21",
+   "object": "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4870 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Serbien: Jule Brand (GER, 19); Aktion, action",
+   "cats": [
+    "2021-09-21 Women Soccer Germany - Serbia",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20210921fussballfrauenlanderspieldeutschlandserbien1dx4870bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": -22,
+     "eyes": 2,
+     "noseOffset": 0.243,
+     "sharp": 29,
+     "quality": null,
+     "lum": 170,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.4146299362182617,
+     "y": 0.11891055107116699,
+     "w": 0.05478185415267944,
+     "h": 0.08227026462554932,
+     "conf": 0.7834660410881042
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "2023-07-07 Fussball, Frauen, Länderspiel, Deutschland - Sambia 1DX 7027 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-07-07_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Sambia_1DX_7027_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2023-07-07_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Sambia_1DX_7027_by_Stepro.jpg/500px-2023-07-07_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Sambia_1DX_7027_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2023-07-07_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Sambia_1DX_7027_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-07-07",
+   "object": "2023-07-07 Fussball, Frauen, Länderspiel, Deutschland - Sambia 1DX 7027 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Sambia: von links: Ochumba Lubanji Oseke (ZAM, 23), Jule Brand (GER, 22)",
+   "cats": [
+    "2023-07-07 Women Soccer Germany - Zambia",
+    "Jule Brand",
+    "Ochumba Lubanji"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230707fussballfrauenlanderspieldeutschlandsambia1dx7027bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "2023-07-07 Fussball, Frauen, Länderspiel, Deutschland - Sambia 1DX 7028 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-07-07_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Sambia_1DX_7028_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2023-07-07_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Sambia_1DX_7028_by_Stepro.jpg/500px-2023-07-07_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Sambia_1DX_7028_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2023-07-07_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Sambia_1DX_7028_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-07-07",
+   "object": "2023-07-07 Fussball, Frauen, Länderspiel, Deutschland - Sambia 1DX 7028 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Sambia: von links: Ochumba Lubanji Oseke (ZAM, 23), Jule Brand (GER, 22)",
+   "cats": [
+    "2023-07-07 Women Soccer Germany - Zambia",
+    "Jule Brand",
+    "Ochumba Lubanji"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230707fussballfrauenlanderspieldeutschlandsambia1dx7028bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "2023-09-26 Fussball, UEFA Women's Nations League, Deutschland - Island 1DX 2481.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-09-26_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_Island_1DX_2481.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2023-09-26_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_Island_1DX_2481.jpg/500px-2023-09-26_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_Island_1DX_2481.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2023-09-26_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_Island_1DX_2481.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-09-26",
+   "object": "2023-09-26 Fussball, UEFA Women's Nations League, Deutschland - Island 1DX 2481",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Island: von links: Selma Sol Magnusdottir (ISL, 7), Jule Brand (GER, 22); Zweikampf, Duell, Aktion, action",
+   "cats": [
+    "2023-09-26 Women Soccer Germany - Iceland",
+    "Jule Brand",
+    "Selma Sól Magnúsdóttir"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230926fussballuefawomensnationsleaguedeutschlandisland1dx2481",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "2024-09-14 Fußball, Frauen-Bundesliga, FC Carl Zeiss Jena - VfL Wolfsburg STP 4724 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-09-14_Fu%C3%9Fball,_Frauen-Bundesliga,_FC_Carl_Zeiss_Jena_-_VfL_Wolfsburg_STP_4724_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2024-09-14_Fu%C3%9Fball%2C_Frauen-Bundesliga%2C_FC_Carl_Zeiss_Jena_-_VfL_Wolfsburg_STP_4724_by_Stepro.jpg/500px-2024-09-14_Fu%C3%9Fball%2C_Frauen-Bundesliga%2C_FC_Carl_Zeiss_Jena_-_VfL_Wolfsburg_STP_4724_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2024-09-14_Fu%C3%9Fball%2C_Frauen-Bundesliga%2C_FC_Carl_Zeiss_Jena_-_VfL_Wolfsburg_STP_4724_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2024-09-14",
+   "object": "2024-09-14 Fußball, Frauen-Bundesliga, FC Carl Zeiss Jena - VfL Wolfsburg STP 4724 by Stepro",
+   "desc": "Fußball, Frauen-Bundesliga, FC Carl Zeiss Jena - VfL Wolfsburg: von links: Jule Brand (Wolfsburg, 29), Josephine Bonsu (Jena, 23)",
+   "cats": [
+    "2024-09-14 FC Carl Zeiss Jena vs. VfL Wolfsburg",
+    "Josephine Bonsu",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20240914fussballfrauenbundesligafccarlzeissjenavflwolfsburgstp4724bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.403,
+     "sharp": 326,
+     "quality": null,
+     "lum": 147,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.5007268190383911,
+     "y": 0.12423285841941833,
+     "w": 0.0937201976776123,
+     "h": 0.14071738719940186,
+     "conf": 0.6192444562911987
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "2024-09-14 Fußball, Frauen-Bundesliga, FC Carl Zeiss Jena - VfL Wolfsburg STP 4753 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-09-14_Fu%C3%9Fball,_Frauen-Bundesliga,_FC_Carl_Zeiss_Jena_-_VfL_Wolfsburg_STP_4753_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2024-09-14_Fu%C3%9Fball%2C_Frauen-Bundesliga%2C_FC_Carl_Zeiss_Jena_-_VfL_Wolfsburg_STP_4753_by_Stepro.jpg/500px-2024-09-14_Fu%C3%9Fball%2C_Frauen-Bundesliga%2C_FC_Carl_Zeiss_Jena_-_VfL_Wolfsburg_STP_4753_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/2024-09-14_Fu%C3%9Fball%2C_Frauen-Bundesliga%2C_FC_Carl_Zeiss_Jena_-_VfL_Wolfsburg_STP_4753_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2024-09-14",
+   "object": "2024-09-14 Fußball, Frauen-Bundesliga, FC Carl Zeiss Jena - VfL Wolfsburg STP 4753 by Stepro",
+   "desc": "Fußball, Frauen-Bundesliga, FC Carl Zeiss Jena - VfL Wolfsburg: Jule Brand (Wolfsburg, 29); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2024-09-14 FC Carl Zeiss Jena vs. VfL Wolfsburg",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20240914fussballfrauenbundesligafccarlzeissjenavflwolfsburgstp4753bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 57,
+     "roll": 50,
+     "eyes": 2,
+     "noseOffset": 0.424,
+     "sharp": 76,
+     "quality": null,
+     "lum": 143,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.5922985076904297,
+     "y": 0.293996125459671,
+     "w": 0.07002103328704834,
+     "h": 0.10513472557067871,
+     "conf": 0.8267346620559692
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich IMG 6372.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_IMG_6372.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_IMG_6372.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_IMG_6372.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_IMG_6372.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich IMG 6372",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: von links: Elisa Senß (GER, 20), Laura Feiersinger (AUT, 10), dahinter Jule Brand (GER, 22); Zweikampf, Duell, Aktion, action",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Elisa Senß",
+    "Jule Brand",
+    "Laura Feiersinger"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichimg6372",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich IMG 6381.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_IMG_6381.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_IMG_6381.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_IMG_6381.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_IMG_6381.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich IMG 6381",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: von links: Laura Wienroither (AUT, 12), Jule Brand (GER, 22); Zweikampf, Duell, Aktion, action",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand",
+    "Laura Wienroither in 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichimg6381",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": 17,
+     "eyes": 2,
+     "noseOffset": 0.25,
+     "sharp": 65,
+     "quality": null,
+     "lum": 127,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.43787962198257446,
+     "y": 0.13419610261917114,
+     "w": 0.06979453563690186,
+     "h": 0.10482573509216309,
+     "conf": 0.7941916584968567
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0111.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0111.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0111.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0111",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22), dahinter Verena Hanshaw (AUT, 19)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand",
+    "Verena Hanshaw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0111",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.049,
+     "sharp": 160,
+     "quality": null,
+     "lum": 151,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 32
+    },
+    "face": {
+     "x": 0.4738176763057709,
+     "y": 0.11213517189025879,
+     "w": 0.063722163438797,
+     "h": 0.09568551182746887,
+     "conf": 0.6157005429267883
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 24,
+   "file": "2025-04-08 Fussball, UEFA Women's Nations League, Deutschland - Schottland STP 2125.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-04-08_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_Schottland_STP_2125.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2025-04-08_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_Schottland_STP_2125.jpg/500px-2025-04-08_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_Schottland_STP_2125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/2025-04-08_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_Schottland_STP_2125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-04-08",
+   "object": "2025-04-08 Fussball, UEFA Women's Nations League, Deutschland - Schottland STP 2125",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Schottland: Jule Brand (GER, 22); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2025-04-08 Women Soccer Germany - Scotland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250408fussballuefawomensnationsleaguedeutschlandschottlandstp2125",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.31,
+     "sharp": 38,
+     "quality": null,
+     "lum": 145,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.3447892963886261,
+     "y": 0.10181009769439697,
+     "w": 0.05892416834831238,
+     "h": 0.08847063779830933,
+     "conf": 0.7970774173736572
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 25,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0654 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0654_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0654_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0654_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0654_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0654 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22)",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx0654bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.125,
+     "sharp": 99,
+     "quality": null,
+     "lum": 180,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.4274270534515381,
+     "y": 0.10633545368909836,
+     "w": 0.08905661106109619,
+     "h": 0.08904901891946793,
+     "conf": 0.7964244484901428
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 26,
+   "file": "2023-04-11 Fussball, Frauen, Länderspiel, Deutschland - Brasilien 1DX 0269 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-04-11_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Brasilien_1DX_0269_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2023-04-11_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Brasilien_1DX_0269_by_Stepro.jpg/500px-2023-04-11_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Brasilien_1DX_0269_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2160,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/2023-04-11_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Brasilien_1DX_0269_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-04-11",
+   "object": "2023-04-11 Fussball, Frauen, Länderspiel, Deutschland - Brasilien 1DX 0269 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Brasilien: von links: Gabrielle Portilho (BRA, 25), Jule Brand (GER, 22)",
+   "cats": [
+    "2023-04-11 Women Soccer Germany - Brazil",
+    "Gabi Portilho",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230411fussballfrauenlanderspieldeutschlandbrasilien1dx0269bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2160 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 27,
+   "file": "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4871 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-09-21_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Serbien_1DX_4871_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4871_by_Stepro.jpg/500px-2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4871_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4871_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-09-21",
+   "object": "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4871 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Serbien: Jule Brand (GER, 19); Aktion, action",
+   "cats": [
+    "2021-09-21 Women Soccer Germany - Serbia",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20210921fussballfrauenlanderspieldeutschlandserbien1dx4871bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -22,
+     "eyes": 2,
+     "noseOffset": 0.216,
+     "sharp": 29,
+     "quality": null,
+     "lum": 169,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.45783454179763794,
+     "y": 0.1522197425365448,
+     "w": 0.05279552936553955,
+     "h": 0.07925894856452942,
+     "conf": 0.826615571975708
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 28,
+   "file": "2021-10-26 Fussball, Frauen, Länderspiel, Deutschland - Israel 1DX 1131 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-10-26_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Israel_1DX_1131_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2021-10-26_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Israel_1DX_1131_by_Stepro.jpg/500px-2021-10-26_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Israel_1DX_1131_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2021-10-26_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Israel_1DX_1131_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-10-26",
+   "object": "2021-10-26 Fussball, Frauen, Länderspiel, Deutschland - Israel 1DX 1131 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Israel: Tor zum 4:0 durch Jule Brand (GER, 19)",
+   "cats": [
+    "2021-10-26 Women Soccer Germany - Israel",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20211026fussballfrauenlanderspieldeutschlandisrael1dx1131bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 29,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0112.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0112.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0112.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0112",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22), dahinter Verena Hanshaw (AUT, 19)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand",
+    "Verena Hanshaw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 30,
+   "file": "2023-06-26 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6281 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-06-26_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6281_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2023-06-26_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6281_by_Stepro.jpg/500px-2023-06-26_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6281_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4743,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/2023-06-26_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6281_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-06-26",
+   "object": "2023-06-26 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6281 by Stepro",
+   "desc": "Fussball, Frauen, Deutsche Nationalmannschaft, Media Day: Jule Brand; Porträt, Einzelbild",
+   "cats": [
+    "Jule Brand",
+    "Media Day DFB Women 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230626fussballfrauendeutschenationalmannschaftmediaday1dx6281bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4743 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.025,
+     "sharp": 1090,
+     "quality": null,
+     "lum": 207,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 131
+    },
+    "face": {
+     "x": 0.3549007177352905,
+     "y": 0.35056719183921814,
+     "w": 0.26287251710891724,
+     "h": 0.39466360211372375,
+     "conf": 0.9421466588973999
+    },
+    "crop": {
+     "x": 0.1768,
+     "y": 0.0292,
+     "s": 0.6259,
+     "side": 2969,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 6
+   }
+  },
+  {
+   "order": 31,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1041 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_1041_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1041_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1041_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1041_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1041 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22) bei der Pressekonferenz",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx1041bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.013,
+     "sharp": 2001,
+     "quality": null,
+     "lum": 195,
+     "faceShare": 0.42,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 154
+    },
+    "face": {
+     "x": 0.38456687331199646,
+     "y": 0.23593029379844666,
+     "w": 0.30839118361473083,
+     "h": 0.30839869379997253,
+     "conf": 0.8200374245643616
+    },
+    "crop": {
+     "x": 0.175,
+     "y": 0,
+     "s": 0.7343,
+     "side": 2010,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 8
+   }
+  },
+  {
+   "order": 32,
+   "file": "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4945 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-09-21_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Serbien_1DX_4945_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4945_by_Stepro.jpg/500px-2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4945_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/2021-09-21_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Serbien_1DX_4945_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-09-21",
+   "object": "2021-09-21 Fussball, Frauen, Länderspiel, Deutschland - Serbien 1DX 4945 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Serbien: Jule Brand (GER, 19) beim Kopfball",
+   "cats": [
+    "2021-09-21 Women Soccer Germany - Serbia",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20210921fussballfrauenlanderspieldeutschlandserbien1dx4945bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 33,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0153.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0153.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0153.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0153",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0153",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -50,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.592,
+     "sharp": 502,
+     "quality": null,
+     "lum": 141,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.3900067210197449,
+     "y": 0.20383885502815247,
+     "w": 0.14553135633468628,
+     "h": 0.2184494137763977,
+     "conf": 0.9184523224830627
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 34,
+   "file": "2023-07-03 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6570 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6570_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6570_by_Stepro.jpg/500px-2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6570_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4743,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6570_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-07-03",
+   "object": "2023-07-03 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6570 by Stepro",
+   "desc": "Fussball, Frauen, Deutsche Nationalmannschaft, Media Day: Jule Brand (GER, 22); Porträt, Einzelbild",
+   "cats": [
+    "Jule Brand",
+    "Media Day DFB Women 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20230703fussballfrauendeutschenationalmannschaftmediaday1dx6570bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4743 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.005,
+     "sharp": 645,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.4380050301551819,
+     "y": 0.16117459535598755,
+     "w": 0.1417638659477234,
+     "h": 0.21287885308265686,
+     "conf": 0.9685096740722656
+    },
+    "crop": {
+     "x": 0.3396,
+     "y": 0,
+     "s": 0.3375,
+     "side": 1601,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 9
+   }
+  },
+  {
+   "order": 35,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0957 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0957_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0957_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0957_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0957_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0957 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: von links: Noelle Maritz (SUI, 5), Jule Brand (GER, 22); Zweikampf, Duell, Aktion, action",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand",
+    "Noelle Maritz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx0957bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 36,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0154.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0154.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0154.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0154",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0154",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -60,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.857,
+     "sharp": 193,
+     "quality": null,
+     "lum": 136,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.34893152117729187,
+     "y": 0.1297484040260315,
+     "w": 0.12113064527511597,
+     "h": 0.18192216753959656,
+     "conf": 0.8253446817398071
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 37,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0958 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0958_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0958_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0958_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0958_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0958 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: von links: Noelle Maritz (SUI, 5), Jule Brand (GER, 22); Zweikampf, Duell, Aktion, action",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand",
+    "Noelle Maritz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx0958bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 38,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0156.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0156.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0156.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0156",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0156",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.564,
+     "sharp": 484,
+     "quality": null,
+     "lum": 145,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.4826180040836334,
+     "y": 0.1367235779762268,
+     "w": 0.13106653094291687,
+     "h": 0.19679787755012512,
+     "conf": 0.8965977430343628
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 39,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0959 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0959_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0959_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0959_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0959_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0959 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22), dahinter Noelle Maritz (SUI, 5); Zweikampf, Duell, Aktion, action",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand",
+    "Noelle Maritz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx0959bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 40,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0158.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0158.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0158.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0158.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0158.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0158",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0158",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.552,
+     "sharp": 442,
+     "quality": null,
+     "lum": 144,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.40165987610816956,
+     "y": 0.17682453989982605,
+     "w": 0.14593437314033508,
+     "h": 0.21919023990631104,
+     "conf": 0.855843722820282
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 41,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0960 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_0960_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0960_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0960_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_0960_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 0960 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22), dahinter Noelle Maritz (SUI, 5); Zweikampf, Duell, Aktion, action",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand",
+    "Noelle Maritz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx0960bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 42,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0159.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0159.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0159.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0159",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0159",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.646,
+     "sharp": 447,
+     "quality": null,
+     "lum": 142,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.34814345836639404,
+     "y": 0.16897037625312805,
+     "w": 0.15322786569595337,
+     "h": 0.23019474744796753,
+     "conf": 0.8147692680358887
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 43,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1039 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_1039_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1039_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1039_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1039_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1039 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22) bei der Pressekonferenz",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx1039bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.071,
+     "sharp": 1992,
+     "quality": null,
+     "lum": 205,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.4053010046482086,
+     "y": 0.21555054187774658,
+     "w": 0.23370054364204407,
+     "h": 0.3508875370025635,
+     "conf": 0.9494854211807251
+    },
+    "crop": {
+     "x": 0.2233,
+     "y": 0,
+     "s": 0.5564,
+     "side": 1866,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 10
+   }
+  },
+  {
+   "order": 44,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0182.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0182.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0182.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0182",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: von links: Jule Brand (GER, 22), Laura Feiersinger (AUT, 10)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand",
+    "Laura Feiersinger"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0182",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.252,
+     "sharp": 53,
+     "quality": null,
+     "lum": 120,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.6630918979644775,
+     "y": 0.24367913603782654,
+     "w": 0.05428910255432129,
+     "h": 0.08152389526367188,
+     "conf": 0.8306957483291626
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 45,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1040 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_1040_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1040_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1040_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1040_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1040 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22) bei der Pressekonferenz",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx1040bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.178,
+     "sharp": 1302,
+     "quality": null,
+     "lum": 203,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.4721277952194214,
+     "y": 0.25800058245658875,
+     "w": 0.1973191499710083,
+     "h": 0.2962837517261505,
+     "conf": 0.784122109413147
+    },
+    "crop": {
+     "x": 0.2907,
+     "y": 0.0168,
+     "s": 0.4698,
+     "side": 1576,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 13
+   }
+  },
+  {
+   "order": 46,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0197.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0197.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0197.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0197",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: von links: Jule Brand (GER, 22), Laura Feiersinger (AUT, 10); Zweikampf, Duell, Aktion, action",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand",
+    "Laura Feiersinger"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0197",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 47,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1042 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_1042_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1042_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1042_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1042_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1042 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22) bei der Pressekonferenz",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx1042bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.023,
+     "sharp": 1283,
+     "quality": null,
+     "lum": 205,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.42160847783088684,
+     "y": 0.2142401933670044,
+     "w": 0.2120998203754425,
+     "h": 0.31848442554473877,
+     "conf": 0.919884979724884
+    },
+    "crop": {
+     "x": 0.2779,
+     "y": 0,
+     "s": 0.505,
+     "side": 1694,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 7
+   }
+  },
+  {
+   "order": 48,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0220.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0220.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0220.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0220",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0220",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.199,
+     "sharp": 153,
+     "quality": null,
+     "lum": 174,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.3866693675518036,
+     "y": 0.07837271690368652,
+     "w": 0.07122302055358887,
+     "h": 0.10685884952545166,
+     "conf": 0.8344331979751587
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 49,
+   "file": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1047 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-06-24_Fussball,_Frauen,_L%C3%A4nderspiel,_Deutschland_-_Schweiz_1DX_1047_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1047_by_Stepro.jpg/500px-2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1047_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2022-06-24_Fussball%2C_Frauen%2C_L%C3%A4nderspiel%2C_Deutschland_-_Schweiz_1DX_1047_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-06-24",
+   "object": "2022-06-24 Fussball, Frauen, Länderspiel, Deutschland - Schweiz 1DX 1047 by Stepro",
+   "desc": "Fussball, Frauen, Länderspiel, Deutschland - Schweiz: Jule Brand (GER, 22) bei der Pressekonferenz",
+   "cats": [
+    "2022-06-24 Women Soccer Germany - Switzerland",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20220624fussballfrauenlanderspieldeutschlandschweiz1dx1047bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -58,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.722,
+     "sharp": 772,
+     "quality": null,
+     "lum": 199,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 84
+    },
+    "face": {
+     "x": 0.3959849774837494,
+     "y": 0.2848922908306122,
+     "w": 0.16770640015602112,
+     "h": 0.25181296467781067,
+     "conf": 0.8596329689025879
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 50,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0242.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0242.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0242.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0242.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0242.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0242",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: von links: Jule Brand (GER, 22), Verena Hanshaw (AUT, 19)",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand",
+    "Verena Hanshaw"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.071,
+     "sharp": 160,
+     "quality": null,
+     "lum": 169,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.3605371117591858,
+     "y": 0.10756877064704895,
+     "w": 0.07142478227615356,
+     "h": 0.1072813868522644,
+     "conf": 0.6498506665229797
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 51,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0245.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0245.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0245.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0245.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0245.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0245",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0245",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 52,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0249.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0249.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0249.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0249.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0249.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0249",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0249",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.326,
+     "sharp": 60,
+     "quality": null,
+     "lum": 197,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.48215746879577637,
+     "y": 0.08663329482078552,
+     "w": 0.062233686447143555,
+     "h": 0.0934707522392273,
+     "conf": 0.7488900423049927
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 53,
+   "file": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0250.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0250.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0250.jpg/500px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2025-02-25",
+   "object": "2025-02-25 Fussball, UEFA Women's Nations League, Deutschland - Österreich STP 0250",
+   "desc": "Fussball, UEFA Women's Nations League, Deutschland - Österreich: Jule Brand (GER, 22); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2025-02-25 Women Soccer Germany - Austria",
+    "Jule Brand"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jule Brand"
+    ]
+   ],
+   "photoKey": "20250225fussballuefawomensnationsleaguedeutschlandosterreichstp0250",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jule Brand\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 53,
+ "at": "2026-12-04T00:11:33.108Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:05:10.496Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 53,
+  "pass": 13,
+  "clean": 4,
+  "best": "2023-06-26 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6284 by Stepro.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:45.181Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 13,
+  "removed": {
+   "his whole name is not in its file name": 13
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:32:09.185Z"
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "id": "Q359741",
+ "name": "Mitsuo Ogasawara",
+ "era": "everyone else",
+ "rank": 686,
+ "category": "Mitsuo Ogasawara",
+ "categoriesOnRecord": [
+  "Mitsuo Ogasawara"
+ ],
+ "p18": [
+  "Mitsuo Ogasawara.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "a scene, by its text": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mitsuo Ogasawara"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:40:27.192Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:54:39.041Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mitsuo ogasawara\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T19:10:25.268Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 4,
+  "removed": {
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:52:33.107Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:41:09.434Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q359741 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "a scene, by its name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:31:38.579Z"
+ }
+}

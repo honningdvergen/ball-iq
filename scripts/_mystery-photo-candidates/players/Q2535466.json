@@ -1,0 +1,168 @@
+{
+ "id": "Q2535466",
+ "name": "Saburo Kawabuchi",
+ "era": "everyone else",
+ "rank": 909,
+ "category": "Saburō Kawabuchi",
+ "categoriesOnRecord": [
+  "Saburō Kawabuchi"
+ ],
+ "p18": [
+  "Saburō Kawabuchi 20120316.jpg"
+ ],
+ "removed": {
+  "licence or author": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Saburō Kawabuchi"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Saburō Kawabuchi 20120316.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sabur%C5%8D_Kawabuchi_20120316.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sabur%C5%8D_Kawabuchi_20120316.jpg/500px-Sabur%C5%8D_Kawabuchi_20120316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2832,
+    "h": 4256,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Sabur%C5%8D_Kawabuchi_20120316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "文部科学省",
+   "date": "2012-03-16 14:32:53",
+   "object": "Saburō Kawabuchi 20120316",
+   "desc": "川淵 三郎 文化功労者顕彰に際して公表された肖像写真",
+   "cats": [
+    "Saburō Kawabuchi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Saburō Kawabuchi"
+    ]
+   ],
+   "photoKey": "saburokawabuchi20120316",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2832 x 4256: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 1242,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.28378811478614807,
+     "y": 0.2665642201900482,
+     "w": 0.3717343509197235,
+     "h": 0.24748340249061584,
+     "conf": 0.8593145608901978
+    },
+    "crop": {
+     "x": 0.0452,
+     "y": 0.0649,
+     "s": 0.8851,
+     "side": 2507,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 84,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:04:11.857Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:43:44.582Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Saburō Kawabuchi 20120316.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2535466 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:47:47.685Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:35.192Z"
+ }
+}

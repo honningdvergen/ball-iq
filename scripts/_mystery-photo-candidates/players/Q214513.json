@@ -1,0 +1,324 @@
+{
+ "id": "Q214513",
+ "name": "Mark Hughes",
+ "era": "everyone else",
+ "rank": 1185,
+ "category": "Mark Hughes",
+ "categoriesOnRecord": [
+  "Mark Hughes"
+ ],
+ "p18": [
+  "1 mark hughes 2015.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mark Hughes"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 mark hughes 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_mark_hughes_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/1_mark_hughes_2015.jpg/500px-1_mark_hughes_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 807,
+    "original": false
+   },
+   "original": {
+    "w": 2286,
+    "h": 3690,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/1_mark_hughes_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2015-07-18 18:29:27",
+   "object": "1 mark hughes 2015",
+   "desc": "mark hughes manager stoke city barclays asia 2015",
+   "cats": [
+    "Mark Hughes"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mark Hughes"
+    ]
+   ],
+   "photoKey": "1markhughes2015",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2286 x 3690: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.042,
+     "sharp": 790,
+     "quality": null,
+     "lum": 107,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.3975827991962433,
+     "y": 0.08940743654966354,
+     "w": 0.15133628249168396,
+     "h": 0.09376507252454758,
+     "conf": 0.8009334206581116
+    },
+    "crop": {
+     "x": 0.2981,
+     "y": 0.013,
+     "s": 0.3603,
+     "side": 824,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mark Hughes 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Hughes_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mark_Hughes_2015.jpg/500px-Mark_Hughes_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 834,
+    "h": 1134,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Mark_Hughes_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2015-07-18 18:29:27",
+   "object": "Mark Hughes 2015",
+   "desc": "mark hughes manager stoke city barclays asia 2015",
+   "cats": [
+    "Mark Hughes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Hughes"
+    ]
+   ],
+   "photoKey": "markhughes2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Hughes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "834 x 1134: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.056,
+     "sharp": 1672,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.441,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 220
+    },
+    "face": {
+     "x": 0.28718292713165283,
+     "y": 0.22636306285858154,
+     "w": 0.4409220814704895,
+     "h": 0.3242117762565613,
+     "conf": 0.8154635429382324
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 834,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Maurizio Sarri Mark Hughes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maurizio_Sarri_Mark_Hughes.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Maurizio_Sarri_Mark_Hughes.jpg/500px-Maurizio_Sarri_Mark_Hughes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3443,
+    "h": 3443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Maurizio_Sarri_Mark_Hughes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial",
+   "date": "2018-10-07",
+   "object": "Maurizio Sarri Mark Hughes",
+   "desc": "Southampton 0 Chelsea 3",
+   "cats": [
+    "FA Premier League season 2018-2019",
+    "Mark Hughes",
+    "Maurizio Sarri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Hughes"
+    ]
+   ],
+   "photoKey": "mauriziosarrimarkhughes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Hughes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3443 x 3443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.167,
+     "sharp": 69,
+     "quality": null,
+     "lum": 122,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.32284015417099,
+     "y": 0.16539832949638367,
+     "w": 0.07162055373191833,
+     "h": 0.0716230720281601,
+     "conf": 0.8086502552032471
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:17:42.168Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:12:37.815Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "1 mark hughes 2015.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q214513 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 1,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:07:15.805Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:21.541Z"
+ }
+}

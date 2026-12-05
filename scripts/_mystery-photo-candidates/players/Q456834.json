@@ -1,0 +1,759 @@
+{
+ "id": "Q456834",
+ "name": "Oribe Peralta",
+ "era": "stopped in 2015 or later",
+ "rank": 1568,
+ "category": "Oribe Peralta",
+ "categoriesOnRecord": [
+  "Oribe Peralta"
+ ],
+ "p18": [
+  "Oribe Peralta Selección Mexicana.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oribe Peralta"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Mexico vs Senegal @ London 2012 -12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Xolos vs santos-68.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oribe Peralta Selección Mexicana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oribe_Peralta_Selecci%C3%B3n_Mexicana.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Oribe_Peralta_Selecci%C3%B3n_Mexicana.jpg/500px-Oribe_Peralta_Selecci%C3%B3n_Mexicana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Oribe_Peralta_Selecci%C3%B3n_Mexicana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "ProtoplasmaKid",
+   "date": "2016-10-06 18:56:30",
+   "object": "Oribe Peralta Selección Mexicana",
+   "desc": "Oribe Peralta, Mexican soccer player. Striker.",
+   "cats": [
+    "Oribe Peralta"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oribe Peralta"
+    ]
+   ],
+   "photoKey": "oribeperaltaseleccionmexicana",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "6000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.059,
+     "sharp": 897,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 130
+    },
+    "face": {
+     "x": 0.3621644675731659,
+     "y": 0.28138408064842224,
+     "w": 0.2597278654575348,
+     "h": 0.3900214731693268,
+     "conf": 0.8983330726623535
+    },
+    "crop": {
+     "x": 0.1967,
+     "y": 0,
+     "s": 0.6184,
+     "side": 3710,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 76,
+    "rank": 4
+   }
+  },
+  {
+   "order": 2,
+   "file": "Oribe Peralta 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oribe_Peralta_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Oribe_Peralta_2014.jpg/500px-Oribe_Peralta_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 677,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 2189,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Oribe_Peralta_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Presidencia de la República Mexicana",
+   "date": "2014-07-15 15:36:01",
+   "object": "Oribe Peralta 2014",
+   "desc": "Oribe Peralta",
+   "cats": [
+    "Oribe Peralta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oribe Peralta"
+    ]
+   ],
+   "photoKey": "oribeperalta2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oribe Peralta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1616 x 2189: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -61,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.813,
+     "sharp": 381,
+     "quality": null,
+     "lum": 90,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.19168083369731903,
+     "y": 0.22183267772197723,
+     "w": 0.3446590304374695,
+     "h": 0.25453048944473267,
+     "conf": 0.8544753789901733
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Oribe Peralta Selección Mexicana (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oribe_Peralta_Selecci%C3%B3n_Mexicana_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Oribe_Peralta_Selecci%C3%B3n_Mexicana_%28cropped%29.jpg/500px-Oribe_Peralta_Selecci%C3%B3n_Mexicana_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 657,
+    "original": false
+   },
+   "original": {
+    "w": 2904,
+    "h": 3818,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Oribe_Peralta_Selecci%C3%B3n_Mexicana_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "ProtoplasmaKid",
+   "date": "2016-10-06 18:56:30",
+   "object": "Oribe Peralta Selección Mexicana (cropped)",
+   "desc": "Oribe Peralta, Mexican soccer player. Striker.",
+   "cats": [
+    "Oribe Peralta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oribe Peralta"
+    ]
+   ],
+   "photoKey": "oribeperaltaseleccionmexicana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oribe Peralta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2904 x 3818: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -7,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.066,
+     "sharp": 588,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.545,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 272
+    },
+    "face": {
+     "x": 0.21112465858459473,
+     "y": 0.25189080834388733,
+     "w": 0.5448223352432251,
+     "h": 0.4146241843700409,
+     "conf": 0.6573007106781006
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0271,
+     "s": 1,
+     "side": 2904,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Oribe Peralta 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oribe_Peralta_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Oribe_Peralta_2018.jpg/500px-Oribe_Peralta_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 693,
+    "original": false
+   },
+   "original": {
+    "w": 796,
+    "h": 1104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Oribe_Peralta_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Del Crema Soy",
+   "date": "2018-03-14",
+   "object": "Oribe Peralta 2018",
+   "desc": "Oribe Peralta en 2018.",
+   "cats": [
+    "Oribe Peralta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oribe Peralta"
+    ]
+   ],
+   "photoKey": "oribeperalta2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oribe Peralta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "796 x 1104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.066,
+     "sharp": 288,
+     "quality": null,
+     "lum": 135,
+     "faceShare": 0.427,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.17371703684329987,
+     "y": 0.23291052877902985,
+     "w": 0.42713451385498047,
+     "h": 0.3081668019294739,
+     "conf": 0.8867473602294922
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 796,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 5
+   }
+  },
+  {
+   "order": 5,
+   "file": "Oribe Peralta-Mexico.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oribe_Peralta-Mexico.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Oribe_Peralta-Mexico.jpg/500px-Oribe_Peralta-Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 541,
+    "h": 901,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Oribe_Peralta-Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nizam Uddin",
+   "date": "2012-08-02 18:54:27",
+   "object": "Oribe Peralta-Mexico",
+   "desc": "Mexico player Oribe Peralta",
+   "cats": [
+    "Oribe Peralta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oribe Peralta"
+    ]
+   ],
+   "photoKey": "oribeperaltamexico",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oribe Peralta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "541 x 901: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.029,
+     "sharp": 29,
+     "quality": null,
+     "lum": 118,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.46239519119262695,
+     "y": 0.1424601972103119,
+     "w": 0.15578657388687134,
+     "h": 0.09351328015327454,
+     "conf": 0.9523444771766663
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "2017 Confederation Cup - MEXNZL - Oribe Peralta (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_MEXNZL_-_Oribe_Peralta_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2017_Confederation_Cup_-_MEXNZL_-_Oribe_Peralta_%28cropped%29.jpg/500px-2017_Confederation_Cup_-_MEXNZL_-_Oribe_Peralta_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 901,
+    "original": false
+   },
+   "original": {
+    "w": 502,
+    "h": 905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/2017_Confederation_Cup_-_MEXNZL_-_Oribe_Peralta_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Oleg Bkhambri (Voltmetro)",
+   "date": "2017-06-21 21:33:28",
+   "object": "2017 Confederation Cup - MEXNZL - Oribe Peralta (cropped)",
+   "desc": "Орибе Перальта в матче против сборной Новой Зеландии",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 6, Mexico v New Zealand",
+    "Oribe Peralta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oribe Peralta"
+    ]
+   ],
+   "photoKey": "2017confederationcupmexnzloribeperalta",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oribe Peralta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "502 x 905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 20,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.143,
+     "sharp": 152,
+     "quality": null,
+     "lum": 102,
+     "faceShare": 0.53,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 265
+    },
+    "face": {
+     "x": 0.33813154697418213,
+     "y": 0.16963684558868408,
+     "w": 0.5301089286804199,
+     "h": 0.29421958327293396,
+     "conf": 0.8226221799850464
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0026,
+     "s": 1,
+     "side": 502,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 25,
+    "rank": 3
+   }
+  },
+  {
+   "order": 7,
+   "file": "2017 Confederation Cup - MEXNZL - Oribe Peralta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_MEXNZL_-_Oribe_Peralta.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2017_Confederation_Cup_-_MEXNZL_-_Oribe_Peralta.jpg/500px-2017_Confederation_Cup_-_MEXNZL_-_Oribe_Peralta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1481,
+    "original": false
+   },
+   "original": {
+    "w": 936,
+    "h": 2772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/2017_Confederation_Cup_-_MEXNZL_-_Oribe_Peralta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-06-21 21:33:28",
+   "object": "2017 Confederation Cup - MEXNZL - Oribe Peralta",
+   "desc": "Орибе Перальта в матче против сборной Новой Зеландии",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 6, Mexico v New Zealand",
+    "Oribe Peralta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oribe Peralta"
+    ]
+   ],
+   "photoKey": "2017confederationcupmexnzloribeperalta",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oribe Peralta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "936 x 2772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 21,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.142,
+     "sharp": 392,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 132
+    },
+    "face": {
+     "x": 0.4103701114654541,
+     "y": 0.08373042941093445,
+     "w": 0.2638874053955078,
+     "h": 0.08906665444374084,
+     "conf": 0.8489736914634705
+    },
+    "crop": {
+     "x": 0.1811,
+     "y": 0.0111,
+     "s": 0.6283,
+     "side": 588,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 2
+   }
+  },
+  {
+   "order": 8,
+   "file": "America Mexico 2016 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:America_Mexico_2016_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/America_Mexico_2016_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 943,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 943,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/America_Mexico_2016_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Presidencia de la República Mexicana",
+   "date": "2016-05-06 22:03:56",
+   "object": "America Mexico 2016 (2)",
+   "desc": "Oribe Peralta",
+   "cats": [
+    "2016 photographs by the Presidency of Mexico",
+    "Oribe Peralta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oribe Peralta"
+    ]
+   ],
+   "photoKey": "americamexico20162",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oribe Peralta\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "454 x 943: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 9,
+   "file": "Final CONCACAF 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Final_CONCACAF_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Final_CONCACAF_17.jpg/500px-Final_CONCACAF_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 337,
+    "original": false
+   },
+   "original": {
+    "w": 4410,
+    "h": 2972,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Final_CONCACAF_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Los ruidos del deporte",
+   "date": "2016-04-27 21:23:50",
+   "object": "Final CONCACAF 17",
+   "desc": "Final CONCACAF 2016",
+   "cats": [
+    "Oribe Peralta"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalconcacaf17",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4410 x 2972: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T16:36:18.813Z",
+ "doubts": [
+  [
+   "Coréia do Sul x México - Futebol masculino - Olimpíada Rio 2016 (28866551896).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q456834 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 7,
+   "the same photograph twice": 1,
+   "description: another player's last name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:30:39.961Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:29:08.927Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 5,
+  "clean": 3,
+  "best": "Oribe Peralta Selección Mexicana (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:29.722Z"
+ }
+}

@@ -1,0 +1,560 @@
+{
+ "id": "Q193024",
+ "name": "Alexander Frei",
+ "era": "everyone else",
+ "rank": 1506,
+ "category": "Alexander Frei",
+ "categoriesOnRecord": [
+  "Alexander Frei"
+ ],
+ "p18": [
+  "Alex Frei.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alexander Frei"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex Frei.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Frei.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alex_Frei.jpg/500px-Alex_Frei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 590,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alex_Frei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Helmut S. Otto",
+   "date": "2007-04",
+   "object": "Alex Frei",
+   "desc": "Alexander Frei",
+   "cats": [
+    "Alexander Frei"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alexander Frei"
+    ]
+   ],
+   "photoKey": "alexfrei",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "590 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.241,
+     "sharp": 1080,
+     "quality": null,
+     "lum": 169,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 237
+    },
+    "face": {
+     "x": 0.1377049684524536,
+     "y": 0.22254298627376556,
+     "w": 0.4732145071029663,
+     "h": 0.3490222692489624,
+     "conf": 0.7488325834274292
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Alex-frei-2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex-frei-2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Alex-frei-2011.jpg/500px-Alex-frei-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2534,
+    "h": 3801,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Alex-frei-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biso",
+   "date": "2011-03-26",
+   "object": "Alex-frei-2011",
+   "desc": "Alexander Frei (born 15 July 1979 in Basel) is a Swiss footballer who currently plays for Swiss Axpo Super League club FC Basel, and was the captain of the Swiss national team. He is also all-time leading scorer of the Swiss with 42 goals.",
+   "cats": [
+    "Alexander Frei",
+    "Axpo Super League"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Frei"
+    ]
+   ],
+   "photoKey": "alexfrei2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Frei\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2534 x 3801: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 30,
+     "quality": null,
+     "lum": 105,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.6647151708602905,
+     "y": 0.19417507946491241,
+     "w": 0.09855377674102783,
+     "h": 0.06572259962558746,
+     "conf": 0.6358873248100281
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Alex frei061115-02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_frei061115-02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Alex_frei061115-02.jpg/500px-Alex_frei061115-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Alex_frei061115-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.hopp-schwiiz.ch",
+   "date": "2006-11-15",
+   "object": "Alex frei061115-02",
+   "desc": "Alexander Frei, St. Jakob Stadion, Basel (Switzerland), Switzerland - Brasil 1:2",
+   "cats": [
+    "Alexander Frei",
+    "Association football jerseys of Nike",
+    "Luisão (footballer)",
+    "People with association football balls of Puma",
+    "Switzerland - Brazil, 15 Nov 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Frei"
+    ]
+   ],
+   "photoKey": "alexfrei06111502",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Frei\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.036,
+     "sharp": 143,
+     "quality": null,
+     "lum": 94,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4833875894546509,
+     "y": 0.14474347233772278,
+     "w": 0.11355811357498169,
+     "h": 0.0851619690656662,
+     "conf": 0.878143310546875
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Alex frei061115.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_frei061115.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Alex_frei061115.jpg/500px-Alex_frei061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Alex_frei061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.hopp-schwiiz.ch",
+   "date": "2006-11-15",
+   "object": "Alex frei061115",
+   "desc": "Alexander Frei, St. Jakob Stadion, Basel (Switzerland), Switzerland - Brasil 1:2",
+   "cats": [
+    "Alexander Frei",
+    "Switzerland - Brazil, 15 Nov 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexander Frei"
+    ]
+   ],
+   "photoKey": "alexfrei061115",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexander Frei\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -38,
+     "roll": -19,
+     "eyes": 2,
+     "noseOffset": 0.196,
+     "sharp": 22,
+     "quality": null,
+     "lum": 70,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.43653368949890137,
+     "y": 0.3585186004638672,
+     "w": 0.04782670736312866,
+     "h": 0.06375229358673096,
+     "conf": 0.7775993347167969
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "080603 frei02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:080603_frei02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/080603_frei02.jpg/500px-080603_frei02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/080603_frei02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.sportreporter.ch",
+   "date": "03.06.2008",
+   "object": "080603 frei02",
+   "desc": "Alex Frei im Trainingslager der Schweizer Fussballnationalmannschaft vor der Euro 2008",
+   "cats": [
+    "Alexander Frei",
+    "Schweizer Nationalmannschaft (Training, 3 Jun 2008)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "080603frei02",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"reporter\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "080603 frei03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:080603_frei03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/080603_frei03.jpg/500px-080603_frei03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/080603_frei03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.sportreporter.ch",
+   "date": "03.06.2008",
+   "object": "080603 frei03",
+   "desc": "Alex Frei im Trainingslager der Schweizer Fussballnationalmannschaft vor der Euro 2008",
+   "cats": [
+    "Alexander Frei",
+    "Schweizer Nationalmannschaft (Training, 3 Jun 2008)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "080603frei03",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"reporter\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "080603 frei06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:080603_frei06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/080603_frei06.jpg/500px-080603_frei06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/080603_frei06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.sportreporter.ch",
+   "date": "03.06.2008",
+   "object": "080603 frei06",
+   "desc": "Alex Frei im Trainingslager der Schweizer Fussballnationalmannschaft vor der Euro 2008",
+   "cats": [
+    "Alexander Frei",
+    "Schweizer Nationalmannschaft (Training, 3 Jun 2008)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "080603frei06",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"reporter\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:31:32.657Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q193024 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "a relative": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:25:31.972Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:27:43.130Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alexander frei\" filetype:bitmap filew:>499"
+  ],
+  "found": 60,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: a joining word": 36,
+   "art, by its name": 12,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T01:41:49.449Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:11.501Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "already in his lists": 8,
+   "a relative": 1,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 1,
+   "face: more than one face": 1,
+   "face: dark, wide": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:08:04.727Z",
+  "sharpFloor": 300
+ }
+}

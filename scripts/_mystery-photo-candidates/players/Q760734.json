@@ -1,0 +1,894 @@
+{
+ "id": "Q760734",
+ "name": "Ragnar Sigurðsson",
+ "era": "stopped in 2015 or later",
+ "rank": 1988,
+ "category": "Ragnar Sigurðsson",
+ "categoriesOnRecord": [
+  "Ragnar Sigurðsson"
+ ],
+ "p18": [
+  "ISL-HRV (12).jpg",
+  "Krasnodar-Loco (3).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 11,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ragnar Sigurðsson"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "doubts": [
+  [
+   "Rostov-Ufa18 (20).jpg",
+   "its text names another player",
+   "\"sverrir ingi ingason\""
+  ],
+  [
+   "FWC 2018 - Group D - ARG v ISL - Photo 183.jpg",
+   "depicts: also in a category of another player (\"Rúrik Gíslason\")",
+   ""
+  ],
+  [
+   "FWC 2018 - Group D - ARG v ISL - Photo 184.jpg",
+   "depicts: also in a category of another player (\"Rúrik Gíslason\")",
+   ""
+  ],
+  [
+   "FWC 2018 - Group D - ARG v ISL - Photo 183 (cropped).jpg",
+   "depicts: also in a category of another player (\"Rúrik Gíslason\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "ISL-HRV (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/ISL-HRV_%2812%29.jpg/500px-ISL-HRV_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 782,
+    "original": false
+   },
+   "original": {
+    "w": 767,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/ISL-HRV_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:50:14",
+   "object": "ISL-HRV (12)",
+   "desc": "Ragnar Sigurðsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Ragnar Sigurðsson"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "islhrv12",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "767 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -53,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.605,
+     "sharp": 1108,
+     "quality": null,
+     "lum": 136,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.35611265897750854,
+     "y": 0.09004130959510803,
+     "w": 0.1862969994544983,
+     "h": 0.11917734146118164,
+     "conf": 0.8769286870956421
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "1 Ragnar Sigurðsson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Ragnar_Sigur%C3%B0sson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/1_Ragnar_Sigur%C3%B0sson.jpg/500px-1_Ragnar_Sigur%C3%B0sson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 3750,
+    "h": 5287,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/1_Ragnar_Sigur%C3%B0sson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2016-06-19 01:22:50",
+   "object": "1 Ragnar Sigurðsson",
+   "desc": "Ragnar Sigurðsson uefa euro 2016 iceland v hungary",
+   "cats": [
+    "2016 UEFA European Championship Match 23, Iceland v Hungary",
+    "Ragnar Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "1ragnarsigurdsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ragnar Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3750 x 5287: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.152,
+     "sharp": 128,
+     "quality": null,
+     "lum": 125,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 38
+    },
+    "face": {
+     "x": 0.4688064754009247,
+     "y": 0.39311105012893677,
+     "w": 0.07569959759712219,
+     "h": 0.05365079641342163,
+     "conf": 0.8859477639198303
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ragnar Sigurðsson.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ragnar_Sigur%C3%B0sson.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ragnar_Sigur%C3%B0sson.JPG/500px-Ragnar_Sigur%C3%B0sson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 1241,
+    "h": 1921,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ragnar_Sigur%C3%B0sson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-10-23 22:59:28",
+   "object": "Ragnar Sigurðsson",
+   "desc": "Ragnar Sigurðsson",
+   "cats": [
+    "Galatasaray SK - FC København, 23 October 2013",
+    "Ragnar Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "ragnarsigurdsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ragnar Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1241 x 1921: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ragnar Sigurdsson (FK Krasnodar).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ragnar_Sigurdsson_(FK_Krasnodar).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ragnar_Sigurdsson_%28FK_Krasnodar%29.JPG/500px-Ragnar_Sigurdsson_%28FK_Krasnodar%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1301,
+    "original": false
+   },
+   "original": {
+    "w": 692,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ragnar_Sigurdsson_%28FK_Krasnodar%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2014-09-18 21:20:38",
+   "object": "Ragnar Sigurdsson (FK Krasnodar)",
+   "desc": "Ragnar Sigurdsson (FK Krasnodar)",
+   "cats": [
+    "Ragnar Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "ragnarsigurdssonfkkrasnodar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ragnar Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "692 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.153,
+     "sharp": 947,
+     "quality": null,
+     "lum": 142,
+     "faceShare": 0.42,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 120
+    },
+    "face": {
+     "x": 0.49688583612442017,
+     "y": 0.060176607221364975,
+     "w": 0.2393573522567749,
+     "h": 0.09204012155532837,
+     "conf": 0.9121441841125488
+    },
+    "crop": {
+     "x": 0.2843,
+     "y": 0,
+     "s": 0.5699,
+     "side": 394,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 3
+   }
+  },
+  {
+   "order": 5,
+   "file": "2014-05-30 Austria - Iceland football match, Ragnar Sigurðsson 0952.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Ragnar_Sigur%C3%B0sson_0952.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/2014-05-30_Austria_-_Iceland_football_match%2C_Ragnar_Sigur%C3%B0sson_0952.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Ragnar_Sigur%C3%B0sson_0952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1045,
+    "original": false
+   },
+   "original": {
+    "w": 1556,
+    "h": 3253,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/2014-05-30_Austria_-_Iceland_football_match%2C_Ragnar_Sigur%C3%B0sson_0952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 13:04:39",
+   "object": "2014-05-30 Austria - Iceland football match, Ragnar Sigurðsson 0952",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Ragnar Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "20140530austriaicelandfootballmatchragnarsigurdsson0952",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ragnar Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1556 x 3253: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 18,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.165,
+     "sharp": 1052,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 108
+    },
+    "face": {
+     "x": 0.5841802954673767,
+     "y": 0.11804792284965515,
+     "w": 0.21580946445465088,
+     "h": 0.10324732959270477,
+     "conf": 0.9539980888366699
+    },
+    "crop": {
+     "x": 0.402,
+     "y": 0.0339,
+     "s": 0.5138,
+     "side": 800,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "Goteborg Gamla Ullevi Ragnar Sigurdsson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goteborg_Gamla_Ullevi_Ragnar_Sigurdsson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Goteborg_Gamla_Ullevi_Ragnar_Sigurdsson.jpg/500px-Goteborg_Gamla_Ullevi_Ragnar_Sigurdsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 2030,
+    "h": 1406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Goteborg_Gamla_Ullevi_Ragnar_Sigurdsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrzej Otrębski",
+   "date": "Taken on 30 May 2012",
+   "object": "Goteborg Gamla Ullevi Ragnar Sigurdsson",
+   "desc": "Iceland international Ragnar Sigurðsson during warm up before Sweden - Iceland friendly match at Gamla Ullevi stadium in Gothenburg",
+   "cats": [
+    "Association football players in 2012",
+    "Number 5 on association football kits",
+    "People of Iceland in 2012",
+    "Ragnar Sigurðsson",
+    "Sweden–Iceland, 2012-05-30"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "goteborggamlaulleviragnarsigurdsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ragnar Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2030 x 1406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.716,
+     "sharp": 12,
+     "quality": null,
+     "lum": 90,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.47116509079933167,
+     "y": 0.2244611233472824,
+     "w": 0.0529840886592865,
+     "h": 0.07655991613864899,
+     "conf": 0.7564224600791931
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Goteborg Gamla Ullevi SWE-ICE 05 Ragnar Sigurdsson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goteborg_Gamla_Ullevi_SWE-ICE_05_Ragnar_Sigurdsson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Goteborg_Gamla_Ullevi_SWE-ICE_05_Ragnar_Sigurdsson.jpg/500px-Goteborg_Gamla_Ullevi_SWE-ICE_05_Ragnar_Sigurdsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1295,
+    "h": 1295,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Goteborg_Gamla_Ullevi_SWE-ICE_05_Ragnar_Sigurdsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrzej Otrębski",
+   "date": "Taken on 30 May 2012",
+   "object": "Goteborg Gamla Ullevi SWE-ICE 05 Ragnar Sigurdsson",
+   "desc": "Gothenburg - Gamla Ullevi - Sweden-Iceland friendly - Ragnar Sigurðsson",
+   "cats": [
+    "Ragnar Sigurðsson",
+    "Sweden–Iceland, 2012-05-30"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "goteborggamlaullevisweice05ragnarsigurdsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ragnar Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1295 x 1295: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.686,
+     "sharp": 13,
+     "quality": null,
+     "lum": 91,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.5757881999015808,
+     "y": 0.19082807004451752,
+     "w": 0.06194114685058594,
+     "h": 0.06195046007633209,
+     "conf": 0.7158676981925964
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "2014-05-30 Austria - Iceland football match, Ragnar Sigurðsson 0947.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Ragnar_Sigur%C3%B0sson_0947.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2014-05-30_Austria_-_Iceland_football_match%2C_Ragnar_Sigur%C3%B0sson_0947.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Ragnar_Sigur%C3%B0sson_0947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/2014-05-30_Austria_-_Iceland_football_match%2C_Ragnar_Sigur%C3%B0sson_0947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 13:04:20",
+   "object": "2014-05-30 Austria - Iceland football match, Ragnar Sigurðsson 0947",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Ragnar Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "20140530austriaicelandfootballmatchragnarsigurdsson0947",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ragnar Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 42,
+     "quality": null,
+     "lum": 101,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 34
+    },
+    "face": {
+     "x": 0.3376103639602661,
+     "y": 0.24491366744041443,
+     "w": 0.06783157587051392,
+     "h": 0.10182762145996094,
+     "conf": 0.786016583442688
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Ragnar Sigurðsson 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ragnar_Sigur%C3%B0sson_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ragnar_Sigur%C3%B0sson_2018.jpg/500px-Ragnar_Sigur%C3%B0sson_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 840,
+    "original": false
+   },
+   "original": {
+    "w": 589,
+    "h": 989,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ragnar_Sigur%C3%B0sson_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-03-11",
+   "object": "Ragnar Sigurðsson 2018",
+   "desc": "Ragnar Sigurðsson with FC Rostov in a game against FC Zenit St. Petersburg.",
+   "cats": [
+    "Ragnar Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "ragnarsigurdsson2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ragnar Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "589 x 989: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Ragnar Sigurðsson 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ragnar_Sigur%C3%B0sson_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ragnar_Sigur%C3%B0sson_2017.jpg/500px-Ragnar_Sigur%C3%B0sson_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 851,
+    "original": false
+   },
+   "original": {
+    "w": 527,
+    "h": 897,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Ragnar_Sigur%C3%B0sson_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2017-10-15",
+   "object": "Ragnar Sigurðsson 2017",
+   "desc": "Ragnar Sigurðsson with FC Rubin Kazan in a game against FC Rostov.",
+   "cats": [
+    "Ragnar Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ragnar Sigurðsson"
+    ]
+   ],
+   "photoKey": "ragnarsigurdsson2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ragnar Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "527 x 897: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.095,
+     "sharp": 113,
+     "quality": null,
+     "lum": 123,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.49372488260269165,
+     "y": 0.09252505749464035,
+     "w": 0.14935487508773804,
+     "h": 0.08773336559534073,
+     "conf": 0.9118286371231079
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Sigurðsson Rostov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sigur%C3%B0sson_Rostov.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sigur%C3%B0sson_Rostov.jpg/500px-Sigur%C3%B0sson_Rostov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 855,
+    "original": false
+   },
+   "original": {
+    "w": 692,
+    "h": 1184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sigur%C3%B0sson_Rostov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-04-15 14:32:36",
+   "object": "Sigurðsson Rostov",
+   "desc": "«Ростов» провел первый матч на новой арене",
+   "cats": [
+    "Ragnar Sigurðsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sigurdssonrostov",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "692 x 1184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 4,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.035,
+     "sharp": 2350,
+     "quality": null,
+     "lum": 175,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 154
+    },
+    "face": {
+     "x": 0.3495943546295166,
+     "y": 0.12031664699316025,
+     "w": 0.3084704875946045,
+     "h": 0.18036875128746033,
+     "conf": 0.9009350538253784
+    },
+    "crop": {
+     "x": 0.1266,
+     "y": 0,
+     "s": 0.7345,
+     "side": 508,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-04T17:04:51.848Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q760734 filetype:bitmap filew:>499",
+  "found": 24,
+  "removed": {
+   "it depicts another player too": 8,
+   "already in his list, or already set aside there": 11,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T23:02:48.131Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:45:01.734Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 11,
+  "pass": 3,
+  "clean": 2,
+  "best": "Sigurðsson Rostov.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:49.433Z"
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "id": "Q312164",
+ "name": "José Nasazzi",
+ "era": "everyone else",
+ "rank": 1670,
+ "category": "José Nasazzi",
+ "categoriesOnRecord": [
+  "José Nasazzi"
+ ],
+ "p18": [
+  "Jose nasazzi urug.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 14,
+  "file name: another player's last name": 4,
+  "licence or author": 29,
+  "its date and its subcategory's year disagree": 1,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Nasazzi"
+   ],
+   "files": 34,
+   "skipped": [
+    [
+     "Estadio José Nasazzi",
+     "its title is about something else"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "José Nasazzi",
+    "José Nasazzi by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José Nasazzi",
+    "José Nasazzi by year",
+    "José Nasazzi in 1924"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José Nasazzi",
+    "José Nasazzi by year",
+    "José Nasazzi in 1928"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José Nasazzi",
+    "José Nasazzi by year",
+    "José Nasazzi in 1930"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 51,
+ "someoneElse": [
+  [
+   "Américo Tesoriere y José Nasazzi, capitanes de la selección argentina y uruguaya antes de un partido entre sus seleccionados - 03727FMHGE.tif",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Argentina uruguay ferreira vs nasazzi.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina uruguay salida campo.jpg",
+   "another player's last name",
+   "campo"
+  ],
+  [
+   "Ferreira nasazzi 1929.jpg",
+   "another player's last name",
+   "ferreira"
+  ],
+  [
+   "Fleitas Solich y Nasazzi, Los Sports, 1926-11-05 (191).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "José Nasazzi y Nolo Ferreira - El Gráfico 1901.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Méndez y Nasazzi, Los Sports, 1926-11-05 (191).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Nasazzi y Arispe, Estadio, 1953-02-28 (511).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Nasazzi, Saavedra y Tejeda, Los Sports, 1927-07-15 (227).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pini y Nasazzi, Estadio, 1945-01-26 (89).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Tesoriere, Fanta y Nasazzi en 1924, Estadio, 1945-01-12 (87).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Varela, Nasazzi y Jiménez, Estadio, 1945-02-02 (90).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Fleitas solich y nasazzi urug vs paraguay 1924.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Final football Argentina vs Uruguay Olympics 1928.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Luis Monti, Ferreira y Nasazzi - El Gráfico 467.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Momentos previos al partido semifinal entre las selecciones de Uruguay y Yugoslavia - 0133FMHD.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Nasazzi ferreira final.jpg",
+   "another player's last name",
+   "ferreira"
+  ],
+  [
+   "Nasazzi ferreira.jpg",
+   "another player's last name",
+   "ferreira"
+  ]
+ ],
+ "doubts": [
+  [
+   "José Nasazzi aux JO de 1924 à Paris.jpg",
+   "its date and its subcategory's year disagree",
+   "2018 in \"José Nasazzi in 1924\""
+  ],
+  [
+   "Argentina uruguay nasazzi aguanta.jpg",
+   "its text names another player",
+   "\"andres mazali\""
+  ],
+  [
+   "Capitani ARG-URU 1929.JPG",
+   "its text names another player",
+   "\"manuel ferreira\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:40:49.127Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:32:40.700Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q312164 filetype:bitmap filew:>499",
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "file name: another player's last name": 1,
+   "it depicts another player too": 4,
+   "licence or author": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T22:36:54.002Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose nasazzi\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "a scene, by its name": 1,
+   "licence or author": 20,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:52:26.652Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:50.765Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:57.131Z"
+ }
+}

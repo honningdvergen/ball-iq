@@ -1,0 +1,255 @@
+{
+ "id": "Q1928172",
+ "name": "Akira Nishino",
+ "era": "everyone else",
+ "rank": 583,
+ "category": "Akira Nishino",
+ "categoriesOnRecord": [
+  "Akira Nishino"
+ ],
+ "p18": [
+  "Akira Nishino 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Akira Nishino"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Akira Nishino.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Akira_Nishino.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Akira_Nishino.jpg/500px-Akira_Nishino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 965,
+    "original": false
+   },
+   "original": {
+    "w": 607,
+    "h": 1172,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Akira_Nishino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2011-07-10 20:45",
+   "object": "Akira Nishino",
+   "desc": "Akira Nishino, Gamba Osaka manager, 2011.07.10 Omiya Ardija 2-3 Gamba Osaka_309",
+   "cats": [
+    "Akira Nishino",
+    "Omiya Ardija vs Gamba Osaka 10th July 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Akira Nishino"
+    ]
+   ],
+   "photoKey": "akiranishino",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Akira Nishino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "607 x 1172: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.19,
+     "sharp": 44,
+     "quality": null,
+     "lum": 117,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.419588565826416,
+     "y": 0.07144134491682053,
+     "w": 0.17639386653900146,
+     "h": 0.09143409878015518,
+     "conf": 0.8154692053794861
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Akira Nishino 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Akira_Nishino_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Akira_Nishino_2018.jpg/500px-Akira_Nishino_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 514,
+    "h": 771,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Akira_Nishino_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-29 14:38:29",
+   "object": "Akira Nishino 2018",
+   "desc": "Япония проиграла Польше, но вышла в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 47, Japan v Poland",
+    "Akira Nishino"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Akira Nishino"
+    ]
+   ],
+   "photoKey": "akiranishino2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Akira Nishino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "514 x 771: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.298,
+     "sharp": 497,
+     "quality": null,
+     "lum": 167,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 282
+    },
+    "face": {
+     "x": 0.09710326790809631,
+     "y": 0.20982161164283752,
+     "w": 0.5643512010574341,
+     "h": 0.37639662623405457,
+     "conf": 0.8571370244026184
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:39:36.634Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:54:05.109Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"akira nishino\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 1,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:07:45.647Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 3,
+  "listed": 3,
+  "removed": {
+   "already in his lists": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:51:42.173Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:39:00.157Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1928172 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:28:20.526Z"
+ }
+}

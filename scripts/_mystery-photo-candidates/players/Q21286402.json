@@ -1,0 +1,307 @@
+{
+ "id": "Q21286402",
+ "name": "Takehiro Tomiyasu",
+ "era": "playing now",
+ "rank": 922,
+ "category": "Takehiro Tomiyasu",
+ "categoriesOnRecord": [
+  "Takehiro Tomiyasu"
+ ],
+ "p18": [
+  "Takehiro Tomiyasu, 2019 AFC Asian Cup 1.jpg",
+  "Takehiro Tomiyasu 2026.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 16
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Takehiro Tomiyasu"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 28.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 29.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Vietnam vs. Japan AFC Asian Cup 2019 3.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Vietnam vs. Japan AFC Asian Cup 2019 5.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Takehiro Tomiyasu 2026.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Takehiro_Tomiyasu_2026.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Takehiro_Tomiyasu_2026.JPG/500px-Takehiro_Tomiyasu_2026.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 503,
+    "original": false
+   },
+   "original": {
+    "w": 3033,
+    "h": 3052,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Takehiro_Tomiyasu_2026.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hans Reefman",
+   "date": "11-04-2026",
+   "object": "Takehiro Tomiyasu 2026",
+   "desc": "Takehiro Tomiyasu bij Ajax (2026)",
+   "cats": [
+    "Heracles Almelo v Ajax, 11 April 2026",
+    "Takehiro Tomiyasu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Takehiro Tomiyasu"
+    ]
+   ],
+   "photoKey": "takehirotomiyasu2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3033 x 3052: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 117,
+     "quality": null,
+     "lum": 75,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.48271772265434265,
+     "y": 0.22935928404331207,
+     "w": 0.08233192563056946,
+     "h": 0.08184842765331268,
+     "conf": 0.7812130451202393
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Iran - Japan, AFC Asian Cup 2019 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Japan,_AFC_Asian_Cup_2019_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Iran_-_Japan%2C_AFC_Asian_Cup_2019_14.jpg/500px-Iran_-_Japan%2C_AFC_Asian_Cup_2019_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Iran_-_Japan%2C_AFC_Asian_Cup_2019_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Parto Joghataee",
+   "date": "2019-01-28",
+   "object": "Iran - Japan, AFC Asian Cup 2019 14",
+   "desc": "دیدار تیم‌های ملی فوتبال ایران و ژاپن دیدار تیم های ملی فوتبال ایران و ژاپن در مرحله نیمه نهایی هفدهمین دوره جام ملت های آسیا ۲۰۱۹ امارات ، با برتری ۳ بر صفر ژاپن در ورزشگاه بن زاید شهر العین برگزار شد.",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Players of Japan national association football team",
+    "Takehiro Tomiyasu"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranjapanafcasiancup201914",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:42:59.304Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takehiro tomiyasu\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 16,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T19:13:57.389Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 24,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 14,
+   "under 400 px, or very wide": 2,
+   "its text names another player": 1,
+   "art, by its text or categories": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:23:49.481Z",
+  "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 24,
+  "removed": {
+   "file name: another player's last name": 2,
+   "already in his lists": 1,
+   "file name: a joining word": 2,
+   "playing now: not dated 2020 or later": 9,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1,
+   "face: no face": 6,
+   "face: low face confidence": 1,
+   "face: more than one face": 1
+  },
+  "measured": 8,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:43:38.550Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:28:37.240Z"
+ },
+ "doubts": [
+  [
+   "Iran - Japan, AFC Asian Cup 2019 19.jpg",
+   "depicts: also in a category of another player (\"Sei Muroya\")",
+   ""
+  ],
+  [
+   "Iran - Japan, AFC Asian Cup 2019 21.jpg",
+   "depicts: also in a category of another player (\"Sei Muroya\")",
+   ""
+  ],
+  [
+   "Iran - Japan, AFC Asian Cup 2019 24.jpg",
+   "depicts: also in a category of another player (\"Sardar Azmoun\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q21286402 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T20:12:09.373Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:23:28.036Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

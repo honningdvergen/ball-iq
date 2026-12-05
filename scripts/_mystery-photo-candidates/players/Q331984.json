@@ -1,0 +1,383 @@
+{
+ "id": "Q331984",
+ "name": "Yuki Abe",
+ "era": "everyone else",
+ "rank": 462,
+ "category": "Yuki Abe",
+ "categoriesOnRecord": [
+  "Yuki Abe"
+ ],
+ "p18": [
+  "Yuki Abe 7.05.2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuki Abe"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Japan national team anthem vs Paraguay.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yuki Abe 7.05.2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuki_Abe_7.05.2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Yuki_Abe_7.05.2011.jpg/500px-Yuki_Abe_7.05.2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 502,
+    "original": false
+   },
+   "original": {
+    "w": 1322,
+    "h": 1326,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Yuki_Abe_7.05.2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Yuya Shino",
+   "date": "2011-05-07",
+   "object": "Yuki Abe 7.05.2011",
+   "desc": "7/05/11 Leicester City F.C. v Ipswich Town F.C. , Championship, Walkers Stadium, Leicester, The UK",
+   "cats": [
+    "Yuki Abe"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yuki Abe"
+    ]
+   ],
+   "photoKey": "yukiabe7052011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1322 x 1326: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.297,
+     "sharp": 365,
+     "quality": null,
+     "lum": 102,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.3233659267425537,
+     "y": 0.15778127312660217,
+     "w": 0.1863161325454712,
+     "h": 0.18551713228225708,
+     "conf": 0.8568013906478882
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yuki Abe, Leicester City.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuki_Abe,_Leicester_City.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Yuki_Abe%2C_Leicester_City.jpg/500px-Yuki_Abe%2C_Leicester_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 914,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Yuki_Abe%2C_Leicester_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2011-09-25 12:09",
+   "object": "Yuki Abe, Leicester City",
+   "desc": "25/09/11 Cardiff V Leicester, Championship, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Yuki Abe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuki Abe"
+    ]
+   ],
+   "photoKey": "yukiabeleicestercity",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuki Abe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "700 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.263,
+     "sharp": 199,
+     "quality": null,
+     "lum": 101,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.532394528388977,
+     "y": 0.073664590716362,
+     "w": 0.1507856845855713,
+     "h": 0.08249825239181519,
+     "conf": 0.7695898413658142
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Yuki Abe penalty shootout.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuki_Abe_penalty_shootout.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Yuki_Abe_penalty_shootout.jpg/500px-Yuki_Abe_penalty_shootout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Yuki_Abe_penalty_shootout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2011-09-21 21:13:06",
+   "object": "Yuki Abe penalty shootout",
+   "desc": "21/09/11 Cardiff V Leicester, Carling Cup, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Football League Cup",
+    "Yuki Abe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuki Abe"
+    ]
+   ],
+   "photoKey": "yukiabepenaltyshootout",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuki Abe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3456 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Yuki Abe 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuki_Abe_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Yuki_Abe_2016.jpg/500px-Yuki_Abe_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 522,
+    "h": 783,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Yuki_Abe_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2016-10-15 13:16",
+   "object": "Yuki Abe 2016",
+   "desc": "2016JリーグYBCルヴァンカップ決勝-35.jpg",
+   "cats": [
+    "2016 J.League Cup"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "yukiabe2016",
+   "photoNumber": null,
+   "query": "yuki abe",
+   "passed": [
+    "found by a search of all of Commons for \"yuki abe\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "522 x 783: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 12,
+     "quality": null,
+     "lum": 138,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.3821786642074585,
+     "y": 0.13328471779823303,
+     "w": 0.1142885684967041,
+     "h": 0.07616367936134338,
+     "conf": 0.8258057832717896
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:38:24.651Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yuki abe\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 1,
+  "at": "2026-12-03T19:06:19.744Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T19:15:22.677Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 6,
+  "removed": {
+   "file name: a joining word": 1,
+   "already in his lists": 3,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:50:33.104Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:54.952Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q331984 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:24:38.540Z"
+ }
+}

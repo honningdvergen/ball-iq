@@ -1,0 +1,238 @@
+{
+ "id": "Q357285",
+ "name": "Frederik Sørensen",
+ "era": "playing now",
+ "rank": 5504,
+ "category": "Frederik Sørensen",
+ "categoriesOnRecord": [
+  "Frederik Sørensen"
+ ],
+ "p18": [
+  "Frederik Hillesborg Sørensen.JPG"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Frederik Sørensen"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Frederik Hillesborg Sørensen.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Frederik_Hillesborg_S%C3%B8rensen.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Frederik_Hillesborg_S%C3%B8rensen.JPG/500px-Frederik_Hillesborg_S%C3%B8rensen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 716,
+    "original": false
+   },
+   "original": {
+    "w": 1689,
+    "h": 2417,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Frederik_Hillesborg_S%C3%B8rensen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "AssassinsCreed",
+   "date": "2012-04-25",
+   "object": "Frederik Hillesborg Sørensen",
+   "desc": "Il calciatore danese Frederik Sørensen prima della partita di Serie A 2011-12, Siena vs Bologna, 25 aprile 2012.",
+   "cats": [
+    "Bologna FC team jerseys (Macron)",
+    "Frederik Sørensen"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Frederik Sørensen"
+    ]
+   ],
+   "photoKey": "frederikhillesborgsorensen",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1689 x 2417: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.095,
+     "sharp": 741,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 181
+    },
+    "face": {
+     "x": 0.0660056322813034,
+     "y": 0.14951330423355103,
+     "w": 0.36109447479248047,
+     "h": 0.25213122367858887,
+     "conf": 0.9324110150337219
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.8597,
+     "side": 1452,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ringerike GP 2022 - 66 Frederik Sørensen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ringerike_GP_2022_-_66_Frederik_S%C3%B8rensen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ringerike_GP_2022_-_66_Frederik_S%C3%B8rensen.jpg/500px-Ringerike_GP_2022_-_66_Frederik_S%C3%B8rensen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4032,
+    "h": 3024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ringerike_GP_2022_-_66_Frederik_S%C3%B8rensen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ssu",
+   "date": "2022-05-08 14:55:09",
+   "object": "Ringerike GP 2022 - 66 Frederik Sørensen",
+   "desc": "Ringerike GP 2022 - 66 Frederik Bjørn Sørensen",
+   "cats": [
+    "Frederik Bjørn Sørensen",
+    "Ringerike Grand Prix 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ringerikegp202266frederiksorensen",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4032 x 3024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:56:36.735Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"frederik sorensen\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "art, by its name": 9,
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 27,
+   "file name: a joining word": 10,
+   "file name: its name is about a club or a place, not him": 1,
+   "licence or author": 1,
+   "outside his category: no football word in its categories or text": 1,
+   "art, by its text or categories": 147,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:27:03.940Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:20.713Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q357285 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:57:47.202Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:39:04.013Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Frederik Hillesborg Sørensen.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

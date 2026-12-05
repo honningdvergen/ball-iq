@@ -1,0 +1,325 @@
+{
+ "id": "Q221349",
+ "name": "Harry Redknapp",
+ "era": "everyone else",
+ "rank": 1332,
+ "category": "Harry Redknapp",
+ "categoriesOnRecord": [
+  "Harry Redknapp"
+ ],
+ "p18": [
+  "Harry Redknapp 2011 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 1,
+  "art, by its name": 1,
+  "file name: a joining word": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 1,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Harry Redknapp"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Gareth Bale injury (5194451707).jpg",
+   "another player's whole name",
+   "gareth bale"
+  ],
+  [
+   "Marc Rieper with Harry Redknapp.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "West Ham United v Queens Park Rangers October 2014 Kick-off.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Harry Redknapp.jpg",
+   "a relative",
+   "\"father\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Harry Redknapp 2011 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Redknapp_2011_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Harry_Redknapp_2011_%28cropped%29.jpg/500px-Harry_Redknapp_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 1221,
+    "h": 1740,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Harry_Redknapp_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2011-07-30 14:55",
+   "object": "Harry Redknapp 2011 (cropped)",
+   "desc": "Brighton v Spurs Amex Opening 30/7/11",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Harry Redknapp"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Harry Redknapp"
+    ]
+   ],
+   "photoKey": "harryredknapp2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1221 x 1740: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 671,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.444,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 222
+    },
+    "face": {
+     "x": 0.2881390452384949,
+     "y": 0.20249119400978088,
+     "w": 0.4443094730377197,
+     "h": 0.31169363856315613,
+     "conf": 0.9190414547920227
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1221,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Harry Redknapp 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Redknapp_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Harry_Redknapp_2011.jpg/500px-Harry_Redknapp_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Harry_Redknapp_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2011-07-30 14:55",
+   "object": "Harry Redknapp 2011",
+   "desc": "Brighton v Spurs Amex Opening 30/7/11",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Harry Redknapp"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Redknapp"
+    ]
+   ],
+   "photoKey": "harryredknapp2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Redknapp\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Harry Redknapp Brighton v Spurs Amex Opening 30711.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Redknapp_Brighton_v_Spurs_Amex_Opening_30711.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Harry_Redknapp_Brighton_v_Spurs_Amex_Opening_30711.jpg/500px-Harry_Redknapp_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Harry_Redknapp_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 17:19:21",
+   "object": "Harry Redknapp Brighton v Spurs Amex Opening 30711",
+   "desc": "Harry Redknapp, manager of Tottenham Hotspur, before a preseason match against Brighton Hove Albion in July 2011.",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Harry Redknapp"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Redknapp"
+    ]
+   ],
+   "photoKey": "harryredknappbrightonvspursamexopening30711",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Redknapp\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.236,
+     "sharp": 1048,
+     "quality": null,
+     "lum": 154,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 155
+    },
+    "face": {
+     "x": 0.27542057633399963,
+     "y": 0.27496781945228577,
+     "w": 0.3096616566181183,
+     "h": 0.46485719084739685,
+     "conf": 0.8457521796226501
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:24:30.340Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:22:12.155Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Harry Redknapp 2011 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q221349 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "art, by its name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:16:47.047Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:17.786Z"
+ }
+}

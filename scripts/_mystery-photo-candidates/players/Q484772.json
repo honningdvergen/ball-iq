@@ -1,0 +1,317 @@
+{
+ "id": "Q484772",
+ "name": "Anderson",
+ "era": "playing now",
+ "rank": 895,
+ "category": "Anderson (footballer born 1988)",
+ "categoriesOnRecord": [
+  "Anderson (footballer born 1988)"
+ ],
+ "p18": [
+  "Anderson 2013.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Anderson (footballer born 1988)"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Anderson Luís de Abreu Oliveira.jpg",
+   "another player's last name",
+   "luis"
+  ],
+  [
+   "Anderson, Berbatov and Valencia.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Cesc Fàbregas Anderson.jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Cristiano Tevez Anderson.jpg",
+   "another player's last name",
+   "tevez"
+  ],
+  [
+   "Messi olympics-soccer-7(Cropped) (0-00-00-00).jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Messi olympics-soccer-7.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Sagna throw in.jpg",
+   "another player's last name",
+   "sagna"
+  ],
+  [
+   "Wayne Rooney Anderson.jpg",
+   "another player's whole name",
+   "wayne rooney"
+  ]
+ ],
+ "doubts": [
+  [
+   "035 men at work UEFA 2009, Rome.jpg",
+   "its text names another player",
+   "\"andres iniesta\""
+  ],
+  [
+   "Manchester United training 2012, Cape Town.jpg",
+   "its text names another player",
+   "\"shinji kagawa\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "UniaoXInter007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UniaoXInter007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/UniaoXInter007.jpg/500px-UniaoXInter007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 1152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/UniaoXInter007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Renato Padilha from Frederico Westphalen, Brasil",
+   "date": "2015-03-29 17:13",
+   "object": "UniaoXInter007",
+   "desc": "_DSC0134 (Copy)",
+   "cats": [
+    "Anderson (footballer born 1988)",
+    "Réver",
+    "União Frederiquense v Internacional, 29 March 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uniaoxinter007",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1728 x 1152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "UniaoXInter015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UniaoXInter015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/UniaoXInter015.jpg/500px-UniaoXInter015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 1152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/UniaoXInter015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Renato Padilha from Frederico Westphalen, Brasil",
+   "date": "2015-03-29 19:26",
+   "object": "UniaoXInter015",
+   "desc": "_DSC0483 (Copy)",
+   "cats": [
+    "Alex Raphael Meschini",
+    "Anderson (footballer born 1988)",
+    "União Frederiquense v Internacional, 29 March 2015",
+    "William de Asevedo Furtado"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uniaoxinter015",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1728 x 1152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:03:51.868Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q484772 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 2,
+  "at": "2026-12-04T21:47:09.700Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:09:25.609Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"anderson\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: another player's last name": 21,
+   "file name: a joining word": 8,
+   "not a picture": 1,
+   "a scene, by its name": 1,
+   "art, by its name": 1,
+   "file name: another player's whole name": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 107,
+   "licence or author": 8,
+   "art, by its text or categories": 2,
+   "outside his category: his whole name not in its file name or title": 18,
+   "outside his category: no date, or a date outside his playing years": 4,
+   "under 400 px, or very wide": 6,
+   "a scene, by its text": 22
+  },
+  "added": 0,
+  "at": "2026-12-05T01:03:30.028Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 149,
+  "removed": {
+   "file name: another player's whole name": 19,
+   "file name: another player's last name": 25,
+   "art, by its name": 1,
+   "file name: a joining word": 9,
+   "already in his list, or already set aside there": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 26,
+   "under 400 px, or very wide": 59,
+   "licence or author": 3,
+   "art, by its text or categories": 5,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:31.622Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "already in his lists": 12,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:50:03.775Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:29:43.094Z"
+ }
+}

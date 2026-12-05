@@ -1,0 +1,621 @@
+{
+ "id": "Q76089",
+ "name": "Diego Milito",
+ "era": "stopped in 2015 or later",
+ "rank": 357,
+ "category": "Diego Milito",
+ "categoriesOnRecord": [
+  "Diego Milito"
+ ],
+ "p18": [
+  "Diego Milito - Inter Mailand (3).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Diego Milito"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Diego Milito (22677058983) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Milito_(22677058983)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Diego_Milito_%2822677058983%29_%28cropped%29.jpg/500px-Diego_Milito_%2822677058983%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 701,
+    "original": false
+   },
+   "original": {
+    "w": 1104,
+    "h": 1548,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Diego_Milito_%2822677058983%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Prensa TV Pública from Buenos Aires, Argentina",
+   "date": "2015-11-24 20:24",
+   "object": "Diego Milito (22677058983) (cropped)",
+   "desc": "Diego Milito",
+   "cats": [
+    "Diego Milito"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego Milito"
+    ]
+   ],
+   "photoKey": "diegomilito22677058983",
+   "photoNumber": "22677058983",
+   "passed": [
+    "in his own category \"Diego Milito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1104 x 1548: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.06,
+     "sharp": 1733,
+     "quality": null,
+     "lum": 75,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 324
+    },
+    "face": {
+     "x": 0.12470978498458862,
+     "y": 0.259687602519989,
+     "w": 0.6489387154579163,
+     "h": 0.4629116654396057,
+     "conf": 0.8759122490882874
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Diego Milito 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Milito_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Diego_Milito_2011.jpg/500px-Diego_Milito_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 605,
+    "h": 904,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Diego_Milito_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2014-01-27 20:30:51",
+   "object": "Diego Milito 2011",
+   "desc": "The Argentine footballer Diego Milito.",
+   "cats": [
+    "Diego Milito"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego Milito"
+    ]
+   ],
+   "photoKey": "diegomilito2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego Milito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "605 x 904: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.038,
+     "sharp": 652,
+     "quality": null,
+     "lum": 108,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 433
+    },
+    "face": {
+     "x": 0.026797384023666382,
+     "y": 0.21604718267917633,
+     "w": 0.8669184446334839,
+     "h": 0.5802066326141357,
+     "conf": 0.6357418894767761
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Diego Milito (22677058983).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Milito_(22677058983).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Diego_Milito_%2822677058983%29.jpg/500px-Diego_Milito_%2822677058983%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3200,
+    "h": 2128,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Diego_Milito_%2822677058983%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Prensa TV Pública from Buenos Aires, Argentina",
+   "date": "2015-11-24 20:24",
+   "object": "Diego Milito (22677058983)",
+   "desc": "Diego Milito",
+   "cats": [
+    "Canal Siete (Argentina)",
+    "Diego Milito"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego Milito"
+    ]
+   ],
+   "photoKey": "diegomilito22677058983",
+   "photoNumber": "22677058983",
+   "passed": [
+    "in his own category \"Diego Milito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3200 x 2128: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.076,
+     "sharp": 2245,
+     "quality": null,
+     "lum": 32,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.37275853753089905,
+     "y": 0.26760759949684143,
+     "w": 0.2214634120464325,
+     "h": 0.33353278040885925,
+     "conf": 0.8961476683616638
+    },
+    "crop": {
+     "x": 0.2394,
+     "y": 0,
+     "s": 0.5273,
+     "side": 1687,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Diego Milito - Inter Mailand (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Milito_-_Inter_Mailand_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Diego_Milito_-_Inter_Mailand_%281%29.jpg/500px-Diego_Milito_-_Inter_Mailand_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Diego_Milito_-_Inter_Mailand_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:14, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Diego Milito - Inter Mailand (1)",
+   "desc": "Diego Milito - F.C. Internazionale Milano",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "Diego Milito",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego Milito"
+    ]
+   ],
+   "photoKey": "diegomilitointermailand1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego Milito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1800 x 2700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.444,
+     "sharp": 691,
+     "quality": null,
+     "lum": 100,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 250
+    },
+    "face": {
+     "x": 0.4606090188026428,
+     "y": 0.2872297167778015,
+     "w": 0.5001540780067444,
+     "h": 0.33349382877349854,
+     "conf": 0.7719748616218567
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Diego Milito - Inter Mailand (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Milito_-_Inter_Mailand_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Diego_Milito_-_Inter_Mailand_%284%29.jpg/500px-Diego_Milito_-_Inter_Mailand_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2400,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Diego_Milito_-_Inter_Mailand_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:14, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Diego Milito - Inter Mailand (4)",
+   "desc": "Diego Milito - F.C. Internazionale Milano",
+   "cats": [
+    "Association football balls on grass",
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "Diego Milito",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Men with association football balls",
+    "People with association football balls of Nike",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego Milito"
+    ]
+   ],
+   "photoKey": "diegomilitointermailand4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego Milito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2400 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.122,
+     "sharp": 30,
+     "quality": null,
+     "lum": 100,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.5126538872718811,
+     "y": 0.11897112429141998,
+     "w": 0.08686524629592896,
+     "h": 0.0868685245513916,
+     "conf": 0.8955584168434143
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Diego Milito - Inter Mailand (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Milito_-_Inter_Mailand_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Diego_Milito_-_Inter_Mailand_%282%29.jpg/500px-Diego_Milito_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Diego_Milito_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:14, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Diego Milito - Inter Mailand (2)",
+   "desc": "Diego Milito - F.C. Internazionale Milano .",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "Diego Milito",
+    "Inter Milan in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego Milito"
+    ]
+   ],
+   "photoKey": "diegomilitointermailand2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego Milito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 713,
+     "quality": null,
+     "lum": 184,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 135
+    },
+    "face": {
+     "x": 0.44256043434143066,
+     "y": 0.2910687029361725,
+     "w": 0.26918429136276245,
+     "h": 0.4040851294994354,
+     "conf": 0.769391655921936
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "San Siro Museum, Milan (Ank Kumar, Infosys Limited) 16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Siro_Museum,_Milan_(Ank_Kumar,_Infosys_Limited)_16.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/San_Siro_Museum%2C_Milan_%28Ank_Kumar%2C_Infosys_Limited%29_16.jpg/500px-San_Siro_Museum%2C_Milan_%28Ank_Kumar%2C_Infosys_Limited%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/San_Siro_Museum%2C_Milan_%28Ank_Kumar%2C_Infosys_Limited%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ank kumar",
+   "date": "2014-07-26 11:46:46",
+   "object": "San Siro Museum, Milan (Ank Kumar, Infosys Limited) 16",
+   "desc": "San Siro Museum, Milan (Ank Kumar, Infosys Limited)",
+   "cats": [
+    "Diego Milito",
+    "Number 22 on sportswear",
+    "San Siro museum - Interior",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sansiromuseummilanankkumarinfosyslimited16",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T20:33:40.815Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"diego milito\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T22:56:05.623Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:28:48.571Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 6,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:58:25.139Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q76089 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:21:19.385Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:51:34.377Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 1,
+  "clean": 0,
+  "best": "Diego Milito (22677058983).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "id": "Q155919",
+ "name": "Andreas Möller",
+ "era": "everyone else",
+ "rank": 1553,
+ "category": "Andreas Möller (footballer)",
+ "categoriesOnRecord": [
+  "Andreas Möller (footballer)"
+ ],
+ "p18": [
+  "2018-09-17 Eintracht Frankfurt Golf Open Andreas Möller-8877.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andreas Möller (footballer)"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "2018-09-17 Eintracht Frankfurt Golf Open Uwe Bein-8882.jpg",
+   "another player's whole name",
+   "uwe bein"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2018-09-17 Eintracht Frankfurt Golf Open Andreas Möller-8877.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-09-17_Eintracht_Frankfurt_Golf_Open_Andreas_M%C3%B6ller-8877.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2018-09-17_Eintracht_Frankfurt_Golf_Open_Andreas_M%C3%B6ller-8877.jpg/500px-2018-09-17_Eintracht_Frankfurt_Golf_Open_Andreas_M%C3%B6ller-8877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 509,
+    "original": false
+   },
+   "original": {
+    "w": 3395,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/2018-09-17_Eintracht_Frankfurt_Golf_Open_Andreas_M%C3%B6ller-8877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2018-09-17 10:15:48",
+   "object": "2018-09-17 Eintracht Frankfurt Golf Open Andreas Möller-8877",
+   "desc": "13. Eintracht Frankfurt Golf Open\" für guten Zweck auf dem Gelände des Golf Clubs Hanau-Wilhelmsbad.",
+   "cats": [
+    "Andreas Möller (footballer)",
+    "Eintracht Frankfurt Golf Open 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Andreas Möller (footballer)"
+    ]
+   ],
+   "photoKey": "20180917eintrachtfrankfurtgolfopenandreasmoller8877",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3395 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.009,
+     "sharp": 1166,
+     "quality": null,
+     "lum": 88,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 196
+    },
+    "face": {
+     "x": 0.31215378642082214,
+     "y": 0.24967388808727264,
+     "w": 0.3914918601512909,
+     "h": 0.3847196698188782,
+     "conf": 0.7699873447418213
+    },
+    "crop": {
+     "x": 0.0389,
+     "y": 0,
+     "s": 0.9321,
+     "side": 3165,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 85,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Andreas Andy Möller - Borussia Dortmund.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_Andy_M%C3%B6ller_-_Borussia_Dortmund.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Andreas_Andy_M%C3%B6ller_-_Borussia_Dortmund.jpg/500px-Andreas_Andy_M%C3%B6ller_-_Borussia_Dortmund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 396,
+    "original": false
+   },
+   "original": {
+    "w": 1365,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Andreas_Andy_M%C3%B6ller_-_Borussia_Dortmund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Фудбалски Алманах",
+   "date": "1997-01-01",
+   "object": "Andreas Andy Möller - Borussia Dortmund",
+   "desc": "Andreas Möller with Borussia Dortmund in 1997.",
+   "cats": [
+    "Andreas Möller (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Möller (footballer)"
+    ]
+   ],
+   "photoKey": "andreasandymollerborussiadortmund",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Möller (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1997, after he was 15",
+    "1365 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 11,
+     "quality": null,
+     "lum": 102,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.396573930978775,
+     "y": 0.2028970569372177,
+     "w": 0.10601058602333069,
+     "h": 0.13382257521152496,
+     "conf": 0.8386260867118835
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "2018-09-17 Eintracht Frankfurt Golf Open Andreas Möller-8878.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-09-17_Eintracht_Frankfurt_Golf_Open_Andreas_M%C3%B6ller-8878.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2018-09-17_Eintracht_Frankfurt_Golf_Open_Andreas_M%C3%B6ller-8878.jpg/500px-2018-09-17_Eintracht_Frankfurt_Golf_Open_Andreas_M%C3%B6ller-8878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2018-09-17_Eintracht_Frankfurt_Golf_Open_Andreas_M%C3%B6ller-8878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kosinsky",
+   "date": "2018-09-17 10:15:50",
+   "object": "2018-09-17 Eintracht Frankfurt Golf Open Andreas Möller-8878",
+   "desc": "13. Eintracht Frankfurt Golf Open\" für guten Zweck auf dem Gelände des Golf Clubs Hanau-Wilhelmsbad.",
+   "cats": [
+    "Andreas Möller (footballer)",
+    "Eintracht Frankfurt Golf Open 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Möller (footballer)"
+    ]
+   ],
+   "photoKey": "20180917eintrachtfrankfurtgolfopenandreasmoller8878",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Möller (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 1015,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.485,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.3480135202407837,
+     "y": 0.3284381926059723,
+     "w": 0.3235061764717102,
+     "h": 0.48557397723197937,
+     "conf": 0.834480881690979
+    },
+    "crop": {
+     "x": 0.1588,
+     "y": 0,
+     "s": 0.6667,
+     "side": 3456,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 76,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:35:18.739Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:22:45.972Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "2018-09-17 Eintracht Frankfurt Golf Open Andreas Möller-8877.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q155919 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:29:31.958Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:24.977Z"
+ }
+}

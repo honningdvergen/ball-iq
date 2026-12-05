@@ -1,0 +1,260 @@
+{
+ "id": "Q310612",
+ "name": "Shinji Okazaki",
+ "era": "stopped in 2015 or later",
+ "rank": 223,
+ "category": "Shinji Okazaki",
+ "categoriesOnRecord": [
+  "Shinji Okazaki"
+ ],
+ "p18": [
+  "Shinji okazaki.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shinji Okazaki"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Claudio Ranieri appeals for a decision (25027423845).jpg",
+   "another player's whole name",
+   "claudio ranieri"
+  ],
+  [
+   "Goal Japan vs Uz 2009.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "The Best Footballer in Asia 2016 Shinji Okazaki.jpg",
+   "another player's last name",
+   "best"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Shinji Okazaki Japan 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shinji_Okazaki_Japan_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Shinji_Okazaki_Japan_2018.jpg/500px-Shinji_Okazaki_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 714,
+    "h": 1190,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Shinji_Okazaki_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Endoyatto",
+   "date": "2018-06-08",
+   "object": "Shinji Okazaki Japan 2018",
+   "desc": "Shinji Okazaki at Switzerland vs Japan (June 2018)",
+   "cats": [
+    "Shinji Okazaki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shinji Okazaki"
+    ]
+   ],
+   "photoKey": "shinjiokazakijapan2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shinji Okazaki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "714 x 1190: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.232,
+     "sharp": 177,
+     "quality": null,
+     "lum": 116,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.4607695937156677,
+     "y": 0.16122734546661377,
+     "w": 0.146950364112854,
+     "h": 0.08820781111717224,
+     "conf": 0.8048355579376221
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Shinji Okazaki, 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shinji_Okazaki,_2015.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Shinji_Okazaki%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 623,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 623,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Shinji_Okazaki%2C_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ольга Степиньш",
+   "date": "2015-02-04 21:13:29",
+   "object": "Shinji Okazaki, 2015",
+   "desc": "Shinji Okazaki",
+   "cats": [
+    "Shinji Okazaki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shinji Okazaki"
+    ]
+   ],
+   "photoKey": "shinjiokazaki2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shinji Okazaki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "442 x 623: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:30:22.716Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:02:00.867Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"shinji okazaki\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 2,
+   "outside his category: his whole name not in its file name or title": 10
+  },
+  "added": 0,
+  "at": "2026-12-02T22:52:37.534Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:28:23.873Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 5,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 7,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 2,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:48:36.182Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q310612 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:16:20.499Z"
+ }
+}

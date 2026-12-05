@@ -1,0 +1,1781 @@
+{
+ "id": "Q11722657",
+ "name": "Aleksei Miranchuk",
+ "era": "playing now",
+ "rank": 2168,
+ "category": "Aleksei Miranchuk",
+ "categoriesOnRecord": [
+  "Aleksei Miranchuk"
+ ],
+ "p18": [
+  "Aleksei Miranchuk Red Bull Atlanta 5.31.25-105 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 9,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aleksei Miranchuk"
+   ],
+   "files": 49,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 49,
+ "someoneElse": [
+  [
+   "2017 RUS v BEL exhibition - Aleksei Miranchuk and Viktor Vasin.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "LOKOMOTIV MOSKVA VS. ZLÍN 3 - 0 (3).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "LOKOMOTIV MOSKVA VS. ZLÍN 3 - 0 (5).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Miguel Almirón Red Bull Atlanta 5.31.25-069.jpg",
+   "another player's whole name",
+   "miguel almiron"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aleksei Miranchuk Red Bull Atlanta 5.31.25-105 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-105_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-105_%28cropped%29.jpg/500px-Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-105_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1660,
+    "h": 2212,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-105_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-05-31 20:01:31",
+   "object": "Aleksei Miranchuk Red Bull Atlanta 5.31.25-105 (cropped)",
+   "desc": "Aleksei Miranchuk during New York Red Bulls vs Atlanta United on May 31 2025",
+   "cats": [
+    "Aleksei Miranchuk",
+    "New York Red Bulls v Atlanta United FC, 31 May 2025"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "alekseimiranchukredbullatlanta53125105",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1660 x 2212: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.215,
+     "sharp": 1192,
+     "quality": null,
+     "lum": 138,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.4554217457771301,
+     "y": 0.17395126819610596,
+     "w": 0.2669491171836853,
+     "h": 0.20042657852172852,
+     "conf": 0.9337087273597717
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Aleksei Miranchuk 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Miranchuk_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Aleksei_Miranchuk_1.jpg/500px-Aleksei_Miranchuk_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1425,
+    "h": 1900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Aleksei_Miranchuk_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Keiteay",
+   "date": "2026-05-19 20:13:52",
+   "object": "Aleksei Miranchuk 1",
+   "desc": "Aleksei Miranchuk of Atlanta United during the U.S. Open Cup match against Orlando City (May 19, 2026)",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Atlanta United vs. Orlando City (May 19, 2026)",
+    "Players of Atlanta United FC"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "alekseimiranchuk1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1425 x 1900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.053,
+     "sharp": 45,
+     "quality": null,
+     "lum": 85,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.4190782904624939,
+     "y": 0.12878695130348206,
+     "w": 0.09580188989639282,
+     "h": 0.07182379066944122,
+     "conf": 0.8813815712928772
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Aleksei Miranchuk 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Miranchuk_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Aleksei_Miranchuk_2.jpg/500px-Aleksei_Miranchuk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1575,
+    "h": 2100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Aleksei_Miranchuk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Keiteay",
+   "date": "2026-05-19 20:23:20",
+   "object": "Aleksei Miranchuk 2",
+   "desc": "Aleksei Miranchuk of Atlanta United during the U.S. Open Cup match against Orlando City (May 19, 2026)",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Atlanta United vs. Orlando City (May 19, 2026)",
+    "Players of Atlanta United FC"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "alekseimiranchuk2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1575 x 2100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.236,
+     "sharp": 48,
+     "quality": null,
+     "lum": 81,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.4931749105453491,
+     "y": 0.12965631484985352,
+     "w": 0.10340368747711182,
+     "h": 0.077503502368927,
+     "conf": 0.872767448425293
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "ATL Aleksei Miranchuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ATL_Aleksei_Miranchuk.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/ATL_Aleksei_Miranchuk.jpg/500px-ATL_Aleksei_Miranchuk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/ATL_Aleksei_Miranchuk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Keiteay",
+   "date": "2025-08-02 22:33:53",
+   "object": "ATL Aleksei Miranchuk",
+   "desc": "Aleksei Miranchuk during the UNAM-Atlanta United match on August 2, 2025",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Club Universidad Nacional v Atlanta United, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "atlalekseimiranchuk",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1800 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.11,
+     "sharp": 94,
+     "quality": null,
+     "lum": 63,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.4382956624031067,
+     "y": 0.11913683265447617,
+     "w": 0.1066598892211914,
+     "h": 0.07996463030576706,
+     "conf": 0.7723424434661865
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Aleksei Miranchuk Red Bull Atlanta 5.31.25-077 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-077_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-077_%28cropped%29.jpg/500px-Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-077_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2399,
+    "h": 3201,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-077_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-05-31 19:48:15",
+   "object": "Aleksei Miranchuk Red Bull Atlanta 5.31.25-077 (cropped)",
+   "desc": "Aleksei Miranchuk during New York Red Bulls vs Atlanta United on May 31 2025",
+   "cats": [
+    "Aleksei Miranchuk",
+    "New York Red Bulls v Atlanta United FC, 31 May 2025",
+    "Ronald Donkor",
+    "Sandro Schwarz",
+    "Wiktor Bogacz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "alekseimiranchukredbullatlanta53125077",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2399 x 3201: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 5
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "K7o1386 0.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:K7o1386_0.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/K7o1386_0.jpg/500px-K7o1386_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/K7o1386_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-03-19",
+   "object": "K7o1386 0",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk",
+    "FC Lokomotiv Moscow vs. FC Spartak Moscow, 18 March 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "k7o13860",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.556,
+     "sharp": 74,
+     "quality": null,
+     "lum": 106,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 32
+    },
+    "face": {
+     "x": 0.5548602342605591,
+     "y": 0.2009679079055786,
+     "w": 0.06336557865142822,
+     "h": 0.09510555863380432,
+     "conf": 0.6358338594436646
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Rus-SK2017 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-SK2017_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Rus-SK2017_%288%29.jpg/500px-Rus-SK2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 959,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Rus-SK2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-10-08 11:00:19",
+   "object": "Rus-SK2017 (8)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Russia - Korea Republic, 7 october 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "russk20178",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "959 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -16,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.131,
+     "sharp": 1276,
+     "quality": null,
+     "lum": 112,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.3453493118286133,
+     "y": 0.1468830704689026,
+     "w": 0.20825040340423584,
+     "h": 0.1998329758644104,
+     "conf": 0.7473891973495483
+    },
+    "crop": {
+     "x": 0.2302,
+     "y": 0,
+     "s": 0.4958,
+     "side": 476,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 1
+   }
+  },
+  {
+   "order": 8,
+   "file": "Loco-SM2018 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-SM2018_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Loco-SM2018_%281%29.jpg/500px-Loco-SM2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 540,
+    "original": false
+   },
+   "original": {
+    "w": 926,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Loco-SM2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-03-08 20:52:54",
+   "object": "Loco-SM2018 (1)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Lokomotiv Moscow VS. Spartak Moscow 4 march 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "locosm20181",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "926 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.264,
+     "sharp": 719,
+     "quality": null,
+     "lum": 122,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.5116466879844666,
+     "y": 0.1922902911901474,
+     "w": 0.24274790287017822,
+     "h": 0.22475652396678925,
+     "conf": 0.7146139144897461
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Russia-Brazil 2018 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-Brazil_2018_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Russia-Brazil_2018_%286%29.jpg/500px-Russia-Brazil_2018_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 566,
+    "original": false
+   },
+   "original": {
+    "w": 884,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Russia-Brazil_2018_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-03-26 11:05:23",
+   "object": "Russia-Brazil 2018 (6)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Russia vs. Brazil, 23 March 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "russiabrazil20186",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "884 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.339,
+     "sharp": 620,
+     "quality": null,
+     "lum": 115,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.39681971073150635,
+     "y": 0.12394728511571884,
+     "w": 0.10508996248245239,
+     "h": 0.09278444200754166,
+     "conf": 0.6497512459754944
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Loco-SM2018 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-SM2018_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Loco-SM2018_%2811%29.jpg/500px-Loco-SM2018_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 836,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Loco-SM2018_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-03-08 20:52:29",
+   "object": "Loco-SM2018 (11)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Lokomotiv Moscow VS. Spartak Moscow 4 march 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "locosm201811",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "836 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.229,
+     "sharp": 69,
+     "quality": null,
+     "lum": 137,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 44
+    },
+    "face": {
+     "x": 0.5050609707832336,
+     "y": 0.18432120978832245,
+     "w": 0.08709073066711426,
+     "h": 0.0727870911359787,
+     "conf": 0.7125568389892578
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "LocM-Por (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LocM-Por_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/LocM-Por_%284%29.jpg/500px-LocM-Por_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 740,
+    "original": false
+   },
+   "original": {
+    "w": 676,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/LocM-Por_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-30 14:03:31",
+   "object": "LocM-Por (4)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk",
+    "FC Lokomotiv Moscow vs. FC Porto, 24 October 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "locmpor4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "676 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.217,
+     "sharp": 1091,
+     "quality": null,
+     "lum": 145,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 98
+    },
+    "face": {
+     "x": 0.3949012756347656,
+     "y": 0.10204283893108368,
+     "w": 0.19651079177856445,
+     "h": 0.13274644315242767,
+     "conf": 0.9341505169868469
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Aleksei Miranchuk Red Bull Atlanta 5.31.25-105.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-105.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-105.jpg/500px-Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-05-31 20:01:31",
+   "object": "Aleksei Miranchuk Red Bull Atlanta 5.31.25-105",
+   "desc": "Aleksei Miranchuk during New York Red Bulls vs Atlanta United on May 31 2025",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Derrick Williams (footballer)",
+    "New York Red Bulls v Atlanta United FC, 31 May 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "alekseimiranchukredbullatlanta53125105",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Loc-Oren2017 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loc-Oren2017_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Loc-Oren2017_%2810%29.jpg/500px-Loc-Oren2017_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Loc-Oren2017_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-05-14",
+   "object": "Loc-Oren2017 (10)",
+   "desc": "Aleksei Miranchuk, Ari",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Ariclenes da Silva Ferreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "locoren201710",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Loc-Oren2017 (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loc-Oren2017_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Loc-Oren2017_%2813%29.jpg/500px-Loc-Oren2017_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Loc-Oren2017_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-05-14",
+   "object": "Loc-Oren2017 (13)",
+   "desc": "Aleksei Miranchuk, Dmitri Stepanovich Andreyev",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Dmitri Stepanovich Andreyev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "locoren201713",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 106,
+     "quality": null,
+     "lum": 110,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 33
+    },
+    "face": {
+     "x": 0.43246009945869446,
+     "y": 0.1331261396408081,
+     "w": 0.06623190641403198,
+     "h": 0.09941428899765015,
+     "conf": 0.6518441438674927
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Loco-Ural17 (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Ural17_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Loco-Ural17_%2813%29.jpg/500px-Loco-Ural17_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 838,
+    "original": false
+   },
+   "original": {
+    "w": 541,
+    "h": 907,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Loco-Ural17_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-08-27 10:22:01",
+   "object": "Loco-Ural17 (13)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "locoural1713",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "541 x 907: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Krasnodar-Loco (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-Loco_(6).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Krasnodar-Loco_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 494,
+    "h": 694,
+    "original": true
+   },
+   "original": {
+    "w": 494,
+    "h": 694,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Krasnodar-Loco_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владислав дченкоФе",
+   "date": "2015-05-01 11:55:55",
+   "object": "Krasnodar-Loco (6)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "krasnodarloco6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "494 x 694: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 17,
+   "file": "Lokomot-Kub (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lokomot-Kub_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Lokomot-Kub_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 425,
+    "h": 533,
+    "original": true
+   },
+   "original": {
+    "w": 425,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Lokomot-Kub_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2015-05-30 23:11:28",
+   "object": "Lokomot-Kub (1)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "lokomotkub1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "425 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 18,
+   "file": "Lokomot-Kub (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lokomot-Kub_(5).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Lokomot-Kub_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 473,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 473,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Lokomot-Kub_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2015-05-30 23:12:06",
+   "object": "Lokomot-Kub (5)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "lokomotkub5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "400 x 473: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 19,
+   "file": "Aleksei Miranchuk Red Bull Atlanta 5.31.25-077.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-077.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-077.jpg/500px-Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Aleksei_Miranchuk_Red_Bull_Atlanta_5.31.25-077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-05-31 19:48:15",
+   "object": "Aleksei Miranchuk Red Bull Atlanta 5.31.25-077",
+   "desc": "Aleksei Miranchuk during New York Red Bulls vs Atlanta United on May 31 2025",
+   "cats": [
+    "Aleksei Miranchuk",
+    "New York Red Bulls v Atlanta United FC, 31 May 2025",
+    "Ronald Donkor",
+    "Sandro Schwarz",
+    "Volkan Bulut",
+    "Wiktor Bogacz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "alekseimiranchukredbullatlanta53125077",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.32,
+     "sharp": 43,
+     "quality": null,
+     "lum": 97,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.47366201877593994,
+     "y": 0.11209452152252197,
+     "w": 0.0580676794052124,
+     "h": 0.08714690804481506,
+     "conf": 0.7863529324531555
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "Loco-Din (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Din_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Loco-Din_%287%29.jpg/500px-Loco-Din_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 419,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Loco-Din_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2015-08-02 23:24:47",
+   "object": "Loco-Din (7)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "locodin7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "534 x 448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.026,
+     "sharp": 39,
+     "quality": null,
+     "lum": 139,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 37
+    },
+    "face": {
+     "x": 0.478537380695343,
+     "y": 0.0903644785284996,
+     "w": 0.07404744625091553,
+     "h": 0.08832303434610367,
+     "conf": 0.902931272983551
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Aleksei Miranchuk 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Miranchuk_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Aleksei_Miranchuk_2020.jpg/500px-Aleksei_Miranchuk_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 827,
+    "h": 1135,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Aleksei_Miranchuk_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2020-03-15",
+   "object": "Aleksei Miranchuk 2020",
+   "desc": "Aleksei Miranchuk with FC Lokomotiv Moscow in a game against FC Rostov.",
+   "cats": [
+    "Aleksei Miranchuk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "alekseimiranchuk2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "827 x 1135: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 54,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.518,
+     "sharp": 454,
+     "quality": null,
+     "lum": 105,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.7168248295783997,
+     "y": 0.10433224588632584,
+     "w": 0.12402445077896118,
+     "h": 0.09037450700998306,
+     "conf": 0.8552215099334717
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Loco-SM2018 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-SM2018_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Loco-SM2018_%2810%29.jpg/500px-Loco-SM2018_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 761,
+    "original": false
+   },
+   "original": {
+    "w": 657,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Loco-SM2018_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-03-08 20:52:16",
+   "object": "Loco-SM2018 (10)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk",
+    "Lokomotiv Moscow VS. Spartak Moscow 4 march 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "locosm201810",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "657 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 166,
+     "quality": null,
+     "lum": 155,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.34423986077308655,
+     "y": 0.12804566323757172,
+     "w": 0.12555229663848877,
+     "h": 0.0825023353099823,
+     "conf": 0.7790805697441101
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "Loc-Oren2017 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loc-Oren2017_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Loc-Oren2017_%283%29.jpg/500px-Loc-Oren2017_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Loc-Oren2017_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-05-14",
+   "object": "Loc-Oren2017 (3)",
+   "desc": "Aleksei Miranchuk",
+   "cats": [
+    "Aleksei Miranchuk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "locoren20173",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.293,
+     "sharp": 92,
+     "quality": null,
+     "lum": 80,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.5341358184814453,
+     "y": 0.16741392016410828,
+     "w": 0.054191410541534424,
+     "h": 0.08135870099067688,
+     "conf": 0.7069731950759888
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 24,
+   "file": "Aleksei Miranchuk 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Miranchuk_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Aleksei_Miranchuk_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 488,
+    "h": 598,
+    "original": true
+   },
+   "original": {
+    "w": 488,
+    "h": 598,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Aleksei_Miranchuk_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Рыбакова Елена",
+   "date": "2013-04-27",
+   "object": "Aleksei Miranchuk 2013",
+   "desc": "Aleksei Miranchuk playing for FC Lokomotiv Moscow in 2013.",
+   "cats": [
+    "Aleksei Miranchuk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksei Miranchuk"
+    ]
+   ],
+   "photoKey": "alekseimiranchuk2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksei Miranchuk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "488 x 598: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 24,
+ "at": "2026-12-03T18:16:00.060Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:14:26.357Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 20,
+  "pass": 1,
+  "clean": 1,
+  "best": "Rus-SK2017 (8).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aleksei miranchuk\" filetype:bitmap filew:>499"
+  ],
+  "found": 36,
+  "removed": {
+   "already in his list, or already set aside there": 24,
+   "outside his category: his whole name not in its file name or title": 12
+  },
+  "added": 0,
+  "at": "2026-12-04T06:50:16.353Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:41:49.500Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 49,
+  "removed": {
+   "already in his lists": 28,
+   "under 400 px, or very wide": 9,
+   "also in another person's category": 3,
+   "not sharp enough (under 600)": 2,
+   "face: profile: not facing the camera": 1,
+   "face: more than one face": 2,
+   "face: wide": 1,
+   "face: soft or blurred face": 1,
+   "face: lookingDown": 1
+  },
+  "measured": 9,
+  "kept": 1,
+  "list": [
+   {
+    "order": 2,
+    "file": "Alexey Miranchuk.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexey_Miranchuk.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alexey_Miranchuk.jpg/500px-Alexey_Miranchuk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 751,
+     "original": false
+    },
+    "original": {
+     "w": 588,
+     "h": 883,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Alexey_Miranchuk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 3.0",
+    "author": "Елена Рыбакова",
+    "date": "2017-11-22 15:32:19",
+    "object": "Alexey Miranchuk",
+    "desc": "Игроки «Локомотива» не сняли варежки на последней тренировке",
+    "cats": [
+     "Aleksei Miranchuk"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Aleksei Miranchuk"
+     ]
+    ],
+    "photoKey": "alexeymiranchuk",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Aleksei Miranchuk\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2017, after he was 15",
+     "588 x 883: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 22,
+      "roll": -2,
+      "eyes": 2,
+      "noseOffset": 0.178,
+      "sharp": 845,
+      "quality": null,
+      "lum": 143,
+      "faceShare": 0.466,
+      "pitch": 11,
+      "faces": 1,
+      "facePx": 233
+     },
+     "face": {
+      "x": 0.3589790165424347,
+      "y": 0.20256298780441284,
+      "w": 0.46551045775413513,
+      "h": 0.309944748878479,
+      "conf": 0.7173473238945007
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 588,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 44,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T11:49:00.326Z",
+  "sharpFloor": 600
+ }
+}

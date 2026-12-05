@@ -1,0 +1,382 @@
+{
+ "id": "Q32556",
+ "name": "Antonio Candreva",
+ "era": "stopped in 2015 or later",
+ "rank": 1305,
+ "category": "Antonio Candreva",
+ "categoriesOnRecord": [
+  "Antonio Candreva"
+ ],
+ "p18": [
+  "20150616 - Portugal - Italie - Genève - Antonio Candreva.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Candreva"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "20150616 - Portugal - Italie - Genève - Tiago Mendes devant Antonio Candreva.jpg",
+   "another player's whole name",
+   "tiago mendes"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20150616 - Portugal - Italie - Genève - Antonio Candreva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 702,
+    "original": false
+   },
+   "original": {
+    "w": 677,
+    "h": 950,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 19:24:57",
+   "object": "20150616 - Portugal - Italie - Genève - Antonio Candreva",
+   "desc": "20150616 - Portugal - Italie - Genève - Antonio Candreva",
+   "cats": [
+    "Antonio Candreva",
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Antonio Candreva"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegeneveantoniocandreva",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "677 x 950: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.459,
+     "sharp": 2304,
+     "quality": null,
+     "lum": 92,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 164
+    },
+    "face": {
+     "x": 0.20346368849277496,
+     "y": 0.17040424048900604,
+     "w": 0.3276217579841614,
+     "h": 0.23331104218959808,
+     "conf": 0.7811826467514038
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Antonio candreva.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_candreva.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Antonio_candreva.JPG/500px-Antonio_candreva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 764,
+    "h": 1054,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Antonio_candreva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vegetable",
+   "date": "2015-03-22",
+   "object": "Antonio candreva",
+   "desc": "Antonio Candreva durante la partita Lazio-Verona della stagione 2014-15",
+   "cats": [
+    "Antonio Candreva",
+    "Società Sportiva Lazio team jerseys (Macron)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Candreva"
+    ]
+   ],
+   "photoKey": "antoniocandreva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Candreva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "764 x 1054: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "20150616 - Portugal - Italie - Genève - Antonio Candreva 1 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva_1_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva_1_%28cropped%29.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 829,
+    "original": false
+   },
+   "original": {
+    "w": 1148,
+    "h": 1903,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 20:49:41",
+   "object": "20150616 - Portugal - Italie - Genève - Antonio Candreva 1 (cropped)",
+   "desc": "20150616 - Portugal - Italie - Genève - Antonio Candreva",
+   "cats": [
+    "Antonio Candreva",
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Candreva"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegeneveantoniocandreva1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Candreva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1148 x 1903: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Candreva Italy-Haiti 2-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Candreva_Italy-Haiti_2-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Candreva_Italy-Haiti_2-2.jpg/500px-Candreva_Italy-Haiti_2-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 828,
+    "original": false
+   },
+   "original": {
+    "w": 696,
+    "h": 1152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Candreva_Italy-Haiti_2-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Fabio Rodrigues Pozzebom/ABr",
+   "date": "Taken on 11 June 2013",
+   "object": "Candreva Italy-Haiti 2-2",
+   "desc": "Candreva in italy-Haiti 2-2",
+   "cats": [
+    "Antonio Candreva",
+    "Italy - Haiti, 11 Jun 2013"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "candrevaitalyhaiti22",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "696 x 1152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.272,
+     "sharp": 31,
+     "quality": null,
+     "lum": 125,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.3527987599372864,
+     "y": 0.07856565713882446,
+     "w": 0.15855371952056885,
+     "h": 0.09573870897293091,
+     "conf": 0.8950439691543579
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:22:58.360Z",
+ "doubts": [
+  [
+   "Italy-Haiti 2-2, 2013-06-11 (01).jpg",
+   "depicts: also in a category of another player (\"Alberto Gilardino\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q32556 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 2,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:15:11.869Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:25:09.140Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"antonio candreva\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's whole name": 2,
+   "file name: a joining word": 3,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:29:55.359Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:04.896Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 6,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:03:13.933Z",
+  "sharpFloor": 300
+ }
+}

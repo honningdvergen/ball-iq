@@ -1,0 +1,579 @@
+{
+ "id": "Q1620680",
+ "name": "Pierre Bengtsson",
+ "era": "playing now",
+ "rank": 7149,
+ "category": "Pierre Bengtsson",
+ "categoriesOnRecord": [
+  "Pierre Bengtsson"
+ ],
+ "p18": [
+  "UEFA EURO qualifiers Sweden vs Spain 20191015 Pierre Bengtsson 6.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 34,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pierre Bengtsson"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "MIKEL OYARZABAL - SWE v ESP - 2019.10.15.jpg",
+   "another player's whole name",
+   "mikel oyarzabal"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 100.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 101.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 106.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 107.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 108.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 109.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 110.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 112.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 125.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 132.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 190.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 191.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 20.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 21.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 35.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 43.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 44.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 65.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 9.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 91.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 99.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Albin Ekdal and Pierre Bengtsson.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Andreas Granqvist 65.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Piere Bengtsson 4.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Pierr Bengtsson 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Pierre Bengtsson 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Pierre Bengtsson 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Pierre Bengtsson 5.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 Pierre Bengtsson 6.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pierre Bengtsson 20070217.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierre_Bengtsson_20070217.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Pierre_Bengtsson_20070217.jpg/500px-Pierre_Bengtsson_20070217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 609,
+    "original": false
+   },
+   "original": {
+    "w": 565,
+    "h": 688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Pierre_Bengtsson_20070217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "(Isak Aronsson) ( Isak A )",
+   "date": "2007-02-17",
+   "object": "Pierre Bengtsson 20070217",
+   "desc": "(Pierre Bengtsson spelar träningsmatch med AIK)",
+   "cats": [
+    "2007 events in Solna",
+    "2007 sports events in Stockholm",
+    "Association football friendly matches in Stockholm",
+    "Association football players in 2007",
+    "February 2007 in Stockholm",
+    "Pierre Bengtsson",
+    "Skytteholms IP",
+    "Sportspeople from Sweden in 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pierre Bengtsson"
+    ]
+   ],
+   "photoKey": "pierrebengtsson20070217",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pierre Bengtsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "565 x 688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.252,
+     "sharp": 148,
+     "quality": null,
+     "lum": 145,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.47756436467170715,
+     "y": 0.1184142529964447,
+     "w": 0.20202115178108215,
+     "h": 0.16584059596061707,
+     "conf": 0.7860998511314392
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Zen-Kop18 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Kop18_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Zen-Kop18_%284%29.jpg/500px-Zen-Kop18_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 849,
+    "original": false
+   },
+   "original": {
+    "w": 589,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Zen-Kop18_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-12-29 21:48:27",
+   "object": "Zen-Kop18 (4)",
+   "desc": "Pierre Bengtsson",
+   "cats": [
+    "FC Zenit Saint Petersburg vs. FC København 29 November 2018",
+    "Pierre Bengtsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pierre Bengtsson"
+    ]
+   ],
+   "photoKey": "zenkop184",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pierre Bengtsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "589 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.029,
+     "sharp": 926,
+     "quality": null,
+     "lum": 144,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 84
+    },
+    "face": {
+     "x": 0.6039795875549316,
+     "y": 0.13881346583366394,
+     "w": 0.16829752922058105,
+     "h": 0.09913259744644165,
+     "conf": 0.903698742389679
+    },
+    "crop": {
+     "x": 0.487,
+     "y": 0.058,
+     "s": 0.4007,
+     "side": 236,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Zen-Kop18 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Kop18_(5).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Zen-Kop18_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 432,
+    "h": 749,
+    "original": true
+   },
+   "original": {
+    "w": 432,
+    "h": 749,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Zen-Kop18_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-12-29 21:48:42",
+   "object": "Zen-Kop18 (5)",
+   "desc": "Pierre Bengtsson",
+   "cats": [
+    "FC Zenit Saint Petersburg vs. FC København 29 November 2018",
+    "Pierre Bengtsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pierre Bengtsson"
+    ]
+   ],
+   "photoKey": "zenkop185",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pierre Bengtsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "432 x 749: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "PierreBengtsson AIK-Sirius 17-feb-2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PierreBengtsson_AIK-Sirius_17-feb-2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/PierreBengtsson_AIK-Sirius_17-feb-2007.jpg/500px-PierreBengtsson_AIK-Sirius_17-feb-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/PierreBengtsson_AIK-Sirius_17-feb-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "User:Isakaisaka1",
+   "date": "(17:e Februari 2007)",
+   "object": "PierreBengtsson AIK-Sirius 17-feb-2007",
+   "desc": "(Pierre Bengtsson spelar träningsmatch med AIK)",
+   "cats": [
+    "2007 events in Solna",
+    "2007 in association football",
+    "2007 sports events in Stockholm",
+    "Association football friendly matches in Stockholm",
+    "Association football players in 2007",
+    "February 2007 in Stockholm",
+    "Pierre Bengtsson",
+    "Skytteholms IP",
+    "Sportspeople from Sweden in 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pierre Bengtsson"
+    ]
+   ],
+   "photoKey": "pierrebengtssonaiksirius17feb2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pierre Bengtsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.285,
+     "sharp": 57,
+     "quality": null,
+     "lum": 88,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 28
+    },
+    "face": {
+     "x": 0.3727646768093109,
+     "y": 0.19426675140857697,
+     "w": 0.056053489446640015,
+     "h": 0.07492898404598236,
+     "conf": 0.6133756041526794
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T00:05:48.981Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:55:58.696Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Zen-Kop18 (4).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pierre bengtsson\" filetype:bitmap filew:>499"
+  ],
+  "found": 39,
+  "removed": {
+   "already in his list, or already set aside there": 38,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:38:18.139Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:09.529Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 42,
+  "removed": {
+   "already in his lists": 39,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:07:27.757Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1620680 filetype:bitmap filew:>499",
+  "found": 39,
+  "removed": {
+   "already in his list, or already set aside there": 38,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:04:54.662Z"
+ }
+}

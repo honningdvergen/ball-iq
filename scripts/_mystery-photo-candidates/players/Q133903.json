@@ -1,0 +1,753 @@
+{
+ "id": "Q133903",
+ "name": "Virgil van Dijk",
+ "era": "playing now",
+ "rank": 157,
+ "category": "Virgil van Dijk",
+ "categoriesOnRecord": [
+  "Virgil van Dijk"
+ ],
+ "p18": [
+  "20160604 AUT NED 8876 (cropped).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 17,
+  "a scene, by its name": 2,
+  "under 400 px, or very wide": 9,
+  "his whole name is not in its name or description": 38
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Virgil van Dijk"
+   ],
+   "files": 76,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 76,
+ "someoneElse": [
+  [
+   "Alisson Becker and Virgil van Dijk 04012026 (1) - Van Dijk (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alisson Becker and Virgil van Dijk 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Conor Bradley,Virgil van Dijk and Florian Wirtz 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Curtis Jones, Conor Bradley, Virgil van Dijk and Florian Wirtz 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dominik Szoboszlai, Virgil van Dijk and Ryan Gravenberch 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 37.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Fenerbahçe SK vs Liverpool FC 20261104 (21).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 05 (Virgil Van Dijk).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 30.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 33 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 33.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Raúl Jiménez and Virgil van Dijk 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Timothy Castagne, Virgil van Dijk and Curtis Jones 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Virgil van Dijk , Curtis Jones and Dominik Szoboszlai 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Virgil van Dijk, Curtis Jones and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Virgil van Dijk 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Virgil_van_Dijk_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Virgil_van_Dijk_06042025_%281%29.jpg/500px-Virgil_van_Dijk_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 2178,
+    "h": 2480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Virgil_van_Dijk_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:43:49",
+   "object": "Virgil van Dijk 06042025 (1)",
+   "desc": "Virgil van Dijk arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Virgil van Dijk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Virgil van Dijk"
+    ]
+   ],
+   "photoKey": "virgilvandijk060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Virgil van Dijk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2178 x 2480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 58,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.585,
+     "sharp": 366,
+     "quality": null,
+     "lum": 108,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.3264879584312439,
+     "y": 0.13998545706272125,
+     "w": 0.10980379581451416,
+     "h": 0.09649822115898132,
+     "conf": 0.7742853164672852
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Virgil van Dijk 06042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Virgil_van_Dijk_06042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Virgil_van_Dijk_06042025_%282%29.jpg/500px-Virgil_van_Dijk_06042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 615,
+    "original": false
+   },
+   "original": {
+    "w": 1884,
+    "h": 2316,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Virgil_van_Dijk_06042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:43:50",
+   "object": "Virgil van Dijk 06042025 (2)",
+   "desc": "Virgil van Dijk arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Virgil van Dijk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Virgil van Dijk"
+    ]
+   ],
+   "photoKey": "virgilvandijk060420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Virgil van Dijk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1884 x 2316: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.589,
+     "sharp": 466,
+     "quality": null,
+     "lum": 101,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.4881606101989746,
+     "y": 0.12005523592233658,
+     "w": 0.12134063243865967,
+     "h": 0.09862055629491806,
+     "conf": 0.6521260738372803
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "20160604 AUT NED 8876 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8876_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/20160604_AUT_NED_8876_2.jpg/500px-20160604_AUT_NED_8876_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 792,
+    "h": 1109,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/20160604_AUT_NED_8876_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2016-06-04 20:26:30",
+   "object": "20160604 AUT NED 8876 2",
+   "desc": "Wien, 4.6.2016, ÖFB Laenderspiel - Österreich vs Niederlande. Bild zeigt Virgil van Dijk (NED).",
+   "cats": [
+    "Austria - Netherlands, 4 Juni 2016",
+    "Virgil van Dijk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Virgil van Dijk"
+    ]
+   ],
+   "photoKey": "20160604autned88762",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Virgil van Dijk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "792 x 1109: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.344,
+     "sharp": 840,
+     "quality": null,
+     "lum": 170,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 307
+    },
+    "face": {
+     "x": 0,
+     "y": 0.20978876948356628,
+     "w": 0.6135114431381226,
+     "h": 0.4381990134716034,
+     "conf": 0.6651932001113892
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "LFC Parade 2019 01-Virgil van Dijk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LFC_Parade_2019_01-Virgil_van_Dijk.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/LFC_Parade_2019_01-Virgil_van_Dijk.jpg/500px-LFC_Parade_2019_01-Virgil_van_Dijk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 858,
+    "original": false
+   },
+   "original": {
+    "w": 687,
+    "h": 1179,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/LFC_Parade_2019_01-Virgil_van_Dijk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Eric The Fish from UK",
+   "date": "2019-06-02 18:59",
+   "object": "LFC Parade 2019 01-Virgil van Dijk",
+   "desc": "DSC_4798",
+   "cats": [
+    "2019 Liverpool F.C. Champions League victory parade",
+    "Virgil van Dijk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Virgil van Dijk"
+    ]
+   ],
+   "photoKey": "lfcparade201901virgilvandijk",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Virgil van Dijk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "687 x 1179: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Virgil van Dijk 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Virgil_van_Dijk_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Virgil_van_Dijk_2015.jpg/500px-Virgil_van_Dijk_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 806,
+    "original": false
+   },
+   "original": {
+    "w": 1278,
+    "h": 2060,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Virgil_van_Dijk_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Brian Hargadon",
+   "date": "2015-08-01 14:02",
+   "object": "Virgil van Dijk 2015",
+   "desc": "Virgil van Dijk playing for Celtic F.C. in a match against Ross County.",
+   "cats": [
+    "Andrew Davies (footballer)",
+    "Virgil van Dijk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Virgil van Dijk"
+    ]
+   ],
+   "photoKey": "virgilvandijk2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Virgil van Dijk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1278 x 2060: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.161,
+     "sharp": 98,
+     "quality": null,
+     "lum": 90,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.3761371672153473,
+     "y": 0.09624175727367401,
+     "w": 0.1321079432964325,
+     "h": 0.08192950487136841,
+     "conf": 0.8934053182601929
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Virgil van Dijk 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Virgil_van_Dijk_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Virgil_van_Dijk_2019.jpg/500px-Virgil_van_Dijk_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1120,
+    "original": false
+   },
+   "original": {
+    "w": 1368,
+    "h": 3063,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Virgil_van_Dijk_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-09-22 17:09",
+   "object": "Virgil van Dijk 2019",
+   "desc": "22.9.22",
+   "cats": [
+    "Chelsea v Liverpool, 22 September 2019",
+    "Photographs by Chelsea Debs in September 2019",
+    "Virgil van Dijk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Virgil van Dijk"
+    ]
+   ],
+   "photoKey": "virgilvandijk2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Virgil van Dijk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1368 x 3063: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -60,
+     "roll": 18,
+     "eyes": 2,
+     "noseOffset": 0.668,
+     "sharp": 1502,
+     "quality": null,
+     "lum": 111,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 98
+    },
+    "face": {
+     "x": 0.36718064546585083,
+     "y": 0.051318638026714325,
+     "w": 0.19521397352218628,
+     "h": 0.08714721351861954,
+     "conf": 0.7996300458908081
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Virgil van Dijk 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Virgil_van_Dijk_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Virgil_van_Dijk_04012026_%281%29.jpg/500px-Virgil_van_Dijk_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Virgil_van_Dijk_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 15:25:39",
+   "object": "Virgil van Dijk 04012026 (1)",
+   "desc": "The ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Virgil van Dijk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Virgil van Dijk"
+    ]
+   ],
+   "photoKey": "virgilvandijk040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Virgil van Dijk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Virgil van Dijk 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Virgil_van_Dijk_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Virgil_van_Dijk_04012026_%282%29.jpg/500px-Virgil_van_Dijk_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Virgil_van_Dijk_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 15:26:14",
+   "object": "Virgil van Dijk 04012026 (2)",
+   "desc": "The ongoing match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Virgil van Dijk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Virgil van Dijk"
+    ]
+   ],
+   "photoKey": "virgilvandijk040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Virgil van Dijk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.055,
+     "sharp": 24,
+     "quality": null,
+     "lum": 100,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.5886821746826172,
+     "y": 0.36543527245521545,
+     "w": 0.057031333446502686,
+     "h": 0.08562099933624268,
+     "conf": 0.8552567362785339
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-02T20:06:24.798Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:27:35.848Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"virgil van dijk\" filetype:bitmap filew:>499"
+  ],
+  "found": 73,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 22,
+   "a scene, by its name": 2,
+   "under 400 px, or very wide": 7,
+   "outside his category: his whole name not in its file name or title": 40
+  },
+  "added": 0,
+  "at": "2026-12-02T22:35:09.918Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:25:54.178Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 76,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his lists": 25,
+   "a scene, by its name": 2,
+   "under 400 px, or very wide": 9,
+   "also in another person's category": 35,
+   "face: lookingDown": 1,
+   "face: no face": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:38:06.093Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q133903 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "a scene, by its name": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T17:47:11.784Z"
+ }
+}

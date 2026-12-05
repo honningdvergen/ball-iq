@@ -1,0 +1,526 @@
+{
+ "id": "Q213002",
+ "name": "Samir Handanović",
+ "era": "stopped in 2015 or later",
+ "rank": 629,
+ "category": "Samir Handanović",
+ "categoriesOnRecord": [
+  "Samir Handanović"
+ ],
+ "p18": [
+  "Samir Handanović Slovenia.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's last name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Samir Handanović"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Incontro con le squadre finaliste della Coppa Italia di calcio Freccia Rossa Fiorentina - Inter 03.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Neftchi Baku - Inter Milan (19).jpg",
+   "another player's last name",
+   "baku"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (03).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (25).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (26).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (27).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (28) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (28).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (29).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (40).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Samir Handanović and Alessandro Nista.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Samir Handanovič Inter 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Handanovi%C4%8D_Inter_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Samir_Handanovi%C4%8D_Inter_2014.jpg/500px-Samir_Handanovi%C4%8D_Inter_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 453,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Samir_Handanovi%C4%8D_Inter_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2014-09-21 20:16:30",
+   "object": "Samir Handanovič Inter 2014",
+   "desc": "Samir Handanovič",
+   "cats": [
+    "2014-09-18 Dnipro Dnipropetrovsk vs Internazionale Milano",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Samir Handanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samir Handanović"
+    ]
+   ],
+   "photoKey": "samirhandanovicinter2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samir Handanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "900 x 816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -29,
+     "eyes": 2,
+     "noseOffset": 0.098,
+     "sharp": 101,
+     "quality": null,
+     "lum": 124,
+     "pitch": 35,
+     "faces": 1,
+     "facePx": 42
+    },
+    "face": {
+     "x": 0.500637948513031,
+     "y": 0.17667795717716217,
+     "w": 0.08413946628570557,
+     "h": 0.09284214675426483,
+     "conf": 0.6716899275779724
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Samir Handanovic (Udinese) - cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Handanovic_(Udinese)_-_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Samir_Handanovic_%28Udinese%29_-_cropped.jpg/500px-Samir_Handanovic_%28Udinese%29_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 412,
+    "original": false
+   },
+   "original": {
+    "w": 538,
+    "h": 443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Samir_Handanovic_%28Udinese%29_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Samir_Handanovic_(Udinese).jpg : Fuzu. Original uploader was Fuzu at it.wikipedia derivative work: SoccerFan1987 ( talk )",
+   "date": "2011-12-18 02:58",
+   "object": "Samir Handanovic (Udinese) - cropped",
+   "desc": "Samir Handanovic in allenamento",
+   "cats": [
+    "People of Slovenia in 2011",
+    "Samir Handanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samir Handanović"
+    ]
+   ],
+   "photoKey": "samirhandanovicudinese",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samir Handanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "538 x 443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.264,
+     "sharp": 80,
+     "quality": null,
+     "lum": 87,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.44545862078666687,
+     "y": 0.13948431611061096,
+     "w": 0.1751026213169098,
+     "h": 0.21246299147605896,
+     "conf": 0.6951926946640015
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Samir Handanovič Inter 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Handanovi%C4%8D_Inter_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Samir_Handanovi%C4%8D_Inter_2012.jpg/500px-Samir_Handanovi%C4%8D_Inter_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 370,
+    "original": false
+   },
+   "original": {
+    "w": 1010,
+    "h": 748,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Samir_Handanovi%C4%8D_Inter_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Samir_Handanović_and_Alessandro_Nista.jpg : Roberta Accettulli derivative work: Ciapz",
+   "date": "2014-02-02 22:47",
+   "object": "Samir Handanovič Inter 2012",
+   "desc": "Samir Handanovic in allenamento con l'Inter nell'estate 2012",
+   "cats": [
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Samir Handanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samir Handanović"
+    ]
+   ],
+   "photoKey": "samirhandanovicinter2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samir Handanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1010 x 748: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.168,
+     "sharp": 292,
+     "quality": null,
+     "lum": 156,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.3281498849391937,
+     "y": 0.2383933812379837,
+     "w": 0.24186822772026062,
+     "h": 0.3268880844116211,
+     "conf": 0.9128011465072632
+    },
+    "crop": {
+     "x": 0.2151,
+     "y": 0,
+     "s": 0.5759,
+     "side": 582,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Samir Handanovic (Udinese).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Handanovic_(Udinese).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Samir_Handanovic_%28Udinese%29.jpg/500px-Samir_Handanovic_%28Udinese%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 317,
+    "original": false
+   },
+   "original": {
+    "w": 852,
+    "h": 540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Samir_Handanovic_%28Udinese%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fuzu",
+   "date": "2011-07-14",
+   "object": "Samir Handanovic (Udinese)",
+   "desc": "Samir Handanovic in allenamento",
+   "cats": [
+    "Samir Handanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Samir Handanović"
+    ]
+   ],
+   "photoKey": "samirhandanovicudinese",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Samir Handanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "852 x 540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.245,
+     "sharp": 159,
+     "quality": null,
+     "lum": 100,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.3835904598236084,
+     "y": 0.2823942303657532,
+     "w": 0.11483991146087646,
+     "h": 0.18112516403198242,
+     "conf": 0.9187374711036682
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Slovenia - USA at FIFA World Cup 2010, out.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Slovenia_-_USA_at_FIFA_World_Cup_2010,_out.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Slovenia_-_USA_at_FIFA_World_Cup_2010%2C_out.jpg/500px-Slovenia_-_USA_at_FIFA_World_Cup_2010%2C_out.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Slovenia_-_USA_at_FIFA_World_Cup_2010%2C_out.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "JesseKHall",
+   "date": "2010-06-18",
+   "object": "Slovenia - USA at FIFA World Cup 2010, out",
+   "desc": "Slovenia - USA at FIFA World Cup 2010",
+   "cats": [
+    "2010 FIFA World Cup Match 22, Slovenia v United States",
+    "Hyundai Motor Company advertisements",
+    "Samir Handanović"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sloveniausaatfifaworldcup2010out",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:38:02.809Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"samir handanovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:00:57.735Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:19.307Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 15,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:01:31.125Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q213002 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 1,
+  "at": "2026-12-04T21:29:55.442Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:45.872Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Samir Handanovič Inter 2012.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

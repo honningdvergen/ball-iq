@@ -1,0 +1,186 @@
+{
+ "id": "Q5530861",
+ "name": "Gen Shōji",
+ "era": "playing now",
+ "rank": 446,
+ "category": "Gen Shoji",
+ "categoriesOnRecord": [
+  "Gen Shoji"
+ ],
+ "p18": [
+  "Gen Shoji (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 3,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gen Shoji"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Kento Misao 3.jpg",
+   "another player's whole name",
+   "kento misao"
+  ],
+  [
+   "Naomichi Ueda Japan (1).jpg",
+   "another player's whole name",
+   "naomichi ueda"
+  ],
+  [
+   "Naomichi Ueda Japan (2).jpg",
+   "another player's whole name",
+   "naomichi ueda"
+  ],
+  [
+   "Persepolis FC vs Kashima Antlers 10 November 2018 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Persepolis FC vs Kashima Antlers 10 November 2018 15.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gen Shoji.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Romelu Lukaku in 2018\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:38:08.641Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:52:59.076Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gen shoji\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T19:06:05.703Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 12,
+  "removed": {
+   "already in his lists": 6,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:17:36.868Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:19.334Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 12,
+  "removed": {
+   "file name: another player's whole name": 3,
+   "file name: a joining word": 2,
+   "playing now: not dated 2020 or later": 7
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:50:15.135Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:54.162Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q5530861 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:23:58.544Z"
+ }
+}

@@ -1,0 +1,981 @@
+{
+ "id": "Q14947422",
+ "name": "Héctor Bellerín",
+ "era": "playing now",
+ "rank": 646,
+ "category": "Héctor Bellerín",
+ "categoriesOnRecord": [
+  "Héctor Bellerín"
+ ],
+ "p18": [
+  "1 hector bellerin 2015.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 4,
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 1,
+  "description: another player's last name": 1,
+  "a scene, by its text": 3,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 19
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Héctor Bellerín"
+   ],
+   "files": 49,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 49,
+ "someoneElse": [
+  [
+   "10 Kolasinac & Bellerin Goal celebrations IMG 3767 (26289149839).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Eden Hazard vs Arsenal 2015.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (23).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Serge Gnabry Hector Bellerin Arsenal Members' Day 2015 (19495566953).jpg",
+   "another player's whole name",
+   "serge gnabry"
+  ]
+ ],
+ "doubts": [
+  [
+   "Hector Bellerin (8770352200).jpg",
+   "description: another player's last name",
+   "clarke"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Héctor Bellerín.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%A9ctor_Beller%C3%ADn.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/H%C3%A9ctor_Beller%C3%ADn.jpg/500px-H%C3%A9ctor_Beller%C3%ADn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 922,
+    "original": false
+   },
+   "original": {
+    "w": 666,
+    "h": 1228,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/H%C3%A9ctor_Beller%C3%ADn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-09-19",
+   "object": "Héctor Bellerín",
+   "desc": "Héctor Bellerín against Chelsea in 2015",
+   "cats": [
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerin",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "666 x 1228: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.222,
+     "sharp": 137,
+     "quality": null,
+     "lum": 139,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.5259907245635986,
+     "y": 0.12736760079860687,
+     "w": 0.18776428699493408,
+     "h": 0.1018298864364624,
+     "conf": 0.7705299258232117
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Héctor Bellerín Salzburg 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%A9ctor_Beller%C3%ADn_Salzburg_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/H%C3%A9ctor_Beller%C3%ADn_Salzburg_2.jpg/500px-H%C3%A9ctor_Beller%C3%ADn_Salzburg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2336,
+    "h": 3115,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/H%C3%A9ctor_Beller%C3%ADn_Salzburg_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Willtron",
+   "date": "20 July 2024 (according to Exif data)",
+   "object": "Héctor Bellerín Salzburg 2",
+   "desc": "Héctor Bellerín in Salzburg",
+   "cats": [
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerinsalzburg2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2336 x 3115: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 139,
+     "quality": null,
+     "lum": 112,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.4077284336090088,
+     "y": 0.19006869196891785,
+     "w": 0.08245378732681274,
+     "h": 0.06179088354110718,
+     "conf": 0.798789381980896
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Héctor Bellerín Salzburg 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%A9ctor_Beller%C3%ADn_Salzburg_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/H%C3%A9ctor_Beller%C3%ADn_Salzburg_3.jpg/500px-H%C3%A9ctor_Beller%C3%ADn_Salzburg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3232,
+    "h": 4310,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/H%C3%A9ctor_Beller%C3%ADn_Salzburg_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Willtron",
+   "date": "20 July 2024 (according to Exif data)",
+   "object": "Héctor Bellerín Salzburg 3",
+   "desc": "Héctor Bellerín playing in Salzburg",
+   "cats": [
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerinsalzburg3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3232 x 4310: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Hector Bellerin (10456064336).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Bellerin_(10456064336).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Hector_Bellerin_%2810456064336%29.jpg/500px-Hector_Bellerin_%2810456064336%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4292,
+    "h": 2862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Hector_Bellerin_%2810456064336%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2013-10-23 19:37",
+   "object": "Hector Bellerin (10456064336)",
+   "desc": "Hector Bellerin of Arsenal U19 attempts to cross",
+   "cats": [
+    "Arsenal FC (U19) vs Borussia Dortmund (U19) 23-10-2013",
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerin10456064336",
+   "photoNumber": "10456064336",
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4292 x 2862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 162,
+     "quality": null,
+     "lum": 74,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.3396187424659729,
+     "y": 0.07136932015419006,
+     "w": 0.07808983325958252,
+     "h": 0.11713424324989319,
+     "conf": 0.7128021717071533
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Hector Bellerin (13188425295).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Bellerin_(13188425295).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hector_Bellerin_%2813188425295%29.jpg/500px-Hector_Bellerin_%2813188425295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Hector_Bellerin_%2813188425295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2014-03-15 15:42",
+   "object": "Hector Bellerin (13188425295)",
+   "desc": "Hector Bellerin",
+   "cats": [
+    "Héctor Bellerín",
+    "Players of Arsenal F.C. in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerin13188425295",
+   "photoNumber": "13188425295",
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.069,
+     "sharp": 40,
+     "quality": null,
+     "lum": 99,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.47899991273880005,
+     "y": 0.2159537374973297,
+     "w": 0.05212533473968506,
+     "h": 0.07823008298873901,
+     "conf": 0.8232961297035217
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Hector Bellerin about to score (8698592253).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Bellerin_about_to_score_(8698592253).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hector_Bellerin_about_to_score_%288698592253%29.jpg/500px-Hector_Bellerin_about_to_score_%288698592253%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hector_Bellerin_about_to_score_%288698592253%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2012-04-29 19:46",
+   "object": "Hector Bellerin about to score (8698592253)",
+   "desc": "Hector Bellerin about to score",
+   "cats": [
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerinabouttoscore8698592253",
+   "photoNumber": "8698592253",
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Héctor Bellerín Salzburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%A9ctor_Beller%C3%ADn_Salzburg.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/H%C3%A9ctor_Beller%C3%ADn_Salzburg.jpg/500px-H%C3%A9ctor_Beller%C3%ADn_Salzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3044,
+    "h": 4060,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/H%C3%A9ctor_Beller%C3%ADn_Salzburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Willtron",
+   "date": "20 July 2024 (according to Exif data)",
+   "object": "Héctor Bellerín Salzburg",
+   "desc": "Héctor Bellerín in Salzburg",
+   "cats": [
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerinsalzburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3044 x 4060: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Hector Bellerin (13188717424).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Bellerin_(13188717424).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Hector_Bellerin_%2813188717424%29.jpg/500px-Hector_Bellerin_%2813188717424%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Hector_Bellerin_%2813188717424%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2014-03-15 15:40",
+   "object": "Hector Bellerin (13188717424)",
+   "desc": "Hector Bellerin",
+   "cats": [
+    "Héctor Bellerín",
+    "Players of Arsenal F.C. in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerin13188717424",
+   "photoNumber": "13188717424",
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.175,
+     "sharp": 56,
+     "quality": null,
+     "lum": 92,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.4109000861644745,
+     "y": 0.27305641770362854,
+     "w": 0.061802834272384644,
+     "h": 0.09279656410217285,
+     "conf": 0.6519742012023926
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Hector Bellerin (8699710988).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Bellerin_(8699710988).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Hector_Bellerin_%288699710988%29.jpg/500px-Hector_Bellerin_%288699710988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 643,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 4443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Hector_Bellerin_%288699710988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2012-04-29 19:26",
+   "object": "Hector Bellerin (8699710988)",
+   "desc": "Hector Bellerin",
+   "cats": [
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerin8699710988",
+   "photoNumber": "8699710988",
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3456 x 4443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 52,
+     "quality": null,
+     "lum": 100,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.33621862530708313,
+     "y": 0.47804081439971924,
+     "w": 0.07165226340293884,
+     "h": 0.05570638179779053,
+     "conf": 0.7490658760070801
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Hector Bellerin (8701580509).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Bellerin_(8701580509).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hector_Bellerin_%288701580509%29.jpg/500px-Hector_Bellerin_%288701580509%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 522,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 3606,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Hector_Bellerin_%288701580509%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2012-04-29 19:48",
+   "object": "Hector Bellerin (8701580509)",
+   "desc": "Hector Bellerin",
+   "cats": [
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerin8701580509",
+   "photoNumber": "8701580509",
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3456 x 3606: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 61,
+     "quality": null,
+     "lum": 92,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.4443211853504181,
+     "y": 0.26380839943885803,
+     "w": 0.06964024901390076,
+     "h": 0.06674504280090332,
+     "conf": 0.6952225565910339
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Hector Bellerin (8710033746).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Bellerin_(8710033746).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hector_Bellerin_%288710033746%29.jpg/500px-Hector_Bellerin_%288710033746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 646,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 4467,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Hector_Bellerin_%288710033746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2012-05-02 19:01",
+   "object": "Hector Bellerin (8710033746)",
+   "desc": "Hector Bellerin",
+   "cats": [
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerin8710033746",
+   "photoNumber": "8710033746",
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3456 x 4467: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Hector Bellerin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Bellerin.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hector_Bellerin.jpg/500px-Hector_Bellerin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 945,
+    "original": false
+   },
+   "original": {
+    "w": 723,
+    "h": 1366,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Hector_Bellerin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2012-05-02 18:59:00",
+   "object": "Hector Bellerin",
+   "desc": "Hector Bellerin playing for Arsenal U-21",
+   "cats": [
+    "Héctor Bellerín"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Bellerín"
+    ]
+   ],
+   "photoKey": "hectorbellerin",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Héctor Bellerín\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "723 x 1366: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 18,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 511,
+     "quality": null,
+     "lum": 108,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.3940648138523102,
+     "y": 0.08174844831228256,
+     "w": 0.18607839941978455,
+     "h": 0.09844488650560379,
+     "conf": 0.7883514165878296
+    },
+    "crop": {
+     "x": 0.2376,
+     "y": 0.0014,
+     "s": 0.443,
+     "side": 320,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 36,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-02T20:16:50.741Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:39:14.774Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 12,
+  "pass": 1,
+  "clean": 1,
+  "best": "Hector Bellerin.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:51.680Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hector bellerin\" filetype:bitmap filew:>499"
+  ],
+  "found": 53,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 18,
+   "a scene, by its name": 1,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 1,
+   "a scene, by its text": 3,
+   "outside his category: his whole name not in its file name or title": 21,
+   "under 400 px, or very wide": 6
+  },
+  "added": 0,
+  "at": "2026-12-03T11:00:45.403Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 49,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his lists": 18,
+   "a scene, by its name": 1,
+   "its text names another player": 3,
+   "under 400 px, or very wide": 7,
+   "also in another person's category": 11,
+   "a scene, by its text": 3,
+   "face: low face confidence": 1,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 3
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:45:44.871Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:23:20.697Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q14947422 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:11:26.453Z"
+ }
+}

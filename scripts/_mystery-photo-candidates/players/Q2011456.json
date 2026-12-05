@@ -1,0 +1,318 @@
+{
+ "id": "Q2011456",
+ "name": "Gaku Shibasaki",
+ "era": "playing now",
+ "rank": 370,
+ "category": "Gaku Shibasaki",
+ "categoriesOnRecord": [
+  "Gaku Shibasaki"
+ ],
+ "p18": [
+  "Gaku Shibasaki.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gaku Shibasaki"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Tomoaki Makino AFC Asian Cup 2019.jpg",
+   "another player's whole name",
+   "tomoaki makino"
+  ],
+  [
+   "Vietnam vs. Japan AFC Asian Cup 2019 3.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gaku Shibasaki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaku_Shibasaki.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Gaku_Shibasaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 856,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 856,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Gaku_Shibasaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-29 14:52:45",
+   "object": "Gaku Shibasaki",
+   "desc": "Япония проиграла Польше, но вышла в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 47, Japan v Poland",
+    "Gaku Shibasaki"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gaku Shibasaki"
+    ]
+   ],
+   "photoKey": "gakushibasaki",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "420 x 856: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gaku Shibasaki 20180612.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gaku_Shibasaki_20180612.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gaku_Shibasaki_20180612.jpg/500px-Gaku_Shibasaki_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Gaku_Shibasaki_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko",
+   "date": "2018-06",
+   "object": "Gaku Shibasaki 20180612",
+   "desc": "Gaku Shibasaki at Japan vs Paraguay (June 2018)",
+   "cats": [
+    "Gaku Shibasaki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gaku Shibasaki"
+    ]
+   ],
+   "photoKey": "gakushibasaki20180612",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gaku Shibasaki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.28,
+     "sharp": 134,
+     "quality": null,
+     "lum": 141,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.43404504656791687,
+     "y": 0.14081811904907227,
+     "w": 0.10471251606941223,
+     "h": 0.15719392895698547,
+     "conf": 0.7347087860107422
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Iran - Japan, AFC Asian Cup 2019 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Japan,_AFC_Asian_Cup_2019_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Iran_-_Japan%2C_AFC_Asian_Cup_2019_17.jpg/500px-Iran_-_Japan%2C_AFC_Asian_Cup_2019_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Iran_-_Japan%2C_AFC_Asian_Cup_2019_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Parto Joghataee",
+   "date": "2019-01-28",
+   "object": "Iran - Japan, AFC Asian Cup 2019 17",
+   "desc": "دیدار تیم‌های ملی فوتبال ایران و ژاپن دیدار تیم های ملی فوتبال ایران و ژاپن در مرحله نیمه نهایی هفدهمین دوره جام ملت های آسیا ۲۰۱۹ امارات ، با برتری ۳ بر صفر ژاپن در ورزشگاه بن زاید شهر العین برگزار شد.",
+   "cats": [
+    "Gaku Shibasaki",
+    "Iran v Japan, 28 January 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranjapanafcasiancup201917",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:37:49.179Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gaku shibasaki\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T19:05:51.654Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 2,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:17:23.213Z",
+  "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 14,
+  "removed": {
+   "already in his lists": 3,
+   "file name: another player's whole name": 1,
+   "file name: a joining word": 1,
+   "playing now: not dated 2020 or later": 9
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:49:46.881Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:53.145Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2011456 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:21:45.396Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:51:41.824Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "id": "Q44097",
+ "name": "Marco Borriello",
+ "era": "stopped in 2015 or later",
+ "rank": 1480,
+ "category": "Marco Borriello",
+ "categoriesOnRecord": [
+  "Marco Borriello"
+ ],
+ "p18": [
+  "Marco Borriello (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marco Borriello"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Alberto Paloschi e Marco Borriello (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Alberto Paloschi e Marco Borriello.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Emmanuel Frimpong, Gennaro Gattuso & Marco Borriello (4867537778).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Marco Borriello, Kieran Gibbs & Ignazio Abate (4867545034).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mirco Antenucci, Alberto Paloschi, Marco Borriello e Luca Mora.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Marco Borriello Spal .jpg",
+   "its text names another player",
+   "\"alberto paloschi\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:30:06.564Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:31:26.159Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q44097 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:24:07.037Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marco borriello\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: a joining word": 3,
+   "file name: another player's whole name": 1,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:40:25.405Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:59.755Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:34:37.339Z"
+ }
+}

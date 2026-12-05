@@ -1,0 +1,383 @@
+{
+ "id": "Q31377",
+ "name": "Pavel Horváth",
+ "era": "stopped in 2015 or later",
+ "rank": 1890,
+ "category": "Pavel Horváth",
+ "categoriesOnRecord": [
+  "Pavel Horváth"
+ ],
+ "p18": [
+  "Pavel Horváth (2012).JPG"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pavel Horváth"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pavel Horváth (2012).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavel_Horv%C3%A1th_(2012).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Pavel_Horv%C3%A1th_%282012%29.JPG/500px-Pavel_Horv%C3%A1th_%282012%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 615,
+    "original": false
+   },
+   "original": {
+    "w": 2496,
+    "h": 3072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Pavel_Horv%C3%A1th_%282012%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "David Sedlecký",
+   "date": "2012-12-01 15:32:28",
+   "object": "Pavel Horváth (2012)",
+   "desc": "Pavel Horváth, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2012",
+    "Pavel Horváth"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pavel Horváth"
+    ]
+   ],
+   "photoKey": "pavelhorvath2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2496 x 3072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": 18,
+     "eyes": 2,
+     "noseOffset": 0.045,
+     "sharp": 1019,
+     "quality": null,
+     "lum": 96,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 166
+    },
+    "face": {
+     "x": 0.4383089542388916,
+     "y": 0.17908243834972382,
+     "w": 0.33267104625701904,
+     "h": 0.2705426812171936,
+     "conf": 0.9074211716651917
+    },
+    "crop": {
+     "x": 0.2079,
+     "y": 0,
+     "s": 0.7921,
+     "side": 1977,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Pavel Horváth - May 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavel_Horv%C3%A1th_-_May_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Pavel_Horv%C3%A1th_-_May_2015.jpg/500px-Pavel_Horv%C3%A1th_-_May_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 955,
+    "original": false
+   },
+   "original": {
+    "w": 957,
+    "h": 1828,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Pavel_Horv%C3%A1th_-_May_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vachovec1",
+   "date": "2015-05",
+   "object": "Pavel Horváth - May 2015",
+   "desc": "Pavel Horváth - květen 2015",
+   "cats": [
+    "Association football players from the Czech Republic in 2015",
+    "Pavel Horváth"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Horváth"
+    ]
+   ],
+   "photoKey": "pavelhorvathmay2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Horváth\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "957 x 1828: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.307,
+     "sharp": 116,
+     "quality": null,
+     "lum": 136,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.5758622884750366,
+     "y": 0.11521217226982117,
+     "w": 0.14037799835205078,
+     "h": 0.0735156238079071,
+     "conf": 0.8759341239929199
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kohák Horváth.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Koh%C3%A1k_Horv%C3%A1th.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Koh%C3%A1k_Horv%C3%A1th.JPG/500px-Koh%C3%A1k_Horv%C3%A1th.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Koh%C3%A1k_Horv%C3%A1th.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "David Sedlecký",
+   "date": "2012-12-01 15:45:13",
+   "object": "Kohák Horváth",
+   "desc": "Jakub Kohák, Czech actor (left) and Pavel Horváth, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2012",
+    "Jakub Kohák",
+    "Male actors from Czechia in 2012",
+    "Metropole Zličín",
+    "Pavel Horváth"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Horváth"
+    ]
+   ],
+   "photoKey": "kohakhorvath",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Horváth\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4608 x 3072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": 18,
+     "eyes": 2,
+     "noseOffset": 0.218,
+     "sharp": 131,
+     "quality": null,
+     "lum": 94,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.6554216146469116,
+     "y": 0.3233160674571991,
+     "w": 0.11323946714401245,
+     "h": 0.17005574703216553,
+     "conf": 0.8733062744140625
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Bohemia Prix Radio – Jan Pokorný, Pavel Horvath, Monika Valentová, Aleš Vrzák, Libor Bouček.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bohemia_Prix_Radio_%E2%80%93_Jan_Pokorn%C3%BD,_Pavel_Horvath,_Monika_Valentov%C3%A1,_Ale%C5%A1_Vrz%C3%A1k,_Libor_Bou%C4%8Dek.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bohemia_Prix_Radio_%E2%80%93_Jan_Pokorn%C3%BD%2C_Pavel_Horvath%2C_Monika_Valentov%C3%A1%2C_Ale%C5%A1_Vrz%C3%A1k%2C_Libor_Bou%C4%8Dek.jpg/500px-Bohemia_Prix_Radio_%E2%80%93_Jan_Pokorn%C3%BD%2C_Pavel_Horvath%2C_Monika_Valentov%C3%A1%2C_Ale%C5%A1_Vrz%C3%A1k%2C_Libor_Bou%C4%8Dek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3060,
+    "h": 4080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bohemia_Prix_Radio_%E2%80%93_Jan_Pokorn%C3%BD%2C_Pavel_Horvath%2C_Monika_Valentov%C3%A1%2C_Ale%C5%A1_Vrz%C3%A1k%2C_Libor_Bou%C4%8Dek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Madesugahr",
+   "date": "2026-10-18 18:03:30",
+   "object": "Bohemia Prix Radio – Jan Pokorný, Pavel Horvath, Monika Valentová, Aleš Vrzák, Libor Bouček",
+   "desc": "Fotografie z festivalu Českého rozhlasu v olomouckém kinu Metropol",
+   "cats": [
+    "Aleš Vrzák",
+    "Jan Pokorný",
+    "Libor Bouček",
+    "Monika Valentová",
+    "Pavel Horváth",
+    "Prix Bohemia Radio"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Horváth"
+    ]
+   ],
+   "photoKey": "bohemiaprixradiojanpokornypavelhorvathmonikavalentovaalesvrzakliborboucek",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Horváth\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3060 x 4080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:54:05.035Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:55:58.076Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Pavel Horváth (2012).JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q31377 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:54:23.281Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pavel horvath\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:13:36.695Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:10.977Z"
+ }
+}

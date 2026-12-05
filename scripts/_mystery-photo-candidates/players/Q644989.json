@@ -1,0 +1,216 @@
+{
+ "id": "Q644989",
+ "name": "Nemanja Gudelj",
+ "era": "playing now",
+ "rank": 3428,
+ "category": "Nemanja Gudelj",
+ "categoriesOnRecord": [
+  "Nemanja Gudelj"
+ ],
+ "p18": [
+  "Nemanja Gudelj.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nemanja Gudelj"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Brasil vs Serbia WC2022 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brasil vs Serbia WC2022 (Neymar).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brasil vs Serbia WC2022.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Utakmica između Crne Gore i Srbije 37.jpg",
+   "its text names another player",
+   "\"nikola milenkovic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "NAC Shirt Nemanja Gudelj DSCF2189.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:NAC_Shirt_Nemanja_Gudelj_DSCF2189.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/NAC_Shirt_Nemanja_Gudelj_DSCF2189.JPG/500px-NAC_Shirt_Nemanja_Gudelj_DSCF2189.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2664,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/NAC_Shirt_Nemanja_Gudelj_DSCF2189.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "G.Lanting",
+   "date": "2015-01-15 00:39:36",
+   "object": "NAC Shirt Nemanja Gudelj DSCF2189",
+   "desc": "NAC shirt Nemanja Gudellj hangt in de kantine van BSV Boeimeer nabij winkelcentrum Heksenwiel",
+   "cats": [
+    "BSV Boeimeer",
+    "NAC Breda",
+    "Nemanja Gudelj"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nemanja Gudelj"
+    ]
+   ],
+   "photoKey": "nacshirtnemanjagudeljdscf2189",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nemanja Gudelj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2664 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:46:55.647Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:46:56.798Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nemanja gudelj\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:01:40.819Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:52.990Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 5,
+   "under 400 px, or very wide": 4,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:52:19.915Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:26:53.573Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q644989 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:24:16.546Z"
+ }
+}

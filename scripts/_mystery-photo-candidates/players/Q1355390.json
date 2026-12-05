@@ -1,0 +1,310 @@
+{
+ "id": "Q1355390",
+ "name": "Pontus Jansson",
+ "era": "playing now",
+ "rank": 4222,
+ "category": "Pontus Jansson",
+ "categoriesOnRecord": [
+  "Pontus Jansson"
+ ],
+ "p18": [
+  "Pontus Jansson (Malmö FF, 2023).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pontus Jansson"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pontus Jansson (Malmö FF, 2023).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pontus_Jansson_(Malm%C3%B6_FF,_2023).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Pontus_Jansson_%28Malm%C3%B6_FF%2C_2023%29.jpg/500px-Pontus_Jansson_%28Malm%C3%B6_FF%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 1416,
+    "h": 1992,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Pontus_Jansson_%28Malm%C3%B6_FF%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jakob Persson",
+   "date": "2023-07-22 16:22:07",
+   "object": "Pontus Jansson (Malmö FF, 2023)",
+   "desc": "Pontus Jansson (Malmö FF) during the 2023 Allsvenskan match between AIK and Malmö FF played in Solna.",
+   "cats": [
+    "AIK v Malmö FF, 22 July 2023",
+    "Pontus Jansson"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pontus Jansson"
+    ]
+   ],
+   "photoKey": "pontusjanssonmalmoff2023",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1416 x 1992: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.221,
+     "sharp": 1778,
+     "quality": null,
+     "lum": 91,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 143
+    },
+    "face": {
+     "x": 0.3377302885055542,
+     "y": 0.16205167770385742,
+     "w": 0.28686726093292236,
+     "h": 0.2040255069732666,
+     "conf": 0.7625880837440491
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Pontus Sven Gustav Jansson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pontus_Sven_Gustav_Jansson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Pontus_Sven_Gustav_Jansson.jpg/500px-Pontus_Sven_Gustav_Jansson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 440,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 925,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Pontus_Sven_Gustav_Jansson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2019-03-07",
+   "object": "Pontus Sven Gustav Jansson",
+   "desc": "Pontus Jansson",
+   "cats": [
+    "2018 FIFA World Cup Match 12, Sweden v Korea Republic",
+    "Pontus Jansson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pontus Jansson"
+    ]
+   ],
+   "photoKey": "pontussvengustavjansson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pontus Jansson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1050 x 925: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 808,
+     "quality": null,
+     "lum": 141,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 97
+    },
+    "face": {
+     "x": 0.20009782910346985,
+     "y": 0.1809895932674408,
+     "w": 0.19399762153625488,
+     "h": 0.22058060765266418,
+     "conf": 0.7961042523384094
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "AIK-Malmö FF, 2023 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AIK-Malm%C3%B6_FF,_2023_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/AIK-Malm%C3%B6_FF%2C_2023_%282%29.jpg/500px-AIK-Malm%C3%B6_FF%2C_2023_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/AIK-Malm%C3%B6_FF%2C_2023_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jakob Persson",
+   "date": "2023-07-22 16:22:07",
+   "object": "AIK-Malmö FF, 2023 (2)",
+   "desc": "A scene from the 2023 Allsvenskan match between AIK and Malmö FF played in Solna.",
+   "cats": [
+    "2023 Fotbollsallsvenskan season",
+    "AIK v Malmö FF, 22 July 2023",
+    "Malmö FF",
+    "Pontus Jansson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "aikmalmoff20232",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:28:54.496Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pontus jansson\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T07:00:22.406Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:28.617Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 2,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:14:25.078Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1355390 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T23:13:40.173Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:49:44.115Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

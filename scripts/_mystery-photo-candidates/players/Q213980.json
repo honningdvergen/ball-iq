@@ -1,0 +1,940 @@
+{
+ "id": "Q213980",
+ "name": "Sergei Ignashevich",
+ "era": "stopped in 2015 or later",
+ "rank": 946,
+ "category": "Sergei Ignashevich",
+ "categoriesOnRecord": [
+  "Sergei Ignashevich"
+ ],
+ "p18": [
+  "Sergei Ignashevich 2021.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 18,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 3,
+  "shown for another player": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 10,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sergei Ignashevich"
+   ],
+   "files": 50,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 50,
+ "someoneElse": [
+  [
+   "Austria vs. Russia 20141115 (015).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (051).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (057).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (126).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (127).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (128).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (129).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (130).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (131).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (133).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (149).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (150).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (151).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria vs. Russia 20141115 (179).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Danny Russian Super Cup 2013 01.jpg",
+   "another player's last name",
+   "danny"
+  ],
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 038 Martin Harnik Sergey Ignashevich Viktor Fayzulin.jpg",
+   "another player's whole name",
+   "martin harnik"
+  ],
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 077 Rubin Okotie Sergey Ignashevich.jpg",
+   "another player's whole name",
+   "rubin okotie"
+  ],
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 087 Rubin Okotie Sergey Ignashevich.jpg",
+   "another player's whole name",
+   "rubin okotie"
+  ],
+  [
+   "Leonid Tkachenko and Sergei Ignashevich.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (20).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sergei Ignashevich and Leonid Tkachenko.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2011 - 1.png",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 024 Sergei Ignashevich.jpg",
+   "its text names another player",
+   "\"ernst happel\""
+  ],
+  [
+   "ESP-RUS (7).jpg",
+   "depicts: also in a category of another player (\"Diego Costa in 2018\")",
+   ""
+  ],
+  [
+   "Manchester United v CSKA Moscow, 5 December 2017 (13).jpg",
+   "depicts: also in a category of another player (\"Romelu Lukaku in 2017\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sergei Ignashevich 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergei_Ignashevich_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Sergei_Ignashevich_2021.jpg/500px-Sergei_Ignashevich_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 564,
+    "original": false
+   },
+   "original": {
+    "w": 758,
+    "h": 855,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sergei_Ignashevich_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "VanyI21",
+   "date": "2021-10-05",
+   "object": "Sergei Ignashevich 2021",
+   "desc": "Coach Sergei Ignashevich",
+   "cats": [
+    "Sergei Ignashevich"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sergei Ignashevich"
+    ]
+   ],
+   "photoKey": "sergeiignashevich2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "758 x 855: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 2641,
+     "quality": null,
+     "lum": 68,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 146
+    },
+    "face": {
+     "x": 0.3634341061115265,
+     "y": 0.1321951150894165,
+     "w": 0.29244598746299744,
+     "h": 0.2592361867427826,
+     "conf": 0.9240083694458008
+    },
+    "crop": {
+     "x": 0.1788,
+     "y": 0,
+     "s": 0.6963,
+     "side": 528,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Sergei Ignashevich 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergei_Ignashevich_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sergei_Ignashevich_2014.jpg/500px-Sergei_Ignashevich_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 592,
+    "original": false
+   },
+   "original": {
+    "w": 623,
+    "h": 738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sergei_Ignashevich_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Садовников Дмитрий",
+   "date": "2014-06-06",
+   "object": "Sergei Ignashevich 2014",
+   "desc": "Sergei Ignashevich representing Russian national team in a friendly game against Morocco in Moscow.",
+   "cats": [
+    "Sergei Ignashevich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergei Ignashevich"
+    ]
+   ],
+   "photoKey": "sergeiignashevich2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergei Ignashevich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "623 x 738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.187,
+     "sharp": 796,
+     "quality": null,
+     "lum": 176,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 181
+    },
+    "face": {
+     "x": 0.24951249361038208,
+     "y": 0.1620877981185913,
+     "w": 0.362652063369751,
+     "h": 0.30627304315567017,
+     "conf": 0.885572075843811
+    },
+    "crop": {
+     "x": 0.0659,
+     "y": 0,
+     "s": 0.8635,
+     "side": 538,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ignashevich.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ignashevich.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ignashevich.JPG/500px-Ignashevich.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 997,
+    "original": false
+   },
+   "original": {
+    "w": 519,
+    "h": 1035,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ignashevich.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "5 April 2009",
+   "object": "Ignashevich",
+   "desc": "Sergei Ignashevich in action for PFC CSKA Moscow",
+   "cats": [
+    "Sergei Ignashevich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergei Ignashevich"
+    ]
+   ],
+   "photoKey": "ignashevich",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergei Ignashevich\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "519 x 1035: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.141,
+     "sharp": 63,
+     "quality": null,
+     "lum": 109,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 98
+    },
+    "face": {
+     "x": 0.28134283423423767,
+     "y": 0.0669369250535965,
+     "w": 0.1967906951904297,
+     "h": 0.09869009256362915,
+     "conf": 0.7673148512840271
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Sergei Ignashevich 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergei_Ignashevich_4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Sergei_Ignashevich_4.jpg/500px-Sergei_Ignashevich_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Sergei_Ignashevich_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ткачук Павел",
+   "date": "2012-07-05",
+   "object": "Sergei Ignashevich 4",
+   "desc": "Сергей Игнашевич готовиться к игре.",
+   "cats": [
+    "Sergei Ignashevich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergei Ignashevich"
+    ]
+   ],
+   "photoKey": "sergeiignashevich4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergei Ignashevich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "533 x 754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.083,
+     "sharp": 364,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.419,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.4202355742454529,
+     "y": 0.2406143695116043,
+     "w": 0.17226171493530273,
+     "h": 0.12180088460445404,
+     "conf": 0.8667057156562805
+    },
+    "crop": {
+     "x": 0.3302,
+     "y": 0.1413,
+     "s": 0.4101,
+     "side": 219,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 16,
+    "rank": 4
+   }
+  },
+  {
+   "order": 5,
+   "file": "CSKA-CZ (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-CZ_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/CSKA-CZ_%289%29.jpg/500px-CSKA-CZ_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 483,
+    "original": false
+   },
+   "original": {
+    "w": 949,
+    "h": 916,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/CSKA-CZ_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-02-22 23:08:47",
+   "object": "CSKA-CZ (9)",
+   "desc": "Sergei Ignashevich",
+   "cats": [
+    "CSKA Moscow v Crvena Zvezda, 21 February 2018",
+    "Sergei Ignashevich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergei Ignashevich"
+    ]
+   ],
+   "photoKey": "cskacz9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergei Ignashevich\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "949 x 916: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.108,
+     "sharp": 1175,
+     "quality": null,
+     "lum": 51,
+     "faceShare": 0.42,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.3034543991088867,
+     "y": 0.14247927069664001,
+     "w": 0.3232099413871765,
+     "h": 0.3347344398498535,
+     "conf": 0.9117192029953003
+    },
+    "crop": {
+     "x": 0.112,
+     "y": 0,
+     "s": 0.7695,
+     "side": 730,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "CSKA-CZ (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-CZ_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/CSKA-CZ_%286%29.jpg/500px-CSKA-CZ_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 544,
+    "h": 668,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/CSKA-CZ_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-02-22 23:05:14",
+   "object": "CSKA-CZ (6)",
+   "desc": "Sergei Ignashevich",
+   "cats": [
+    "CSKA Moscow v Crvena Zvezda, 21 February 2018",
+    "Sergei Ignashevich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergei Ignashevich"
+    ]
+   ],
+   "photoKey": "cskacz6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergei Ignashevich\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "544 x 668: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.226,
+     "sharp": 937,
+     "quality": null,
+     "lum": 116,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 205
+    },
+    "face": {
+     "x": 0.3970547318458557,
+     "y": 0.16898013651371002,
+     "w": 0.40923649072647095,
+     "h": 0.3331236243247986,
+     "conf": 0.7910189628601074
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Rus-Egy (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Egy_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Rus-Egy_%2813%29.jpg/500px-Rus-Egy_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 421,
+    "original": false
+   },
+   "original": {
+    "w": 1187,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Rus-Egy_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-21 21:35:10",
+   "object": "Rus-Egy (13)",
+   "desc": "Sergei Ignashevich",
+   "cats": [
+    "2018 FIFA World Cup Match 17, Russia v Egypt",
+    "Sergei Ignashevich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergei Ignashevich"
+    ]
+   ],
+   "photoKey": "rusegy13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergei Ignashevich\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1187 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -53,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.667,
+     "sharp": 1627,
+     "quality": null,
+     "lum": 156,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 108
+    },
+    "face": {
+     "x": 0.30672821402549744,
+     "y": 0.13712674379348755,
+     "w": 0.2164803445339203,
+     "h": 0.25709068775177,
+     "conf": 0.8311644792556763
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Sergei Ignashevich 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergei_Ignashevich_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Sergei_Ignashevich_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Sergei_Ignashevich_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владимир Майоров/Vladimir Maiorov/Władimir Majorow",
+   "date": "2011-11-10",
+   "object": "Sergei Ignashevich 2011",
+   "desc": "Russian football player Sergei Ignashevich during match against Andorra",
+   "cats": [
+    "Sergei Ignashevich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergei Ignashevich"
+    ]
+   ],
+   "photoKey": "sergeiignashevich2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergei Ignashevich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "500 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 9,
+   "file": "Sergei Ignashevich.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergei_Ignashevich.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sergei_Ignashevich.jpg/500px-Sergei_Ignashevich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 455,
+    "original": false
+   },
+   "original": {
+    "w": 561,
+    "h": 511,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sergei_Ignashevich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2009",
+   "object": "Sergei Ignashevich",
+   "desc": "Sergei Ignashevich",
+   "cats": [
+    "Sergei Ignashevich"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergei Ignashevich"
+    ]
+   ],
+   "photoKey": "sergeiignashevich",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergei Ignashevich\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "561 x 511: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.269,
+     "sharp": 245,
+     "quality": null,
+     "lum": 103,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.27743619680404663,
+     "y": 0.15812106430530548,
+     "w": 0.24883496761322021,
+     "h": 0.27343809604644775,
+     "conf": 0.8320102691650391
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:05:46.053Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:49:47.176Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 4,
+  "clean": 0,
+  "best": "Sergei Ignashevich 2014.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q213980 filetype:bitmap filew:>499",
+  "found": 40,
+  "removed": {
+   "already in his list, or already set aside there": 32,
+   "it depicts another player too": 5,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:50:03.728Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sergei ignashevich\" filetype:bitmap filew:>499"
+  ],
+  "found": 40,
+  "removed": {
+   "already in his list, or already set aside there": 34,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 4,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:05:59.050Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:54.496Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 50,
+  "removed": {
+   "already in his lists": 35,
+   "shown for another player": 1,
+   "under 400 px, or very wide": 10,
+   "also in another person's category": 3,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:51:13.830Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:05.208Z"
+ }
+}

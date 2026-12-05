@@ -1,0 +1,277 @@
+{
+ "id": "Q213459",
+ "name": "Darren Bent",
+ "era": "stopped in 2015 or later",
+ "rank": 1779,
+ "category": "Darren Bent",
+ "categoriesOnRecord": [
+  "Darren Bent"
+ ],
+ "p18": [
+  "Darren Bent 26-04-2008 1.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 6,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Darren Bent"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Bent, O'Hara & Campbell.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Darren Bent 21-03-2009 1.jpg",
+   "description: another player's last name",
+   "white"
+  ],
+  [
+   "Darren Bent 26-04-2008 1.jpg",
+   "description: another player's last name",
+   "white"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Darren Bent 21-07-2009 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Darren_Bent_21-07-2009_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Darren_Bent_21-07-2009_1.jpg/500px-Darren_Bent_21-07-2009_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 813,
+    "original": false
+   },
+   "original": {
+    "w": 1241,
+    "h": 2017,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Darren_Bent_21-07-2009_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/desertmonsoon/",
+   "date": "2009-07-21 19:12:02",
+   "object": "Darren Bent 21-07-2009 1",
+   "desc": "Darren Bent training with Tottenham Hotspur ahead of their match against Peterborough United at London Road Stadium , Peterborough on 21 July 2009",
+   "cats": [
+    "Darren Bent"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Darren Bent"
+    ]
+   ],
+   "photoKey": "darrenbent210720091",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Darren Bent\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1241 x 2017: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.059,
+     "sharp": 138,
+     "quality": null,
+     "lum": 76,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 110
+    },
+    "face": {
+     "x": 0.3988327980041504,
+     "y": 0.0981496274471283,
+     "w": 0.2192744016647339,
+     "h": 0.13486146926879883,
+     "conf": 0.9238200783729553
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Darren Bent.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Darren_Bent.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Darren_Bent.png/500px-Darren_Bent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 567,
+    "original": false
+   },
+   "original": {
+    "w": 1673,
+    "h": 1897,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Darren_Bent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/95721003@N00/",
+   "date": "2008-04-26",
+   "object": "Darren Bent",
+   "desc": "Darren Bent . Image cropped from original at flickr.",
+   "cats": [
+    "Darren Bent"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Darren Bent"
+    ]
+   ],
+   "photoKey": "darrenbent",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Darren Bent\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1673 x 1897: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.316,
+     "sharp": 74,
+     "quality": null,
+     "lum": 105,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 191
+    },
+    "face": {
+     "x": 0.6175668239593506,
+     "y": 0.22694559395313263,
+     "w": 0.3824331760406494,
+     "h": 0.3835015892982483,
+     "conf": 0.7967250347137451
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:46:28.872Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:45:02.384Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q213459 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:44:04.087Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"darren bent\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:03:04.609Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:30.249Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:39:27.227Z"
+ }
+}

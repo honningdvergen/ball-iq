@@ -1,0 +1,238 @@
+{
+ "id": "Q463336",
+ "name": "Szabolcs Huszti",
+ "era": "stopped in 2015 or later",
+ "rank": 7120,
+ "category": "Szabolcs Huszti",
+ "categoriesOnRecord": [
+  "Szabolcs Huszti"
+ ],
+ "p18": [
+  "SzabolcsHuszti.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Szabolcs Huszti"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Huszti, Szabolcs H96 13-14 (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Huszti,_Szabolcs_H96_13-14_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Huszti%2C_Szabolcs_H96_13-14_%282%29.JPG/500px-Huszti%2C_Szabolcs_H96_13-14_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2791,
+    "h": 4186,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Huszti%2C_Szabolcs_H96_13-14_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2013-08-04",
+   "object": "Huszti, Szabolcs H96 13-14 (2)",
+   "desc": "Szabolcs Huszti as Player of Hannover 96",
+   "cats": [
+    "Szabolcs (given name)",
+    "Szabolcs Huszti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Szabolcs Huszti"
+    ]
+   ],
+   "photoKey": "husztiszabolcsh9613142",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Szabolcs Huszti\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2791 x 4186: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 58,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.632,
+     "sharp": 270,
+     "quality": null,
+     "lum": 145,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.48096245527267456,
+     "y": 0.14335836470127106,
+     "w": 0.18555182218551636,
+     "h": 0.12370611727237701,
+     "conf": 0.8422978520393372
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Huszti2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Huszti2009.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Huszti2009.JPG/500px-Huszti2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 600,
+    "original": false
+   },
+   "original": {
+    "w": 888,
+    "h": 1065,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Huszti2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "15 August 2009",
+   "object": "Huszti2009",
+   "desc": "Szabolcs Huszti in action for FC Zenit St. Petersburg",
+   "cats": [
+    "Szabolcs Huszti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Szabolcs Huszti"
+    ]
+   ],
+   "photoKey": "huszti2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Szabolcs Huszti\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "888 x 1065: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:05:40.986Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:55:52.581Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"szabolcs huszti\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:37:36.135Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:08.088Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:07:09.871Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q463336 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:04:48.370Z"
+ }
+}

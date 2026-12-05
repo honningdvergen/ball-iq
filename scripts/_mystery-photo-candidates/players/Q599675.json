@@ -1,0 +1,335 @@
+{
+ "id": "Q599675",
+ "name": "Nwankwo Kanu",
+ "era": "everyone else",
+ "rank": 864,
+ "category": "Nwankwo Kanu",
+ "categoriesOnRecord": [
+  "Nwankwo Kanu"
+ ],
+ "p18": [
+  "1 nwankwo kanu 2017 (edited).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nwankwo Kanu"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Portsmouth kickoff vs AC Milan.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kanu.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 nwankwo kanu 2017 (edited).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_nwankwo_kanu_2017_(edited).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/1_nwankwo_kanu_2017_%28edited%29.jpg/500px-1_nwankwo_kanu_2017_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 606,
+    "original": false
+   },
+   "original": {
+    "w": 2145,
+    "h": 2600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/1_nwankwo_kanu_2017_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Chensiyuan / Derivative work: Danyele",
+   "date": "2017-11-11 21:16:04",
+   "object": "1 nwankwo kanu 2017 (edited)",
+   "desc": "Singapore, National Stadium, November 11, 2017. Retired Nigerian footballer Nwankwo Kanu in a friendly match with Arsenal Masters.",
+   "cats": [
+    "Nwankwo Kanu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nwankwo Kanu"
+    ]
+   ],
+   "photoKey": "1nwankwokanu2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2145 x 2600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.158,
+     "sharp": 594,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.42,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.22133785486221313,
+     "y": 0.11609916388988495,
+     "w": 0.18417596817016602,
+     "h": 0.1519683450460434,
+     "conf": 0.7840818762779236
+    },
+    "crop": {
+     "x": 0.1204,
+     "y": 0,
+     "s": 0.4385,
+     "side": 941,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "1 nwankwo kanu 2017 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_nwankwo_kanu_2017_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/1_nwankwo_kanu_2017_%28cropped%29.jpg/500px-1_nwankwo_kanu_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 759,
+    "original": false
+   },
+   "original": {
+    "w": 2900,
+    "h": 4400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/1_nwankwo_kanu_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Chensiyuan / Derivative work: Danyele",
+   "date": "2017-11-11 21:16:04",
+   "object": "1 nwankwo kanu 2017 (cropped)",
+   "desc": "Singapore, National Stadium, November 11, 2017. Retired Nigerian footballer Nwankwo Kanu in a friendly match with Arsenal Masters.",
+   "cats": [
+    "Nwankwo Kanu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nwankwo Kanu"
+    ]
+   ],
+   "photoKey": "1nwankwokanu2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nwankwo Kanu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2900 x 4400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.171,
+     "sharp": 266,
+     "quality": null,
+     "lum": 131,
+     "faceShare": 0.42,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.2883949279785156,
+     "y": 0.07197505235671997,
+     "w": 0.12334108352661133,
+     "h": 0.08123402297496796,
+     "conf": 0.8759016990661621
+    },
+    "crop": {
+     "x": 0.2217,
+     "y": 0.0057,
+     "s": 0.2937,
+     "side": 852,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "1 nwankwo kanu 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_nwankwo_kanu_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/1_nwankwo_kanu_2017.jpg/500px-1_nwankwo_kanu_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 8256,
+    "h": 5504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/1_nwankwo_kanu_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2017-11-11 21:16:04",
+   "object": "1 nwankwo kanu 2017",
+   "desc": "Singapore, National Stadium, November 11, 2017. Retired Nigerian footballer Nwankwo Kanu (center) in a friendly match with Arsenal Masters.",
+   "cats": [
+    "Nwankwo Kanu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nwankwo Kanu"
+    ]
+   ],
+   "photoKey": "1nwankwokanu2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nwankwo Kanu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "8256 x 5504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:03:09.815Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:43:08.694Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "1 nwankwo kanu 2017 (edited).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q599675 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:45:30.793Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:59.649Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:29:43.091Z"
+ }
+}

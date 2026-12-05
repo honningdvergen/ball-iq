@@ -1,0 +1,519 @@
+{
+ "id": "Q19973862",
+ "name": "Kasper Dolberg",
+ "era": "playing now",
+ "rank": 1878,
+ "category": "Kasper Dolberg",
+ "categoriesOnRecord": [
+  "Kasper Dolberg"
+ ],
+ "p18": [
+  "Kasper Dolberg - RSCA (2024) (cropped).jpg",
+  "Kasper Dolberg.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kasper Dolberg"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Ireland (30619472197).jpg",
+   "another player's last name",
+   "ireland"
+  ],
+  [
+   "Ireland x Denmark (30619472197) (Kasper Dolber).jpg",
+   "another player's last name",
+   "ireland"
+  ],
+  [
+   "Kasper Dolberg, Lens - Nice (23-01-2021) 45 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Kasper Dolberg, Lens - Nice (23-01-2021) 45.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Richard Keogh (30619472197) (cropped).jpg",
+   "another player's whole name",
+   "richard keogh"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kasper Dolberg - RSCA (2024) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Dolberg_-_RSCA_(2024)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kasper_Dolberg_-_RSCA_%282024%29_%28cropped%29.jpg/500px-Kasper_Dolberg_-_RSCA_%282024%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 670,
+    "original": false
+   },
+   "original": {
+    "w": 1526,
+    "h": 2044,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kasper_Dolberg_-_RSCA_%282024%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "anderlecht-online.be",
+   "date": "2024-12-27",
+   "object": "Kasper Dolberg - RSCA (2024) (cropped)",
+   "desc": "Kasper Dolberg, football player at the Belgian club RSC Anderlecht. Season 2024-2025 match: RSCA-FC Dender",
+   "cats": [
+    "Kasper Dolberg"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kasper Dolberg"
+    ]
+   ],
+   "photoKey": "kasperdolbergrsca2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1526 x 2044: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.035,
+     "sharp": 216,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": -17,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.28109651803970337,
+     "y": 0.1903432458639145,
+     "w": 0.1423351764678955,
+     "h": 0.10625605285167694,
+     "conf": 0.8165737390518188
+    },
+    "crop": {
+     "x": 0.1786,
+     "y": 0.1037,
+     "s": 0.3389,
+     "side": 517,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kasper Dolberg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Dolberg.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kasper_Dolberg.jpg/500px-Kasper_Dolberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 469,
+    "original": false
+   },
+   "original": {
+    "w": 5829,
+    "h": 5464,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Kasper_Dolberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hans Reefman",
+   "date": "04-04-2026",
+   "object": "Kasper Dolberg",
+   "desc": "Kasper Dolberg als speler van Ajax (2026)",
+   "cats": [
+    "Heracles Almelo v Ajax, 11 April 2026",
+    "Kasper Dolberg"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kasper Dolberg"
+    ]
+   ],
+   "photoKey": "kasperdolberg",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5829 x 5464: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 570,
+     "quality": null,
+     "lum": 36,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 116
+    },
+    "face": {
+     "x": 0.44444507360458374,
+     "y": 0.1568179726600647,
+     "w": 0.23177319765090942,
+     "h": 0.24708473682403564,
+     "conf": 0.856352686882019
+    },
+    "crop": {
+     "x": 0.2676,
+     "y": 0,
+     "s": 0.5518,
+     "side": 3217,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kasper Dolberg 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Dolberg_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kasper_Dolberg_2016.jpg/500px-Kasper_Dolberg_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 795,
+    "original": false
+   },
+   "original": {
+    "w": 1092,
+    "h": 1736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kasper_Dolberg_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Femke Kruize",
+   "date": "2016-07-10 22:42",
+   "object": "Kasper Dolberg 2016",
+   "desc": "Ajax Open Training",
+   "cats": [
+    "2016-07-10 AFC Ajax open training",
+    "Kasper Dolberg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Dolberg"
+    ]
+   ],
+   "photoKey": "kasperdolberg2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Dolberg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1092 x 1736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.267,
+     "sharp": 783,
+     "quality": null,
+     "lum": 109,
+     "pitch": -16,
+     "faces": 1,
+     "facePx": 132
+    },
+    "face": {
+     "x": 0.4888211488723755,
+     "y": 0.11911038309335709,
+     "w": 0.2649537920951843,
+     "h": 0.1665845513343811,
+     "conf": 0.7302135825157166
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Kasper Dolberg - RSCA (2024).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasper_Dolberg_-_RSCA_(2024).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kasper_Dolberg_-_RSCA_%282024%29.jpg/500px-Kasper_Dolberg_-_RSCA_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 399,
+    "original": false
+   },
+   "original": {
+    "w": 2705,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Kasper_Dolberg_-_RSCA_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "anderlecht-online.be",
+   "date": "2024-12-27",
+   "object": "Kasper Dolberg - RSCA (2024)",
+   "desc": "Kasper Dolberg, football player at the Belgian club RSC Anderlecht. Season 2024-2025 match: RSCA-FC Dender",
+   "cats": [
+    "Kasper Dolberg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Dolberg"
+    ]
+   ],
+   "photoKey": "kasperdolbergrsca2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kasper Dolberg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2705 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.029,
+     "sharp": 124,
+     "quality": null,
+     "lum": 108,
+     "pitch": -16,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.45920342206954956,
+     "y": 0.23193660378456116,
+     "w": 0.08537781238555908,
+     "h": 0.1069977879524231,
+     "conf": 0.9197577238082886
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ajax Open Training (28285488372) (Kasper Dolberg).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ajax_Open_Training_(28285488372)_(Kasper_Dolberg).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Ajax_Open_Training_%2828285488372%29_%28Kasper_Dolberg%29.jpg/500px-Ajax_Open_Training_%2828285488372%29_%28Kasper_Dolberg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1666,
+    "original": false
+   },
+   "original": {
+    "w": 876,
+    "h": 2918,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ajax_Open_Training_%2828285488372%29_%28Kasper_Dolberg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Femke Kruize",
+   "date": "2016-07-10 22:42",
+   "object": "Ajax Open Training (28285488372) (Kasper Dolberg)",
+   "desc": "Ajax Open Training",
+   "cats": [
+    "2016-07-10 AFC Ajax open training",
+    "Kasper Dolberg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kasper Dolberg"
+    ]
+   ],
+   "photoKey": "ajaxopentraining28285488372kasperdolberg",
+   "photoNumber": "28285488372",
+   "passed": [
+    "in his own category \"Kasper Dolberg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "876 x 2918: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.242,
+     "sharp": 822,
+     "quality": null,
+     "lum": 100,
+     "pitch": -12,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.5286200046539307,
+     "y": 0.10253676772117615,
+     "w": 0.3347541093826294,
+     "h": 0.10045480728149414,
+     "conf": 0.9266538619995117
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:53:40.947Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:54:54.155Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 2,
+  "clean": 1,
+  "best": "Kasper Dolberg - RSCA (2024) (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19973862 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:53:45.272Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kasper dolberg\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:13:08.660Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:09.824Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:22:29.254Z",
+  "sharpFloor": 600
+ }
+}

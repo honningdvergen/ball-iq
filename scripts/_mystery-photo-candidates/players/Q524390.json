@@ -1,0 +1,156 @@
+{
+ "id": "Q524390",
+ "name": "Basile Boli",
+ "era": "everyone else",
+ "rank": 1226,
+ "category": "Basile Boli",
+ "categoriesOnRecord": [
+  "Basile Boli"
+ ],
+ "p18": [
+  "Basile Boli.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Basile Boli"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Basile Boli Le bar blanc, Abidjan, Ivory Coast.jpg",
+   "another player's last name",
+   "blanc"
+  ],
+  [
+   "MC Solaar, Basile Boli, Frederic Lafont, Le bar blanc, Abidjan, Ivory Coast.jpg",
+   "another player's last name",
+   "lafont"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Basile Boli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Basile_Boli.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Basile_Boli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 463,
+    "h": 699,
+    "original": true
+   },
+   "original": {
+    "w": 463,
+    "h": 699,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Basile_Boli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2005",
+   "object": "Basile Boli",
+   "desc": "Basile Boli",
+   "cats": [
+    "Basile Boli"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Basile Boli"
+    ]
+   ],
+   "photoKey": "basileboli",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "463 x 699: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:21:50.286Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:18:28.069Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q524390 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:11:48.960Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"basile boli\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:26:43.312Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:50.724Z"
+ }
+}

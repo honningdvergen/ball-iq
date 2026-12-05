@@ -1,0 +1,194 @@
+{
+ "id": "Q41447930",
+ "name": "Stefan Posch",
+ "era": "everyone else",
+ "rank": 4318,
+ "category": "Stefan Posch",
+ "categoriesOnRecord": [
+  "Stefan Posch"
+ ],
+ "p18": [
+  "Austria national under-21 football team - Teamcamp June 2017 (110).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 9,
+  "file name: a joining word": 5,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan Posch"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (001).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (002).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (003).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (004).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (005).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (006).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (109).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (110).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp June 2017 (115).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (012).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (032).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (087).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (088).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Friendly match Austria U-21 vs. Hungary U-21 2017-06-12 (130).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "20170608 U21 AUT-GIB Ritzing DSC 4711.jpg",
+   "its text names another player",
+   "\"marco friedl\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:44:44.560Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:14:18.631Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stefan posch\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 15
+  },
+  "added": 0,
+  "at": "2026-12-04T06:13:14.288Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:25.023Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:28:47.581Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q41447930 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T20:50:54.320Z"
+ }
+}

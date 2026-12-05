@@ -1,0 +1,271 @@
+{
+ "id": "Q188793",
+ "name": "Joan Capdevila",
+ "era": "stopped in 2015 or later",
+ "rank": 730,
+ "category": "Joan Capdevila",
+ "categoriesOnRecord": [
+  "Joan Capdevila"
+ ],
+ "p18": [
+  "Joan Capdevila 2010.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joan Capdevila"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "2010 FIFA World Cup Spain with cup.JPG",
+   "a joining word",
+   "with"
+  ],
+  [
+   "El Vila-real celebrant un gol.jpg",
+   "another player's last name",
+   "vila"
+  ],
+  [
+   "Getafe CF - Pedro León y Joan Capdevilla.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Joan Capdevila & Ramilton do Rosario Rambe 2013 Catalonia.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mailo da Cruz & Joan Capdevila 2013 Catalonia.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Messi Alves.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Messi vs Villarreal 2009.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joan Capdevila 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joan_Capdevila_2010.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Joan_Capdevila_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 684,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 684,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Joan_Capdevila_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2010",
+   "object": "Joan Capdevila 2010",
+   "desc": "Joan Capdevila in 2010",
+   "cats": [
+    "Joan Capdevila"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joan Capdevila"
+    ]
+   ],
+   "photoKey": "joancapdevila2010",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "500 x 684: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Joan Capdevila 2013 Catalonia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joan_Capdevila_2013_Catalonia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Joan_Capdevila_2013_Catalonia.jpg/500px-Joan_Capdevila_2013_Catalonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 2215,
+    "h": 3409,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Joan_Capdevila_2013_Catalonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier Rondón Medina",
+   "date": "2013-01-02 19:26:58",
+   "object": "Joan Capdevila 2013 Catalonia",
+   "desc": "Joan Capdevila during friendly match Catalonia vs. Nigeria",
+   "cats": [
+    "Catalonia - Nigeria, 2 Jan 2013",
+    "Joan Capdevila"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joan Capdevila"
+    ]
+   ],
+   "photoKey": "joancapdevila2013catalonia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joan Capdevila\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2215 x 3409: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -50,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.565,
+     "sharp": 187,
+     "quality": null,
+     "lum": 93,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.37997862696647644,
+     "y": 0.09775333851575851,
+     "w": 0.12233009934425354,
+     "h": 0.07939983159303665,
+     "conf": 0.7662295699119568
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:52:31.055Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:07:57.315Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q188793 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:32:52.604Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joan capdevila\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "outside his category: no football word in its categories or text": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:50:43.010Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:01.445Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 9,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:36:35.519Z",
+  "sharpFloor": 300
+ }
+}

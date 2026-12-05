@@ -1,0 +1,262 @@
+{
+ "id": "Q605817",
+ "name": "Jay-Jay Okocha",
+ "era": "everyone else",
+ "rank": 1109,
+ "category": "Jay-Jay Okocha",
+ "categoriesOnRecord": [
+  "Jay-Jay Okocha"
+ ],
+ "p18": [
+  "Match legends 2017 CC (5).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jay-Jay Okocha"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 45.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 47.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 58.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 59.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 62.jpg",
+   "another player's last name",
+   "abraham"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Match legends 2017 CC (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Match_legends_2017_CC_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Match_legends_2017_CC_%285%29.jpg/500px-Match_legends_2017_CC_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 631,
+    "original": false
+   },
+   "original": {
+    "w": 1268,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Match_legends_2017_CC_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-05-23",
+   "object": "Match legends 2017 CC (5)",
+   "desc": "Jay-Jay Okocha",
+   "cats": [
+    "Jay-Jay Okocha"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jay-Jay Okocha"
+    ]
+   ],
+   "photoKey": "matchlegends2017cc5",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1268 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 372,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.31032705307006836,
+     "y": 0.08499565720558167,
+     "w": 0.1334710419178009,
+     "h": 0.10576045513153076,
+     "conf": 0.8701189756393433
+    },
+    "crop": {
+     "x": 0.2295,
+     "y": 0,
+     "s": 0.3178,
+     "side": 403,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 26,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Match legends 2017 CC (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Match_legends_2017_CC_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Match_legends_2017_CC_%281%29.jpg/500px-Match_legends_2017_CC_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 1240,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Match_legends_2017_CC_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-05-23",
+   "object": "Match legends 2017 CC (1)",
+   "desc": "Jay-Jay Okocha",
+   "cats": [
+    "Association football players",
+    "Jay-Jay Okocha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jay-Jay Okocha"
+    ]
+   ],
+   "photoKey": "matchlegends2017cc1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jay-Jay Okocha\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1240 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:14:34.083Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:07:19.782Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Match legends 2017 CC (5).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q605817 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T22:02:08.916Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jay jay okocha\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "outside his category: no football word in its categories or text": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:23.096Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:03.306Z"
+ }
+}

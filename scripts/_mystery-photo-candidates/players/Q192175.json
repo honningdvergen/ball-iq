@@ -1,0 +1,429 @@
+{
+ "id": "Q192175",
+ "name": "Dwight Yorke",
+ "era": "everyone else",
+ "rank": 1178,
+ "category": "Dwight Yorke",
+ "categoriesOnRecord": [
+  "Dwight Yorke"
+ ],
+ "p18": [
+  "Dwight Yorke in Chennai.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 3,
+  "a scene, by its text": 1,
+  "a relative": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dwight Yorke"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "1999 FA Cup Final Scholes goal celeb (cropped).jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "1999 FA Cup Final Scholes goal celeb.jpg",
+   "another player's last name",
+   "scholes"
+  ]
+ ],
+ "doubts": [
+  [
+   "Dwight Yorke in Chennai.jpg",
+   "a relative",
+   "\"children\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dwight Yorke (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwight_Yorke_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Dwight_Yorke_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 640,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Dwight_Yorke_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "InsaneFC at English Wikipedia",
+   "date": "2006",
+   "object": "Dwight Yorke (1)",
+   "desc": "Dwight Yorke, 2006",
+   "cats": [
+    "Dwight Yorke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dwight Yorke"
+    ]
+   ],
+   "photoKey": "dwightyorke1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dwight Yorke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "480 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Dwight Yorke 2K11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwight_Yorke_2K11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Dwight_Yorke_2K11.jpg/500px-Dwight_Yorke_2K11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 351,
+    "original": false
+   },
+   "original": {
+    "w": 2727,
+    "h": 1917,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Dwight_Yorke_2K11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TrinDiego",
+   "date": "2011-03-08 16:48:18",
+   "object": "Dwight Yorke 2K11",
+   "desc": "Dwight Yorke - former ManU treble winner and T T soca warrior! Carnival 2K11, Port of Spain Trinidad Tobago, W.I.",
+   "cats": [
+    "Dwight Yorke",
+    "People of Trinidad and Tobago in 2011",
+    "Port of Spain"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dwight Yorke"
+    ]
+   ],
+   "photoKey": "dwightyorke2k11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dwight Yorke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2727 x 1917: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.012,
+     "sharp": 1898,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.30259591341018677,
+     "y": 0.37409645318984985,
+     "w": 0.2815840244293213,
+     "h": 0.40112853050231934,
+     "conf": 0.914962112903595
+    },
+    "crop": {
+     "x": 0.1069,
+     "y": 0.0463,
+     "s": 0.6704,
+     "side": 1828,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 94,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Dwight Yorke Manchester United v. Arsenal 16-05-09.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwight_Yorke_Manchester_United_v._Arsenal_16-05-09.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Dwight_Yorke_Manchester_United_v._Arsenal_16-05-09.png/500px-Dwight_Yorke_Manchester_United_v._Arsenal_16-05-09.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 583,
+    "original": false
+   },
+   "original": {
+    "w": 522,
+    "h": 609,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Dwight_Yorke_Manchester_United_v._Arsenal_16-05-09.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2009-05-16",
+   "object": "Dwight Yorke Manchester United v. Arsenal 16-05-09",
+   "desc": "Dwight Yorke",
+   "cats": [
+    "Dwight Yorke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dwight Yorke"
+    ]
+   ],
+   "photoKey": "dwightyorkemanchesterunitedvarsenal160509",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dwight Yorke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "522 x 609: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.207,
+     "sharp": 127,
+     "quality": null,
+     "lum": 105,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.5440230369567871,
+     "y": 0.10845710337162018,
+     "w": 0.22843486070632935,
+     "h": 0.19590289890766144,
+     "conf": 0.7701160907745361
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Dwight Yorke in Tehran.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwight_Yorke_in_Tehran.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Dwight_Yorke_in_Tehran.jpg/500px-Dwight_Yorke_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 532,
+    "h": 532,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Dwight_Yorke_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hossein Heidarpour",
+   "date": "2015-08-28",
+   "object": "Dwight Yorke in Tehran",
+   "desc": "Dwight Yorke, a player of the world soccer stars team in Tehran for a charity football match in Iran.",
+   "cats": [
+    "Dwight Yorke",
+    "Iranian Stars v World Stars, 28 August 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dwight Yorke"
+    ]
+   ],
+   "photoKey": "dwightyorkeintehran",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dwight Yorke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "532 x 532: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 237,
+     "quality": null,
+     "lum": 122,
+     "faceShare": 0.421,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.4509720802307129,
+     "y": 0.10980359464883804,
+     "w": 0.12813812494277954,
+     "h": 0.12811574339866638,
+     "conf": 0.7994210720062256
+    },
+    "crop": {
+     "x": 0.3524,
+     "y": 0.0053,
+     "s": 0.3051,
+     "side": 162,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 33,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:17:18.223Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:11:55.874Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "Dwight Yorke 2K11.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q192175 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 1,
+   "a scene, by its text": 1,
+   "no date, or a date outside his playing years": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:06:39.817Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dwight yorke\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 6,
+   "a scene, by its text": 1,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:21:01.136Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:19.240Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 7,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 3,
+   "a scene, by its text": 1,
+   "dated outside his playing years ±1": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:59:33.884Z",
+  "sharpFloor": 300
+ }
+}

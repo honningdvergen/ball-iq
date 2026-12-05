@@ -1,0 +1,539 @@
+{
+ "id": "Q103979811",
+ "name": "Yasin Ayari",
+ "era": "playing now",
+ "rank": 4078,
+ "category": "Yasin Ayari",
+ "categoriesOnRecord": [
+  "Yasin Ayari"
+ ],
+ "p18": [
+  "Yasin Ayari - Sweden - Greece20 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 8,
+  "file name: a joining word": 6,
+  "his whole name is not in its name or description": 25
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yasin Ayari"
+   ],
+   "files": 44,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 44,
+ "someoneElse": [
+  [
+   "Desire Doue France v Sweden 6.30.26-235.jpg",
+   "another player's whole name",
+   "desire doue"
+  ],
+  [
+   "Elliot Stroud France v Sweden 6.30.26-099.jpg",
+   "another player's whole name",
+   "elliot stroud"
+  ],
+  [
+   "Emile Smith Rowe, Yasin Ayari and Jan Paul van Hecke 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (4).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Yasin Ayari (Sweden U21 starting XI vs Moldova U21, 13 October 2023).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Yasin Ayari (Sweden U21 vs Moldova U21, 13 October 2023) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Yasin Ayari (Sweden U21 vs Moldova U21, 13 October 2023).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Yasin Ayari -18, Michael Olise -11 France v Sweden at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "michael olise"
+  ],
+  [
+   "Yasin Ayari -18, Michael Olise -11 France v Sweden at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "michael olise"
+  ],
+  [
+   "Yasin Ayari -18, Michael Olise -11 France v Sweden at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "another player's whole name",
+   "michael olise"
+  ],
+  [
+   "Yasin Ayari -18, Michael Olise -11 France v Sweden at 2026 Fifa World Cup by YantsImages 04.jpg",
+   "another player's whole name",
+   "michael olise"
+  ],
+  [
+   "Yasin Ayari -18, Michael Olise -11 France v Sweden at 2026 Fifa World Cup by YantsImages 05.jpg",
+   "another player's whole name",
+   "michael olise"
+  ],
+  [
+   "Yasin Ayari -18, Michael Olise -11 France v Sweden at 2026 Fifa World Cup by YantsImages 06.jpg",
+   "another player's whole name",
+   "michael olise"
+  ],
+  [
+   "Yasin Ayari and Kaoru Mitoma 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yasin Ayari - Sweden - Greece20 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasin_Ayari_-_Sweden_-_Greece20_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Yasin_Ayari_-_Sweden_-_Greece20_%28cropped%29.jpg/500px-Yasin_Ayari_-_Sweden_-_Greece20_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 1001,
+    "h": 1358,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Yasin_Ayari_-_Sweden_-_Greece20_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mikael Hervestad",
+   "date": "2026-06-04 19:44:13",
+   "object": "Yasin Ayari - Sweden - Greece20 (cropped)",
+   "desc": "Sweden - Greece",
+   "cats": [
+    "Sweden v Greece, 4 June 2026",
+    "Yasin Ayari"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yasin Ayari"
+    ]
+   ],
+   "photoKey": "yasinayariswedengreece20",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1001 x 1358: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.409,
+     "sharp": 2259,
+     "quality": null,
+     "lum": 132,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 213
+    },
+    "face": {
+     "x": 0.18564552068710327,
+     "y": 0.2567780911922455,
+     "w": 0.42670339345932007,
+     "h": 0.31466713547706604,
+     "conf": 0.7421916723251343
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yasin Ayari 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasin_Ayari_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Yasin_Ayari_24012026_%281%29.jpg/500px-Yasin_Ayari_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 2762,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Yasin_Ayari_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:34:36",
+   "object": "Yasin Ayari 24012026 (1)",
+   "desc": "Yasin Ayari arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Yasin Ayari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasin Ayari"
+    ]
+   ],
+   "photoKey": "yasinayari240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasin Ayari\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2762 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.02,
+     "sharp": 612,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 110
+    },
+    "face": {
+     "x": 0.3888290524482727,
+     "y": 0.29473331570625305,
+     "w": 0.22078830003738403,
+     "h": 0.17631667852401733,
+     "conf": 0.9037918448448181
+    },
+    "crop": {
+     "x": 0.2424,
+     "y": 0.1508,
+     "s": 0.5257,
+     "side": 1452,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Yasin Ayari France v Sweden 6.30.26-024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasin_Ayari_France_v_Sweden_6.30.26-024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Yasin_Ayari_France_v_Sweden_6.30.26-024.jpg/500px-Yasin_Ayari_France_v_Sweden_6.30.26-024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Yasin_Ayari_France_v_Sweden_6.30.26-024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-30 16:25:17",
+   "object": "Yasin Ayari France v Sweden 6.30.26-024",
+   "desc": "Yasin Ayari during France v Sweden at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Sweden, 30 June 2026)",
+    "Yasin Ayari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasin Ayari"
+    ]
+   ],
+   "photoKey": "yasinayarifrancevsweden63026024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasin Ayari\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 1443,
+     "quality": null,
+     "lum": 168,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 161
+    },
+    "face": {
+     "x": 0.32980048656463623,
+     "y": 0.18985088169574738,
+     "w": 0.3224150538444519,
+     "h": 0.21492122113704681,
+     "conf": 0.8649317622184753
+    },
+    "crop": {
+     "x": 0.1181,
+     "y": 0.0146,
+     "s": 0.7677,
+     "side": 2559,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 88,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Yasin Ayari France v Sweden 6.30.26-047.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasin_Ayari_France_v_Sweden_6.30.26-047.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Yasin_Ayari_France_v_Sweden_6.30.26-047.jpg/500px-Yasin_Ayari_France_v_Sweden_6.30.26-047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Yasin_Ayari_France_v_Sweden_6.30.26-047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-30 16:34:13",
+   "object": "Yasin Ayari France v Sweden 6.30.26-047",
+   "desc": "Yasin Ayari during France v Sweden at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Sweden, 30 June 2026)",
+    "Yasin Ayari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasin Ayari"
+    ]
+   ],
+   "photoKey": "yasinayarifrancevsweden63026047",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasin Ayari\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.044,
+     "sharp": 1290,
+     "quality": null,
+     "lum": 170,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 159
+    },
+    "face": {
+     "x": 0.3464197516441345,
+     "y": 0.16609174013137817,
+     "w": 0.31856709718704224,
+     "h": 0.2124183177947998,
+     "conf": 0.910233199596405
+    },
+    "crop": {
+     "x": 0.1123,
+     "y": 0,
+     "s": 0.7585,
+     "side": 2528,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 87,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Yasin Ayari France v Sweden 6.30.26-145.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasin_Ayari_France_v_Sweden_6.30.26-145.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Yasin_Ayari_France_v_Sweden_6.30.26-145.jpg/500px-Yasin_Ayari_France_v_Sweden_6.30.26-145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Yasin_Ayari_France_v_Sweden_6.30.26-145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-30 17:49:14",
+   "object": "Yasin Ayari France v Sweden 6.30.26-145",
+   "desc": "Yasin Ayari during France v Sweden at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Sweden, 30 June 2026)",
+    "Yasin Ayari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasin Ayari"
+    ]
+   ],
+   "photoKey": "yasinayarifrancevsweden63026145",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasin Ayari\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.315,
+     "sharp": 396,
+     "quality": null,
+     "lum": 97,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.3565378785133362,
+     "y": 0.08348038047552109,
+     "w": 0.13991570472717285,
+     "h": 0.09326545149087906,
+     "conf": 0.8543962836265564
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:42:58.807Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:12:08.475Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 3,
+  "clean": 2,
+  "best": "Yasin Ayari France v Sweden 6.30.26-024.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:20.277Z"
+ }
+}

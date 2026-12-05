@@ -1,0 +1,286 @@
+{
+ "id": "Q20882856",
+ "name": "Andrea Conti",
+ "era": "playing now",
+ "rank": 4881,
+ "category": "Andrea Conti (footballer, born 1994)",
+ "categoriesOnRecord": [
+  "Andrea Conti (footballer, born 1994)"
+ ],
+ "p18": [
+  "Andrea Conti 01.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andrea Conti (footballer, born 1994)"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andrea Conti 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrea_Conti_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Andrea_Conti_01.jpg/500px-Andrea_Conti_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1192,
+    "original": false
+   },
+   "original": {
+    "w": 832,
+    "h": 1984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Andrea_Conti_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-10-30 14:20:48",
+   "object": "Andrea Conti 01",
+   "desc": "Andrea Conti, calciatore italiano",
+   "cats": [
+    "Andrea Conti (footballer, born 1994)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Andrea Conti (footballer, born 1994)"
+    ]
+   ],
+   "photoKey": "andreaconti01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "832 x 1984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 58,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.516,
+     "sharp": 137,
+     "quality": null,
+     "lum": 112,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.5372779369354248,
+     "y": 0.09214659780263901,
+     "w": 0.19886231422424316,
+     "h": 0.08342438191175461,
+     "conf": 0.8038296699523926
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Andrea Conti 01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrea_Conti_01_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Andrea_Conti_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 560,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 560,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Andrea_Conti_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-10-30 14:20:48",
+   "object": "Andrea Conti 01 (cropped)",
+   "desc": "Andrea Conti, calciatore italiano",
+   "cats": [
+    "Andrea Conti (footballer, born 1994)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrea Conti (footballer, born 1994)"
+    ]
+   ],
+   "photoKey": "andreaconti01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrea Conti (footballer, born 1994)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "420 x 560: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Andrea Conti 01 (edited).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrea_Conti_01_(edited).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Andrea_Conti_01_%28edited%29.jpg/500px-Andrea_Conti_01_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1323,
+    "h": 1984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Andrea_Conti_01_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-10-30 14:20:48",
+   "object": "Andrea Conti 01 (edited)",
+   "desc": "Andrea Conti, calciatore italiano",
+   "cats": [
+    "Andrea Conti (footballer, born 1994)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrea Conti (footballer, born 1994)"
+    ]
+   ],
+   "photoKey": "andreaconti01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrea Conti (footballer, born 1994)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1323 x 1984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 57,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.53,
+     "sharp": 47,
+     "quality": null,
+     "lum": 122,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.5250173807144165,
+     "y": 0.0923425480723381,
+     "w": 0.12696748971939087,
+     "h": 0.08465772122144699,
+     "conf": 0.8112181425094604
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:30:50.459Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:28:15.515Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andrea conti\" filetype:bitmap filew:>499"
+  ],
+  "found": 38,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 14,
+   "licence or author": 2,
+   "outside his category: his whole name not in its file name or title": 3,
+   "art, by its text or categories": 13,
+   "outside his category: no date, or a date outside his playing years": 3,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:02:25.070Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:34.703Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q20882856 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:15:11.285Z"
+ }
+}

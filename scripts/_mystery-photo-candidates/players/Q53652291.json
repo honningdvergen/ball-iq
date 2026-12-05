@@ -1,0 +1,343 @@
+{
+ "id": "Q53652291",
+ "name": "Dwight McNeil",
+ "era": "playing now",
+ "rank": 5726,
+ "category": "Dwight McNeil",
+ "categoriesOnRecord": [
+  "Dwight McNeil"
+ ],
+ "p18": [
+  "Dwight McNeil controls the ball.jpg"
+ ],
+ "removed": {
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dwight McNeil"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Celebration! (54493257432).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Carlos Alcaraz (footballer)\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dwight McNeil controls the ball.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwight_McNeil_controls_the_ball.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Dwight_McNeil_controls_the_ball.jpg/500px-Dwight_McNeil_controls_the_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 2496,
+    "h": 3424,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Dwight_McNeil_controls_the_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kelvin Stuttard",
+   "date": "2018-07-29 14:47:09",
+   "object": "Dwight McNeil controls the ball",
+   "desc": "Dwight McNeil playing for Burnley FC",
+   "cats": [
+    "Dwight McNeil"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Dwight McNeil"
+    ]
+   ],
+   "photoKey": "dwightmcneilcontrolstheball",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2496 x 3424: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 27,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.173,
+     "sharp": 166,
+     "quality": null,
+     "lum": 142,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.43081629276275635,
+     "y": 0.10924123227596283,
+     "w": 0.11189216375350952,
+     "h": 0.08158271014690399,
+     "conf": 0.9015799164772034
+    },
+    "crop": {
+     "x": 0.3278,
+     "y": 0.0427,
+     "s": 0.2664,
+     "side": 665,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 17,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ks-burnley-montpellier (20 of 29).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ks-burnley-montpellier_(20_of_29).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ks-burnley-montpellier_%2820_of_29%29.jpg/500px-Ks-burnley-montpellier_%2820_of_29%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4485,
+    "h": 2990,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ks-burnley-montpellier_%2820_of_29%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kstuttard",
+   "date": "2018-07-29",
+   "object": "Ks-burnley-montpellier (20 of 29)",
+   "desc": "Dwight McNeil in pre-season action for the Clarets.",
+   "cats": [
+    "Dwight McNeil"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dwight McNeil"
+    ]
+   ],
+   "photoKey": "ksburnleymontpellier20of29",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dwight McNeil\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4485 x 2990: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -62,
+     "roll": -21,
+     "eyes": 2,
+     "noseOffset": 0.562,
+     "sharp": 21,
+     "quality": null,
+     "lum": 147,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 23
+    },
+    "face": {
+     "x": 0.6056687831878662,
+     "y": 0.3751554787158966,
+     "w": 0.04697155952453613,
+     "h": 0.07050377130508423,
+     "conf": 0.791628360748291
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Dwight McNeil looks to take a Montpellier player on.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwight_McNeil_looks_to_take_a_Montpellier_player_on.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Dwight_McNeil_looks_to_take_a_Montpellier_player_on.jpg/500px-Dwight_McNeil_looks_to_take_a_Montpellier_player_on.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3609,
+    "h": 2406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Dwight_McNeil_looks_to_take_a_Montpellier_player_on.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kelvin Stuttard",
+   "date": "2018-07-29 15:13:03",
+   "object": "Dwight McNeil looks to take a Montpellier player on",
+   "desc": "Dwight McNeil looks to take a Montpellier player on",
+   "cats": [
+    "Dwight McNeil"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dwight McNeil"
+    ]
+   ],
+   "photoKey": "dwightmcneillookstotakeamontpellierplayeron",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dwight McNeil\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3609 x 2406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:57:44.798Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:41:00.259Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Dwight McNeil controls the ball.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dwight mcneil\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:28:28.942Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:27.039Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:54:00.154Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:30:43.744Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q53652291 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:58:36.340Z"
+ }
+}

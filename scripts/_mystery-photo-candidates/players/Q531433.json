@@ -1,0 +1,256 @@
+{
+ "id": "Q531433",
+ "name": "Samir Ujkani",
+ "era": "playing now",
+ "rank": 5571,
+ "category": "Samir Ujkani",
+ "categoriesOnRecord": [
+  "Samir Ujkani"
+ ],
+ "p18": [
+  "Samir Ujkani.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Samir Ujkani"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Hekuran Kryeziu and Samir Ujkani (cropped).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Samir Ujkani.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Ujkani.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samir_Ujkani.JPG/500px-Samir_Ujkani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 816,
+    "h": 1119,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Samir_Ujkani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Bart ryker",
+   "date": "2011-07-18",
+   "object": "Samir Ujkani",
+   "desc": "Samir Ujkani",
+   "cats": [
+    "Players of Kosovo national association football team",
+    "Samir Ujkani"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Samir Ujkani"
+    ]
+   ],
+   "photoKey": "samirujkani",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "816 x 1119: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.05,
+     "sharp": 444,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.45,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 225
+    },
+    "face": {
+     "x": 0.40386754274368286,
+     "y": 0.17508569359779358,
+     "w": 0.45015615224838257,
+     "h": 0.3279840648174286,
+     "conf": 0.8311273455619812
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 816,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel) 31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_(Testspiel)_31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_31.jpg/500px-FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 915,
+    "original": false
+   },
+   "original": {
+    "w": 1297,
+    "h": 2373,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-07-25 18:13:32",
+   "object": "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel) 31",
+   "desc": "last preseason match FC RB Salzburg",
+   "cats": [
+    "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel, 25. Juli 2018)",
+    "Samir Ujkani"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencaykurrizesportestspiel31",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1297 x 2373: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:33:04.467Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"samir ujkani\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:12:09.981Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:42.451Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 3,
+  "removed": {
+   "already in his lists": 2,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:19:36.781Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q531433 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T23:16:58.179Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:49:59.923Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Samir Ujkani.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

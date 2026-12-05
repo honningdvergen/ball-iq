@@ -1,0 +1,921 @@
+{
+ "id": "Q3718523",
+ "name": "Ricardo Pereira",
+ "era": "playing now",
+ "rank": 3698,
+ "category": "Ricardo Pereira (footballer)",
+ "categoriesOnRecord": [
+  "Ricardo Pereira (footballer)"
+ ],
+ "p18": [
+  "Ricardo Pereira 2018 (cropped).jpg",
+  "Ricardo Pereira 24082024 (1).jpg",
+  "Ricardo Pereira 24082024 (2).jpg",
+  "Ricardo Pereira 24082024 (3).jpg",
+  "Ricardo Pereira 24082024 (4).jpg",
+  "Ricardo Pereira 24082024 (5).jpg",
+  "Ricardo Pereira 24082024 (6).jpg",
+  "Ricardo Pereira 24082024 (7).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 5,
+  "also in another person's category": 3,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ricardo Pereira (footballer)"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Wout Faes and Ricardo Pereira 23082025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Wout Faes and Ricardo Pereira 23082025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Wout Faes and Ricardo Pereira 23082025 (3).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Wout Faes and Ricardo Pereira 23082025 (4).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Wout Faes Leicester Championship.jpg",
+   "another player's whole name",
+   "wout faes"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ricardo Pereira 23082025 (5).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jannik Vestergaard\")"
+  ],
+  [
+   "Ricardo Pereira 23082025 (6).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jannik Vestergaard\")"
+  ],
+  [
+   "Ricardo Pereira 24082024 (5).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Wilfred Ndidi\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ricardo Pereira 24082024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_24082024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ricardo_Pereira_24082024_%282%29.jpg/500px-Ricardo_Pereira_24082024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1189,
+    "original": false
+   },
+   "original": {
+    "w": 1305,
+    "h": 3102,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Ricardo_Pereira_24082024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:37:29",
+   "object": "Ricardo Pereira 24082024 (2)",
+   "desc": "Ricardo Pereira signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024",
+    "Ricardo Pereira (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira240820242",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1305 x 3102: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.256,
+     "sharp": 2618,
+     "quality": null,
+     "lum": 83,
+     "pitch": 32,
+     "faces": 1,
+     "facePx": 123
+    },
+    "face": {
+     "x": 0.2528139352798462,
+     "y": 0.12879224121570587,
+     "w": 0.24644982814788818,
+     "h": 0.10365654528141022,
+     "conf": 0.7528699040412903
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ricardo Pereira 24082024 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_24082024_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ricardo_Pereira_24082024_%283%29.jpg/500px-Ricardo_Pereira_24082024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1344,
+    "original": false
+   },
+   "original": {
+    "w": 1275,
+    "h": 3427,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ricardo_Pereira_24082024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:37:34",
+   "object": "Ricardo Pereira 24082024 (3)",
+   "desc": "Ricardo Pereira signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024",
+    "Ricardo Pereira (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira240820243",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1275 x 3427: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -38,
+     "roll": -22,
+     "eyes": 2,
+     "noseOffset": 0.17,
+     "sharp": 3269,
+     "quality": null,
+     "lum": 89,
+     "pitch": 42,
+     "faces": 1,
+     "facePx": 134
+    },
+    "face": {
+     "x": 0.37048250436782837,
+     "y": 0.1201421469449997,
+     "w": 0.26860105991363525,
+     "h": 0.0998968631029129,
+     "conf": 0.696807324886322
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ricardo Pereira 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ricardo_Pereira_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 462,
+    "h": 616,
+    "original": true
+   },
+   "original": {
+    "w": 462,
+    "h": 616,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ricardo_Pereira_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Матч завершен",
+   "date": "2018-06-30",
+   "object": "Ricardo Pereira 2018 (cropped)",
+   "desc": "Portuguese footballer Ricardo Pereira on 30 June 2018, during the 2018 FIFA World Cup Round of 16 match between Uruguay and Portugal.",
+   "cats": [
+    "2018 FIFA World Cup Match 49, Uruguay v Portugal",
+    "Ricardo Pereira (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "462 x 616: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ricardo Pereira 24082024 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_24082024_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ricardo_Pereira_24082024_%284%29.jpg/500px-Ricardo_Pereira_24082024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ricardo_Pereira_24082024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:37:36",
+   "object": "Ricardo Pereira 24082024 (4)",
+   "desc": "Ricardo Pereira signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024",
+    "Ricardo Pereira (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira240820244",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -48,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.274,
+     "sharp": 1201,
+     "quality": null,
+     "lum": 108,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.32816147804260254,
+     "y": 0.18174727261066437,
+     "w": 0.1349756121635437,
+     "h": 0.10117079317569733,
+     "conf": 0.7894922494888306
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ricardo Pereira 24082024 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_24082024_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Ricardo_Pereira_24082024_%286%29.jpg/500px-Ricardo_Pereira_24082024_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ricardo_Pereira_24082024_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:38:44",
+   "object": "Ricardo Pereira 24082024 (6)",
+   "desc": "Ricardo Pereira signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024",
+    "Ricardo Pereira (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira240820246",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.004,
+     "sharp": 1214,
+     "quality": null,
+     "lum": 84,
+     "faceShare": 0.42,
+     "pitch": 44,
+     "faces": 1,
+     "facePx": 119
+    },
+    "face": {
+     "x": 0.40301620960235596,
+     "y": 0.21308058500289917,
+     "w": 0.23730546236038208,
+     "h": 0.17787835001945496,
+     "conf": 0.6696118116378784
+    },
+    "crop": {
+     "x": 0.2425,
+     "y": 0.0679,
+     "s": 0.565,
+     "side": 1709,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Ricardo Pereira 24082024 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_24082024_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ricardo_Pereira_24082024_%287%29.jpg/500px-Ricardo_Pereira_24082024_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ricardo_Pereira_24082024_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 17:38:45",
+   "object": "Ricardo Pereira 24082024 (7)",
+   "desc": "Ricardo Pereira signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024",
+    "Ricardo Pereira (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira240820247",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.02,
+     "sharp": 1066,
+     "quality": null,
+     "lum": 79,
+     "faceShare": 0.42,
+     "pitch": 44,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.404699444770813,
+     "y": 0.2508111596107483,
+     "w": 0.22853851318359375,
+     "h": 0.17129743099212646,
+     "conf": 0.8053909540176392
+    },
+    "crop": {
+     "x": 0.2578,
+     "y": 0.111,
+     "s": 0.5441,
+     "side": 1645,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "Ricardo Pereira 23082025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_23082025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ricardo_Pereira_23082025_%283%29.jpg/500px-Ricardo_Pereira_23082025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 391,
+    "original": false
+   },
+   "original": {
+    "w": 3079,
+    "h": 2409,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ricardo_Pereira_23082025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 12:27:40",
+   "object": "Ricardo Pereira 23082025 (3)",
+   "desc": "Ricardo Pereira walking to the substitute bench prior to the Charlton Athletic and Leicester City match.",
+   "cats": [
+    "Charlton Athletic v Leicester City, 23 August 2025",
+    "Ricardo Pereira (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira230820253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Pereira (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3079 x 2409: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.242,
+     "sharp": 36,
+     "quality": null,
+     "lum": 108,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 38
+    },
+    "face": {
+     "x": 0.4742501378059387,
+     "y": 0.2544441223144531,
+     "w": 0.07674849033355713,
+     "h": 0.09808635711669922,
+     "conf": 0.7611575722694397
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Ricardo Pereira 23082025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_23082025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ricardo_Pereira_23082025_%284%29.jpg/500px-Ricardo_Pereira_23082025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Ricardo_Pereira_23082025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 12:27:44",
+   "object": "Ricardo Pereira 23082025 (4)",
+   "desc": "Ricardo Pereira walking to the substitute bench prior to the Charlton Athletic and Leicester City match.",
+   "cats": [
+    "Charlton Athletic v Leicester City, 23 August 2025",
+    "Ricardo Pereira (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira230820254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Pereira (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Ricardo Pereira 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ricardo_Pereira_2018.jpg/500px-Ricardo_Pereira_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 980,
+    "original": false
+   },
+   "original": {
+    "w": 588,
+    "h": 1152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ricardo_Pereira_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Матч завершен",
+   "date": "2018-06-30",
+   "object": "Ricardo Pereira 2018",
+   "desc": "Portuguese footballer Ricardo Pereira on 30 June 2018, during the 2018 FIFA World Cup Round of 16 match between Uruguay and Portugal.",
+   "cats": [
+    "2018 FIFA World Cup Match 49, Uruguay v Portugal",
+    "Ricardo Pereira (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Pereira (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "588 x 1152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.232,
+     "sharp": 1126,
+     "quality": null,
+     "lum": 169,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 152
+    },
+    "face": {
+     "x": 0.17521435022354126,
+     "y": 0.07020556181669235,
+     "w": 0.3035568594932556,
+     "h": 0.15489986538887024,
+     "conf": 0.8733609914779663
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Ricardo Pereira 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ricardo_Pereira_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 411,
+    "h": 705,
+    "original": true
+   },
+   "original": {
+    "w": 411,
+    "h": 705,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ricardo_Pereira_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-10-20",
+   "object": "Ricardo Pereira 2021",
+   "desc": "Болельщики просили футболку Варди, Джикия опекал Ихеаначо, Дака оформил рекордный покер. «Спартак» в огненном матче уступил «Лестеру» в Лиге Европы",
+   "cats": [
+    "Ricardo Pereira (footballer)",
+    "Spartak Moscow vs. Leicester City, 20 October 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Pereira (footballer)"
+    ]
+   ],
+   "photoKey": "ricardopereira2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Pereira (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "411 x 705: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 11,
+   "file": "Arpoador Ricardo Pereira 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arpoador_Ricardo_Pereira_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Arpoador_Ricardo_Pereira_02.jpg/500px-Arpoador_Ricardo_Pereira_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Arpoador_Ricardo_Pereira_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ricardomrpereira",
+   "date": "2019-03-23 10:09:40",
+   "object": "Arpoador Ricardo Pereira 02",
+   "desc": "Área de Proteção Ambiental das Pontas de Copacabana e Arpoador e Seus Entornos de nível Municipal, localizado (a) em Rio de Janeiro (RJ)",
+   "cats": [
+    "Área de Proteção Ambiental das Pontas de Copacabana e Arpoador e Seus Entornos"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "arpoadorricardopereira02",
+   "photoNumber": null,
+   "query": "ricardo pereira",
+   "passed": [
+    "found by a search of all of Commons for \"ricardo pereira\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-04T02:27:24.524Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ricardo pereira\" filetype:bitmap filew:>499"
+  ],
+  "found": 79,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "file name: a joining word": 4,
+   "file name: another player's last name": 14,
+   "outside his category: his whole name not in its file name or title": 19,
+   "outside his category: no football word in its categories or text": 12,
+   "under 400 px, or very wide": 10,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "a scene, by its text": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T06:58:32.525Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:11:45.910Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 2,
+  "clean": 0,
+  "best": "Ricardo Pereira 24082024 (6).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:18.162Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "face: more than one face": 1,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:38:06.646Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 29,
+  "removed": {
+   "already in his lists": 18,
+   "not a picture": 1,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 5,
+   "a scene, by its text": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:12:16.196Z",
+  "sharpFloor": 600
+ }
+}

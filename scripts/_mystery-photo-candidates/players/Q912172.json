@@ -1,0 +1,988 @@
+{
+ "id": "Q912172",
+ "name": "Saúl Ñíguez",
+ "era": "playing now",
+ "rank": 1112,
+ "category": "Saúl Ñíguez",
+ "categoriesOnRecord": [
+  "Saúl Ñíguez"
+ ],
+ "p18": [
+  "Saúl Ñíguez 2019.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 11,
+  "his whole name is not in its name or description": 21
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Saúl Ñíguez"
+   ],
+   "files": 47,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 47,
+ "someoneElse": [
+  [
+   "2017-18 UEL - Round of 16 - Lokomotiv Moscow vs. Atletico Madrid - ATM 2nd goal celebration.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs Chelsea F.C. 12-08-2021(1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Saul Nigez FC Zenit vs Chelsea 8 December 2021.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Saúl Ñíguez, Oliver Torres, Alejandro Grimaldo, Kepa Arrizabalaga, José Campaña.jpg",
+   "another player's whole name",
+   "oliver torres"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Saúl Ñíguez 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%91%C3%ADguez_2019.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sa%C3%BAl_%C3%91%C3%ADguez_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 763,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 763,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sa%C3%BAl_%C3%91%C3%ADguez_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Anna Nessie",
+   "date": "2019-10-01",
+   "object": "Saúl Ñíguez 2019",
+   "desc": "Saúl Ñíguez con la maglia dell'Atlético Madrid nel 2019",
+   "cats": [
+    "Association football players in 2019",
+    "Lokomotiv Moscow v Atlético de Madrid, 1 October 2019",
+    "Saúl Ñíguez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "saulniguez2019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "420 x 763: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Saúl Ñíguez (4) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%91%C3%ADguez_(4)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sa%C3%BAl_%C3%91%C3%ADguez_%284%29_%28cropped%29.jpg/500px-Sa%C3%BAl_%C3%91%C3%ADguez_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 583,
+    "original": false
+   },
+   "original": {
+    "w": 2596,
+    "h": 3028,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sa%C3%BAl_%C3%91%C3%ADguez_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 21:53",
+   "object": "Saúl Ñíguez (4) (cropped)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "saulniguez4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2596 x 3028: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Saúl Ñíguez (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%91%C3%ADguez_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sa%C3%BAl_%C3%91%C3%ADguez_%281%29.jpg/500px-Sa%C3%BAl_%C3%91%C3%ADguez_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2040,
+    "h": 3064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sa%C3%BAl_%C3%91%C3%ADguez_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:24",
+   "object": "Saúl Ñíguez (1)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Men of Spain in 2012",
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "saulniguez1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2040 x 3064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.057,
+     "sharp": 244,
+     "quality": null,
+     "lum": 102,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.4690801203250885,
+     "y": 0.09288603812456131,
+     "w": 0.13419708609580994,
+     "h": 0.0893397107720375,
+     "conf": 0.7592411041259766
+    },
+    "crop": {
+     "x": 0.3878,
+     "y": 0.02,
+     "s": 0.3195,
+     "side": 652,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 3
+   }
+  },
+  {
+   "order": 4,
+   "file": "Saúl Ñíguez (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%91%C3%ADguez_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sa%C3%BAl_%C3%91%C3%ADguez_%282%29.jpg/500px-Sa%C3%BAl_%C3%91%C3%ADguez_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 748,
+    "original": false
+   },
+   "original": {
+    "w": 1625,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sa%C3%BAl_%C3%91%C3%ADguez_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:24",
+   "object": "Saúl Ñíguez (2)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "saulniguez2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1625 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": 17,
+     "eyes": 2,
+     "noseOffset": 0.207,
+     "sharp": 695,
+     "quality": null,
+     "lum": 93,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 119
+    },
+    "face": {
+     "x": 0.5124593377113342,
+     "y": 0.21640631556510925,
+     "w": 0.2374674677848816,
+     "h": 0.15867489576339722,
+     "conf": 0.9129404425621033
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Saúl Ñíguez 2012 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%91%C3%ADguez_2012_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Sa%C3%BAl_%C3%91%C3%ADguez_2012_%28cropped%29.jpg/500px-Sa%C3%BAl_%C3%91%C3%ADguez_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 511,
+    "h": 695,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sa%C3%BAl_%C3%91%C3%ADguez_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-12 20:00:59",
+   "object": "Saúl Ñíguez 2012 (cropped)",
+   "desc": "Saúl Ñíguez",
+   "cats": [
+    "France U-19 - Spain U-19, 12 July 2012",
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "saulniguez2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "511 x 695: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.005,
+     "sharp": 183,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.458,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 229
+    },
+    "face": {
+     "x": 0.2744622230529785,
+     "y": 0.22273987531661987,
+     "w": 0.45779949426651,
+     "h": 0.33665716648101807,
+     "conf": 0.8833329677581787
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 511,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Loko-AM2018 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Loko-AM2018_%284%29.jpg/500px-Loko-AM2018_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 835,
+    "original": false
+   },
+   "original": {
+    "w": 599,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Loko-AM2018_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 12:32:44",
+   "object": "Loko-AM2018 (4)",
+   "desc": "Saúl Ñíguez",
+   "cats": [
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "lokoam20184",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "599 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.254,
+     "sharp": 1722,
+     "quality": null,
+     "lum": 56,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 123
+    },
+    "face": {
+     "x": 0.45555785298347473,
+     "y": 0.10688184201717377,
+     "w": 0.24562618136405945,
+     "h": 0.14709658920764923,
+     "conf": 0.8110848665237427
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Loko-AM2018 tren (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_tren_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Loko-AM2018_tren_%283%29.jpg/500px-Loko-AM2018_tren_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 1389,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Loko-AM2018_tren_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 11:47:05",
+   "object": "Loko-AM2018 tren (3)",
+   "desc": "Saúl Ñíguez",
+   "cats": [
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "People of Spain in 2018",
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "lokoam2018tren3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1389 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Saúl Ñíguez (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%91%C3%ADguez_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sa%C3%BAl_%C3%91%C3%ADguez_%283%29.jpg/500px-Sa%C3%BAl_%C3%91%C3%ADguez_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1277,
+    "h": 1915,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Sa%C3%BAl_%C3%91%C3%ADguez_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:36",
+   "object": "Saúl Ñíguez (3)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "saulniguez3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1277 x 1915: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Saúl Ñíguez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%91%C3%ADguez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sa%C3%BAl_%C3%91%C3%ADguez.jpg/500px-Sa%C3%BAl_%C3%91%C3%ADguez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2102,
+    "h": 3154,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sa%C3%BAl_%C3%91%C3%ADguez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:24",
+   "object": "Saúl Ñíguez",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "People in 2012",
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "saulniguez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2102 x 3154: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.2,
+     "sharp": 99,
+     "quality": null,
+     "lum": 97,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.29453158378601074,
+     "y": 0.07101951539516449,
+     "w": 0.11043035984039307,
+     "h": 0.07361964881420135,
+     "conf": 0.8825176358222961
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Saúl Ñíguez 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%91%C3%ADguez_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Sa%C3%BAl_%C3%91%C3%ADguez_2021.jpg/500px-Sa%C3%BAl_%C3%91%C3%ADguez_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Sa%C3%BAl_%C3%91%C3%ADguez_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2021-12-08",
+   "object": "Saúl Ñíguez 2021",
+   "desc": "Association football player Saúl Ñíguez pictured on 8 December 2021, during a UEFA Champions League match between FC Zenit and Chelsea FC in Saint Petersburg.",
+   "cats": [
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "saulniguez2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "600 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.048,
+     "sharp": 1374,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.3201998472213745,
+     "y": 0.09798575192689896,
+     "w": 0.1498296856880188,
+     "h": 0.0998789593577385,
+     "conf": 0.8251693248748779
+    },
+    "crop": {
+     "x": 0.2266,
+     "y": 0.0165,
+     "s": 0.3567,
+     "side": 214,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 2
+   }
+  },
+  {
+   "order": 11,
+   "file": "Saúl Ñíguez (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_%C3%91%C3%ADguez_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sa%C3%BAl_%C3%91%C3%ADguez_%284%29.jpg/500px-Sa%C3%BAl_%C3%91%C3%ADguez_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4752,
+    "h": 3168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Sa%C3%BAl_%C3%91%C3%ADguez_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 21:53",
+   "object": "Saúl Ñíguez (4)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Saúl Ñíguez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saúl Ñíguez"
+    ]
+   ],
+   "photoKey": "saulniguez4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saúl Ñíguez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4752 x 3168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Atletico_Madrid_(Testspiel_28._Juli_2021)_31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_31.jpg/500px-FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 455,
+    "original": false
+   },
+   "original": {
+    "w": 1936,
+    "h": 1762,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-28 18:23:11",
+   "object": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 31",
+   "desc": "Freundschaftsspiel",
+   "cats": [
+    "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021)",
+    "Mamady Diambou in 2021",
+    "Saúl Ñíguez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenatleticomadridtestspiel28juli202131",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1936 x 1762: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 032.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_032.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_032.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:15:40",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 032",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Malcom (footballer)",
+    "Saúl Ñíguez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto032",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-04T16:14:44.175Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q912172 filetype:bitmap filew:>499",
+  "found": 40,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "it depicts another player too": 24
+  },
+  "added": 2,
+  "at": "2026-12-04T22:02:21.804Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:17:22.280Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 12,
+  "pass": 3,
+  "clean": 1,
+  "best": "Saúl Ñíguez 2012 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"saul niguez\" filetype:bitmap filew:>499"
+  ],
+  "found": 45,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 3,
+   "outside his category: his whole name not in its file name or title": 20,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:39.154Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:06.671Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 47,
+  "removed": {
+   "already in his lists": 18,
+   "under 400 px, or very wide": 10,
+   "also in another person's category": 19
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:57:19.909Z",
+  "sharpFloor": 600
+ }
+}

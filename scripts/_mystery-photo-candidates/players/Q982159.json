@@ -1,0 +1,264 @@
+{
+ "id": "Q982159",
+ "name": "Kosuke Ota",
+ "era": "stopped in 2015 or later",
+ "rank": 771,
+ "category": "Kōsuke Ōta",
+ "categoriesOnRecord": [
+  "Kōsuke Ōta"
+ ],
+ "p18": [
+  "Kosuke Ota 2011.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kōsuke Ōta"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kosuke Ota 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kosuke_Ota_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Kosuke_Ota_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 407,
+    "h": 596,
+    "original": true
+   },
+   "original": {
+    "w": 407,
+    "h": 596,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Kosuke_Ota_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.1 jp",
+   "author": "tontonme2010",
+   "date": "2011-04-10",
+   "object": "Kosuke Ota 2011",
+   "desc": "Kosuke Ota from Shimizu S-Pulse",
+   "cats": [
+    "Kōsuke Ōta"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kōsuke Ōta"
+    ]
+   ],
+   "photoKey": "kosukeota2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "407 x 596: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Football fctokyo jleague 2015 shonanbellmare (20073861088).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_fctokyo_jleague_2015_shonanbellmare_(20073861088).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Football_fctokyo_jleague_2015_shonanbellmare_%2820073861088%29.jpg/500px-Football_fctokyo_jleague_2015_shonanbellmare_%2820073861088%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1982,
+    "h": 2973,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Football_fctokyo_jleague_2015_shonanbellmare_%2820073861088%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2015-04-12 17:14",
+   "object": "Football fctokyo jleague 2015 shonanbellmare (20073861088)",
+   "desc": "DSC_2341",
+   "cats": [
+    "Kōsuke Ōta",
+    "Shonan Bellmare vs FC Tokyo, 12 April 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "footballfctokyojleague2015shonanbellmare20073861088",
+   "photoNumber": "20073861088",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1982 x 2973: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Football fctokyo jleague 2015 shonanbellmare (20075230949).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_fctokyo_jleague_2015_shonanbellmare_(20075230949).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Football_fctokyo_jleague_2015_shonanbellmare_%2820075230949%29.jpg/500px-Football_fctokyo_jleague_2015_shonanbellmare_%2820075230949%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2512,
+    "h": 3768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Football_fctokyo_jleague_2015_shonanbellmare_%2820075230949%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2015-04-12 17:38",
+   "object": "Football fctokyo jleague 2015 shonanbellmare (20075230949)",
+   "desc": "DSC_2355",
+   "cats": [
+    "Kōsuke Ōta",
+    "Shonan Bellmare vs FC Tokyo, 12 April 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "footballfctokyojleague2015shonanbellmare20075230949",
+   "photoNumber": "20075230949",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2512 x 3768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:55:35.135Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q982159 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "a scene, by its text": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:36:17.495Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:54:18.392Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kosuke ota\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:54:02.970Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:21.800Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 3,
+   "under 400 px, or very wide": 1,
+   "a scene, by its text": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:38:13.570Z",
+  "sharpFloor": 300
+ }
+}

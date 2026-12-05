@@ -1,0 +1,1099 @@
+{
+ "id": "Q153416",
+ "name": "Marcel Schmelzer",
+ "era": "stopped in 2015 or later",
+ "rank": 1214,
+ "category": "Marcel Schmelzer",
+ "categoriesOnRecord": [
+  "Marcel Schmelzer"
+ ],
+ "p18": [
+  "Marcel Schmelzer 2014 crop.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "his whole name is not in its name or description": 3,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcel Schmelzer"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 (03).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 04.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 34.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 40.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 42.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Jenny und Marcel Schmelzer Premiere Volltreffer.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Jürgen Klopp und Marcel Schmelzer (16389940341).jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "UEFA Euro 2012 qualifying - Austria vs Germany 2011-06-03 (03).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro 2012 qualifying - Austria vs Germany 2011-06-03 (05).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcel Schmelzer 2014 crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer_2014_crop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Marcel_Schmelzer_2014_crop.jpg/500px-Marcel_Schmelzer_2014_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 1439,
+    "h": 1910,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Marcel_Schmelzer_2014_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "https://commons.wikimedia.org/w/index.php?title=User:Tim.Reckmann action=edit redlink=1",
+   "date": "2014-08-09 18:52:35",
+   "object": "Marcel Schmelzer 2014 crop",
+   "desc": "Marcel Schmelzer 2014",
+   "cats": [
+    "Borussia Dortmund merchandising",
+    "Marcel Schmelzer"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzer2014",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1439 x 1910: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.19,
+     "sharp": 1249,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 207
+    },
+    "face": {
+     "x": 0.20220664143562317,
+     "y": 0.13117937743663788,
+     "w": 0.4132375419139862,
+     "h": 0.31120365858078003,
+     "conf": 0.7791041135787964
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9839,
+     "side": 1416,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marcel Schmelzer (14695953288).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer_(14695953288).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Marcel_Schmelzer_%2814695953288%29.jpg/500px-Marcel_Schmelzer_%2814695953288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1556,
+    "h": 2334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Marcel_Schmelzer_%2814695953288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2014-08-09 18:52",
+   "object": "Marcel Schmelzer (14695953288)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" http://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marcel Schmelzer",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzer14695953288",
+   "photoNumber": "14695953288",
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1556 x 2334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -22,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.192,
+     "sharp": 1254,
+     "quality": null,
+     "lum": 162,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 191
+    },
+    "face": {
+     "x": 0.22234532237052917,
+     "y": 0.14765699207782745,
+     "w": 0.38224658370018005,
+     "h": 0.2548454999923706,
+     "conf": 0.9019132852554321
+    },
+    "crop": {
+     "x": 0.0305,
+     "y": 0,
+     "s": 0.9101,
+     "side": 1416,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Marcel Schmelzer (14902434453).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer_(14902434453).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Marcel_Schmelzer_%2814902434453%29.jpg/500px-Marcel_Schmelzer_%2814902434453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2405,
+    "h": 3608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Marcel_Schmelzer_%2814902434453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2014-08-09 17:56",
+   "object": "Marcel Schmelzer (14902434453)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" http://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marcel Schmelzer",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzer14902434453",
+   "photoNumber": "14902434453",
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2405 x 3608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.612,
+     "sharp": 1445,
+     "quality": null,
+     "lum": 186,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.12919649481773376,
+     "y": 0.19100797176361084,
+     "w": 0.37290748953819275,
+     "h": 0.24869346618652344,
+     "conf": 0.8685196042060852
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Schmelzer 2013.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:Schmelzer_2013.tif",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Schmelzer_2013.tif/lossy-page1-330px-Schmelzer_2013.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 448,
+    "h": 807,
+    "original": true
+   },
+   "original": {
+    "w": 448,
+    "h": 807,
+    "mime": "image/tiff",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Schmelzer_2013.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Eastfrisian",
+   "date": "2013-08-03",
+   "object": "Schmelzer 2013",
+   "desc": "Marcel Schmelzer during a match in Wilhelmshaven 2013",
+   "cats": [
+    "Marcel Schmelzer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "schmelzer2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "448 x 807: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Marcel Schmelzer Premiere Volltreffer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer_Premiere_Volltreffer.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Marcel_Schmelzer_Premiere_Volltreffer.jpg/500px-Marcel_Schmelzer_Premiere_Volltreffer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 3632,
+    "h": 5456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Marcel_Schmelzer_Premiere_Volltreffer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2016-09-29 18:18:51",
+   "object": "Marcel Schmelzer Premiere Volltreffer",
+   "desc": "Marcel Schmelzer bei der Premiere des Sat.1 Filmes \"Volltreffer\", am 29.9.16, in Dortmund.",
+   "cats": [
+    "Marcel Schmelzer",
+    "Volltreffer - Premiere"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzerpremierevolltreffer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3632 x 5456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 605,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 191
+    },
+    "face": {
+     "x": 0.16457849740982056,
+     "y": 0.2335902601480484,
+     "w": 0.38293546438217163,
+     "h": 0.254923939704895,
+     "conf": 0.9626725316047668
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0257,
+     "s": 0.9118,
+     "side": 3311,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "Marcel Schmelzer, Germany national football team (02).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer,_Germany_national_football_team_(02).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Marcel_Schmelzer%2C_Germany_national_football_team_%2802%29.jpg/500px-Marcel_Schmelzer%2C_Germany_national_football_team_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Marcel_Schmelzer%2C_Germany_national_football_team_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 10:39, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Marcel Schmelzer, Germany national football team (02)",
+   "desc": "Marcel Schmelzer ( Borussia Dortmund ), german national football team",
+   "cats": [
+    "Marcel Schmelzer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzergermanynationalfootballteam02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.328,
+     "sharp": 1164,
+     "quality": null,
+     "lum": 162,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 234
+    },
+    "face": {
+     "x": 0.11498689651489258,
+     "y": 0.20126043260097504,
+     "w": 0.4688233733177185,
+     "h": 0.31253206729888916,
+     "conf": 0.9147761464118958
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Marcel Schmelzer, Germany national football team (03).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer,_Germany_national_football_team_(03).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Marcel_Schmelzer%2C_Germany_national_football_team_%2803%29.jpg/500px-Marcel_Schmelzer%2C_Germany_national_football_team_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Marcel_Schmelzer%2C_Germany_national_football_team_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 10:39, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Marcel Schmelzer, Germany national football team (03)",
+   "desc": "Marcel Schmelzer ( Borussia Dortmund ), german national football team",
+   "cats": [
+    "Marcel Schmelzer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzergermanynationalfootballteam03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -51,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.579,
+     "sharp": 382,
+     "quality": null,
+     "lum": 131,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.5363173484802246,
+     "y": 0.14763912558555603,
+     "w": 0.13080132007598877,
+     "h": 0.08721387386322021,
+     "conf": 0.7665916085243225
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Marcel Schmelzer (15769548944).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer_(15769548944).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Marcel_Schmelzer_%2815769548944%29.jpg/500px-Marcel_Schmelzer_%2815769548944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2272,
+    "h": 3408,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Marcel_Schmelzer_%2815769548944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2015-01-24 16:33",
+   "object": "Marcel Schmelzer (15769548944)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" http://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marcel Schmelzer",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzer15769548944",
+   "photoNumber": "15769548944",
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2272 x 3408: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.029,
+     "sharp": 36,
+     "quality": null,
+     "lum": 94,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.3537876009941101,
+     "y": 0.20027212798595428,
+     "w": 0.09855324029922485,
+     "h": 0.0656750351190567,
+     "conf": 0.9259000420570374
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Marcel Schmelzer, Germany national football team (04).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer,_Germany_national_football_team_(04).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Marcel_Schmelzer%2C_Germany_national_football_team_%2804%29.jpg/500px-Marcel_Schmelzer%2C_Germany_national_football_team_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Marcel_Schmelzer%2C_Germany_national_football_team_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 10:39, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Marcel Schmelzer, Germany national football team (04)",
+   "desc": "Marcel Schmelzer ( Borussia Dortmund ), german national football team",
+   "cats": [
+    "Marcel Schmelzer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzergermanynationalfootballteam04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.477,
+     "sharp": 265,
+     "quality": null,
+     "lum": 128,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.3884677290916443,
+     "y": 0.10916712880134583,
+     "w": 0.11303597688674927,
+     "h": 0.07536599040031433,
+     "conf": 0.844961404800415
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Marcel Schmelzer (16390959412).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer_(16390959412).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Marcel_Schmelzer_%2816390959412%29.jpg/500px-Marcel_Schmelzer_%2816390959412%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2158,
+    "h": 3238,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Marcel_Schmelzer_%2816390959412%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tim Reckmann from Hamm, Deutschland",
+   "date": "2015-01-24 16:32",
+   "object": "Marcel Schmelzer (16390959412)",
+   "desc": "Dieses Bild von Tim Reckmann kann frei unter der angegebenen Creative Commons Lizenz genutzt werden. Viele Tausend weitere Fotos findest Du auch auf a href=\" http://www.ccnull.de \" rel=\"noreferrer nofollow\" www.ccnull.de /a . Darüber hinausgehende Lizenzen (z.B. Nutzung ohne Kennzeichnung oder Social Media Nutzung) werden exklusiv auf a href=\" http://www.a59.de \" rel=\"noreferrer nofollow\" www.a59.de /a angeboten.",
+   "cats": [
+    "Marcel Schmelzer",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzer16390959412",
+   "photoNumber": "16390959412",
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2158 x 3238: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.049,
+     "sharp": 87,
+     "quality": null,
+     "lum": 100,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.36383432149887085,
+     "y": 0.1893468052148819,
+     "w": 0.10048282146453857,
+     "h": 0.06697629392147064,
+     "conf": 0.8461358547210693
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Marcel Schmelzer, Germany national football team (01).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer,_Germany_national_football_team_(01).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Marcel_Schmelzer%2C_Germany_national_football_team_%2801%29.jpg/500px-Marcel_Schmelzer%2C_Germany_national_football_team_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Marcel_Schmelzer%2C_Germany_national_football_team_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 10:38, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Marcel Schmelzer, Germany national football team (01)",
+   "desc": "Marcel Schmelzer ( Borussia Dortmund ), german national football team",
+   "cats": [
+    "Marcel Schmelzer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzergermanynationalfootballteam01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Marcel Schmelzer 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_Schmelzer_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Marcel_Schmelzer_2014.jpg/500px-Marcel_Schmelzer_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3470,
+    "h": 2313,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Marcel_Schmelzer_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Tim.Reckmann",
+   "date": "9 August 2014, 18:52:35 (according to Ex",
+   "object": "Marcel Schmelzer 2014",
+   "desc": "Marcel Schmelzer bei der Mannschaftsvorstellung von Borussia Dortmund am 09.08.2014 im Signal Iduna Park",
+   "cats": [
+    "Marcel Schmelzer",
+    "Photographs by Tim Reckmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzer2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3470 x 2313: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.189,
+     "sharp": 617,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.4411957561969757,
+     "y": 0.1520945429801941,
+     "w": 0.1710195243358612,
+     "h": 0.25681522488594055,
+     "conf": 0.8999199271202087
+    },
+    "crop": {
+     "x": 0.3534,
+     "y": 0,
+     "s": 0.4072,
+     "side": 1413,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 4
+   }
+  },
+  {
+   "order": 13,
+   "file": "Marcel schmelzer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcel_schmelzer.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marcel_schmelzer.jpg/500px-Marcel_schmelzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 589,
+    "h": 778,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Marcel_schmelzer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Pro2",
+   "date": "2011-05-15 14:40:19",
+   "object": "Marcel schmelzer",
+   "desc": "Marcel Schmelzer, Player of Borussia Dortmund, 2011",
+   "cats": [
+    "Marcel Schmelzer",
+    "Players of BV Borussia Dortmund 2010/2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcel Schmelzer"
+    ]
+   ],
+   "photoKey": "marcelschmelzer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcel Schmelzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "589 x 778: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "FC Salzburg gegen Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Borussia_Dortmund_(EL_Achtelfinale_R%C3%BCckspiel_15._M%C3%A4rz_2018)_19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/FC_Salzburg_gegen_Borussia_Dortmund_%28EL_Achtelfinale_R%C3%BCckspiel_15._M%C3%A4rz_2018%29_19.jpg/500px-FC_Salzburg_gegen_Borussia_Dortmund_%28EL_Achtelfinale_R%C3%BCckspiel_15._M%C3%A4rz_2018%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1102,
+    "original": false
+   },
+   "original": {
+    "w": 766,
+    "h": 1689,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/FC_Salzburg_gegen_Borussia_Dortmund_%28EL_Achtelfinale_R%C3%BCckspiel_15._M%C3%A4rz_2018%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-15 21:29:35",
+   "object": "FC Salzburg gegen Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 19",
+   "desc": "Europa League Achtelfinale Rückspiel 15. März 2018",
+   "cats": [
+    "FC Salzburg gegen Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018)",
+    "Marcel Schmelzer"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenborussiadortmundelachtelfinaleruckspiel15marz201819",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "766 x 1689: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-04T16:20:56.373Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q153416 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 16
+  },
+  "added": 1,
+  "at": "2026-12-04T22:10:57.835Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:24:51.777Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 13,
+  "pass": 4,
+  "clean": 2,
+  "best": "Marcel Schmelzer (14695953288).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:41.538Z"
+ }
+}

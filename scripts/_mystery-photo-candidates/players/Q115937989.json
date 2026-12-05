@@ -1,0 +1,544 @@
+{
+ "id": "Q115937989",
+ "name": "Rayan",
+ "era": "playing now",
+ "rank": 5020,
+ "category": "Rayan Vitor Simplício Rocha",
+ "categoriesOnRecord": [
+  "Rayan Vitor Simplício Rocha"
+ ],
+ "p18": [
+  "Rayan Brazil V Morocco 13 June 2026-142.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rayan Vitor Simplício Rocha"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (01).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (03).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (04).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (07).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (09).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (11).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (12).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Rayan and Ben Gannon-Doak 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rayan Brazil V Morocco 13 June 2026-142.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rayan_Brazil_V_Morocco_13_June_2026-142.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Rayan_Brazil_V_Morocco_13_June_2026-142.jpg/500px-Rayan_Brazil_V_Morocco_13_June_2026-142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Rayan_Brazil_V_Morocco_13_June_2026-142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 18:54:09",
+   "object": "Rayan Brazil V Morocco 13 June 2026-142",
+   "desc": "Rayan during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Rayan Vitor Simplício Rocha",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Rayan Vitor Simplício Rocha"
+    ]
+   ],
+   "photoKey": "rayanbrazilvmorocco13june2026142",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.216,
+     "sharp": 989,
+     "quality": null,
+     "lum": 176,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.2790623903274536,
+     "y": 0.1416541039943695,
+     "w": 0.3348507285118103,
+     "h": 0.22314730286598206,
+     "conf": 0.8760401010513306
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Rayan 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rayan_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rayan_09052026_%281%29.jpg/500px-Rayan_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 993,
+    "original": false
+   },
+   "original": {
+    "w": 1684,
+    "h": 3345,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rayan_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:05:39",
+   "object": "Rayan 09052026 (1)",
+   "desc": "Rayan during the ongoing match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Rayan Vitor Simplício Rocha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rayan Vitor Simplício Rocha"
+    ]
+   ],
+   "photoKey": "rayan090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rayan Vitor Simplício Rocha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1684 x 3345: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.154,
+     "sharp": 124,
+     "quality": null,
+     "lum": 99,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.40870577096939087,
+     "y": 0.09552153944969177,
+     "w": 0.21131891012191772,
+     "h": 0.10643729567527771,
+     "conf": 0.9310375452041626
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Rayan 09052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rayan_09052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Rayan_09052026_%282%29.jpg/500px-Rayan_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 519,
+    "original": false
+   },
+   "original": {
+    "w": 3302,
+    "h": 3429,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Rayan_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:40:32",
+   "object": "Rayan 09052026 (2)",
+   "desc": "Rayan during the match between Fulham and AFC Bournemouth",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Rayan Vitor Simplício Rocha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rayan Vitor Simplício Rocha"
+    ]
+   ],
+   "photoKey": "rayan090520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rayan Vitor Simplício Rocha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3302 x 3429: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.192,
+     "sharp": 404,
+     "quality": null,
+     "lum": 83,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.29849010705947876,
+     "y": 0.17855747044086456,
+     "w": 0.28207892179489136,
+     "h": 0.2717655897140503,
+     "conf": 0.843208372592926
+    },
+    "crop": {
+     "x": 0.1526,
+     "y": 0,
+     "s": 0.6716,
+     "side": 2218,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Rayan 09052026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rayan_09052026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rayan_09052026_%283%29.jpg/500px-Rayan_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 452,
+    "original": false
+   },
+   "original": {
+    "w": 3592,
+    "h": 3245,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Rayan_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:40:37",
+   "object": "Rayan 09052026 (3)",
+   "desc": "Rayan during the match between Fulham and AFC Bournemouth",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Rayan Vitor Simplício Rocha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rayan Vitor Simplício Rocha"
+    ]
+   ],
+   "photoKey": "rayan090520263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rayan Vitor Simplício Rocha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3592 x 3245: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -53,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.51,
+     "sharp": 167,
+     "quality": null,
+     "lum": 127,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 174
+    },
+    "face": {
+     "x": 0.0885717123746872,
+     "y": 0.2434307038784027,
+     "w": 0.34865766763687134,
+     "h": 0.3857855498790741,
+     "conf": 0.7595953345298767
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Rayan 2026.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Rayan_2026.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Rayan_2026.png/500px-Rayan_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 592,
+    "original": false
+   },
+   "original": {
+    "w": 545,
+    "h": 645,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Rayan_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "AFC Bournemouth",
+   "date": "2026-01-27",
+   "object": "Rayan 2026",
+   "desc": "Rayan with Bournemouth in 2026",
+   "cats": [
+    "Rayan Vitor Simplício Rocha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rayan Vitor Simplício Rocha"
+    ]
+   ],
+   "photoKey": "rayan2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rayan Vitor Simplício Rocha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "545 x 645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.143,
+     "sharp": 383,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 202
+    },
+    "face": {
+     "x": 0.2283712923526764,
+     "y": 0.14575369656085968,
+     "w": 0.4031907021999359,
+     "h": 0.3405228853225708,
+     "conf": 0.8908788561820984
+    },
+    "crop": {
+     "x": 0.0078,
+     "y": 0,
+     "s": 0.96,
+     "side": 523,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:54:56.786Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:36:50.464Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 2,
+  "clean": 0,
+  "best": "Rayan 09052026 (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rayan\" filetype:bitmap filew:>499",
+   "\"rayan vitor simplicio rocha\" filetype:bitmap filew:>499"
+  ],
+  "found": 208,
+  "removed": {
+   "file name: another player's whole name": 11,
+   "file name: another player's last name": 57,
+   "file name: a joining word": 15,
+   "already in his list, or already set aside there": 13,
+   "art, by its name": 4,
+   "shown for another player": 7,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 48,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 21,
+   "under 400 px, or very wide": 26,
+   "outside his category: no football word in its categories or text": 1,
+   "art, by its text or categories": 2,
+   "outside his category: no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:24:11.334Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 19,
+  "removed": {
+   "file name: another player's whole name": 8,
+   "already in his list, or already set aside there": 1,
+   "not a picture": 2,
+   "under 400 px, or very wide": 5,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:14.273Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 13,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:49:54.140Z",
+  "sharpFloor": 600
+ }
+}

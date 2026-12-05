@@ -1,0 +1,241 @@
+{
+ "id": "Q26704596",
+ "name": "Maxime Lopez",
+ "era": "playing now",
+ "rank": 7982,
+ "category": "Maxime Lopez",
+ "categoriesOnRecord": [
+  "Maxime Lopez"
+ ],
+ "p18": [
+  "Maxime Lopez 2017.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maxime Lopez"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Maxime Lopez 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxime_Lopez_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Maxime_Lopez_2017.jpg/500px-Maxime_Lopez_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 904,
+    "original": false
+   },
+   "original": {
+    "w": 1057,
+    "h": 1911,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Maxime_Lopez_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-28 19:04:53",
+   "object": "Maxime Lopez 2017",
+   "desc": "UEFA Euroleague group stage matchday 2",
+   "cats": [
+    "FC Salzburg gegen Olympique Marseille (28. September 2017)",
+    "Maxime Lopez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Maxime Lopez"
+    ]
+   ],
+   "photoKey": "maximelopez2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1057 x 1911: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.281,
+     "sharp": 110,
+     "quality": null,
+     "lum": 86,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.43775227665901184,
+     "y": 0.07169679552316666,
+     "w": 0.1525951325893402,
+     "h": 0.0843830481171608,
+     "conf": 0.8741706609725952
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "FC Salzburg gegen Olympique Marseille (28. September 2017) 36.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Olympique_Marseille_(28._September_2017)_36.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/FC_Salzburg_gegen_Olympique_Marseille_%2828._September_2017%29_36.jpg/500px-FC_Salzburg_gegen_Olympique_Marseille_%2828._September_2017%29_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 469,
+    "original": false
+   },
+   "original": {
+    "w": 2193,
+    "h": 2058,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/FC_Salzburg_gegen_Olympique_Marseille_%2828._September_2017%29_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-28 19:04:53",
+   "object": "FC Salzburg gegen Olympique Marseille (28. September 2017) 36",
+   "desc": "UEFA Euroleague group stage matchday 2",
+   "cats": [
+    "FC Salzburg gegen Olympique Marseille (28. September 2017)",
+    "Ivan Bebek",
+    "Maxime Lopez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenolympiquemarseille28september201736",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2193 x 2058: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:42:20.120Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"maxime lopez\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T07:26:21.157Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:43:06.938Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 1,
+   "under 400 px, or very wide": 5,
+   "also in another person's category": 6,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:24:35.085Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q26704596 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T23:20:04.196Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:50:20.758Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

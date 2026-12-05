@@ -1,0 +1,215 @@
+{
+ "id": "Q215952",
+ "name": "Emerson",
+ "era": "stopped in 2015 or later",
+ "rank": 1187,
+ "category": "Emerson Ferreira da Rosa",
+ "categoriesOnRecord": [
+  "Emerson Ferreira da Rosa"
+ ],
+ "p18": [
+  "Emerson 2005.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emerson Ferreira da Rosa"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Edgar Davids and Emerson during WC 1998 semifinal Netherlands vs Brazil.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emerson Ferreira da Rosa.png",
+   "another player's last name",
+   "ferreira"
+  ]
+ ],
+ "doubts": [
+  [
+   "Emerson 2005.jpg",
+   "description: another player's last name",
+   "ferreira"
+  ],
+  [
+   "Emerson 2012 FIFA Club World Cup (cropped).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Emerson Sheik\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "EmersonACMilan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EmersonACMilan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/EmersonACMilan.jpg/500px-EmersonACMilan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/EmersonACMilan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bhhardinge",
+   "date": "2008-11-27",
+   "object": "EmersonACMilan",
+   "desc": "Emerson of A.C. Milan at Portsmouth",
+   "cats": [
+    "Emerson Ferreira da Rosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emerson Ferreira da Rosa"
+    ]
+   ],
+   "photoKey": "emersonacmilan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emerson Ferreira da Rosa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:17:50.134Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:12:51.835Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q215952 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:07:22.899Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"emerson\" filetype:bitmap filew:>499",
+   "\"emerson ferreira da rosa\" filetype:bitmap filew:>499"
+  ],
+  "found": 201,
+  "removed": {
+   "file name: another player's last name": 44,
+   "file name: a joining word": 19,
+   "file name: another player's whole name": 2,
+   "art, by its name": 2,
+   "file name: its name is about a club or a place, not him": 3,
+   "already in his list, or already set aside there": 2,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 61,
+   "outside his category: his whole name not in its file name or title": 32,
+   "art, by its text or categories": 10,
+   "outside his category: no football word in its categories or text": 2,
+   "licence or author": 11,
+   "under 400 px, or very wide": 11,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:22:37.554Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 19,
+  "removed": {
+   "file name: another player's last name": 2,
+   "file name: a joining word": 4,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 10,
+   "also in another person's category": 1,
+   "outside his category: no football word in its categories or text": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:25.597Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "no standard-width thumbnail": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:27.135Z"
+ }
+}

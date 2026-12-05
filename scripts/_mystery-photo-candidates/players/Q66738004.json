@@ -1,0 +1,293 @@
+{
+ "id": "Q66738004",
+ "name": "Fábio Silva",
+ "era": "playing now",
+ "rank": 5741,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Fabio Silva (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fabio Silva (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Fabio_Silva_%28cropped%29.jpg/500px-Fabio_Silva_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1002,
+    "original": false
+   },
+   "original": {
+    "w": 1285,
+    "h": 2576,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Fabio_Silva_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bex Walton",
+   "date": "2021-08-07 12:34:40",
+   "object": "Fabio Silva (cropped)",
+   "desc": "Wolves vs Celta Vigo, preseason friendly, 7/8/21",
+   "cats": [
+    "Men of Portugal",
+    "Players of Wolverhampton Wanderers F.C.",
+    "Wolverhampton Wanderers v Celta Vigo, 7 August 2021"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "fabiosilva",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1285 x 2576: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.224,
+     "sharp": 325,
+     "quality": null,
+     "lum": 92,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.3453701138496399,
+     "y": 0.09539753198623657,
+     "w": 0.20294702053070068,
+     "h": 0.10128724575042725,
+     "conf": 0.8549807667732239
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Fabio Silva (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Fabio_Silva_%282%29.jpg/500px-Fabio_Silva_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 728,
+    "original": false
+   },
+   "original": {
+    "w": 1141,
+    "h": 1661,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Fabio_Silva_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bex Walton",
+   "date": "2021-08-07 12:34:40",
+   "object": "Fabio Silva (2)",
+   "desc": "Wolves vs Celta Vigo, preseason friendly, 7/8/21",
+   "cats": [
+    "Players of Wolverhampton Wanderers F.C.",
+    "Wolverhampton Wanderers v Celta Vigo, 7 August 2021"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "fabiosilva2",
+   "photoNumber": null,
+   "query": "fabio silva",
+   "passed": [
+    "found by a search of all of Commons for \"fabio silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1141 x 1661: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.223,
+     "sharp": 210,
+     "quality": null,
+     "lum": 80,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.37254002690315247,
+     "y": 0.14853635430335999,
+     "w": 0.20755967497825623,
+     "h": 0.14253848791122437,
+     "conf": 0.8930006623268127
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Fabio Silva (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fabio_Silva_%283%29.jpg/500px-Fabio_Silva_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1182,
+    "h": 1577,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Fabio_Silva_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bex Walton",
+   "date": "2021-08-07 12:34:40",
+   "object": "Fabio Silva (3)",
+   "desc": "Wolves vs Celta Vigo, preseason friendly, 7/8/21",
+   "cats": [
+    "Players of Wolverhampton Wanderers F.C.",
+    "Wolverhampton Wanderers v Celta Vigo, 7 August 2021"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "fabiosilva3",
+   "photoNumber": null,
+   "query": "fabio silva",
+   "passed": [
+    "found by a search of all of Commons for \"fabio silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1182 x 1577: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.206,
+     "sharp": 215,
+     "quality": null,
+     "lum": 80,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.3744608163833618,
+     "y": 0.13509789109230042,
+     "w": 0.19928693771362305,
+     "h": 0.14941012859344482,
+     "conf": 0.9128612875938416
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:58:02.768Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fabio silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 4,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T06:28:53.031Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:09:35.164Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:30.649Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q66738004 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:58:52.326Z"
+ }
+}

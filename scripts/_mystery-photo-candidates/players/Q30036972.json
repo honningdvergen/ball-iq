@@ -1,0 +1,492 @@
+{
+ "id": "Q30036972",
+ "name": "Pedro Neto",
+ "era": "playing now",
+ "rank": 2501,
+ "category": "Pedro Neto",
+ "categoriesOnRecord": [
+  "Pedro Neto"
+ ],
+ "p18": [
+  "Pedro Neto Croatia v Portugal 2 July 2026-113.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's whole name": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pedro Neto"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Eduard Spertsyan and Rúben Dias 2236 (Pedro Neto).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Eduard Spertsyan and Rúben Dias 2236.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "F20250713AH-3842 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1186 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1199 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1236 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pedro Neto (cropped) WWFC vs Brighton & Hove Albion 4.3.2022 (1) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pedro Neto (cropped) WWFC vs Brighton & Hove Albion 4.3.2022 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pedro Neto watching from the Billy Wright stand.jpg",
+   "another player's whole name",
+   "billy wright"
+  ],
+  [
+   "WWFC vs Brighton & Hove Albion 4.3.2022 (1).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Pedro Neto USMNT v Portugal Mar 31 2026-48 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Pedro Neto USMNT v Portugal Mar 31 2026-48.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pedro Neto Croatia v Portugal 2 July 2026-113.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg/500px-Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pedro_Neto_Croatia_v_Portugal_2_July_2026-113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:19:57",
+   "object": "Pedro Neto Croatia v Portugal 2 July 2026-113",
+   "desc": "Pedro Neto during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Pedro Neto",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pedro Neto"
+    ]
+   ],
+   "photoKey": "pedronetocroatiavportugal2july2026113",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.332,
+     "sharp": 1469,
+     "quality": null,
+     "lum": 63,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 164
+    },
+    "face": {
+     "x": 0.42728936672210693,
+     "y": 0.18508613109588623,
+     "w": 0.3276846408843994,
+     "h": 0.218488872051239,
+     "conf": 0.6994206309318542
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Pedro Neto 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Neto_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Pedro_Neto_20042025_%281%29.jpg/500px-Pedro_Neto_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 828,
+    "original": false
+   },
+   "original": {
+    "w": 1021,
+    "h": 1690,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Pedro_Neto_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:33:53",
+   "object": "Pedro Neto 20042025 (1)",
+   "desc": "Pedro Neto arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Pedro Neto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pedro Neto"
+    ]
+   ],
+   "photoKey": "pedroneto200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pedro Neto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1021 x 1690: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Pedro Neto Croatia v Portugal 2 July 2026-001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pedro_Neto_Croatia_v_Portugal_2_July_2026-001.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pedro_Neto_Croatia_v_Portugal_2_July_2026-001.jpg/500px-Pedro_Neto_Croatia_v_Portugal_2_July_2026-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Pedro_Neto_Croatia_v_Portugal_2_July_2026-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:15:52",
+   "object": "Pedro Neto Croatia v Portugal 2 July 2026-001",
+   "desc": "Pedro Neto during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Pedro Neto",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pedro Neto"
+    ]
+   ],
+   "photoKey": "pedronetocroatiavportugal2july2026001",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pedro Neto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.364,
+     "sharp": 2290,
+     "quality": null,
+     "lum": 100,
+     "pitch": -12,
+     "faces": 1,
+     "facePx": 147
+    },
+    "face": {
+     "x": 0.27386778593063354,
+     "y": 0.12524299323558807,
+     "w": 0.2934560775756836,
+     "h": 0.1956309825181961,
+     "conf": 0.7877954244613647
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:21:04.077Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:24:09.789Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pedro neto\" filetype:bitmap filew:>499"
+  ],
+  "found": 66,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "file name: a joining word": 17,
+   "art, by its name": 1,
+   "file name: another player's last name": 1,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 26,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T05:52:10.439Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:03.710Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 29,
+  "removed": {
+   "already in his lists": 16,
+   "also in another person's category": 12,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:36:19.926Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "the same photograph twice": 1
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Pedro Neto USMNT v Portugal Mar 31 2026-48 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pedro_Neto_USMNT_v_Portugal_Mar_31_2026-48_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Pedro_Neto_USMNT_v_Portugal_Mar_31_2026-48_%28cropped%29.jpg/500px-Pedro_Neto_USMNT_v_Portugal_Mar_31_2026-48_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 716,
+     "original": false
+    },
+    "original": {
+     "w": 2746,
+     "h": 3935,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Pedro_Neto_USMNT_v_Portugal_Mar_31_2026-48_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "date": "2026-03-31 19:02:05",
+    "object": "Pedro Neto USMNT v Portugal Mar 31 2026-48 (cropped)",
+    "desc": "Pedro Neto during USMNT v Portugal on March 31, 2026",
+    "cats": [
+     "Pedro Neto",
+     "United States v Portugal, 31 March 2026"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "pedronetousmntvportugalmar31202648",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (march); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "2746 x 3935: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 0,
+      "roll": -4,
+      "eyes": 2,
+      "noseOffset": 0.015,
+      "sharp": 1345,
+      "quality": null,
+      "lum": 101,
+      "faceShare": 0.528,
+      "pitch": 2,
+      "faces": 1,
+      "facePx": 264
+     },
+     "face": {
+      "x": 0.2323438972234726,
+      "y": 0.21280378103256226,
+      "w": 0.5277511477470398,
+      "h": 0.3687189817428589,
+      "conf": 0.86366206407547
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0022,
+      "s": 1,
+      "side": 2746,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 94,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (march)"
+   }
+  ],
+  "at": "2026-12-04T11:25:45.485Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q30036972 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T20:19:42.526Z"
+ }
+}

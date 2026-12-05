@@ -1,0 +1,136 @@
+{
+ "id": "Q14375620",
+ "name": "Zakaria Bakkali",
+ "era": "playing now",
+ "rank": 5841,
+ "category": "Zakaria Bakkali",
+ "categoriesOnRecord": [
+  "Zakaria Bakkali"
+ ],
+ "p18": [
+  "Zakaria Bakkali.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zakaria Bakkali"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:58:48.797Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:42:28.399Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"zakaria bakkali\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:29:32.966Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:36.715Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "also in another person's category": 4,
+   "description: another player's last name": 1,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:54:50.204Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Audi quattro-Cup (11-07-2015) 36.JPG",
+   "depicts: description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Audi quattro-Cup (11. Juli 2015) 45.JPG",
+   "depicts: also in a category of another player (\"Santi Mina\")",
+   ""
+  ],
+  [
+   "Audi quattro-Cup (11-07-2015) 39.JPG",
+   "depicts: also in a category of another player (\"Nuno Espírito Santo\")",
+   ""
+  ],
+  [
+   "Audi quattro-Cup (11. Juli 2015) 46.JPG",
+   "depicts: also in a category of another player (\"Santi Mina\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q14375620 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "description: another player's last name": 1,
+   "also in another person's category": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:59:31.219Z"
+ }
+}

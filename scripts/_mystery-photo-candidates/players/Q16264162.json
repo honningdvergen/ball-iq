@@ -1,0 +1,480 @@
+{
+ "id": "Q16264162",
+ "name": "Yōsuke Ideguchi",
+ "era": "playing now",
+ "rank": 1731,
+ "category": "Yosuke Ideguchi",
+ "categoriesOnRecord": [
+  "Yosuke Ideguchi"
+ ],
+ "p18": [
+  "Yosuke Ideguchi (37340172202) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "shown for another player": 1,
+  "his whole name is not in its name or description": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yosuke Ideguchi"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Genta Miura Gamba Osaka 2017.jpg",
+   "another player's whole name",
+   "genta miura"
+  ],
+  [
+   "Shun Nagasawa 2017 (1).jpg",
+   "another player's whole name",
+   "shun nagasawa"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yosuke Ideguchi (37340172202) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yosuke_Ideguchi_(37340172202)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Yosuke_Ideguchi_%2837340172202%29_%28cropped%29.jpg/500px-Yosuke_Ideguchi_%2837340172202%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1514,
+    "h": 2021,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Yosuke_Ideguchi_%2837340172202%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2017-09-09 19:48",
+   "object": "Yosuke Ideguchi (37340172202) (cropped)",
+   "desc": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-41.jpg",
+   "cats": [
+    "Gamba Osaka vs Vissel Kobe, 9 September 2017",
+    "Yosuke Ideguchi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yosuke Ideguchi"
+    ]
+   ],
+   "photoKey": "yosukeideguchi37340172202",
+   "photoNumber": "37340172202",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1514 x 2021: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 389,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.42623233795166016,
+     "y": 0.06321963667869568,
+     "w": 0.13889819383621216,
+     "h": 0.10411997139453888,
+     "conf": 0.8750079870223999
+    },
+    "crop": {
+     "x": 0.3433,
+     "y": 0,
+     "s": 0.3307,
+     "side": 501,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-25 (36661279284).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-25_(36661279284).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-25_%2836661279284%29.jpg/500px-%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-25_%2836661279284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 4240,
+    "h": 2832,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-25_%2836661279284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2017-09-09 19:08",
+   "object": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-25 (36661279284)",
+   "desc": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-25.jpg",
+   "cats": [
+    "Association football officials",
+    "Corner kick",
+    "Gamba Osaka vs Vissel Kobe, 9 September 2017",
+    "Placing (verb)",
+    "Yosuke Ideguchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "j120171725gvs2536661279284",
+   "photoNumber": "36661279284",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4240 x 2832: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-26 (37113723300).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-26_(37113723300).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-26_%2837113723300%29.jpg/500px-%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-26_%2837113723300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 4240,
+    "h": 2832,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-26_%2837113723300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2017-09-09 19:08",
+   "object": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-26 (37113723300)",
+   "desc": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-26.jpg",
+   "cats": [
+    "Gamba Osaka vs Vissel Kobe, 9 September 2017",
+    "Yosuke Ideguchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "j120171725gvs2637113723300",
+   "photoNumber": "37113723300",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4240 x 2832: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-41 (37340172202).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-41_(37340172202).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-41_%2837340172202%29.jpg/500px-%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-41_%2837340172202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 4240,
+    "h": 2832,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-41_%2837340172202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2017-09-09 19:48",
+   "object": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-41 (37340172202)",
+   "desc": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-41.jpg",
+   "cats": [
+    "Gamba Osaka vs Vissel Kobe, 9 September 2017",
+    "Yosuke Ideguchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "j120171725gvs4137340172202",
+   "photoNumber": "37340172202",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4240 x 2832: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Yosuke Ideguchi 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yosuke_Ideguchi_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Yosuke_Ideguchi_2016.jpg/500px-Yosuke_Ideguchi_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 699,
+    "h": 1049,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Yosuke_Ideguchi_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2016-10-15 16:07",
+   "object": "Yosuke Ideguchi 2016",
+   "desc": "2016JリーグYBCルヴァンカップ決勝-63.jpg",
+   "cats": [
+    "2016 J.League Cup"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "yosukeideguchi2016",
+   "photoNumber": null,
+   "query": "yosuke ideguchi",
+   "passed": [
+    "found by a search of all of Commons for \"yosuke ideguchi\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "699 x 1049: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.276,
+     "sharp": 277,
+     "quality": null,
+     "lum": 82,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.528913140296936,
+     "y": 0.07639063149690628,
+     "w": 0.13089865446090698,
+     "h": 0.08722511678934097,
+     "conf": 0.8620227575302124
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:44:44.840Z",
+ "doubts": [
+  [
+   "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-28 (36661286624).jpg",
+   "depicts: also in a category of another player (\"Lukas Podolski in 2017\")",
+   ""
+  ],
+  [
+   "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-27 (37113729270).jpg",
+   "depicts: also in a category of another player (\"Lukas Podolski in 2017\")",
+   ""
+  ],
+  [
+   "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-29 (36661288694).jpg",
+   "depicts: also in a category of another player (\"Lukas Podolski in 2017\")",
+   ""
+  ],
+  [
+   "Yosuke Ideguchi 2026.jpg",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16264162 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "it depicts another player too": 5,
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 3
+  },
+  "added": 3,
+  "at": "2026-12-04T22:41:20.052Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yosuke ideguchi\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 7,
+   "description: another player's last name": 1
+  },
+  "added": 1,
+  "at": "2026-12-05T02:00:02.624Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T02:27:45.469Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 1,
+  "best": "Yosuke Ideguchi (37340172202) (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:18.560Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "already in his lists": 9,
+   "shown for another player": 1,
+   "also in another person's category": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:15:17.992Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:39:01.888Z"
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "id": "Q26251403",
+ "name": "James Justin",
+ "era": "playing now",
+ "rank": 5659,
+ "category": "James Justin",
+ "categoriesOnRecord": [
+  "James Justin"
+ ],
+ "p18": [
+  "James Justin 2022.jpg",
+  "James Justin 24082024.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "James Justin"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Fulham vs Leicester City 24082024.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Noah Okafor and James Justin 3092025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "James Justin 2022.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Leicester City, 2 April 2022 (21).jpg",
+   "depicts: also in a category of another player (\"Raphaël Varane in 2022\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "James Justin 24082024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Justin_24082024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/James_Justin_24082024.jpg/500px-James_Justin_24082024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 951,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 1170,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/James_Justin_24082024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 13:38:54",
+   "object": "James Justin 24082024",
+   "desc": "James Justin arrives at the stadium prior to the Premier League match between Fulham FC and Leicester City FC at Craven Cottag",
+   "cats": [
+    "Fulham vs Leicester City, 24 August 2024",
+    "James Justin",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "James Justin"
+    ]
+   ],
+   "photoKey": "jamesjustin24082024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "615 x 1170: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.208,
+     "sharp": 401,
+     "quality": null,
+     "lum": 139,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.24600911140441895,
+     "y": 0.3103649318218231,
+     "w": 0.3245695233345032,
+     "h": 0.1706879734992981,
+     "conf": 0.8639863729476929
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "James Justin 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:James_Justin_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/James_Justin_13092025_%281%29.jpg/500px-James_Justin_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 851,
+    "original": false
+   },
+   "original": {
+    "w": 1310,
+    "h": 2230,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/James_Justin_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:50:26",
+   "object": "James Justin 13092025 (1)",
+   "desc": "James Justin arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "James Justin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "James Justin"
+    ]
+   ],
+   "photoKey": "jamesjustin130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"James Justin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1310 x 2230: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.153,
+     "sharp": 99,
+     "quality": null,
+     "lum": 84,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.572921097278595,
+     "y": 0.18390287458896637,
+     "w": 0.13160192966461182,
+     "h": 0.07733120024204254,
+     "conf": 0.7816574573516846
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:57:18.759Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:40:38.252Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"james justin\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "art, by its text or categories": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:27:52.979Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:22.996Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 5,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:52:06.136Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:30:43.739Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q26251403 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:58:23.203Z"
+ }
+}

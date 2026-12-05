@@ -1,0 +1,416 @@
+{
+ "id": "Q310571",
+ "name": "Valeri Karpin",
+ "era": "everyone else",
+ "rank": 1795,
+ "category": "Valery Karpin",
+ "categoriesOnRecord": [
+  "Valery Karpin"
+ ],
+ "p18": [
+  "Valery Karpin in Rostov.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 8,
+  "not a picture": 1,
+  "his whole name is not in its name or description": 2,
+  "description: another player's last name": 15,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Valery Karpin"
+   ],
+   "files": 30,
+   "skipped": [
+    [
+     "Karpin Galicia",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Valery Karpin 2013.jpg",
+   "another player's last name",
+   "valery"
+  ],
+  [
+   "Valery Karpin 2018.jpg",
+   "another player's last name",
+   "valery"
+  ],
+  [
+   "Valery Karpin 2021.jpg",
+   "another player's last name",
+   "valery"
+  ],
+  [
+   "Valery Karpin 2022.jpg",
+   "another player's last name",
+   "valery"
+  ],
+  [
+   "Valery Karpin in 2022.jpg",
+   "another player's last name",
+   "valery"
+  ],
+  [
+   "Valery Karpin in Rostov.jpg",
+   "another player's last name",
+   "valery"
+  ],
+  [
+   "Valery Karpin Rostov.jpg",
+   "another player's last name",
+   "valery"
+  ],
+  [
+   "Valery Karpin.jpg",
+   "another player's last name",
+   "valery"
+  ]
+ ],
+ "doubts": [
+  [
+   "Karpin.JPG",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rosrov-Rubin 18 (10).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rosrov-Rubin 18 (12).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rosrov-Rubin 18 (13).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rostov-DM18 (14).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rostov-DM18 (19).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rostov-DM18 (20).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rostov-KS (13).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rostov-KS (8).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rostov-Ufa18 (1).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Rostov-Ufa18 (17).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Spar-Cska (17).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Spar-Cska (9).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Spartak-Volga (18).jpg",
+   "description: another player's last name",
+   "valery"
+  ],
+  [
+   "Xncnzjx.JPG",
+   "description: another player's last name",
+   "valery"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Valeri Karpin 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valeri_Karpin_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Valeri_Karpin_2018.jpg/500px-Valeri_Karpin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 459,
+    "original": false
+   },
+   "original": {
+    "w": 1159,
+    "h": 1064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Valeri_Karpin_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-03-11",
+   "object": "Valeri Karpin 2018",
+   "desc": "Valeri Karpin coaching FC Rostov in a game against FC Zenit St. Petersburg.",
+   "cats": [
+    "Valery Karpin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Valery Karpin"
+    ]
+   ],
+   "photoKey": "valerikarpin2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Valery Karpin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1159 x 1064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.015,
+     "sharp": 1548,
+     "quality": null,
+     "lum": 122,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 244
+    },
+    "face": {
+     "x": 0.26117047667503357,
+     "y": 0.13991907238960266,
+     "w": 0.487692266702652,
+     "h": 0.5312685966491699,
+     "conf": 0.8813891410827637
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Valeri Karpin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valeri_Karpin.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Valeri_Karpin.jpg/500px-Valeri_Karpin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 530,
+    "original": false
+   },
+   "original": {
+    "w": 687,
+    "h": 728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Valeri_Karpin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Шорох Сергей",
+   "date": "2010",
+   "object": "Valeri Karpin",
+   "desc": "Valeri Karpin",
+   "cats": [
+    "Valery Karpin"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Valery Karpin"
+    ]
+   ],
+   "photoKey": "valerikarpin",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Valery Karpin\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "687 x 728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.014,
+     "sharp": 1687,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 132
+    },
+    "face": {
+     "x": 0.40450793504714966,
+     "y": 0.1895337700843811,
+     "w": 0.2638666033744812,
+     "h": 0.2489672303199768,
+     "conf": 0.8358983993530273
+    },
+    "crop": {
+     "x": 0.2153,
+     "y": 0,
+     "s": 0.6283,
+     "side": 432,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:48:06.981Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:47:12.025Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Valeri Karpin.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q310571 filetype:bitmap filew:>499",
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:46:54.109Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"valeri karpin\" filetype:bitmap filew:>499",
+   "\"valery karpin\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:05:02.644Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:41.721Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 30,
+  "removed": {
+   "already in his lists": 25,
+   "not a picture": 1,
+   "dated outside his playing years ±1": 3,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:17:42.022Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 15,
+  "removed": {
+   "his whole name is not in its file name": 15
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:39:55.225Z"
+ }
+}

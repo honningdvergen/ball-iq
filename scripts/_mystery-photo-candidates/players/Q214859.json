@@ -1,0 +1,439 @@
+{
+ "id": "Q214859",
+ "name": "Yasuhito Endo",
+ "era": "stopped in 2015 or later",
+ "rank": 279,
+ "category": "Yasuhito Endo",
+ "categoriesOnRecord": [
+  "Yasuhito Endo"
+ ],
+ "p18": [
+  "Yasuhito Endō against Bahrain June 22 2008.png"
+ ],
+ "removed": {
+  "file name: another player's whole name": 4,
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "his whole name is not in its name or description": 8,
+  "licence or author": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yasuhito Endo"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Douglas Maradona Campos Dangui - Michihiro Yasuda.jpg",
+   "another player's whole name",
+   "michihiro yasuda"
+  ],
+  [
+   "Hideo Hashimoto - Kazumichi Takagi - Takuya Takei.jpg",
+   "another player's whole name",
+   "hideo hashimoto"
+  ],
+  [
+   "Hiroki Ito - Juninho.jpg",
+   "another player's whole name",
+   "hiroki ito"
+  ],
+  [
+   "Japan national team anthem vs Paraguay.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tomonobu Yokoyama - Takanobu Komiyama.jpg",
+   "another player's whole name",
+   "tomonobu yokoyama"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yasuhito Endo - 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuhito_Endo_-_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Yasuhito_Endo_-_2011.jpg/500px-Yasuhito_Endo_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 477,
+    "original": false
+   },
+   "original": {
+    "w": 2409,
+    "h": 2297,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Yasuhito_Endo_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2011-07-10 19:41",
+   "object": "Yasuhito Endo - 2011",
+   "desc": "Yasuhito Endo from 2011.07.10 Omiya Ardija 2-3 Gamba Osaka_160",
+   "cats": [
+    "Omiya Ardija vs Gamba Osaka 10th July 2011",
+    "Yasuhito Endo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuhito Endo"
+    ]
+   ],
+   "photoKey": "yasuhitoendo2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuhito Endo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2409 x 2297: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.373,
+     "sharp": 102,
+     "quality": null,
+     "lum": 137,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.4826541244983673,
+     "y": 0.1572268009185791,
+     "w": 0.07783380150794983,
+     "h": 0.08155930042266846,
+     "conf": 0.860895574092865
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yasuhito Endo - 2011 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuhito_Endo_-_2011_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Yasuhito_Endo_-_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 488,
+    "h": 757,
+    "original": true
+   },
+   "original": {
+    "w": 488,
+    "h": 757,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Yasuhito_Endo_-_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2011-07-10 19:41",
+   "object": "Yasuhito Endo - 2011 (cropped)",
+   "desc": "Yasuhito Endo from 2011.07.10 Omiya Ardija 2-3 Gamba Osaka_160",
+   "cats": [
+    "Omiya Ardija vs Gamba Osaka 10th July 2011",
+    "Yasuhito Endo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuhito Endo"
+    ]
+   ],
+   "photoKey": "yasuhitoendo2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuhito Endo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "488 x 757: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Yasuhito-Endo-Japan- 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuhito-Endo-Japan-_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Yasuhito-Endo-Japan-_2010.jpg/500px-Yasuhito-Endo-Japan-_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 849,
+    "original": false
+   },
+   "original": {
+    "w": 779,
+    "h": 1323,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Yasuhito-Endo-Japan-_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": "2010-05-30",
+   "object": "Yasuhito-Endo-Japan- 2010",
+   "desc": "Yasuhito Endo, friendly between Japan and England in Graz (Austria) on 30 May 2010",
+   "cats": [
+    "Yasuhito Endo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuhito Endo"
+    ]
+   ],
+   "photoKey": "yasuhitoendojapan2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuhito Endo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "779 x 1323: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.206,
+     "sharp": 201,
+     "quality": null,
+     "lum": 120,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.5606919527053833,
+     "y": 0.09063941985368729,
+     "w": 0.13897967338562012,
+     "h": 0.08182964473962784,
+     "conf": 0.7690110802650452
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Yasuhito Endo in national team of Japan.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuhito_Endo_in_national_team_of_Japan.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Yasuhito_Endo_in_national_team_of_Japan.JPG/500px-Yasuhito_Endo_in_national_team_of_Japan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 2560,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Yasuhito_Endo_in_national_team_of_Japan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ジダネ",
+   "date": "2008-01-30",
+   "object": "Yasuhito Endo in national team of Japan",
+   "desc": "Endo is japanese football player. I took it by Japan vs. Bosnia and Herzegovina match.",
+   "cats": [
+    "Yasuhito Endo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuhito Endo"
+    ]
+   ],
+   "photoKey": "yasuhitoendoinnationalteamofjapan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuhito Endo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1920 x 2560: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 4,
+     "quality": null,
+     "lum": 132,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.3465665578842163,
+     "y": 0.29211655259132385,
+     "w": 0.09165102243423462,
+     "h": 0.06867989897727966,
+     "conf": 0.7475271821022034
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:31:56.751Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:03:40.916Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Yasuhito Endo 2013.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Keisuke Honda\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yasuhito endo\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "file name: a joining word": 2,
+   "outside his category: his whole name not in its file name or title": 10,
+   "under 400 px, or very wide": 1,
+   "licence or author": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:53:31.604Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:28:30.916Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 21,
+  "removed": {
+   "already in his lists": 9,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 7,
+   "its text names another player": 1,
+   "licence or author": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:48:46.020Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:09.435Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q214859 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 7,
+   "licence or author": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:19:03.393Z"
+ }
+}

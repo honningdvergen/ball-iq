@@ -1,0 +1,257 @@
+{
+ "id": "Q18580880",
+ "name": "Maximilian Eggestein",
+ "era": "playing now",
+ "rank": 5561,
+ "category": "Maximilian Eggestein",
+ "categoriesOnRecord": [
+  "Maximilian Eggestein"
+ ],
+ "p18": [
+  "Eggestein, Maximilian Werder 17-18 WP.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maximilian Eggestein"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "MaximilianEggestein.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MaximilianEggestein.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/MaximilianEggestein.jpg/500px-MaximilianEggestein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 793,
+    "original": false
+   },
+   "original": {
+    "w": 1167,
+    "h": 1851,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/MaximilianEggestein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2018-04-21 14:38:37",
+   "object": "MaximilianEggestein",
+   "desc": "Der Fussballprofi Maximilian Eggestein im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen den VfB Stuttgart am 21.04.2018.",
+   "cats": [
+    "Maximilian Eggestein"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maximilian Eggestein"
+    ]
+   ],
+   "photoKey": "maximilianeggestein",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maximilian Eggestein\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1167 x 1851: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.343,
+     "sharp": 39,
+     "quality": null,
+     "lum": 120,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.5022526979446411,
+     "y": 0.196804940700531,
+     "w": 0.10022532939910889,
+     "h": 0.06319767236709595,
+     "conf": 0.799065113067627
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Eggestein, Maximilian Werder 17-18 WP.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eggestein,_Maximilian_Werder_17-18_WP.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Eggestein%2C_Maximilian_Werder_17-18_WP.jpg/500px-Eggestein%2C_Maximilian_Werder_17-18_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2150,
+    "h": 2866,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Eggestein%2C_Maximilian_Werder_17-18_WP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2017-09-29 18:11:24",
+   "object": "Eggestein, Maximilian Werder 17-18 WP",
+   "desc": "Maximillian Eggestein, Werder Bremen",
+   "cats": [
+    "Maximilian Eggestein"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eggesteinmaximilianwerder1718wp",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2150 x 2866: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.131,
+     "sharp": 214,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 143
+    },
+    "face": {
+     "x": 0.30714207887649536,
+     "y": 0.1475069224834442,
+     "w": 0.2864390015602112,
+     "h": 0.21466702222824097,
+     "conf": 0.9462113976478577
+    },
+    "crop": {
+     "x": 0.1514,
+     "y": 0,
+     "s": 0.682,
+     "side": 1466,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:56:52.726Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"maximilian eggestein\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:27:14.932Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:21.565Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 2,
+  "removed": {
+   "already in his lists": 1,
+   "not sharp enough (under 600)": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:51:38.447Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18580880 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:58:03.194Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:39:06.734Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Eggestein, Maximilian Werder 17-18 WP.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

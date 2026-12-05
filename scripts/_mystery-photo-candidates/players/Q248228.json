@@ -1,0 +1,518 @@
+{
+ "id": "Q248228",
+ "name": "Luis Alberto",
+ "era": "playing now",
+ "rank": 3318,
+ "category": "Luis Alberto Romero",
+ "categoriesOnRecord": [
+  "Luis Alberto Romero"
+ ],
+ "p18": [
+  "DK-Lazio (3).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "under 400 px, or very wide": 5,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 23
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luis Alberto Romero"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 005.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 013.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 019.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 022.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Tractor vs Al Duhail 12 (Mehr, 22 December 2025).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tractor vs Al Duhail 13 (Mehr, 22 December 2025).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tractor vs Al Duhail 19 (Mehr, 22 December 2025).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tractor vs Al Duhail 21 (Mehr, 22 December 2025).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Luis Alberto (crop).jpg",
+   "description: another player's last name",
+   "romero"
+  ],
+  [
+   "Luis Alberto.jpg",
+   "description: another player's last name",
+   "romero"
+  ],
+  [
+   "DK-Lazio (7).jpg",
+   "description: another player's last name",
+   "romero"
+  ],
+  [
+   "FC Salzburg versus S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 19.jpg",
+   "depicts: also in a category of another player (\"Xaver Schlager in 2018\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2012 2013 - Luis Alberto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Luis_Alberto.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/2012_2013_-_Luis_Alberto.jpg/500px-2012_2013_-_Luis_Alberto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 4320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/2012_2013_-_Luis_Alberto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Castroquini",
+   "date": "2012-11-25 12:40:42",
+   "object": "2012 2013 - Luis Alberto",
+   "desc": "Foto realizada por Javier Segura (@castroquini en Twitter)",
+   "cats": [
+    "Luis Alberto Romero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Alberto Romero"
+    ]
+   ],
+   "photoKey": "20122013luisalberto",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Alberto Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3240 x 4320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 114,
+     "quality": null,
+     "lum": 108,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.4171464443206787,
+     "y": 0.060447871685028076,
+     "w": 0.11516886949539185,
+     "h": 0.08634835481643677,
+     "conf": 0.9104177951812744
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "LuisAlberto.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:LuisAlberto.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/LuisAlberto.JPG/500px-LuisAlberto.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/LuisAlberto.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mjazick",
+   "date": "2015-11-19 16:50:39",
+   "object": "LuisAlberto",
+   "desc": "Luis Alberto",
+   "cats": [
+    "Luis Alberto Romero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Alberto Romero"
+    ]
+   ],
+   "photoKey": "luisalberto",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Alberto Romero\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "2012 2013 - Luis Alberto - Flickr - Castroquini-FCB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Luis_Alberto_-_Flickr_-_Castroquini-FCB.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2012_2013_-_Luis_Alberto_-_Flickr_-_Castroquini-FCB.jpg/500px-2012_2013_-_Luis_Alberto_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/2012_2013_-_Luis_Alberto_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-25 12:40",
+   "object": "2012 2013 - Luis Alberto - Flickr - Castroquini-FCB",
+   "desc": "Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Luis Alberto Romero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Alberto Romero"
+    ]
+   ],
+   "photoKey": "20122013luisalbertoflickrcastroquinifcb",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Alberto Romero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 121,
+     "quality": null,
+     "lum": 108,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.4172239303588867,
+     "y": 0.06055913493037224,
+     "w": 0.11510014533996582,
+     "h": 0.08629630506038666,
+     "conf": 0.9109711050987244
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "CFR Cluj - Lazio 0-0 (52708184755).png",
+   "page": "https://commons.wikimedia.org/wiki/File:CFR_Cluj_-_Lazio_0-0_(52708184755).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/CFR_Cluj_-_Lazio_0-0_%2852708184755%29.png/500px-CFR_Cluj_-_Lazio_0-0_%2852708184755%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1365,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/CFR_Cluj_-_Lazio_0-0_%2852708184755%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Nuță Lucian from Cluj-Napoca, Romania",
+   "date": "2023-02-24 10:19",
+   "object": "CFR Cluj - Lazio 0-0 (52708184755)",
+   "desc": "(c) Nuta Lucian CFR Cluj - Lazio 0-0",
+   "cats": [
+    "CFR Cluj vs Lazio, February 2023",
+    "Ciprian Deac",
+    "Luis Alberto Romero",
+    "Luís Maximiano"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "cfrclujlazio0052708184755",
+   "photoNumber": "52708184755",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2048 x 1365: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "FC Salzburg versus S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_S.S._Lazio_Rom_Euroleague-Viertelfinale_(12._April_2018)_38.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/FC_Salzburg_versus_S.S._Lazio_Rom_Euroleague-Viertelfinale_%2812._April_2018%29_38.jpg/500px-FC_Salzburg_versus_S.S._Lazio_Rom_Euroleague-Viertelfinale_%2812._April_2018%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 515,
+    "original": false
+   },
+   "original": {
+    "w": 2085,
+    "h": 2148,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/FC_Salzburg_versus_S.S._Lazio_Rom_Euroleague-Viertelfinale_%2812._April_2018%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-12 21:34:57",
+   "object": "FC Salzburg versus S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 38",
+   "desc": "UEFA euro League Quarterfinal 2nd leg",
+   "cats": [
+    "FC Salzburg gegen S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018)",
+    "Luis Alberto Romero",
+    "Reinhold Yabo in 2018",
+    "Società Sportiva Lazio team jerseys (Macron)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgversussslazioromeuroleagueviertelfinale12april201838",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2085 x 2148: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:46:52.300Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luis alberto\" filetype:bitmap filew:>499",
+   "\"luis alberto romero\" filetype:bitmap filew:>499"
+  ],
+  "found": 216,
+  "removed": {
+   "file name: a joining word": 50,
+   "shown for another player": 2,
+   "file name: another player's last name": 39,
+   "file name: another player's whole name": 16,
+   "already in his list, or already set aside there": 13,
+   "licence or author": 3,
+   "outside his category: no football word in its categories or text": 13,
+   "outside his category: his whole name not in its file name or title": 64,
+   "art, by its text or categories": 1,
+   "under 400 px, or very wide": 14,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:01:37.083Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:50.984Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 42,
+  "removed": {
+   "already in his lists": 14,
+   "also in another person's category": 19,
+   "under 400 px, or very wide": 5,
+   "face: no face": 3,
+   "face: more than one face": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:52:16.197Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "already in his lists": 2,
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:26:53.572Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q248228 filetype:bitmap filew:>499",
+  "found": 26,
+  "removed": {
+   "it depicts another player too": 14,
+   "already in his list, or already set aside there": 9,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T20:24:13.439Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:32:29.088Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

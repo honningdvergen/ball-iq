@@ -1,0 +1,323 @@
+{
+ "id": "Q66737676",
+ "name": "Djibril Sidibé",
+ "era": "playing now",
+ "rank": 1757,
+ "category": "Djibril Sidibé",
+ "categoriesOnRecord": [
+  "Djibril Sidibé"
+ ],
+ "p18": [
+  "Djibril Sidibé.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Djibril Sidibé"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Djibril Sidibé.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Djibril_Sidib%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Djibril_Sidib%C3%A9.jpg/500px-Djibril_Sidib%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 967,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Djibril_Sidib%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-03-26 15:55:02",
+   "object": "Djibril Sidibé",
+   "desc": "Звёзды сборной Франции готовятся к матчу с Россией",
+   "cats": [
+    "Djibril Sidibé",
+    "Russia vs. France, 27 March 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Djibril Sidibé"
+    ]
+   ],
+   "photoKey": "djibrilsidibe",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "644 x 967: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.44,
+     "sharp": 706,
+     "quality": null,
+     "lum": 122,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 266
+    },
+    "face": {
+     "x": 0.09300529956817627,
+     "y": 0.15040892362594604,
+     "w": 0.5323488712310791,
+     "h": 0.35436755418777466,
+     "conf": 0.8112503290176392
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "CSKA-Monaco (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Monaco_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/CSKA-Monaco_%281%29.jpg/500px-CSKA-Monaco_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 860,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 970,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/CSKA-Monaco_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-10-19 19:31:49",
+   "object": "CSKA-Monaco (1)",
+   "desc": "Djibril Sidibé",
+   "cats": [
+    "Djibril Sidibé",
+    "Players of AS Monaco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djibril Sidibé"
+    ]
+   ],
+   "photoKey": "cskamonaco1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djibril Sidibé\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "564 x 970: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "FRA-ARG (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FRA-ARG_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/FRA-ARG_%287%29.jpg/500px-FRA-ARG_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 380,
+    "original": false
+   },
+   "original": {
+    "w": 1247,
+    "h": 948,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/FRA-ARG_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-02 22:30:57",
+   "object": "FRA-ARG (7)",
+   "desc": "Djibril Sidibé",
+   "cats": [
+    "2018 FIFA World Cup Match 50, France v Argentina",
+    "Djibril Sidibé"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djibril Sidibé"
+    ]
+   ],
+   "photoKey": "fraarg7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djibril Sidibé\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1247 x 948: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.161,
+     "sharp": 814,
+     "quality": null,
+     "lum": 138,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 254
+    },
+    "face": {
+     "x": 0.22653181850910187,
+     "y": 0.009279310703277588,
+     "w": 0.5070698857307434,
+     "h": 0.6672074794769287,
+     "conf": 0.6687671542167664
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:56:29.226Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:12:44.011Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"djibril sidibe\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:48:34.353Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:41:42.593Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 4,
+   "a scene, by its name": 1,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:46:46.118Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q66737676 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:42:19.185Z"
+ }
+}

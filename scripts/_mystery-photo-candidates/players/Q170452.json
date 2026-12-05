@@ -1,0 +1,338 @@
+{
+ "id": "Q170452",
+ "name": "Adriano",
+ "era": "stopped in 2015 or later",
+ "rank": 508,
+ "category": "Adriano Leite Ribeiro",
+ "categoriesOnRecord": [
+  "Adriano Leite Ribeiro"
+ ],
+ "p18": [
+  "Adriano \"Imperador\" (3511839448) (cropped).jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's last name": 4,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adriano Leite Ribeiro"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Adriano Leite Ribeiro (cropped).jpg",
+   "another player's last name",
+   "leite"
+  ],
+  [
+   "Adriano Leite Ribeiro 01.jpg",
+   "another player's last name",
+   "leite"
+  ],
+  [
+   "Adriano Leite Ribeiro 2006.jpg",
+   "another player's last name",
+   "leite"
+  ],
+  [
+   "Adriano Leite Ribeiro.jpg",
+   "another player's last name",
+   "leite"
+  ],
+  [
+   "Adriano score vs Milan February 2009.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mirassol e sao paulo - campeonato paulista de 2008 06.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Mirassol e sao paulo - campeonato paulista de 2008 08.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Adriano 2009 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adriano_2009_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Adriano_2009_%28cropped%29.jpg/500px-Adriano_2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 574,
+    "h": 797,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Adriano_2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "José Cruz/A Br",
+   "date": "2011-10-09",
+   "object": "Adriano 2009 (cropped)",
+   "desc": "O presidente Lula recebe jogadores e dirigentes do Flamengo, campeão brasileiro de 2009, no Centro Cultural Banco do Brasil.",
+   "cats": [
+    "Adriano Leite Ribeiro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adriano Leite Ribeiro"
+    ]
+   ],
+   "photoKey": "adriano2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adriano Leite Ribeiro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "574 x 797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -38,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.381,
+     "sharp": 677,
+     "quality": null,
+     "lum": 135,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 258
+    },
+    "face": {
+     "x": 0.02703358232975006,
+     "y": 0.1791452020406723,
+     "w": 0.5157269239425659,
+     "h": 0.3716069459915161,
+     "conf": 0.890080451965332
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Adriano 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adriano_2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Adriano_2009.jpg/500px-Adriano_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 758,
+    "original": false
+   },
+   "original": {
+    "w": 666,
+    "h": 1010,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Adriano_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "José Cruz/A Br",
+   "date": "2011-10-09",
+   "object": "Adriano 2009",
+   "desc": "O presidente Lula recebe jogadores e dirigentes do Flamengo, campeão brasileiro de 2009, no Centro Cultural Banco do Brasil.",
+   "cats": [
+    "Adriano Leite Ribeiro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adriano Leite Ribeiro"
+    ]
+   ],
+   "photoKey": "adriano2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adriano Leite Ribeiro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "666 x 1010: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.355,
+     "sharp": 1240,
+     "quality": null,
+     "lum": 129,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 217
+    },
+    "face": {
+     "x": 0.06748610734939575,
+     "y": 0.143314927816391,
+     "w": 0.4334765076637268,
+     "h": 0.2859305143356323,
+     "conf": 0.8840636014938354
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Adriano \"Imperador\" (3585731646).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adriano_%22Imperador%22_(3585731646).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Adriano_%22Imperador%22_%283585731646%29.jpg/500px-Adriano_%22Imperador%22_%283585731646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Adriano_%22Imperador%22_%283585731646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alex Carvalho from Rio de Janeiro, Brasil",
+   "date": "2009-05-31 17:09",
+   "object": "Adriano \"Imperador\" (3585731646)",
+   "desc": "Enquanto todos olhavam para ele ele só tinha olhos para a bola. Retorno ao futebol carioca.",
+   "cats": [
+    "Adriano Leite Ribeiro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adriano Leite Ribeiro"
+    ]
+   ],
+   "photoKey": "adrianoimperador3585731646",
+   "photoNumber": "3585731646",
+   "passed": [
+    "in his own category \"Adriano Leite Ribeiro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:36:32.776Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:15:25.481Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"adriano\" filetype:bitmap filew:>499",
+   "\"adriano leite ribeiro\" filetype:bitmap filew:>499"
+  ],
+  "found": 210,
+  "removed": {
+   "file name: a joining word": 18,
+   "file name: another player's last name": 27,
+   "art, by its name": 26,
+   "already in his list, or already set aside there": 10,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 16,
+   "licence or author": 7,
+   "outside his category: no football word in its categories or text": 12,
+   "outside his category: his whole name not in its file name or title": 65,
+   "outside his category: no date, or a date outside his playing years": 7,
+   "art, by its text or categories": 21
+  },
+  "added": 0,
+  "at": "2026-12-02T22:59:47.998Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's whole name": 7,
+   "file name: another player's last name": 1,
+   "outside his category: no football word in its categories or text": 1,
+   "art, by its text or categories": 3,
+   "licence or author": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:04.850Z"
+ }
+}

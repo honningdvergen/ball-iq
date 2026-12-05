@@ -1,0 +1,561 @@
+{
+ "id": "Q13634114",
+ "name": "José María Giménez",
+ "era": "playing now",
+ "rank": 1040,
+ "category": "José María Giménez",
+ "categoriesOnRecord": [
+  "José María Giménez"
+ ],
+ "p18": [
+  "José María Giménez (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "not a picture": 30,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 5,
+  "his whole name is not in its name or description": 15,
+  "a relative": 1,
+  "its text names another player": 6,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José María Giménez"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2014"
+   ],
+   "files": 15,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2015"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2017"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2018"
+   ],
+   "files": 25,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2021"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "José María Giménez",
+    "José María Giménez by year",
+    "José María Giménez in 2022"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 70,
+ "someoneElse": [
+  [
+   "Atlético de Madrid vs UD Almería - 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Atlético de Madrid vs UD Almería - 12 (José María Giménez).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Atlético de Madrid vs UD Almería - 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "1 James Rodríguez.jpg",
+   "another player's whole name",
+   "james rodriguez"
+  ],
+  [
+   "Cacha & Josema - 140619-6356-jikatu (14492451184).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "2018 FIFA World Cup Group A march EGY-URU - Warm-up.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Anthems 2.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Uruguay squad.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (32).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (36).jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gracias Muchachos por haber dejado todo! - Thanks guys for giving all! - 140628-8053-jikatu (14347237519).jpg",
+   "a relative",
+   "\"filho\""
+  ],
+  [
+   "20171114 AUT URU 7801 (cropped) 2.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "20171114 AUT URU 7801.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0269-jikatu (37580552676).jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0325-jikatu (37597143392).jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0378-jikatu (23776233708).jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Loko-AM2018 (2).jpg",
+   "its text names another player",
+   "\"jefferson farfan\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "José María Giménez (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 522,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 522,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-30 15:23:06",
+   "object": "José María Giménez (cropped)",
+   "desc": "День, когда Роналду попрощался с ЧМ. Кавани и Суарес идут дальше",
+   "cats": [
+    "2018 FIFA World Cup Match 49, Uruguay v Portugal",
+    "José María Giménez in 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "José María Giménez",
+     "José María Giménez by year",
+     "José María Giménez in 2018"
+    ]
+   ],
+   "photoKey": "josemariagimenez",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "467 x 522: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "José María Giménez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez.jpg/500px-Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 758,
+    "h": 1137,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Jos%C3%A9_Mar%C3%ADa_Gim%C3%A9nez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-30 15:23:06",
+   "object": "José María Giménez",
+   "desc": "День, когда Роналду попрощался с ЧМ. Кавани и Суарес идут дальше",
+   "cats": [
+    "2018 FIFA World Cup Match 49, Uruguay v Portugal",
+    "José María Giménez in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "José María Giménez",
+     "José María Giménez by year",
+     "José María Giménez in 2018"
+    ]
+   ],
+   "photoKey": "josemariagimenez",
+   "photoNumber": null,
+   "passed": [
+    "in \"José María Giménez > José María Giménez by year > José María Giménez in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "758 x 1137: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.083,
+     "sharp": 1701,
+     "quality": null,
+     "lum": 112,
+     "faceShare": 0.421,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 110
+    },
+    "face": {
+     "x": 0.3917090892791748,
+     "y": 0.08912190049886703,
+     "w": 0.21913141012191772,
+     "h": 0.14606055617332458,
+     "conf": 0.8277438879013062
+    },
+    "crop": {
+     "x": 0.2595,
+     "y": 0,
+     "s": 0.5217,
+     "side": 395,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "20171114 AUT URU 4522.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4522.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/20171114_AUT_URU_4522.jpg/500px-20171114_AUT_URU_4522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1652,
+    "h": 1101,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/20171114_AUT_URU_4522.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:42:01",
+   "object": "20171114 AUT URU 4522",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Jose Maria Gimenez (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "José María Giménez in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "José María Giménez",
+     "José María Giménez by year",
+     "José María Giménez in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu4522",
+   "photoNumber": null,
+   "passed": [
+    "in \"José María Giménez > José María Giménez by year > José María Giménez in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1652 x 1101: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.075,
+     "sharp": 1449,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.413890540599823,
+     "y": 0.22748243808746338,
+     "w": 0.22808271646499634,
+     "h": 0.3424563407897949,
+     "conf": 0.9106699228286743
+    },
+    "crop": {
+     "x": 0.2745,
+     "y": 0,
+     "s": 0.5431,
+     "side": 897,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Loko-AM2018 tren (19).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_tren_(19).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Loko-AM2018_tren_%2819%29.jpg/500px-Loko-AM2018_tren_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 714,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Loko-AM2018_tren_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 11:50:09",
+   "object": "Loko-AM2018 tren (19)",
+   "desc": "José María Giménez",
+   "cats": [
+    "23-year-old human males",
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "José María Giménez in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "José María Giménez",
+     "José María Giménez by year",
+     "José María Giménez in 2018"
+    ]
+   ],
+   "photoKey": "lokoam2018tren19",
+   "photoNumber": null,
+   "passed": [
+    "in \"José María Giménez > José María Giménez by year > José María Giménez in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "714 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.447,
+     "sharp": 459,
+     "quality": null,
+     "lum": 142,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.6453147530555725,
+     "y": 0.15736132860183716,
+     "w": 0.14569121599197388,
+     "h": 0.10405194759368896,
+     "conf": 0.9080941677093506
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:12:21.604Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:44:18.042Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "José María Giménez.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose maria gimenez\" filetype:bitmap filew:>499"
+  ],
+  "found": 63,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 35,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T05:37:13.887Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:28:38.701Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 70,
+  "removed": {
+   "already in his lists": 21,
+   "not a picture": 30,
+   "also in another person's category": 13,
+   "description: another player's last name": 1,
+   "under 400 px, or very wide": 4,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T07:44:59.053Z",
+  "sharpFloor": 600
+ }
+}

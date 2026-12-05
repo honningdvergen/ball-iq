@@ -1,0 +1,554 @@
+{
+ "id": "Q309778",
+ "name": "Mario Yepes",
+ "era": "stopped in 2015 or later",
+ "rank": 1794,
+ "category": "Mario Yepes",
+ "categoriesOnRecord": [
+  "Mario Yepes"
+ ],
+ "p18": [
+  "Yepes at skbo.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 13,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 2,
+  "a scene, by its text": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mario Yepes"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Allegri with Milan players.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Allegri with Robinho.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (12).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (24).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Clarence Seedorf, Alessandro Nesta, Thomas Vermaelen, Mario Yepes & Marouane Chamakh (4867595302).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Gennaro Gattuso, Mario Yepes, Samir Nasri & Jack Wilshere (4867652106).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Gennaro Gattuso, Thomas Vermaelen, Lauren Koscielny, Mario Yepes, Marco Borriello & Emmanuel Frimpong (4867534020).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Jack Wilshere & Mario Yepes (4867049473).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mario Yepes and Kevin Constant, AC Milan (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mario Yepes and Kevin Constant, AC Milan.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mario Yepes, Marouane Chamakh & Clarence Seedorf (4867038697).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mauro Tassotti talks to Mario Yepes.jpg",
+   "another player's whole name",
+   "mauro tassotti"
+  ],
+  [
+   "Samir Nasri & Mario Yepes (4867648380).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Yepes and De Sciglio, August 2012.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yepes at skbo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yepes_at_skbo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Yepes_at_skbo.jpg/500px-Yepes_at_skbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 891,
+    "original": false
+   },
+   "original": {
+    "w": 582,
+    "h": 1037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Yepes_at_skbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Scoelho86",
+   "date": "2019-07-11",
+   "object": "Yepes at skbo",
+   "desc": "former colombian footballer Mario Yepes at SKBO-BOG airport",
+   "cats": [
+    "Mario Yepes"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "yepesatskbo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "582 x 1037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 19,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 565,
+     "quality": null,
+     "lum": 130,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 402
+    },
+    "face": {
+     "x": 0.0672653317451477,
+     "y": 0.2175053060054779,
+     "w": 0.8033459782600403,
+     "h": 0.45077595114707947,
+     "conf": 0.8358374238014221
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mario Yepes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Yepes.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mario_Yepes.jpg/500px-Mario_Yepes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 991,
+    "h": 1486,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mario_Yepes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2010-07-31 16:44",
+   "object": "Mario Yepes",
+   "desc": "Mario Yepes",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Mario Yepes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "marioyepes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Yepes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "991 x 1486: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.206,
+     "sharp": 287,
+     "quality": null,
+     "lum": 83,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 125
+    },
+    "face": {
+     "x": 0.4905903935432434,
+     "y": 0.08612748980522156,
+     "w": 0.2496059536933899,
+     "h": 0.166367769241333,
+     "conf": 0.8020634055137634
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Mario Yepes 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Yepes_02.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mario_Yepes_02.JPG/500px-Mario_Yepes_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1187,
+    "original": false
+   },
+   "original": {
+    "w": 652,
+    "h": 1548,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Mario_Yepes_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ago76",
+   "date": "2013-07-20 09:49:59",
+   "object": "Mario Yepes 02",
+   "desc": "Mario Yepes, colombian footballer",
+   "cats": [
+    "Mario Yepes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "marioyepes02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Yepes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "652 x 1548: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.111,
+     "sharp": 459,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.48307597637176514,
+     "y": 0.12451273947954178,
+     "w": 0.18089008331298828,
+     "h": 0.07621444016695023,
+     "conf": 0.7300975918769836
+    },
+    "crop": {
+     "x": 0.3403,
+     "y": 0.0624,
+     "s": 0.4307,
+     "side": 281,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Mario Yepes – A.C. Milan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Yepes_%E2%80%93_A.C._Milan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mario_Yepes_%E2%80%93_A.C._Milan.jpg/500px-Mario_Yepes_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 940,
+    "original": false
+   },
+   "original": {
+    "w": 714,
+    "h": 1343,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mario_Yepes_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2012-08-08",
+   "object": "Mario Yepes – A.C. Milan",
+   "desc": "",
+   "cats": [
+    "Mario Yepes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "marioyepesacmilan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Yepes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "714 x 1343: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 253,
+     "quality": null,
+     "lum": 120,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.20339861512184143,
+     "y": 0.049361493438482285,
+     "w": 0.1719646453857422,
+     "h": 0.09143611788749695,
+     "conf": 0.761706531047821
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Mario Yepes Técnico del Deportivo Cali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Yepes_T%C3%A9cnico_del_Deportivo_Cali.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mario_Yepes_T%C3%A9cnico_del_Deportivo_Cali.jpg/500px-Mario_Yepes_T%C3%A9cnico_del_Deportivo_Cali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 834,
+    "h": 1209,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mario_Yepes_T%C3%A9cnico_del_Deportivo_Cali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Policía Nacional de los colombianos from Colombia",
+   "date": "2016-05-01",
+   "object": "Mario Yepes Técnico del Deportivo Cali",
+   "desc": "Mario Yepes exjugador canterano y actual técnico del Deportivo Cali",
+   "cats": [
+    "Mario Yepes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "marioyepestecnicodeldeportivocali",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Yepes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "834 x 1209: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 837,
+     "quality": null,
+     "lum": 115,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.016817092895507812,
+     "y": 0.13622194528579712,
+     "w": 0.28967148065567017,
+     "h": 0.19983816146850586,
+     "conf": 0.9423826932907104
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:48:02.985Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:47:08.171Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Mario Yepes 02.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q309778 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "it depicts another player too": 1,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:46:48.080Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mario yepes\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 3,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:04:56.678Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:41.515Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 23,
+  "removed": {
+   "already in his lists": 19,
+   "also in another person's category": 2,
+   "a scene, by its text": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:17:38.004Z",
+  "sharpFloor": 300
+ }
+}

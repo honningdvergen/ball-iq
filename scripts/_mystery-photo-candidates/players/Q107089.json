@@ -1,0 +1,1405 @@
+{
+ "id": "Q107089",
+ "name": "Robert Enke",
+ "era": "everyone else",
+ "rank": 745,
+ "category": "Robert Enke",
+ "categoriesOnRecord": [
+  "Robert Enke"
+ ],
+ "p18": [
+  "Robert Enke 3.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1,
+  "description: another player's last name": 1,
+  "licence or author": 2,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Robert Enke"
+   ],
+   "files": 15,
+   "skipped": [
+    [
+     "Robert-Enke-Stiftung",
+     "its title is about something else"
+    ],
+    [
+     "Robert-Enke-Straße (Hannover)",
+     "its title could be a namesake"
+    ],
+    [
+     "Trauerfeier Robert Enke 15.11.2009",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "doubts": [
+  [
+   "Robert Enke 4.JPG",
+   "its text names another player",
+   "\"jiri stajner\""
+  ],
+  [
+   "Robert Enke Trauerstelle.jpg",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Robert Enke 3.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Enke_3.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Robert_Enke_3.JPG/500px-Robert_Enke_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 664,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Robert_Enke_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original by User:Ina96",
+   "date": "2008-04-26",
+   "object": "Robert Enke 3",
+   "desc": "Robert Enke before a match for Hannover 96 .",
+   "cats": [
+    "2008 in Hannover",
+    "April 2008 in Lower Saxony",
+    "Association football players in 2008",
+    "People of Germany in 2008",
+    "Robert Enke"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenke3",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "664 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.287,
+     "sharp": 151,
+     "quality": null,
+     "lum": 116,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.4155741333961487,
+     "y": 0.09618271142244339,
+     "w": 0.1340479850769043,
+     "h": 0.08900902420282364,
+     "conf": 0.8104920983314514
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Robert Enke 4 (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Enke_4_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Robert_Enke_4_%28cropped%29.JPG/500px-Robert_Enke_4_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 1225,
+    "h": 1715,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Robert_Enke_4_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original: Yülli Derivative work: Danyele",
+   "date": "Taken on 20 March 2009",
+   "object": "Robert Enke 4 (cropped)",
+   "desc": "Robert Enke beim Training auf dem Trainingsgelände in Hannover .",
+   "cats": [
+    "Association football players in 2009",
+    "People of Germany in 2009",
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenke4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1225 x 1715: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.031,
+     "sharp": 362,
+     "quality": null,
+     "lum": 66,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.40432339906692505,
+     "y": 0.16069312393665314,
+     "w": 0.15574461221694946,
+     "h": 0.11126984655857086,
+     "conf": 0.889624834060669
+    },
+    "crop": {
+     "x": 0.3012,
+     "y": 0.07,
+     "s": 0.3708,
+     "side": 454,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 24,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Robert Enke 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Enke_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Robert_Enke_2.JPG/500px-Robert_Enke_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 664,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Robert_Enke_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "user:Ina96 , edited by Yülli",
+   "date": "2008-04-26",
+   "object": "Robert Enke 2",
+   "desc": "Robert Enke Robert Enke vor dem Heimspiel von Hannover 96 (Überarbeitete Version)",
+   "cats": [
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenke2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "664 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.291,
+     "sharp": 159,
+     "quality": null,
+     "lum": 116,
+     "pitch": -12,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.4144405722618103,
+     "y": 0.09574587643146515,
+     "w": 0.13747364282608032,
+     "h": 0.0912846028804779,
+     "conf": 0.8213544487953186
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Robert enkeP1000141.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_enkeP1000141.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Robert_enkeP1000141.JPG/500px-Robert_enkeP1000141.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 840,
+    "h": 1185,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Robert_enkeP1000141.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ina96",
+   "date": "2008-04-26",
+   "object": "Robert enkeP1000141",
+   "desc": "Robert Enke vor dem Heimspiel von Hannover 96",
+   "cats": [
+    "2008 in Hannover",
+    "April 2008 in Lower Saxony",
+    "Association football players in 2008",
+    "People of Germany in 2008",
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenkep1000141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "840 x 1185: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.258,
+     "sharp": 143,
+     "quality": null,
+     "lum": 108,
+     "pitch": -12,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.39430102705955505,
+     "y": 0.11150964349508286,
+     "w": 0.12203791737556458,
+     "h": 0.0865708515048027,
+     "conf": 0.8894365429878235
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Grabstein Enke Empede.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grabstein_Enke_Empede.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Grabstein_Enke_Empede.jpg/500px-Grabstein_Enke_Empede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 596,
+    "original": false
+   },
+   "original": {
+    "w": 934,
+    "h": 1113,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Grabstein_Enke_Empede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Empedebild",
+   "date": "2014-10",
+   "object": "Grabstein Enke Empede",
+   "desc": "Grabstätte von Robert Enke in Empede",
+   "cats": [
+    "Empede",
+    "Gravestones in Lower Saxony",
+    "Gravestones to sportspeople",
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "grabsteinenkeempede",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "934 x 1113: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 78,
+     "quality": null,
+     "lum": 107,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.5188257098197937,
+     "y": 0.4949876070022583,
+     "w": 0.05927169322967529,
+     "h": 0.04974472522735596,
+     "conf": 0.600102961063385
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Enke Traueraktion erster Todestag.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enke_Traueraktion_erster_Todestag.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Enke_Traueraktion_erster_Todestag.jpg/500px-Enke_Traueraktion_erster_Todestag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 896,
+    "h": 672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Enke_Traueraktion_erster_Todestag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Nifoto",
+   "date": "2010-11",
+   "object": "Enke Traueraktion erster Todestag",
+   "desc": "Traueraktion am ersten Todestag für den Fussballspieler Robert Enke",
+   "cats": [
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "enketraueraktionerstertodestag",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "896 x 672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Robert-Enke-Strasse.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert-Enke-Strasse.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Robert-Enke-Strasse.png/500px-Robert-Enke-Strasse.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 798,
+    "h": 526,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Robert-Enke-Strasse.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "© OpenStreetMap und Mitarbeiter",
+   "date": "2011-01-18",
+   "object": "Robert-Enke-Strasse",
+   "desc": "Robert-Enke-Strasse",
+   "cats": [
+    "Robert-Enke-Straße (Hannover)",
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenkestrasse",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "798 x 526: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Robert Enke 5.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Enke_5.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Robert_Enke_5.JPG/500px-Robert_Enke_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 401,
+    "original": false
+   },
+   "original": {
+    "w": 1615,
+    "h": 1294,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Robert_Enke_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Yülli",
+   "date": "Taken on 28 February 2009",
+   "object": "Robert Enke 5",
+   "desc": "Robert Enke bei einem Bundesliga-Spiel",
+   "cats": [
+    "Association football players in 2009",
+    "Robert Enke",
+    "Sportspeople from Germany in 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenke5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1615 x 1294: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 17,
+     "quality": null,
+     "lum": 100,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.4190673232078552,
+     "y": 0.18142235279083252,
+     "w": 0.05730640888214111,
+     "h": 0.07144945859909058,
+     "conf": 0.8360008597373962
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "2009-11-15 101235 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_101235_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2009-11-15_101235_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_101235_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2009-11-15_101235_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 10:12:35",
+   "object": "2009-11-15 101235 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115101235trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "2009-11-15 105538 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_105538_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2009-11-15_105538_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_105538_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2009-11-15_105538_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 10:55:38",
+   "object": "2009-11-15 105538 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115105538trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "2009-11-15 110150 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_110150_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2009-11-15_110150_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_110150_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/2009-11-15_110150_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 11:01:50",
+   "object": "2009-11-15 110150 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Photographs by Tim Rademacher",
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115110150trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "2009-11-15 111210 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_111210_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2009-11-15_111210_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_111210_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2009-11-15_111210_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 11:12:10",
+   "object": "2009-11-15 111210 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115111210trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "2009-11-15 111219 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_111219_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2009-11-15_111219_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_111219_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/2009-11-15_111219_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 11:12:19",
+   "object": "2009-11-15 111219 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115111219trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "2009-11-15 111243 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_111243_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2009-11-15_111243_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_111243_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/2009-11-15_111243_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 11:12:43",
+   "object": "2009-11-15 111243 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115111243trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "2009-11-15 111350 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_111350_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2009-11-15_111350_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_111350_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2009-11-15_111350_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 11:13:50",
+   "object": "2009-11-15 111350 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115111350trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "2009-11-15 113107 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_113107_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2009-11-15_113107_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_113107_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/2009-11-15_113107_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 11:31:07",
+   "object": "2009-11-15 113107 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115113107trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "2009-11-15 121514 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_121514_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2009-11-15_121514_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_121514_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/2009-11-15_121514_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 12:15:14",
+   "object": "2009-11-15 121514 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115121514trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "2009-11-15 122024 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_122024_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2009-11-15_122024_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_122024_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/2009-11-15_122024_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 12:20:24",
+   "object": "2009-11-15 122024 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Photographs by Tim Rademacher",
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115122024trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "2009-11-15 122121 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_122121_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/2009-11-15_122121_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_122121_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/2009-11-15_122121_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 12:21:21",
+   "object": "2009-11-15 122121 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115122121trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "2009-11-15 122335 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_122335_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2009-11-15_122335_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_122335_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/2009-11-15_122335_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 12:23:35",
+   "object": "2009-11-15 122335 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115122335trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "2009-11-15 122544 Trauerfeier Robert Enke Hannover Niedersachsenstadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2009-11-15_122544_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2009-11-15_122544_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg/500px-2009-11-15_122544_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/2009-11-15_122544_Trauerfeier_Robert_Enke_Hannover_Niedersachsenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tim Rademacher",
+   "date": "2009-11-15 12:25:44",
+   "object": "2009-11-15 122544 Trauerfeier Robert Enke Hannover Niedersachsenstadion",
+   "desc": "Trauerfeier für Robert Enke im Niedersachsenstadion",
+   "cats": [
+    "Trauerfeier Robert Enke 15.11.2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20091115122544trauerfeierrobertenkehannoverniedersachsenstadion",
+   "photoNumber": null,
+   "query": "robert enke",
+   "passed": [
+    "found by a search of all of Commons for \"robert enke\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": 19,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 21,
+     "quality": null,
+     "lum": 96,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.8294420838356018,
+     "y": 0.8326038122177124,
+     "w": 0.06107783317565918,
+     "h": 0.09171724319458008,
+     "conf": 0.6526631712913513
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T15:53:39.168Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q107089 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:34:19.485Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"robert enke\" filetype:bitmap filew:>499"
+  ],
+  "found": 56,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 3,
+   "file name: a joining word": 3,
+   "licence or author": 2,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 1,
+   "outside his category: no date, or a date outside his playing years": 3,
+   "outside his category: his whole name not in its file name or title": 19
+  },
+  "added": 13,
+  "at": "2026-12-05T00:52:31.141Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T02:27:05.309Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 21,
+  "pass": 1,
+  "clean": 0,
+  "best": "Robert Enke 4 (cropped).JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:11.427Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "already in his lists": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:28:35.352Z"
+ }
+}

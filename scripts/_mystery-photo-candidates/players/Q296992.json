@@ -1,0 +1,928 @@
+{
+ "id": "Q296992",
+ "name": "Serhii Rebrov",
+ "era": "everyone else",
+ "rank": 1791,
+ "category": "Serhiy Rebrov",
+ "categoriesOnRecord": [
+  "Serhiy Rebrov"
+ ],
+ "p18": [
+  "Serhiy Rebrov-ua.jpeg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "its text names another player": 4,
+  "under 400 px, or very wide": 44,
+  "his whole name is not in its name or description": 266,
+  "art, by its text or categories": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Serhiy Rebrov"
+   ],
+   "files": 338,
+   "skipped": [
+    [
+     "Meeting of Serhiy Rebrov with fans, 11 December 2015",
+     "fans (\"fans\")"
+    ],
+    [
+     "Meeting of Serhiy Rebrov with fans, 13 January 2017",
+     "fans (\"fans\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 338,
+ "someoneElse": [
+  [
+   "Memory match Byalkevich, Bal and Husin16.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Memory match Byalkevich, Bal and Husin4.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Serhiy Rebrov and Rezo Chokhonelidze - Сергей Ребров и Резо Чохонелидзе (22339208802).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Serhiy Rebrov - Сергей Ребров (21729477184).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Serhiy Rebrov - Сергей Ребров (22164220990).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Сергей Ребров - Serhiy Rebrov (16248226904).jpg",
+   "its text names another player",
+   "\"miguel veloso\""
+  ],
+  [
+   "Сергей Ребров - Serhiy Rebrov (16684467079).jpg",
+   "its text names another player",
+   "\"miguel veloso\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Serhiy Rebrov-ua.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhiy_Rebrov-ua.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Serhiy_Rebrov-ua.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 494,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 494,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Serhiy_Rebrov-ua.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2010-10-04",
+   "object": "Serhiy Rebrov-ua",
+   "desc": "Serhiy Rebrov",
+   "cats": [
+    "2010-10-04 Ukraine national football team open training",
+    "Serhiy Rebrov"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrovua",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "494 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Serhiy Rebrov (2011-09-18).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhiy_Rebrov_(2011-09-18).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Serhiy_Rebrov_%282011-09-18%29.jpg/500px-Serhiy_Rebrov_%282011-09-18%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2280,
+    "h": 3420,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Serhiy_Rebrov_%282011-09-18%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Maksim Sidorov",
+   "date": "2011-09-18",
+   "object": "Serhiy Rebrov (2011-09-18)",
+   "desc": "At the Odessa airport.",
+   "cats": [
+    "Serhiy Rebrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrov20110918",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Serhiy Rebrov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2280 x 3420: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -9,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.092,
+     "sharp": 574,
+     "quality": null,
+     "lum": 141,
+     "faceShare": 0.562,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 281
+    },
+    "face": {
+     "x": 0.1545710265636444,
+     "y": 0.22552336752414703,
+     "w": 0.5616018772125244,
+     "h": 0.37436771392822266,
+     "conf": 0.843778669834137
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0326,
+     "s": 1,
+     "side": 2280,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Serhiy Rebrov2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhiy_Rebrov2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Serhiy_Rebrov2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 401,
+    "h": 517,
+    "original": true
+   },
+   "original": {
+    "w": 401,
+    "h": 517,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Serhiy_Rebrov2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "02.05.2009",
+   "object": "Serhiy Rebrov2",
+   "desc": "Serhiy Rebrov",
+   "cats": [
+    "Serhiy Rebrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrov2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Serhiy Rebrov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "401 x 517: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Сергей Ребров - Serhiy Rebrov (22050994848).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_(22050994848).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822050994848%29.jpg/500px-%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822050994848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822050994848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:25",
+   "object": "Сергей Ребров - Serhiy Rebrov (22050994848)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Serhiy Rebrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrov22050994848",
+   "photoNumber": "22050994848",
+   "passed": [
+    "in his own category \"Serhiy Rebrov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.19,
+     "sharp": 60,
+     "quality": null,
+     "lum": 166,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.2640155553817749,
+     "y": 0.38003072142601013,
+     "w": 0.06152018904685974,
+     "h": 0.09238529205322266,
+     "conf": 0.7929313778877258
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Сергей Ребров - Serhiy Rebrov (22051872519).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_(22051872519).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822051872519%29.jpg/500px-%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822051872519%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822051872519%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:26",
+   "object": "Сергей Ребров - Serhiy Rebrov (22051872519)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Serhiy Rebrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrov22051872519",
+   "photoNumber": "22051872519",
+   "passed": [
+    "in his own category \"Serhiy Rebrov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Serhiy Rebrov 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhiy_Rebrov_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Serhiy_Rebrov_2015.jpg/500px-Serhiy_Rebrov_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Serhiy_Rebrov_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2015-11-01",
+   "object": "Serhiy Rebrov 2015",
+   "desc": "Динамо 2:0 Металлист",
+   "cats": [
+    "2015-10-31 Dynamo Kyiv vs Metalist Kharkiv",
+    "Serhiy Rebrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrov2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Serhiy Rebrov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "598 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.17,
+     "sharp": 891,
+     "quality": null,
+     "lum": 86,
+     "faceShare": 0.492,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 246
+    },
+    "face": {
+     "x": 0.3419185280799866,
+     "y": 0.1380484253168106,
+     "w": 0.491877019405365,
+     "h": 0.32658857107162476,
+     "conf": 0.8236169815063477
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 598,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "Сергей Ребров - Serhiy Rebrov (22051879059).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_(22051879059).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822051879059%29.jpg/500px-%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822051879059%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822051879059%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:26",
+   "object": "Сергей Ребров - Serhiy Rebrov (22051879059)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Serhiy Rebrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrov22051879059",
+   "photoNumber": "22051879059",
+   "passed": [
+    "in his own category \"Serhiy Rebrov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Сергей Ребров - Serhiy Rebrov (22238740305).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_(22238740305).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822238740305%29.jpg/500px-%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822238740305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822238740305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:26",
+   "object": "Сергей Ребров - Serhiy Rebrov (22238740305)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Serhiy Rebrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrov22238740305",
+   "photoNumber": "22238740305",
+   "passed": [
+    "in his own category \"Serhiy Rebrov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.148,
+     "sharp": 169,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 37
+    },
+    "face": {
+     "x": 0.6432142853736877,
+     "y": 0.4811466634273529,
+     "w": 0.0730748176574707,
+     "h": 0.10973051190376282,
+     "conf": 0.8865301609039307
+    },
+    "crop": {
+     "x": 0.602,
+     "y": 0.3919,
+     "s": 0.174,
+     "side": 178,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 25,
+    "rank": 4
+   }
+  },
+  {
+   "order": 9,
+   "file": "Serhiy Rebrov1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serhiy_Rebrov1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Serhiy_Rebrov1.jpg/500px-Serhiy_Rebrov1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 428,
+    "original": false
+   },
+   "original": {
+    "w": 623,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Serhiy_Rebrov1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "02.05.2009",
+   "object": "Serhiy Rebrov1",
+   "desc": "Serhiy Rebrov",
+   "cats": [
+    "Serhiy Rebrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrov1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Serhiy Rebrov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "623 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.458,
+     "sharp": 363,
+     "quality": null,
+     "lum": 79,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 125
+    },
+    "face": {
+     "x": 0.40782737731933594,
+     "y": 0.14007806777954102,
+     "w": 0.24999934434890747,
+     "h": 0.2920942008495331,
+     "conf": 0.8162569999694824
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Сергей Ребров - Serhiy Rebrov (22212674656).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_(22212674656).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822212674656%29.jpg/500px-%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822212674656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%A0%D0%B5%D0%B1%D1%80%D0%BE%D0%B2_-_Serhiy_Rebrov_%2822212674656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:26",
+   "object": "Сергей Ребров - Serhiy Rebrov (22212674656)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Serhiy Rebrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Serhiy Rebrov"
+    ]
+   ],
+   "photoKey": "serhiyrebrov22212674656",
+   "photoNumber": "22212674656",
+   "passed": [
+    "in his own category \"Serhiy Rebrov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.091,
+     "sharp": 251,
+     "quality": null,
+     "lum": 122,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.5660772323608398,
+     "y": 0.13223817944526672,
+     "w": 0.0915103554725647,
+     "h": 0.1374034881591797,
+     "conf": 0.9128472805023193
+    },
+    "crop": {
+     "x": 0.5108,
+     "y": 0.0202,
+     "s": 0.2179,
+     "side": 223,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 3
+   }
+  },
+  {
+   "order": 11,
+   "file": "Матч «Динамо» - «Таврия» 4-1. Молодёжное первенство. 24 июля 2009 года — 43957.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%8F%C2%BB_4-1._%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%BD%D0%BE%D0%B5_%D0%BF%D0%B5%D1%80%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE._24_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_43957.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%8F%C2%BB_4-1._%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%BD%D0%BE%D0%B5_%D0%BF%D0%B5%D1%80%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE._24_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_43957.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%8F%C2%BB_4-1._%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%BD%D0%BE%D0%B5_%D0%BF%D0%B5%D1%80%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE._24_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_43957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 492,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 590,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%8F%C2%BB_4-1._%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%BD%D0%BE%D0%B5_%D0%BF%D0%B5%D1%80%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE._24_%D0%B8%D1%8E%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_43957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2009-07-24",
+   "object": "Матч «Динамо» - «Таврия» 4-1. Молодёжное первенство. 24 июля 2009 года — 43957",
+   "desc": "Матч «Динамо» - «Таврия» 4-1. Молодёжное первенство. 24 июля 2009 года",
+   "cats": [
+    "2009-07-24 Dynamo Kyiv U-21 vs Tavriya Simferopol U-21",
+    "Serhiy Rebrov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "4124200943957",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 590: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Открытая тренировка сборной Украины 2 июня 2009 года — 37715.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_2_%D0%B8%D1%8E%D0%BD%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_37715.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_2_%D0%B8%D1%8E%D0%BD%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_37715.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_2_%D0%B8%D1%8E%D0%BD%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_37715.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 452,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 542,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_2_%D0%B8%D1%8E%D0%BD%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_37715.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2009-06-02",
+   "object": "Открытая тренировка сборной Украины 2 июня 2009 года — 37715",
+   "desc": "Открытая тренировка сборной Украины 2 июня 2009 года",
+   "cats": [
+    "2009-06-02 Ukraine national football team open training",
+    "Serhiy Rebrov"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2200937715",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 542: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-04T16:47:51.708Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q296992 filetype:bitmap filew:>499",
+  "found": 323,
+  "removed": {
+   "it depicts another player too": 18,
+   "already in his list, or already set aside there": 15,
+   "no date, or a date outside his playing years": 238,
+   "under 400 px, or very wide": 39,
+   "art, by its text or categories": 11
+  },
+  "added": 2,
+  "at": "2026-12-04T22:46:34.550Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:36:37.321Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 10,
+  "pass": 4,
+  "clean": 1,
+  "best": "Serhiy Rebrov (2011-09-18).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:40.961Z"
+ }
+}

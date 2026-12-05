@@ -1,0 +1,635 @@
+{
+ "id": "Q22005877",
+ "name": "Kostas Tsimikas",
+ "era": "playing now",
+ "rank": 3035,
+ "category": "Kostas Tsimikas",
+ "categoriesOnRecord": [
+  "Kostas Tsimikas"
+ ],
+ "p18": [
+  "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2184 by Stepro.jpg"
+ ],
+ "removed": {
+  "also in another person's category": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 5,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kostas Tsimikas"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "doubts": [
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5937 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Curtis Jones (association football player)\")"
+  ],
+  [
+   "WINNERS (52134492753).jpg",
+   "its text names another player",
+   "\"jordan henderson\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2184 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2184_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2184_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2184_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2184_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2184 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Konstantinos 'Kostas' Tsimikas (FC Liverpool, 21)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Kostas Tsimikas"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kostas Tsimikas"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2184bystepro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3162 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.127,
+     "sharp": 1154,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 200
+    },
+    "face": {
+     "x": 0.29521533846855164,
+     "y": 0.22905544936656952,
+     "w": 0.39902380108833313,
+     "h": 0.3990160822868347,
+     "conf": 0.7736534476280212
+    },
+    "crop": {
+     "x": 0.0499,
+     "y": 0,
+     "s": 0.9501,
+     "side": 3004,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 4
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kostas Tsimikas 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kostas_Tsimikas_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Kostas_Tsimikas_06042025_%281%29.jpg/500px-Kostas_Tsimikas_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 830,
+    "original": false
+   },
+   "original": {
+    "w": 1009,
+    "h": 1675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kostas_Tsimikas_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:44:47",
+   "object": "Kostas Tsimikas 06042025 (1)",
+   "desc": "Kostas Tsimikas arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Kostas Tsimikas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kostas Tsimikas"
+    ]
+   ],
+   "photoKey": "kostastsimikas060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kostas Tsimikas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1009 x 1675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 726,
+     "quality": null,
+     "lum": 118,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.4713931977748871,
+     "y": 0.14778876304626465,
+     "w": 0.13547459244728088,
+     "h": 0.08161213994026184,
+     "conf": 0.8284579515457153
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2233 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2233_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2233_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2233_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3162,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2233_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2233 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Konstantinos 'Kostas' Tsimikas (FC Liverpool, 21)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Kostas Tsimikas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kostas Tsimikas"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2233bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kostas Tsimikas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3162 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 21,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.182,
+     "sharp": 1051,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 112
+    },
+    "face": {
+     "x": 0.41473010182380676,
+     "y": 0.19471703469753265,
+     "w": 0.22452345490455627,
+     "h": 0.22453100979328156,
+     "conf": 0.885672926902771
+    },
+    "crop": {
+     "x": 0.2188,
+     "y": 0.0116,
+     "s": 0.5346,
+     "side": 1690,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 71,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5936 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_IMG_5936_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_IMG_5936_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_IMG_5936_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2581,
+    "h": 3872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_IMG_5936_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool IMG 5936 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Konstantinos 'Kostas' Tsimikas (FC Liverpool, 21)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Kostas Tsimikas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kostas Tsimikas"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpoolimg5936bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kostas Tsimikas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2581 x 3872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 232,
+     "quality": null,
+     "lum": 128,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.34864288568496704,
+     "y": 0.1282529979944229,
+     "w": 0.12843674421310425,
+     "h": 0.08564536273479462,
+     "conf": 0.6982632279396057
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Kostas Tsimikas Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021) 17 (retouched).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kostas_Tsimikas_Liverpool_FC_gegen_1._FSV_Mainz_05_(Testspiel_23._Juli_2021)_17_(retouched).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Kostas_Tsimikas_Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_17_%28retouched%29.jpg/500px-Kostas_Tsimikas_Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_17_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 836,
+    "original": false
+   },
+   "original": {
+    "w": 2036,
+    "h": 3405,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Kostas_Tsimikas_Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_17_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-23 17:43:42",
+   "object": "Kostas Tsimikas Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021) 17 (retouched)",
+   "desc": "Testspiel in Grödig",
+   "cats": [
+    "Kostas Tsimikas",
+    "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kostas Tsimikas"
+    ]
+   ],
+   "photoKey": "kostastsimikasliverpoolfcgegen1fsvmainz05testspiel23juli202117",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kostas Tsimikas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2036 x 3405: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -10,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.094,
+     "sharp": 642,
+     "quality": null,
+     "lum": 163,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.3047771453857422,
+     "y": 0.10615196824073792,
+     "w": 0.15606677532196045,
+     "h": 0.09334003925323486,
+     "conf": 0.8660557270050049
+    },
+    "crop": {
+     "x": 0.2103,
+     "y": 0.0301,
+     "s": 0.3716,
+     "side": 757,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2194 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2194_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2194_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2194_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2194_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2194 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Konstantinos 'Kostas' Tsimikas (FC Liverpool, 21)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Kostas Tsimikas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kostas Tsimikas"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2194bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kostas Tsimikas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3872 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.561,
+     "sharp": 570,
+     "quality": null,
+     "lum": 116,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.37962955236434937,
+     "y": 0.21041491627693176,
+     "w": 0.20668894052505493,
+     "h": 0.3103528916835785,
+     "conf": 0.8003237843513489
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2195 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2195_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2195_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2195_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2195_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2195 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Konstantinos 'Kostas' Tsimikas (FC Liverpool, 21)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Kostas Tsimikas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kostas Tsimikas"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2195bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kostas Tsimikas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3872 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.123,
+     "sharp": 888,
+     "quality": null,
+     "lum": 131,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 98
+    },
+    "face": {
+     "x": 0.4287627041339874,
+     "y": 0.22872322797775269,
+     "w": 0.19585266709327698,
+     "h": 0.2940855622291565,
+     "conf": 0.9557432532310486
+    },
+    "crop": {
+     "x": 0.2726,
+     "y": 0,
+     "s": 0.4663,
+     "side": 1806,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 76,
+    "rank": 3
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T18:38:47.788Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:37:40.433Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 4,
+  "clean": 2,
+  "best": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2233 by Stepro.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:37.420Z"
+ }
+}

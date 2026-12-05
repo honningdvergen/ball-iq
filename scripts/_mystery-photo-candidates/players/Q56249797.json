@@ -1,0 +1,211 @@
+{
+ "id": "Q56249797",
+ "name": "András Schäfer",
+ "era": "playing now",
+ "rank": 4326,
+ "category": "András Schäfer",
+ "categoriesOnRecord": [
+  "András Schäfer"
+ ],
+ "p18": [
+  "Schäfer 2022.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 3,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "András Schäfer"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Adam Szalai leads Hungary to victory in Germany (September 2022).jpg",
+   "another player's whole name",
+   "adam szalai"
+  ],
+  [
+   "Kökçü and Schäfer in the international match (March 2024).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Schaferirl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schaferirl.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Schaferirl.jpg/500px-Schaferirl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 637,
+    "original": false
+   },
+   "original": {
+    "w": 776,
+    "h": 988,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Schaferirl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "mlsz.hu – the official website of the Hungarian Football Federation",
+   "date": "2025-11-16",
+   "object": "Schaferirl",
+   "desc": "Schäfer in 2025",
+   "cats": [
+    "András Schäfer",
+    "Hungary national association football team",
+    "Hungary national football team 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "schaferirl",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "776 x 988: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.058,
+     "sharp": 509,
+     "quality": null,
+     "lum": 141,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.529619574546814,
+     "y": 0.0924687385559082,
+     "w": 0.1121283769607544,
+     "h": 0.08801113069057465,
+     "conf": 0.8805460333824158
+    },
+    "crop": {
+     "x": 0.4575,
+     "y": 0.0206,
+     "s": 0.267,
+     "side": 207,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:44:56.551Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andras schafer\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "a scene, by its name": 3,
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:13:30.906Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:25.613Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "a scene, by its name": 3,
+   "already in his lists": 2,
+   "under 400 px, or very wide": 1,
+   "face: profile: not facing the camera": 1,
+   "face: smallFace": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:54:18.187Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56249797 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "it depicts another player too": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:51:11.143Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:38:24.764Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Schaferirl.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

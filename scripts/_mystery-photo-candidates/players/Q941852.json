@@ -1,0 +1,322 @@
+{
+ "id": "Q941852",
+ "name": "Daniele Padelli",
+ "era": "playing now",
+ "rank": 6183,
+ "category": "Daniele Padelli",
+ "categoriesOnRecord": [
+  "Daniele Padelli"
+ ],
+ "p18": [
+  "Zenit-Torino (1).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniele Padelli"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zenit-Torino (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Torino_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Zenit-Torino_%281%29.jpg/500px-Zenit-Torino_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 315,
+    "original": false
+   },
+   "original": {
+    "w": 1572,
+    "h": 989,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Zenit-Torino_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-03-12 20:37:26",
+   "object": "Zenit-Torino (1)",
+   "desc": "Daniele Padelli",
+   "cats": [
+    "Daniele Padelli"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Daniele Padelli"
+    ]
+   ],
+   "photoKey": "zenittorino1",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1572 x 989: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 2446,
+     "quality": null,
+     "lum": 66,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 119
+    },
+    "face": {
+     "x": 0.22237250208854675,
+     "y": 0.38434457778930664,
+     "w": 0.23725318908691406,
+     "h": 0.3765028119087219,
+     "conf": 0.8992336392402649
+    },
+    "crop": {
+     "x": 0.0174,
+     "y": 0.0766,
+     "s": 0.5649,
+     "side": 888,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 39,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "20150616 - Portugal - Italie - Genève - Daniele Padelli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Daniele_Padelli.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Daniele_Padelli.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Daniele_Padelli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 2392,
+    "h": 3584,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Daniele_Padelli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 18:53:28",
+   "object": "20150616 - Portugal - Italie - Genève - Daniele Padelli",
+   "desc": "20150616 - Portugal - Italie - Genève - Daniele Padelli",
+   "cats": [
+    "Daniele Padelli",
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniele Padelli"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevedanielepadelli",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniele Padelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2392 x 3584: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.094,
+     "sharp": 130,
+     "quality": null,
+     "lum": 101,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.4861990809440613,
+     "y": 0.12056030333042145,
+     "w": 0.09191709756851196,
+     "h": 0.06133487820625305,
+     "conf": 0.7910910248756409
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "20150616 - Portugal - Italie - Genève - Daniele Padelli 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Daniele_Padelli_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Daniele_Padelli_1.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Daniele_Padelli_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 894,
+    "h": 1340,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Daniele_Padelli_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 18:53:29",
+   "object": "20150616 - Portugal - Italie - Genève - Daniele Padelli 1",
+   "desc": "20150616 - Portugal - Italie - Genève - Daniele Padelli",
+   "cats": [
+    "Daniele Padelli",
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daniele Padelli"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevedanielepadelli1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daniele Padelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "894 x 1340: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -14,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.12,
+     "sharp": 1173,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.3882710337638855,
+     "y": 0.15486404299736023,
+     "w": 0.23416727781295776,
+     "h": 0.1563369631767273,
+     "conf": 0.9162384271621704
+    },
+    "crop": {
+     "x": 0.2554,
+     "y": 0.0275,
+     "s": 0.5575,
+     "side": 498,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:39:41.998Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:31:47.762Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "20150616 - Portugal - Italie - Genève - Daniele Padelli 1.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniele padelli\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:22:32.314Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:47.987Z"
+ }
+}

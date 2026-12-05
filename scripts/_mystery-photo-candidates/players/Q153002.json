@@ -1,0 +1,480 @@
+{
+ "id": "Q153002",
+ "name": "Riccardo Montolivo",
+ "era": "stopped in 2015 or later",
+ "rank": 747,
+ "category": "Riccardo Montolivo",
+ "categoriesOnRecord": [
+  "Riccardo Montolivo"
+ ],
+ "p18": [
+  "Riccardo Montolivo Euro 2012 vs England.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 4,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Riccardo Montolivo"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Andy Carroll and Riccardo Montolivo England-Italy Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Formazione Nazionale italiana vs Slovenia 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gargano and Montolivo Inter-Milan february 2013.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Italy national football team Euro 2012 vs England.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kevin-Prince Boateng taking photos of Yankee Stadium.jpg",
+   "another player's whole name",
+   "kevin prince boateng"
+  ],
+  [
+   "Marchisio, Xavi, Montolivo and Pirlo Euro 2012 final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mauro Tassotti standing in Yankee Stadium.jpg",
+   "another player's whole name",
+   "mauro tassotti"
+  ],
+  [
+   "Riccardo Montolivo and Andy Carroll England-Italy Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Riccardo Montolivo Euro 2012 vs England.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Riccardo Montolivo press conference (2).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Riccardo Montolivo press conference (3).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Riccardo Montolivo press conference (4).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Riccardo Montolivo press conference.jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Xabi Alonso, Jordi Alba and Riccardo Montolivo Euro 2012 final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Xavi and Riccardo Montolivo Euro 2012 final.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Italy national football team Euro 2012 final.jpg",
+   "its text names another player",
+   "\"daniele de rossi\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Montolivo corner.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Montolivo_corner.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Montolivo_corner.JPG/500px-Montolivo_corner.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 878,
+    "original": false
+   },
+   "original": {
+    "w": 796,
+    "h": 1397,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Montolivo_corner.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrea 93",
+   "date": "2008-09-24",
+   "object": "Montolivo corner",
+   "desc": "Riccardo Montolivo against S.S. Lazio",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Riccardo Montolivo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Montolivo"
+    ]
+   ],
+   "photoKey": "montolivocorner",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Montolivo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "796 x 1397: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Riccardo Montolivo 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Riccardo_Montolivo_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Riccardo_Montolivo_2013.jpg/500px-Riccardo_Montolivo_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 957,
+    "original": false
+   },
+   "original": {
+    "w": 532,
+    "h": 1018,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Riccardo_Montolivo_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "danheap77",
+   "date": "2013-02-24 19:32:59",
+   "object": "Riccardo Montolivo 2013",
+   "desc": "Riccardo Montolivo warm up with his team-mates before FC Internazionale Milano-AC Milan, february 2013",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "FC Internazionale Milano vs AC Milan, February 24, 2013",
+    "Riccardo Montolivo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Montolivo"
+    ]
+   ],
+   "photoKey": "riccardomontolivo2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Montolivo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "532 x 1018: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.204,
+     "sharp": 23,
+     "quality": null,
+     "lum": 124,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.5003151893615723,
+     "y": 0.07313858717679977,
+     "w": 0.16402077674865723,
+     "h": 0.08576352149248123,
+     "conf": 0.8353127837181091
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Riccardo Montolivo (19 02 2011).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Riccardo_Montolivo_(19_02_2011).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Riccardo_Montolivo_%2819_02_2011%29.jpg/500px-Riccardo_Montolivo_%2819_02_2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 427,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Riccardo_Montolivo_%2819_02_2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2011-02-19 16:26:34",
+   "object": "Riccardo Montolivo (19 02 2011)",
+   "desc": "Riccardo Montolivo (Caravaggio, 18 gennaio 1985) è un calciatore italiano, centrocampista della Fiorentina (della quale è il capitano) e della Nazionale italiana.",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Riccardo Montolivo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Montolivo"
+    ]
+   ],
+   "photoKey": "riccardomontolivo19022011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Montolivo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "640 x 427: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.5,
+     "sharp": 180,
+     "quality": null,
+     "lum": 120,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.32692837715148926,
+     "y": 0.24058717489242554,
+     "w": 0.14529970288276672,
+     "h": 0.21749451756477356,
+     "conf": 0.9032263159751892
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Montolivo Lazio Fiorentina.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Montolivo_Lazio_Fiorentina.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Montolivo_Lazio_Fiorentina.JPG/500px-Montolivo_Lazio_Fiorentina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 2448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Montolivo_Lazio_Fiorentina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrea 93",
+   "date": "2008-09-24",
+   "object": "Montolivo Lazio Fiorentina",
+   "desc": "Riccardo Montolivo against S.S. Lazio",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Riccardo Montolivo",
+    "SS Lazio v ACF Fiorentina, 24 September 2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Montolivo"
+    ]
+   ],
+   "photoKey": "montolivolaziofiorentina",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Montolivo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "3264 x 2448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T15:53:49.210Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:10:01.471Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q153002 filetype:bitmap filew:>499",
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "it depicts another player too": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:34:36.752Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"riccardo montolivo\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:52:34.978Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:13.163Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 29,
+  "removed": {
+   "already in his lists": 20,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:37:29.569Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:28:35.354Z"
+ }
+}

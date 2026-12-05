@@ -1,0 +1,337 @@
+{
+ "id": "Q2245840",
+ "name": "Yaya Sanogo",
+ "era": "playing now",
+ "rank": 4232,
+ "category": "Yaya Sanogo",
+ "categoriesOnRecord": [
+  "Yaya Sanogo"
+ ],
+ "p18": [
+  "Yaya Sanogo 27-02-2016 1.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "his whole name is not in its name or description": 34,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yaya Sanogo"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "Arsenal vs Fenerbahce (9614461464).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9614464320).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nacho with a manly high five (9611225443).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Oxlade - Chamberlain, Sanogo and Flamini (12574923914).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yaya Sanogo 27-02-2016 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yaya_Sanogo_27-02-2016_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Yaya_Sanogo_27-02-2016_1.jpg/500px-Yaya_Sanogo_27-02-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 805,
+    "original": false
+   },
+   "original": {
+    "w": 1491,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Yaya_Sanogo_27-02-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/109430286@N06/",
+   "date": "2016-02-27 15:48:14",
+   "object": "Yaya Sanogo 27-02-2016 1",
+   "desc": "Yaya Sanogo playing for Charlton Athletic against Reading at The Valley , London on 27 February 2016",
+   "cats": [
+    "Charlton Athletic v Reading, 27 February 2016",
+    "Yaya Sanogo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yaya Sanogo"
+    ]
+   ],
+   "photoKey": "yayasanogo270220161",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1491 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.239,
+     "sharp": 2212,
+     "quality": null,
+     "lum": 146,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 173
+    },
+    "face": {
+     "x": 0.06259199976921082,
+     "y": 0.11171456426382065,
+     "w": 0.34576889872550964,
+     "h": 0.21476781368255615,
+     "conf": 0.8575680255889893
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yaya Sanogo.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Yaya_Sanogo.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Yaya_Sanogo.JPG/500px-Yaya_Sanogo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 760,
+    "original": false
+   },
+   "original": {
+    "w": 1340,
+    "h": 2036,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Yaya_Sanogo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-12-09 21:54:42",
+   "object": "Yaya Sanogo",
+   "desc": "Yaya Sanogo sous le maillot d'Arsenal.",
+   "cats": [
+    "Galatasaray v Arsenal, 9 December 2014",
+    "Yaya Sanogo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yaya Sanogo"
+    ]
+   ],
+   "photoKey": "yayasanogo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yaya Sanogo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1340 x 2036: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Yaya Sanogo CPFC 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yaya_Sanogo_CPFC_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Yaya_Sanogo_CPFC_2015.jpg/500px-Yaya_Sanogo_CPFC_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 724,
+    "original": false
+   },
+   "original": {
+    "w": 1369,
+    "h": 1981,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Yaya_Sanogo_CPFC_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-05-03 14:13",
+   "object": "Yaya Sanogo CPFC 2015",
+   "desc": "Yaya Sanogo playing for Crystal Palace in May 2015",
+   "cats": [
+    "Chelsea v Crystal Palace, 3 May 2015",
+    "Number 9 on association football kits",
+    "Yaya Sanogo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yaya Sanogo"
+    ]
+   ],
+   "photoKey": "yayasanogocpfc2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yaya Sanogo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1369 x 1981: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.346,
+     "sharp": 27,
+     "quality": null,
+     "lum": 120,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.4564802944660187,
+     "y": 0.0850328728556633,
+     "w": 0.1252184808254242,
+     "h": 0.08646584302186966,
+     "conf": 0.810297966003418
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:29:00.483Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:25:57.512Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yaya sanogo\" filetype:bitmap filew:>499"
+  ],
+  "found": 42,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "outside his category: his whole name not in its file name or title": 34,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:00:34.455Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:28.817Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 42,
+  "removed": {
+   "already in his lists": 7,
+   "also in another person's category": 34,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:14:36.291Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2245840 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T23:13:43.312Z"
+ }
+}

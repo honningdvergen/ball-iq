@@ -1,0 +1,293 @@
+{
+ "id": "Q19362872",
+ "name": "Jorge Carrascal",
+ "era": "playing now",
+ "rank": 7177,
+ "category": "Jorge Carrascal",
+ "categoriesOnRecord": [
+  "Jorge Carrascal"
+ ],
+ "p18": [
+  "Jorge Carrascal in 2022.jpg"
+ ],
+ "removed": {
+  "shown for another player": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jorge Carrascal"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jorge Carrascal in 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorge_Carrascal_in_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jorge_Carrascal_in_2022.jpg/500px-Jorge_Carrascal_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 780,
+    "original": false
+   },
+   "original": {
+    "w": 624,
+    "h": 974,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Jorge_Carrascal_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-04-20",
+   "object": "Jorge Carrascal in 2022",
+   "desc": "Карраскаль левитировал, Николсон пытался поговорить с арбитром. «Спартак» одолел ЦСКА в Кубке",
+   "cats": [
+    "Jorge Carrascal",
+    "PFC CSKA Moscow vs. FC Spartak Moscow, 20 April 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jorge Carrascal"
+    ]
+   ],
+   "photoKey": "jorgecarrascalin2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "624 x 974: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.212,
+     "sharp": 1503,
+     "quality": null,
+     "lum": 95,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.446399062871933,
+     "y": 0.12345509976148605,
+     "w": 0.2359401285648346,
+     "h": 0.1512213945388794,
+     "conf": 0.8069753646850586
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Jorge Carrascal 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorge_Carrascal_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jorge_Carrascal_2022.jpg/500px-Jorge_Carrascal_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 553,
+    "h": 835,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Jorge_Carrascal_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-02-26",
+   "object": "Jorge Carrascal 2022",
+   "desc": "Jorge Carrascal with PFC CSKA Moscow in a game against FC Spartak Moscow.",
+   "cats": [
+    "Jorge Carrascal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jorge Carrascal"
+    ]
+   ],
+   "photoKey": "jorgecarrascal2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jorge Carrascal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "553 x 835: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 53,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.579,
+     "sharp": 158,
+     "quality": null,
+     "lum": 143,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.5160107612609863,
+     "y": 0.09820477664470673,
+     "w": 0.12981796264648438,
+     "h": 0.08598443865776062,
+     "conf": 0.8037827014923096
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Jorge Carrascal 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jorge_Carrascal_2025.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Jorge_Carrascal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 487,
+    "h": 863,
+    "original": true
+   },
+   "original": {
+    "w": 487,
+    "h": 863,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Jorge_Carrascal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов / ФК «Зенит»",
+   "date": "2025-04-26",
+   "object": "Jorge Carrascal 2025",
+   "desc": "Jorge Carrascal with FC Dynamo Moscow in a game against FC Zenit Saint Petersburg.",
+   "cats": [
+    "Jorge Carrascal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jorge Carrascal"
+    ]
+   ],
+   "photoKey": "jorgecarrascal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jorge Carrascal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "487 x 863: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:05:56.854Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:56:06.696Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jorge carrascal\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:38:26.145Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:09.932Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 3,
+   "shown for another player": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:07:31.758Z",
+  "sharpFloor": 600
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "id": "Q982113",
+ "name": "Mū Kanazaki",
+ "era": "playing now",
+ "rank": 701,
+ "category": "Mū Kanazaki",
+ "categoriesOnRecord": [
+  "Mū Kanazaki"
+ ],
+ "p18": [
+  "Mu Kanazaki FCN 2013.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mū Kanazaki"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mu Kanazaki FCN 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mu_Kanazaki_FCN_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mu_Kanazaki_FCN_2013.jpg/500px-Mu_Kanazaki_FCN_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 1801,
+    "h": 2453,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Mu_Kanazaki_FCN_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franconia",
+   "date": "2013-06-23",
+   "object": "Mu Kanazaki FCN 2013",
+   "desc": "Mū Kanazaki, football player for German side 1. FC Nürnberg, 2012/13 season, first training session",
+   "cats": [
+    "Mū Kanazaki"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mū Kanazaki"
+    ]
+   ],
+   "photoKey": "mukanazakifcn2013",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1801 x 2453: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -2,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.027,
+     "sharp": 1827,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.41384655237197876,
+     "y": 0.17622976005077362,
+     "w": 0.2665414810180664,
+     "h": 0.1957109421491623,
+     "conf": 0.8455767035484314
+    },
+    "crop": {
+     "x": 0.2347,
+     "y": 0.0167,
+     "s": 0.6346,
+     "side": 1143,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 75,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:40:45.131Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:54:49.113Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Mu Kanazaki FCN 2013.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mu kanazaki\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:10:46.468Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 1,
+  "removed": {
+   "already in his lists": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:53:00.184Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:11.238Z"
+ }
+}

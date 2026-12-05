@@ -1,0 +1,499 @@
+{
+ "id": "Q208422",
+ "name": "Taye Taiwo",
+ "era": "playing now",
+ "rank": 1916,
+ "category": "Taye Taiwo",
+ "categoriesOnRecord": [
+  "Taye Taiwo"
+ ],
+ "p18": [
+  "Taye Taiwo 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 2,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Taye Taiwo"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Croce rossa in campo 4 wikicommons.jpg",
+   "another player's last name",
+   "campo"
+  ],
+  [
+   "Lucho Gonzalez à terre.jpg",
+   "another player's whole name",
+   "lucho gonzalez"
+  ],
+  [
+   "Mexes 4 wikicommons 3.jpg",
+   "another player's last name",
+   "mexes"
+  ],
+  [
+   "Taye Taiwo - Habib Beye Olympique de Marseille.jpg",
+   "another player's whole name",
+   "habib beye"
+  ]
+ ],
+ "doubts": [
+  [
+   "Olympique de Marseille - Girondins de Bordeaux 2007 2008 Taye Taiwo.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Marouane Chamakh\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Taye Taiwo 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taye_Taiwo_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Taye_Taiwo_2018.jpg/500px-Taye_Taiwo_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1812,
+    "h": 1812,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Taye_Taiwo_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Peltimikko",
+   "date": "2018-07-09 19:44:24",
+   "object": "Taye Taiwo 2018",
+   "desc": "Association football player Taye Taiwo (RoPS)",
+   "cats": [
+    "Taye Taiwo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Taye Taiwo"
+    ]
+   ],
+   "photoKey": "tayetaiwo2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1812 x 1812: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -16,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.155,
+     "sharp": 1372,
+     "quality": null,
+     "lum": 77,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 137
+    },
+    "face": {
+     "x": 0.40301209688186646,
+     "y": 0.1691928505897522,
+     "w": 0.2743302583694458,
+     "h": 0.27433305978775024,
+     "conf": 0.8043418526649475
+    },
+    "crop": {
+     "x": 0.252,
+     "y": 0,
+     "s": 0.6532,
+     "side": 1184,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Taye Taiwo'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Taye_Taiwo%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Taye_Taiwo%2714.JPG/500px-Taye_Taiwo%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 809,
+    "original": false
+   },
+   "original": {
+    "w": 1025,
+    "h": 1658,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Taye_Taiwo%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-02 19:11:01",
+   "object": "Taye Taiwo'14",
+   "desc": "Taye Taiwo",
+   "cats": [
+    "Taye Taiwo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Taye Taiwo"
+    ]
+   ],
+   "photoKey": "tayetaiwo14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Taye Taiwo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1025 x 1658: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Taye Taiwo Bursaspor.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Taye_Taiwo_Bursaspor.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Taye_Taiwo_Bursaspor.JPG/500px-Taye_Taiwo_Bursaspor.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 619,
+    "original": false
+   },
+   "original": {
+    "w": 1961,
+    "h": 2427,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Taye_Taiwo_Bursaspor.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-02 20:30:40",
+   "object": "Taye Taiwo Bursaspor",
+   "desc": "Taiwo with Bursaspor",
+   "cats": [
+    "Taye Taiwo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Taye Taiwo"
+    ]
+   ],
+   "photoKey": "tayetaiwobursaspor",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Taye Taiwo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1961 x 2427: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Taye Taiwo 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taye_Taiwo_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Taye_Taiwo_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Taye_Taiwo_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2012-08-29",
+   "object": "Taye Taiwo 2012",
+   "desc": "Динамо - Боруссия М. Накануне",
+   "cats": [
+    "2012-08-28 FC Dynamo Kyiv open training",
+    "Taye Taiwo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Taye Taiwo"
+    ]
+   ],
+   "photoKey": "tayetaiwo2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Taye Taiwo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "465 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "DFM Taiwo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DFM_Taiwo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/DFM_Taiwo.jpg/500px-DFM_Taiwo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4032,
+    "h": 3024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/DFM_Taiwo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Paul Rourgue",
+   "date": "2019-12-09",
+   "object": "DFM Taiwo",
+   "desc": "Débat Foot Marseille avec Taye Taiwo en 2019",
+   "cats": [
+    "Taye Taiwo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Taye Taiwo"
+    ]
+   ],
+   "photoKey": "dfmtaiwo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Taye Taiwo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4032 x 3024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Матч «Боруссия» М - «Динамо». Перед матчем. 20 августа 2012 года — 267242.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%91%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D1%8F%C2%BB_%D0%9C_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC._20_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_267242.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%91%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D1%8F%C2%BB_%D0%9C_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC._20_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_267242.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%91%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D1%8F%C2%BB_%D0%9C_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC._20_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_267242.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%91%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%B8%D1%8F%C2%BB_%D0%9C_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%BC%D0%B0%D1%82%D1%87%D0%B5%D0%BC._20_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_267242.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2012-08-20",
+   "object": "Матч «Боруссия» М - «Динамо». Перед матчем. 20 августа 2012 года — 267242",
+   "desc": "Матч «Боруссия» М - «Динамо». Перед матчем. 20 августа 2012 года",
+   "cats": [
+    "2012-08-21 Borussia Mönchengladbach vs Dynamo Kyiv",
+    "Betão",
+    "Danilo Silva",
+    "Taye Taiwo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "202012267242",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T17:00:23.713Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q208422 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 2,
+   "under 400 px, or very wide": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T22:56:50.061Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:41:38.399Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 1,
+  "best": "Taye Taiwo 2018.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"taye taiwo\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "outside his category: his whole name not in its file name or title": 3,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:14:34.680Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:15.780Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 24,
+  "removed": {
+   "already in his lists": 11,
+   "under 400 px, or very wide": 7,
+   "also in another person's category": 2,
+   "no standard-width thumbnail": 3,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:23:11.477Z",
+  "sharpFloor": 600
+ }
+}

@@ -1,0 +1,541 @@
+{
+ "id": "Q24068577",
+ "name": "Fikayo Tomori",
+ "era": "playing now",
+ "rank": 2180,
+ "category": "Fikayo Tomori",
+ "categoriesOnRecord": [
+  "Fikayo Tomori"
+ ],
+ "p18": [
+  "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 42.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 13,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 17,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fikayo Tomori"
+   ],
+   "files": 39,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "Bakayoko e Tomori.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 28.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 35.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 42 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 42.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 44.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 50.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 59.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Krunic e Tomori.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 35.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "The Prime Minister visits St George's Park - 53247103362.jpg",
+   "another player's last name",
+   "george"
+  ],
+  [
+   "Tomori vs Liverpool 2019 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tomori vs Liverpool 2019.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chelsea 2 Manchester City 1 (5-2 Agg).jpg",
+   "its text names another player",
+   "\"ola aina\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tomori Milan 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomori_Milan_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tomori_Milan_2022.jpg/500px-Tomori_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 533,
+    "original": false
+   },
+   "original": {
+    "w": 1370,
+    "h": 1460,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Tomori_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2022-02-13 14:09:51",
+   "object": "Tomori Milan 2022",
+   "desc": "Fikayo Tomori in Milan-Sampdoria 2021-2022.",
+   "cats": [
+    "A.C. Milan team jerseys (Puma)",
+    "Fikayo Tomori"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fikayo Tomori"
+    ]
+   ],
+   "photoKey": "tomorimilan2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fikayo Tomori\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1370 x 1460: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 5,
+     "quality": null,
+     "lum": 140,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 32
+    },
+    "face": {
+     "x": 0.37197956442832947,
+     "y": 0.24409960210323334,
+     "w": 0.06315848231315613,
+     "h": 0.05923543870449066,
+     "conf": 0.8111634850502014
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Tomori 2 Milan-Torino 2021-22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomori_2_Milan-Torino_2021-22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tomori_2_Milan-Torino_2021-22.jpg/500px-Tomori_2_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 437,
+    "original": false
+   },
+   "original": {
+    "w": 2232,
+    "h": 1949,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tomori_2_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-26 21:04:19",
+   "object": "Tomori 2 Milan-Torino 2021-22",
+   "desc": "Giocatore Fikayo Tomori durante la partita Milan-Torino del campionato 2021-2022.",
+   "cats": [
+    "2021-2022 Serie A Milan vs Torino",
+    "A.C. Milan team jerseys (Puma)",
+    "Fikayo Tomori"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fikayo Tomori"
+    ]
+   ],
+   "photoKey": "tomori2milantorino202122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fikayo Tomori\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2232 x 1949: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 6,
+     "quality": null,
+     "lum": 126,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 23
+    },
+    "face": {
+     "x": 0.47560110688209534,
+     "y": 0.2851114869117737,
+     "w": 0.046679407358169556,
+     "h": 0.0534575879573822,
+     "conf": 0.60841965675354
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Tomori Milan-Torino 2021-22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomori_Milan-Torino_2021-22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Tomori_Milan-Torino_2021-22.jpg/500px-Tomori_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 416,
+    "original": false
+   },
+   "original": {
+    "w": 2126,
+    "h": 1769,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Tomori_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-26 21:09:15",
+   "object": "Tomori Milan-Torino 2021-22",
+   "desc": "Giocatore Fikayo Tomori durante la partita Milan-Torino del campionato 2021-2022.",
+   "cats": [
+    "2021-2022 Serie A Milan vs Torino",
+    "A.C. Milan team jerseys (Puma)",
+    "Fikayo Tomori"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fikayo Tomori"
+    ]
+   ],
+   "photoKey": "tomorimilantorino202122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fikayo Tomori\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2126 x 1769: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 5,
+     "quality": null,
+     "lum": 136,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.4756314158439636,
+     "y": 0.2690492272377014,
+     "w": 0.04852592945098877,
+     "h": 0.05835366249084473,
+     "conf": 0.6796294450759888
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "FikayoTomori.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FikayoTomori.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/FikayoTomori.jpg/500px-FikayoTomori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1157,
+    "original": false
+   },
+   "original": {
+    "w": 1071,
+    "h": 2478,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/FikayoTomori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 15:25",
+   "object": "FikayoTomori",
+   "desc": "31.8.19",
+   "cats": [
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Fikayo Tomori",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fikayotomori",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1071 x 2478: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Chelsea 1 Liverpool 2 (48782246973).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Liverpool_2_(48782246973).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chelsea_1_Liverpool_2_%2848782246973%29.jpg/500px-Chelsea_1_Liverpool_2_%2848782246973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Chelsea_1_Liverpool_2_%2848782246973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-09-22 15:56",
+   "object": "Chelsea 1 Liverpool 2 (48782246973)",
+   "desc": "22.9.22",
+   "cats": [
+    "Chelsea v Liverpool, 22 September 2019",
+    "Fikayo Tomori",
+    "Photographs by Chelsea Debs in September 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1liverpool248782246973",
+   "photoNumber": "48782246973",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:16:40.038Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fikayo tomori\" filetype:bitmap filew:>499"
+  ],
+  "found": 39,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 17,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:50:50.361Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:49.951Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:37:00.169Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "already in his lists": 18,
+   "also in another person's category": 13,
+   "under 400 px, or very wide": 4,
+   "its text names another player": 1,
+   "face: lookingDown": 1,
+   "face: more than one face": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:49:57.994Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q24068577 filetype:bitmap filew:>499",
+  "found": 27,
+  "removed": {
+   "it depicts another player too": 7,
+   "already in his list, or already set aside there": 18
+  },
+  "added": 2,
+  "at": "2026-12-04T23:06:16.137Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:46:14.557Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

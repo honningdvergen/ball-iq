@@ -1,0 +1,240 @@
+{
+ "id": "Q236534",
+ "name": "Aya Miyama",
+ "era": "playing now",
+ "rank": 1685,
+ "category": "Aya Miyama",
+ "categoriesOnRecord": [
+  "Aya Miyama"
+ ],
+ "p18": [
+  "Aya Miyama in 2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 6,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aya Miyama"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Australia vs Japan 2015-06-27 FIFA Women's World Cup Canada 2015 - Edmonton (19038446889).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Aya Miyama vs USA.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Carli Lloyd USA vs Japan 2015 WWC Final 2015-07-05 (19325379710) (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fletcher and Miyama.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lisa De Vanna Aya Miyama FIFA Women's World Cup Canada 2015 - Edmonton (19037007230).jpg",
+   "another player's whole name",
+   "lisa de vanna"
+  ],
+  [
+   "Weber and Miyama.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Women's Soccer - USA vs Japan (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Women's Soccer - USA vs Japan (6).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Miyama-2010-bos.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Kelly Smith\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aya Miyama in 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aya_Miyama_in_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Aya_Miyama_in_2011.jpg/500px-Aya_Miyama_in_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 639,
+    "original": false
+   },
+   "original": {
+    "w": 626,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Aya_Miyama_in_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "The original uploader was Thewomensgame at English Wikipedia .",
+   "date": "16 July 2011 (original upload date)",
+   "object": "Aya Miyama in 2011",
+   "desc": "Aya Miyama playing for Japan against Sweden in the 2011 FIFA Women's World Cup semi finals",
+   "cats": [
+    "Aya Miyama",
+    "Japan and Sweden Semi-finals match at the FIFA Women's World Cup 2011-07-13"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Aya Miyama"
+    ]
+   ],
+   "photoKey": "ayamiyamain2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "626 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:41:50.849Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:34:32.191Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q236534 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T22:37:55.133Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aya miyama\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T01:53:50.588Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:53.333Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 5,
+   "face: a scene, not a portrait (\"Award\")": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:13:46.256Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:38:01.265Z"
+ }
+}

@@ -1,0 +1,732 @@
+{
+ "id": "Q44118",
+ "name": "Hamit Altıntop",
+ "era": "stopped in 2015 or later",
+ "rank": 810,
+ "category": "Hamit Altıntop",
+ "categoriesOnRecord": [
+  "Hamit Altıntop"
+ ],
+ "p18": [
+  "Hamit Altıntop Fiorentina (cropped).JPG"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2,
+  "licence or author": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hamit Altıntop"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hamit Altıntop Fiorentina (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_Alt%C4%B1ntop_Fiorentina_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hamit_Alt%C4%B1ntop_Fiorentina_%28cropped%29.JPG/500px-Hamit_Alt%C4%B1ntop_Fiorentina_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 789,
+    "original": false
+   },
+   "original": {
+    "w": 874,
+    "h": 1379,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Hamit_Alt%C4%B1ntop_Fiorentina_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-08-08",
+   "object": "Hamit Altıntop Fiorentina (cropped)",
+   "desc": "Hamit with GS kit",
+   "cats": [
+    "Hamit Altıntop"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hamit Altıntop"
+    ]
+   ],
+   "photoKey": "hamitaltintopfiorentina",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "874 x 1379: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Hamit Altıntop 2015.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_Alt%C4%B1ntop_2015.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hamit_Alt%C4%B1ntop_2015.JPG/500px-Hamit_Alt%C4%B1ntop_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 460,
+    "original": false
+   },
+   "original": {
+    "w": 1359,
+    "h": 1250,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hamit_Alt%C4%B1ntop_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2015-02-27 01:27:41",
+   "object": "Hamit Altıntop 2015",
+   "desc": "Hamit Altıntop 2015",
+   "cats": [
+    "Hamit Altıntop"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamit Altıntop"
+    ]
+   ],
+   "photoKey": "hamitaltintop2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamit Altıntop\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1359 x 1250: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Hamit altıntop'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_alt%C4%B1ntop%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hamit_alt%C4%B1ntop%2714.JPG/500px-Hamit_alt%C4%B1ntop%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 733,
+    "original": false
+   },
+   "original": {
+    "w": 1343,
+    "h": 1969,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hamit_alt%C4%B1ntop%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-03-08 20:39:08",
+   "object": "Hamit altıntop'14",
+   "desc": "Hamit Altıntop 195 gün sonra çıktığı ilk lig maçında",
+   "cats": [
+    "Hamit Altıntop"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamit Altıntop"
+    ]
+   ],
+   "photoKey": "hamitaltintop14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamit Altıntop\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1343 x 1969: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Hamit Altintop crop.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_Altintop_crop.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hamit_Altintop_crop.JPG/500px-Hamit_Altintop_crop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 1212,
+    "h": 1720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Hamit_Altintop_crop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Nhosko",
+   "date": "2008-02-21",
+   "object": "Hamit Altintop crop",
+   "desc": "Hamit Altintop with the ball during the FC Bayern's 5-1 defeat of Aberdeen in the UEFA Cup.",
+   "cats": [
+    "Hamit Altıntop",
+    "Players of FC Bayern München 2007/2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamit Altıntop"
+    ]
+   ],
+   "photoKey": "hamitaltintop",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamit Altıntop\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1212 x 1720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.411,
+     "sharp": 128,
+     "quality": null,
+     "lum": 114,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.5865191221237183,
+     "y": 0.09244000166654587,
+     "w": 0.12793147563934326,
+     "h": 0.09011919051408768,
+     "conf": 0.6522055268287659
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Hamit Altıntop Akhisar.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_Alt%C4%B1ntop_Akhisar.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hamit_Alt%C4%B1ntop_Akhisar.JPG/500px-Hamit_Alt%C4%B1ntop_Akhisar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 641,
+    "original": false
+   },
+   "original": {
+    "w": 1734,
+    "h": 2223,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Hamit_Alt%C4%B1ntop_Akhisar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-09-23 20:13:05",
+   "object": "Hamit Altıntop Akhisar",
+   "desc": "Hamit akhisar'a karşı forma giyerken.",
+   "cats": [
+    "Hamit Altıntop",
+    "Men of Turkey in 2012",
+    "Sportspeople from Turkey in 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamit Altıntop"
+    ]
+   ],
+   "photoKey": "hamitaltintopakhisar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamit Altıntop\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1734 x 2223: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Hamit Altıntop BVB.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_Alt%C4%B1ntop_BVB.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Hamit_Alt%C4%B1ntop_BVB.JPG/500px-Hamit_Alt%C4%B1ntop_BVB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 859,
+    "original": false
+   },
+   "original": {
+    "w": 1211,
+    "h": 2081,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Hamit_Alt%C4%B1ntop_BVB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-10-22 22:28:01",
+   "object": "Hamit Altıntop BVB",
+   "desc": "Hamit Altıntop BVB",
+   "cats": [
+    "Hamit Altıntop"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamit Altıntop"
+    ]
+   ],
+   "photoKey": "hamitaltintopbvb",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamit Altıntop\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1211 x 2081: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Hamit Altıntop Fiorentina.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_Alt%C4%B1ntop_Fiorentina.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hamit_Alt%C4%B1ntop_Fiorentina.JPG/500px-Hamit_Alt%C4%B1ntop_Fiorentina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 765,
+    "original": false
+   },
+   "original": {
+    "w": 1534,
+    "h": 2347,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Hamit_Alt%C4%B1ntop_Fiorentina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-08-08",
+   "object": "Hamit Altıntop Fiorentina",
+   "desc": "Hamit with GS kit",
+   "cats": [
+    "Hamit Altıntop"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamit Altıntop"
+    ]
+   ],
+   "photoKey": "hamitaltintopfiorentina",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamit Altıntop\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1534 x 2347: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Hamit Altıntop'14 a.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_Alt%C4%B1ntop%2714_a.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hamit_Alt%C4%B1ntop%2714_a.JPG/500px-Hamit_Alt%C4%B1ntop%2714_a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 718,
+    "original": false
+   },
+   "original": {
+    "w": 1562,
+    "h": 2242,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hamit_Alt%C4%B1ntop%2714_a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-03-08 20:44:45",
+   "object": "Hamit Altıntop'14 a",
+   "desc": "Hamit Altıntop",
+   "cats": [
+    "Hamit Altıntop"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamit Altıntop"
+    ]
+   ],
+   "photoKey": "hamitaltintop14a",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamit Altıntop\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1562 x 2242: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Hamit Altintop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamit_Altintop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hamit_Altintop.jpg/500px-Hamit_Altintop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 2176,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hamit_Altintop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Nhosko ( talk ).",
+   "date": "2008-02-21",
+   "object": "Hamit Altintop",
+   "desc": "Hamit Altintop with the ball during the FC Bayern's 5-1 defeat of Aberdeen in the UEFA Cup.",
+   "cats": [
+    "Hamit Altıntop",
+    "Players of FC Bayern München 2007/2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamit Altıntop"
+    ]
+   ],
+   "photoKey": "hamitaltintop",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamit Altıntop\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "3264 x 2176: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "HamitAltintop4.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:HamitAltintop4.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/HamitAltintop4.JPG/500px-HamitAltintop4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 785,
+    "original": false
+   },
+   "original": {
+    "w": 998,
+    "h": 1567,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/HamitAltintop4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-08-08",
+   "object": "HamitAltintop4",
+   "desc": "Hamit wearing number 4 for Gala",
+   "cats": [
+    "Hamit Altıntop"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hamitaltintop4",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "998 x 1567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Hamitbayern.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamitbayern.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Hamitbayern.jpg/500px-Hamitbayern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 324,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Hamitbayern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "az1172",
+   "date": "2009-02-14",
+   "object": "Hamitbayern",
+   "desc": "Hertha Berlin 2 - 1 Bayern Munich (avant match)",
+   "cats": [
+    "Hamit Altıntop",
+    "Players of FC Bayern München 2008/2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hamitbayern",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1024 x 664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T15:57:49.285Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q44118 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 2,
+  "at": "2026-12-04T21:39:13.519Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:55:24.424Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 11,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hamit altintop\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:57:04.949Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:33.402Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "already in his lists": 11,
+   "licence or author": 3,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:40:55.607Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,835 @@
+{
+ "id": "Q286511",
+ "name": "Christian Karembeu",
+ "era": "everyone else",
+ "rank": 1220,
+ "category": "Christian Karembeu",
+ "categoriesOnRecord": [
+  "Christian Karembeu"
+ ],
+ "p18": [
+  "Christian Karembeu in 2017.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "file name: a joining word": 6,
+  "a scene, by its text": 1,
+  "under 400 px, or very wide": 2,
+  "licence or author": 3,
+  "description: another player's last name": 1,
+  "a relative": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christian Karembeu"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "2022-06-11 Christian Karembeu & José Ramos-Horta.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "2022-06-11 José Ramos-Horta & Christian Karembeu.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Christian & Adriana Karembeu.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Genève Indoors 2014 - 20140114 - David Sesa et Christian Karembeu.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Genève Indoors 2014 - 20140114 - Patrick Müller et Thomas Bickel.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Genève Indoors 2014 - 20140114 - Pierre Van Hooijdonk, Christian Karembeu et Thomas Bickel.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "doubts": [
+  [
+   "Christian Karembeu.jpg",
+   "description: another player's last name",
+   "press"
+  ],
+  [
+   "Legends Match Moscow - 30141080378.jpg",
+   "a relative",
+   "\"children\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Christian Karembeu in 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Karembeu_in_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Christian_Karembeu_in_2017.jpg/500px-Christian_Karembeu_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 2661,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Christian_Karembeu_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2017-06-14 20:02:15",
+   "object": "Christian Karembeu in 2017",
+   "desc": "Christian Karembeu (French pronunciation: ​[kʁistjɑ̃ karɑ̃bø]; born 3 December 1970) is a French former professional footballer who is currently the Strategic Advisor for Olympiacos.",
+   "cats": [
+    "Christian Karembeu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Christian Karembeu"
+    ]
+   ],
+   "photoKey": "christiankarembeuin2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2661 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -10,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.09,
+     "sharp": 1407,
+     "quality": null,
+     "lum": 90,
+     "faceShare": 0.517,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 259
+    },
+    "face": {
+     "x": 0.2367090880870819,
+     "y": 0.24902164936065674,
+     "w": 0.5172600746154785,
+     "h": 0.377707839012146,
+     "conf": 0.7349006533622742
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0259,
+     "s": 1,
+     "side": 2661,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Christian Karembeu (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Karembeu_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Christian_Karembeu_%28cropped%29.jpg/500px-Christian_Karembeu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 530,
+    "original": false
+   },
+   "original": {
+    "w": 1244,
+    "h": 1318,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Christian_Karembeu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Doha Stadium Plus Qatar",
+   "date": "2012",
+   "object": "Christian Karembeu (cropped)",
+   "desc": "Christian Karembeu en 2012",
+   "cats": [
+    "Christian Karembeu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Karembeu"
+    ]
+   ],
+   "photoKey": "christiankarembeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Karembeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1244 x 1318: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 13,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.099,
+     "sharp": 1908,
+     "quality": null,
+     "lum": 132,
+     "faceShare": 0.502,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 251
+    },
+    "face": {
+     "x": 0.3280183672904968,
+     "y": 0.2761324346065521,
+     "w": 0.5024227499961853,
+     "h": 0.4739881455898285,
+     "conf": 0.842703640460968
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1244,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Christian Karembeu - 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Karembeu_-_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Christian_Karembeu_-_2014.jpg/500px-Christian_Karembeu_-_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1807,
+    "h": 2710,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Christian_Karembeu_-_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2014-01-14 22:39:22",
+   "object": "Christian Karembeu - 2014",
+   "desc": "Christian Karembeu en 2014",
+   "cats": [
+    "Christian Karembeu",
+    "Genève indoors, 14th January 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Karembeu"
+    ]
+   ],
+   "photoKey": "christiankarembeu2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Karembeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1807 x 2710: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.009,
+     "sharp": 686,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.42,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 115
+    },
+    "face": {
+     "x": 0.40831172466278076,
+     "y": 0.14255334436893463,
+     "w": 0.23057806491851807,
+     "h": 0.15369246900081635,
+     "conf": 0.8258644938468933
+    },
+    "crop": {
+     "x": 0.2426,
+     "y": 0.0172,
+     "s": 0.549,
+     "side": 992,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 4
+   }
+  },
+  {
+   "order": 4,
+   "file": "Genève Indoors 2014 - 20140114 - Christian Karembeu 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu_1.jpg/500px-Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 1872,
+    "h": 2826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-01-14 21:54:01",
+   "object": "Genève Indoors 2014 - 20140114 - Christian Karembeu 1",
+   "desc": "Genève Indoors 2014 - 20140114 - Christian Karembeu",
+   "cats": [
+    "Christian Karembeu",
+    "Genève indoors, 14th January 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Karembeu"
+    ]
+   ],
+   "photoKey": "geneveindoors201420140114christiankarembeu1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Karembeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1872 x 2826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.493,
+     "sharp": 132,
+     "quality": null,
+     "lum": 90,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.46490541100502014,
+     "y": 0.0889354720711708,
+     "w": 0.11520561575889587,
+     "h": 0.07631262391805649,
+     "conf": 0.8596897125244141
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Genève Indoors 2014 - 20140114 - Christian Karembeu 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu_2.jpg/500px-Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-01-14 22:18:01",
+   "object": "Genève Indoors 2014 - 20140114 - Christian Karembeu 2",
+   "desc": "Genève Indoors 2014 - 20140114 - Christian Karembeu",
+   "cats": [
+    "Christian Karembeu",
+    "Genève indoors, 14th January 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Karembeu"
+    ]
+   ],
+   "photoKey": "geneveindoors201420140114christiankarembeu2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Karembeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3264 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 12,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.111,
+     "sharp": 2207,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.548,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 274
+    },
+    "face": {
+     "x": 0.3232365548610687,
+     "y": 0.28976768255233765,
+     "w": 0.548037052154541,
+     "h": 0.5480945706367493,
+     "conf": 0.6926536560058594
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3264,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 76,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "Christian Karembeu Pacific Games 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Karembeu_Pacific_Games_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Christian_Karembeu_Pacific_Games_2011.jpg/500px-Christian_Karembeu_Pacific_Games_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 654,
+    "original": false
+   },
+   "original": {
+    "w": 822,
+    "h": 1075,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Christian_Karembeu_Pacific_Games_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Roman.b",
+   "date": "2011",
+   "object": "Christian Karembeu Pacific Games 2011",
+   "desc": "Christian lors des Jeux du Pacifique de 2011",
+   "cats": [
+    "Christian Karembeu",
+    "Pacific Games"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Karembeu"
+    ]
+   ],
+   "photoKey": "christiankarembeupacificgames2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Karembeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "822 x 1075: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.149,
+     "sharp": 301,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 98
+    },
+    "face": {
+     "x": 0.36507341265678406,
+     "y": 0.2684756815433502,
+     "w": 0.19587817788124084,
+     "h": 0.1497291624546051,
+     "conf": 0.8383479118347168
+    },
+    "crop": {
+     "x": 0.2782,
+     "y": 0.1463,
+     "s": 0.4664,
+     "side": 383,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 1,
+    "rank": 5
+   }
+  },
+  {
+   "order": 7,
+   "file": "Football against poverty 2014 - Christian Karembeu (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Christian_Karembeu_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Football_against_poverty_2014_-_Christian_Karembeu_%282%29.jpg/500px-Football_against_poverty_2014_-_Christian_Karembeu_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 640,
+    "original": false
+   },
+   "original": {
+    "w": 2225,
+    "h": 2847,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Football_against_poverty_2014_-_Christian_Karembeu_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2014-03-04 22:05:26",
+   "object": "Football against poverty 2014 - Christian Karembeu (2)",
+   "desc": "Football against poverty 2014 - Christian Karembeu",
+   "cats": [
+    "Christian Karembeu",
+    "Football against poverty 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Karembeu"
+    ]
+   ],
+   "photoKey": "footballagainstpoverty2014christiankarembeu2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Karembeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2225 x 2847: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.608,
+     "sharp": 26,
+     "quality": null,
+     "lum": 62,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.3940965533256531,
+     "y": 0.1578620821237564,
+     "w": 0.09406113624572754,
+     "h": 0.07349954545497894,
+     "conf": 0.8263607025146484
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Football against poverty 2014 - Christian Karembeu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Christian_Karembeu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Football_against_poverty_2014_-_Christian_Karembeu.jpg/500px-Football_against_poverty_2014_-_Christian_Karembeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2470,
+    "h": 3705,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Football_against_poverty_2014_-_Christian_Karembeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2014-03-04 22:30:28",
+   "object": "Football against poverty 2014 - Christian Karembeu",
+   "desc": "Football against poverty 2014 - Christian Karembeu",
+   "cats": [
+    "Christian Karembeu",
+    "Football against poverty 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Karembeu"
+    ]
+   ],
+   "photoKey": "footballagainstpoverty2014christiankarembeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Karembeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2470 x 3705: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.425,
+     "sharp": 146,
+     "quality": null,
+     "lum": 92,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.4865274429321289,
+     "y": 0.13476064801216125,
+     "w": 0.10966897010803223,
+     "h": 0.07311344146728516,
+     "conf": 0.8355317711830139
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Genève Indoors 2014 - 20140114 - Christian Karembeu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu.jpg/500px-Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 2899,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Christian_Karembeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-01-14 21:25:04",
+   "object": "Genève Indoors 2014 - 20140114 - Christian Karembeu",
+   "desc": "Genève Indoors 2014 - 20140114 - Christian Karembeu",
+   "cats": [
+    "Christian Karembeu",
+    "Genève indoors, 14th January 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Karembeu"
+    ]
+   ],
+   "photoKey": "geneveindoors201420140114christiankarembeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Karembeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1920 x 2899: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:21:22.360Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:18:06.893Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 5,
+  "clean": 4,
+  "best": "Christian Karembeu in 2017.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q286511 filetype:bitmap filew:>499",
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "it depicts another player too": 4,
+   "licence or author": 3,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:11:29.930Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:49.796Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "already in his lists": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:39.415Z"
+ }
+}

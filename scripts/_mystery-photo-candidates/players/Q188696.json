@@ -1,0 +1,421 @@
+{
+ "id": "Q188696",
+ "name": "Christian Vieri",
+ "era": "everyone else",
+ "rank": 819,
+ "category": "Christian Vieri",
+ "categoriesOnRecord": [
+  "Christian Vieri"
+ ],
+ "p18": [
+  "Christian Vieri, 2025 (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christian Vieri"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Christian Vieri, 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Vieri,_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Christian_Vieri%2C_2025_%28cropped%29.jpg/500px-Christian_Vieri%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 830,
+    "h": 1245,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Christian_Vieri%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nehme1499",
+   "date": "2025-09-29 15:11:30",
+   "object": "Christian Vieri, 2025 (cropped)",
+   "desc": "Christian Vieri in Milan, 2025",
+   "cats": [
+    "Christian Vieri"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Christian Vieri"
+    ]
+   ],
+   "photoKey": "christianvieri2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "830 x 1245: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 3160,
+     "quality": null,
+     "lum": 133,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 345
+    },
+    "face": {
+     "x": 0.18707957863807678,
+     "y": 0.2094615399837494,
+     "w": 0.6905050277709961,
+     "h": 0.4603234827518463,
+     "conf": 0.7963952422142029
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Christian Vieri (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Vieri_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Christian_Vieri_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 417,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 417,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Christian_Vieri_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-08-26",
+   "object": "Christian Vieri (cropped)",
+   "desc": "Christian Vieri",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Christian Vieri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Vieri"
+    ]
+   ],
+   "photoKey": "christianvieri",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Vieri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "417 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Christian Vieri, 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Vieri,_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Christian_Vieri%2C_2025.jpg/500px-Christian_Vieri%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1030,
+    "h": 1545,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Christian_Vieri%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nehme1499",
+   "date": "2025-09-29 15:11:30",
+   "object": "Christian Vieri, 2025",
+   "desc": "Christian Vieri in Milan, 2025",
+   "cats": [
+    "Christian Vieri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Vieri"
+    ]
+   ],
+   "photoKey": "christianvieri2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Vieri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1030 x 1545: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 4,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.044,
+     "sharp": 3535,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.561,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 281
+    },
+    "face": {
+     "x": 0.26150786876678467,
+     "y": 0.2329612523317337,
+     "w": 0.5611988306045532,
+     "h": 0.3741152882575989,
+     "conf": 0.8518704175949097
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0399,
+     "s": 1,
+     "side": 1030,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Christian Vieri.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Vieri.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Christian_Vieri.jpg/500px-Christian_Vieri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Christian_Vieri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-08-26",
+   "object": "Christian Vieri",
+   "desc": "Christian Vieri",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Christian Vieri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Vieri"
+    ]
+   ],
+   "photoKey": "christianvieri",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Vieri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.013,
+     "sharp": 1127,
+     "quality": null,
+     "lum": 107,
+     "faceShare": 0.526,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.3448946475982666,
+     "y": 0.22063341736793518,
+     "w": 0.35095441341400146,
+     "h": 0.5269477367401123,
+     "conf": 0.8765611052513123
+    },
+    "crop": {
+     "x": 0.191,
+     "y": 0,
+     "s": 0.6667,
+     "side": 600,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 76,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "100 PINI-VIERI ABITA QUI.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:100_PINI-VIERI_ABITA_QUI.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/100_PINI-VIERI_ABITA_QUI.jpg/500px-100_PINI-VIERI_ABITA_QUI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/100_PINI-VIERI_ABITA_QUI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Massimilianogalardi",
+   "date": "2011-12-09",
+   "object": "100 PINI-VIERI ABITA QUI",
+   "desc": "Christian Vieri house(just bought)but yet to be restored",
+   "cats": [
+    "100 Pini (Prato)",
+    "Christian Vieri",
+    "Remote views of villas in Prato"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Vieri"
+    ]
+   ],
+   "photoKey": "100pinivieriabitaqui",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Vieri\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:58:39.169Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:15:17.812Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Christian Vieri, 2025.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q188696 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:39:58.678Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:37.746Z"
+ }
+}

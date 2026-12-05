@@ -1,0 +1,514 @@
+{
+ "id": "Q331957",
+ "name": "Yasuyuki Konno",
+ "era": "stopped in 2015 or later",
+ "rank": 428,
+ "category": "Yasuyuki Konno",
+ "categoriesOnRecord": [
+  "Yasuyuki Konno"
+ ],
+ "p18": [
+  "Yasuyuki Konno - 2.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 3,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yasuyuki Konno"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Kawasaki - corner.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Naohiro Ishikawa - Yuto Nagatomo.jpg",
+   "another player's whole name",
+   "naohiro ishikawa"
+  ],
+  [
+   "Yasuyuki-Konno-Japan-Wayne-Rooney-England-2011 (cropped).jpg",
+   "another player's whole name",
+   "wayne rooney"
+  ],
+  [
+   "Yasuyuki-Konno-Japan-Wayne-Rooney-England-2011.jpg",
+   "another player's whole name",
+   "wayne rooney"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yasuyuki Konno - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki_Konno_-_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Yasuyuki_Konno_-_2.jpg/500px-Yasuyuki_Konno_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 785,
+    "original": false
+   },
+   "original": {
+    "w": 1012,
+    "h": 1588,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Yasuyuki_Konno_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-03-28 15:28",
+   "object": "Yasuyuki Konno - 2",
+   "desc": "Yasuyuki Konno cropped from DSC_1558",
+   "cats": [
+    "2010 in J.League",
+    "Yasuyuki Konno"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yasuyuki Konno"
+    ]
+   ],
+   "photoKey": "yasuyukikonno2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1012 x 1588: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 43,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.23,
+     "sharp": 86,
+     "quality": null,
+     "lum": 152,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.45426708459854126,
+     "y": 0.08564426004886627,
+     "w": 0.14037340879440308,
+     "h": 0.08939769864082336,
+     "conf": 0.831747829914093
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yasuyuki Konno - mixed.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki_Konno_-_mixed.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Yasuyuki_Konno_-_mixed.jpg/500px-Yasuyuki_Konno_-_mixed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1143,
+    "original": false
+   },
+   "original": {
+    "w": 654,
+    "h": 1495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Yasuyuki_Konno_-_mixed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-04 15:31",
+   "object": "Yasuyuki Konno - mixed",
+   "desc": "Yasuyuki Konno - mixed, Kawasaki Frontale vs FC Tokyo",
+   "cats": [
+    "Kawasaki Frontale v FC Tokyo, 4 April 2010",
+    "Yasuyuki Konno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuyuki Konno"
+    ]
+   ],
+   "photoKey": "yasuyukikonnomixed",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuyuki Konno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "654 x 1495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 143,
+     "quality": null,
+     "lum": 127,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.406466007232666,
+     "y": 0.14106549322605133,
+     "w": 0.18754947185516357,
+     "h": 0.08208514750003815,
+     "conf": 0.8944709300994873
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Yasuyuki Konno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki_Konno.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yasuyuki_Konno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 1088,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 1088,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yasuyuki_Konno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-04 16:43",
+   "object": "Yasuyuki Konno",
+   "desc": "Yasuyuki Konno cropped from, Kawasaki Frontale vs FC Tokyo",
+   "cats": [
+    "Kawasaki Frontale v FC Tokyo, 4 April 2010",
+    "Yasuyuki Konno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuyuki Konno"
+    ]
+   ],
+   "photoKey": "yasuyukikonno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuyuki Konno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "454 x 1088: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Yasuyuki-Konno-Japan-2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki-Konno-Japan-2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Yasuyuki-Konno-Japan-2011.jpg/500px-Yasuyuki-Konno-Japan-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1278,
+    "original": false
+   },
+   "original": {
+    "w": 517,
+    "h": 1321,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Yasuyuki-Konno-Japan-2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BikeMike",
+   "date": null,
+   "object": "Yasuyuki-Konno-Japan-2011",
+   "desc": "Yasuyuki Konno, friendly between Japan and England in Graz (Austria) on 30 May 2010",
+   "cats": [
+    "Yasuyuki Konno"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yasuyuki Konno"
+    ]
+   ],
+   "photoKey": "yasuyukikonnojapan2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yasuyuki Konno\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "517 x 1321: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 63,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.701,
+     "sharp": 127,
+     "quality": null,
+     "lum": 117,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.555176317691803,
+     "y": 0.08126182854175568,
+     "w": 0.2221212387084961,
+     "h": 0.08692756295204163,
+     "conf": 0.8103253841400146
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Yasuyuki Konno 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki_Konno_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Yasuyuki_Konno_2017.jpg/500px-Yasuyuki_Konno_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 540,
+    "h": 810,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Yasuyuki_Konno_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2017-09-09 18:59",
+   "object": "Yasuyuki Konno 2017",
+   "desc": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-19.jpg",
+   "cats": [
+    "Gamba Osaka vs Vissel Kobe, 9 September 2017",
+    "Group photographs of association football clubs in 2017",
+    "Group photographs of association football teams in Japan",
+    "Players of Gamba Osaka"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "yasuyukikonno2017",
+   "photoNumber": null,
+   "query": "yasuyuki konno",
+   "passed": [
+    "found by a search of all of Commons for \"yasuyuki konno\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "540 x 810: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.405,
+     "sharp": 2241,
+     "quality": null,
+     "lum": 119,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 146
+    },
+    "face": {
+     "x": 0.10951361060142517,
+     "y": 0.1733367145061493,
+     "w": 0.2915508449077606,
+     "h": 0.19443097710609436,
+     "conf": 0.6977194547653198
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:38:00.655Z",
+ "doubts": [
+  [
+   "Yasuyuki Konno 2013.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Keisuke Honda\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yasuyuki konno\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 6,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-03T19:06:01.669Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T19:15:19.571Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 12,
+  "removed": {
+   "already in his lists": 8,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:17:32.876Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:17.725Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 4,
+  "listed": 12,
+  "removed": {
+   "file name: a joining word": 1,
+   "file name: another player's whole name": 3,
+   "already in his lists": 4,
+   "under 400 px, or very wide": 1,
+   "face: more than one face": 3
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:50:01.408Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:53.767Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q331957 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:23:38.549Z"
+ }
+}

@@ -1,0 +1,526 @@
+{
+ "id": "Q193717",
+ "name": "Jaroslav Plašil",
+ "era": "stopped in 2015 or later",
+ "rank": 1322,
+ "category": "Jaroslav Plašil",
+ "categoriesOnRecord": [
+  "Jaroslav Plašil"
+ ],
+ "p18": [
+  "Jaroslav Plašil.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jaroslav Plašil"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Lens - Girondins de Bordeaux (19-09-2020) 34.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lucho Gonzalez à terre.jpg",
+   "another player's whole name",
+   "lucho gonzalez"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jaroslav Plašil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaroslav_Pla%C5%A1il.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Jaroslav_Pla%C5%A1il.jpg/500px-Jaroslav_Pla%C5%A1il.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 567,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Jaroslav_Pla%C5%A1il.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fcgb260",
+   "date": "Unknown date",
+   "object": "Jaroslav Plašil",
+   "desc": "Jaroslav Plašil; Ulrich?",
+   "cats": [
+    "Jaroslav Plašil"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jaroslav Plašil"
+    ]
+   ],
+   "photoKey": "jaroslavplasil",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1500 x 1700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.09,
+     "sharp": 570,
+     "quality": null,
+     "lum": 83,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 176
+    },
+    "face": {
+     "x": 0.26668816804885864,
+     "y": 0.19190895557403564,
+     "w": 0.3522419333457947,
+     "h": 0.3106687664985657,
+     "conf": 0.7113471031188965
+    },
+    "crop": {
+     "x": 0.0606,
+     "y": 0,
+     "s": 0.8387,
+     "side": 1258,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Plašil Jaroslav (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pla%C5%A1il_Jaroslav_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Pla%C5%A1il_Jaroslav_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 426,
+    "h": 734,
+    "original": true
+   },
+   "original": {
+    "w": 426,
+    "h": 734,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Pla%C5%A1il_Jaroslav_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Sławek",
+   "date": "2012-06-16 16:32:35",
+   "object": "Plašil Jaroslav (cropped)",
+   "desc": "Jaroslav Plasil, czech football player.",
+   "cats": [
+    "Czech Republic national association football team at the 2012 UEFA European Championship",
+    "Jaroslav Plašil"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jaroslav Plašil"
+    ]
+   ],
+   "photoKey": "plasiljaroslav",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jaroslav Plašil\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "426 x 734: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Jaroslav Plašil 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaroslav_Pla%C5%A1il_2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Jaroslav_Pla%C5%A1il_2009.jpg/500px-Jaroslav_Pla%C5%A1il_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 881,
+    "original": false
+   },
+   "original": {
+    "w": 630,
+    "h": 1110,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Jaroslav_Pla%C5%A1il_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "mustapha_ennaimi",
+   "date": "2009-02-11",
+   "object": "Jaroslav Plašil 2009",
+   "desc": "Jaroslav Plašil (Czech Republic) before the friendly match against Morocco on February 11, 2009",
+   "cats": [
+    "Jaroslav Plašil"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jaroslav Plašil"
+    ]
+   ],
+   "photoKey": "jaroslavplasil2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jaroslav Plašil\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "630 x 1110: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.013,
+     "sharp": 157,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 122
+    },
+    "face": {
+     "x": 0.4527352750301361,
+     "y": 0.08697615563869476,
+     "w": 0.24478498101234436,
+     "h": 0.13890980184078217,
+     "conf": 0.9278183579444885
+    },
+    "crop": {
+     "x": 0.2803,
+     "y": 0,
+     "s": 0.5828,
+     "side": 367,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 3
+   }
+  },
+  {
+   "order": 4,
+   "file": "Plašil Jaroslav.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pla%C5%A1il_Jaroslav.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pla%C5%A1il_Jaroslav.jpg/500px-Pla%C5%A1il_Jaroslav.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 724,
+    "original": false
+   },
+   "original": {
+    "w": 507,
+    "h": 734,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Pla%C5%A1il_Jaroslav.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Sławek",
+   "date": "2012-06-16 16:32:35",
+   "object": "Plašil Jaroslav",
+   "desc": "Jaroslav Plasil, czech football player.",
+   "cats": [
+    "Czech Republic national association football team at the 2012 UEFA European Championship",
+    "Jaroslav Plašil"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jaroslav Plašil"
+    ]
+   ],
+   "photoKey": "plasiljaroslav",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jaroslav Plašil\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "507 x 734: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 1282,
+     "quality": null,
+     "lum": 133,
+     "faceShare": 0.616,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 308
+    },
+    "face": {
+     "x": 0.20364677906036377,
+     "y": 0.19455586373806,
+     "w": 0.6159193515777588,
+     "h": 0.42539888620376587,
+     "conf": 0.8331151604652405
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0087,
+     "s": 1,
+     "side": 507,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Jaroslav Plasil Czech Team.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Jaroslav_Plasil_Czech_Team.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Jaroslav_Plasil_Czech_Team.JPG/500px-Jaroslav_Plasil_Czech_Team.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 594,
+    "original": false
+   },
+   "original": {
+    "w": 557,
+    "h": 662,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Jaroslav_Plasil_Czech_Team.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Alexisrael",
+   "date": "2010-05-22 00:22:51",
+   "object": "Jaroslav Plasil Czech Team",
+   "desc": "Jaroslav Plasil playinf for the Czech National Football Team",
+   "cats": [
+    "Jaroslav Plašil"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jaroslav Plašil"
+    ]
+   ],
+   "photoKey": "jaroslavplasilczechteam",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jaroslav Plašil\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "557 x 662: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Plasil3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plasil3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Plasil3.jpg/500px-Plasil3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 2100,
+    "h": 2797,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Plasil3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Romain Dagbert",
+   "date": "2015-04-28",
+   "object": "Plasil3",
+   "desc": "Plašil à l'entraînement.",
+   "cats": [
+    "Jaroslav Plašil"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "plasil3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2100 x 2797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.013,
+     "sharp": 169,
+     "quality": null,
+     "lum": 112,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.4838116765022278,
+     "y": 0.16255547106266022,
+     "w": 0.10491400957107544,
+     "h": 0.07875387370586395,
+     "conf": 0.8642715811729431
+    },
+    "crop": {
+     "x": 0.4108,
+     "y": 0.0983,
+     "s": 0.2498,
+     "side": 525,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 4
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:23:30.414Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q193717 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:15:55.882Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:25:25.644Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 4,
+  "clean": 3,
+  "best": "Plašil Jaroslav.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:14.982Z"
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "id": "Q20994107",
+ "name": "Maxi Gómez",
+ "era": "playing now",
+ "rank": 3506,
+ "category": "Maxi Gómez",
+ "categoriesOnRecord": [
+  "Maxi Gómez"
+ ],
+ "p18": [
+  "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 09.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maxi Gómez"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 09.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Maxi Gomez 2020.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxi_Gomez_2020.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Maxi_Gomez_2020.png/500px-Maxi_Gomez_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 525,
+    "original": false
+   },
+   "original": {
+    "w": 1027,
+    "h": 1079,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Maxi_Gomez_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Valencia CF",
+   "date": "2020-07-07",
+   "object": "Maxi Gomez 2020",
+   "desc": "Maxi Gomez interviewed after a match against Real Valladolid",
+   "cats": [
+    "Maxi Gómez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxi Gómez"
+    ]
+   ],
+   "photoKey": "maxigomez2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxi Gómez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1027 x 1079: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.143,
+     "sharp": 670,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.428,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.34168705344200134,
+     "y": 0.1768350452184677,
+     "w": 0.42804643511772156,
+     "h": 0.40753692388534546,
+     "conf": 0.8183218836784363
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1027,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:48:36.503Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:48:34.908Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Maxi Gomez 2020.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"maxi gomez\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:03:12.837Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:58.212Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 3,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:06:05.410Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q20994107 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:24:50.596Z"
+ }
+}

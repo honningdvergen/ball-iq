@@ -1,0 +1,407 @@
+{
+ "id": "Q337617",
+ "name": "Erik Lamela",
+ "era": "stopped in 2015 or later",
+ "rank": 835,
+ "category": "Erik Lamela",
+ "categoriesOnRecord": [
+  "Erik Lamela"
+ ],
+ "p18": [
+  "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3690 by Stepro (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Erik Lamela"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Oscar Chelsea vs AS-Roma 10AUG2013.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pablo Daniel Osvaldo ed Erik Lamela, Lecce-Roma 2012.jpg",
+   "another player's last name",
+   "pablo"
+  ]
+ ],
+ "doubts": [
+  [
+   "Argentina NT team line-up against Uruguay.jpg",
+   "its text names another player",
+   "\"jose maria basanta\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3690 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3690_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3690_by_Stepro_%28cropped%29.jpg/500px-2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3690_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1656,
+    "h": 2484,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3690_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2020-03-10",
+   "object": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3690 by Stepro (cropped)",
+   "desc": "Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur; Erik Lamela (Tottenham Hotspur, 11)",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - Tottenham Hotspur",
+    "Erik Lamela"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Erik Lamela"
+    ]
+   ],
+   "photoKey": "20200310fussballmanneruefachampionsleagueachtelfinalerbleipzigtottenhamhotspur1dx3690bystepro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1656 x 2484: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -8,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.081,
+     "sharp": 779,
+     "quality": null,
+     "lum": 110,
+     "faceShare": 0.618,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 309
+    },
+    "face": {
+     "x": 0.15425631403923035,
+     "y": 0.2216605544090271,
+     "w": 0.6184557676315308,
+     "h": 0.4122413396835327,
+     "conf": 0.7690994143486023
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0429,
+     "s": 1,
+     "side": 1656,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "ErikLamela.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ErikLamela.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/ErikLamela.jpg/500px-ErikLamela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1286,
+    "original": false
+   },
+   "original": {
+    "w": 1014,
+    "h": 2609,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/ErikLamela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2013-09-22 16:38",
+   "object": "ErikLamela",
+   "desc": "Erik Lamela playing for Tottenham Hotspur in 2013",
+   "cats": [
+    "Cardiff City v Tottenham Hotspur, 22 September 2013",
+    "Erik Lamela"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Erik Lamela"
+    ]
+   ],
+   "photoKey": "eriklamela",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Erik Lamela\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1014 x 2609: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 60,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.626,
+     "sharp": 348,
+     "quality": null,
+     "lum": 91,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.7005350589752197,
+     "y": 0.1078801229596138,
+     "w": 0.20069026947021484,
+     "h": 0.07804977148771286,
+     "conf": 0.8378894925117493
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3690 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3690_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3690_by_Stepro.jpg/500px-2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3690_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3690_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2020-03-10",
+   "object": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3690 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur; Erik Lamela (Tottenham Hotspur, 11)",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - Tottenham Hotspur",
+    "Erik Lamela"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Erik Lamela"
+    ]
+   ],
+   "photoKey": "20200310fussballmanneruefachampionsleagueachtelfinalerbleipzigtottenhamhotspur1dx3690bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Erik Lamela\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -8,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.076,
+     "sharp": 1110,
+     "quality": null,
+     "lum": 97,
+     "faceShare": 0.42,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 192
+    },
+    "face": {
+     "x": 0.2308749109506607,
+     "y": 0.2905896306037903,
+     "w": 0.38369518518447876,
+     "h": 0.38391298055648804,
+     "conf": 0.9168250560760498
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9136,
+     "side": 2501,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 86,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Lamela CSKA Tott 2016 (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lamela_CSKA_Tott_2016_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Lamela_CSKA_Tott_2016_%28cropped%29.JPG/500px-Lamela_CSKA_Tott_2016_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Lamela_CSKA_Tott_2016_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-09-27",
+   "object": "Lamela CSKA Tott 2016 (cropped)",
+   "desc": "Lamela during CSKA Moscow - Tottenham in September 27, 2016.",
+   "cats": [
+    "Erik Lamela"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lamelacskatott2016",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "598 x 816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.496,
+     "sharp": 928,
+     "quality": null,
+     "lum": 124,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 157
+    },
+    "face": {
+     "x": 0.1763434112071991,
+     "y": 0.18143272399902344,
+     "w": 0.3133113980293274,
+     "h": 0.22962677478790283,
+     "conf": 0.9003531336784363
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T15:59:45.161Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q337617 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "the same photograph twice": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:41:29.562Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:56:05.260Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3690 by Stepro.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:48.648Z"
+ }
+}

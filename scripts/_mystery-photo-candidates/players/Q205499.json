@@ -1,0 +1,631 @@
+{
+ "id": "Q205499",
+ "name": "Fernando Hierro",
+ "era": "everyone else",
+ "rank": 734,
+ "category": "Fernando Hierro",
+ "categoriesOnRecord": [
+  "Fernando Hierro"
+ ],
+ "p18": [
+  "Fernando Hierro in Spain-Iran press conference 2018-06-19.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fernando Hierro"
+   ],
+   "files": 19,
+   "skipped": [
+    [
+     "Presentation of Fernando Hierro as manager of Real Oviedo",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "F. Hierro en Carlos Tartiere ante los medios.jpg",
+   "another player's last name",
+   "carlos"
+  ],
+  [
+   "F. Hierro entre plantilla y directiva.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Fernando Hierro in Spain-Iran press conference 2018-06-19.jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Iran vs Spain 2018 World Cup 07.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Iran vs Spain 2018 World Cup 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Presentación F. Hierro en Oviedo.jpg",
+   "another player's last name",
+   "oviedo"
+  ],
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zidane Hierro-2.jpg",
+   "another player's last name",
+   "zidane"
+  ],
+  [
+   "Zidane Hierro.jpg",
+   "another player's last name",
+   "zidane"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Football against poverty 2014 - Fernando Hierro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Fernando_Hierro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Football_against_poverty_2014_-_Fernando_Hierro.jpg/500px-Football_against_poverty_2014_-_Fernando_Hierro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 4032,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Football_against_poverty_2014_-_Fernando_Hierro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2014-03-04 21:59:12",
+   "object": "Football against poverty 2014 - Fernando Hierro",
+   "desc": "Football against poverty 2014 - Fernando Hierro (Right)",
+   "cats": [
+    "Alain Rochat",
+    "Fernando Hierro",
+    "Football against poverty 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Hierro"
+    ]
+   ],
+   "photoKey": "footballagainstpoverty2014fernandohierro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Hierro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4032 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 222,
+     "quality": null,
+     "lum": 66,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.6791501045227051,
+     "y": 0.1883760690689087,
+     "w": 0.08607369661331177,
+     "h": 0.0860660970211029,
+     "conf": 0.7272120118141174
+    },
+    "crop": {
+     "x": 0.625,
+     "y": 0.1182,
+     "s": 0.2049,
+     "side": 826,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 12,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "ESP-RUS (21).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ESP-RUS_(21).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ESP-RUS_%2821%29.jpg/500px-ESP-RUS_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 417,
+    "original": false
+   },
+   "original": {
+    "w": 1199,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/ESP-RUS_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-02 21:10:32",
+   "object": "ESP-RUS (21)",
+   "desc": "Fernando Hierro",
+   "cats": [
+    "2018 FIFA World Cup Match 51, Spain v Russia",
+    "Fernando Hierro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Hierro"
+    ]
+   ],
+   "photoKey": "esprus21",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Hierro\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1199 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Hierro se dirige al fotógrafo de Wiki.3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.3.jpg/500px-Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Adolfobrigido",
+   "date": "2016-06-15 13:14:19",
+   "object": "Hierro se dirige al fotógrafo de Wiki.3",
+   "desc": "Presentación de Fernando Hierro como entrenador del Real Oviedo.",
+   "cats": [
+    "Fernando Hierro",
+    "Presentation of Fernando Hierro as manager of Real Oviedo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Hierro"
+    ]
+   ],
+   "photoKey": "hierrosedirigealfotografodewiki3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Hierro\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.091,
+     "sharp": 90,
+     "quality": null,
+     "lum": 127,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.5372364521026611,
+     "y": 0.20115327835083008,
+     "w": 0.092376708984375,
+     "h": 0.06158187985420227,
+     "conf": 0.8093360066413879
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Hierro saluda al fotógrafo de Wiki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hierro_saluda_al_fot%C3%B3grafo_de_Wiki.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hierro_saluda_al_fot%C3%B3grafo_de_Wiki.jpg/500px-Hierro_saluda_al_fot%C3%B3grafo_de_Wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 355,
+    "original": false
+   },
+   "original": {
+    "w": 4867,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Hierro_saluda_al_fot%C3%B3grafo_de_Wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Adolfobrigido",
+   "date": "2016-06-15 13:14:19",
+   "object": "Hierro saluda al fotógrafo de Wiki",
+   "desc": "Presentación de Fernando Hierro como entrenador del Real Oviedo.",
+   "cats": [
+    "Fernando Hierro",
+    "Presentation of Fernando Hierro as manager of Real Oviedo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Hierro"
+    ]
+   ],
+   "photoKey": "hierrosaludaalfotografodewiki",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Hierro\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4867 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 286,
+     "quality": null,
+     "lum": 113,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 130
+    },
+    "face": {
+     "x": 0.5409613847732544,
+     "y": 0.38245826959609985,
+     "w": 0.2608529329299927,
+     "h": 0.3672899007797241,
+     "conf": 0.7427185773849487
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Fernando Hierro in Tehran's IKA Airport.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Hierro_in_Tehran%27s_IKA_Airport.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Fernando_Hierro_in_Tehran%27s_IKA_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 431,
+    "h": 490,
+    "original": true
+   },
+   "original": {
+    "w": 431,
+    "h": 490,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Fernando_Hierro_in_Tehran%27s_IKA_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mohammad Hassanzadeh",
+   "date": "2015-08-27",
+   "object": "Fernando Hierro in Tehran's IKA Airport",
+   "desc": "Fernando Hierro, former Spanish footballer arriving in Imam Khomeini Airport for a charity match in Tehran",
+   "cats": [
+    "Fernando Hierro",
+    "Imam Khomeini International Airport"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Hierro"
+    ]
+   ],
+   "photoKey": "fernandohierrointehransikaairport",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Hierro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "431 x 490: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Hierro se dirige al fotógrafo de Wiki.2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.2.jpg/500px-Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 359,
+    "original": false
+   },
+   "original": {
+    "w": 4179,
+    "h": 2999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Adolfobrigido",
+   "date": "2016-06-15 13:14:19",
+   "object": "Hierro se dirige al fotógrafo de Wiki.2",
+   "desc": "Presentación de Fernando Hierro como entrenador del Real Oviedo.",
+   "cats": [
+    "Fernando Hierro",
+    "Presentation of Fernando Hierro as manager of Real Oviedo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Hierro"
+    ]
+   ],
+   "photoKey": "hierrosedirigealfotografodewiki2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Hierro\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4179 x 2999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.048,
+     "sharp": 50,
+     "quality": null,
+     "lum": 123,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.4521995484828949,
+     "y": 0.28639885783195496,
+     "w": 0.057670921087265015,
+     "h": 0.08037057518959045,
+     "conf": 0.849350094795227
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Hierro se dirige al fotógrafo de Wiki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.jpg/500px-Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 408,
+    "original": false
+   },
+   "original": {
+    "w": 3470,
+    "h": 2834,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hierro_se_dirige_al_fot%C3%B3grafo_de_Wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Adolfobrigido",
+   "date": "2016-06-15 13:14:19",
+   "object": "Hierro se dirige al fotógrafo de Wiki",
+   "desc": "Presentación de Fernando Hierro como entrenador del Real Oviedo.",
+   "cats": [
+    "2016 in Oviedo",
+    "Fernando Hierro",
+    "June 2016 in Asturias",
+    "Presentation of Fernando Hierro as manager of Real Oviedo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Hierro"
+    ]
+   ],
+   "photoKey": "hierrosedirigealfotografodewiki",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Hierro\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3470 x 2834: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T15:52:59.097Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:08:39.589Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Football against poverty 2014 - Fernando Hierro.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q205499 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 12
+  },
+  "added": 0,
+  "at": "2026-12-04T21:33:10.677Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fernando hierro\" filetype:bitmap filew:>499"
+  ],
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "a scene, by its name": 2,
+   "file name: another player's last name": 4,
+   "outside his category: his whole name not in its file name or title": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:51:30.919Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:07.069Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 16,
+   "dated outside his playing years ±1": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:37:01.550Z",
+  "sharpFloor": 300
+ }
+}

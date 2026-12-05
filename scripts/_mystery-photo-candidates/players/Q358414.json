@@ -1,0 +1,164 @@
+{
+ "id": "Q358414",
+ "name": "Carles Rexach",
+ "era": "everyone else",
+ "rank": 1564,
+ "category": "Carles Rexach",
+ "categoriesOnRecord": [
+  "Carles Rexach"
+ ],
+ "p18": [
+  "Charly.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carles Rexach"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "D'esquerra a dreta José Luis Carazo, Carles Reixach, Guillem Freixa -moderador-, Dionís Crusellas i Pere Escobar, a la tertúlia sobre futbol que es va organitzar a la sala La Canal. (7969169896).jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Foto de família en acabar la tertúlia sobre futbol en què van participar Carles Reixach, José Luis Carazo, Pere Escobar, Dionís Crusellas i Guillem Freixa com a moderador. (7969158840).jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Quimet Rifé y Charly Rexach en Escola de Futbol TARR.JPG",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Halve finale Uefa-cup PSV tegen Barcelona 3-0, elftal Barcelona, Bestanddeelnr 929-6484.jpg",
+   "its text names another player",
+   "\"antonio de la cruz\""
+  ],
+  [
+   "Het elftal van Barcelona, Bestanddeelnr 928-0927.jpg",
+   "its text names another player",
+   "\"antonio de la cruz\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:36:02.755Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:23:13.145Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q358414 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:30:19.068Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"carles rexach\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:45:41.430Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:27.937Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 5,
+   "not a picture": 1,
+   "dated outside his playing years ±1": 1,
+   "also in another person's category": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:10:10.227Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:51.115Z"
+ }
+}

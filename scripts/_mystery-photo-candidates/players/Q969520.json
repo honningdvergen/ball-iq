@@ -1,0 +1,361 @@
+{
+ "id": "Q969520",
+ "name": "Michael Essien",
+ "era": "stopped in 2015 or later",
+ "rank": 290,
+ "category": "Michael Essien",
+ "categoriesOnRecord": [
+  "Michael Essien"
+ ],
+ "p18": [
+  "Chelsea Legends 1 Inter Forever 4 (28453496098) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 10,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michael Essien"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Arsenal vs Chelsea.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea starters vs Arsenal 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 19.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "CR7 Y ESSIEN.JPG",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ilham Aliyev watched UEFA Europa League \"Baku 2019- Stars Final\" 11.jpg",
+   "another player's last name",
+   "aliyev"
+  ],
+  [
+   "Ilham Aliyev watched UEFA Europa League \"Baku 2019- Stars Final\" 12.jpg",
+   "another player's last name",
+   "aliyev"
+  ],
+  [
+   "Ilham Aliyev watched UEFA Europa League \"Baku 2019- Stars Final\" 13.jpg",
+   "another player's last name",
+   "aliyev"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Michaelessienfull.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michaelessienfull.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Michaelessienfull.jpg/500px-Michaelessienfull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Michaelessienfull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Mark Freeman from Hornchurch, UK",
+   "date": "2007-02-20 17:47",
+   "object": "Michaelessienfull",
+   "desc": "Michael Essien",
+   "cats": [
+    "Michael Essien"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Essien"
+    ]
+   ],
+   "photoKey": "michaelessienfull",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Essien\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "960 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Michael Essien 4645.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Essien_4645.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Michael_Essien_4645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 402,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 402,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Michael_Essien_4645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-10-19",
+   "object": "Michael Essien 4645",
+   "desc": "Michael Essien",
+   "cats": [
+    "Michael Essien"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Essien"
+    ]
+   ],
+   "photoKey": "michaelessien4645",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Essien\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "402 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Essien.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Essien.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Essien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 441,
+    "h": 465,
+    "original": true
+   },
+   "original": {
+    "w": 441,
+    "h": 465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Essien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "John Dobson",
+   "date": "2008-02-24 14:29",
+   "object": "Essien",
+   "desc": "Michael Essien , football (soccer) player",
+   "cats": [
+    "Michael Essien"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Essien"
+    ]
+   ],
+   "photoKey": "essien",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Essien\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "441 x 465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Essien Real Madrid.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Essien_Real_Madrid.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Essien_Real_Madrid.JPG/500px-Essien_Real_Madrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 1411,
+    "h": 1826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Essien_Real_Madrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-04-09 22:03:12",
+   "object": "Essien Real Madrid",
+   "desc": "Essien with Real Madrid against Galatasaray",
+   "cats": [
+    "Michael Essien"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "essienrealmadrid",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1411 x 1826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:32:08.828Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"michael essien\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 8,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 10,
+   "under 400 px, or very wide": 2,
+   "art, by its text or categories": 5
+  },
+  "added": 0,
+  "at": "2026-12-02T22:54:07.556Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:28:32.665Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 32,
+  "removed": {
+   "already in his lists": 10,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 8,
+   "under 400 px, or very wide": 10,
+   "its text names another player": 1,
+   "face: a scene, not a portrait (\"Ultras\")": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:49:08.225Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q969520 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "it depicts another player too": 11,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:19:19.377Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:49:41.208Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

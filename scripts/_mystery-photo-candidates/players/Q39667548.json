@@ -1,0 +1,299 @@
+{
+ "id": "Q39667548",
+ "name": "Arthur Melo",
+ "era": "playing now",
+ "rank": 1315,
+ "category": "Arthur Melo",
+ "categoriesOnRecord": [
+  "Arthur Melo"
+ ],
+ "p18": [
+  "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 52 (Arthur Melo).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 7,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Arthur Melo"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 52 (Arthur Melo).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 52.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 57.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Arthur Melo.jpg",
+   "description: another player's last name",
+   "cesar"
+  ],
+  [
+   "2019 Final da Copa América 2019 - 48226596656.jpg",
+   "depicts: its text names another player",
+   "alejandro dominguez"
+  ],
+  [
+   "Real Valladolid - FC Barcelona, 2018-08-25 (41).jpg",
+   "depicts: also in a category of another player (\"Jordi Masip\")",
+   ""
+  ],
+  [
+   "BARCELONA-GREMIO (37938123841).jpg",
+   "depicts: also in a category of another player (\"Lucas Barrios\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Arthur Melo 2019 03 17 1 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arthur_Melo_2019_03_17_1_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Arthur_Melo_2019_03_17_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 466,
+    "h": 699,
+    "original": true
+   },
+   "original": {
+    "w": 466,
+    "h": 699,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Arthur_Melo_2019_03_17_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "הגמל התימני",
+   "date": "2019-03-17 00:55:43",
+   "object": "Arthur Melo 2019 03 17 1 (cropped)",
+   "desc": "Arthur Melo playing for FC Barcelona vs Real Betis, 17/03/2019",
+   "cats": [
+    "Arthur Melo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Arthur Melo"
+    ]
+   ],
+   "photoKey": "arthurmelo201903171",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Arthur Melo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "466 x 699: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Arthur Melo 2019 03 17 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arthur_Melo_2019_03_17_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Arthur_Melo_2019_03_17_1.jpg/500px-Arthur_Melo_2019_03_17_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1381,
+    "original": false
+   },
+   "original": {
+    "w": 688,
+    "h": 1900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Arthur_Melo_2019_03_17_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "הגמל התימני",
+   "date": "2019-03-17 00:55:43",
+   "object": "Arthur Melo 2019 03 17 1",
+   "desc": "Arthur Melo playing for FC Barcelona vs Real Betis, 17/03/2019",
+   "cats": [
+    "Arthur Melo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Arthur Melo"
+    ]
+   ],
+   "photoKey": "arthurmelo201903171",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Arthur Melo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "688 x 1900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 53,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.514,
+     "sharp": 470,
+     "quality": null,
+     "lum": 96,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.5695723295211792,
+     "y": 0.07778249680995941,
+     "w": 0.26694822311401367,
+     "h": 0.09663103520870209,
+     "conf": 0.8589613437652588
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:23:10.449Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:20:22.093Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q39667548 filetype:bitmap filew:>499",
+  "found": 19,
+  "removed": {
+   "it depicts another player too": 8,
+   "already in his list, or already set aside there": 5,
+   "its text names another player": 1,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:15:29.898Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"arthur melo\" filetype:bitmap filew:>499"
+  ],
+  "found": 62,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 26,
+   "outside his category: his whole name not in its file name or title": 27
+  },
+  "added": 0,
+  "at": "2026-12-05T01:31:03.731Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:06.590Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 21,
+  "removed": {
+   "already in his lists": 9,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 7,
+   "its text names another player": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:03:29.911Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:59.111Z"
+ }
+}

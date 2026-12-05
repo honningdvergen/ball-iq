@@ -1,0 +1,168 @@
+{
+ "id": "Q732991",
+ "name": "Satoshi Yamaguchi",
+ "era": "stopped in 2015 or later",
+ "rank": 1130,
+ "category": "Satoshi Yamaguchi",
+ "categoriesOnRecord": [
+  "Satoshi Yamaguchi"
+ ],
+ "p18": [
+  "Satoshi Yamaguchi.jpg"
+ ],
+ "removed": {
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Satoshi Yamaguchi"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Satoshi Yamaguchi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Satoshi_Yamaguchi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Satoshi_Yamaguchi.jpg/500px-Satoshi_Yamaguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 1158,
+    "h": 1517,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Satoshi_Yamaguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2011-07-10 19:01",
+   "object": "Satoshi Yamaguchi",
+   "desc": "Satoshi Yamaguchi cropped from, 2011.07.10 Omiya Ardija 2-3 Gamba Osaka_105",
+   "cats": [
+    "Omiya Ardija vs Gamba Osaka 10th July 2011",
+    "Satoshi Yamaguchi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Satoshi Yamaguchi"
+    ]
+   ],
+   "photoKey": "satoshiyamaguchi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1158 x 1517: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.257,
+     "sharp": 22,
+     "quality": null,
+     "lum": 90,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.4338240921497345,
+     "y": 0.11358346790075302,
+     "w": 0.09357640147209167,
+     "h": 0.0714123323559761,
+     "conf": 0.8899120092391968
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:15:30.102Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:08:29.916Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q732991 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:03:33.794Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"satoshi yamaguchi\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:18:31.078Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:11.122Z"
+ }
+}

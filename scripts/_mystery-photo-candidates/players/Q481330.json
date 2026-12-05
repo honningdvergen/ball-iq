@@ -1,0 +1,458 @@
+{
+ "id": "Q481330",
+ "name": "Cédric Soares",
+ "era": "playing now",
+ "rank": 1574,
+ "category": "Cédric Soares",
+ "categoriesOnRecord": [
+  "Cédric Soares"
+ ],
+ "p18": [
+  "Cédric (cropped) 2.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "file name: another player's last name": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cédric Soares"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "1 renato sanches 2016.jpg",
+   "another player's whole name",
+   "renato sanches"
+  ],
+  [
+   "20150616 - Portugal - Italie - Genève - Antonio Candreva et Cédric Soares 1.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Fulham v West Ham 0423.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Perišić (Croatia) vs Cedric (Portugal) - 2016.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 19.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Cédric Soares (cropped).jpg",
+   "its text names another player",
+   "\"antonio candreva\""
+  ],
+  [
+   "Audi- quattro-Cup 13.JPG",
+   "depicts: description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Southampton FC versus Sevilla (35994685860) (Cédric Soares).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35994685860)_(C%C3%A9dric_Soares).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Southampton_FC_versus_Sevilla_%2835994685860%29_%28C%C3%A9dric_Soares%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835994685860%29_%28C%C3%A9dric_Soares%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1328,
+    "original": false
+   },
+   "original": {
+    "w": 821,
+    "h": 2180,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Southampton_FC_versus_Sevilla_%2835994685860%29_%28C%C3%A9dric_Soares%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:10",
+   "object": "Southampton FC versus Sevilla (35994685860) (Cédric Soares)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Cédric Soares",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cédric Soares"
+    ]
+   ],
+   "photoKey": "southamptonfcversussevilla35994685860cedricsoares",
+   "photoNumber": "35994685860",
+   "passed": [
+    "in his own category \"Cédric Soares\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "821 x 2180: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.216,
+     "sharp": 210,
+     "quality": null,
+     "lum": 180,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.49290597438812256,
+     "y": 0.17736320197582245,
+     "w": 0.20737385749816895,
+     "h": 0.07806621491909027,
+     "conf": 0.8352906107902527
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Southampton FC versus Sevilla (35555663034).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35555663034).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Southampton_FC_versus_Sevilla_%2835555663034%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835555663034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3064,
+    "h": 2043,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Southampton_FC_versus_Sevilla_%2835555663034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:39",
+   "object": "Southampton FC versus Sevilla (35555663034)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Cédric Soares",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35555663034",
+   "photoNumber": "35555663034",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3064 x 2043: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Southampton FC versus Sevilla (35994623570).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35994623570).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Southampton_FC_versus_Sevilla_%2835994623570%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835994623570%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1702,
+    "h": 1135,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Southampton_FC_versus_Sevilla_%2835994623570%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:43",
+   "object": "Southampton FC versus Sevilla (35994623570)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Cédric Soares",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35994623570",
+   "photoNumber": "35994623570",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1702 x 1135: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Southampton FC versus Sevilla (35994685860).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35994685860).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Southampton_FC_versus_Sevilla_%2835994685860%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835994685860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3422,
+    "h": 2281,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Southampton_FC_versus_Sevilla_%2835994685860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:10",
+   "object": "Southampton FC versus Sevilla (35994685860)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Cédric Soares",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35994685860",
+   "photoNumber": "35994685860",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3422 x 2281: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Southampton FC versus Sevilla (36391218625).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36391218625).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Southampton_FC_versus_Sevilla_%2836391218625%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836391218625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2968,
+    "h": 1979,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Southampton_FC_versus_Sevilla_%2836391218625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:39",
+   "object": "Southampton FC versus Sevilla (36391218625)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Cédric Soares",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36391218625",
+   "photoNumber": "36391218625",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2968 x 1979: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:36:38.783Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q481330 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "it depicts another player too": 2,
+   "description: another player's last name": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T22:31:04.041Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:29:18.706Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"cedric soares\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: a joining word": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:46:31.410Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:30.666Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 12,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:10:27.965Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:36:57.228Z"
+ }
+}

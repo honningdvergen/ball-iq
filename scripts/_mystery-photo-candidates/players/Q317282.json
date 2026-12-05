@@ -1,0 +1,614 @@
+{
+ "id": "Q317282",
+ "name": "Enzo Maresca",
+ "era": "stopped in 2015 or later",
+ "rank": 1857,
+ "category": "Enzo Maresca",
+ "categoriesOnRecord": [
+  "Enzo Maresca"
+ ],
+ "p18": [
+  "Maresca Championship trophy Leicester (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 2,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Enzo Maresca"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "P20250713DT-1246 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1255 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Enzo maresca (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_maresca_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Enzo_maresca_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 410,
+    "h": 480,
+    "original": true
+   },
+   "original": {
+    "w": 410,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Enzo_maresca_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Dodored",
+   "date": "2008-06",
+   "object": "Enzo maresca (cropped)",
+   "desc": "Il calciatore Enzo Maresca .",
+   "cats": [
+    "Enzo Maresca"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Maresca"
+    ]
+   ],
+   "photoKey": "enzomaresca",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Maresca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "410 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Enzo Maresca 20042025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_Maresca_20042025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Enzo_Maresca_20042025_%283%29.jpg/500px-Enzo_Maresca_20042025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1004,
+    "h": 1506,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Enzo_Maresca_20042025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:33:23",
+   "object": "Enzo Maresca 20042025 (3)",
+   "desc": "Enzo Maresca arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Enzo Maresca",
+    "Fulham v Chelsea, 20 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Maresca"
+    ]
+   ],
+   "photoKey": "enzomaresca200420253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Maresca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1004 x 1506: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 136,
+     "quality": null,
+     "lum": 85,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 112
+    },
+    "face": {
+     "x": 0.7664321660995483,
+     "y": 0.18820297718048096,
+     "w": 0.2235649824142456,
+     "h": 0.14904886484146118,
+     "conf": 0.7503597140312195
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Enzo Maresca 20042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_Maresca_20042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Enzo_Maresca_20042025_%282%29.jpg/500px-Enzo_Maresca_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 629,
+    "original": false
+   },
+   "original": {
+    "w": 1064,
+    "h": 1338,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Enzo_Maresca_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:33:22",
+   "object": "Enzo Maresca 20042025 (2)",
+   "desc": "Enzo Maresca arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Enzo Maresca",
+    "Fulham v Chelsea, 20 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Maresca"
+    ]
+   ],
+   "photoKey": "enzomaresca200420252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Maresca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1064 x 1338: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.386,
+     "sharp": 223,
+     "quality": null,
+     "lum": 74,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.47465813159942627,
+     "y": 0.16855701804161072,
+     "w": 0.21157115697860718,
+     "h": 0.1681513786315918,
+     "conf": 0.8385112285614014
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Enzo maresca chelsea gent 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_maresca_chelsea_gent_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Enzo_maresca_chelsea_gent_2024.jpg/500px-Enzo_maresca_chelsea_gent_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 1442,
+    "h": 1962,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Enzo_maresca_chelsea_gent_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Oscar0123",
+   "date": "2024-10-03 21:37:40",
+   "object": "Enzo maresca chelsea gent 2024",
+   "desc": "Chelsea manager Enzo Maresca giving instructions to substitution players",
+   "cats": [
+    "Enzo Maresca",
+    "Marc Guiu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Maresca"
+    ]
+   ],
+   "photoKey": "enzomarescachelseagent2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Maresca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1442 x 1962: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.237,
+     "sharp": 1794,
+     "quality": null,
+     "lum": 76,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.40844738483428955,
+     "y": 0.19461293518543243,
+     "w": 0.21877211332321167,
+     "h": 0.16090567409992218,
+     "conf": 0.8428956866264343
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Enzo maresca chelsea gent 2024 (extracted).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_maresca_chelsea_gent_2024_(extracted).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Enzo_maresca_chelsea_gent_2024_%28extracted%29.jpg/500px-Enzo_maresca_chelsea_gent_2024_%28extracted%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 754,
+    "original": false
+   },
+   "original": {
+    "w": 1145,
+    "h": 1727,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Enzo_maresca_chelsea_gent_2024_%28extracted%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Oscar0123",
+   "date": "2024-10-03 21:37:40",
+   "object": "Enzo maresca chelsea gent 2024 (extracted)",
+   "desc": "Cropped version of: https://commons.wikimedia.org/wiki/File:Enzo_maresca_chelsea_gent_2024.jpg",
+   "cats": [
+    "Enzo Maresca",
+    "Marc Guiu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Maresca"
+    ]
+   ],
+   "photoKey": "enzomarescachelseagent2024extracted",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Maresca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1145 x 1727: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.222,
+     "sharp": 2232,
+     "quality": null,
+     "lum": 77,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 146
+    },
+    "face": {
+     "x": 0.4158679246902466,
+     "y": 0.08146507292985916,
+     "w": 0.29178839921951294,
+     "h": 0.19350597262382507,
+     "conf": 0.7670024633407593
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Enzo maresca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_maresca.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Enzo_maresca.jpg/500px-Enzo_maresca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Enzo_maresca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Dodored",
+   "date": "2008-06",
+   "object": "Enzo maresca",
+   "desc": "Il calciatore Enzo Maresca .",
+   "cats": [
+    "Enzo Maresca"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Maresca"
+    ]
+   ],
+   "photoKey": "enzomaresca",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Maresca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "640 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.081,
+     "sharp": 869,
+     "quality": null,
+     "lum": 85,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 147
+    },
+    "face": {
+     "x": 0.3731456995010376,
+     "y": 0.1453535407781601,
+     "w": 0.2941727638244629,
+     "h": 0.3922078013420105,
+     "conf": 0.9494255781173706
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Enzo Maresca 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_Maresca_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Enzo_Maresca_20042025_%281%29.jpg/500px-Enzo_Maresca_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 399,
+    "original": false
+   },
+   "original": {
+    "w": 962,
+    "h": 767,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Enzo_Maresca_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:33:21",
+   "object": "Enzo Maresca 20042025 (1)",
+   "desc": "Enzo Maresca arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Enzo Maresca",
+    "Fulham v Chelsea, 20 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Maresca"
+    ]
+   ],
+   "photoKey": "enzomaresca200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Maresca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "962 x 767: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.042,
+     "sharp": 159,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.330352246761322,
+     "y": 0.3383386731147766,
+     "w": 0.18770676851272583,
+     "h": 0.2351309061050415,
+     "conf": 0.9362488389015198
+    },
+    "crop": {
+     "x": 0.2123,
+     "y": 0.1462,
+     "s": 0.4469,
+     "side": 430,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:52:12.913Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:52:28.134Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Enzo Maresca 20042025 (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q317282 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "a scene, by its name": 2,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:52:00.175Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"enzo maresca\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "a scene, by its name": 2,
+   "already in his list, or already set aside there": 8,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:11:02.647Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:02.006Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 12,
+  "removed": {
+   "already in his lists": 9,
+   "a scene, by its name": 2,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:20:14.021Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "id": "Q489107",
+ "name": "Slaven Bilić",
+ "era": "everyone else",
+ "rank": 1020,
+ "category": "Slaven Bilić",
+ "categoriesOnRecord": [
+  "Slaven Bilić"
+ ],
+ "p18": [
+  "Slaven Bilić.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Slaven Bilić"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Bilic West Ham manager.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Dean Računica vs Middlesbrough January 2023.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Martin Samuelsen West Ham debut.jpg",
+   "another player's last name",
+   "martin"
+  ],
+  [
+   "Slaven Bilic West Ham Vs Birkrikara (19754718029).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Slaven Bilic West Ham Vs Birkrikara (19915515136).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Slaven Bilic West Ham Vs Birkrikara (19941778785) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Slaven Bilic West Ham Vs Birkrikara (19941778785).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Slaven Bilić'13-14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Slaven_Bili%C4%87%2713-14.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Slaven_Bili%C4%87%2713-14.JPG/500px-Slaven_Bili%C4%87%2713-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 892,
+    "original": false
+   },
+   "original": {
+    "w": 782,
+    "h": 1395,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Slaven_Bili%C4%87%2713-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-22 19:16:36",
+   "object": "Slaven Bilić'13-14",
+   "desc": "Slaven Bilić",
+   "cats": [
+    "Slaven Bilić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Slaven Bilić"
+    ]
+   ],
+   "photoKey": "slavenbilic1314",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Slaven Bilić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "782 x 1395: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Slaven Bilic BJK.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Slaven_Bilic_BJK.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Slaven_Bilic_BJK.JPG/500px-Slaven_Bilic_BJK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 591,
+    "original": false
+   },
+   "original": {
+    "w": 1963,
+    "h": 2320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Slaven_Bilic_BJK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-08-08 20:46:02",
+   "object": "Slaven Bilic BJK",
+   "desc": "Slaven Bilic",
+   "cats": [
+    "Slaven Bilić",
+    "Sportspeople from Croatia in 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Slaven Bilić"
+    ]
+   ],
+   "photoKey": "slavenbilicbjk",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Slaven Bilić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1963 x 2320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Quina London Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Quina_London_Stadium.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Quina_London_Stadium.jpg/500px-Quina_London_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 550,
+    "original": false
+   },
+   "original": {
+    "w": 1208,
+    "h": 1330,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Quina_London_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2016-08-04 21:31:26",
+   "object": "Quina London Stadium",
+   "desc": "West Ham United player Domingos Quina (right) is sent on to play as a substitute by manager Slaven Bilic in the Europa League game against NK Domzale, London Stadium.",
+   "cats": [
+    "Association football matches at the London Stadium",
+    "Domingos Quina",
+    "Slaven Bilić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Slaven Bilić"
+    ]
+   ],
+   "photoKey": "quinalondonstadium",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Slaven Bilić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1208 x 1330: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:09:38.011Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:57:18.044Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q489107 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:55:25.717Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"slaven bilic\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:12:17.046Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:30.193Z"
+ }
+}

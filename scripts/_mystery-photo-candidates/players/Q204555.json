@@ -1,0 +1,172 @@
+{
+ "id": "Q204555",
+ "name": "Zinho",
+ "era": "everyone else",
+ "rank": 822,
+ "category": "Zinho",
+ "categoriesOnRecord": [
+  "Zinho"
+ ],
+ "p18": [
+  "Zinho-(footballer).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zinho"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Zinho-(footballer).jpg",
+   "a relative",
+   "\"filho\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zinho.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Zinho.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Zinho.JPG/500px-Zinho.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Zinho.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Junius",
+   "date": "2010-10-16",
+   "object": "Zinho",
+   "desc": "Zinho, ex-jogador da Seleção Brasileira, do Flamengo e do Palmeiras.",
+   "cats": [
+    "Zinho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zinho"
+    ]
+   ],
+   "photoKey": "zinho",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zinho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.047,
+     "sharp": 665,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 207
+    },
+    "face": {
+     "x": 0.23451365530490875,
+     "y": 0.19095660746097565,
+     "w": 0.4145932197570801,
+     "h": 0.31081217527389526,
+     "conf": 0.8629844188690186
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9871,
+     "side": 1185,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:58:57.135Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:15:29.556Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Zinho.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q204555 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:40:22.610Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:38.320Z"
+ }
+}

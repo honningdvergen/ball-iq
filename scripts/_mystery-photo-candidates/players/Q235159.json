@@ -1,0 +1,115 @@
+{
+ "id": "Q235159",
+ "name": "Giuseppe Bergomi",
+ "era": "everyone else",
+ "rank": 848,
+ "category": "Giuseppe Bergomi",
+ "categoriesOnRecord": [
+  "Giuseppe Bergomi"
+ ],
+ "p18": [
+  "Giuseppe Bergomi.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giuseppe Bergomi"
+   ],
+   "files": 7,
+   "skipped": [
+    [
+     "Monument to Cristina Trivulzio di Belgiojoso (Milan)",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:02:09.822Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:17:49.736Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q235159 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:44:34.771Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"giuseppe bergomi\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "file name: a joining word": 3,
+   "outside his category: his whole name not in its file name or title": 5,
+   "art, by its text or categories": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:00:18.978Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:56.535Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "dated outside his playing years ±1": 7
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:49:11.763Z",
+  "sharpFloor": 300
+ }
+}

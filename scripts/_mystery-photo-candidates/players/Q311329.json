@@ -1,0 +1,469 @@
+{
+ "id": "Q311329",
+ "name": "Peter Odemwingie",
+ "era": "stopped in 2015 or later",
+ "rank": 1086,
+ "category": "Peter Odemwingie",
+ "categoriesOnRecord": [
+  "Peter Odemwingie"
+ ],
+ "p18": [
+  "1 peter odemwingie stoke 2015 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Peter Odemwingie"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Peter Odemwingie vs Arsenal (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Peter Odemwingie vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 peter odemwingie stoke 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_peter_odemwingie_stoke_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/1_peter_odemwingie_stoke_2015_%28cropped%29.jpg/500px-1_peter_odemwingie_stoke_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 1705,
+    "h": 2189,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/1_peter_odemwingie_stoke_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2015-07-18 19:41:04",
+   "object": "1 peter odemwingie stoke 2015 (cropped)",
+   "desc": "peter odemwingie stoke city fc barclays asia singapore 2015",
+   "cats": [
+    "Peter Odemwingie",
+    "Stoke City v Singapore Select XI, 18 July 2015"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Peter Odemwingie"
+    ]
+   ],
+   "photoKey": "1peterodemwingiestoke2015",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1705 x 2189: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.237,
+     "sharp": 720,
+     "quality": null,
+     "lum": 113,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.48748141527175903,
+     "y": 0.11000531166791916,
+     "w": 0.2033449411392212,
+     "h": 0.15837222337722778,
+     "conf": 0.9429977536201477
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "1 peter odemwingie stoke 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_peter_odemwingie_stoke_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/1_peter_odemwingie_stoke_2015.jpg/500px-1_peter_odemwingie_stoke_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 790,
+    "original": false
+   },
+   "original": {
+    "w": 2604,
+    "h": 4116,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/1_peter_odemwingie_stoke_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2015-07-18 19:41:04",
+   "object": "1 peter odemwingie stoke 2015",
+   "desc": "peter odemwingie stoke city fc barclays asia singapore 2015",
+   "cats": [
+    "Peter Odemwingie",
+    "Stoke City v Singapore Select XI, 18 July 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Peter Odemwingie"
+    ]
+   ],
+   "photoKey": "1peterodemwingiestoke2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Peter Odemwingie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2604 x 4116: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.234,
+     "sharp": 259,
+     "quality": null,
+     "lum": 122,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.44786107540130615,
+     "y": 0.08844038844108582,
+     "w": 0.12532514333724976,
+     "h": 0.07928401231765747,
+     "conf": 0.9345911741256714
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Peter Odemwingie Cardiff 1314.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peter_Odemwingie_Cardiff_1314.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Peter_Odemwingie_Cardiff_1314.jpg/500px-Peter_Odemwingie_Cardiff_1314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 1763,
+    "h": 2385,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Peter_Odemwingie_Cardiff_1314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2013-09-22 16:25",
+   "object": "Peter Odemwingie Cardiff 1314",
+   "desc": "Peter Odemwingie playing for Cardiff City.",
+   "cats": [
+    "Peter Odemwingie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Peter Odemwingie"
+    ]
+   ],
+   "photoKey": "peterodemwingiecardiff1314",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Peter Odemwingie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1763 x 2385: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 81,
+     "quality": null,
+     "lum": 107,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.43099445104599,
+     "y": 0.13147255778312683,
+     "w": 0.11607551574707031,
+     "h": 0.08586034178733826,
+     "conf": 0.8584829568862915
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Piter Odemwingie.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Piter_Odemwingie.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Piter_Odemwingie.jpg/500px-Piter_Odemwingie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 358,
+    "original": false
+   },
+   "original": {
+    "w": 667,
+    "h": 478,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Piter_Odemwingie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Elena Rybakova",
+   "date": "2010",
+   "object": "Piter Odemwingie",
+   "desc": "Piter Odemwingie",
+   "cats": [
+    "Peter Odemwingie"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "piterodemwingie",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "667 x 478: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.071,
+     "sharp": 818,
+     "quality": null,
+     "lum": 178,
+     "faceShare": 0.467,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.3718586266040802,
+     "y": 0.1999717503786087,
+     "w": 0.3348449170589447,
+     "h": 0.4676530957221985,
+     "conf": 0.8320332765579224
+    },
+    "crop": {
+     "x": 0.1592,
+     "y": 0,
+     "s": 0.7166,
+     "side": 478,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Peter Odemwinge sent off Fulham v WBA.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peter_Odemwinge_sent_off_Fulham_v_WBA.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Peter_Odemwinge_sent_off_Fulham_v_WBA.jpg/500px-Peter_Odemwinge_sent_off_Fulham_v_WBA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 4257,
+    "h": 2814,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Peter_Odemwinge_sent_off_Fulham_v_WBA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick",
+   "date": "2012-09-15 15:40:06",
+   "object": "Peter Odemwinge sent off Fulham v WBA",
+   "desc": "Odemwinge takes the lomb walk back to the dressing room after being sent off",
+   "cats": [
+    "FA Premier League season 2012-2013",
+    "Peter Odemwingie"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "peterodemwingesentofffulhamvwba",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4257 x 2814: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:13:08.085Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311329 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 2,
+  "at": "2026-12-04T22:00:23.764Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:16:56.200Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Piter Odemwingie.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"peter odemwingie\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:38.341Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:55.964Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 7,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:56:29.849Z",
+  "sharpFloor": 300
+ }
+}

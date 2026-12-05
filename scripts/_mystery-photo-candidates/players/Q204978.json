@@ -1,0 +1,567 @@
+{
+ "id": "Q204978",
+ "name": "Antonín Panenka",
+ "era": "everyone else",
+ "rank": 1509,
+ "category": "Antonín Panenka",
+ "categoriesOnRecord": [
+  "Antonín Panenka"
+ ],
+ "p18": [
+  "Antonín Panenka 2019 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "art, by its text or categories": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonín Panenka"
+   ],
+   "files": 3,
+   "skipped": [
+    [
+     "Panenka (penalty kick)",
+     "its title does not name him"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Antonín Panenka",
+    "Antonín Panenka in 2009"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonín Panenka",
+    "Antonín Panenka in 2011"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonín Panenka",
+    "Antonín Panenka in 2013"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Antonín Panenka",
+    "Antonín Panenka in 2019"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "A Panenka I Viktor 2013.JPG",
+   "another player's last name",
+   "viktor"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Antonin-panenka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonin-panenka.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Antonin-panenka.jpg/500px-Antonin-panenka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 727,
+    "original": false
+   },
+   "original": {
+    "w": 1435,
+    "h": 2087,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Antonin-panenka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Jiricekpavlicek",
+   "date": null,
+   "object": "Antonin-panenka",
+   "desc": "Antonín Panenka",
+   "cats": [
+    "Antonín Panenka in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Antonín Panenka",
+     "Antonín Panenka in 2009"
+    ]
+   ],
+   "photoKey": "antoninpanenka",
+   "photoNumber": null,
+   "passed": [
+    "in \"Antonín Panenka > Antonín Panenka in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1435 x 2087: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.11,
+     "sharp": 1447,
+     "quality": null,
+     "lum": 178,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 152
+    },
+    "face": {
+     "x": 0.21573974192142487,
+     "y": 0.23143231868743896,
+     "w": 0.30352962017059326,
+     "h": 0.20871493220329285,
+     "conf": 0.7692269682884216
+    },
+    "crop": {
+     "x": 0.0455,
+     "y": 0.0612,
+     "s": 0.7227,
+     "side": 1037,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Antonín Panenka 2013.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Panenka_2013.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Anton%C3%ADn_Panenka_2013.JPG/500px-Anton%C3%ADn_Panenka_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 2878,
+    "h": 2996,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Anton%C3%ADn_Panenka_2013.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "David Sedlecký",
+   "date": "2013-12-07 13:20:23",
+   "object": "Antonín Panenka 2013",
+   "desc": "Antonín Panenka, Czech footballer",
+   "cats": [
+    "Antonín Panenka in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Antonín Panenka",
+     "Antonín Panenka in 2013"
+    ]
+   ],
+   "photoKey": "antoninpanenka2013",
+   "photoNumber": null,
+   "passed": [
+    "in \"Antonín Panenka > Antonín Panenka in 2013\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "2878 x 2996: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 1360,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.433,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 216
+    },
+    "face": {
+     "x": 0.270700067281723,
+     "y": 0.21260036528110504,
+     "w": 0.43269774317741394,
+     "h": 0.41523808240890503,
+     "conf": 0.7802271246910095
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2878,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Antonin-panenka (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonin-panenka_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Antonin-panenka_%28cropped%29.jpg/500px-Antonin-panenka_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 955,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Antonin-panenka_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Jiricekpavlicek",
+   "date": null,
+   "object": "Antonin-panenka (cropped)",
+   "desc": "Antonín Panenka",
+   "cats": [
+    "Antonín Panenka in 2009"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Antonín Panenka",
+     "Antonín Panenka in 2009"
+    ]
+   ],
+   "photoKey": "antoninpanenka",
+   "photoNumber": null,
+   "passed": [
+    "in \"Antonín Panenka > Antonín Panenka in 2009\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "598 x 955: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.099,
+     "sharp": 799,
+     "quality": null,
+     "lum": 184,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 366
+    },
+    "face": {
+     "x": 0.08895403146743774,
+     "y": 0.21169349551200867,
+     "w": 0.7310792803764343,
+     "h": 0.4581555426120758,
+     "conf": 0.7214615345001221
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Antonín Panenka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Panenka.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Anton%C3%ADn_Panenka.jpg/500px-Anton%C3%ADn_Panenka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1092,
+    "original": false
+   },
+   "original": {
+    "w": 623,
+    "h": 1361,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Anton%C3%ADn_Panenka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "David Sedlecký",
+   "date": "2011-06-18 15:24:01",
+   "object": "Antonín Panenka",
+   "desc": "Antonín Panenka, Czech footballer",
+   "cats": [
+    "Antonín Panenka in 2011",
+    "Bohemians 1905"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Antonín Panenka",
+     "Antonín Panenka in 2011"
+    ]
+   ],
+   "photoKey": "antoninpanenka",
+   "photoNumber": null,
+   "passed": [
+    "in \"Antonín Panenka > Antonín Panenka in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "623 x 1361: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.253,
+     "sharp": 189,
+     "quality": null,
+     "lum": 124,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.30906063318252563,
+     "y": 0.10881931334733963,
+     "w": 0.17280572652816772,
+     "h": 0.07913493365049362,
+     "conf": 0.8121466040611267
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Antonín Panenka, hlasovací lístek do senátu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Panenka,_hlasovac%C3%AD_l%C3%ADstek_do_sen%C3%A1tu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Anton%C3%ADn_Panenka%2C_hlasovac%C3%AD_l%C3%ADstek_do_sen%C3%A1tu.jpg/500px-Anton%C3%ADn_Panenka%2C_hlasovac%C3%AD_l%C3%ADstek_do_sen%C3%A1tu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 1712,
+    "h": 2420,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Anton%C3%ADn_Panenka%2C_hlasovac%C3%AD_l%C3%ADstek_do_sen%C3%A1tu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "The voting paper was emited by Praha 10 city district. The content originate from the candidate, scanned by ŠJů .",
+   "date": "2014-09",
+   "object": "Antonín Panenka, hlasovací lístek do senátu",
+   "desc": "Voting paper, Senat election, 2014, Czech Republic.",
+   "cats": [
+    "Antonín Panenka",
+    "Ballot papers in the Czech Republic",
+    "Elections in 2014",
+    "Senate election in the Czech Republic (2014)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonín Panenka"
+    ]
+   ],
+   "photoKey": "antoninpanenkahlasovacilistekdosenatu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonín Panenka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1712 x 2420: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Antonín Panenka v Muzeu fantastických iluzí.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Panenka_v_Muzeu_fantastick%C3%BDch_iluz%C3%AD.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Anton%C3%ADn_Panenka_v_Muzeu_fantastick%C3%BDch_iluz%C3%AD.jpg/500px-Anton%C3%ADn_Panenka_v_Muzeu_fantastick%C3%BDch_iluz%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Anton%C3%ADn_Panenka_v_Muzeu_fantastick%C3%BDch_iluz%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Magicmagic10",
+   "date": "2022-07-22",
+   "object": "Antonín Panenka v Muzeu fantastických iluzí",
+   "desc": "Legendární fotbalista Antonín Panenka v muzeu fantastických iluzí.",
+   "cats": [
+    "Antonín Panenka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonín Panenka"
+    ]
+   ],
+   "photoKey": "antoninpanenkavmuzeufantastickychiluzi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonín Panenka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.016,
+     "sharp": 105,
+     "quality": null,
+     "lum": 98,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.4873059391975403,
+     "y": 0.15154889225959778,
+     "w": 0.0710294246673584,
+     "h": 0.10665345191955566,
+     "conf": 0.8037621378898621
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:31:52.639Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:33:54.379Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 2,
+  "clean": 1,
+  "best": "Antonin-panenka.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q204978 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:25:45.996Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:12.054Z"
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "id": "Q295887",
+ "name": "Vítor Baía",
+ "era": "everyone else",
+ "rank": 1666,
+ "category": "Vítor Baía",
+ "categoriesOnRecord": [
+  "Vítor Baía"
+ ],
+ "p18": [
+  "Vítor Baía.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vítor Baía"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Vitor baia in 2016.jpg",
+   "description: another player's last name",
+   "martins"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vítor Baía.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:V%C3%ADtor_Ba%C3%ADa.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/V%C3%ADtor_Ba%C3%ADa.JPG/500px-V%C3%ADtor_Ba%C3%ADa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 637,
+    "original": false
+   },
+   "original": {
+    "w": 1542,
+    "h": 1966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/V%C3%ADtor_Ba%C3%ADa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2013-01-12",
+   "object": "Vítor Baía",
+   "desc": "Vítor Baía in Geneva, Switzerland",
+   "cats": [
+    "Vítor Baía"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Vítor Baía"
+    ]
+   ],
+   "photoKey": "vitorbaia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1542 x 1966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.094,
+     "sharp": 802,
+     "quality": null,
+     "lum": 125,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 357
+    },
+    "face": {
+     "x": 0.0658712387084961,
+     "y": 0.29261866211891174,
+     "w": 0.7140695452690125,
+     "h": 0.5604819059371948,
+     "conf": 0.8269665241241455
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Vitor Baia in Tehran.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitor_Baia_in_Tehran.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Vitor_Baia_in_Tehran.jpg/500px-Vitor_Baia_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Vitor_Baia_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hossein Heidarpour",
+   "date": "2015-08-28",
+   "object": "Vitor Baia in Tehran",
+   "desc": "Vitor Baia, a player of the world soccer stars team in Tehran for a charity football match in Iran.",
+   "cats": [
+    "Iranian Stars v World Stars, 28 August 2015",
+    "Vítor Baía"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vítor Baía"
+    ]
+   ],
+   "photoKey": "vitorbaiaintehran",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vítor Baía\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "533 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.485,
+     "sharp": 116,
+     "quality": null,
+     "lum": 126,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.4080652892589569,
+     "y": 0.2972652316093445,
+     "w": 0.09669575095176697,
+     "h": 0.09669679403305054,
+     "conf": 0.7946628928184509
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:40:28.771Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:32:38.713Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q295887 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:36:33.114Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vitor baia\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:59.802Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:50.034Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:57.129Z"
+ }
+}

@@ -1,0 +1,3822 @@
+{
+ "id": "Q228616",
+ "name": "Marta",
+ "era": "playing now",
+ "rank": 300,
+ "category": "Marta Vieira da Silva",
+ "categoriesOnRecord": [
+  "Marta Vieira da Silva"
+ ],
+ "p18": [
+  "NC Courage vs Orlando Pride (Jun 2024) 073 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marta Vieira da Silva"
+   ],
+   "files": 3,
+   "skipped": [
+    [
+     "Marta Vieira da Silva by decade",
+     "its title is about something else"
+    ],
+    [
+     "Marta Vieira da Silva by year",
+     "its title is about something else"
+    ],
+    [
+     "Luiz Inácio Lula da Silva and Marta Vieira da Silva",
+     "its title is about something else"
+    ],
+    [
+     "Marta Vieira da Silva and Rosângela Lula da Silva",
+     "someone else too"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Luka Modrić (2018) and Marta Vieira (2013).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "NC Courage vs Orlando Pride (Jul 2026) 07.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "National Football Museum displays 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Football_Museum_displays_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/National_Football_Museum_displays_17.jpg/500px-National_Football_Museum_displays_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/National_Football_Museum_displays_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hmickey",
+   "date": "2025-07-23",
+   "object": "National Football Museum displays 17",
+   "desc": "A shirt worn by Marta in the 2003 Women’s World Cup",
+   "cats": [
+    "Collection of the National Football Museum",
+    "Marta Vieira da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marta Vieira da Silva"
+    ]
+   ],
+   "photoKey": "nationalfootballmuseumdisplays17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marta Vieira da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marta (29682398398).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(29682398398).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Marta_%2829682398398%29.jpg/500px-Marta_%2829682398398%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 1927,
+    "h": 2709,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Marta_%2829682398398%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-06-23 21:06",
+   "object": "Marta (29682398398)",
+   "desc": "Washington Spirit vs Orlando Pride, 23 June 2018, Maryland SoccerPlex, Boyds, MD",
+   "cats": [
+    "Marta Vieira da Silva in 2018",
+    "Washington Spirit vs Orlando Pride, 23 June 2018"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "marta29682398398",
+   "photoNumber": "29682398398",
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1927 x 2709: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.263,
+     "sharp": 263,
+     "quality": null,
+     "lum": 126,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.41291290521621704,
+     "y": 0.10354132950305939,
+     "w": 0.126414954662323,
+     "h": 0.08990603685379028,
+     "conf": 0.9307371973991394
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Marta Brazil 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_Brazil_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Marta_Brazil_3.jpg/500px-Marta_Brazil_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 631,
+    "original": false
+   },
+   "original": {
+    "w": 1069,
+    "h": 1349,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Marta_Brazil_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Amerpear",
+   "date": "2018-07-29 17:56:49",
+   "object": "Marta Brazil 3",
+   "desc": "Marta playing for the Brazilian National Team in 2018",
+   "cats": [
+    "Japan vs Brazil, Tournament of Nations, 29 July 2018",
+    "Marta Vieira da Silva in 2018"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martabrazil3",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1069 x 1349: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Marta (41698742520).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(41698742520).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Marta_%2841698742520%29.jpg/500px-Marta_%2841698742520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 371,
+    "original": false
+   },
+   "original": {
+    "w": 4649,
+    "h": 3452,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Marta_%2841698742520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-06-23 21:08",
+   "object": "Marta (41698742520)",
+   "desc": "Washington Spirit vs Orlando Pride, 23 June 2018, Maryland SoccerPlex, Boyds, MD",
+   "cats": [
+    "Association football players giving autographs",
+    "Marta Vieira da Silva in 2018",
+    "Supporters of Orlando Pride",
+    "Washington Spirit vs Orlando Pride, 23 June 2018"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "marta41698742520",
+   "photoNumber": "41698742520",
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4649 x 3452: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Supporters\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Marta 2009 Allstar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_2009_Allstar.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Marta_2009_Allstar.jpg/500px-Marta_2009_Allstar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 624,
+    "h": 828,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Marta_2009_Allstar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Johnmaxmena ( talk )John Mena",
+   "date": "2009-10-07 03:58",
+   "object": "Marta 2009 Allstar",
+   "desc": "Marta in the All Star Match 2009",
+   "cats": [
+    "Marta Vieira da Silva in 2009"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "marta2009allstar",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "624 x 828: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.062,
+     "sharp": 76,
+     "quality": null,
+     "lum": 140,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.3205854892730713,
+     "y": 0.17015819251537323,
+     "w": 0.11775338649749756,
+     "h": 0.08881543576717377,
+     "conf": 0.7537301182746887
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Marta Brazil 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_Brazil_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marta_Brazil_2.jpg/500px-Marta_Brazil_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 538,
+    "original": false
+   },
+   "original": {
+    "w": 592,
+    "h": 637,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Marta_Brazil_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Amerpear",
+   "date": "2018-07-29 18:13:30",
+   "object": "Marta Brazil 2",
+   "desc": "Marta playing for the Brazilian National Team in 2018",
+   "cats": [
+    "Japan vs Brazil, Tournament of Nations, 29 July 2018",
+    "Marta Vieira da Silva in 2018"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martabrazil2",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "592 x 637: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Football against poverty 2014 - Marta (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Marta_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Football_against_poverty_2014_-_Marta_%282%29.jpg/500px-Football_against_poverty_2014_-_Marta_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1829,
+    "h": 2743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Football_against_poverty_2014_-_Marta_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2014-03-04 22:39:23",
+   "object": "Football against poverty 2014 - Marta (2)",
+   "desc": "Football against poverty 2014 - Marta",
+   "cats": [
+    "Football against poverty 2014",
+    "Marta Vieira da Silva in 2014"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "footballagainstpoverty2014marta2",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1829 x 2743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.258,
+     "sharp": 186,
+     "quality": null,
+     "lum": 90,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.4584033489227295,
+     "y": 0.09070111811161041,
+     "w": 0.12697750329971313,
+     "h": 0.08463908731937408,
+     "conf": 0.826095461845398
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Football against poverty 2014 - Marta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Marta.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Football_against_poverty_2014_-_Marta.jpg/500px-Football_against_poverty_2014_-_Marta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2322,
+    "h": 3483,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Football_against_poverty_2014_-_Marta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2014-03-04 21:56:45",
+   "object": "Football against poverty 2014 - Marta",
+   "desc": "Football against poverty 2014 - Marta",
+   "cats": [
+    "Football against poverty 2014",
+    "Marta Vieira da Silva in 2014"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "footballagainstpoverty2014marta",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2322 x 3483: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.055,
+     "sharp": 94,
+     "quality": null,
+     "lum": 67,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.5888825058937073,
+     "y": 0.33317676186561584,
+     "w": 0.08253085613250732,
+     "h": 0.05501928925514221,
+     "conf": 0.7782605290412903
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Marta at 2010 WPS Championship 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_2010_WPS_Championship_1.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Marta_at_2010_WPS_Championship_1.JPG/500px-Marta_at_2010_WPS_Championship_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 851,
+    "original": false
+   },
+   "original": {
+    "w": 1344,
+    "h": 2288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Marta_at_2010_WPS_Championship_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta at 2010 WPS Championship 1",
+   "desc": "FC Gold Pride forward Marta warming up before the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. Marta scored a goal, had two assists, and earned MVP honors in the the Gold Pride's 4-0 victory.",
+   "cats": [
+    "Marta Vieira da Silva in 2010",
+    "Sports warm-ups"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaat2010wpschampionship1",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1344 x 2288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 42,
+     "quality": null,
+     "lum": 110,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.4421272277832031,
+     "y": 0.18813170492649078,
+     "w": 0.12032228708267212,
+     "h": 0.07071028649806976,
+     "conf": 0.8074555397033691
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Marta at 2010 WPS Championship 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_2010_WPS_Championship_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Marta_at_2010_WPS_Championship_2.JPG/500px-Marta_at_2010_WPS_Championship_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 917,
+    "original": false
+   },
+   "original": {
+    "w": 1248,
+    "h": 2288,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Marta_at_2010_WPS_Championship_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta at 2010 WPS Championship 2",
+   "desc": "FC Gold Pride forward Marta at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. Marta scored a goal, had two assists, and earned MVP honors in the the Gold Pride's 4-0 victory.",
+   "cats": [
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaat2010wpschampionship2",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1248 x 2288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 26,
+     "quality": null,
+     "lum": 100,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.3662445843219757,
+     "y": 0.09432321041822433,
+     "w": 0.13513800501823425,
+     "h": 0.07370560616254807,
+     "conf": 0.7126795053482056
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Marta goal celebration.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_goal_celebration.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Marta_goal_celebration.jpg/500px-Marta_goal_celebration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Marta_goal_celebration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hmlarson",
+   "date": "2017-05-21 18:35:08",
+   "object": "Marta goal celebration",
+   "desc": "Seattle Reign vs Orlando Pride, May 21, 2017",
+   "cats": [
+    "Camila (footballer)",
+    "Marta Vieira da Silva in 2017",
+    "Seattle Reign FC vs Orlando Pride, 21 May 2017"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martagoalcelebration",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3872 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Marta at Union at Earthquakes 2010-09-15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_Union_at_Earthquakes_2010-09-15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Marta_at_Union_at_Earthquakes_2010-09-15.jpg/500px-Marta_at_Union_at_Earthquakes_2010-09-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 721,
+    "original": false
+   },
+   "original": {
+    "w": 1248,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Marta_at_Union_at_Earthquakes_2010-09-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-15",
+   "object": "Marta at Union at Earthquakes 2010-09-15",
+   "desc": "FC Gold Pride forward Marta at a game between the San Jose Earthquakes and Philadelphia Union in Santa Clara as part of a promotional event for the 2010 WPS Championship game.",
+   "cats": [
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaatunionatearthquakes20100915",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1248 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": -17,
+     "eyes": 2,
+     "noseOffset": 0.126,
+     "sharp": 662,
+     "quality": null,
+     "lum": 54,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 234
+    },
+    "face": {
+     "x": 0.05986732244491577,
+     "y": 0.16457176208496094,
+     "w": 0.4675881862640381,
+     "h": 0.3242734670639038,
+     "conf": 0.9058531522750854
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Marta scores at 2010 WPS Championship 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_scores_at_2010_WPS_Championship_1.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Marta_scores_at_2010_WPS_Championship_1.JPG/500px-Marta_scores_at_2010_WPS_Championship_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Marta_scores_at_2010_WPS_Championship_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta scores at 2010 WPS Championship 1",
+   "desc": "FC Gold Pride forward Marta scores in stoppage time at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. The Gold Pride won 4-0",
+   "cats": [
+    "2010 WPS Championship",
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martascoresat2010wpschampionship1",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Marta scores at 2010 WPS Championship 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_scores_at_2010_WPS_Championship_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Marta_scores_at_2010_WPS_Championship_2.JPG/500px-Marta_scores_at_2010_WPS_Championship_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Marta_scores_at_2010_WPS_Championship_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta scores at 2010 WPS Championship 2",
+   "desc": "FC Gold Pride forward Marta scores in stoppage time at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. The Gold Pride won 4-0",
+   "cats": [
+    "2010 WPS Championship",
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martascoresat2010wpschampionship2",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "Marta gol de pênalti no Pan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_gol_de_p%C3%AAnalti_no_Pan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Marta_gol_de_p%C3%AAnalti_no_Pan.jpg/500px-Marta_gol_de_p%C3%AAnalti_no_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Marta_gol_de_p%C3%AAnalti_no_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Nicholas Bittencourt from Niteroi, Brasil",
+   "date": "2007-07-26 12:19",
+   "object": "Marta gol de pênalti no Pan",
+   "desc": "Futebol Feminino - Final Brasil 5 x 0 EUA",
+   "cats": [
+    "Brazil at the 2007 Pan American Games",
+    "Football at the 2007 Pan American Games – Women's tournament",
+    "Marta Vieira da Silva in 2007"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martagoldepenaltinopan",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1024 x 682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Marta 052117.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_052117.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Marta_052117.jpg/500px-Marta_052117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Marta_052117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hmlarson",
+   "date": "2017-05-21 18:45:23",
+   "object": "Marta 052117",
+   "desc": "Seattle Reign vs Orlando Pride, May 21, 2017",
+   "cats": [
+    "Marta Vieira da Silva in 2017",
+    "Seattle Reign FC vs Orlando Pride, 21 May 2017"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "marta052117",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3872 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.198,
+     "sharp": 25,
+     "quality": null,
+     "lum": 83,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.446508526802063,
+     "y": 0.336726576089859,
+     "w": 0.07793039083480835,
+     "h": 0.11631065607070923,
+     "conf": 0.8000762462615967
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "Marta at 2010 WPS Championship 5.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_2010_WPS_Championship_5.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Marta_at_2010_WPS_Championship_5.JPG/500px-Marta_at_2010_WPS_Championship_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 849,
+    "original": false
+   },
+   "original": {
+    "w": 1008,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Marta_at_2010_WPS_Championship_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta at 2010 WPS Championship 5",
+   "desc": "FC Gold Pride forward Marta at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. Marta scored a goal, had two assists, and earned MVP honors in the the Gold Pride's 4-0 victory.",
+   "cats": [
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaat2010wpschampionship5",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1008 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.118,
+     "sharp": 92,
+     "quality": null,
+     "lum": 109,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.3614918291568756,
+     "y": 0.09791427105665207,
+     "w": 0.18059727549552917,
+     "h": 0.10635853558778763,
+     "conf": 0.8764817714691162
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Marta 2024-02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_2024-02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Marta_2024-02.jpg/500px-Marta_2024-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Marta_2024-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Taylor Vincent",
+   "date": "2024-05-19",
+   "object": "Marta 2024-02",
+   "desc": "Orlando Pride warming up in Seattle",
+   "cats": [
+    "Alex Kerr (soccer)",
+    "Marta Vieira da Silva in 2024"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "marta202402",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3456 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Marta at 2010 WPS Championship 6.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_2010_WPS_Championship_6.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Marta_at_2010_WPS_Championship_6.JPG/500px-Marta_at_2010_WPS_Championship_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 820,
+    "original": false
+   },
+   "original": {
+    "w": 1288,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Marta_at_2010_WPS_Championship_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta at 2010 WPS Championship 6",
+   "desc": "FC Gold Pride forward Marta at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. Marta scored a goal, had two assists, and earned MVP honors in the the Gold Pride's 4-0 victory.",
+   "cats": [
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaat2010wpschampionship6",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1288 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 40,
+     "quality": null,
+     "lum": 113,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.37663212418556213,
+     "y": 0.11477382481098175,
+     "w": 0.11986225843429565,
+     "h": 0.0730801373720169,
+     "conf": 0.6737062931060791
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "Marta-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Marta-2.jpg/500px-Marta-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1066,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Marta-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "nicholasbittencourt",
+   "date": "2007-06-26 15:46",
+   "object": "Marta-2",
+   "desc": "Marta during the final of the 2007 Pan American Games",
+   "cats": [
+    "Brazil at the 2007 Pan American Games",
+    "Football at the 2007 Pan American Games – Women's tournament",
+    "Marta Vieira da Silva in 2007"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "marta2",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1600 x 1066: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 24,
+   "file": "Marta at 2010 WPS Championship 9.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_2010_WPS_Championship_9.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Marta_at_2010_WPS_Championship_9.JPG/500px-Marta_at_2010_WPS_Championship_9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 799,
+    "original": false
+   },
+   "original": {
+    "w": 1392,
+    "h": 2224,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Marta_at_2010_WPS_Championship_9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta at 2010 WPS Championship 9",
+   "desc": "FC Gold Pride forward Marta at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. Marta scored a goal, had two assists, and earned MVP honors in the the Gold Pride's 4-0 victory.",
+   "cats": [
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaat2010wpschampionship9",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1392 x 2224: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 66,
+     "quality": null,
+     "lum": 114,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.48602432012557983,
+     "y": 0.10187200456857681,
+     "w": 0.12392032146453857,
+     "h": 0.07754894345998764,
+     "conf": 0.6855548620223999
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 25,
+   "file": "Marta-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta-3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Marta-3.jpg/500px-Marta-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1066,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Marta-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "nicholasbittencourt",
+   "date": "2007-06-26",
+   "object": "Marta-3",
+   "desc": "Marta scoring a penalty during the final of the 2007 Pan American Games",
+   "cats": [
+    "Brazil at the 2007 Pan American Games",
+    "Football at the 2007 Pan American Games – Women's tournament",
+    "Marta Vieira da Silva in 2007"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "marta3",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1600 x 1066: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 26,
+   "file": "Marta at 2010 WPS Championship 7.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_2010_WPS_Championship_7.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Marta_at_2010_WPS_Championship_7.JPG/500px-Marta_at_2010_WPS_Championship_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 917,
+    "original": false
+   },
+   "original": {
+    "w": 912,
+    "h": 1672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Marta_at_2010_WPS_Championship_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta at 2010 WPS Championship 7",
+   "desc": "FC Gold Pride forward Marta at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. Marta scored a goal, had two assists, and earned MVP honors in the the Gold Pride's 4-0 victory.",
+   "cats": [
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaat2010wpschampionship7",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "912 x 1672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.301,
+     "sharp": 36,
+     "quality": null,
+     "lum": 101,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.4856550991535187,
+     "y": 0.12363268435001373,
+     "w": 0.1641993224620819,
+     "h": 0.0895281732082367,
+     "conf": 0.90984046459198
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 27,
+   "file": "Marta at 2010 WPS Championship 3.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_2010_WPS_Championship_3.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Marta_at_2010_WPS_Championship_3.JPG/500px-Marta_at_2010_WPS_Championship_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 882,
+    "original": false
+   },
+   "original": {
+    "w": 912,
+    "h": 1608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Marta_at_2010_WPS_Championship_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta at 2010 WPS Championship 3",
+   "desc": "FC Gold Pride forward Marta at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. Marta scored a goal, had two assists, and earned MVP honors in the the Gold Pride's 4-0 victory.",
+   "cats": [
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaat2010wpschampionship3",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "912 x 1608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 28,
+   "file": "Marta at 2010 WPS Championship 4.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_2010_WPS_Championship_4.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Marta_at_2010_WPS_Championship_4.JPG/500px-Marta_at_2010_WPS_Championship_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Marta_at_2010_WPS_Championship_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta at 2010 WPS Championship 4",
+   "desc": "FC Gold Pride forward Marta at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. Marta scored a goal, had two assists, and earned MVP honors in the the Gold Pride's 4-0 victory.",
+   "cats": [
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaat2010wpschampionship4",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 19,
+     "quality": null,
+     "lum": 108,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 25
+    },
+    "face": {
+     "x": 0.4968596398830414,
+     "y": 0.22604499757289886,
+     "w": 0.04964891076087952,
+     "h": 0.06635065376758575,
+     "conf": 0.6222362518310547
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 29,
+   "file": "Marta at 2010 WPS Championship 8.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_at_2010_WPS_Championship_8.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Marta_at_2010_WPS_Championship_8.JPG/500px-Marta_at_2010_WPS_Championship_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2288,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Marta_at_2010_WPS_Championship_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "Marta at 2010 WPS Championship 8",
+   "desc": "FC Gold Pride forward Marta at the 2010 WPS Championship at Pioneer Stadium in Hayward against the Philadelphia Independence. Marta scored a goal, had two assists, and earned MVP honors in the the Gold Pride's 4-0 victory.",
+   "cats": [
+    "Free kick",
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "martaat2010wpschampionship8",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"marta vieira da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2288 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 28,
+     "quality": null,
+     "lum": 104,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.8280004858970642,
+     "y": 0.12013380229473114,
+     "w": 0.051291048526763916,
+     "h": 0.06856676936149597,
+     "conf": 0.7168375253677368
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 27,
+   "file": "Marta Brazil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_Brazil.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Marta_Brazil.jpg/500px-Marta_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 488,
+    "original": false
+   },
+   "original": {
+    "w": 1552,
+    "h": 1515,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Marta_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Amerpear",
+   "date": "2018-07-29 16:49:05",
+   "object": "Marta Brazil",
+   "desc": "Marta playing for the Brazilian Nation Team in 2018",
+   "cats": [
+    "Japan vs Brazil, Tournament of Nations, 29 July 2018",
+    "Marta Vieira da Silva in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "martabrazil",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1552 x 1515: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": -17,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 162,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.41993752121925354,
+     "y": 0.15356796979904175,
+     "w": 0.09197923541069031,
+     "h": 0.09422247111797333,
+     "conf": 0.6631975769996643
+    },
+    "crop": {
+     "x": 0.3718,
+     "y": 0.0767,
+     "s": 0.219,
+     "side": 340,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 16,
+    "rank": 1
+   }
+  },
+  {
+   "order": 28,
+   "file": "Marta LA.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_LA.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Marta_LA.jpg/500px-Marta_LA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1091,
+    "h": 1637,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Marta_LA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "J R",
+   "date": "2009-07-08 13:15:17",
+   "object": "Marta LA",
+   "desc": "Playing for LA Sol in the WPS.",
+   "cats": [
+    "Marta Vieira da Silva in 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "martala",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1091 x 1637: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.169,
+     "sharp": 66,
+     "quality": null,
+     "lum": 109,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.43650978803634644,
+     "y": 0.17390906810760498,
+     "w": 0.11052650213241577,
+     "h": 0.07367408275604248,
+     "conf": 0.893112063407898
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 29,
+   "file": "Poliana & Marta (28474818838).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Poliana_%26_Marta_(28474818838).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Poliana_%26_Marta_%2828474818838%29.jpg/500px-Poliana_%26_Marta_%2828474818838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 1921,
+    "h": 2639,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Poliana_%26_Marta_%2828474818838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 21:25",
+   "object": "Poliana & Marta (28474818838)",
+   "desc": "Poliana Marta",
+   "cats": [
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018",
+    "Poliana (footballer)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "polianamarta28474818838",
+   "photoNumber": "28474818838",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1921 x 2639: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 30,
+   "file": "Marta (27723842787).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(27723842787).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Marta_%2827723842787%29.jpg/500px-Marta_%2827723842787%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 364,
+    "original": false
+   },
+   "original": {
+    "w": 2970,
+    "h": 2162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Marta_%2827723842787%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-26 16:57",
+   "object": "Marta (27723842787)",
+   "desc": "Marta",
+   "cats": [
+    "Chicago Red Stars vs Orlando Pride, 26 May 2018",
+    "Marta Vieira da Silva in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta27723842787",
+   "photoNumber": "27723842787",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2970 x 2162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 31,
+   "file": "Marta (28862446698).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(28862446698).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Marta_%2828862446698%29.jpg/500px-Marta_%2828862446698%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 378,
+    "original": false
+   },
+   "original": {
+    "w": 3090,
+    "h": 2334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Marta_%2828862446698%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-26 16:03",
+   "object": "Marta (28862446698)",
+   "desc": "Marta",
+   "cats": [
+    "Chicago Red Stars vs Orlando Pride, 26 May 2018",
+    "Marta Vieira da Silva in 2018",
+    "Shelina Zadorsky"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta28862446698",
+   "photoNumber": "28862446698",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3090 x 2334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.226,
+     "sharp": 57,
+     "quality": null,
+     "lum": 140,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.5323312282562256,
+     "y": 0.2133556455373764,
+     "w": 0.06243276596069336,
+     "h": 0.08257867395877838,
+     "conf": 0.7710902094841003
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 32,
+   "file": "Buckhead Station.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Buckhead_Station.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Buckhead_Station.jpg/500px-Buckhead_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 4608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Buckhead_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "F1reant",
+   "date": "2018-03-18",
+   "object": "Buckhead Station",
+   "desc": "A view from the inside of a passenger car of Buckhead Station on the Red Line of Atlanta's MARTA Metro Transportation System.",
+   "cats": [
+    "MARTA stations"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "buckheadstation",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2592 x 4608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 33,
+   "file": "Camila & Marta (43050926091).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Camila_%26_Marta_(43050926091).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Camila_%26_Marta_%2843050926091%29.jpg/500px-Camila_%26_Marta_%2843050926091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 389,
+    "original": false
+   },
+   "original": {
+    "w": 3753,
+    "h": 2921,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Camila_%26_Marta_%2843050926091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-06-23 19:52",
+   "object": "Camila & Marta (43050926091)",
+   "desc": "Washington Spirit vs Orlando Pride, 23 June 2018, Maryland SoccerPlex, Boyds, MD",
+   "cats": [
+    "Camila (footballer)",
+    "Marta Vieira da Silva in 2018",
+    "Washington Spirit vs Orlando Pride, 23 June 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "camilamarta43050926091",
+   "photoNumber": "43050926091",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3753 x 2921: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 34,
+   "file": "Camila & Marta 3881 (41385991800).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Camila_%26_Marta_3881_(41385991800).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Camila_%26_Marta_3881_%2841385991800%29.jpg/500px-Camila_%26_Marta_3881_%2841385991800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 3948,
+    "h": 2901,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Camila_%26_Marta_3881_%2841385991800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-06-23 19:52",
+   "object": "Camila & Marta 3881 (41385991800)",
+   "desc": "Washington Spirit vs Orlando Pride, 23 June 2018, Maryland SoccerPlex, Boyds, MD",
+   "cats": [
+    "Camila (footballer)",
+    "Marta Vieira da Silva in 2018",
+    "Washington Spirit vs Orlando Pride, 23 June 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "camilamarta388141385991800",
+   "photoNumber": "41385991800",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3948 x 2901: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 35,
+   "file": "Poliana & Marta (28536435198).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Poliana_%26_Marta_(28536435198).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Poliana_%26_Marta_%2828536435198%29.jpg/500px-Poliana_%26_Marta_%2828536435198%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 416,
+    "original": false
+   },
+   "original": {
+    "w": 2679,
+    "h": 2229,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Poliana_%26_Marta_%2828536435198%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 21:25",
+   "object": "Poliana & Marta (28536435198)",
+   "desc": "Poliana Marta",
+   "cats": [
+    "Jessica McDonald",
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018",
+    "Poliana (footballer)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "polianamarta28536435198",
+   "photoNumber": "28536435198",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2679 x 2229: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 36,
+   "file": "Marta & Jaelene Hinkle (41443717845).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_%26_Jaelene_Hinkle_(41443717845).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Marta_%26_Jaelene_Hinkle_%2841443717845%29.jpg/500px-Marta_%26_Jaelene_Hinkle_%2841443717845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 386,
+    "original": false
+   },
+   "original": {
+    "w": 3378,
+    "h": 2608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Marta_%26_Jaelene_Hinkle_%2841443717845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 20:49",
+   "object": "Marta & Jaelene Hinkle (41443717845)",
+   "desc": "Marta Jaelene Hinkle",
+   "cats": [
+    "Jaelene Hinkle",
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "martajaelenehinkle41443717845",
+   "photoNumber": "41443717845",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3378 x 2608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 37,
+   "file": "Marta & Jaelene Hinkle (42442251902).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_%26_Jaelene_Hinkle_(42442251902).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Marta_%26_Jaelene_Hinkle_%2842442251902%29.jpg/500px-Marta_%26_Jaelene_Hinkle_%2842442251902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 341,
+    "original": false
+   },
+   "original": {
+    "w": 4999,
+    "h": 3406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Marta_%26_Jaelene_Hinkle_%2842442251902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 20:49",
+   "object": "Marta & Jaelene Hinkle (42442251902)",
+   "desc": "Marta Jaelene Hinkle",
+   "cats": [
+    "Jaelene Hinkle",
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "martajaelenehinkle42442251902",
+   "photoNumber": "42442251902",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4999 x 3406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 38,
+   "file": "Marta & Sam Mewis (41688735344).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_%26_Sam_Mewis_(41688735344).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Marta_%26_Sam_Mewis_%2841688735344%29.jpg/500px-Marta_%26_Sam_Mewis_%2841688735344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 363,
+    "original": false
+   },
+   "original": {
+    "w": 4461,
+    "h": 3237,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Marta_%26_Sam_Mewis_%2841688735344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 20:45",
+   "object": "Marta & Sam Mewis (41688735344)",
+   "desc": "IMG_9126.JPG",
+   "cats": [
+    "Abby Dahlkemper",
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018",
+    "Samantha Mewis"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "martasammewis41688735344",
+   "photoNumber": "41688735344",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4461 x 3237: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 39,
+   "file": "Sam Mewis & Marta (42296508152).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sam_Mewis_%26_Marta_(42296508152).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sam_Mewis_%26_Marta_%2842296508152%29.jpg/500px-Sam_Mewis_%26_Marta_%2842296508152%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 3239,
+    "h": 2333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sam_Mewis_%26_Marta_%2842296508152%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 20:47",
+   "object": "Sam Mewis & Marta (42296508152)",
+   "desc": "Sam Mewis Marta",
+   "cats": [
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018",
+    "Samantha Mewis"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sammewismarta42296508152",
+   "photoNumber": "42296508152",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3239 x 2333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 40,
+   "file": "Marta Sol vs Athletica 2009-July-08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_Sol_vs_Athletica_2009-July-08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Marta_Sol_vs_Athletica_2009-July-08.jpg/500px-Marta_Sol_vs_Athletica_2009-July-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2695,
+    "h": 1796,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Marta_Sol_vs_Athletica_2009-July-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "J Rosenfeld",
+   "date": "2009-07-08 13:45:42",
+   "object": "Marta Sol vs Athletica 2009-July-08",
+   "desc": "Marta of Los Angeles Sol playing against St. Louis Athletica]]",
+   "cats": [
+    "2009 in association football",
+    "Marta Vieira da Silva in 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "martasolvsathletica2009july08",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2695 x 1796: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 41,
+   "file": "Orlando Pride at Portland (May 2025) 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orlando_Pride_at_Portland_(May_2025)_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Orlando_Pride_at_Portland_%28May_2025%29_05.jpg/500px-Orlando_Pride_at_Portland_%28May_2025%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 1333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Orlando_Pride_at_Portland_%28May_2025%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Taylor Vincent",
+   "date": "2025-05-03",
+   "object": "Orlando Pride at Portland (May 2025) 05",
+   "desc": "Portland Thorns 1–0 Orlando Pride in Portland, Oregon",
+   "cats": [
+    "Marta Vieira da Silva in 2025",
+    "Portland Thorns v Orlando Pride, 3 May 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "orlandoprideatportlandmay202505",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2000 x 1333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 42,
+   "file": "Orlando Pride at Portland (May 2025) 06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orlando_Pride_at_Portland_(May_2025)_06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Orlando_Pride_at_Portland_%28May_2025%29_06.jpg/500px-Orlando_Pride_at_Portland_%28May_2025%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 1333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Orlando_Pride_at_Portland_%28May_2025%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Taylor Vincent",
+   "date": "2025-05-03",
+   "object": "Orlando Pride at Portland (May 2025) 06",
+   "desc": "Portland Thorns 1–0 Orlando Pride in Portland, Oregon",
+   "cats": [
+    "Marta Vieira da Silva in 2025",
+    "Portland Thorns v Orlando Pride, 3 May 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "orlandoprideatportlandmay202506",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2000 x 1333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 43,
+   "file": "Bosio, Buehler & Marta at Union at Earthquakes 2010-09-15.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bosio,_Buehler_%26_Marta_at_Union_at_Earthquakes_2010-09-15.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bosio%2C_Buehler_%26_Marta_at_Union_at_Earthquakes_2010-09-15.JPG/500px-Bosio%2C_Buehler_%26_Marta_at_Union_at_Earthquakes_2010-09-15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bosio%2C_Buehler_%26_Marta_at_Union_at_Earthquakes_2010-09-15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-15",
+   "object": "Bosio, Buehler & Marta at Union at Earthquakes 2010-09-15",
+   "desc": "FC Gold Pride forward Kiki Bosio, defender Rachel Buelher, and forward Marta at a game between the San Jose Earthquakes and Philadelphia Union in Santa Clara as part of a promotional event for the 2010 WPS Championship game.",
+   "cats": [
+    "Kiki Bosio",
+    "Marta Vieira da Silva in 2010",
+    "Rachel Van Hollebeke"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bosiobuehlermartaatunionatearthquakes20100915",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 44,
+   "file": "FC Gold Pride wins 2010 WPS Championship 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Gold_Pride_wins_2010_WPS_Championship_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/FC_Gold_Pride_wins_2010_WPS_Championship_2.JPG/500px-FC_Gold_Pride_wins_2010_WPS_Championship_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/FC_Gold_Pride_wins_2010_WPS_Championship_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "FC Gold Pride wins 2010 WPS Championship 2",
+   "desc": "The FC Gold Pride celebrate their winning of the 2010 WPS Championship against the Philadelphia Independence 4-0 at Pioneer Stadium in Hayward.",
+   "cats": [
+    "2010 WPS Championship",
+    "FC Gold Pride",
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcgoldpridewins2010wpschampionship2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 45,
+   "file": "FC Gold Pride wins 2010 WPS Championship 4.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Gold_Pride_wins_2010_WPS_Championship_4.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/FC_Gold_Pride_wins_2010_WPS_Championship_4.JPG/500px-FC_Gold_Pride_wins_2010_WPS_Championship_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/FC_Gold_Pride_wins_2010_WPS_Championship_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "BrokenSphere",
+   "date": "2010-09-26",
+   "object": "FC Gold Pride wins 2010 WPS Championship 4",
+   "desc": "The FC Gold Pride celebrate their winning of the 2010 WPS Championship against the Philadelphia Independence 4-0 at Pioneer Stadium in Hayward.",
+   "cats": [
+    "2010 WPS Championship",
+    "FC Gold Pride",
+    "Marta Vieira da Silva in 2010"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcgoldpridewins2010wpschampionship4",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 46,
+   "file": "2013-05-19 Tyresö FF vs Sunnanå SK, Marta (A 53 3988).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2013-05-19_Tyres%C3%B6_FF_vs_Sunnan%C3%A5_SK,_Marta_(A_53_3988).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2013-05-19_Tyres%C3%B6_FF_vs_Sunnan%C3%A5_SK%2C_Marta_%28A_53_3988%29.jpg/500px-2013-05-19_Tyres%C3%B6_FF_vs_Sunnan%C3%A5_SK%2C_Marta_%28A_53_3988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 340,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 544,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/2013-05-19_Tyres%C3%B6_FF_vs_Sunnan%C3%A5_SK%2C_Marta_%28A_53_3988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anders Henrikson",
+   "date": "2013-05-19 16:37:38",
+   "object": "2013-05-19 Tyresö FF vs Sunnanå SK, Marta (A 53 3988)",
+   "desc": "2013-05-19 Tyresö FF vs Sunnanå SK, Marta",
+   "cats": [
+    "Marta Vieira da Silva in 2013",
+    "Tyresö FF-Sunnanå SK, 19 May 2013"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20130519tyresoffvssunnanaskmartaa533988",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "800 x 544: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 47,
+   "file": "Marta (40586469540).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(40586469540).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Marta_%2840586469540%29.jpg/500px-Marta_%2840586469540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 379,
+    "original": false
+   },
+   "original": {
+    "w": 3299,
+    "h": 2499,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Marta_%2840586469540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-26 15:49",
+   "object": "Marta (40586469540)",
+   "desc": "Marta",
+   "cats": [
+    "Chicago Red Stars vs Orlando Pride, 26 May 2018",
+    "Marta Vieira da Silva in 2018",
+    "Taylor Comeau"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta40586469540",
+   "photoNumber": "40586469540",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3299 x 2499: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": 24,
+     "eyes": 2,
+     "noseOffset": 0.067,
+     "sharp": 88,
+     "quality": null,
+     "lum": 192,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.34926602244377136,
+     "y": 0.15806074440479279,
+     "w": 0.05905073881149292,
+     "h": 0.07788115739822388,
+     "conf": 0.710780143737793
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 48,
+   "file": "Marta & Jaelene Hinkle (42856131361).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_%26_Jaelene_Hinkle_(42856131361).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Marta_%26_Jaelene_Hinkle_%2842856131361%29.jpg/500px-Marta_%26_Jaelene_Hinkle_%2842856131361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 323,
+    "original": false
+   },
+   "original": {
+    "w": 4784,
+    "h": 3095,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Marta_%26_Jaelene_Hinkle_%2842856131361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 20:49",
+   "object": "Marta & Jaelene Hinkle (42856131361)",
+   "desc": "Marta Jaelene Hinkle",
+   "cats": [
+    "Jaelene Hinkle",
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "martajaelenehinkle42856131361",
+   "photoNumber": "42856131361",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4784 x 3095: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file name names someone else too",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 49,
+   "file": "Marta (40589943150).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(40589943150).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Marta_%2840589943150%29.jpg/500px-Marta_%2840589943150%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 394,
+    "original": false
+   },
+   "original": {
+    "w": 3381,
+    "h": 2667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Marta_%2840589943150%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 21:24",
+   "object": "Marta (40589943150)",
+   "desc": "Marta",
+   "cats": [
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta40589943150",
+   "photoNumber": "40589943150",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3381 x 2667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 50,
+   "file": "Marta (40666060740).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(40666060740).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Marta_%2840666060740%29.jpg/500px-Marta_%2840666060740%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 365,
+    "original": false
+   },
+   "original": {
+    "w": 3276,
+    "h": 2393,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Marta_%2840666060740%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 20:43",
+   "object": "Marta (40666060740)",
+   "desc": "IMG_9764.JPG",
+   "cats": [
+    "Katelyn Rowland",
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta40666060740",
+   "photoNumber": "40666060740",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3276 x 2393: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 51,
+   "file": "Marta (41257117200).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(41257117200).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Marta_%2841257117200%29.jpg/500px-Marta_%2841257117200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 394,
+    "original": false
+   },
+   "original": {
+    "w": 1744,
+    "h": 1373,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marta_%2841257117200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-26 16:02",
+   "object": "Marta (41257117200)",
+   "desc": "Marta",
+   "cats": [
+    "Chicago Red Stars vs Orlando Pride, 26 May 2018",
+    "Marta Vieira da Silva in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta41257117200",
+   "photoNumber": "41257117200",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1744 x 1373: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 54,
+     "quality": null,
+     "lum": 164,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 34
+    },
+    "face": {
+     "x": 0.4549350440502167,
+     "y": 0.16054865717887878,
+     "w": 0.06723490357398987,
+     "h": 0.08530592918395996,
+     "conf": 0.785902738571167
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 52,
+   "file": "Marta (41415701005).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(41415701005).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Marta_%2841415701005%29.jpg/500px-Marta_%2841415701005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3597,
+    "h": 2701,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Marta_%2841415701005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-23 20:12",
+   "object": "Marta (41415701005)",
+   "desc": "Marta",
+   "cats": [
+    "Marta Vieira da Silva in 2018",
+    "Orlando Pride vs North Carolina Courage, 23 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta41415701005",
+   "photoNumber": "41415701005",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3597 x 2701: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -48,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.341,
+     "sharp": 26,
+     "quality": null,
+     "lum": 123,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.4942956864833832,
+     "y": 0.19776709377765656,
+     "w": 0.05824974179267883,
+     "h": 0.07764963805675507,
+     "conf": 0.7236920595169067
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 53,
+   "file": "Marta (41769951764).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(41769951764).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Marta_%2841769951764%29.jpg/500px-Marta_%2841769951764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 363,
+    "original": false
+   },
+   "original": {
+    "w": 4363,
+    "h": 3167,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Marta_%2841769951764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed from Cincinnati, Ohio",
+   "date": "2018-05-26 16:07",
+   "object": "Marta (41769951764)",
+   "desc": "Marta",
+   "cats": [
+    "Chicago Red Stars vs Orlando Pride, 26 May 2018",
+    "Marta Vieira da Silva in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta41769951764",
+   "photoNumber": "41769951764",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4363 x 3167: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 54,
+   "file": "Marta 2024-01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_2024-01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Marta_2024-01.jpg/500px-Marta_2024-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3033,
+    "h": 2022,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Marta_2024-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Taylor Vincent",
+   "date": "2024-10-11",
+   "object": "Marta 2024-01",
+   "desc": "#VamosPride shooting practice complete ✅",
+   "cats": [
+    "2024 Orlando Pride season",
+    "Marta Vieira da Silva in 2024"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta202401",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3033 x 2022: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 39,
+     "quality": null,
+     "lum": 102,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.577470064163208,
+     "y": 0.2088976800441742,
+     "w": 0.05250263214111328,
+     "h": 0.07884210348129272,
+     "conf": 0.7456194758415222
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 55,
+   "file": "Marta (21582576298).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(21582576298).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Marta_%2821582576298%29.jpg/500px-Marta_%2821582576298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 599,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Marta_%2821582576298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anders Henrikson",
+   "date": "2015-09-27 14:42",
+   "object": "Marta (21582576298)",
+   "desc": "a_83_5025",
+   "cats": [
+    "Marta Vieira da Silva in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta21582576298",
+   "photoNumber": "21582576298",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "599 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.428,
+     "sharp": 186,
+     "quality": null,
+     "lum": 107,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.43006476759910583,
+     "y": 0.1663762778043747,
+     "w": 0.12199786305427551,
+     "h": 0.09131477773189545,
+     "conf": 0.853100061416626
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 56,
+   "file": "Marta1.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta1.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Marta1.png/500px-Marta1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 411,
+    "original": false
+   },
+   "original": {
+    "w": 2088,
+    "h": 1716,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Marta1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Wilson Dias/Abr",
+   "date": "2007-07-27",
+   "object": "Marta1",
+   "desc": "Rio de Janeiro - Marta after winning the gold medal at the Pan-American Games 2007 (cropped from Image:Martanopan.jpg )",
+   "cats": [
+    "Brazil at the 2007 Pan American Games",
+    "Marta Vieira da Silva in 2007"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta1",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2088 x 1716: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.352,
+     "sharp": 2206,
+     "quality": null,
+     "lum": 95,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 202
+    },
+    "face": {
+     "x": 0.40841996669769287,
+     "y": 0.23250515758991241,
+     "w": 0.4033207893371582,
+     "h": 0.4906657338142395,
+     "conf": 0.7207818627357483
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 57,
+   "file": "Marta 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Marta_2013.jpg/500px-Marta_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 532,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Marta_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anders Henrikson",
+   "date": "2013-04-16 19:10",
+   "object": "Marta 2013",
+   "desc": "a_49_3759",
+   "cats": [
+    "2013 in Tyresö Municipality",
+    "Marta Vieira da Silva in 2013"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta2013",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "800 x 532: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.176,
+     "sharp": 1701,
+     "quality": null,
+     "lum": 155,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 151
+    },
+    "face": {
+     "x": 0.49020785093307495,
+     "y": 0.1969216763973236,
+     "w": 0.30233240127563477,
+     "h": 0.4554014503955841,
+     "conf": 0.6382781863212585
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 58,
+   "file": "Marta (21582420180).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marta_(21582420180).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Marta_%2821582420180%29.jpg/500px-Marta_%2821582420180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 328,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 524,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Marta_%2821582420180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anders Henrikson",
+   "date": "2015-09-27 14:36",
+   "object": "Marta (21582420180)",
+   "desc": "a_76_5007",
+   "cats": [
+    "Marta Vieira da Silva in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "marta21582420180",
+   "photoNumber": "21582420180",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "800 x 524: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.345,
+     "sharp": 220,
+     "quality": null,
+     "lum": 121,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 38
+    },
+    "face": {
+     "x": 0.5248587727546692,
+     "y": 0.11219960451126099,
+     "w": 0.07568883895874023,
+     "h": 0.11572054028511047,
+     "conf": 0.7337085008621216
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:11:56.530Z",
+ "doubts": [
+  [
+   "2014-03-29 Ty10 Marta 3120.jpg",
+   "description: another player's last name",
+   "vieira"
+  ],
+  [
+   "Marta, 2023.jpg",
+   "description: another player's last name",
+   "mane"
+  ],
+  [
+   "2014-03-29 Ty10 Marta 4326.jpg",
+   "description: another player's last name",
+   "vieira"
+  ],
+  [
+   "2014-03-29 Ty10 Marta 4373.jpg",
+   "description: another player's last name",
+   "vieira"
+  ],
+  [
+   "Marta (10), meio-campista, craque, genial, DSC00982.jpg",
+   "description: another player's last name",
+   "vieira"
+  ],
+  [
+   "Kristen Edmonds Marta.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
+  ],
+  [
+   "Marta Kristen Edmonds.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
+  ],
+  [
+   "Gislaine, Marta, Fabiana.jpg",
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
+   ""
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53018584424).jpg",
+   "depicts: description: another player's last name",
+   "luiz"
+  ],
+  [
+   "NC Courage vs Orlando Pride (Jun 2024) 072.jpg",
+   "depicts: also in a category of another player (\"Narumi Miura\")",
+   ""
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53017835017).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "NC Courage vs Orlando Pride (Jun 2024) 063.jpg",
+   "depicts: also in a category of another player (\"Narumi Miura\")",
+   ""
+  ],
+  [
+   "NC Courage vs Orlando Pride (Jun 2024) 075.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "Orlando Pride bench (43138072841).jpg",
+   "depicts: also in a category of another player (\"Ali Krieger\")",
+   ""
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53018584879).jpg",
+   "depicts: description: another player's last name",
+   "luiz"
+  ],
+  [
+   "A 116 7209 (10180771733).jpg",
+   "depicts: description: another player's last name",
+   "vieira"
+  ],
+  [
+   "NC Courage vs Orlando Pride (Jun 2024) 070.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "Canadá vence o Brasil no futebol feminino, na Rio 2016 (28476017043).jpg",
+   "depicts: description: another player's last name",
+   "paulo"
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53018584329).jpg",
+   "depicts: description: another player's last name",
+   "luiz"
+  ],
+  [
+   "Marta - Brasil e Suécia no Maracanã (29033096805).jpg",
+   "depicts: description: another player's last name",
+   "fernando"
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53017835207).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53018583984).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "NC Courage vs Orlando Pride (Jun 2024) 062.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53018805745).jpg",
+   "depicts: description: another player's last name",
+   "luiz"
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53018420161).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53018902108).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "Futebol feminino olímpico- Brasil e Suécia no Maracanã (28412568754).jpg",
+   "depicts: description: another player's last name",
+   "fernando"
+  ],
+  [
+   "A 102 5106 (21149385833) (2).jpg",
+   "depicts: description: another player's last name",
+   "viera"
+  ],
+  [
+   "Martanopan.jpg",
+   "depicts: description: another player's last name",
+   "santos"
+  ],
+  [
+   "Futebol feminino olímpico- Brasil e Suécia no Maracanã (28746916980).jpg",
+   "depicts: also in a category of another player (\"Sofia Jakobsson in 2016\")",
+   ""
+  ],
+  [
+   "Futebol feminino olímpico- Brasil e Suécia no Maracanã (29033094215).jpg",
+   "depicts: description: another player's last name",
+   "fernando"
+  ],
+  [
+   "Canadá vence o Brasil no futebol feminino, na Rio 2016 (28476012103).jpg",
+   "depicts: description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Futebol feminino olímpico- Brasil e Suécia no Maracanã (29033096805).jpg",
+   "depicts: also in a category of another player (\"Lotta Schelin in 2016\")",
+   ""
+  ],
+  [
+   "A 122 7537 (21477031954) (2).jpg",
+   "depicts: description: another player's last name",
+   "viera"
+  ],
+  [
+   "A 16 0020 (8060783531).jpg",
+   "depicts: description: another player's last name",
+   "vieira"
+  ],
+  [
+   "Taylor Comeau & Marta (40623099300).jpg",
+   "depicts: description: another player's last name",
+   "taylor"
+  ],
+  [
+   "Chicago Stars vs Orlando Pride (Sep 2025) 01.jpg",
+   "depicts: also in a category of another player (\"Alyssa Naeher\")",
+   ""
+  ],
+  [
+   "NC Courage vs Orlando Pride (Jun 2024) 071.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "NC Courage vs Orlando Pride (Jun 2024) 069.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53018584279).jpg",
+   "depicts: description: another player's last name",
+   "luiz"
+  ],
+  [
+   "A 105 7170 (10180559554).jpg",
+   "depicts: description: another player's last name",
+   "vieira"
+  ],
+  [
+   "Marta - Brasil e Suécia no Maracanã (28746916980).jpg",
+   "depicts: description: another player's last name",
+   "fernando"
+  ],
+  [
+   "Canadá vence o Brasil no futebol feminino, na Rio 2016 (28476016153).jpg",
+   "depicts: description: another player's last name",
+   "paulo"
+  ],
+  [
+   "01.07.2023 - Encontro com a Seleção Brasileira Feminina de Futebol (53018902963).jpg",
+   "depicts: description: another player's last name",
+   "luiz"
+  ],
+  [
+   "Amigos de Neymar vs. Seleção Baiana 26.jpg",
+   "depicts: description: another player's last name",
+   "neymar"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marta\" filetype:bitmap filew:>499",
+   "\"marta vieira da silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 350,
+  "removed": {
+   "file name: another player's last name": 25,
+   "a scene, by its name": 7,
+   "file name: a joining word": 41,
+   "art, by its name": 3,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 3,
+   "file name: another player's whole name": 1,
+   "outside his category: no football word in its categories or text": 80,
+   "outside his category: his whole name not in its file name or title": 137,
+   "under 400 px, or very wide": 11,
+   "licence or author": 2,
+   "a scene, by its text": 2,
+   "art, by its text or categories": 2,
+   "description: another player's last name": 5,
+   "the same photograph twice": 1
+  },
+  "added": 28,
+  "at": "2026-12-02T22:40:39.916Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 70,
+  "removed": {
+   "file name: a joining word": 38,
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 2,
+   "outside his category: no football word in its categories or text": 22,
+   "licence or author": 3,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:16.872Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 5,
+  "removed": {
+   "a one-word name with another name beside it in its file name": 3,
+   "playing now, and not dated 2020 or later": 1,
+   "face: crop: tight": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:16.128Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q228616 filetype:bitmap filew:>499",
+  "found": 150,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "it depicts another player too": 30,
+   "already in his list, or already set aside there": 35,
+   "file name: another player's last name": 8,
+   "description: another player's last name": 31,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 2,
+   "a relative": 3,
+   "a scene, by its text": 1
+  },
+  "added": 32,
+  "at": "2026-12-04T21:20:13.563Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:51:18.332Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 58,
+  "pass": 1,
+  "clean": 0,
+  "best": "Marta Brazil.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

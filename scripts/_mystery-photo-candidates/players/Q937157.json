@@ -1,0 +1,128 @@
+{
+ "id": "Q937157",
+ "name": "Valdo",
+ "era": "everyone else",
+ "rank": 1381,
+ "category": "Valdo (footballer)",
+ "categoriesOnRecord": [
+  "Valdo (footballer)"
+ ],
+ "p18": [
+  "Valdo Cândido Oliveira Filho.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 2,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Valdo (footballer)"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Valdo Cândido Oliveira Filho.jpg",
+   "another player's last name",
+   "candido"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:27:46.526Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:27:32.162Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q937157 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:20:11.018Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"valdo\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 26,
+   "art, by its name": 13,
+   "file name: a joining word": 2,
+   "under 400 px, or very wide": 6,
+   "licence or author": 6,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 44,
+   "outside his category: his whole name not in its file name or title": 99,
+   "art, by its text or categories": 1,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:36:45.771Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:36.416Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 4,
+  "removed": {
+   "already in his lists": 1,
+   "dated outside his playing years ±1": 2,
+   "licence or author": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:06:11.926Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,393 @@
+{
+ "id": "Q7503330",
+ "name": "Shoya Nakajima",
+ "era": "playing now",
+ "rank": 1612,
+ "category": "Shoya Nakajima",
+ "categoriesOnRecord": [
+  "Shoya Nakajima"
+ ],
+ "p18": [
+  "Nakajima.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shoya Nakajima"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nakajima.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nakajima.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nakajima.jpg/500px-Nakajima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1199,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Nakajima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Andrés Oporto",
+   "date": "2019-07-05",
+   "object": "Nakajima",
+   "desc": "Shōya Nakajima with F.C. Porto .",
+   "cats": [
+    "Shoya Nakajima"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Shoya Nakajima"
+    ]
+   ],
+   "photoKey": "nakajima",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1199 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.055,
+     "sharp": 1000,
+     "quality": null,
+     "lum": 147,
+     "faceShare": 0.42,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.42846009135246277,
+     "y": 0.14019745588302612,
+     "w": 0.17240849137306213,
+     "h": 0.2580443322658539,
+     "conf": 0.7981041669845581
+    },
+    "crop": {
+     "x": 0.2994,
+     "y": 0,
+     "s": 0.4105,
+     "side": 492,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Shoya Nakajima 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoya_Nakajima_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shoya_Nakajima_2015.jpg/500px-Shoya_Nakajima_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1079,
+    "original": false
+   },
+   "original": {
+    "w": 709,
+    "h": 1530,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Shoya_Nakajima_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy",
+   "date": "2015-04-12",
+   "object": "Shoya Nakajima 2015",
+   "desc": "Shoya Nakajima from FC Tokyo",
+   "cats": [
+    "Shoya Nakajima"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shoya Nakajima"
+    ]
+   ],
+   "photoKey": "shoyanakajima2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shoya Nakajima\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "709 x 1530: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -16,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.13,
+     "sharp": 408,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.3954465389251709,
+     "y": 0.062322963029146194,
+     "w": 0.1890292763710022,
+     "h": 0.08760674297809601,
+     "conf": 0.8262290954589844
+    },
+    "crop": {
+     "x": 0.2915,
+     "y": 0,
+     "s": 0.4501,
+     "side": 319,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Shoya Nakajima.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoya_Nakajima.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Shoya_Nakajima.jpg/500px-Shoya_Nakajima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1016,
+    "original": false
+   },
+   "original": {
+    "w": 523,
+    "h": 1063,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Shoya_Nakajima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Andrés Oporto",
+   "date": "2019-07-05 21:33:19",
+   "object": "Shoya Nakajima",
+   "desc": "Shōya Nakajima, Player of FC Porto.",
+   "cats": [
+    "Shoya Nakajima"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shoya Nakajima"
+    ]
+   ],
+   "photoKey": "shoyanakajima",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shoya Nakajima\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "523 x 1063: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 549,
+     "quality": null,
+     "lum": 110,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 180
+    },
+    "face": {
+     "x": 0.41648513078689575,
+     "y": 0.10941320657730103,
+     "w": 0.3602115511894226,
+     "h": 0.177261084318161,
+     "conf": 0.93025141954422
+    },
+    "crop": {
+     "x": 0.1424,
+     "y": 0,
+     "s": 0.8576,
+     "side": 449,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Shoya Nakajima kit on sale at FC Porto Store.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoya_Nakajima_kit_on_sale_at_FC_Porto_Store.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Shoya_Nakajima_kit_on_sale_at_FC_Porto_Store.jpg/500px-Shoya_Nakajima_kit_on_sale_at_FC_Porto_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 3120,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Shoya_Nakajima_kit_on_sale_at_FC_Porto_Store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Threeohsix",
+   "date": "2019-07-09 12:24:57",
+   "object": "Shoya Nakajima kit on sale at FC Porto Store",
+   "desc": "Shoya Nakajima kit on sale at FC Porto Store",
+   "cats": [
+    "F.C. Porto kits"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "shoyanakajimakitonsaleatfcportostore",
+   "photoNumber": null,
+   "query": "shoya nakajima",
+   "passed": [
+    "found by a search of all of Commons for \"shoya nakajima\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4160 x 3120: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:37:22.723Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q7503330 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:32:59.113Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"shoya nakajima\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 1,
+  "at": "2026-12-05T01:48:09.424Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T02:27:39.045Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 3,
+  "clean": 2,
+  "best": "Shoya Nakajima.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:39.455Z"
+ }
+}

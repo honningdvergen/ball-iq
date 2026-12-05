@@ -1,0 +1,610 @@
+{
+ "id": "Q361247",
+ "name": "Tony Popovic",
+ "era": "everyone else",
+ "rank": 1222,
+ "category": "Tony Popovic",
+ "categoriesOnRecord": [
+  "Tony Popovic"
+ ],
+ "p18": [
+  "Tony Popovic Australia v USA 19 June 2026-123.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tony Popovic"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Tim Ream Australia v USA 19 June 2026-235.jpg",
+   "another player's whole name",
+   "tim ream"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tony Popovic Australia v USA 19 June 2026-123.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Popovic_Australia_v_USA_19_June_2026-123.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tony_Popovic_Australia_v_USA_19_June_2026-123.jpg/500px-Tony_Popovic_Australia_v_USA_19_June_2026-123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Tony_Popovic_Australia_v_USA_19_June_2026-123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:58:34",
+   "object": "Tony Popovic Australia v USA 19 June 2026-123",
+   "desc": "Tony Popovic during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Tony Popovic",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tony Popovic"
+    ]
+   ],
+   "photoKey": "tonypopovicaustraliavusa19june2026123",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -13,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.104,
+     "sharp": 1223,
+     "quality": null,
+     "lum": 102,
+     "faceShare": 0.455,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 228
+    },
+    "face": {
+     "x": 0.24776911735534668,
+     "y": 0.1734868586063385,
+     "w": 0.45518869161605835,
+     "h": 0.3034616708755493,
+     "conf": 0.8742952942848206
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3333,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 76,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Tony Popovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Popovic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Tony_Popovic.jpg/500px-Tony_Popovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 883,
+    "original": false
+   },
+   "original": {
+    "w": 562,
+    "h": 992,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Tony_Popovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2 August 2008, 07:07:53 (according to Ex",
+   "object": "Tony Popovic",
+   "desc": "Tony Popovic in the 2008 Pre-Season Cup game against the Wellington Phoenix at the WIN Stadium in Wollongong, New South Wales.",
+   "cats": [
+    "Tony Popovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tony Popovic"
+    ]
+   ],
+   "photoKey": "tonypopovic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tony Popovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "562 x 992: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.311,
+     "sharp": 143,
+     "quality": null,
+     "lum": 123,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.40290558338165283,
+     "y": 0.2559664845466614,
+     "w": 0.13696128129959106,
+     "h": 0.07757312059402466,
+     "conf": 0.885970950126648
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Tony Popovic 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Popovic_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tony_Popovic_2016.jpg/500px-Tony_Popovic_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 513,
+    "original": false
+   },
+   "original": {
+    "w": 1004,
+    "h": 1030,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Tony_Popovic_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Western Sydney Wanderers FC",
+   "date": "2016-09-20",
+   "object": "Tony Popovic 2016",
+   "desc": "Tony Popovic as Western Sydey Wanderers head coach speaking at a press conference in September 2016",
+   "cats": [
+    "Tony Popovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tony Popovic"
+    ]
+   ],
+   "photoKey": "tonypopovic2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tony Popovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1004 x 1030: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.263,
+     "sharp": 1069,
+     "quality": null,
+     "lum": 167,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 242
+    },
+    "face": {
+     "x": 0.14974871277809143,
+     "y": 0.24545776844024658,
+     "w": 0.4842616021633148,
+     "h": 0.47196435928344727,
+     "conf": 0.6872808933258057
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Tony Popovic Managing Western Sydney Wanderers Training.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Popovic_Managing_Western_Sydney_Wanderers_Training.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tony_Popovic_Managing_Western_Sydney_Wanderers_Training.png/500px-Tony_Popovic_Managing_Western_Sydney_Wanderers_Training.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 718,
+    "original": false
+   },
+   "original": {
+    "w": 1234,
+    "h": 1773,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tony_Popovic_Managing_Western_Sydney_Wanderers_Training.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Macktheknifeau",
+   "date": "2013-03-05",
+   "object": "Tony Popovic Managing Western Sydney Wanderers Training",
+   "desc": "Picture of Tony Popovic, managing the Western Sydney Wanderers",
+   "cats": [
+    "Tony Popovic",
+    "Western Sydney Wanderers FC"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tony Popovic"
+    ]
+   ],
+   "photoKey": "tonypopovicmanagingwesternsydneywandererstraining",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tony Popovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1234 x 1773: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.017,
+     "sharp": 660,
+     "quality": null,
+     "lum": 90,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 143
+    },
+    "face": {
+     "x": 0.365428626537323,
+     "y": 0.19586482644081116,
+     "w": 0.28626322746276855,
+     "h": 0.19928506016731262,
+     "conf": 0.8987593054771423
+    },
+    "crop": {
+     "x": 0.1744,
+     "y": 0.0334,
+     "s": 0.6816,
+     "side": 841,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Tony Popovic 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Popovic_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Tony_Popovic_2.jpg/500px-Tony_Popovic_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 727,
+    "original": false
+   },
+   "original": {
+    "w": 704,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tony_Popovic_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "07/11/08",
+   "object": "Tony Popovic 2",
+   "desc": "Tony Popovic playing for Sydney FC against the Wellington Phoenix in round 11 of the 08/09 A-League.",
+   "cats": [
+    "Tony Popovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tony Popovic"
+    ]
+   ],
+   "photoKey": "tonypopovic2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tony Popovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "704 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.705,
+     "sharp": 381,
+     "quality": null,
+     "lum": 120,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.5348541736602783,
+     "y": 0.11262751370668411,
+     "w": 0.1301785111427307,
+     "h": 0.08951932936906815,
+     "conf": 0.7413411736488342
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Tony Popovic-2010-08-03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Popovic-2010-08-03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Tony_Popovic-2010-08-03.jpg/500px-Tony_Popovic-2010-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 867,
+    "original": false
+   },
+   "original": {
+    "w": 577,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Tony_Popovic-2010-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2010-08-03",
+   "object": "Tony Popovic-2010-08-03",
+   "desc": "Tony Popovic coaching at a Sydney FC training session.",
+   "cats": [
+    "Tony Popovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tony Popovic"
+    ]
+   ],
+   "photoKey": "tonypopovic20100803",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tony Popovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "577 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.221,
+     "sharp": 89,
+     "quality": null,
+     "lum": 112,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.3892582356929779,
+     "y": 0.07125955075025558,
+     "w": 0.1665826141834259,
+     "h": 0.09606341272592545,
+     "conf": 0.8657194972038269
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Tony Popovic 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Popovic_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Tony_Popovic_3.jpg/500px-Tony_Popovic_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 411,
+    "original": false
+   },
+   "original": {
+    "w": 781,
+    "h": 642,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Tony_Popovic_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Richard Fisher",
+   "date": "2011-03-19",
+   "object": "Tony Popovic 3",
+   "desc": "Doogs",
+   "cats": [
+    "Tony Popovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tony Popovic"
+    ]
+   ],
+   "photoKey": "tonypopovic3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tony Popovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "781 x 642: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.036,
+     "sharp": 56,
+     "quality": null,
+     "lum": 115,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 44
+    },
+    "face": {
+     "x": 0.4810458719730377,
+     "y": 0.05554160475730896,
+     "w": 0.08718064427375793,
+     "h": 0.10606814920902252,
+     "conf": 0.7398773431777954
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:21:30.358Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:18:22.857Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 2,
+  "clean": 1,
+  "best": "Tony Popovic Australia v USA 19 June 2026-123.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q361247 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T22:11:36.974Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:50.169Z"
+ }
+}

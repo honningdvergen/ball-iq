@@ -1,0 +1,376 @@
+{
+ "id": "Q129810",
+ "name": "Kevin Volland",
+ "era": "playing now",
+ "rank": 2584,
+ "category": "Kevin Volland",
+ "categoriesOnRecord": [
+  "Kevin Volland"
+ ],
+ "p18": [
+  "Kevin-Volland-August2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Volland"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Kevin Volland (1899 Hoffenheim), Mattias Ekström (EKS) (25684303503).jpg",
+   "another player's last name",
+   "ekstrom"
+  ],
+  [
+   "Kevin Volland (1899 Hoffenheim), Mattias Ekström (EKS) (26261088396).jpg",
+   "another player's last name",
+   "ekstrom"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kevin-Volland-August2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin-Volland-August2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kevin-Volland-August2018.jpg/500px-Kevin-Volland-August2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Kevin-Volland-August2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2018-08-19 14:17:40",
+   "object": "Kevin-Volland-August2018",
+   "desc": "Kevin Volland, deutscher Fußballspieler.",
+   "cats": [
+    "Kevin Volland"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kevin Volland"
+    ]
+   ],
+   "photoKey": "kevinvollandaugust2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -23,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.187,
+     "sharp": 747,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.538,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 269
+    },
+    "face": {
+     "x": 0.22834651172161102,
+     "y": 0.23845945298671722,
+     "w": 0.5377136468887329,
+     "h": 0.40321552753448486,
+     "conf": 0.8218584656715393
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0147,
+     "s": 1,
+     "side": 900,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kevin Volland 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Volland_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kevin_Volland_2016.jpg/500px-Kevin_Volland_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 1222,
+    "h": 1273,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Kevin_Volland_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-11-22",
+   "object": "Kevin Volland 2016",
+   "desc": "Kevin Volland in action for Bayer Leverkusen in a game against PFC CSKA Moscow.",
+   "cats": [
+    "Kevin Volland"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Volland"
+    ]
+   ],
+   "photoKey": "kevinvolland2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Volland\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1222 x 1273: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kevin Volland 1860 2010.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Volland_1860_2010.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kevin_Volland_1860_2010.JPG/500px-Kevin_Volland_1860_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1206,
+    "original": false
+   },
+   "original": {
+    "w": 648,
+    "h": 1563,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Kevin_Volland_1860_2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ampfinger",
+   "date": "2010-10-29",
+   "object": "Kevin Volland 1860 2010",
+   "desc": "Kevin Volland, 1860 munich, training",
+   "cats": [
+    "Kevin Volland"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Volland"
+    ]
+   ],
+   "photoKey": "kevinvolland18602010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Volland\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "648 x 1563: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.393,
+     "sharp": 377,
+     "quality": null,
+     "lum": 87,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.5030737519264221,
+     "y": 0.06415896117687225,
+     "w": 0.21830737590789795,
+     "h": 0.090517058968544,
+     "conf": 0.7537167072296143
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Kevin Volland 1860 2010 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Volland_1860_2010_1.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Kevin_Volland_1860_2010_1.JPG/500px-Kevin_Volland_1860_2010_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 639,
+    "original": false
+   },
+   "original": {
+    "w": 646,
+    "h": 826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Kevin_Volland_1860_2010_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ampfinger",
+   "date": "2010-10-29",
+   "object": "Kevin Volland 1860 2010 1",
+   "desc": "Kevin Volland, 1860 munich, training",
+   "cats": [
+    "Kevin Volland"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Volland"
+    ]
+   ],
+   "photoKey": "kevinvolland186020101",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Volland\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "646 x 826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -50,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.583,
+     "sharp": 454,
+     "quality": null,
+     "lum": 66,
+     "pitch": -13,
+     "faces": 1,
+     "facePx": 165
+    },
+    "face": {
+     "x": 0.026389464735984802,
+     "y": 0.15753400325775146,
+     "w": 0.33016467094421387,
+     "h": 0.25835171341896057,
+     "conf": 0.7585532069206238
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:22:10.102Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:25:41.704Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Kevin-Volland-August2018.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kevin volland\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T05:52:57.444Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:06.419Z"
+ }
+}

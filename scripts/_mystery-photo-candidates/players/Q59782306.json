@@ -1,0 +1,398 @@
+{
+ "id": "Q59782306",
+ "name": "Adam Hložek",
+ "era": "playing now",
+ "rank": 3280,
+ "category": "Adam Hložek",
+ "categoriesOnRecord": [
+  "Adam Hložek"
+ ],
+ "p18": [
+  "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (2) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "description: another player's last name": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adam Hložek"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Adam Hložek & Panagiotis Retsos, U21 CZE-GRE 2019-10-10.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Dimitris Nikolaou & Adam Hložek, U21 CZE-GRE 2019-10-10 (cropped).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Dimitris Nikolaou & Adam Hložek, U21 CZE-GRE 2019-10-10.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Konstantinos Balogiannis, Adam Hložek & Panagiotis Retsos, U21 CZE-GRE 2019-10-10.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Adam Hložek, Konstantinos Balogiannis, U21 CZE-GRE 2019-10-10.jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Adam Hložek, U21 CZE-GRE 2019-10-10 (2).jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Adam Hložek, U21 CZE-GRE 2019-10-10 (3).jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Adam Hložek, U21 CZE-GRE 2019-10-10 (4).jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Adam Hložek, U21 CZE-GRE 2019-10-10.jpg",
+   "description: another player's last name",
+   "under"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (2) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Hlo%C5%BEek,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(2)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%282%29_%28cropped%29.jpg/500px-Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 718,
+    "original": false
+   },
+   "original": {
+    "w": 2631,
+    "h": 3776,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pyaet",
+   "date": "2022-07-31 13:41:27",
+   "object": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (2) (cropped)",
+   "desc": "Adam Hložek auf der Saisoneröffnung 2022/23 von Bayer 04 Leverkusen",
+   "cats": [
+    "Adam Hložek"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Adam Hložek"
+    ]
+   ],
+   "photoKey": "adamhlozek20220731saisoneroffnungbayer04leverkusen2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2631 x 3776: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 8,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.073,
+     "sharp": 430,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.459,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 230
+    },
+    "face": {
+     "x": 0.3051653504371643,
+     "y": 0.22640171647071838,
+     "w": 0.4594292640686035,
+     "h": 0.3199438154697418,
+     "conf": 0.9297481179237366
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2631,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Hlo%C5%BEek,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg/500px-Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 2936,
+    "h": 4064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pyaet",
+   "date": "2022-07-31 13:30:56",
+   "object": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1)",
+   "desc": "Adam Hložek auf der Saisoneröffnung 2022/23 von Bayer 04 Leverkusen",
+   "cats": [
+    "Adam Hložek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adam Hložek"
+    ]
+   ],
+   "photoKey": "adamhlozek20220731saisoneroffnungbayer04leverkusen1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adam Hložek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2936 x 4064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.401,
+     "sharp": 164,
+     "quality": null,
+     "lum": 159,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 108
+    },
+    "face": {
+     "x": 0.34550872445106506,
+     "y": 0.12354011833667755,
+     "w": 0.215918630361557,
+     "h": 0.15600137412548065,
+     "conf": 0.7819725275039673
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Hlo%C5%BEek,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%282%29.jpg/500px-Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 673,
+    "original": false
+   },
+   "original": {
+    "w": 3168,
+    "h": 4264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pyaet",
+   "date": "2022-07-31 13:41:27",
+   "object": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (2)",
+   "desc": "Adam Hložek auf der Saisoneröffnung 2022/23 von Bayer 04 Leverkusen",
+   "cats": [
+    "Adam Hložek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adam Hložek"
+    ]
+   ],
+   "photoKey": "adamhlozek20220731saisoneroffnungbayer04leverkusen2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adam Hložek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3168 x 4264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.072,
+     "sharp": 465,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 190
+    },
+    "face": {
+     "x": 0.40131351351737976,
+     "y": 0.1823560744524002,
+     "w": 0.38098350167274475,
+     "h": 0.28303563594818115,
+     "conf": 0.9481537342071533
+    },
+    "crop": {
+     "x": 0.0929,
+     "y": 0,
+     "s": 0.9071,
+     "side": 2874,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:46:22.605Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:46:28.918Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"adam hlozek\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 12
+  },
+  "added": 0,
+  "at": "2026-12-04T06:00:44.053Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:47.484Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 5,
+  "removed": {
+   "playing now, and not dated 2022 or later": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:26:49.204Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q59782306 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T20:23:50.544Z"
+ }
+}

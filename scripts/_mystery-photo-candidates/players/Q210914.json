@@ -1,0 +1,532 @@
+{
+ "id": "Q210914",
+ "name": "Juanfran Torres",
+ "era": "stopped in 2015 or later",
+ "rank": 1074,
+ "category": "Juanfran Torres",
+ "categoriesOnRecord": [
+  "Juanfran Torres"
+ ],
+ "p18": [
+  "Juanfran 2012.jpg",
+  "Juanfran Torres - 03.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juanfran Torres"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Juanfran Torres y José Antonio Verza - 01.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Juanfran Torres - 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juanfran_Torres_-_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Juanfran_Torres_-_03.jpg/500px-Juanfran_Torres_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1601,
+    "h": 2401,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Juanfran_Torres_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 16:38:58",
+   "object": "Juanfran Torres - 03",
+   "desc": "Juanfran Torres, footballer of Atlético de Madrid.",
+   "cats": [
+    "Juanfran Torres"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "juanfrantorres03",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1601 x 2401: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.186,
+     "sharp": 104,
+     "quality": null,
+     "lum": 130,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.4154682159423828,
+     "y": 0.18327975273132324,
+     "w": 0.11283034086227417,
+     "h": 0.0752229392528534,
+     "conf": 0.7950342297554016
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Juanfran Torres - 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juanfran_Torres_-_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Juanfran_Torres_-_01.jpg/500px-Juanfran_Torres_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Juanfran_Torres_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 16:05:12",
+   "object": "Juanfran Torres - 01",
+   "desc": "Juanfran Torres, footballer of Atlético de Madrid.",
+   "cats": [
+    "Juanfran Torres"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "juanfrantorres01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Juanfran Torres - 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juanfran_Torres_-_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Juanfran_Torres_-_02.jpg/500px-Juanfran_Torres_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Juanfran_Torres_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 16:34:18",
+   "object": "Juanfran Torres - 02",
+   "desc": "Juanfran Torres, footballer of Atlético de Madrid.",
+   "cats": [
+    "Juanfran Torres",
+    "People of Spain in 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "juanfrantorres02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Loko-AM2018 tren (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_tren_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Loko-AM2018_tren_%288%29.jpg/500px-Loko-AM2018_tren_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 675,
+    "h": 953,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Loko-AM2018_tren_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 11:48:54",
+   "object": "Loko-AM2018 tren (8)",
+   "desc": "Juanfran Torres",
+   "cats": [
+    "Association football players in 2018",
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "Juanfran Torres"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "lokoam2018tren8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "675 x 953: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.173,
+     "sharp": 517,
+     "quality": null,
+     "lum": 149,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.6078734397888184,
+     "y": 0.12888726592063904,
+     "w": 0.11270862817764282,
+     "h": 0.07981826364994049,
+     "conf": 0.870354413986206
+    },
+    "crop": {
+     "x": 0.5514,
+     "y": 0.0638,
+     "s": 0.2684,
+     "side": 181,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 21,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Loko-AM2018 tren (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_tren_(14).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Loko-AM2018_tren_%2814%29.jpg/500px-Loko-AM2018_tren_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 641,
+    "original": false
+   },
+   "original": {
+    "w": 526,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Loko-AM2018_tren_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 11:52:25",
+   "object": "Loko-AM2018 tren (14)",
+   "desc": "Juanfran Torres",
+   "cats": [
+    "Association football players in 2018",
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "Juanfran Torres"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "lokoam2018tren14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "526 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.38,
+     "sharp": 246,
+     "quality": null,
+     "lum": 168,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 198
+    },
+    "face": {
+     "x": 0.507062554359436,
+     "y": 0.20268984138965607,
+     "w": 0.3968343734741211,
+     "h": 0.3095763325691223,
+     "conf": 0.7744913101196289
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Juanfran Torres - 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juanfran_Torres_-_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Juanfran_Torres_-_04.jpg/500px-Juanfran_Torres_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Juanfran_Torres_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 16:41:57",
+   "object": "Juanfran Torres - 04",
+   "desc": "Juanfran Torres, footballer of Atlético de Madrid.",
+   "cats": [
+    "Juanfran Torres"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "juanfrantorres04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.214,
+     "sharp": 197,
+     "quality": null,
+     "lum": 106,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4724123477935791,
+     "y": 0.19469133019447327,
+     "w": 0.1131327748298645,
+     "h": 0.07539483904838562,
+     "conf": 0.6486870646476746
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:12:26.092Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:03:25.914Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Loko-AM2018 tren (8).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q210914 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T21:59:20.923Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"juanfran torres\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:14:47.116Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:53.639Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 7,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:55:59.855Z",
+  "sharpFloor": 300
+ }
+}

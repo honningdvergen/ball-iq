@@ -1,0 +1,1059 @@
+{
+ "id": "Q63659",
+ "name": "Gabriel Heinze",
+ "era": "everyone else",
+ "rank": 1496,
+ "category": "Gabriel Heinze",
+ "categoriesOnRecord": [
+  "Gabriel Heinze"
+ ],
+ "p18": [
+  "Gabriel Heinze en Newell's Old Boys (2022).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 6,
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 19,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gabriel Heinze"
+   ],
+   "files": 45,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 45,
+ "someoneElse": [
+  [
+   "Banda velez.jpg",
+   "another player's last name",
+   "velez"
+  ],
+  [
+   "Casillas a por todas (2795198549).jpg",
+   "another player's last name",
+   "casillas"
+  ],
+  [
+   "Drenthe y Heinze luchando por el balón.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Heinze Bojan Angel Lobont Wrigley Field.jpg",
+   "another player's last name",
+   "angel"
+  ],
+  [
+   "Paseo de los Olímpicos Rosario 2019 61.jpg",
+   "another player's last name",
+   "rosario"
+  ],
+  [
+   "Shelvey, Florenzi, Suso, Heinze.jpg",
+   "another player's last name",
+   "shelvey"
+  ],
+  [
+   "Wolfgang Stark.jpg",
+   "another player's last name",
+   "stark"
+  ]
+ ],
+ "doubts": [
+  [
+   "Maciej Małkowski Gabriel Heinze.jpg",
+   "description: another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gabriel Heinze en Newell's Old Boys (2022).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_en_Newell%27s_Old_Boys_(2022).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gabriel_Heinze_en_Newell%27s_Old_Boys_%282022%29.jpg/500px-Gabriel_Heinze_en_Newell%27s_Old_Boys_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 538,
+    "original": false
+   },
+   "original": {
+    "w": 1003,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Gabriel_Heinze_en_Newell%27s_Old_Boys_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Newell's Old Boys",
+   "date": "2022-11-07",
+   "object": "Gabriel Heinze en Newell's Old Boys (2022)",
+   "desc": "Gabriel Heinze en conferencia de prensa como entrenador de Newell's Old Boys en 2022.",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinzeennewellsoldboys2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1003 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 20,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.185,
+     "sharp": 248,
+     "quality": null,
+     "lum": 84,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 148
+    },
+    "face": {
+     "x": 0.3582630753517151,
+     "y": 0.18579307198524475,
+     "w": 0.29604148864746094,
+     "h": 0.27514487504959106,
+     "conf": 0.9351598024368286
+    },
+    "crop": {
+     "x": 0.1022,
+     "y": 0,
+     "s": 0.7049,
+     "side": 707,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gabriel Heinze 5446.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5446.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Gabriel_Heinze_5446.jpg/500px-Gabriel_Heinze_5446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 636,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Gabriel_Heinze_5446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5446",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5446",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "550 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.169,
+     "sharp": 65,
+     "quality": null,
+     "lum": 152,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.6966185569763184,
+     "y": 0.2958042025566101,
+     "w": 0.08240723609924316,
+     "h": 0.0647788941860199,
+     "conf": 0.8490375280380249
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Gabriel Heinze 5272.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5272.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Gabriel_Heinze_5272.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Gabriel_Heinze_5272.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5272",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5272",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "454 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "GabHeinze.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GabHeinze.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/GabHeinze.jpg/500px-GabHeinze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 2858,
+    "h": 1898,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/GabHeinze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "md.faisalzaman",
+   "date": "2012-07-25 18:38:38",
+   "object": "GabHeinze",
+   "desc": "Gabriel Heinze v Liverpool",
+   "cats": [
+    "Gabriel Heinze",
+    "Liverpool FC - AS Roma at Fenway Park, 25 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabheinze",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2858 x 1898: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Gabriel Heinze 5445b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5445b.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Gabriel_Heinze_5445b.jpg/500px-Gabriel_Heinze_5445b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 570,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gabriel_Heinze_5445b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5445b",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5445b",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "570 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.198,
+     "sharp": 284,
+     "quality": null,
+     "lum": 144,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.4428432583808899,
+     "y": 0.11889255791902542,
+     "w": 0.16491824388504028,
+     "h": 0.13429692387580872,
+     "conf": 0.8232917189598083
+    },
+    "crop": {
+     "x": 0.3577,
+     "y": 0.0094,
+     "s": 0.3927,
+     "side": 224,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 28,
+    "rank": 3
+   }
+  },
+  {
+   "order": 6,
+   "file": "Gabriel Heinze 5381b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5381b.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Gabriel_Heinze_5381b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 482,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 482,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Gabriel_Heinze_5381b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5381b",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5381b",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "482 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Gabriel Heinze 2022 Newell's.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_2022_Newell%27s.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Gabriel_Heinze_2022_Newell%27s.png/500px-Gabriel_Heinze_2022_Newell%27s.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 636,
+    "original": false
+   },
+   "original": {
+    "w": 514,
+    "h": 654,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Gabriel_Heinze_2022_Newell%27s.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Newell's Old Boys",
+   "date": "2022-11-28",
+   "object": "Gabriel Heinze 2022 Newell's",
+   "desc": "Gabriel Heinze in a press conference as the coach of Club Atlético Newell's Old Boys in 2022.",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze2022newells",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "514 x 654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.151,
+     "sharp": 328,
+     "quality": null,
+     "lum": 155,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 202
+    },
+    "face": {
+     "x": 0.21861350536346436,
+     "y": 0.13184821605682373,
+     "w": 0.40330183506011963,
+     "h": 0.31704404950141907,
+     "conf": 0.9031587243080139
+    },
+    "crop": {
+     "x": 0.009,
+     "y": 0,
+     "s": 0.9602,
+     "side": 494,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 2
+   }
+  },
+  {
+   "order": 8,
+   "file": "Gabriel Heinze 5445.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5445.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Gabriel_Heinze_5445.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 441,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 441,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Gabriel_Heinze_5445.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5445",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5445",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "441 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 9,
+   "file": "Gabriel Heinze 5446b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5446b.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Gabriel_Heinze_5446b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 478,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 478,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Gabriel_Heinze_5446b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5446b",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5446b",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "478 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 10,
+   "file": "Gabriel Heinze 5388.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5388.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Gabriel_Heinze_5388.jpg/500px-Gabriel_Heinze_5388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 502,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Gabriel_Heinze_5388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5388",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5388",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "502 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 24,
+     "quality": null,
+     "lum": 129,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 38
+    },
+    "face": {
+     "x": 0.23941101133823395,
+     "y": 0.2433670461177826,
+     "w": 0.07613275945186615,
+     "h": 0.06361663341522217,
+     "conf": 0.6652017831802368
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Gabriel Heinze 5380.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5380.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Gabriel_Heinze_5380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 427,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 427,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Gabriel_Heinze_5380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5380",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5380",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "427 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 12,
+   "file": "Gabriel Heinze 5301.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5301.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Gabriel_Heinze_5301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 416,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 416,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Gabriel_Heinze_5301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5301",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5301",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "416 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 13,
+   "file": "Gabriel Heinze 5392.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Heinze_5392.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Gabriel_Heinze_5392.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 444,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 444,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Gabriel_Heinze_5392.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Gabriel Heinze 5392",
+   "desc": "Gabriel Heinze",
+   "cats": [
+    "Gabriel Heinze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Heinze"
+    ]
+   ],
+   "photoKey": "gabrielheinze5392",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Heinze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "444 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 14,
+   "file": "Expectation (3494651369).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Expectation_(3494651369).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Expectation_%283494651369%29.jpg/500px-Expectation_%283494651369%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 578,
+    "original": false
+   },
+   "original": {
+    "w": 854,
+    "h": 988,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Expectation_%283494651369%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2009-05-02 20:48",
+   "object": "Expectation (3494651369)",
+   "desc": "Real Madrid - Barça",
+   "cats": [
+    "Gabriel Heinze",
+    "Real Madrid CF v FC Barcelona, 2 May 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "expectation3494651369",
+   "photoNumber": "3494651369",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "854 x 988: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Ocasion de Heinze.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocasion_de_Heinze.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ocasion_de_Heinze.jpg/500px-Ocasion_de_Heinze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 602,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ocasion_de_Heinze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2009-09-30 21:26:56",
+   "object": "Ocasion de Heinze",
+   "desc": "Champions League Real Madrid 3 - O.Marsella 0 30/09/09",
+   "cats": [
+    "Gabriel Heinze",
+    "Real Madrid v Olympique de Marseille, 30 September 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ocasiondeheinze",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "900 x 602: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-04T16:31:04.766Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q63659 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "it depicts another player too": 1,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:24:55.954Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:27:31.424Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 3,
+  "clean": 1,
+  "best": "Gabriel Heinze en Newell's Old Boys (2022).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gabriel heinze\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:40:51.427Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:06.042Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 45,
+  "removed": {
+   "already in his lists": 23,
+   "not a picture": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 19,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:07:31.955Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:34:49.365Z"
+ }
+}

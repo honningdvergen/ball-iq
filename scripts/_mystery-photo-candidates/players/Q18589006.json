@@ -1,0 +1,177 @@
+{
+ "id": "Q18589006",
+ "name": "Kevin Lasagna",
+ "era": "playing now",
+ "rank": 8485,
+ "category": "Kevin Lasagna",
+ "categoriesOnRecord": [
+  "Kevin Lasagna"
+ ],
+ "p18": [
+  "Kevin Lasagna Udinese.JPG"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Lasagna"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kevin Lasagna Udinese.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Lasagna_Udinese.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kevin_Lasagna_Udinese.JPG/500px-Kevin_Lasagna_Udinese.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 679,
+    "original": false
+   },
+   "original": {
+    "w": 814,
+    "h": 1105,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kevin_Lasagna_Udinese.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fuarceudin1896",
+   "date": "2017-07-27",
+   "object": "Kevin Lasagna Udinese",
+   "desc": "Lasagna during 2017 preseason by Udinese",
+   "cats": [
+    "Kevin Lasagna"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kevin Lasagna"
+    ]
+   ],
+   "photoKey": "kevinlasagnaudinese",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "814 x 1105: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 1500,
+     "quality": null,
+     "lum": 126,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 171
+    },
+    "face": {
+     "x": 0.5399600863456726,
+     "y": 0.14891326427459717,
+     "w": 0.342965304851532,
+     "h": 0.2525308132171631,
+     "conf": 0.9485341310501099
+    },
+    "crop": {
+     "x": 0.1834,
+     "y": 0,
+     "s": 0.8166,
+     "side": 665,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:43:10.060Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:34:32.452Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Kevin Lasagna Udinese.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kevin lasagna\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:27:42.364Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:43:16.151Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18589006 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:20:59.301Z"
+ }
+}

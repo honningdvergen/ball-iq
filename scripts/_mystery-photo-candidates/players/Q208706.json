@@ -1,0 +1,878 @@
+{
+ "id": "Q208706",
+ "name": "Stipe Pletikosa",
+ "era": "stopped in 2015 or later",
+ "rank": 1327,
+ "category": "Stipe Pletikosa",
+ "categoriesOnRecord": [
+  "Stipe Pletikosa"
+ ],
+ "p18": [
+  "Rostov-Loco (4).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stipe Pletikosa"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (12).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (13).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (14).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (16).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "KL 2018 (6).jpg",
+   "its text names another player",
+   "\"william gallas\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rostov-Loco (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rostov-Loco_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Rostov-Loco_%284%29.jpg/500px-Rostov-Loco_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 594,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 713,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Rostov-Loco_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2015-03-09 16:14:07",
+   "object": "Rostov-Loco (4)",
+   "desc": "Stipe Pletikosa",
+   "cats": [
+    "Sportspeople from Croatia in 2015",
+    "Stipe Pletikosa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stipe Pletikosa"
+    ]
+   ],
+   "photoKey": "rostovloco4",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "600 x 713: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.065,
+     "sharp": 1960,
+     "quality": null,
+     "lum": 77,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 181
+    },
+    "face": {
+     "x": 0.3256057798862457,
+     "y": 0.13345488905906677,
+     "w": 0.36284610629081726,
+     "h": 0.30544769763946533,
+     "conf": 0.8395230174064636
+    },
+    "crop": {
+     "x": 0.1002,
+     "y": 0,
+     "s": 0.8639,
+     "side": 518,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Stipe Pletikosa 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stipe_Pletikosa_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Stipe_Pletikosa_2014.jpg/500px-Stipe_Pletikosa_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 527,
+    "original": false
+   },
+   "original": {
+    "w": 616,
+    "h": 649,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Stipe_Pletikosa_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2014-05-01 10:59:36",
+   "object": "Stipe Pletikosa 2014",
+   "desc": "Stipe Pletikosa 2014",
+   "cats": [
+    "Stipe Pletikosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stipe Pletikosa"
+    ]
+   ],
+   "photoKey": "stipepletikosa2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stipe Pletikosa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "616 x 649: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.325,
+     "sharp": 1016,
+     "quality": null,
+     "lum": 152,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.007147526368498802,
+     "y": 0.1455952674150467,
+     "w": 0.20582862198352814,
+     "h": 0.19528593122959137,
+     "conf": 0.8085751533508301
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Stipe Pletikosa 2014 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stipe_Pletikosa_2014_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Stipe_Pletikosa_2014_1.jpg/500px-Stipe_Pletikosa_2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 526,
+    "h": 763,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Stipe_Pletikosa_2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2014-05-17 15:20:58",
+   "object": "Stipe Pletikosa 2014 1",
+   "desc": "Stipe Pletikosa",
+   "cats": [
+    "Stipe Pletikosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stipe Pletikosa"
+    ]
+   ],
+   "photoKey": "stipepletikosa20141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stipe Pletikosa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "526 x 763: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.247,
+     "sharp": 310,
+     "quality": null,
+     "lum": 129,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.6373984813690186,
+     "y": 0.35035306215286255,
+     "w": 0.17517471313476562,
+     "h": 0.1207956075668335,
+     "conf": 0.8564212322235107
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Торпедо-Ростов (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE-%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%D0%A2%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE-%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2_%286%29.jpg/500px-%D0%A2%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE-%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 697,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/%D0%A2%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE-%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-11-22 22:47:51",
+   "object": "Торпедо-Ростов (6)",
+   "desc": "Stipe Pletikosa",
+   "cats": [
+    "Stipe Pletikosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stipe Pletikosa"
+    ]
+   ],
+   "photoKey": "6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stipe Pletikosa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "533 x 743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.086,
+     "sharp": 735,
+     "quality": null,
+     "lum": 95,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 144
+    },
+    "face": {
+     "x": 0.359962522983551,
+     "y": 0.380928099155426,
+     "w": 0.28715795278549194,
+     "h": 0.20605719089508057,
+     "conf": 0.6861414909362793
+    },
+    "crop": {
+     "x": 0.2018,
+     "y": 0.213,
+     "s": 0.6837,
+     "side": 364,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 4
+   }
+  },
+  {
+   "order": 5,
+   "file": "StipePletikosa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:StipePletikosa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/StipePletikosa.jpg/500px-StipePletikosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 708,
+    "original": false
+   },
+   "original": {
+    "w": 501,
+    "h": 709,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/StipePletikosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Александр Мысякин",
+   "date": "9.08.2008",
+   "object": "StipePletikosa",
+   "desc": "Stipe Pletikosa",
+   "cats": [
+    "Stipe Pletikosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stipe Pletikosa"
+    ]
+   ],
+   "photoKey": "stipepletikosa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stipe Pletikosa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "501 x 709: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -51,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.536,
+     "sharp": 274,
+     "quality": null,
+     "lum": 149,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.2541990280151367,
+     "y": 0.14757907390594482,
+     "w": 0.266960084438324,
+     "h": 0.18852093815803528,
+     "conf": 0.9248387813568115
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Rostov-Zenit (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rostov-Zenit_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Rostov-Zenit_%2810%29.jpg/500px-Rostov-Zenit_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 555,
+    "original": false
+   },
+   "original": {
+    "w": 566,
+    "h": 628,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rostov-Zenit_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2014-09-27 16:00:09",
+   "object": "Rostov-Zenit (10)",
+   "desc": "Stipe Pletikosa",
+   "cats": [
+    "Stipe Pletikosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stipe Pletikosa"
+    ]
+   ],
+   "photoKey": "rostovzenit10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stipe Pletikosa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "566 x 628: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.053,
+     "sharp": 587,
+     "quality": null,
+     "lum": 145,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 177
+    },
+    "face": {
+     "x": 0.31236740946769714,
+     "y": 0.13494336605072021,
+     "w": 0.354679137468338,
+     "h": 0.3194638788700104,
+     "conf": 0.7443152070045471
+    },
+    "crop": {
+     "x": 0.0875,
+     "y": 0,
+     "s": 0.8445,
+     "side": 478,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "Rostov-Krasnodar (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rostov-Krasnodar_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Rostov-Krasnodar_%282%29.jpg/500px-Rostov-Krasnodar_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 525,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 561,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Rostov-Krasnodar_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2014-08-19 12:49:07",
+   "object": "Rostov-Krasnodar (2)",
+   "desc": "Stipe Pletikosa",
+   "cats": [
+    "Stipe Pletikosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stipe Pletikosa"
+    ]
+   ],
+   "photoKey": "rostovkrasnodar2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stipe Pletikosa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 561: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -41,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.425,
+     "sharp": 855,
+     "quality": null,
+     "lum": 131,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 166
+    },
+    "face": {
+     "x": 0.18033254146575928,
+     "y": 0.16855618357658386,
+     "w": 0.3329983949661255,
+     "h": 0.31711599230766296,
+     "conf": 0.7228109836578369
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Dinamo-Rostov (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Rostov_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Dinamo-Rostov_%282%29.jpg/500px-Dinamo-Rostov_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 499,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Dinamo-Rostov_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатарина Лаут",
+   "date": "2014-08-09 17:18:00",
+   "object": "Dinamo-Rostov (2)",
+   "desc": "Stipe Pletikosa 08.2014",
+   "cats": [
+    "Stipe Pletikosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stipe Pletikosa"
+    ]
+   ],
+   "photoKey": "dinamorostov2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stipe Pletikosa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 545,
+     "quality": null,
+     "lum": 132,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 132
+    },
+    "face": {
+     "x": 0.25031477212905884,
+     "y": 0.14076122641563416,
+     "w": 0.2649465799331665,
+     "h": 0.2655515968799591,
+     "conf": 0.9239294528961182
+    },
+    "crop": {
+     "x": 0.0773,
+     "y": 0,
+     "s": 0.6308,
+     "side": 337,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 3
+   }
+  },
+  {
+   "order": 9,
+   "file": "Stipe Pletikosa 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stipe_Pletikosa_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Stipe_Pletikosa_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 509,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 509,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Stipe_Pletikosa_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Савченко Константин",
+   "date": "2011-08-13",
+   "object": "Stipe Pletikosa 2011",
+   "desc": "Stipe Pletikosa with FC Rostov.",
+   "cats": [
+    "Stipe Pletikosa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stipe Pletikosa"
+    ]
+   ],
+   "photoKey": "stipepletikosa2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stipe Pletikosa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "467 x 509: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 10,
+   "file": "Pletikosadeportivo.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Pletikosadeportivo.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pletikosadeportivo.JPG/500px-Pletikosadeportivo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Pletikosadeportivo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mjazick",
+   "date": "2016-02-02 15:23:57",
+   "object": "Pletikosadeportivo",
+   "desc": "Pletikosa.",
+   "cats": [
+    "Stipe Pletikosa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "pletikosadeportivo",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:23:50.471Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q208706 filetype:bitmap filew:>499",
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "shown for another player": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:16:21.885Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:25:33.168Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 4,
+  "clean": 0,
+  "best": "Rostov-Loco (4).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stipe pletikosa\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "shown for another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:31:46.601Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:15.890Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "already in his lists": 16,
+   "shown for another player": 1,
+   "dated outside his playing years ±1": 1,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:03:45.899Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:59.118Z"
+ }
+}

@@ -1,0 +1,564 @@
+{
+ "id": "Q201367",
+ "name": "Gregory van der Wiel",
+ "era": "stopped in 2015 or later",
+ "rank": 1520,
+ "category": "Gregory van der Wiel",
+ "categoriesOnRecord": [
+  "Gregory van der Wiel"
+ ],
+ "p18": [
+  "Gregory van der Wiel 20120609.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: another player's whole name": 3,
+  "not a picture": 1,
+  "his whole name is not in its name or description": 7,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gregory van der Wiel"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Ajax at the White House.jpg",
+   "another player's last name",
+   "white"
+  ],
+  [
+   "De Jong V.d. Wiel NL 2011.jpg",
+   "another player's last name",
+   "jong"
+  ],
+  [
+   "Ebecilio Stekelenburg Van der Wiel.jpg",
+   "another player's last name",
+   "ebecilio"
+  ],
+  [
+   "EdgarDavids Vermaelen VdWiel.jpg",
+   "another player's last name",
+   "vermaelen"
+  ],
+  [
+   "Michael Krohn-Dehli - Gregory van der Wiel 20120609.jpg",
+   "another player's whole name",
+   "michael krohn dehli"
+  ],
+  [
+   "Nicolai Boilesen.jpg",
+   "another player's whole name",
+   "nicolai boilesen"
+  ],
+  [
+   "V Bommel, vd Wiel, de Zeeuw, v Bronckhorst.jpg",
+   "another player's last name",
+   "bommel"
+  ],
+  [
+   "Zoumana Camara, capitaine du PSG.jpg",
+   "another player's whole name",
+   "zoumana camara"
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Final Netherlands team.JPG",
+   "its text names another player",
+   "\"robin van persie\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gregory van der Wiel 20120609.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregory_van_der_Wiel_20120609.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gregory_van_der_Wiel_20120609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 437,
+    "h": 656,
+    "original": true
+   },
+   "original": {
+    "w": 437,
+    "h": 656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gregory_van_der_Wiel_20120609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Неймырок/Dmitriy Neymyrok/Dmitrij Nejmyrok",
+   "date": "2012-06-09",
+   "object": "Gregory van der Wiel 20120609",
+   "desc": "UEFA Euro 2012 match between Netherlands and Denmark that took place in Kharkiv. Final result was 0:1 (Krohn-Delhi)",
+   "cats": [
+    "Gregory van der Wiel",
+    "Netherlands - Denmark, 9 Jun 2012",
+    "Sportspeople with tattoos"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gregory van der Wiel"
+    ]
+   ],
+   "photoKey": "gregoryvanderwiel20120609",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "437 x 656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gregory van der Wiel oranje.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregory_van_der_Wiel_oranje.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gregory_van_der_Wiel_oranje.jpg/500px-Gregory_van_der_Wiel_oranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 4644,
+    "h": 3060,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gregory_van_der_Wiel_oranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "TBWA\\Busted",
+   "date": "2010-06-05 19:55:24",
+   "object": "Gregory van der Wiel oranje",
+   "desc": "Gregory van der Wiel",
+   "cats": [
+    "Gregory van der Wiel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregory van der Wiel"
+    ]
+   ],
+   "photoKey": "gregoryvanderwieloranje",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregory van der Wiel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4644 x 3060: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.493,
+     "sharp": 92,
+     "quality": null,
+     "lum": 125,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.3094969391822815,
+     "y": 0.24748936295509338,
+     "w": 0.09449988603591919,
+     "h": 0.1436079740524292,
+     "conf": 0.935033917427063
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Van der Wiel Ajax.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_der_Wiel_Ajax.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Van_der_Wiel_Ajax.jpg/500px-Van_der_Wiel_Ajax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 444,
+    "original": false
+   },
+   "original": {
+    "w": 743,
+    "h": 660,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Van_der_Wiel_Ajax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Давиденко Валерий",
+   "date": "2010-08-17",
+   "object": "Van der Wiel Ajax",
+   "desc": "Gregory van der Wiel",
+   "cats": [
+    "2010-08-17 Dynamo Kyiv vs Ajax",
+    "Gregory van der Wiel",
+    "Sportspeople with tattoos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregory van der Wiel"
+    ]
+   ],
+   "photoKey": "vanderwielajax",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregory van der Wiel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "743 x 660: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.188,
+     "sharp": 212,
+     "quality": null,
+     "lum": 85,
+     "faceShare": 0.42,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.5143551826477051,
+     "y": 0.09974440187215805,
+     "w": 0.10801231861114502,
+     "h": 0.12164286524057388,
+     "conf": 0.7161580920219421
+    },
+    "crop": {
+     "x": 0.42,
+     "y": 0.0006,
+     "s": 0.2572,
+     "side": 191,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 5,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Gregory-van-der-Wiel3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregory-van-der-Wiel3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Gregory-van-der-Wiel3.jpg/500px-Gregory-van-der-Wiel3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gregory-van-der-Wiel3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Paul Blank",
+   "date": "2007-10-21",
+   "object": "Gregory-van-der-Wiel3",
+   "desc": "Gregory van der Wiel",
+   "cats": [
+    "Gregory van der Wiel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregory van der Wiel"
+    ]
+   ],
+   "photoKey": "gregoryvanderwiel3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregory van der Wiel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.22,
+     "sharp": 718,
+     "quality": null,
+     "lum": 172,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 218
+    },
+    "face": {
+     "x": 0.37207871675491333,
+     "y": 0.283253014087677,
+     "w": 0.43550246953964233,
+     "h": 0.5806522369384766,
+     "conf": 0.9389533400535583
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "2015 CHE PSG DSC02855 (16605168360).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_CHE_PSG_DSC02855_(16605168360).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2015_CHE_PSG_DSC02855_%2816605168360%29.jpg/500px-2015_CHE_PSG_DSC02855_%2816605168360%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/2015_CHE_PSG_DSC02855_%2816605168360%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2015-03-11 23:19",
+   "object": "2015 CHE PSG DSC02855 (16605168360)",
+   "desc": "DSC02855",
+   "cats": [
+    "Chelsea FC v Paris Saint-Germain, 11 March 2015",
+    "Gregory van der Wiel",
+    "Sportspeople with tattoos"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015chepsgdsc0285516605168360",
+   "photoNumber": "16605168360",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (181).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(181).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28181%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sakhalinio",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (181)",
+   "desc": "File:Fenerbahçe - Cagliari Calcio.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Gregory van der Wiel"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fenerbahcecagliaricalcio20170807181",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 5
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:32:36.694Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q201367 filetype:bitmap filew:>499",
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "it depicts another player too": 4
+  },
+  "added": 2,
+  "at": "2026-12-04T22:26:45.941Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:28:38.195Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Van der Wiel Ajax.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gregory van der wiel\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T01:42:21.457Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:15.997Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 21,
+  "removed": {
+   "already in his lists": 15,
+   "not a picture": 1,
+   "also in another person's category": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:08:35.949Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:17.179Z"
+ }
+}

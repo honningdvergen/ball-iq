@@ -1,0 +1,139 @@
+{
+ "id": "Q67498669",
+ "name": "Zion Suzuki",
+ "era": "playing now",
+ "rank": 4338,
+ "category": "Zion Suzuki",
+ "categoriesOnRecord": [
+  "Zion Suzuki"
+ ],
+ "p18": [
+  "ZION SUZUKI - JPN vs THA - Friendly Match - 2024.01.01.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zion Suzuki"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Football items signed by famous players, at Soccer Shop Kamo in Harajuku (19343).jpg",
+   "another player's last name",
+   "kamo"
+  ],
+  [
+   "ZION SUZUKI - JPN vs THA - Friendly Match - 2024.01.01.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:45:22.595Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:15:38.389Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"zion suzuki\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T06:14:24.932Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:26.973Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 2,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 6,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:54:54.134Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0019.jpg",
+   "depicts: also in a category of another player (\"Daiya Maekawa\")",
+   ""
+  ],
+  [
+   "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0020.jpg",
+   "depicts: also in a category of another player (\"Daiya Maekawa\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q67498669 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 3,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:51:41.209Z"
+ }
+}

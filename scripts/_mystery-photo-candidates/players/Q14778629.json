@@ -1,0 +1,458 @@
+{
+ "id": "Q14778629",
+ "name": "Nabil Fekir",
+ "era": "playing now",
+ "rank": 1171,
+ "category": "Nabil Fekir",
+ "categoriesOnRecord": [
+  "Nabil Fekir"
+ ],
+ "p18": [
+  "Fekir 2018 (cropped)2.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 1,
+  "not a picture": 1,
+  "art, by its name": 1,
+  "his whole name is not in its name or description": 8,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nabil Fekir"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Argentina vs France 2018 World Cup 43.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "olivier giroud"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fekir 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fekir_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fekir_2017.jpg/500px-Fekir_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 933,
+    "original": false
+   },
+   "original": {
+    "w": 3064,
+    "h": 5719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Fekir_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Laura Jonin",
+   "date": "2017-12-01 11:28",
+   "object": "Fekir 2017",
+   "desc": "Nabil Fekir in training with Olympique Lyon in 2017.",
+   "cats": [
+    "Nabil Fekir"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nabil Fekir"
+    ]
+   ],
+   "photoKey": "fekir2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nabil Fekir\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3064 x 5719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.457,
+     "sharp": 238,
+     "quality": null,
+     "lum": 124,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.30313384532928467,
+     "y": 0.060086026787757874,
+     "w": 0.18907207250595093,
+     "h": 0.10132603347301483,
+     "conf": 0.9462246298789978
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Nabil Fekir 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nabil_Fekir_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nabil_Fekir_2015.jpg/500px-Nabil_Fekir_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 817,
+    "original": false
+   },
+   "original": {
+    "w": 1295,
+    "h": 2115,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nabil_Fekir_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas FABRE",
+   "date": "2015-01-02 16:48",
+   "object": "Nabil Fekir 2015",
+   "desc": "Nabil Fekir training with Olympique Lyonnais",
+   "cats": [
+    "Nabil Fekir"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nabil Fekir"
+    ]
+   ],
+   "photoKey": "nabilfekir2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nabil Fekir\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1295 x 2115: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.426,
+     "sharp": 335,
+     "quality": null,
+     "lum": 111,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.5000323057174683,
+     "y": 0.0928293913602829,
+     "w": 0.1228325366973877,
+     "h": 0.07514703273773193,
+     "conf": 0.8715208768844604
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Nabil Fekir 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nabil_Fekir_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Nabil_Fekir_2015_%28cropped%29.jpg/500px-Nabil_Fekir_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 604,
+    "original": false
+   },
+   "original": {
+    "w": 504,
+    "h": 609,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Nabil_Fekir_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas FABRE",
+   "date": "2015-01-02 16:48:04",
+   "object": "Nabil Fekir 2015 (cropped)",
+   "desc": "Nabil Fekir training with Olympique Lyonnais",
+   "cats": [
+    "Nabil Fekir"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nabil Fekir"
+    ]
+   ],
+   "photoKey": "nabilfekir2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nabil Fekir\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "504 x 609: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.394,
+     "sharp": 585,
+     "quality": null,
+     "lum": 138,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 193
+    },
+    "face": {
+     "x": 0.5429822206497192,
+     "y": 0.1978859007358551,
+     "w": 0.38608264923095703,
+     "h": 0.3196049630641937,
+     "conf": 0.743564248085022
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "OL Store - maillot de Nabil Fekir.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:OL_Store_-_maillot_de_Nabil_Fekir.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/OL_Store_-_maillot_de_Nabil_Fekir.JPG/500px-OL_Store_-_maillot_de_Nabil_Fekir.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/OL_Store_-_maillot_de_Nabil_Fekir.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Benoît Prieur",
+   "date": "2018-08-05 11:49:15",
+   "object": "OL Store - maillot de Nabil Fekir",
+   "desc": "OL Store au Parc OL.",
+   "cats": [
+    "2018 in Décines-Charpieu",
+    "August 2018 in Rhône",
+    "Nabil Fekir",
+    "OL Store"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nabil Fekir"
+    ]
+   ],
+   "photoKey": "olstoremaillotdenabilfekir",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nabil Fekir\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Fekir 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fekir_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Fekir_2018.jpg/500px-Fekir_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Fekir_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-07-09",
+   "object": "Fekir 2018",
+   "desc": "Fekir Training with France at the 2018 World Cup",
+   "cats": [
+    "France at the 2018 FIFA World Cup",
+    "Nabil Fekir"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fekir2018",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:16:54.254Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q14778629 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 1,
+  "at": "2026-12-04T22:06:07.791Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:19:10.346Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nabil fekir\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "art, by its name": 2,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:37.163Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:18.140Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "already in his lists": 8,
+   "a scene, by its name": 1,
+   "not a picture": 1,
+   "art, by its name": 1,
+   "its text names another player": 5,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:59:16.136Z",
+  "sharpFloor": 600
+ }
+}

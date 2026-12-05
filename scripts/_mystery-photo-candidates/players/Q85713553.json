@@ -1,0 +1,87 @@
+{
+ "id": "Q85713553",
+ "name": "Miguel Gutiérrez",
+ "era": "playing now",
+ "rank": 6852,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 0,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:04:46.895Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:53:26.511Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"miguel gutierrez\" filetype:bitmap filew:>499"
+  ],
+  "found": 123,
+  "removed": {
+   "file name: another player's last name": 10,
+   "file name: a joining word": 12,
+   "not a picture": 1,
+   "art, by its name": 1,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 79,
+   "outside his category: no football word in its categories or text": 3,
+   "under 400 px, or very wide": 6,
+   "licence or author": 5,
+   "art, by its text or categories": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T06:36:33.194Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:04.513Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q85713553 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:04:16.350Z"
+ }
+}

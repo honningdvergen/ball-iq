@@ -1,0 +1,287 @@
+{
+ "id": "Q312404",
+ "name": "John Charles",
+ "era": "everyone else",
+ "rank": 1941,
+ "category": "John Charles",
+ "categoriesOnRecord": [
+  "John Charles"
+ ],
+ "p18": [
+  "John Charles, Wales versus Scotland, Ninian Park, 1954.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 6,
+  "file name: a joining word": 8,
+  "licence or author": 11,
+  "description: another player's last name": 1,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "John Charles"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Sivori, Charles, Boniperti.jpg",
+   "another player's last name",
+   "sivori"
+  ],
+  [
+   "Charles, Sívori and Boniperti in training for Juventus (1957).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Charles, Sívori and Boniperti in training for Juventus (June 1957).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1957–58 Juventus FC - Sívori, Charles and Boniperti.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Juventus FC - 'Magical Trio' (Sívori, Charles, Boniperti).jpg",
+   "another player's last name",
+   "sivori"
+  ],
+  [
+   "Juventus FC - Magical Trio - Sívori, Charles, Boniperti.jpg",
+   "another player's last name",
+   "sivori"
+  ],
+  [
+   "Juventus FC - Nicolè, Boniperti, Charles, Sívori and Stacchini.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Juventus FC 1957-58 - Giampiero Boniperti & John Charles.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Juventus FC 1957-58 - Nicolè, Stacchini, Boniperti, Charles, Sivori, Stivanello.jpg",
+   "another player's last name",
+   "boniperti"
+  ],
+  [
+   "Juventus 1957-58 - Trio Magico (Sívori-Boniperti-Charles).jpg",
+   "another player's last name",
+   "sivori"
+  ],
+  [
+   "Juventus' John Charles with Innocenti Lambretta.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "1958–59 Serie A - AC Milan v Juventus - Nils Liedholm and John Charles.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Coppa Italia 1958-59 - Inter Milan v Juventus FC - Nicolè, Bicicli, Angelillo, Firmani, Sívori, Charles.jpg",
+   "another player's last name",
+   "angelillo"
+  ],
+  [
+   "1961–62 European Cup - Juventus v Real Madrid - John Charles and Francisco Gento.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "John Charles, Wales versus Scotland, Ninian Park, 1954.jpg",
+   "description: another player's last name",
+   "date"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1957–58 Juventus FC - John Charles.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1957%E2%80%9358_Juventus_FC_-_John_Charles.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/1957%E2%80%9358_Juventus_FC_-_John_Charles.jpg/500px-1957%E2%80%9358_Juventus_FC_-_John_Charles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 495,
+    "original": false
+   },
+   "original": {
+    "w": 3543,
+    "h": 3511,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/1957%E2%80%9358_Juventus_FC_-_John_Charles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "LaPresse",
+   "date": "between 1957 and 1958 date QS:P,+1957-00",
+   "object": "1957–58 Juventus FC - John Charles",
+   "desc": "Turin (Italy), Communal Stadium. Welsh footballer William John Charles (center) playing for Juventus F.C. in the 1957–58 season.",
+   "cats": [
+    "Association football in 1957-1958",
+    "Black and white photographs of Italy in the 1950s",
+    "Black and white photographs of association football",
+    "Historical images of Stadio Olimpico (Turin)",
+    "History of Juventus FC",
+    "John Charles",
+    "Sports matches at Stadio Olimpico Grande Torino",
+    "Sportspeople from Wales"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Charles"
+    ]
+   ],
+   "photoKey": "195758juventusfcjohncharles",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Charles\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1957, after he was 15",
+    "3543 x 3511: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:02:07.782Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:59:47.885Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q312404 filetype:bitmap filew:>499",
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "it depicts another player too": 6,
+   "licence or author": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T22:58:52.149Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"john charles\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "file name: another player's last name": 62,
+   "file name: a joining word": 26,
+   "art, by its name": 10,
+   "licence or author": 22,
+   "outside his category: his whole name not in its file name or title": 40,
+   "art, by its text or categories": 14,
+   "outside his category: no date, or a date outside his playing years": 8,
+   "under 400 px, or very wide": 3,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:17:24.841Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:26.475Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 29,
+  "removed": {
+   "already in his lists": 16,
+   "licence or author": 11,
+   "also in another person's category": 1,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:24:05.256Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: dark": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:41:49.285Z"
+ }
+}

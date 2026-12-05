@@ -1,0 +1,87 @@
+{
+ "id": "Q350756",
+ "name": "Luizão",
+ "era": "everyone else",
+ "rank": 1097,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Luizão futebolista.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:13:44.136Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:05:36.088Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q350756 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:01:06.901Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luizao\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "file name: another player's last name": 1,
+   "file name: a joining word": 2,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 6,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 2,
+   "art, by its text or categories": 13
+  },
+  "added": 0,
+  "at": "2026-12-05T01:16:19.178Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:58.035Z"
+ }
+}

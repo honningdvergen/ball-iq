@@ -1,0 +1,569 @@
+{
+ "id": "Q55955918",
+ "name": "Deniz Undav",
+ "era": "stopped in 2015 or later",
+ "rank": 1744,
+ "category": "Deniz Undav",
+ "categoriesOnRecord": [
+  "Deniz Undav"
+ ],
+ "p18": [
+  "Deniz Undav Ecuador v Germany 25 June 2026-203.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: another player's last name": 2,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Deniz Undav"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "David Raum Ecuador v Germany 25 June 2026-191.jpg",
+   "another player's whole name",
+   "david raum"
+  ],
+  [
+   "Deniz Undav 26, Enner Valencia 13 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "enner valencia"
+  ],
+  [
+   "Felix Torres Ecuador v Germany 25 June 2026-250.jpg",
+   "another player's whole name",
+   "felix torres"
+  ],
+  [
+   "RC Lens - Union-Saint-Gilloise (05-08-2020) 46.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Union-Saint-Gilloise (05-08-2020) 47.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Deniz Undav (middle) at BHA 5 v Espanyol 1 pre season 30 07 2022 39 (cropped).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Neal Maupay\")"
+  ],
+  [
+   "Deniz Undav Ecuador v Germany 25 June 2026-156.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Leon Goretzka\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Deniz Undav Ecuador v Germany 25 June 2026-203.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203.jpg/500px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 17:31:49",
+   "object": "Deniz Undav Ecuador v Germany 25 June 2026-203",
+   "desc": "Deniz Undav during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 56, Ecuador v Germany",
+    "Deniz Undav",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Deniz Undav"
+    ]
+   ],
+   "photoKey": "denizundavecuadorvgermany25june2026203",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.122,
+     "sharp": 1902,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 150
+    },
+    "face": {
+     "x": 0.3243533968925476,
+     "y": 0.13435512781143188,
+     "w": 0.29968541860580444,
+     "h": 0.19980323314666748,
+     "conf": 0.9402249455451965
+    },
+    "crop": {
+     "x": 0.1561,
+     "y": 0,
+     "s": 0.7135,
+     "side": 2378,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Deniz undav.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deniz_undav.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Deniz_undav.jpg/500px-Deniz_undav.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 624,
+    "original": false
+   },
+   "original": {
+    "w": 641,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Deniz_undav.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jeollo von VfB-exklusiv.de",
+   "date": "2023",
+   "object": "Deniz undav",
+   "desc": "Deniz Undav",
+   "cats": [
+    "Deniz Undav"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Deniz Undav"
+    ]
+   ],
+   "photoKey": "denizundav",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Deniz Undav\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "641 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.464,
+     "sharp": 962,
+     "quality": null,
+     "lum": 147,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 199
+    },
+    "face": {
+     "x": 0.08365876227617264,
+     "y": 0.19767391681671143,
+     "w": 0.39720916748046875,
+     "h": 0.31831640005111694,
+     "conf": 0.7316493391990662
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Deniz Undav Ecuador v Germany 25 June 2026-203 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg/500px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2667,
+    "h": 3999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 17:31:49",
+   "object": "Deniz Undav Ecuador v Germany 25 June 2026-203 (cropped)",
+   "desc": "Deniz Undav during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 56, Ecuador v Germany",
+    "Deniz Undav",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Deniz Undav"
+    ]
+   ],
+   "photoKey": "denizundavecuadorvgermany25june2026203",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Deniz Undav\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2667 x 3999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.113,
+     "sharp": 1623,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 192
+    },
+    "face": {
+     "x": 0.2909916043281555,
+     "y": 0.148957297205925,
+     "w": 0.38330191373825073,
+     "h": 0.2555333375930786,
+     "conf": 0.9334773421287537
+    },
+    "crop": {
+     "x": 0.0755,
+     "y": 0,
+     "s": 0.9126,
+     "side": 2434,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Deniz Undav Ecuador v Germany 25 June 2026-186.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-186.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Deniz_Undav_Ecuador_v_Germany_25_June_2026-186.jpg/500px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-186.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Deniz_Undav_Ecuador_v_Germany_25_June_2026-186.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 17:20:01",
+   "object": "Deniz Undav Ecuador v Germany 25 June 2026-186",
+   "desc": "Deniz Undav during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 56, Ecuador v Germany",
+    "Campbell-Kirk Kawana-Waugh",
+    "Deniz Undav",
+    "Sebastián Beccacece",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Deniz Undav"
+    ]
+   ],
+   "photoKey": "denizundavecuadorvgermany25june2026186",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Deniz Undav\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Deniz Undav Ecuador v Germany 25 June 2026-197.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-197.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Deniz_Undav_Ecuador_v_Germany_25_June_2026-197.jpg/500px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Deniz_Undav_Ecuador_v_Germany_25_June_2026-197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 17:28:16",
+   "object": "Deniz Undav Ecuador v Germany 25 June 2026-197",
+   "desc": "Deniz Undav during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 56, Ecuador v Germany",
+    "Deniz Undav",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Deniz Undav"
+    ]
+   ],
+   "photoKey": "denizundavecuadorvgermany25june2026197",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Deniz Undav\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.51,
+     "sharp": 475,
+     "quality": null,
+     "lum": 140,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.35299354791641235,
+     "y": 0.19398610293865204,
+     "w": 0.12237399816513062,
+     "h": 0.08159954845905304,
+     "conf": 0.88238126039505
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Deniz Undav Ecuador v Germany 25 June 2026-258.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-258.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Deniz_Undav_Ecuador_v_Germany_25_June_2026-258.jpg/500px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Deniz_Undav_Ecuador_v_Germany_25_June_2026-258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 17:54:45",
+   "object": "Deniz Undav Ecuador v Germany 25 June 2026-258",
+   "desc": "Deniz Undav during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 56, Ecuador v Germany",
+    "Deniz Undav",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Deniz Undav"
+    ]
+   ],
+   "photoKey": "denizundavecuadorvgermany25june2026258",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Deniz Undav\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.378,
+     "sharp": 768,
+     "quality": null,
+     "lum": 109,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.3776012063026428,
+     "y": 0.16165176033973694,
+     "w": 0.17815911769866943,
+     "h": 0.11875981092453003,
+     "conf": 0.8380293250083923
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:45:08.873Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:43:02.366Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 2,
+  "clean": 2,
+  "best": "Deniz Undav Ecuador v Germany 25 June 2026-203.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q55955918 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:42:00.016Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:19.904Z"
+ }
+}

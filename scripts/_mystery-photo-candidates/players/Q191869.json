@@ -1,0 +1,318 @@
+{
+ "id": "Q191869",
+ "name": "Vincenzo Iaquinta",
+ "era": "everyone else",
+ "rank": 1175,
+ "category": "Vincenzo Iaquinta",
+ "categoriesOnRecord": [
+  "Vincenzo Iaquinta"
+ ],
+ "p18": [
+  "Vincenzo Iaquinta 2010.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vincenzo Iaquinta"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Gattuso & Iaquinta Cyprus-Italy.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vincenzo Iaquinta 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincenzo_Iaquinta_2010.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Vincenzo_Iaquinta_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 493,
+    "h": 727,
+    "original": true
+   },
+   "original": {
+    "w": 493,
+    "h": 727,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Vincenzo_Iaquinta_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2010",
+   "object": "Vincenzo Iaquinta 2010",
+   "desc": "Vincenzo Iaquinta in 2010",
+   "cats": [
+    "Vincenzo Iaquinta"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Vincenzo Iaquinta"
+    ]
+   ],
+   "photoKey": "vincenzoiaquinta2010",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "493 x 727: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Vincenzo Iaquinta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincenzo_Iaquinta.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Vincenzo_Iaquinta.jpg/500px-Vincenzo_Iaquinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 370,
+    "original": false
+   },
+   "original": {
+    "w": 718,
+    "h": 531,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Vincenzo_Iaquinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-10-07",
+   "object": "Vincenzo Iaquinta",
+   "desc": "Vincenzo Iaquinta",
+   "cats": [
+    "Juventus FC team jerseys (Nike)",
+    "Vincenzo Iaquinta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vincenzo Iaquinta"
+    ]
+   ],
+   "photoKey": "vincenzoiaquinta",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vincenzo Iaquinta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "718 x 531: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.141,
+     "sharp": 111,
+     "quality": null,
+     "lum": 99,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.4236889183521271,
+     "y": 0.13233856856822968,
+     "w": 0.1004243791103363,
+     "h": 0.1356867104768753,
+     "conf": 0.882948100566864
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Juventus v Chievo, 5 April 2009 - Vincenzo Iaquinta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juventus_v_Chievo,_5_April_2009_-_Vincenzo_Iaquinta.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Juventus_v_Chievo%2C_5_April_2009_-_Vincenzo_Iaquinta.jpg/500px-Juventus_v_Chievo%2C_5_April_2009_-_Vincenzo_Iaquinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 518,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Juventus_v_Chievo%2C_5_April_2009_-_Vincenzo_Iaquinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Carlo \"Granchius\" Bonini",
+   "date": "2009-04-05 14:58:36",
+   "object": "Juventus v Chievo, 5 April 2009 - Vincenzo Iaquinta",
+   "desc": "Turin (Italy), Olympic Stadium, April 5, 2009. Juventus F.C. — A.C. ChievoVerona 3-3, Matchday 30 of Italian League 2008–09 Serie A: Juventus' forward Vincenzo Iaquinta in action.",
+   "cats": [
+    "2009 photographs of Italy",
+    "History of Juventus FC",
+    "Juventus FC team jerseys (Nike)",
+    "Juventus v Chievo, 5 April 2009",
+    "Number 9 on association football kits",
+    "People with Nike association football shoes",
+    "Sportspeople from Italy in 2009",
+    "Vincenzo Iaquinta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vincenzo Iaquinta"
+    ]
+   ],
+   "photoKey": "juventusvchievo5april2009vincenzoiaquinta",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vincenzo Iaquinta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "518 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -46,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.373,
+     "sharp": 77,
+     "quality": null,
+     "lum": 103,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.355477511882782,
+     "y": 0.1429223269224167,
+     "w": 0.10835766792297363,
+     "h": 0.07019233703613281,
+     "conf": 0.7553176283836365
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:17:06.149Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:11:37.843Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q191869 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:06:20.901Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vincenzo iaquinta\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:49.081Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:18.691Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 4,
+   "under 400 px, or very wide": 1,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:59:19.867Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,1314 @@
+{
+ "id": "Q192856",
+ "name": "Emmanuel Eboué",
+ "era": "stopped in 2015 or later",
+ "rank": 1907,
+ "category": "Emmanuel Eboué",
+ "categoriesOnRecord": [
+  "Emmanuel Eboué"
+ ],
+ "p18": [
+  "Emmanuel Eboue 2012 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 12,
+  "file name: another player's last name": 3,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emmanuel Eboué"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "Alex Song, Emmanuel Eboue and Lee Bowyer.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexandre Pato & Emmanuel Eboué Emirates Cup 2010.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Alexandre Song, Marouane Chamakh, Emmanuel Eboue and Liam Ridgewell (5092114275).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Eboue Ronaldo.JPG",
+   "another player's last name",
+   "ronaldo"
+  ],
+  [
+   "Emmanuel Eboue & Pato (4867517526).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Emmanuel Eboue and Liam Ridgewell.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emmanuel Eboue, Sebastien Squillaci and Lee Bowyer (5089407377).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emmanuel Eboué & Pato Emirates Cup 2010.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Emmanuel Eboué vs Joe Cole.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Emmanuel Eboué, Alexander Song, and Liam Ridgewell (5092120865).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emmanuel Eboué, Samir Nasri, Alexander Song and Liam Ridgewell (5092124263).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fabregas Scores (5097661901).jpg",
+   "another player's last name",
+   "fabregas"
+  ],
+  [
+   "Lee Bowyer, Emmanuel Eboue and Sebastien Squillaci (5089380285).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Marouane Chamakh (1).jpg",
+   "another player's whole name",
+   "marouane chamakh"
+  ],
+  [
+   "Pato & Eboué Emirates Cup 2010.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Umut Bulut Fiorentina.JPG",
+   "another player's whole name",
+   "umut bulut"
+  ],
+  [
+   "Wilshere Scores (5097664403).jpg",
+   "another player's last name",
+   "wilshere"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emmanuel Eboue 2012 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Eboue_2012_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Emmanuel_Eboue_2012_%28cropped%29.jpg/500px-Emmanuel_Eboue_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1036,
+    "original": false
+   },
+   "original": {
+    "w": 563,
+    "h": 1166,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Emmanuel_Eboue_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Ultraslansi",
+   "date": "2012-10-06 19:19:21",
+   "object": "Emmanuel Eboue 2012 (cropped)",
+   "desc": "Eboue @ Es_Es",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanueleboue2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "563 x 1166: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Emmanuel Eboué'13-14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Ebou%C3%A9%2713-14.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Emmanuel_Ebou%C3%A9%2713-14.JPG/500px-Emmanuel_Ebou%C3%A9%2713-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 785,
+    "original": false
+   },
+   "original": {
+    "w": 1140,
+    "h": 1789,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Emmanuel_Ebou%C3%A9%2713-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-12-06 21:20:00",
+   "object": "Emmanuel Eboué'13-14",
+   "desc": "Emmanuel Eboué",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanueleboue1314",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1140 x 1789: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Emmanuel Eboué'13.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Ebou%C3%A9%2713.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Emmanuel_Ebou%C3%A9%2713.JPG/500px-Emmanuel_Ebou%C3%A9%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 768,
+    "original": false
+   },
+   "original": {
+    "w": 1286,
+    "h": 1976,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Emmanuel_Ebou%C3%A9%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-10-23 21:59:47",
+   "object": "Emmanuel Eboué'13",
+   "desc": "Emmanuel Eboué in 2013 against FC Copenhagen",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanueleboue13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1286 x 1976: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Emmanuel Eboue 2012.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Eboue_2012.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Emmanuel_Eboue_2012.JPG/500px-Emmanuel_Eboue_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 1035,
+    "h": 1368,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Emmanuel_Eboue_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-10-06 19:19:21",
+   "object": "Emmanuel Eboue 2012",
+   "desc": "Eboue @ Es_Es",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanueleboue2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1035 x 1368: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Eboue (4076652282).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eboue_(4076652282).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Eboue_%284076652282%29.jpg/500px-Eboue_%284076652282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Eboue_%284076652282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker from London, United Kingdom",
+   "date": "2009-11-04 20:47",
+   "object": "Eboue (4076652282)",
+   "desc": "Emmanuel Eboué during the 2009–10 UEFA Champions League group stage game between Arsenal and AZ Alkmaar (4–1), Emirates Stadium , London, England",
+   "cats": [
+    "Arsenal v AZ, 4 November 2009",
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "eboue4076652282",
+   "photoNumber": "4076652282",
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 10,
+     "quality": null,
+     "lum": 121,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 22
+    },
+    "face": {
+     "x": 0.48028337955474854,
+     "y": 0.30454063415527344,
+     "w": 0.04438889026641846,
+     "h": 0.05920642614364624,
+     "conf": 0.6559223532676697
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Emmanuel Eboue (5098231698).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Eboue_(5098231698).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Emmanuel_Eboue_%285098231698%29.jpg/500px-Emmanuel_Eboue_%285098231698%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Emmanuel_Eboue_%285098231698%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker from London, United Kingdom",
+   "date": "2010-10-19 19:49",
+   "object": "Emmanuel Eboue (5098231698)",
+   "desc": "Emmanuel Eboué during the 2010–11 UEFA Champions League group stage game between Arsenal and Shakhtar Donetsk (5–1), Emirates Stadium , London, England",
+   "cats": [
+    "2010-10-19 Arsenal vs Shakhtar Donetsk",
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanueleboue5098231698",
+   "photoNumber": "5098231698",
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": 17,
+     "eyes": 2,
+     "noseOffset": 0.53,
+     "sharp": 20,
+     "quality": null,
+     "lum": 134,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 25
+    },
+    "face": {
+     "x": 0.46686500310897827,
+     "y": 0.38470375537872314,
+     "w": 0.05059218406677246,
+     "h": 0.06745296716690063,
+     "conf": 0.7922398447990417
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Emmanuel EboueGS.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_EboueGS.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Emmanuel_EboueGS.JPG/500px-Emmanuel_EboueGS.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 808,
+    "h": 1064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Emmanuel_EboueGS.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-03-20",
+   "object": "Emmanuel EboueGS",
+   "desc": "Emmanuel Eboué",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanuelebouegs",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "808 x 1064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Emmanuel Eboue Arsenal.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Eboue_Arsenal.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Emmanuel_Eboue_Arsenal.JPG/500px-Emmanuel_Eboue_Arsenal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 722,
+    "h": 1087,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Emmanuel_Eboue_Arsenal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Lynchg at English Wikipedia",
+   "date": "8 April 2010 (original upload date)",
+   "object": "Emmanuel Eboue Arsenal",
+   "desc": "",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanuelebouearsenal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "722 x 1087: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.042,
+     "sharp": 79,
+     "quality": null,
+     "lum": 123,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.3201310634613037,
+     "y": 0.061456348747015,
+     "w": 0.11626625061035156,
+     "h": 0.07722397148609161,
+     "conf": 0.8575570583343506
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Emmanuel Eboué.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Ebou%C3%A9.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Emmanuel_Ebou%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 485,
+    "h": 1089,
+    "original": true
+   },
+   "original": {
+    "w": 485,
+    "h": 1089,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Emmanuel_Ebou%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Wonker",
+   "date": "2009-08-22",
+   "object": "Emmanuel Eboué",
+   "desc": "Emmanuel Eboué is an Ivorian football.",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanueleboue",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "485 x 1089: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 10,
+   "file": "Eboue bursaspor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eboue_bursaspor.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Eboue_bursaspor.jpg/500px-Eboue_bursaspor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1110,
+    "original": false
+   },
+   "original": {
+    "w": 557,
+    "h": 1236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Eboue_bursaspor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2011-10-16",
+   "object": "Eboue bursaspor",
+   "desc": "emmanuel eboue playin against bursa win 2-1",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "ebouebursaspor",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "557 x 1236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Eboue arsenal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eboue_arsenal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Eboue_arsenal.jpg/500px-Eboue_arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 546,
+    "h": 752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Eboue_arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "wonker from London, United Kingdom",
+   "date": "2007-08-07 12:04",
+   "object": "Eboue arsenal",
+   "desc": "Emmanuel Eboué",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "ebouearsenal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "546 x 752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 31,
+     "quality": null,
+     "lum": 94,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.6825224161148071,
+     "y": 0.06870445609092712,
+     "w": 0.09607470035552979,
+     "h": 0.06970016658306122,
+     "conf": 0.6159688234329224
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Emmanuel Eboue takes a header (5090039028).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Eboue_takes_a_header_(5090039028).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Emmanuel_Eboue_takes_a_header_%285090039028%29.jpg/500px-Emmanuel_Eboue_takes_a_header_%285090039028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Emmanuel_Eboue_takes_a_header_%285090039028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-10-16 15:26",
+   "object": "Emmanuel Eboue takes a header (5090039028)",
+   "desc": "Arsenal v Birmingham City The Emirates 16 October 2010 (2-1)",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanuelebouetakesaheader5090039028",
+   "photoNumber": "5090039028",
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Eboue Can't Leave Them Alone (5098268086).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eboue_Can%27t_Leave_Them_Alone_(5098268086).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Eboue_Can%27t_Leave_Them_Alone_%285098268086%29.jpg/500px-Eboue_Can%27t_Leave_Them_Alone_%285098268086%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Eboue_Can%27t_Leave_Them_Alone_%285098268086%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker from London, United Kingdom",
+   "date": "2010-10-19 21:15",
+   "object": "Eboue Can't Leave Them Alone (5098268086)",
+   "desc": "Emmanuel Eboué during the 2010–11 UEFA Champions League group stage game between Arsenal and Shakhtar Donetsk (5–1), Emirates Stadium , London, England",
+   "cats": [
+    "2010-10-19 Arsenal vs Shakhtar Donetsk",
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "ebouecantleavethemalone5098268086",
+   "photoNumber": "5098268086",
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Emmanuel Eboue.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Eboue.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Emmanuel_Eboue.jpg/500px-Emmanuel_Eboue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Emmanuel_Eboue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Wonker",
+   "date": "2011-02-16 20:50:40",
+   "object": "Emmanuel Eboue",
+   "desc": "I love the guy, but I do shit myself when it comes anywhere near him.",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emmanuel Eboué"
+    ]
+   ],
+   "photoKey": "emmanueleboue",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emmanuel Eboué\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 14,
+     "quality": null,
+     "lum": 121,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.5922713279724121,
+     "y": 0.30296677350997925,
+     "w": 0.053576886653900146,
+     "h": 0.07143151760101318,
+     "conf": 0.7507085204124451
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Emmanuelebouesamsuncropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuelebouesamsuncropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Emmanuelebouesamsuncropped.jpg/500px-Emmanuelebouesamsuncropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 819,
+    "h": 1082,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Emmanuelebouesamsuncropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2011-09-18",
+   "object": "Emmanuelebouesamsuncropped",
+   "desc": "Cropped photo",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "emmanuelebouesamsuncropped",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "819 x 1082: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "EboueOrdu.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:EboueOrdu.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/EboueOrdu.JPG/500px-EboueOrdu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 695,
+    "original": false
+   },
+   "original": {
+    "w": 1507,
+    "h": 2095,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/EboueOrdu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-03-31",
+   "object": "EboueOrdu",
+   "desc": "Eboue playin against ordu",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eboueordu",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1507 x 2095: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Eboue.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eboue.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Eboue.jpg/500px-Eboue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Eboue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "wonker",
+   "date": "2007-04-24 16:03:17",
+   "object": "Eboue",
+   "desc": "Another good game, got caught out a couple of times, but was good going forward. Eboue",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eboue",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "Emmanuelebouesamsun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emmanuelebouesamsun.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emmanuelebouesamsun.jpg/500px-Emmanuelebouesamsun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1151,
+    "original": false
+   },
+   "original": {
+    "w": 819,
+    "h": 1886,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Emmanuelebouesamsun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2011-09-18",
+   "object": "Emmanuelebouesamsun",
+   "desc": "eboue played against samsun",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "emmanuelebouesamsun",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "819 x 1886: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Eboue Adores Us.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eboue_Adores_Us.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Eboue_Adores_Us.jpg/500px-Eboue_Adores_Us.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Eboue_Adores_Us.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "wonker",
+   "date": "2006-11-13 16:00:54",
+   "object": "Eboue Adores Us",
+   "desc": "Eboue Adores Us",
+   "cats": [
+    "Emmanuel Eboué"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eboueadoresus",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 14,
+ "at": "2026-12-04T17:00:00.576Z",
+ "doubts": [
+  [
+   "Token Eboue Shot.jpg",
+   "depicts: description: another player's last name",
+   "neville"
+  ],
+  [
+   "EmmanuelEboueMuamba.JPG",
+   "depicts: description: another player's last name",
+   "muamba"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q192856 filetype:bitmap filew:>499",
+  "found": 31,
+  "removed": {
+   "already in his list, or already set aside there": 23,
+   "it depicts another player too": 1,
+   "description: another player's last name": 2
+  },
+  "added": 5,
+  "at": "2026-12-04T22:56:18.147Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:41:30.335Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 18,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"emmanuel eboue\" filetype:bitmap filew:>499"
+  ],
+  "found": 43,
+  "removed": {
+   "already in his list, or already set aside there": 36,
+   "file name: another player's last name": 1,
+   "file name: another player's whole name": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:14:08.684Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:13.091Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 42,
+  "removed": {
+   "already in his lists": 39,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:22:57.232Z",
+  "sharpFloor": 300
+ }
+}

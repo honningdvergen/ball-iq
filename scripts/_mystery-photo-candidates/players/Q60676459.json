@@ -1,0 +1,200 @@
+{
+ "id": "Q60676459",
+ "name": "Nuno Tavares",
+ "era": "playing now",
+ "rank": 6809,
+ "category": "Nuno Tavares",
+ "categoriesOnRecord": [
+  "Nuno Tavares"
+ ],
+ "p18": [
+  "Nuno Tavares 2019.png"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nuno Tavares"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Kamo Hovhannisyan and Nuno Tavares 2320.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nuno Tavares 2019.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Nuno_Tavares_2019.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Nuno_Tavares_2019.png/500px-Nuno_Tavares_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 861,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Nuno_Tavares_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Sport Lisboa e Benfica",
+   "date": "2019-07-12",
+   "object": "Nuno Tavares 2019",
+   "desc": "Nuno Tavares in interview with Benfica club media",
+   "cats": [
+    "Nuno Tavares"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nuno Tavares"
+    ]
+   ],
+   "photoKey": "nunotavares2019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "732 x 861: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -2,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.03,
+     "sharp": 884,
+     "quality": null,
+     "lum": 182,
+     "faceShare": 0.436,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 218
+    },
+    "face": {
+     "x": 0.2894212603569031,
+     "y": 0.2878234386444092,
+     "w": 0.4361498951911926,
+     "h": 0.37089377641677856,
+     "conf": 0.8613674640655518
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0018,
+     "s": 1,
+     "side": 732,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:40:44.066Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:32:52.376Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Nuno Tavares 2019.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nuno tavares\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 8,
+   "file name: another player's last name": 36,
+   "not a picture": 2,
+   "art, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 67,
+   "under 400 px, or very wide": 7,
+   "licence or author": 67,
+   "art, by its text or categories": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T07:24:23.396Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:54.491Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:22:32.596Z",
+  "sharpFloor": 600
+ }
+}

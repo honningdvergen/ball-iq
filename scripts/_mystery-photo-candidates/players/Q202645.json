@@ -1,0 +1,278 @@
+{
+ "id": "Q202645",
+ "name": "Adrian Mutu",
+ "era": "stopped in 2015 or later",
+ "rank": 832,
+ "category": "Adrian Mutu",
+ "categoriesOnRecord": [
+  "Adrian Mutu"
+ ],
+ "p18": [
+  "Adrian Mutu at Sports Festival 2025 (2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "shown for another player": 1,
+  "art, by its name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adrian Mutu"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Adrian Mutu Roberto Vicario.jpg",
+   "another player's last name",
+   "roberto"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Adrian Mutu 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adrian_Mutu_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Adrian_Mutu_2.jpg/500px-Adrian_Mutu_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 545,
+    "original": false
+   },
+   "original": {
+    "w": 619,
+    "h": 675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Adrian_Mutu_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-09-16",
+   "object": "Adrian Mutu 2",
+   "desc": "Adrian Mutu",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Adrian Mutu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adrian Mutu"
+    ]
+   ],
+   "photoKey": "adrianmutu2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adrian Mutu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "619 x 675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.151,
+     "sharp": 179,
+     "quality": null,
+     "lum": 109,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.3426121473312378,
+     "y": 0.2058483213186264,
+     "w": 0.21171611547470093,
+     "h": 0.194247767329216,
+     "conf": 0.7827995419502258
+    },
+    "crop": {
+     "x": 0.1619,
+     "y": 0.0476,
+     "s": 0.5041,
+     "side": 312,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 24,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Adrian Mutu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adrian_Mutu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Adrian_Mutu.jpg/500px-Adrian_Mutu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Adrian_Mutu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-09-16",
+   "object": "Adrian Mutu",
+   "desc": "Adrian Mutu",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Adrian Mutu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adrian Mutu"
+    ]
+   ],
+   "photoKey": "adrianmutu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adrian Mutu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.186,
+     "sharp": 140,
+     "quality": null,
+     "lum": 111,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.371026873588562,
+     "y": 0.2156333476305008,
+     "w": 0.14293301105499268,
+     "h": 0.19059453904628754,
+     "conf": 0.9348861575126648
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:59:33.193Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:16:15.468Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Adrian Mutu 2.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q202645 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:41:12.620Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"adrian mutu\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "art, by its name": 1,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T00:59:10.973Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:48.081Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 12,
+  "removed": {
+   "already in his lists": 3,
+   "shown for another player": 1,
+   "art, by its name": 1,
+   "dated outside his playing years ±1": 7
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:42:13.627Z",
+  "sharpFloor": 300
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "id": "Q2284007",
+ "name": "Hayden Foxe",
+ "era": "everyone else",
+ "rank": 1854,
+ "category": "Hayden Foxe",
+ "categoriesOnRecord": [
+  "Hayden Foxe"
+ ],
+ "p18": [
+  "Hayden Foxe.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hayden Foxe"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hayden Foxe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hayden_Foxe.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hayden_Foxe.jpg/500px-Hayden_Foxe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 787,
+    "original": false
+   },
+   "original": {
+    "w": 953,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Hayden_Foxe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2010-03-18",
+   "object": "Hayden Foxe",
+   "desc": "Hayden Foxe at a Sydney FC training session.",
+   "cats": [
+    "Hayden Foxe"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hayden Foxe"
+    ]
+   ],
+   "photoKey": "haydenfoxe",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "953 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.309,
+     "sharp": 191,
+     "quality": null,
+     "lum": 138,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.31434357166290283,
+     "y": 0.10621929168701172,
+     "w": 0.2007596492767334,
+     "h": 0.12755145132541656,
+     "conf": 0.9430160522460938
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:52:00.880Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:52:11.887Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2284007 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:51:45.232Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hayden foxe\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:10:47.899Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:01.466Z"
+ }
+}

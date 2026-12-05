@@ -1,0 +1,279 @@
+{
+ "id": "Q115859",
+ "name": "Zdravko Kuzmanović",
+ "era": "playing now",
+ "rank": 3666,
+ "category": "Zdravko Kuzmanović",
+ "categoriesOnRecord": [
+  "Zdravko Kuzmanović"
+ ],
+ "p18": [
+  "Zdravko kuzmanovic2012.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zdravko Kuzmanović"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Serbian team.jpg",
+   "its text names another player",
+   "\"danko lazovic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zdravko kuzmanovic2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zdravko_kuzmanovic2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Zdravko_kuzmanovic2012.jpg/500px-Zdravko_kuzmanovic2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 517,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zdravko_kuzmanovic2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Zdravko kuzmanovic2012",
+   "desc": "Zdravko Kuzmanovic beim Saison Opening 2012. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Zdravko Kuzmanović"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Zdravko Kuzmanović"
+    ]
+   ],
+   "photoKey": "zdravkokuzmanovic2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "517 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 321,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.5,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 250
+    },
+    "face": {
+     "x": 0.17329585552215576,
+     "y": 0.23656271398067474,
+     "w": 0.4995291233062744,
+     "h": 0.3227308988571167,
+     "conf": 0.7356741428375244
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0345,
+     "s": 1,
+     "side": 517,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 18,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Zdravko Kuzmanovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zdravko_Kuzmanovic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Zdravko_Kuzmanovic.jpg/500px-Zdravko_Kuzmanovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Zdravko_Kuzmanovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-09-16",
+   "object": "Zdravko Kuzmanovic",
+   "desc": "Zdravko Kuzmanović",
+   "cats": [
+    "Players of ACF Fiorentina",
+    "Zdravko Kuzmanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zdravko Kuzmanović"
+    ]
+   ],
+   "photoKey": "zdravkokuzmanovic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zdravko Kuzmanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 977,
+     "quality": null,
+     "lum": 138,
+     "faceShare": 0.566,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 189
+    },
+    "face": {
+     "x": 0.28740718960762024,
+     "y": 0.25714775919914246,
+     "w": 0.37718841433525085,
+     "h": 0.5664420127868652,
+     "conf": 0.8874486088752747
+    },
+    "crop": {
+     "x": 0.128,
+     "y": 0,
+     "s": 0.6667,
+     "side": 600,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:27:16.425Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:21:14.745Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 0,
+  "best": "Zdravko Kuzmanovic.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"zdravko kuzmanovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:58:13.604Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:16.792Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:37:58.497Z"
+ }
+}

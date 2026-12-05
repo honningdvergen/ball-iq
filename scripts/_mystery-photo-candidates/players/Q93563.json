@@ -1,0 +1,384 @@
+{
+ "id": "Q93563",
+ "name": "Luke Shaw",
+ "era": "playing now",
+ "rank": 257,
+ "category": "Luke Shaw",
+ "categoriesOnRecord": [
+  "Luke Shaw"
+ ],
+ "p18": [
+  "Luke Shaw, Manchester United v Newcastle United, 11 September 2021 (44) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: its name is about a club or a place, not him": 6,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 90,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luke Shaw"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2013"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2015"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2016"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2017"
+   ],
+   "files": 17,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2018"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2019"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2021"
+   ],
+   "files": 47,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Luke Shaw",
+    "Luke Shaw by year",
+    "Luke Shaw in 2022"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 108,
+ "someoneElse": [
+  [
+   "Shaw vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Young, Schneiderlin, Shaw - July 2015.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (07).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (14).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (18).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (19).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (20).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v BSC Young Boys, 8 December 2021 (03).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "2022 FIFA World Cup England 0-0 USA - Shaw and Weah.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (17).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Shaw - July 2015 (cropped).jpg",
+   "its text names another player",
+   "\"ashley young\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Luke Shaw v Cardiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luke_Shaw_v_Cardiff.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Luke_Shaw_v_Cardiff.jpg/500px-Luke_Shaw_v_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 1189,
+    "h": 1574,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Luke_Shaw_v_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2013-12-26 15:27:44",
+   "object": "Luke Shaw v Cardiff",
+   "desc": "Luke Shaw playing against Cardiff City on Boxing Day in 2013.",
+   "cats": [
+    "Cardiff City v Southampton, 26 December 2013",
+    "Luke Shaw in 2013"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Luke Shaw",
+     "Luke Shaw by year",
+     "Luke Shaw in 2013"
+    ]
+   ],
+   "photoKey": "lukeshawvcardiff",
+   "photoNumber": null,
+   "passed": [
+    "in \"Luke Shaw > Luke Shaw by year > Luke Shaw in 2013\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15, agreeing with its subcategory's year",
+    "1189 x 1574: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.171,
+     "sharp": 147,
+     "quality": null,
+     "lum": 102,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.45623189210891724,
+     "y": 0.14065474271774292,
+     "w": 0.1120842695236206,
+     "h": 0.08464767038822174,
+     "conf": 0.8156642317771912
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:11:30.803Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:32:59.778Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luke shaw\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 59,
+   "file name: a joining word": 20,
+   "outside his category: his whole name not in its file name or title": 61,
+   "under 400 px, or very wide": 55
+  },
+  "added": 0,
+  "at": "2026-12-02T22:38:09.218Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:07.250Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 108,
+  "removed": {
+   "already in his lists": 12,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 79,
+   "its text names another player": 1,
+   "description: another player's last name": 10,
+   "under 400 px, or very wide": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:39:04.168Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T18:42:45.413Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 108,
+  "removed": {
+   "already in his lists": 1,
+   "file name: a joining word": 3,
+   "file name: another player's last name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "file name: its name is about a club or a place, not him": 6,
+   "playing now: not dated 2020 or later": 32,
+   "description: another player's last name": 8,
+   "under 400 px, or very wide": 3,
+   "face: more than one face": 28,
+   "face: no face": 15,
+   "face: profile: not facing the camera": 8,
+   "face: low face confidence": 1
+  },
+  "measured": 52,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T19:44:58.015Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q93563 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "it depicts another player too": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:07:14.973Z"
+ }
+}

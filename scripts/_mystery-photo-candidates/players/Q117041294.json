@@ -1,0 +1,198 @@
+{
+ "id": "Q117041294",
+ "name": "Matias Fernandez-Pardo",
+ "era": "playing now",
+ "rank": 6356,
+ "category": "Matias Fernandez-Pardo",
+ "categoriesOnRecord": [
+  "Matias Fernandez-Pardo"
+ ],
+ "p18": [
+  "Matias Fernandez-Pardo Belgium v USA 6 July 2026-248.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matias Fernandez-Pardo"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (11).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (12).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (16).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs AFC Bournemouth, 5 September 2026 (18).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matias Fernandez-Pardo Belgium v USA 6 July 2026-248.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg/500px-Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 22:04:51",
+   "object": "Matias Fernandez-Pardo Belgium v USA 6 July 2026-248",
+   "desc": "Matias Fernandez-Pardo during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Matias Fernandez-Pardo",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matias Fernandez-Pardo"
+    ]
+   ],
+   "photoKey": "matiasfernandezpardobelgiumvusa6july2026248",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.285,
+     "sharp": 1229,
+     "quality": null,
+     "lum": 175,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 150
+    },
+    "face": {
+     "x": 0.32337814569473267,
+     "y": 0.18129563331604004,
+     "w": 0.2991560697555542,
+     "h": 0.1994263231754303,
+     "conf": 0.9168010950088501
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:01:42.837Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:50:58.500Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"matias fernandez pardo\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:33:02.988Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:57.485Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 5,
+   "the same photograph twice": 1,
+   "face: lookingDown": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:58:11.024Z",
+  "sharpFloor": 600
+ }
+}

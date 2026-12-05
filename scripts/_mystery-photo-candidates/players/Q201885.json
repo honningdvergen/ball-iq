@@ -1,0 +1,321 @@
+{
+ "id": "Q201885",
+ "name": "Theofanis Gekas",
+ "era": "stopped in 2015 or later",
+ "rank": 1523,
+ "category": "Theofanis Gekas",
+ "categoriesOnRecord": [
+  "Theofanis Gekas"
+ ],
+ "p18": [
+  "Gekas.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Theofanis Gekas"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Gdansk PGE Arena GER-GRE Euro 2012 28 Gekas.jpg",
+   "another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gekas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gekas.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gekas.jpg/500px-Gekas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 2133,
+    "h": 2998,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gekas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Andreas Nowak",
+   "date": "2007-08-03",
+   "object": "Gekas",
+   "desc": "Theofanis Gekas beim Training von Bayer 04 Leverkusen",
+   "cats": [
+    "Theofanis Gekas"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Theofanis Gekas"
+    ]
+   ],
+   "photoKey": "gekas",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2133 x 2998: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 241,
+     "quality": null,
+     "lum": 144,
+     "faceShare": 0.42,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 166
+    },
+    "face": {
+     "x": 0.25942158699035645,
+     "y": 0.17740029096603394,
+     "w": 0.3319327235221863,
+     "h": 0.23608803749084473,
+     "conf": 0.893947422504425
+    },
+    "crop": {
+     "x": 0.068,
+     "y": 0,
+     "s": 0.7903,
+     "side": 1686,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "PA110087Gekas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110087Gekas.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/PA110087Gekas.jpg/500px-PA110087Gekas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 811,
+    "original": false
+   },
+   "original": {
+    "w": 762,
+    "h": 1236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/PA110087Gekas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110087Gekas",
+   "desc": "Theofanis Gekas Greece vs Moldova",
+   "cats": [
+    "Greece v Moldova, 11 October 2008",
+    "Theofanis Gekas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Theofanis Gekas"
+    ]
+   ],
+   "photoKey": "pa110087gekas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Theofanis Gekas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "762 x 1236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 2,
+     "quality": null,
+     "lum": 116,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.41725513339042664,
+     "y": 0.13456974923610687,
+     "w": 0.1028304398059845,
+     "h": 0.0634053647518158,
+     "conf": 0.7136384844779968
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Teofanis Gekas'13.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Teofanis_Gekas%2713.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Teofanis_Gekas%2713.JPG/500px-Teofanis_Gekas%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 736,
+    "original": false
+   },
+   "original": {
+    "w": 1056,
+    "h": 1555,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Teofanis_Gekas%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-11-01 21:14:10",
+   "object": "Teofanis Gekas'13",
+   "desc": "Teofanis Gekas",
+   "cats": [
+    "Theofanis Gekas"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "teofanisgekas13",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1056 x 1555: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:32:48.626Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q201885 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T22:27:03.943Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:28:48.112Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Gekas.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"theofanis gekas\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:42:32.627Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:16.548Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 4,
+  "removed": {
+   "already in his lists": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:08:45.003Z",
+  "sharpFloor": 300
+ }
+}

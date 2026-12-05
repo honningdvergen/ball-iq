@@ -1,0 +1,505 @@
+{
+ "id": "Q41235",
+ "name": "Emilio Butragueño",
+ "era": "everyone else",
+ "rank": 1306,
+ "category": "Emilio Butragueño",
+ "categoriesOnRecord": [
+  "Emilio Butragueño"
+ ],
+ "p18": [
+  "25th Laureus World Sports Awards - Red Carpet - Emilio Butragueño - 240422 191751-2 (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 3,
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4,
+  "its text names another player": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emilio Butragueño"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Ofrenda de la Liga y la Champions-40-L.Millán (52109279301).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-42-L.Millán (52109311293) (cropped).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-42-L.Millán (52109311293).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ofrenda de la Liga y la Champions-53-L.Millán (52108253672).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Parviz Nadjafov with Emilio Butragueño at the official Footland presentation held in Real Madrid City.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "XII Prix Diálogo (18052969013).jpg",
+   "its text names another player",
+   "\"zinedine zidane\""
+  ],
+  [
+   "XII Prix Diálogo (18485866970).jpg",
+   "its text names another player",
+   "\"zinedine zidane\""
+  ],
+  [
+   "XII Prix Diálogo (18487423569).jpg",
+   "its text names another player",
+   "\"zinedine zidane\""
+  ],
+  [
+   "XII Prix Diálogo (18487466919).jpg",
+   "its text names another player",
+   "\"zinedine zidane\""
+  ],
+  [
+   "XII Prix Diálogo (18675914211).jpg",
+   "its text names another player",
+   "\"zinedine zidane\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emilio Butragueño 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emilio_Butrague%C3%B1o_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Emilio_Butrague%C3%B1o_2015_%28cropped%29.jpg/500px-Emilio_Butrague%C3%B1o_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 1123,
+    "h": 1477,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Emilio_Butrague%C3%B1o_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "World Travel Tourism Council",
+   "date": "2015-04-16 09:49",
+   "object": "Emilio Butragueño 2015 (cropped)",
+   "desc": "WTTC Global Summit 2015",
+   "cats": [
+    "Emilio Butragueño",
+    "WTTC Global Summit 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emilio Butragueño"
+    ]
+   ],
+   "photoKey": "emiliobutragueno2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emilio Butragueño\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1123 x 1477: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.127,
+     "sharp": 460,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.52,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 260
+    },
+    "face": {
+     "x": 0.31193381547927856,
+     "y": 0.2020404040813446,
+     "w": 0.520492672920227,
+     "h": 0.39557507634162903,
+     "conf": 0.6746763586997986
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1123,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Emilio Butragueño, Institutional Relations Director, Real Madrid C.F. (16543792924).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emilio_Butrague%C3%B1o,_Institutional_Relations_Director,_Real_Madrid_C.F._(16543792924).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Emilio_Butrague%C3%B1o%2C_Institutional_Relations_Director%2C_Real_Madrid_C.F._%2816543792924%29.jpg/500px-Emilio_Butrague%C3%B1o%2C_Institutional_Relations_Director%2C_Real_Madrid_C.F._%2816543792924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2880,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Emilio_Butrague%C3%B1o%2C_Institutional_Relations_Director%2C_Real_Madrid_C.F._%2816543792924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "World Travel Tourism Council",
+   "date": "2015-04-16 09:48",
+   "object": "Emilio Butragueño, Institutional Relations Director, Real Madrid C.F. (16543792924)",
+   "desc": "WTTC Global Summit 2015 World Travel Tourism Council Flickr images",
+   "cats": [
+    "Emilio Butragueño",
+    "WTTC Global Summit 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emilio Butragueño"
+    ]
+   ],
+   "photoKey": "emiliobutraguenoinstitutionalrelationsdirectorrealmadridcf16543792924",
+   "photoNumber": "16543792924",
+   "passed": [
+    "in his own category \"Emilio Butragueño\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2880 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.627,
+     "sharp": 218,
+     "quality": null,
+     "lum": 101,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.518990159034729,
+     "y": 0.21290025115013123,
+     "w": 0.14232611656188965,
+     "h": 0.21357178688049316,
+     "conf": 0.7985873818397522
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Emilio Butragueño, Institutional Relations Director, Real Madrid C.F. (16978442738).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emilio_Butrague%C3%B1o,_Institutional_Relations_Director,_Real_Madrid_C.F._(16978442738).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Emilio_Butrague%C3%B1o%2C_Institutional_Relations_Director%2C_Real_Madrid_C.F._%2816978442738%29.jpg/500px-Emilio_Butrague%C3%B1o%2C_Institutional_Relations_Director%2C_Real_Madrid_C.F._%2816978442738%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2880,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Emilio_Butrague%C3%B1o%2C_Institutional_Relations_Director%2C_Real_Madrid_C.F._%2816978442738%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "World Travel Tourism Council",
+   "date": "2015-04-16 09:48",
+   "object": "Emilio Butragueño, Institutional Relations Director, Real Madrid C.F. (16978442738)",
+   "desc": "WTTC Global Summit 2015",
+   "cats": [
+    "Emilio Butragueño",
+    "People of Spain in 2015",
+    "WTTC Global Summit 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emilio Butragueño"
+    ]
+   ],
+   "photoKey": "emiliobutraguenoinstitutionalrelationsdirectorrealmadridcf16978442738",
+   "photoNumber": "16978442738",
+   "passed": [
+    "in his own category \"Emilio Butragueño\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2880 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 193,
+     "quality": null,
+     "lum": 101,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.5768600702285767,
+     "y": 0.18168652057647705,
+     "w": 0.1353750228881836,
+     "h": 0.20323964953422546,
+     "conf": 0.6017745137214661
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Emilio Butragueño, Institutional Relations Director, Real Madrid C.F. (16978671940).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emilio_Butrague%C3%B1o,_Institutional_Relations_Director,_Real_Madrid_C.F._(16978671940).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Emilio_Butrague%C3%B1o%2C_Institutional_Relations_Director%2C_Real_Madrid_C.F._%2816978671940%29.jpg/500px-Emilio_Butrague%C3%B1o%2C_Institutional_Relations_Director%2C_Real_Madrid_C.F._%2816978671940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2880,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Emilio_Butrague%C3%B1o%2C_Institutional_Relations_Director%2C_Real_Madrid_C.F._%2816978671940%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "World Travel Tourism Council",
+   "date": "2015-04-16 09:49",
+   "object": "Emilio Butragueño, Institutional Relations Director, Real Madrid C.F. (16978671940)",
+   "desc": "WTTC Global Summit 2015",
+   "cats": [
+    "Emilio Butragueño",
+    "People of Spain in 2015",
+    "WTTC Global Summit 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emilio Butragueño"
+    ]
+   ],
+   "photoKey": "emiliobutraguenoinstitutionalrelationsdirectorrealmadridcf16978671940",
+   "photoNumber": "16978671940",
+   "passed": [
+    "in his own category \"Emilio Butragueño\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2880 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.132,
+     "sharp": 395,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.25148141384124756,
+     "y": 0.16236332058906555,
+     "w": 0.2061946988105774,
+     "h": 0.3096129298210144,
+     "conf": 0.6676823496818542
+    },
+    "crop": {
+     "x": 0.0738,
+     "y": 0,
+     "s": 0.4909,
+     "side": 1414,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 27,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:23:02.400Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:20:12.150Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 0,
+  "best": "Emilio Butragueño 2015 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q41235 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "a scene, by its name": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:15:15.022Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"emilio butragueno\" filetype:bitmap filew:>499"
+  ],
+  "found": 32,
+  "removed": {
+   "a scene, by its name": 3,
+   "already in his list, or already set aside there": 14,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 14
+  },
+  "added": 0,
+  "at": "2026-12-05T01:30:01.420Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:05.075Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 22,
+  "removed": {
+   "a scene, by its name": 3,
+   "already in his lists": 14,
+   "dated outside his playing years ±1": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:03:17.906Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 5,
+  "removed": {
+   "his whole name is not in its file name": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:51.351Z"
+ }
+}

@@ -1,0 +1,777 @@
+{
+ "id": "Q296979",
+ "name": "Tim Krul",
+ "era": "stopped in 2015 or later",
+ "rank": 1529,
+ "category": "Tim Krul",
+ "categoriesOnRecord": [
+  "Tim Krul"
+ ],
+ "p18": [
+  "Tim Krul.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: a joining word": 17,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 12,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tim Krul"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (4).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (04).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (06).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (15).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (23).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (35).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Sheffield Wednesday, 23 September 2015 (30).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (04).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (05).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (11).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (17).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Watford, 19 September 2015 (23).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tim Krul (Professional Footballer & Investor) (54920951061) (cropped).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Tim Krul (Professional Footballer & Investor) (54920951061).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Tim Krul (Professional Footballer & Investor) (54921204814) (cropped).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Tim Krul (Professional Footballer & Investor) (54921204814).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Tim Krul (Professional Footballer & Investor) (54921256215).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Tim Krul 2015.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Dutch goalkeepers (15300666997).jpg",
+   "depicts: also in a category of another player (\"Jasper Cillessen\")",
+   ""
+  ],
+  [
+   "Dutch goalkeepers (15464121856).jpg",
+   "depicts: also in a category of another player (\"Jasper Cillessen\")",
+   ""
+  ],
+  [
+   "Norwich 2 Chelsea 3 (48617183506).jpg",
+   "depicts: also in a category of another player (\"Olivier Giroud in 2019\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tim Krul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Krul.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Tim_Krul.jpg/500px-Tim_Krul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 537,
+    "original": false
+   },
+   "original": {
+    "w": 2028,
+    "h": 2179,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Tim_Krul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Web Summit",
+   "date": "2025-11-13 11:10:17",
+   "object": "Tim Krul",
+   "desc": "Tim Krul in 2025",
+   "cats": [
+    "Tim Krul"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tim Krul"
+    ]
+   ],
+   "photoKey": "timkrul",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2028 x 2179: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.154,
+     "sharp": 2047,
+     "quality": null,
+     "lum": 92,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 170
+    },
+    "face": {
+     "x": 0.287560373544693,
+     "y": 0.13649512827396393,
+     "w": 0.3404621183872223,
+     "h": 0.31686651706695557,
+     "conf": 0.8551002740859985
+    },
+    "crop": {
+     "x": 0.1048,
+     "y": 0,
+     "s": 0.8106,
+     "side": 1644,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Tim Krul penalty (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Krul_penalty_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tim_Krul_penalty_%28cropped%29.jpg/500px-Tim_Krul_penalty_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 462,
+    "original": false
+   },
+   "original": {
+    "w": 758,
+    "h": 701,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Tim_Krul_penalty_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius",
+   "date": "2011-06-08 20:32:56",
+   "object": "Tim Krul penalty (cropped)",
+   "desc": "Tim Krul",
+   "cats": [
+    "Netherlands - Uruguay, 8 June 2011",
+    "Tim Krul"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Krul"
+    ]
+   ],
+   "photoKey": "timkrulpenalty",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Krul\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "758 x 701: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Tim Krul penalty.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Krul_penalty.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tim_Krul_penalty.jpg/500px-Tim_Krul_penalty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Tim_Krul_penalty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius",
+   "date": "2011-06-08 20:32:56",
+   "object": "Tim Krul penalty",
+   "desc": "Tim Krul",
+   "cats": [
+    "Netherlands - Uruguay, 8 June 2011",
+    "Tim Krul"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Krul"
+    ]
+   ],
+   "photoKey": "timkrulpenalty",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Krul\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "TimKrulMay 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TimKrulMay_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/TimKrulMay_2015.jpg/500px-TimKrulMay_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 383,
+    "original": false
+   },
+   "original": {
+    "w": 2430,
+    "h": 1860,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/TimKrulMay_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2015-05-16 17:07:32",
+   "object": "TimKrulMay 2015",
+   "desc": "Tim Krul playing at QPR may 2015",
+   "cats": [
+    "Number 1 on association football goalkeeper kits",
+    "Queens Park Rangers v Newcastle United, 16 May 2015",
+    "Tim Krul"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Krul"
+    ]
+   ],
+   "photoKey": "timkrulmay2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Krul\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2430 x 1860: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.247,
+     "sharp": 579,
+     "quality": null,
+     "lum": 141,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.52295982837677,
+     "y": 0.1786784827709198,
+     "w": 0.09088313579559326,
+     "h": 0.11864057183265686,
+     "conf": 0.8419783711433411
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Norwich 2 Chelsea 3 - Tim Krul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_-_Tim_Krul.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Norwich_2_Chelsea_3_-_Tim_Krul.jpg/500px-Norwich_2_Chelsea_3_-_Tim_Krul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1024,
+    "original": false
+   },
+   "original": {
+    "w": 937,
+    "h": 1919,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Norwich_2_Chelsea_3_-_Tim_Krul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 13:30",
+   "object": "Norwich 2 Chelsea 3 - Tim Krul",
+   "desc": "24.8.19",
+   "cats": [
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019",
+    "Tim Krul"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Krul"
+    ]
+   ],
+   "photoKey": "norwich2chelsea3timkrul",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Krul\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "937 x 1919: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.431,
+     "sharp": 68,
+     "quality": null,
+     "lum": 96,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.44379669427871704,
+     "y": 0.07637840509414673,
+     "w": 0.17066723108291626,
+     "h": 0.08335047960281372,
+     "conf": 0.806731104850769
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Timkrulvcardiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Timkrulvcardiff.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Timkrulvcardiff.jpg/500px-Timkrulvcardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 974,
+    "original": false
+   },
+   "original": {
+    "w": 530,
+    "h": 1032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Timkrulvcardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2012-08-11",
+   "object": "Timkrulvcardiff",
+   "desc": "Tim Krul v Cardiff",
+   "cats": [
+    "Tim Krul"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Krul"
+    ]
+   ],
+   "photoKey": "timkrulvcardiff",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Krul\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "530 x 1032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Dutch goalkeepers (15300666997) (Krul crop).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dutch_goalkeepers_(15300666997)_(Krul_crop).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Dutch_goalkeepers_%2815300666997%29_%28Krul_crop%29.jpg/500px-Dutch_goalkeepers_%2815300666997%29_%28Krul_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2304,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Dutch_goalkeepers_%2815300666997%29_%28Krul_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Kathi Rudminat",
+   "date": "2014-10-09 11:53:36",
+   "object": "Dutch goalkeepers (15300666997) (Krul crop)",
+   "desc": "Cropped version, Tim Krul.",
+   "cats": [
+    "Netherlands national football team training, 9 October 2014",
+    "Tim Krul"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Krul"
+    ]
+   ],
+   "photoKey": "dutchgoalkeepers15300666997krul",
+   "photoNumber": "15300666997",
+   "passed": [
+    "in his own category \"Tim Krul\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2304 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.067,
+     "sharp": 144,
+     "quality": null,
+     "lum": 144,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.3343294858932495,
+     "y": 0.1123858243227005,
+     "w": 0.17954885959625244,
+     "h": 0.1196870505809784,
+     "conf": 0.8602417707443237
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Norwich 2 Chelsea 3 (48617179776).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_(48617179776).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Norwich_2_Chelsea_3_%2848617179776%29.jpg/500px-Norwich_2_Chelsea_3_%2848617179776%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2399,
+    "h": 2399,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Norwich_2_Chelsea_3_%2848617179776%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 13:30",
+   "object": "Norwich 2 Chelsea 3 (48617179776)",
+   "desc": "24.8.19",
+   "cats": [
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019",
+    "Tim Krul"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwich2chelsea348617179776",
+   "photoNumber": "48617179776",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2399 x 2399: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:33:12.847Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q296979 filetype:bitmap filew:>499",
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "it depicts another player too": 3,
+   "also in another person's category": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T22:27:35.946Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:28:55.060Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 1,
+  "clean": 0,
+  "best": "Tim Krul.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tim krul\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 31,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 8,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:43:29.415Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:17.635Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 40,
+  "removed": {
+   "already in his lists": 31,
+   "also in another person's category": 8,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:08:57.951Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: smallFace, lookingDown": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:21.188Z"
+ }
+}

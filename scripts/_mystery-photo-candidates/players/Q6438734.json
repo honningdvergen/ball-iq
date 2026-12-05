@@ -1,0 +1,335 @@
+{
+ "id": "Q6438734",
+ "name": "Gastón Pereiro",
+ "era": "playing now",
+ "rank": 8418,
+ "category": "Gastón Pereiro",
+ "categoriesOnRecord": [
+  "Gastón Pereiro"
+ ],
+ "p18": [
+  "GastonPereiro2022.jpeg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gastón Pereiro"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "GastonPeirero.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GastonPeirero.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/GastonPeirero.jpg/500px-GastonPeirero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 480,
+    "original": false
+   },
+   "original": {
+    "w": 1158,
+    "h": 1112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/GastonPeirero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Valvenoorth",
+   "date": "2015-10-04",
+   "object": "GastonPeirero",
+   "desc": "Pereiro. Football player. PSV Eindhoven",
+   "cats": [
+    "Gastón Pereiro",
+    "Sportspeople from Uruguay in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gastonpeirero",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1158 x 1112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.086,
+     "sharp": 1094,
+     "quality": null,
+     "lum": 133,
+     "faceShare": 0.508,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 244
+    },
+    "face": {
+     "x": 0.2766071557998657,
+     "y": 0.36704981327056885,
+     "w": 0.4874855875968933,
+     "h": 0.5078004598617554,
+     "conf": 0.8326868414878845
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9603,
+     "side": 1112,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "BolognaCagliari CoppaItalia2223 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BolognaCagliari_CoppaItalia2223_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/BolognaCagliari_CoppaItalia2223_2.jpg/500px-BolognaCagliari_CoppaItalia2223_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 890,
+    "original": false
+   },
+   "original": {
+    "w": 1150,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/BolognaCagliari_CoppaItalia2223_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sandrino 14",
+   "date": "2022-10-20",
+   "object": "BolognaCagliari CoppaItalia2223 2",
+   "desc": "Riscaldamento del Cagliari Calcio nell'incontro di Coppa Italia contro il Bologna allo Stadio Dall'Ara (20/10/2022)",
+   "cats": [
+    "Elio Capradossi",
+    "Gastón Pereiro",
+    "Nunzio Lella"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bolognacagliaricoppaitalia22232",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1150 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Wiki-GastonPereiro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wiki-GastonPereiro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Wiki-GastonPereiro.jpg/500px-Wiki-GastonPereiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 504,
+    "original": false
+   },
+   "original": {
+    "w": 1016,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wiki-GastonPereiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Valvenoorth",
+   "date": "2015-10-04",
+   "object": "Wiki-GastonPereiro",
+   "desc": "Pereiro Uruguay Football Nacional PSV Eindhoven",
+   "cats": [
+    "Gastón Pereiro",
+    "Sportspeople from Uruguay in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "wikigastonpereiro",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1016 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 617,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.551,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 275
+    },
+    "face": {
+     "x": 0.18747565150260925,
+     "y": 0.36866429448127747,
+     "w": 0.5507919788360596,
+     "h": 0.5464376211166382,
+     "conf": 0.840553343296051
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0078,
+     "s": 1,
+     "side": 1016,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:42:58.120Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gaston pereiro\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 4,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:27:27.177Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:43:15.372Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 5,
+   "face: lookingDown": 1,
+   "face: smallFace, lookingDown": 1,
+   "face: offCentre, lookingDown": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:25:08.887Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "BolognaCagliari CoppaItalia2223 3.jpg",
+   "depicts: also in a category of another player (\"Gianluca Lapadula\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6438734 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "also in another person's category": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T23:20:44.246Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:50:23.706Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "GastonPeirero.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

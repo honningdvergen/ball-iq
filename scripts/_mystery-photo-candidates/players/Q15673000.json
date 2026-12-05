@@ -1,0 +1,451 @@
+{
+ "id": "Q15673000",
+ "name": "Sergej Milinković-Savić",
+ "era": "playing now",
+ "rank": 1490,
+ "category": "Sergej Milinković-Savić",
+ "categoriesOnRecord": [
+  "Sergej Milinković-Savić"
+ ],
+ "p18": [
+  "Ser-Swi (40).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 18,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 5,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sergej Milinković-Savić"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 011.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 014.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 034.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 049.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 059.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Coutinho and Sergej Milinković-Savić (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 025.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 030.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 054.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 064.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 069.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 076.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 099.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 100.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 109.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 110.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 118.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ser-Swi (15).jpg",
+   "its text names another player",
+   "\"stephan lichtsteiner\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ser-Swi (40).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ser-Swi_(40).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ser-Swi_%2840%29.jpg/500px-Ser-Swi_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 649,
+    "original": false
+   },
+   "original": {
+    "w": 673,
+    "h": 874,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ser-Swi_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "Taken on 24 June 2018, 00:45:58",
+   "object": "Ser-Swi (40)",
+   "desc": "Sergej Milinković-Savić",
+   "cats": [
+    "2018 FIFA World Cup Match 26, Serbia v Switzerland",
+    "Sergej Milinković-Savić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sergej Milinković-Savić"
+    ]
+   ],
+   "photoKey": "serswi40",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "673 x 874: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.012,
+     "sharp": 4900,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.3802999258041382,
+     "y": 0.16067060828208923,
+     "w": 0.29043030738830566,
+     "h": 0.22375154495239258,
+     "conf": 0.918652355670929
+    },
+    "crop": {
+     "x": 0.1783,
+     "y": 0,
+     "s": 0.6915,
+     "side": 465,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 71,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Milinković-Savić 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milinkovi%C4%87-Savi%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Milinkovi%C4%87-Savi%C4%87_2018.jpg/500px-Milinkovi%C4%87-Savi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 647,
+    "h": 905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Milinkovi%C4%87-Savi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2018-06-23",
+   "object": "Milinković-Savić 2018",
+   "desc": "Serbian footballer Sergej Milinković-Savić on 22 June 2018, during the 2018 FIFA World Cup group stage match between Serbia and Switzerland.",
+   "cats": [
+    "Sergej Milinković-Savić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergej Milinković-Savić"
+    ]
+   ],
+   "photoKey": "milinkovicsavic2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergej Milinković-Savić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "647 x 905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.013,
+     "sharp": 5010,
+     "quality": null,
+     "lum": 157,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 149
+    },
+    "face": {
+     "x": 0.3716946244239807,
+     "y": 0.15830734372138977,
+     "w": 0.2976241111755371,
+     "h": 0.2128508985042572,
+     "conf": 0.8644014596939087
+    },
+    "crop": {
+     "x": 0.1652,
+     "y": 0,
+     "s": 0.7086,
+     "side": 458,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 70,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ser-Swi (38).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ser-Swi_(38).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ser-Swi_%2838%29.jpg/500px-Ser-Swi_%2838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 733,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ser-Swi_%2838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "Taken on 24 June 2018, 00:44:10",
+   "object": "Ser-Swi (38)",
+   "desc": "Sergej Milinković-Savić",
+   "cats": [
+    "2018 FIFA World Cup Match 26, Serbia v Switzerland",
+    "Sergej Milinković-Savić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergej Milinković-Savić"
+    ]
+   ],
+   "photoKey": "serswi38",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergej Milinković-Savić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "733 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.207,
+     "sharp": 711,
+     "quality": null,
+     "lum": 137,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.1830211579799652,
+     "y": 0.08811529725790024,
+     "w": 0.13555938005447388,
+     "h": 0.09938468784093857,
+     "conf": 0.8243871331214905
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:30:26.642Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:32:06.139Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "Ser-Swi (40).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15673000 filetype:bitmap filew:>499",
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "it depicts another player too": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T22:24:29.276Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sergej milinkovic savic\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:40:33.425Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:03.487Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 31,
+  "removed": {
+   "already in his lists": 22,
+   "under 400 px, or very wide": 4,
+   "also in another person's category": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:06:55.927Z",
+  "sharpFloor": 600
+ }
+}

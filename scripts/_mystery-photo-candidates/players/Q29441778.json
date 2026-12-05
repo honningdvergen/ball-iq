@@ -1,0 +1,107 @@
+{
+ "id": "Q29441778",
+ "name": "Noa Lang",
+ "era": "playing now",
+ "rank": 3768,
+ "category": "Noa Lang",
+ "categoriesOnRecord": [
+  "Noa Lang"
+ ],
+ "p18": [
+  "Austria U-18 vs. Netherlands U-18 2017-03-23 (094).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Noa Lang"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (008).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Austria U-18 vs. Netherlands U-18 2017-03-23 (094).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:27:37.483Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:24:18.167Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"noa lang\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "not a picture": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:58:49.648Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:19.270Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q29441778 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:12:49.251Z"
+ }
+}

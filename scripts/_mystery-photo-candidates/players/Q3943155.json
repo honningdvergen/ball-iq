@@ -1,0 +1,157 @@
+{
+ "id": "Q3943155",
+ "name": "Ryōta Ōshima",
+ "era": "playing now",
+ "rank": 798,
+ "category": "Ryota Oshima",
+ "categoriesOnRecord": [
+  "Ryota Oshima"
+ ],
+ "p18": [
+  "Ryota Ohshima.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 12,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryota Oshima"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ryota Oshima 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryota_Oshima_2023.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ryota_Oshima_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 433,
+    "h": 722,
+    "original": true
+   },
+   "original": {
+    "w": 433,
+    "h": 722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ryota_Oshima_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2023-12-09 17:36:14",
+   "object": "Ryota Oshima 2023",
+   "desc": "2023年12月9日、東京都新宿区の国立競技場で行われた、天皇杯 JFA 第103回全日本サッカー選手権大会の決勝戦、 川崎フロンターレ 対 柏レイソル の試合。表彰式を終えて川崎フロンターレサポーターに挨拶をする川崎フロンターレの選手の面々。",
+   "cats": [
+    "Kawasaki Frontale v Kashiwa Reysol, 9 December 2023",
+    "Ryota Oshima"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryota Oshima"
+    ]
+   ],
+   "photoKey": "ryotaoshima2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryota Oshima\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "433 x 722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:57:09.241Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:12:19.447Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3943155 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:38:08.621Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ryota oshima\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 12
+  },
+  "added": 0,
+  "at": "2026-12-05T00:56:26.974Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:30.609Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 12,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:40:19.598Z",
+  "sharpFloor": 600
+ }
+}

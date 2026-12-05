@@ -1,0 +1,176 @@
+{
+ "id": "Q733575",
+ "name": "Daisuke Sakata",
+ "era": "everyone else",
+ "rank": 993,
+ "category": "Daisuke Sakata",
+ "categoriesOnRecord": [
+  "Daisuke Sakata"
+ ],
+ "p18": [
+  "Daisuke Sakata 2011.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daisuke Sakata"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daisuke Sakata 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daisuke_Sakata_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Daisuke_Sakata_2011.jpg/500px-Daisuke_Sakata_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 514,
+    "h": 642,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Daisuke_Sakata_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy",
+   "date": "2011-11-26",
+   "object": "Daisuke Sakata 2011",
+   "desc": "en:Daisuke Sakata from en:FC Tokyo",
+   "cats": [
+    "Daisuke Sakata"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Daisuke Sakata"
+    ]
+   ],
+   "photoKey": "daisukesakata2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "514 x 642: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 623,
+     "quality": null,
+     "lum": 212,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 201
+    },
+    "face": {
+     "x": 0.2921375036239624,
+     "y": 0.1608971506357193,
+     "w": 0.40184056758880615,
+     "h": 0.32147908210754395,
+     "conf": 0.8567734360694885
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9568,
+     "side": 492,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:08:59.938Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:55:33.700Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Daisuke Sakata 2011.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q733575 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:54:10.833Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daisuke sakata\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:11:14.319Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:24.291Z"
+ }
+}

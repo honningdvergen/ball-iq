@@ -1,0 +1,322 @@
+{
+ "id": "Q436230",
+ "name": "Lucas Biglia",
+ "era": "stopped in 2015 or later",
+ "rank": 978,
+ "category": "Lucas Biglia",
+ "categoriesOnRecord": [
+  "Lucas Biglia"
+ ],
+ "p18": [
+  "Lucas Biglia.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 18,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lucas Biglia"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (12).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 06.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 15.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 17.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 18.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 8.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (15).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (20) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (20).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (22).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 07.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 18.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lucas Biglia – Portugal vs. Argentina, 9th February 2011 (1) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Lucas Biglia – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Test vs Anderlecht.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Testspiel vs Anderlecht3.JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Argentina NT team line-up against Uruguay.jpg",
+   "its text names another player",
+   "\"jose maria basanta\""
+  ],
+  [
+   "Jakob Jantscher64.JPG",
+   "depicts: also in a category of another player (\"Jakob Jantscher in 2012\")",
+   ""
+  ],
+  [
+   "Testspiel24.JPG",
+   "depicts: also in a category of another player (\"Andreas Ulmer in 2012\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lucas Biglia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Biglia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Lucas_Biglia.jpg/500px-Lucas_Biglia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 764,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 788,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Lucas_Biglia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-16 15:52:43",
+   "object": "Lucas Biglia",
+   "desc": "Месси и Ко не смогли обыграть неуступчивых исландцев",
+   "cats": [
+    "2018 FIFA World Cup Match 7, Argentina v Iceland",
+    "Lucas Biglia"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lucas Biglia"
+    ]
+   ],
+   "photoKey": "lucasbiglia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "516 x 788: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 74,
+     "quality": null,
+     "lum": 84,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 74
+    },
+    "face": {
+     "x": 0.44314515590667725,
+     "y": 0.07153572142124176,
+     "w": 0.14858639240264893,
+     "h": 0.09724351763725281,
+     "conf": 0.7522265911102295
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:08:37.987Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:55:07.750Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q436230 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "it depicts another player too": 7,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:53:29.717Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lucas biglia\" filetype:bitmap filew:>499"
+  ],
+  "found": 42,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "file name: another player's whole name": 3,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 3,
+   "outside his category: his whole name not in its file name or title": 11
+  },
+  "added": 0,
+  "at": "2026-12-05T01:10:45.070Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:21.627Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 32,
+  "removed": {
+   "already in his lists": 23,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:53:37.787Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:59.265Z"
+ }
+}

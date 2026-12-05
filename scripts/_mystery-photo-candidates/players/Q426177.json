@@ -1,0 +1,262 @@
+{
+ "id": "Q426177",
+ "name": "Alex Brosque",
+ "era": "everyone else",
+ "rank": 1831,
+ "category": "Alex Brosque",
+ "categoriesOnRecord": [
+  "Alex Brosque"
+ ],
+ "p18": [
+  "Alex Brosque-27.04.09.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alex Brosque"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex Brosque-27.04.09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Brosque-27.04.09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alex_Brosque-27.04.09.jpg/500px-Alex_Brosque-27.04.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 873,
+    "original": false
+   },
+   "original": {
+    "w": 2142,
+    "h": 3742,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Alex_Brosque-27.04.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2009-04-27",
+   "object": "Alex Brosque-27.04.09",
+   "desc": "Alex Brosque at 2009-2010 pre-season training with Sydney FC.",
+   "cats": [
+    "Alex Brosque"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alex Brosque"
+    ]
+   ],
+   "photoKey": "alexbrosque270409",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2142 x 3742: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.053,
+     "sharp": 2232,
+     "quality": null,
+     "lum": 85,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 160
+    },
+    "face": {
+     "x": 0.36236900091171265,
+     "y": 0.14124631881713867,
+     "w": 0.32024890184402466,
+     "h": 0.18347150087356567,
+     "conf": 0.8419157862663269
+    },
+    "crop": {
+     "x": 0.1202,
+     "y": 0,
+     "s": 0.7625,
+     "side": 1633,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Alex Brosque.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Brosque.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Alex_Brosque.jpg/500px-Alex_Brosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 562,
+    "original": false
+   },
+   "original": {
+    "w": 890,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Alex_Brosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "1 November 2008, 06:09:40 (according to ",
+   "object": "Alex Brosque",
+   "desc": "Alex Brosque playing for Sydney FC against the Central Coast Mariners in Round 10 of the 08/09 A-League.",
+   "cats": [
+    "Alex Brosque"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Brosque"
+    ]
+   ],
+   "photoKey": "alexbrosque",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Brosque\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "890 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.125,
+     "sharp": 310,
+     "quality": null,
+     "lum": 144,
+     "faceShare": 0.419,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.5214471817016602,
+     "y": 0.10047578811645508,
+     "w": 0.1040884256362915,
+     "h": 0.09261323511600494,
+     "conf": 0.9229458570480347
+    },
+    "crop": {
+     "x": 0.4344,
+     "y": 0.0249,
+     "s": 0.2478,
+     "side": 221,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 15,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:50:44.893Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:49:53.940Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 0,
+  "best": "Alex Brosque-27.04.09.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q426177 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:50:05.205Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alex brosque\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:09:19.891Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:56.316Z"
+ }
+}

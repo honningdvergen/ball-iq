@@ -1,0 +1,316 @@
+{
+ "id": "Q213011",
+ "name": "Aleksei Berezutski",
+ "era": "everyone else",
+ "rank": 1649,
+ "category": "Alexei Berezutsky",
+ "categoriesOnRecord": [
+  "Alexei Berezutsky"
+ ],
+ "p18": [
+  "Din-CSka2015 (11).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 2,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alexei Berezutsky"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Din-CSka2015 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Din-CSka2015_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Din-CSka2015_%2811%29.jpg/500px-Din-CSka2015_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Din-CSka2015_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-10-08 22:15:14",
+   "object": "Din-CSka2015 (11)",
+   "desc": "Alexei Berezutsky",
+   "cats": [
+    "Alexei Berezutsky"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alexei Berezutsky"
+    ]
+   ],
+   "photoKey": "dincska201511",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "533 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Aleksei Berezutski 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Berezutski_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Aleksei_Berezutski_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 477,
+    "h": 916,
+    "original": true
+   },
+   "original": {
+    "w": 477,
+    "h": 916,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Aleksei_Berezutski_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-08-08",
+   "object": "Aleksei Berezutski 2021",
+   "desc": "Aleksei Berezutski coaching PFC CSKA Moscow in a game against FC Dynamo Moscow.",
+   "cats": [
+    "Alexei Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexei Berezutsky"
+    ]
+   ],
+   "photoKey": "alekseiberezutski2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexei Berezutsky\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "477 x 916: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Aleksei Berezutski 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksei_Berezutski_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Aleksei_Berezutski_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 463,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 463,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Aleksei_Berezutski_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владимир Майоров/Vladimir Maiorov/Władimir Majorow",
+   "date": "2011-11-10",
+   "object": "Aleksei Berezutski 2011",
+   "desc": "Russian football player Aleksei Berezutski during match against Andorra",
+   "cats": [
+    "Alexei Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexei Berezutsky"
+    ]
+   ],
+   "photoKey": "alekseiberezutski2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexei Berezutsky\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "463 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Alexey Berezutskiy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexey_Berezutskiy.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Alexey_Berezutskiy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 406,
+    "h": 549,
+    "original": true
+   },
+   "original": {
+    "w": 406,
+    "h": 549,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Alexey_Berezutskiy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-04-25",
+   "object": "Alexey Berezutskiy",
+   "desc": "Aleksei Berezutski coaching PFC CSKA Moscow in a game against FC Dynamo Moscow.",
+   "cats": [
+    "Alexei Berezutsky"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexei Berezutsky"
+    ]
+   ],
+   "photoKey": "alexeyberezutskiy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexei Berezutsky\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "406 x 549: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:39:14.824Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:31:36.627Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q213011 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:35:17.975Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aleksei berezutski\" filetype:bitmap filew:>499",
+   "\"alexei berezutsky\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:50:49.449Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:44.110Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 4,
+   "licence or author": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:12:03.999Z",
+  "sharpFloor": 300
+ }
+}

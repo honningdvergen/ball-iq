@@ -1,0 +1,257 @@
+{
+ "id": "Q641387",
+ "name": "Raúl de Tomás",
+ "era": "playing now",
+ "rank": 5274,
+ "category": "Raúl de Tomás",
+ "categoriesOnRecord": [
+  "Raúl de Tomás"
+ ],
+ "p18": [
+  "Raul de Tomas 2019.png"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Raúl de Tomás"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Diego Llorente (dorsal 2).png",
+   "another player's whole name",
+   "diego llorente"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Raul de Tomas 2019.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Raul_de_Tomas_2019.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Raul_de_Tomas_2019.png/500px-Raul_de_Tomas_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 600,
+    "original": false
+   },
+   "original": {
+    "w": 761,
+    "h": 913,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Raul_de_Tomas_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Sport Lisboa e Benfica",
+   "date": "2019-07-03",
+   "object": "Raul de Tomas 2019",
+   "desc": "Raul de Tomas in interview with Benfica club media",
+   "cats": [
+    "Raúl de Tomás"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Raúl de Tomás"
+    ]
+   ],
+   "photoKey": "rauldetomas2019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "761 x 913: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 20,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.192,
+     "sharp": 212,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.466,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 233
+    },
+    "face": {
+     "x": 0.3051261305809021,
+     "y": 0.19789300858974457,
+     "w": 0.46575355529785156,
+     "h": 0.3881635069847107,
+     "conf": 0.8538353443145752
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 761,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 36,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Real Valladolid - Rayo Vallecano 2019-01-05 7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Valladolid_-_Rayo_Vallecano_2019-01-05_7.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Real_Valladolid_-_Rayo_Vallecano_2019-01-05_7.jpg/500px-Real_Valladolid_-_Rayo_Vallecano_2019-01-05_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 391,
+    "original": false
+   },
+   "original": {
+    "w": 940,
+    "h": 735,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Real_Valladolid_-_Rayo_Vallecano_2019-01-05_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "www.realvalladolid.es",
+   "date": "2019-01-05",
+   "object": "Real Valladolid - Rayo Vallecano 2019-01-05 7",
+   "desc": "Real Valladolid - Rayo Vallecano, 18th fixture of the 2018-19 La Liga, January 5, 2019.",
+   "cats": [
+    "Miguel Alfonso Herrero",
+    "Nacho Martínez García",
+    "Raúl de Tomás",
+    "Real Valladolid-Rayo Vallecano, 2019-01-05"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realvalladolidrayovallecano201901057",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "940 x 735: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:55:30.807Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"raul de tomas\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:25:06.995Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:16.155Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 2,
+   "under 400 px, or very wide": 1,
+   "face: no face": 3
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:50:26.425Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q641387 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:56:37.192Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:38:58.976Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Raul de Tomas 2019.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

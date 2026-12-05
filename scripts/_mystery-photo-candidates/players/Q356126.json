@@ -1,0 +1,1561 @@
+{
+ "id": "Q356126",
+ "name": "Gerard Deulofeu",
+ "era": "playing now",
+ "rank": 1693,
+ "category": "Gerard Deulofeu",
+ "categoriesOnRecord": [
+  "Gerard Deulofeu"
+ ],
+ "p18": [
+  "Deulofeu Wikipedia Udinese (cropped).JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 8,
+  "file name: a joining word": 10,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gerard Deulofeu"
+   ],
+   "files": 39,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "Barça - Napoli - 20140806 - 37.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 38.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 39.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 40.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 41.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 42.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 43.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Deulofeu, Jese, Osede, Ramalho, Suso.jpg",
+   "another player's last name",
+   "ramalho"
+  ],
+  [
+   "Gerard Deulofeu and João Cancelo.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jesé Rodríguez and Gerard Deloufeu.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jesé Rodríguez and Gerard Deulofeu (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jesé Rodríguez and Gerard Deulofeu.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "João Cancelo and Gerard Deulofeu (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "João Cancelo and Gerard Deulofeu (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "João Cancelo and Gerard Deulofeu.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain U-19 players vs France U-19 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spain U-19 players vs France U-19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spain U-19 squad vs Portugal.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Deulofeu Wikipedia Udinese (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Deulofeu_Wikipedia_Udinese_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Deulofeu_Wikipedia_Udinese_%28cropped%29.JPG/500px-Deulofeu_Wikipedia_Udinese_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Deulofeu_Wikipedia_Udinese_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Mech867 Derivative work: Danyele",
+   "date": "2023-07-13",
+   "object": "Deulofeu Wikipedia Udinese (cropped)",
+   "desc": "Il calciatore spagnolo Gerard Deulofeu in conferenza stampa all'Udinese Calcio nel precampionato 2023-24.",
+   "cats": [
+    "Gerard Deulofeu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "deulofeuwikipediaudinese",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1280 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.185,
+     "sharp": 305,
+     "quality": null,
+     "lum": 165,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 351
+    },
+    "face": {
+     "x": 0.28334033489227295,
+     "y": 0.26701343059539795,
+     "w": 0.7028746008872986,
+     "h": 0.49991148710250854,
+     "conf": 0.7163876295089722
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gerard Deulofeu (10) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(10)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Gerard_Deulofeu_%2810%29_%28cropped%29.jpg/500px-Gerard_Deulofeu_%2810%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 659,
+    "original": false
+   },
+   "original": {
+    "w": 1985,
+    "h": 2615,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Gerard_Deulofeu_%2810%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Original: Catherine Kõrtsmik from Tallinn, Estonia / Derivative work: Danyele",
+   "date": "2012-07-06 21:52",
+   "object": "Gerard Deulofeu (10) (cropped)",
+   "desc": "U-19 Portugal vs Spain: Spanish footballer Gerard Deulofeu.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1985 x 2615: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.169,
+     "sharp": 458,
+     "quality": null,
+     "lum": 132,
+     "faceShare": 0.584,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 292
+    },
+    "face": {
+     "x": 0.30229946970939636,
+     "y": 0.2728036940097809,
+     "w": 0.5843949317932129,
+     "h": 0.44335266947746277,
+     "conf": 0.8672323822975159
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0595,
+     "s": 1,
+     "side": 1985,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 42,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Gerard Deulofeu (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gerard_Deulofeu_%28cropped%29.jpg/500px-Gerard_Deulofeu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 597,
+    "original": false
+   },
+   "original": {
+    "w": 1052,
+    "h": 1256,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Gerard_Deulofeu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:04",
+   "object": "Gerard Deulofeu (cropped)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Men of Spain in 2012",
+    "Number 17 on association football kits",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1052 x 1256: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.383,
+     "sharp": 914,
+     "quality": null,
+     "lum": 117,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.4917343258857727,
+     "y": 0.12078942358493805,
+     "w": 0.17727267742156982,
+     "h": 0.14841584861278534,
+     "conf": 0.8562664985656738
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "2012 2013 - Gerard Deulofeu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Gerard_Deulofeu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2012_2013_-_Gerard_Deulofeu.jpg/500px-2012_2013_-_Gerard_Deulofeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 4320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/2012_2013_-_Gerard_Deulofeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Castroquini",
+   "date": "2012-11-25 11:57:00",
+   "object": "2012 2013 - Gerard Deulofeu",
+   "desc": "Foto realizada por Javier Segura (@castroquini en Twitter)",
+   "cats": [
+    "Gerard Deulofeu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "20122013gerarddeulofeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3240 x 4320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.112,
+     "sharp": 150,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.47217631340026855,
+     "y": 0.09715060144662857,
+     "w": 0.11601704359054565,
+     "h": 0.0869956687092781,
+     "conf": 0.879504919052124
+    },
+    "crop": {
+     "x": 0.3726,
+     "y": 0.0262,
+     "s": 0.2762,
+     "side": 895,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 20,
+    "rank": 4
+   }
+  },
+  {
+   "order": 5,
+   "file": "Gerard Deulofeu (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Gerard_Deulofeu_%281%29.jpg/500px-Gerard_Deulofeu_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 938,
+    "original": false
+   },
+   "original": {
+    "w": 1044,
+    "h": 1959,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Gerard_Deulofeu_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:05",
+   "object": "Gerard Deulofeu (1)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Men of Spain in 2012",
+    "Number 17 on association football kits",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1044 x 1959: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -23,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.142,
+     "sharp": 238,
+     "quality": null,
+     "lum": 108,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.3601001501083374,
+     "y": 0.09216180443763733,
+     "w": 0.17602354288101196,
+     "h": 0.0937969982624054,
+     "conf": 0.8238127827644348
+    },
+    "crop": {
+     "x": 0.2736,
+     "y": 0.0157,
+     "s": 0.4191,
+     "side": 438,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 23,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Gerard Deulofeu - Spain U-19 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_-_Spain_U-19_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Gerard_Deulofeu_-_Spain_U-19_2012.jpg/500px-Gerard_Deulofeu_-_Spain_U-19_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 550,
+    "original": false
+   },
+   "original": {
+    "w": 798,
+    "h": 878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Gerard_Deulofeu_-_Spain_U-19_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 19:57:04",
+   "object": "Gerard Deulofeu - Spain U-19 2012",
+   "desc": "Gerard Deulofeu avec l'équipe d'Espagne de football des moins de 19 ans en 2012.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Number 17 on association football kits",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeuspainu192012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "798 x 878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "2012 2013 - Gerard Deulofeu - Flickr - Castroquini-FCB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Gerard_Deulofeu_-_Flickr_-_Castroquini-FCB.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2012_2013_-_Gerard_Deulofeu_-_Flickr_-_Castroquini-FCB.jpg/500px-2012_2013_-_Gerard_Deulofeu_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/2012_2013_-_Gerard_Deulofeu_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-25 11:57",
+   "object": "2012 2013 - Gerard Deulofeu - Flickr - Castroquini-FCB",
+   "desc": "Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Gerard Deulofeu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "20122013gerarddeulofeuflickrcastroquinifcb",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 157,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.47207123041152954,
+     "y": 0.09645794332027435,
+     "w": 0.11679953336715698,
+     "h": 0.0875818133354187,
+     "conf": 0.8685494661331177
+    },
+    "crop": {
+     "x": 0.3723,
+     "y": 0.025,
+     "s": 0.2781,
+     "side": 427,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 13,
+    "rank": 5
+   }
+  },
+  {
+   "order": 8,
+   "file": "Deulofeu Wikipedia Udinese.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Deulofeu_Wikipedia_Udinese.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Deulofeu_Wikipedia_Udinese.JPG/500px-Deulofeu_Wikipedia_Udinese.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4272,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Deulofeu_Wikipedia_Udinese.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mech867",
+   "date": "13.07.2023",
+   "object": "Deulofeu Wikipedia Udinese",
+   "desc": "Gerard Deulofeu nel 2023, ai tempi dell'Udinese",
+   "cats": [
+    "Gerard Deulofeu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "deulofeuwikipediaudinese",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4272 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.212,
+     "sharp": 369,
+     "quality": null,
+     "lum": 142,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.489641934633255,
+     "y": 0.2599991261959076,
+     "w": 0.21318396925926208,
+     "h": 0.320224791765213,
+     "conf": 0.9223008155822754
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Gerard Deulofeu (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gerard_Deulofeu_%282%29.jpg/500px-Gerard_Deulofeu_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1538,
+    "h": 2309,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Gerard_Deulofeu_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:06",
+   "object": "Gerard Deulofeu (2)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1538 x 2309: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 110,
+     "quality": null,
+     "lum": 113,
+     "pitch": 33,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.4739890992641449,
+     "y": 0.09690918028354645,
+     "w": 0.1540175974369049,
+     "h": 0.10256017744541168,
+     "conf": 0.7758718729019165
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Gerard Deulofeu (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Gerard_Deulofeu_%283%29.jpg/500px-Gerard_Deulofeu_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1328,
+    "h": 1992,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gerard_Deulofeu_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:06",
+   "object": "Gerard Deulofeu (3)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1328 x 1992: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Gerard Deulofeu (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gerard_Deulofeu_%285%29.jpg/500px-Gerard_Deulofeu_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2675,
+    "h": 4010,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Gerard_Deulofeu_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:06",
+   "object": "Gerard Deulofeu (5)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Number 17 on association football kits",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2675 x 4010: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.482,
+     "sharp": 56,
+     "quality": null,
+     "lum": 79,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.33740782737731934,
+     "y": 0.07465669512748718,
+     "w": 0.14174312353134155,
+     "h": 0.0945138931274414,
+     "conf": 0.730778157711029
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Gerard Deulofeu (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Gerard_Deulofeu_%286%29.jpg/500px-Gerard_Deulofeu_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 1493,
+    "h": 2244,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Gerard_Deulofeu_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:13",
+   "object": "Gerard Deulofeu (6)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Men of Spain in 2012",
+    "Number 17 on association football kits",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1493 x 2244: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -50,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.371,
+     "sharp": 271,
+     "quality": null,
+     "lum": 113,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.456246942281723,
+     "y": 0.09962952882051468,
+     "w": 0.15056112408638,
+     "h": 0.1001121923327446,
+     "conf": 0.679442286491394
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Gerard Deulofeu (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Gerard_Deulofeu_%288%29.jpg/500px-Gerard_Deulofeu_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2108,
+    "h": 3162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Gerard_Deulofeu_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 21:10",
+   "object": "Gerard Deulofeu (8)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2108 x 3162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.274,
+     "sharp": 99,
+     "quality": null,
+     "lum": 122,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.6659733653068542,
+     "y": 0.21991655230522156,
+     "w": 0.10499459505081177,
+     "h": 0.06999808549880981,
+     "conf": 0.6659861207008362
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Gerard Deulofeu (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gerard_Deulofeu_%289%29.jpg/500px-Gerard_Deulofeu_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2018,
+    "h": 3028,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Gerard_Deulofeu_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 21:10",
+   "object": "Gerard Deulofeu (9)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2018 x 3028: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Gerard Deulofeu (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Gerard_Deulofeu_%2810%29.jpg/500px-Gerard_Deulofeu_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4752,
+    "h": 3168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Gerard_Deulofeu_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 21:52",
+   "object": "Gerard Deulofeu (10)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4752 x 3168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.169,
+     "sharp": 473,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 112
+    },
+    "face": {
+     "x": 0.4655936658382416,
+     "y": 0.24364832043647766,
+     "w": 0.2240510880947113,
+     "h": 0.336471289396286,
+     "conf": 0.7981393337249756
+    },
+    "crop": {
+     "x": 0.2644,
+     "y": 0,
+     "s": 0.5335,
+     "side": 2535,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 2
+   }
+  },
+  {
+   "order": 16,
+   "file": "Gerard Deulofeu (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Gerard_Deulofeu_%284%29.jpg/500px-Gerard_Deulofeu_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3871,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Gerard_Deulofeu_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:06",
+   "object": "Gerard Deulofeu (4)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3871 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.394,
+     "sharp": 34,
+     "quality": null,
+     "lum": 84,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.05278833210468292,
+     "y": 0.053724586963653564,
+     "w": 0.06137031316757202,
+     "h": 0.0921245813369751,
+     "conf": 0.8011680841445923
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Gerard Deulofeu (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Gerard_Deulofeu_%287%29.jpg/500px-Gerard_Deulofeu_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 3581,
+    "h": 2390,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Gerard_Deulofeu_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:16",
+   "object": "Gerard Deulofeu (7)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3581 x 2390: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "Gerard Deulofeu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerard_Deulofeu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Gerard_Deulofeu.jpg/500px-Gerard_Deulofeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3107,
+    "h": 2072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Gerard_Deulofeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:04",
+   "object": "Gerard Deulofeu",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerard Deulofeu"
+    ]
+   ],
+   "photoKey": "gerarddeulofeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerard Deulofeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3107 x 2072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.325,
+     "sharp": 52,
+     "quality": null,
+     "lum": 101,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.5944150686264038,
+     "y": 0.10818156599998474,
+     "w": 0.06161785125732422,
+     "h": 0.09251287579536438,
+     "conf": 0.7861081957817078
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Deulofeu Spain U-19 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Deulofeu_Spain_U-19_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Deulofeu_Spain_U-19_%281%29.jpg/500px-Deulofeu_Spain_U-19_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1852,
+    "h": 2780,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Deulofeu_Spain_U-19_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:03",
+   "object": "Deulofeu Spain U-19 (1)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Gerard Deulofeu",
+    "Number 17 on association football kits",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "deulofeuspainu191",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1852 x 2780: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 123,
+     "quality": null,
+     "lum": 105,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.29557761549949646,
+     "y": 0.06808506697416306,
+     "w": 0.11304497718811035,
+     "h": 0.07527437061071396,
+     "conf": 0.7043377757072449
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 18,
+ "at": "2026-12-04T16:42:20.860Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q356126 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 13
+  },
+  "added": 1,
+  "at": "2026-12-04T22:38:35.994Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:33:13.272Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 19,
+  "pass": 5,
+  "clean": 1,
+  "best": "Gerard Deulofeu (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gerard deulofeu\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 37,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:56:20.578Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:55.872Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "already in his lists": 37,
+   "its text names another player": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:14:14.275Z",
+  "sharpFloor": 600
+ }
+}

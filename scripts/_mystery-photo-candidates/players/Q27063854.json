@@ -1,0 +1,1116 @@
+{
+ "id": "Q27063854",
+ "name": "Ezri Konsa",
+ "era": "playing now",
+ "rank": 3044,
+ "category": "Ezri Konsa",
+ "categoriesOnRecord": [
+  "Ezri Konsa"
+ ],
+ "p18": [
+  "Ezri Konsa England v Panama 27 June 26-259 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 13,
+  "file name: another player's whole name": 12,
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "also in another person's category": 3,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ezri Konsa"
+   ],
+   "files": 47,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 47,
+ "someoneElse": [
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (6).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (7).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Anthony Gordon 18 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "anthony gordon"
+  ],
+  [
+   "Antoine Semenyo Ezri Konsa England v Ghana 23 June 2026-160.jpg",
+   "another player's whole name",
+   "antoine semenyo"
+  ],
+  [
+   "Antoine Semenyo Ezri Konsa England v Ghana 23 June 2026-318.jpg",
+   "another player's whole name",
+   "antoine semenyo"
+  ],
+  [
+   "Elliot Anderson 8 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "elliot anderson"
+  ],
+  [
+   "Elliot Anderson 8, Caleb Yirenkyi 3 England v Ghana at 2026 Fifa World Cup.jpg",
+   "another player's whole name",
+   "elliot anderson"
+  ],
+  [
+   "Elliot Anderson Jordan Ayew England v Ghana 23 June 2026-244.jpg",
+   "another player's whole name",
+   "elliot anderson"
+  ],
+  [
+   "Ezri Konsa 2, Antoine Semenyo 11 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "antoine semenyo"
+  ],
+  [
+   "Free kick wall with man on ground Manchester United v Aston Villa, 25 Septemxber 2021 (13) (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Jordan Pickford 1, Ezri Konsa 2 England v Ghana at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "jordan pickford"
+  ],
+  [
+   "Jordan Pickford Ezri Konsa England v Ghana 23 June 2026-294.jpg",
+   "another player's whole name",
+   "jordan pickford"
+  ],
+  [
+   "Jordan Pickford Prince Kwabena Adu Ezri Konsa England v Ghana 23 June 2026-291.jpg",
+   "another player's whole name",
+   "jordan pickford"
+  ],
+  [
+   "Jose Fajardo Ezri Konsa England v Panama 27 June 26-233.jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Kenny Tete 2023.jpg",
+   "another player's whole name",
+   "kenny tete"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (21).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (24).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (32).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (37).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (39).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (45).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Noni Madueke England v Ghana 23 June 2026-257.jpg",
+   "another player's whole name",
+   "noni madueke"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ezri Konsa England v Ghana 23 June 2026-223.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Thomas Tuchel\")"
+  ],
+  [
+   "Ezri Konsa England v Ghana 23 June 2026-312.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Antoine Semenyo\")"
+  ],
+  [
+   "Ezri Konsa.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Prince Kwabena Adu Ezri Konsa England v Ghana 23 June 2026-288.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Derrick Luckassen\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ezri Konsa England v Panama 27 June 26-259 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Panama_27_June_26-259_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ezri_Konsa_England_v_Panama_27_June_26-259_%28cropped%29.jpg/500px-Ezri_Konsa_England_v_Panama_27_June_26-259_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 1383,
+    "h": 1924,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ezri_Konsa_England_v_Panama_27_June_26-259_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:49:33",
+   "object": "Ezri Konsa England v Panama 27 June 26-259 (cropped)",
+   "desc": "Ezri Konsa during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ezri Konsa",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaenglandvpanama27june26259",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1383 x 1924: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 2323,
+     "quality": null,
+     "lum": 172,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 165
+    },
+    "face": {
+     "x": 0.40837129950523376,
+     "y": 0.147849902510643,
+     "w": 0.3306399881839752,
+     "h": 0.23752139508724213,
+     "conf": 0.7560626268386841
+    },
+    "crop": {
+     "x": 0.1487,
+     "y": 0,
+     "s": 0.7872,
+     "side": 1089,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ezri Konsa April 2026 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_April_2026_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ezri_Konsa_April_2026_%28cropped%29.jpg/500px-Ezri_Konsa_April_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 998,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ezri_Konsa_April_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "MintyGel",
+   "date": "2026-04-16 21:53:25",
+   "object": "Ezri Konsa April 2026 (cropped)",
+   "desc": "Ezri Konsa playing for Aston Villa",
+   "cats": [
+    "Aston Villa v Bologna, 16 April 2026",
+    "Ezri Konsa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaapril2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "700 x 998: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.258,
+     "sharp": 277,
+     "quality": null,
+     "lum": 102,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.4351047873497009,
+     "y": 0.2088930904865265,
+     "w": 0.2082158923149109,
+     "h": 0.14599895477294922,
+     "conf": 0.8879947662353516
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ezri Konsa April 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_April_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Ezri_Konsa_April_2026.jpg/500px-Ezri_Konsa_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 786,
+    "original": false
+   },
+   "original": {
+    "w": 1762,
+    "h": 2771,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ezri_Konsa_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "MintyGel",
+   "date": "2026-04-16 21:53:25",
+   "object": "Ezri Konsa April 2026",
+   "desc": "Ezri Konsa playing for Aston Villa",
+   "cats": [
+    "Aston Villa v Bologna, 16 April 2026",
+    "Ezri Konsa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaapril2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1762 x 2771: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.239,
+     "sharp": 141,
+     "quality": null,
+     "lum": 86,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.44718289375305176,
+     "y": 0.2460819035768509,
+     "w": 0.08101087808609009,
+     "h": 0.05155785381793976,
+     "conf": 0.7778153419494629
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ezri Konsa England v Ghana 23 June 2026-019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Ghana_23_June_2026-019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ezri_Konsa_England_v_Ghana_23_June_2026-019.jpg/500px-Ezri_Konsa_England_v_Ghana_23_June_2026-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Ezri_Konsa_England_v_Ghana_23_June_2026-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:17:04",
+   "object": "Ezri Konsa England v Ghana 23 June 2026-019",
+   "desc": "Ezri Konsa during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Ezri Konsa",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaenglandvghana23june2026019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 22,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.193,
+     "sharp": 518,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.42170339822769165,
+     "y": 0.1520705223083496,
+     "w": 0.1912095546722412,
+     "h": 0.12745189666748047,
+     "conf": 0.8728286027908325
+    },
+    "crop": {
+     "x": 0.2533,
+     "y": 0.0481,
+     "s": 0.4553,
+     "side": 1517,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ezri Konsa England v Ghana 23 June 2026-256.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Ghana_23_June_2026-256.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ezri_Konsa_England_v_Ghana_23_June_2026-256.jpg/500px-Ezri_Konsa_England_v_Ghana_23_June_2026-256.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ezri_Konsa_England_v_Ghana_23_June_2026-256.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 17:17:01",
+   "object": "Ezri Konsa England v Ghana 23 June 2026-256",
+   "desc": "Ezri Konsa during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Ezri Konsa",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaenglandvghana23june2026256",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Ezri Konsa England v Panama 27 June 26-135.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Panama_27_June_26-135.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Ezri_Konsa_England_v_Panama_27_June_26-135.jpg/500px-Ezri_Konsa_England_v_Panama_27_June_26-135.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ezri_Konsa_England_v_Panama_27_June_26-135.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:36:53",
+   "object": "Ezri Konsa England v Panama 27 June 26-135",
+   "desc": "Ezri Konsa during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ezri Konsa",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaenglandvpanama27june26135",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.501,
+     "sharp": 170,
+     "quality": null,
+     "lum": 124,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.3876323699951172,
+     "y": 0.20668569207191467,
+     "w": 0.1012757420539856,
+     "h": 0.0675375759601593,
+     "conf": 0.7427840828895569
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Ezri Konsa England v Panama 27 June 26-158.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Panama_27_June_26-158.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ezri_Konsa_England_v_Panama_27_June_26-158.jpg/500px-Ezri_Konsa_England_v_Panama_27_June_26-158.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ezri_Konsa_England_v_Panama_27_June_26-158.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:46:56",
+   "object": "Ezri Konsa England v Panama 27 June 26-158",
+   "desc": "Ezri Konsa during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ezri Konsa",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaenglandvpanama27june26158",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 62,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.683,
+     "sharp": 1789,
+     "quality": null,
+     "lum": 168,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 149
+    },
+    "face": {
+     "x": 0.4691430926322937,
+     "y": 0.14684760570526123,
+     "w": 0.2970413565635681,
+     "h": 0.1979711353778839,
+     "conf": 0.8300656676292419
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Team England England v Ghana at 2026 Fifa World Cup by YantsImages 03 (Ezri Konsa).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_(Ezri_Konsa).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28Ezri_Konsa%29.jpg/500px-Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28Ezri_Konsa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 823,
+    "h": 1061,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Team_England_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28Ezri_Konsa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-24 15:57:14",
+   "object": "Team England England v Ghana at 2026 Fifa World Cup by YantsImages 03 (Ezri Konsa)",
+   "desc": "FOXBOROUGH, UNITED STATES - June 23: Squad of England ahead of the FIFA World Cup 2026 Group L match between England and Ghana on June 23, 2026 Boston Stadium , Foxborough, Massachusetts",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Ezri Konsa",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "teamenglandenglandvghanaat2026fifaworldcupbyyantsimages03ezrikonsa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "823 x 1061: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.178,
+     "sharp": 805,
+     "quality": null,
+     "lum": 161,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.18924731016159058,
+     "y": 0.14907129108905792,
+     "w": 0.3438836932182312,
+     "h": 0.26659488677978516,
+     "conf": 0.8601312637329102
+    },
+    "crop": {
+     "x": 0.0101,
+     "y": 0,
+     "s": 0.8188,
+     "side": 674,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 4
+   }
+  },
+  {
+   "order": 9,
+   "file": "Kwasi Sibo 8, Ezri Konsa 2 England v Ghana at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kwasi_Sibo_8,_Ezri_Konsa_2_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kwasi_Sibo_8%2C_Ezri_Konsa_2_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg/500px-Kwasi_Sibo_8%2C_Ezri_Konsa_2_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6009,
+    "h": 4006,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kwasi_Sibo_8%2C_Ezri_Konsa_2_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-24 02:32:55",
+   "object": "Kwasi Sibo 8, Ezri Konsa 2 England v Ghana at 2026 Fifa World Cup by YantsImages 02",
+   "desc": "FOXBOROUGH, UNITED STATES - June 23: Ezri Konsa #2 of England is in action against Kwasi Sibo #8 of Ghana during the FIFA World Cup 2026 Group L match between England and Ghana on June 23, 2026 Boston Stadium , Foxborough, Massachusetts",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Ezri Konsa",
+    "Jonas Adjetey",
+    "Kwasi Sibo",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "kwasisibo8ezrikonsa2englandvghanaat2026fifaworldcupbyyantsimages02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "6009 x 4006: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Ezri Konsa England v Panama 27 June 26-258.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Panama_27_June_26-258.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ezri_Konsa_England_v_Panama_27_June_26-258.jpg/500px-Ezri_Konsa_England_v_Panama_27_June_26-258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ezri_Konsa_England_v_Panama_27_June_26-258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:49:28",
+   "object": "Ezri Konsa England v Panama 27 June 26-258",
+   "desc": "Ezri Konsa during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ezri Konsa",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaenglandvpanama27june26258",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.217,
+     "sharp": 1033,
+     "quality": null,
+     "lum": 135,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.3950399160385132,
+     "y": 0.103642039000988,
+     "w": 0.19163072109222412,
+     "h": 0.1277165710926056,
+     "conf": 0.8412836194038391
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Ezri Konsa England v Ghana 23 June 2026-315.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Ghana_23_June_2026-315.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ezri_Konsa_England_v_Ghana_23_June_2026-315.jpg/500px-Ezri_Konsa_England_v_Ghana_23_June_2026-315.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ezri_Konsa_England_v_Ghana_23_June_2026-315.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 17:53:25",
+   "object": "Ezri Konsa England v Ghana 23 June 2026-315",
+   "desc": "Ezri Konsa during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Ezri Konsa",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaenglandvghana23june2026315",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -38,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.344,
+     "sharp": 154,
+     "quality": null,
+     "lum": 115,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 44
+    },
+    "face": {
+     "x": 0.4283760190010071,
+     "y": 0.13418012857437134,
+     "w": 0.0873873233795166,
+     "h": 0.13125482201576233,
+     "conf": 0.8585565090179443
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Ezri Konsa England v Panama 27 June 26-259.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ezri_Konsa_England_v_Panama_27_June_26-259.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ezri_Konsa_England_v_Panama_27_June_26-259.jpg/500px-Ezri_Konsa_England_v_Panama_27_June_26-259.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ezri_Konsa_England_v_Panama_27_June_26-259.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:49:33",
+   "object": "Ezri Konsa England v Panama 27 June 26-259",
+   "desc": "Ezri Konsa during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ezri Konsa",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ezri Konsa"
+    ]
+   ],
+   "photoKey": "ezrikonsaenglandvpanama27june26259",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ezri Konsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.111,
+     "sharp": 377,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.4563140869140625,
+     "y": 0.10912620276212692,
+     "w": 0.1286601424217224,
+     "h": 0.0857619121670723,
+     "conf": 0.8210399746894836
+    },
+    "crop": {
+     "x": 0.3548,
+     "y": 0.0392,
+     "s": 0.3063,
+     "side": 1021,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 3
+   }
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-03T18:39:01.731Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:38:48.260Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 12,
+  "pass": 4,
+  "clean": 3,
+  "best": "Ezri Konsa England v Panama 27 June 26-259 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:38.117Z"
+ }
+}

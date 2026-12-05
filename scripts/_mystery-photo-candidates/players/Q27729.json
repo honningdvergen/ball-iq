@@ -1,0 +1,181 @@
+{
+ "id": "Q27729",
+ "name": "Álvaro González Soberón",
+ "era": "playing now",
+ "rank": 5001,
+ "category": "Álvaro González Soberón",
+ "categoriesOnRecord": [
+  "Álvaro González Soberón"
+ ],
+ "p18": [
+  "Rayo vallecano vs real zaragoza - Flickr - loren mzn (15) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Álvaro González Soberón"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Lens - Marseille (03-02-2021) 17.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 25.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 36.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 57.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Rayo vallecano vs real zaragoza - Flickr - loren mzn (15) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Álvaro González Soberón 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Gonz%C3%A1lez_Sober%C3%B3n_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%C3%81lvaro_Gonz%C3%A1lez_Sober%C3%B3n_2019.jpg/500px-%C3%81lvaro_Gonz%C3%A1lez_Sober%C3%B3n_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 689,
+    "h": 921,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/%C3%81lvaro_Gonz%C3%A1lez_Sober%C3%B3n_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2019-03-07",
+   "object": "Álvaro González Soberón 2019",
+   "desc": "Álvaro González Soberón with Villarreal CF in an Europa League game against FC Zenit Saint Petersburg.",
+   "cats": [
+    "Álvaro González Soberón"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro González Soberón"
+    ]
+   ],
+   "photoKey": "alvarogonzalezsoberon2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro González Soberón\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "689 x 921: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:54:20.690Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:30:09.460Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alvaro gonzalez soberon\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T06:22:42.236Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:57.062Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27729 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T20:55:38.350Z"
+ }
+}

@@ -1,0 +1,386 @@
+{
+ "id": "Q296341",
+ "name": "Demba Ba",
+ "era": "stopped in 2015 or later",
+ "rank": 1661,
+ "category": "Demba Ba",
+ "categoriesOnRecord": [
+  "Demba Ba"
+ ],
+ "p18": [
+  "Demba Ba BJK'14.JPG"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 3,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Demba Ba"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (56).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (57).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (61).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Demba Ba - John Terry.JPG",
+   "another player's whole name",
+   "john terry"
+  ],
+  [
+   "Olcay, Ba, Frei, Hutchinson, Motta.JPG",
+   "another player's last name",
+   "frei"
+  ]
+ ],
+ "doubts": [
+  [
+   "Demba Ba BJK'14.JPG",
+   "description: another player's last name",
+   "soma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Demba ba chelsea.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Demba_ba_chelsea.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Demba_ba_chelsea.JPG/500px-Demba_ba_chelsea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 1123,
+    "h": 1558,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Demba_ba_chelsea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-26 21:18:37",
+   "object": "Demba ba chelsea",
+   "desc": "Ba with Chelsea",
+   "cats": [
+    "Demba Ba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Demba Ba"
+    ]
+   ],
+   "photoKey": "dembabachelsea",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Demba Ba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1123 x 1558: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "DembaBa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DembaBa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/DembaBa.jpg/500px-DembaBa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1158,
+    "original": false
+   },
+   "original": {
+    "w": 875,
+    "h": 2027,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/DembaBa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Egghead06",
+   "date": "2011-03-05",
+   "object": "DembaBa",
+   "desc": "West Ham United's Demba Ba warming-up before their home game against Stoke City. Ba scored the first goal in a 3-0 win.",
+   "cats": [
+    "2011 in the London Borough of Newham",
+    "Boleyn Ground",
+    "Demba Ba",
+    "March 2011 in London",
+    "People in the London Borough of Newham",
+    "People looking right",
+    "People with gloves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Demba Ba"
+    ]
+   ],
+   "photoKey": "dembaba",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Demba Ba\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "875 x 2027: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.282,
+     "sharp": 149,
+     "quality": null,
+     "lum": 125,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.5143714547157288,
+     "y": 0.07676663994789124,
+     "w": 0.18322479724884033,
+     "h": 0.07910092175006866,
+     "conf": 0.6609105467796326
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Demba Ba Sinsheim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Demba_Ba_Sinsheim.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Demba_Ba_Sinsheim.jpg/500px-Demba_Ba_Sinsheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 744,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Demba_Ba_Sinsheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Benutzer:Smalltown Boy",
+   "date": "2009-01-31",
+   "object": "Demba Ba Sinsheim",
+   "desc": "Fußballer Demba Ba nach dem Spiel TSG 1899 Hoffenheim gegen Energie Cottbus in der Sinsheimer Rhein-Neckar-Arena",
+   "cats": [
+    "Demba Ba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Demba Ba"
+    ]
+   ],
+   "photoKey": "dembabasinsheim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Demba Ba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "744 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.031,
+     "sharp": 1528,
+     "quality": null,
+     "lum": 108,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 199
+    },
+    "face": {
+     "x": 0.4128819704055786,
+     "y": 0.13427898287773132,
+     "w": 0.39763450622558594,
+     "h": 0.2773291766643524,
+     "conf": 0.9153901934623718
+    },
+    "crop": {
+     "x": 0.0533,
+     "y": 0,
+     "s": 0.9467,
+     "side": 704,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:40:12.784Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:32:16.837Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Demba Ba Sinsheim.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q296341 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:36:11.157Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"demba ba\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:48.548Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:49.137Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 9,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:12:55.978Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: a scene, not a portrait (\"Ultras\")": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:49.234Z"
+ }
+}

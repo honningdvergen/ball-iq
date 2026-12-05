@@ -1,0 +1,307 @@
+{
+ "id": "Q16300824",
+ "name": "Jefferson Lerma",
+ "era": "playing now",
+ "rank": 3478,
+ "category": "Jefferson Lerma",
+ "categoriesOnRecord": [
+  "Jefferson Lerma"
+ ],
+ "p18": [
+  "Jefferson Lerma 2018.png"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jefferson Lerma"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Colômbia e Nigéria na Arena Corinthians em São Paulo 1036766-10082016-dsc 0001.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Colômbia e Nigéria na Arena Corinthians em São Paulo 1036787-10082016-dsc 2475.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "WWFC and Bournemouth AFC players lining up.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jefferson Lerma Rio 2016.jpg",
+   "description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Jefferson Lerma.jpg",
+   "description: another player's last name",
+   "paulo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jefferson Lerma 2018.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Jefferson_Lerma_2018.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Jefferson_Lerma_2018.png/500px-Jefferson_Lerma_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 691,
+    "original": false
+   },
+   "original": {
+    "w": 519,
+    "h": 717,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Jefferson_Lerma_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2018-08-09",
+   "object": "Jefferson Lerma 2018",
+   "desc": "Jefferson Lerma in 2018",
+   "cats": [
+    "Jefferson Lerma"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jefferson Lerma"
+    ]
+   ],
+   "photoKey": "jeffersonlerma2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "519 x 717: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.297,
+     "sharp": 367,
+     "quality": null,
+     "lum": 75,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 268
+    },
+    "face": {
+     "x": 0.0702379047870636,
+     "y": 0.17373061180114746,
+     "w": 0.5352061986923218,
+     "h": 0.38727903366088867,
+     "conf": 0.9199495911598206
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 032 (Jefferson Lerma).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_032_(Jefferson_Lerma).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_032_%28Jefferson_Lerma%29.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_032_%28Jefferson_Lerma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 968,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_032_%28Jefferson_Lerma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 22:27:35",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 032 (Jefferson Lerma)",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Jefferson Lerma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Lerma"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto032jeffersonlerma",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Lerma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "732 x 968: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.242,
+     "sharp": 49,
+     "quality": null,
+     "lum": 82,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.37009698152542114,
+     "y": 0.15049882233142853,
+     "w": 0.21273517608642578,
+     "h": 0.1609048694372177,
+     "conf": 0.6736776828765869
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:47:17.697Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:47:48.821Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jefferson lerma\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 11
+  },
+  "added": 0,
+  "at": "2026-12-04T06:02:06.888Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:57.203Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 7,
+   "also in another person's category": 9,
+   "under 400 px, or very wide": 1,
+   "face: no face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:52:59.964Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "playing now, and not dated 2020 or later": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:27:01.219Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16300824 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T20:24:40.548Z"
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "id": "Q19388",
+ "name": "Dani Parejo",
+ "era": "playing now",
+ "rank": 1888,
+ "category": "Dani Parejo",
+ "categoriesOnRecord": [
+  "Dani Parejo"
+ ],
+ "p18": [
+  "Dani Parejo.jpg",
+  "Real Valladolid-Valencia CF, 2019-05-18 (19) (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 8,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dani Parejo"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (19) (cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (19).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (26).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (27).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (51).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (66).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Recepció Ajuntament València CF Copa 2019 (6).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Valencia-Zenit (3).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Dani Parejo.jpg",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daniel Parejo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daniel_Parejo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Daniel_Parejo.jpg/500px-Daniel_Parejo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 802,
+    "original": false
+   },
+   "original": {
+    "w": 566,
+    "h": 908,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Daniel_Parejo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "User:Coentor derivative work: Coentor",
+   "date": "2013-09-29 16:38",
+   "object": "Daniel Parejo",
+   "desc": "Dani Parejo, entrenant a Mestalla abans d'un partit.",
+   "cats": [
+    "Dani Parejo",
+    "Valencia-Rayo 28-09-2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dani Parejo"
+    ]
+   ],
+   "photoKey": "danielparejo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dani Parejo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "566 x 908: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 4,
+     "quality": null,
+     "lum": 141,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.6293759346008301,
+     "y": 0.11158861219882965,
+     "w": 0.1181039810180664,
+     "h": 0.07360844314098358,
+     "conf": 0.813024640083313
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Parejo (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Parejo_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Parejo_%281%29.jpg/500px-Parejo_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 2246,
+    "h": 2812,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Parejo_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "DSanchez17 from St Albans, England",
+   "date": "2014-08-03 14:12",
+   "object": "Parejo (1)",
+   "desc": "Emirates Cup, 3 d'agost de 2014.",
+   "cats": [
+    "Benfica - Valencia, 3-VIII-2014",
+    "Dani Parejo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "parejo1",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2246 x 2812: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.385,
+     "sharp": 89,
+     "quality": null,
+     "lum": 122,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.5832827091217041,
+     "y": 0.1758670210838318,
+     "w": 0.09865158796310425,
+     "h": 0.07882031798362732,
+     "conf": 0.706799328327179
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Parejo (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Parejo_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Parejo_%282%29.jpg/500px-Parejo_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 802,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 2052,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Parejo_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "DSanchez17 from St Albans, England",
+   "date": "2014-08-03 14:17",
+   "object": "Parejo (2)",
+   "desc": "Emirates Cup, 3 d'agost de 2014.",
+   "cats": [
+    "Benfica - Valencia, 3-VIII-2014",
+    "Dani Parejo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "parejo2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1280 x 2052: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.709,
+     "sharp": 60,
+     "quality": null,
+     "lum": 130,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.48223426938056946,
+     "y": 0.088763028383255,
+     "w": 0.12095460295677185,
+     "h": 0.07545380294322968,
+     "conf": 0.7670945525169373
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:12:43.515Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dani parejo\" filetype:bitmap filew:>499"
+  ],
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 10,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T05:45:01.919Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:29:23.636Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 23,
+  "removed": {
+   "already in his lists": 10,
+   "not a picture": 1,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 8,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:17:18.919Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:24:24.732Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19388 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T20:16:47.380Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:28:34.356Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

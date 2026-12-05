@@ -1,0 +1,264 @@
+{
+ "id": "Q27990906",
+ "name": "Daizen Maeda",
+ "era": "playing now",
+ "rank": 1159,
+ "category": "Daizen Maeda",
+ "categoriesOnRecord": [
+  "Daizen Maeda"
+ ],
+ "p18": [
+  "Celtic-20240722-018 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daizen Maeda"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (4).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Fumio Kishida with Japan National Football Team after Qatar World Cup (6).jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daizen Maeda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daizen_Maeda.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Daizen_Maeda.jpg/500px-Daizen_Maeda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1440,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Daizen_Maeda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Keiteay",
+   "date": "2025-09-09 20:44:52",
+   "object": "Daizen Maeda",
+   "desc": "Daizen Maeda during the USA-Japan friendly in Columbus, Ohio (September 9, 2025)",
+   "cats": [
+    "Daizen Maeda",
+    "United States men's national team vs. Japan (September 9, 2025)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daizen Maeda"
+    ]
+   ],
+   "photoKey": "daizenmaeda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daizen Maeda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1440 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "2023.07.19 Yokohama F. Marinos - Celtic Glasgow (6-4) - 53063131949.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023.07.19_Yokohama_F._Marinos_-_Celtic_Glasgow_(6-4)_-_53063131949.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2023.07.19_Yokohama_F._Marinos_-_Celtic_Glasgow_%286-4%29_-_53063131949.jpg/500px-2023.07.19_Yokohama_F._Marinos_-_Celtic_Glasgow_%286-4%29_-_53063131949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 797,
+    "original": false
+   },
+   "original": {
+    "w": 2102,
+    "h": 3350,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2023.07.19_Yokohama_F._Marinos_-_Celtic_Glasgow_%286-4%29_-_53063131949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "pantkiewicz",
+   "date": "2023-07-19 21:07:24",
+   "object": "2023.07.19 Yokohama F. Marinos - Celtic Glasgow (6-4) - 53063131949",
+   "desc": "Nissan Stadium, Yokohama, Japan",
+   "cats": [
+    "Daizen Maeda",
+    "Yokohama F. Marinos vs Celtic FC, 19 July 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20230719yokohamafmarinoscelticglasgow6453063131949",
+   "photoNumber": "53063131949",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2102 x 3350: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:47:49.113Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daizen maeda\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T05:38:09.833Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:28:52.297Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 6,
+   "description: another player's last name": 3,
+   "not sharp enough (under 600)": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T07:46:09.192Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Celtic-20240722-018 (cropped).jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "2022 FIFA World Cup Germany 1–2 Japan - (14).jpg",
+   "depicts: also in a category of another player (\"Joshua Kimmich\")",
+   ""
+  ],
+  [
+   "Rangers v Celtic.jpg",
+   "depicts: also in a category of another player (\"Callum McGregor\")",
+   ""
+  ],
+  [
+   "Celtic-20240722-018.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "Celtic-20240722-027.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27990906 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "it depicts another player too": 4,
+   "already in his list, or already set aside there": 3,
+   "description: another player's last name": 3,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:13:19.387Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:24:06.143Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

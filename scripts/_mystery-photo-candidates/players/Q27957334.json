@@ -1,0 +1,165 @@
+{
+ "id": "Q27957334",
+ "name": "Nikola Katić",
+ "era": "playing now",
+ "rank": 5270,
+ "category": "Nikola Katić",
+ "categoriesOnRecord": [
+  "Nikola Katić"
+ ],
+ "p18": [
+  "SM-Rangers18 (16).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nikola Katić"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SM-Rangers18 (16).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-Rangers18_(16).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/SM-Rangers18_%2816%29.jpg/500px-SM-Rangers18_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 741,
+    "original": false
+   },
+   "original": {
+    "w": 636,
+    "h": 942,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/SM-Rangers18_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-11-11 10:18:31",
+   "object": "SM-Rangers18 (16)",
+   "desc": "Nikola Katić",
+   "cats": [
+    "Nikola Katić",
+    "Spartak Moscow vs. Rangers FC 8 November 2018",
+    "Sportspeople from Croatia in 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nikola Katić"
+    ]
+   ],
+   "photoKey": "smrangers1816",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "636 x 942: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": 22,
+     "eyes": 2,
+     "noseOffset": 0.464,
+     "sharp": 689,
+     "quality": null,
+     "lum": 138,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 74
+    },
+    "face": {
+     "x": 0.51744544506073,
+     "y": 0.11417100578546524,
+     "w": 0.14751458168029785,
+     "h": 0.0995173379778862,
+     "conf": 0.7365384697914124
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:55:26.697Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:38:10.073Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nikola katic\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:25:02.285Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:15.923Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27957334 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:56:30.288Z"
+ }
+}

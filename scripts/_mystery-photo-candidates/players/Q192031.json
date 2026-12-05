@@ -1,0 +1,463 @@
+{
+ "id": "Q192031",
+ "name": "Kakha Kaladze",
+ "era": "everyone else",
+ "rank": 1176,
+ "category": "Kakha Kaladze",
+ "categoriesOnRecord": [
+  "Kakha Kaladze"
+ ],
+ "p18": [
+  "Kakha Kaladze 2021.png"
+ ],
+ "removed": {
+  "a scene, by its name": 3,
+  "file name: a joining word": 6,
+  "not a picture": 2,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 2,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kakha Kaladze"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Houses and Buildings in Tbilisi - mostafa meraji - Georgia Photos - Travel And Tourism 12.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kakha Kaladze, Salome Zourabichvili and Carl Hartzell.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Meeting with Mayor of Tbilisi, Mr. Kakha Kaladze, Tbilisi, 15 November 2023 - 53337282408.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Meeting with Mayor of Tbilisi, Mr. Kakha Kaladze, Tbilisi, 15 November 2023.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Pazzini Kaladze.jpg",
+   "another player's last name",
+   "pazzini"
+  ],
+  [
+   "President Ilham Aliyev received mayor of Tbilisi, July 2021 01.jpg",
+   "another player's last name",
+   "aliyev"
+  ],
+  [
+   "Richard B. Norland & Kakha Kaladze (Tskaltubo, 2012).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Zourabichvili, Gharibashvili and Kaladze at Mukhatgverdi.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kakha Kaladze in 2019.jpg",
+   "description: another player's last name",
+   "mayor"
+  ],
+  [
+   "Bakhtadze, Kaladze, Zourabichvili.jpg",
+   "description: another player's last name",
+   "mayor"
+  ],
+  [
+   "Kuchava, Zourabichvili, Gharibashvili, Kaladze at Mukhatgverdi.jpg",
+   "a relative",
+   "\"brothers\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kakha Kaladze 2021.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Kakha_Kaladze_2021.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kakha_Kaladze_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 474,
+    "h": 611,
+    "original": true
+   },
+   "original": {
+    "w": 474,
+    "h": 611,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kakha_Kaladze_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Real TV",
+   "date": "2021-07-14",
+   "object": "Kakha Kaladze 2021",
+   "desc": "Kakha Kaladze in 2021",
+   "cats": [
+    "Kakha Kaladze"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kakha Kaladze"
+    ]
+   ],
+   "photoKey": "kakhakaladze2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "474 x 611: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kakha Kaladze.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kakha_Kaladze.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kakha_Kaladze.jpg/500px-Kakha_Kaladze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Kakha_Kaladze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ілля Хохлов",
+   "date": "2014-10-04 16:19:13",
+   "object": "Kakha Kaladze",
+   "desc": "Каха Каладзе на Матчі пам'яті Белькевича, Баля і Гусіна",
+   "cats": [
+    "2014-09-28 Dynamo Kyiv memorial match for Byalkevich, Bal and Husin",
+    "Kakha Kaladze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kakha Kaladze"
+    ]
+   ],
+   "photoKey": "kakhakaladze",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kakha Kaladze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "598 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.218,
+     "sharp": 1127,
+     "quality": null,
+     "lum": 92,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.31724274158477783,
+     "y": 0.14633114635944366,
+     "w": 0.20103299617767334,
+     "h": 0.13349954783916473,
+     "conf": 0.9627081155776978
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Tbilisi celebrates EU candidate status - Kakha Kaladze speeches.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tbilisi_celebrates_EU_candidate_status_-_Kakha_Kaladze_speeches.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tbilisi_celebrates_EU_candidate_status_-_Kakha_Kaladze_speeches.jpg/500px-Tbilisi_celebrates_EU_candidate_status_-_Kakha_Kaladze_speeches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4800,
+    "h": 3200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Tbilisi_celebrates_EU_candidate_status_-_Kakha_Kaladze_speeches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jelger Groeneveld",
+   "date": "15 December 2023, 19:14:50 (according to",
+   "object": "Tbilisi celebrates EU candidate status - Kakha Kaladze speeches",
+   "desc": "Tbilisi mayor Kakha Kaladze. To the left Georgian Dream party chair Irakli Kobakhidze and to the right PM Irakli Garibashvili and Parliament chair Shalva Papuashvili.",
+   "cats": [
+    "2023 events in Tbilisi",
+    "Irakli Gharibashvili",
+    "Irakli Kobakhidze",
+    "Kakha Kaladze",
+    "Men of Georgia (country) in 2023",
+    "Relations of the European Union and Georgia (country)",
+    "Shalva Papuashvili"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kakha Kaladze"
+    ]
+   ],
+   "photoKey": "tbilisicelebrateseucandidatestatuskakhakaladzespeeches",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kakha Kaladze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4800 x 3200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Kakhaber Kaladze.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kakhaber_Kaladze.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Kakhaber_Kaladze.jpg/500px-Kakhaber_Kaladze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 411,
+    "original": false
+   },
+   "original": {
+    "w": 648,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Kakhaber_Kaladze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Мельников Александр",
+   "date": "3.08.2007",
+   "object": "Kakhaber Kaladze",
+   "desc": "Kakhaber Kaladze",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "AC Milan v PSV, 3 August 2007",
+    "Kakha Kaladze"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "kakhaberkaladze",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "648 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.141,
+     "sharp": 851,
+     "quality": null,
+     "lum": 109,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.4053778350353241,
+     "y": 0.25448209047317505,
+     "w": 0.3242599070072174,
+     "h": 0.39444345235824585,
+     "conf": 0.8291858434677124
+    },
+    "crop": {
+     "x": 0.1271,
+     "y": 0,
+     "s": 0.772,
+     "side": 500,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:17:10.198Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q192031 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:06:27.808Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:19:12.407Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Kakhaber Kaladze.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kakha kaladze\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "a scene, by its name": 4,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:53.090Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:18.875Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 25,
+  "removed": {
+   "already in his lists": 15,
+   "a scene, by its name": 3,
+   "not a picture": 2,
+   "a scene, by its text": 1,
+   "dated outside his playing years ±1": 2,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:59:23.904Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:17.091Z"
+ }
+}

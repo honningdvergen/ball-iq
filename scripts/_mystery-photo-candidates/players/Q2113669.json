@@ -1,0 +1,195 @@
+{
+ "id": "Q2113669",
+ "name": "Essaïd Belkalem",
+ "era": "playing now",
+ "rank": 5755,
+ "category": "Essaïd Belkalem",
+ "categoriesOnRecord": [
+  "Essaïd Belkalem"
+ ],
+ "p18": [
+  "Algérie - Arménie - 20140531 - Essaid Belkalem.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Essaïd Belkalem"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Algérie - Arménie - 20140531 - Adlan Guedioura (17), Essaid Belkalem (4) et Aissa Mandi (20).jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Algérie - Arménie - 20140531 - Essaid Belkalem.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Essaid_Belkalem.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Essaid_Belkalem.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Essaid_Belkalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 1706,
+    "h": 2576,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Essaid_Belkalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 17:01:24",
+   "object": "Algérie - Arménie - 20140531 - Essaid Belkalem",
+   "desc": "Algérie - Arménie - 20140531 - Essaid Belkalem",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Essaïd Belkalem"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Essaïd Belkalem"
+    ]
+   ],
+   "photoKey": "algeriearmenie20140531essaidbelkalem",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1706 x 2576: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.05,
+     "sharp": 1033,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 195
+    },
+    "face": {
+     "x": 0.32682308554649353,
+     "y": 0.20682556927204132,
+     "w": 0.38914015889167786,
+     "h": 0.2576811909675598,
+     "conf": 0.7443544864654541
+    },
+    "crop": {
+     "x": 0.0343,
+     "y": 0,
+     "s": 0.9265,
+     "side": 1581,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 86,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:33:28.814Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:30:37.522Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Algérie - Arménie - 20140531 - Essaid Belkalem.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"essaid belkalem\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:21:33.112Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:43.867Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 2,
+   "under 400 px, or very wide": 5,
+   "also in another person's category": 6,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:19:56.789Z",
+  "sharpFloor": 600
+ }
+}

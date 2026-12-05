@@ -1,0 +1,469 @@
+{
+ "id": "Q358075",
+ "name": "Danijel Subašić",
+ "era": "stopped in 2015 or later",
+ "rank": 757,
+ "category": "Danijel Subašić",
+ "categoriesOnRecord": [
+  "Danijel Subašić"
+ ],
+ "p18": [
+  "Danijel Subašić 2018 2.jpg"
+ ],
+ "removed": {
+  "not a picture": 6,
+  "file name: a joining word": 7,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Danijel Subašić"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Danijel Subasic - Croatia vs. Portugal, 10th June 2013 (2).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Danijel Subasic - Croatia vs. Portugal, 10th June 2013 (3).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Danijel Subasic - Croatia vs. Portugal, 10th June 2013 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Danijel Subasic - Croatia vs. Portugal, 10th June 2013.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Luka Modrić, Danijel Subašić and Dejan Lovren line-up for Croatia before the game v Russia, 7 July 2018 (cropped).png",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Luka Modrić, Danijel Subašić and Dejan Lovren line-up for Croatia before the game v Russia, 7 July 2018.png",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Subašić and Modrić during game v England, 11 July 2018.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Danijel Subašić 2018 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danijel_Suba%C5%A1i%C4%87_2018_2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Danijel_Suba%C5%A1i%C4%87_2018_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 405,
+    "h": 443,
+    "original": true
+   },
+   "original": {
+    "w": 405,
+    "h": 443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Danijel_Suba%C5%A1i%C4%87_2018_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-07-08",
+   "object": "Danijel Subašić 2018 2",
+   "desc": "Subašić at the 2018 World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 59, Russia v Croatia",
+    "Danijel Subašić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Danijel Subašić"
+    ]
+   ],
+   "photoKey": "danijelsubasic20182",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "405 x 443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Danijel Subasić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danijel_Subasi%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Danijel_Subasi%C4%87.jpg/500px-Danijel_Subasi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 798,
+    "h": 1088,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Danijel_Subasi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-07-07 02:34:04",
+   "object": "Danijel Subasić",
+   "desc": "Сборная России заканчивает ЧМ-2018 с поднятой головой. Хорватия выходит в полуфинал",
+   "cats": [
+    "2018 FIFA World Cup Match 59, Russia v Croatia",
+    "Danijel Subašić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danijel Subašić"
+    ]
+   ],
+   "photoKey": "danijelsubasic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danijel Subašić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "798 x 1088: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.319,
+     "sharp": 704,
+     "quality": null,
+     "lum": 135,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.41381070017814636,
+     "y": 0.08147731423377991,
+     "w": 0.12817934155464172,
+     "h": 0.09394454956054688,
+     "conf": 0.906902551651001
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Danijel Subašić 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Danijel_Suba%C5%A1i%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Danijel_Suba%C5%A1i%C4%87_2018.jpg/500px-Danijel_Suba%C5%A1i%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Danijel_Suba%C5%A1i%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-07-08",
+   "object": "Danijel Subašić 2018",
+   "desc": "Subašić at the 2018 World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 59, Russia v Croatia",
+    "Danijel Subašić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danijel Subašić"
+    ]
+   ],
+   "photoKey": "danijelsubasic2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danijel Subašić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -38,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.381,
+     "sharp": 504,
+     "quality": null,
+     "lum": 68,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.443979412317276,
+     "y": 0.18544146418571472,
+     "w": 0.12950947880744934,
+     "h": 0.19447410106658936,
+     "conf": 0.8085876107215881
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Zenit-Monako (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Monako_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Zenit-Monako_%2811%29.jpg/500px-Zenit-Monako_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 564,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 602,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Zenit-Monako_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2014-10-02 23:22:37",
+   "object": "Zenit-Monako (11)",
+   "desc": "Danijel Subasić",
+   "cats": [
+    "Danijel Subašić",
+    "Sportspeople from Croatia in 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danijel Subašić"
+    ]
+   ],
+   "photoKey": "zenitmonako11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danijel Subašić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 602: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": 28,
+     "eyes": 2,
+     "noseOffset": 0.342,
+     "sharp": 368,
+     "quality": null,
+     "lum": 70,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.49912405014038086,
+     "y": 0.1027359887957573,
+     "w": 0.19869667291641235,
+     "h": 0.17624077200889587,
+     "conf": 0.8997977375984192
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "CSKA-Monaco (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Monaco_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/CSKA-Monaco_%285%29.jpg/500px-CSKA-Monaco_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 443,
+    "original": false
+   },
+   "original": {
+    "w": 1112,
+    "h": 986,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/CSKA-Monaco_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-10-19 19:32:11",
+   "object": "CSKA-Monaco (5)",
+   "desc": "Danijel Subasić",
+   "cats": [
+    "Danijel Subašić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Danijel Subašić"
+    ]
+   ],
+   "photoKey": "cskamonaco5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Danijel Subašić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1112 x 986: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.228,
+     "sharp": 1391,
+     "quality": null,
+     "lum": 71,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.47557759284973145,
+     "y": 0.2574816048145294,
+     "w": 0.3506854772567749,
+     "h": 0.39581963419914246,
+     "conf": 0.7590817213058472
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:54:47.161Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:10:47.815Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q358075 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T21:35:26.633Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"danijel subasic\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:53:14.974Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:18.089Z"
+ }
+}

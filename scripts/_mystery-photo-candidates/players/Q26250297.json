@@ -1,0 +1,1471 @@
+{
+ "id": "Q26250297",
+ "name": "Ryan Sessegnon",
+ "era": "stopped in 2015 or later",
+ "rank": 3042,
+ "category": "Ryan Sessegnon",
+ "categoriesOnRecord": [
+  "Ryan Sessegnon"
+ ],
+ "p18": [
+  "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3696 by Stepro.jpg",
+  "Ryan Sessegnon 24082024 (1).jpg",
+  "Ryan Sessegnon 24082024 (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "his whole name is not in its name or description": 28,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryan Sessegnon"
+   ],
+   "files": 53,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 53,
+ "someoneElse": [
+  [
+   "Alex Iwobi and Ryan Sessegnon 24012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Gelhardt, Joachim Andersen, Ryan Sessegnon, Hidemasa Morita, Kenny Tete and Ryan Giles 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Sessegnon and Kenny Tete 01112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Sessegnon and Samu Chukwueze 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ryan Sessegnon 24082024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_24082024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ryan_Sessegnon_24082024_%281%29.jpg/500px-Ryan_Sessegnon_24082024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1037,
+    "original": false
+   },
+   "original": {
+    "w": 1530,
+    "h": 3172,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ryan_Sessegnon_24082024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 18:05:29",
+   "object": "Ryan Sessegnon 24082024 (1)",
+   "desc": "Ryan Sessegnon signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024",
+    "Ryan Sessegnon"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon240820241",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1530 x 3172: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.186,
+     "sharp": 1234,
+     "quality": null,
+     "lum": 103,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 133
+    },
+    "face": {
+     "x": 0.025473058223724365,
+     "y": 0.15110567212104797,
+     "w": 0.2658957839012146,
+     "h": 0.12816190719604492,
+     "conf": 0.844965934753418
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ryan Sessegnon 24082024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_24082024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ryan_Sessegnon_24082024_%282%29.jpg/500px-Ryan_Sessegnon_24082024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1330,
+    "original": false
+   },
+   "original": {
+    "w": 1456,
+    "h": 3874,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ryan_Sessegnon_24082024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 18:05:30",
+   "object": "Ryan Sessegnon 24082024 (2)",
+   "desc": "Ryan Sessegnon signing autographs after the Fulham and Leicester City match.",
+   "cats": [
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024",
+    "Ryan Sessegnon"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon240820242",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1456 x 3874: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.154,
+     "sharp": 1685,
+     "quality": null,
+     "lum": 110,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 154
+    },
+    "face": {
+     "x": 0.06402969360351562,
+     "y": 0.23394976556301117,
+     "w": 0.30867528915405273,
+     "h": 0.1160353273153305,
+     "conf": 0.8319199085235596
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.1394,
+     "s": 0.7349,
+     "side": 1070,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 5
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ryan Sessegnon 01112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_01112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ryan_Sessegnon_01112025_%281%29.jpg/500px-Ryan_Sessegnon_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 509,
+    "original": false
+   },
+   "original": {
+    "w": 1487,
+    "h": 1513,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ryan_Sessegnon_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 13:31:14",
+   "object": "Ryan Sessegnon 01112025 (1)",
+   "desc": "Ryan Sessegnon arriving at Craven Cottage prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon011120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1487 x 1513: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.062,
+     "sharp": 507,
+     "quality": null,
+     "lum": 122,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 126
+    },
+    "face": {
+     "x": 0.4112204313278198,
+     "y": 0.26236915588378906,
+     "w": 0.2516423463821411,
+     "h": 0.2471909523010254,
+     "conf": 0.8811861276626587
+    },
+    "crop": {
+     "x": 0.2134,
+     "y": 0.0606,
+     "s": 0.5991,
+     "side": 891,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 6
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ryan Sessegnon 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Ryan_Sessegnon_20042025_%281%29.jpg/500px-Ryan_Sessegnon_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 471,
+    "original": false
+   },
+   "original": {
+    "w": 1472,
+    "h": 1387,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Ryan_Sessegnon_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:29:38",
+   "object": "Ryan Sessegnon 20042025 (1)",
+   "desc": "Ryan Sessegnon arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1472 x 1387: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ryan Sessegnon 29122024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_29122024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ryan_Sessegnon_29122024.jpg/500px-Ryan_Sessegnon_29122024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 943,
+    "original": false
+   },
+   "original": {
+    "w": 1510,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Ryan_Sessegnon_29122024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:33:16",
+   "object": "Ryan Sessegnon 29122024",
+   "desc": "Ryan Sessegnon arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon29122024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1510 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.066,
+     "sharp": 759,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.6607298254966736,
+     "y": 0.14038029313087463,
+     "w": 0.18720018863677979,
+     "h": 0.09926080703735352,
+     "conf": 0.8898276090621948
+    },
+    "crop": {
+     "x": 0.5149,
+     "y": 0.0594,
+     "s": 0.4457,
+     "side": 673,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Ryan Sessegnon 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ryan_Sessegnon_13092025_%281%29.jpg/500px-Ryan_Sessegnon_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1751,
+    "h": 1312,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ryan_Sessegnon_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:44:48",
+   "object": "Ryan Sessegnon 13092025 (1)",
+   "desc": "Ryan Sessegnon training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1751 x 1312: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.195,
+     "sharp": 84,
+     "quality": null,
+     "lum": 106,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 37
+    },
+    "face": {
+     "x": 0.4429624080657959,
+     "y": 0.0949430912733078,
+     "w": 0.07407790422439575,
+     "h": 0.09874257445335388,
+     "conf": 0.8399317264556885
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Ryan Sessegnon 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ryan_Sessegnon_13092025_%282%29.jpg/500px-Ryan_Sessegnon_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 394,
+    "original": false
+   },
+   "original": {
+    "w": 2057,
+    "h": 1619,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ryan_Sessegnon_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:44:48",
+   "object": "Ryan Sessegnon 13092025 (2)",
+   "desc": "Ryan Sessegnon training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2057 x 1619: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.235,
+     "sharp": 56,
+     "quality": null,
+     "lum": 100,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.7014498114585876,
+     "y": 0.06990951299667358,
+     "w": 0.07840955257415771,
+     "h": 0.0994916558265686,
+     "conf": 0.6998680830001831
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Ryan Sessegnon 04032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_04032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ryan_Sessegnon_04032026_%281%29.jpg/500px-Ryan_Sessegnon_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 452,
+    "original": false
+   },
+   "original": {
+    "w": 2634,
+    "h": 2382,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Ryan_Sessegnon_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-04 19:13:05",
+   "object": "Ryan Sessegnon 04032026 (1)",
+   "desc": "Ryan Sessegnon on the pitch prior to the match between Fulham and West Ham United.",
+   "cats": [
+    "Fulham v West Ham United, 4 March 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon040320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2634 x 2382: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.416,
+     "sharp": 612,
+     "quality": null,
+     "lum": 107,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 146
+    },
+    "face": {
+     "x": 0.45468035340309143,
+     "y": 0.3549111783504486,
+     "w": 0.2911517322063446,
+     "h": 0.32201632857322693,
+     "conf": 0.8150396347045898
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Ryan Sessegnon 17102026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_17102026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ryan_Sessegnon_17102026_%281%29.jpg/500px-Ryan_Sessegnon_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 596,
+    "original": false
+   },
+   "original": {
+    "w": 2638,
+    "h": 3144,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ryan_Sessegnon_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 16:51:04",
+   "object": "Ryan Sessegnon 17102026 (1)",
+   "desc": "Ryan Sessegnon leaving the pitch after being sent-off during the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon171020261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2638 x 3144: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Ryan Sessegnon 17102026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_17102026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ryan_Sessegnon_17102026_%282%29.jpg/500px-Ryan_Sessegnon_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 609,
+    "original": false
+   },
+   "original": {
+    "w": 2921,
+    "h": 3558,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ryan_Sessegnon_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 16:51:07",
+   "object": "Ryan Sessegnon 17102026 (2)",
+   "desc": "Ryan Sessegnon leaving the pitch after being sent-off during the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon171020262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2921 x 3558: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.215,
+     "sharp": 278,
+     "quality": null,
+     "lum": 126,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 150
+    },
+    "face": {
+     "x": 0.49587562680244446,
+     "y": 0.19347384572029114,
+     "w": 0.30008426308631897,
+     "h": 0.2463800609111786,
+     "conf": 0.8863977789878845
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Ryan Sessegnon 17102026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_17102026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ryan_Sessegnon_17102026_%283%29.jpg/500px-Ryan_Sessegnon_17102026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 551,
+    "original": false
+   },
+   "original": {
+    "w": 3371,
+    "h": 3715,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ryan_Sessegnon_17102026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 16:51:10",
+   "object": "Ryan Sessegnon 17102026 (3)",
+   "desc": "Ryan Sessegnon leaving the pitch after being sent-off during the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon171020263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3371 x 3715: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.338,
+     "sharp": 111,
+     "quality": null,
+     "lum": 111,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 158
+    },
+    "face": {
+     "x": 0.523932158946991,
+     "y": 0.24229738116264343,
+     "w": 0.31554293632507324,
+     "h": 0.2863222658634186,
+     "conf": 0.8291569948196411
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Ryan Sessegnon 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ryan_Sessegnon_2017.jpg/500px-Ryan_Sessegnon_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 754,
+    "original": false
+   },
+   "original": {
+    "w": 1424,
+    "h": 2147,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ryan_Sessegnon_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2017-04-29 16:17",
+   "object": "Ryan Sessegnon 2017",
+   "desc": "Ryan Sessegnon, Fulham FC",
+   "cats": [
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1424 x 2147: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -9,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.06,
+     "sharp": 322,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.4782235026359558,
+     "y": 0.08747436851263046,
+     "w": 0.13727307319641113,
+     "h": 0.0910266563296318,
+     "conf": 0.8755346536636353
+    },
+    "crop": {
+     "x": 0.3941,
+     "y": 0.0132,
+     "s": 0.3268,
+     "side": 465,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 3
+   }
+  },
+  {
+   "order": 13,
+   "file": "Ryan Sessegnon 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ryan_Sessegnon_21032026_%281%29.jpg/500px-Ryan_Sessegnon_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 781,
+    "original": false
+   },
+   "original": {
+    "w": 2181,
+    "h": 3407,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ryan_Sessegnon_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 13:27:15",
+   "object": "Ryan Sessegnon 21032026 (1)",
+   "desc": "Ryan Sessegnon arriving at Craven Cottage prior to the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2181 x 3407: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Ryan Sessegnon 24012026 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_24012026_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Ryan_Sessegnon_24012026_%2811%29.jpg/500px-Ryan_Sessegnon_24012026_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 916,
+    "original": false
+   },
+   "original": {
+    "w": 1159,
+    "h": 2123,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Ryan_Sessegnon_24012026_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:27:22",
+   "object": "Ryan Sessegnon 24012026 (11)",
+   "desc": "Ryan Sessegnon arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon2401202611",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1159 x 2123: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Ryan Sessegnon 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ryan_Sessegnon_24052026_%281%29.jpg/500px-Ryan_Sessegnon_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 651,
+    "original": false
+   },
+   "original": {
+    "w": 2574,
+    "h": 3351,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ryan_Sessegnon_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 14:34:27",
+   "object": "Ryan Sessegnon 24052026 (1)",
+   "desc": "Ryan Sessegnon arriving at Craven Cottage prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2574 x 3351: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.19,
+     "sharp": 85,
+     "quality": null,
+     "lum": 83,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.5721612572669983,
+     "y": 0.19921992719173431,
+     "w": 0.1897328495979309,
+     "h": 0.1457623392343521,
+     "conf": 0.7048629522323608
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Ryan Sessegnon 07112026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_07112026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ryan_Sessegnon_07112026_%281%29.jpg/500px-Ryan_Sessegnon_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 444,
+    "original": false
+   },
+   "original": {
+    "w": 2571,
+    "h": 2282,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ryan_Sessegnon_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 13:11:48",
+   "object": "Ryan Sessegnon 07112026 (1)",
+   "desc": "Ryan Sessegnon arriving at Craven Cottage prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 7 November 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon071120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2571 x 2282: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.382,
+     "sharp": 110,
+     "quality": null,
+     "lum": 124,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 196
+    },
+    "face": {
+     "x": 0.6071085333824158,
+     "y": 0.4349711537361145,
+     "w": 0.39289146661758423,
+     "h": 0.5375677347183228,
+     "conf": 0.614878237247467
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Ryan Sessegnon 24012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon_24012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ryan_Sessegnon_24012026_%282%29.jpg/500px-Ryan_Sessegnon_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ryan_Sessegnon_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 14:43:51",
+   "object": "Ryan Sessegnon 24012026 (2)",
+   "desc": "Ryan Sessegnon training prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon240120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.05,
+     "sharp": 481,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.29552724957466125,
+     "y": 0.4005308449268341,
+     "w": 0.1972346305847168,
+     "h": 0.2961796224117279,
+     "conf": 0.8892233967781067
+    },
+    "crop": {
+     "x": 0.1499,
+     "y": 0.1594,
+     "s": 0.4696,
+     "side": 2434,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 4
+   }
+  },
+  {
+   "order": 18,
+   "file": "Ryan Sessegnon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Sessegnon.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ryan_Sessegnon.jpg/500px-Ryan_Sessegnon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 480,
+    "original": false
+   },
+   "original": {
+    "w": 552,
+    "h": 530,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Ryan_Sessegnon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Timmy96",
+   "date": "2026-01-24 14:43:51",
+   "object": "Ryan Sessegnon",
+   "desc": "Ryan Sessegnon training prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Ryan Sessegnon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Sessegnon"
+    ]
+   ],
+   "photoKey": "ryansessegnon",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Sessegnon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "552 x 530: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.061,
+     "sharp": 563,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.3604038655757904,
+     "y": 0.2912370562553406,
+     "w": 0.32655641436576843,
+     "h": 0.3401799201965332,
+     "conf": 0.9068815112113953
+    },
+    "crop": {
+     "x": 0.1184,
+     "y": 0.0139,
+     "s": 0.7775,
+     "side": 429,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 2
+   }
+  },
+  {
+   "order": 19,
+   "file": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3696 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3696_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3696_by_Stepro.jpg/500px-2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3696_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/2020-03-10_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League_Achtelfinale%2C_RB_Leipzig_-_Tottenham_Hotspur_1DX_3696_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2020-03-10",
+   "object": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3696 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur; Kouassi Sessegnon (Tottenham Hotspur, 19)",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - Tottenham Hotspur",
+    "Ryan Sessegnon"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20200310fussballmanneruefachampionsleagueachtelfinalerbleipzigtottenhamhotspur1dx3696bystepro",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.203,
+     "sharp": 743,
+     "quality": null,
+     "lum": 80,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 179
+    },
+    "face": {
+     "x": 0.22858841717243195,
+     "y": 0.28346431255340576,
+     "w": 0.3573673963546753,
+     "h": 0.35728055238723755,
+     "conf": 0.8470454812049866
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 18,
+ "at": "2026-12-03T18:38:57.751Z",
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:37.885Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q26250297 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T20:22:39.418Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:32:15.488Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 19,
+  "pass": 6,
+  "clean": 3,
+  "best": "Ryan Sessegnon 29122024.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

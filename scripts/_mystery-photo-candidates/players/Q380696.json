@@ -1,0 +1,108 @@
+{
+ "id": "Q380696",
+ "name": "Tsuneyasu Miyamoto",
+ "era": "everyone else",
+ "rank": 683,
+ "category": "Tsuneyasu Miyamoto",
+ "categoriesOnRecord": [
+  "Tsuneyasu Miyamoto"
+ ],
+ "p18": [
+  "Tsuneyasu Miyamoto 20060516soccer4.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tsuneyasu Miyamoto"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T17:40:23.157Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:54:39.040Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tsuneyasu miyamoto\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 4,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:10:21.332Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 1,
+  "listed": 7,
+  "removed": {
+   "under 400 px, or very wide": 7
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": true,
+  "at": "2026-12-03T20:52:29.112Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:06.258Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q380696 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:31:32.558Z"
+ }
+}

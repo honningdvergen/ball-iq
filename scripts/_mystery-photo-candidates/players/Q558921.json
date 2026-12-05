@@ -1,0 +1,186 @@
+{
+ "id": "Q558921",
+ "name": "Satoru Yamagishi",
+ "era": "stopped in 2015 or later",
+ "rank": 768,
+ "category": "Satoru Yamagishi",
+ "categoriesOnRecord": [
+  "Satoru Yamagishi"
+ ],
+ "p18": [
+  "Satoru Yamagishi.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Satoru Yamagishi"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "Norihiro Nishi - Kosuke Yamamoto -Satoru Yamagishi.jpg",
+   "another player's whole name",
+   "norihiro nishi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Satoru Yamagishi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Satoru_Yamagishi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Satoru_Yamagishi.jpg/500px-Satoru_Yamagishi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 893,
+    "original": false
+   },
+   "original": {
+    "w": 1131,
+    "h": 2021,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Satoru_Yamagishi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 15:31",
+   "object": "Satoru Yamagishi",
+   "desc": "Satoru Yamagishi cropped from DSC_7717",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Satoru Yamagishi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Satoru Yamagishi"
+    ]
+   ],
+   "photoKey": "satoruyamagishi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1131 x 2021: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.094,
+     "sharp": 359,
+     "quality": null,
+     "lum": 133,
+     "faceShare": 0.42,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.6998480558395386,
+     "y": 0.11514514684677124,
+     "w": 0.20859408378601074,
+     "h": 0.11673669517040253,
+     "conf": 0.9237895607948303
+    },
+    "crop": {
+     "x": 0.5033,
+     "y": 0.02,
+     "s": 0.4967,
+     "side": 562,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 22,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T15:55:27.068Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:11:13.408Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Satoru Yamagishi.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q558921 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:36:06.651Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"satoru yamagishi\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T00:53:52.336Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:21.243Z"
+ }
+}

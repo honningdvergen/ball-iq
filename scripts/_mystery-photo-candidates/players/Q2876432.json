@@ -1,0 +1,273 @@
+{
+ "id": "Q2876432",
+ "name": "Aïssa Mandi",
+ "era": "playing now",
+ "rank": 2998,
+ "category": "Aïssa Mandi",
+ "categoriesOnRecord": [
+  "Aïssa Mandi"
+ ],
+ "p18": [
+  "Algérie - Arménie - 20140531 - Aissa Mandi.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 16
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aïssa Mandi"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Algérie - Arménie - 20140531 - Adlan Guedioura (17), Essaid Belkalem (4) et Aissa Mandi (20).jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Algérie - Arménie - 20140531 - Aissa Mandi (20), Mohamed Lamine Zemmamouche (16) et Mehdi Lacen (8).jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Algérie - Arménie - 20140531 - Aissa Mandi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Aissa_Mandi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Aissa_Mandi.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Aissa_Mandi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 1471,
+    "h": 2222,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Aissa_Mandi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 17:01:28",
+   "object": "Algérie - Arménie - 20140531 - Aissa Mandi",
+   "desc": "Algérie - Arménie - 20140531 - Aissa Mandi",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Aïssa Mandi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Aïssa Mandi"
+    ]
+   ],
+   "photoKey": "algeriearmenie20140531aissamandi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1471 x 2222: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.151,
+     "sharp": 676,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.435,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 217
+    },
+    "face": {
+     "x": 0.28675612807273865,
+     "y": 0.2680187225341797,
+     "w": 0.4347067177295685,
+     "h": 0.28789305686950684,
+     "conf": 0.8423916101455688
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.045,
+     "s": 1,
+     "side": 1471,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mandi1213.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mandi1213.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mandi1213.jpg/500px-Mandi1213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 639,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1381,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mandi1213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Stidpmi",
+   "date": "2012-07-25",
+   "object": "Mandi1213",
+   "desc": "Aissa Mandi lors de la présentation de l'effectif du Stade de Reims.",
+   "cats": [
+    "Aïssa Mandi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aïssa Mandi"
+    ]
+   ],
+   "photoKey": "mandi1213",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aïssa Mandi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1080 x 1381: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.113,
+     "sharp": 66,
+     "quality": null,
+     "lum": 119,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.32793647050857544,
+     "y": 0.31735658645629883,
+     "w": 0.4284238815307617,
+     "h": 0.3352641463279724,
+     "conf": 0.927832841873169
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:38:13.752Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:36:32.129Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Algérie - Arménie - 20140531 - Aissa Mandi.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aissa mandi\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 14,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:56:48.342Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:35:26.985Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 22,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 11,
+   "under 400 px, or very wide": 2,
+   "the same photograph twice": 1,
+   "no standard-width thumbnail": 2,
+   "face: no face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:46:53.623Z",
+  "sharpFloor": 600
+ }
+}

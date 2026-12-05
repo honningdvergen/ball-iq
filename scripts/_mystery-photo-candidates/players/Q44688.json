@@ -1,0 +1,272 @@
+{
+ "id": "Q44688",
+ "name": "Wolfgang Overath",
+ "era": "everyone else",
+ "rank": 1624,
+ "category": "Wolfgang Overath",
+ "categoriesOnRecord": [
+  "Wolfgang Overath"
+ ],
+ "p18": [
+  "Wolfgang Overath 1974.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 12,
+  "file name: another player's whole name": 1,
+  "art, by its name": 2,
+  "a scene, by its name": 1,
+  "file name: a joining word": 2,
+  "art, by its text or categories": 2,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wolfgang Overath"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "FC Koln traint op strand te Scheveningen, op achtergrond Pier v.l.n.r. Lohr, Web, Bestanddeelnr 921-8461.jpg",
+   "another player's last name",
+   "strand"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3074.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3080.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3083.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3086.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3089.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3098.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3100.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3104.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Nederland tegen West-Duitsland 2-4, spelmomenten, Bestanddeelnr 918-9496.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Paul Breitner penalty 1974.jpg",
+   "another player's whole name",
+   "paul breitner"
+  ],
+  [
+   "Wolfgang Overath und Hennes Weissweiler 1976.jpeg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Wolfgang Overath und Hennes Weissweiler 1976a.jpg",
+   "a joining word",
+   "und"
+  ]
+ ],
+ "doubts": [
+  [
+   "Wolfgang Overath 1974.jpg",
+   "its text names another player",
+   "\"gerd muller\""
+  ],
+  [
+   "Sportpressefest 1983 in der Ostseehalle (Kiel 74.690).jpg",
+   "its text names another player",
+   "\"uwe seeler\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wolfgang Overath in 1992.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wolfgang_Overath_in_1992.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Wolfgang_Overath_in_1992.jpg/500px-Wolfgang_Overath_in_1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 461,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 551,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Wolfgang_Overath_in_1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gundoganfa",
+   "date": "1992-11-11",
+   "object": "Wolfgang Overath in 1992",
+   "desc": "The photo selected as the Photo of the Year by Jülicher Nachrichten in 1992. The player on right is Wolfgang Overath.",
+   "cats": [
+    "Men's association football players from the Netherlands",
+    "Wolfgang Overath"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wolfgang Overath"
+    ]
+   ],
+   "photoKey": "wolfgangoverathin1992",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wolfgang Overath\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1992, after he was 15",
+    "598 x 551: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:37:46.748Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:26:13.415Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q44688 filetype:bitmap filew:>499",
+  "found": 21,
+  "removed": {
+   "a scene, by its name": 1,
+   "already in his list, or already set aside there": 18,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:33:39.965Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"wolfgang overath\" filetype:bitmap filew:>499"
+  ],
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "a scene, by its name": 1,
+   "art, by its name": 1,
+   "art, by its text or categories": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:49:17.449Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:40.540Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: a scene, not a portrait (\"trophy\")": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:27.336Z"
+ }
+}

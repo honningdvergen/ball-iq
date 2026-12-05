@@ -1,0 +1,110 @@
+{
+ "id": "Q70780349",
+ "name": "Jarrad Branthwaite",
+ "era": "playing now",
+ "rank": 8114,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Celebration! (54493257432) (Jarrad Branthwaite).jpg"
+ ],
+ "removed": {
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "doubts": [
+  [
+   "Celebration! (54493257432) (Jarrad Branthwaite).jpg",
+   "its text names another player",
+   "\"dwight mcneil\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:08:35.191Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:02:06.668Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jarrad branthwaite\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T06:41:44.178Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:37.222Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:31:55.179Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q70780349 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "it depicts another player too": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T21:07:48.414Z"
+ }
+}

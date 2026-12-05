@@ -1,0 +1,516 @@
+{
+ "id": "Q180444",
+ "name": "Eduardo da Silva",
+ "era": "stopped in 2015 or later",
+ "rank": 817,
+ "category": "Eduardo da Silva",
+ "categoriesOnRecord": [
+  "Eduardo da Silva"
+ ],
+ "p18": [
+  "Eduardo da Silva2.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 7,
+  "also in another person's category": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eduardo da Silva"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "doubts": [
+  [
+   "Eduardo da Silva*.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Vedran Ćorluka\")"
+  ],
+  [
+   "16-10-2015 - Динамо Киев - Шахтер Донецк - 0-3 (22050706730).jpg",
+   "depicts: also in a category of another player (\"Facundo Ferreyra\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Eduardo da Silva@.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva@.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Eduardo_da_Silva%40.jpg/500px-Eduardo_da_Silva%40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 693,
+    "original": false
+   },
+   "original": {
+    "w": 1305,
+    "h": 1809,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Eduardo_da_Silva%40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2010-03-06 17:50:50",
+   "object": "Eduardo da Silva@",
+   "desc": "Eduardo da Silva in 2010",
+   "cats": [
+    "Eduardo da Silva",
+    "Sportspeople from Croatia in 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "eduardodasilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1305 x 1809: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Eduardo da Silva().jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva().jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Eduardo_da_Silva%28%29.jpg/500px-Eduardo_da_Silva%28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 366,
+    "original": false
+   },
+   "original": {
+    "w": 2833,
+    "h": 2073,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Eduardo_da_Silva%28%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2010-01-03 18:29:14",
+   "object": "Eduardo da Silva()",
+   "desc": "Eduardo playing for Arsenal vs West Ham United in 2010.",
+   "cats": [
+    "Eduardo da Silva",
+    "Sportspeople from Croatia in 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "eduardodasilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2833 x 2073: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Zdenko.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zdenko.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Zdenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 658,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 658,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Zdenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Spilja",
+   "date": "2007-04-07",
+   "object": "Zdenko",
+   "desc": "Eduardo da Silva taking a free kick for Dinamo against Osijek.",
+   "cats": [
+    "Eduardo da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "zdenko",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "454 x 658: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Eduardo da Silva5.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva5.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Eduardo_da_Silva5.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 430,
+    "h": 673,
+    "original": true
+   },
+   "original": {
+    "w": 430,
+    "h": 673,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Eduardo_da_Silva5.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Александр Худотеплый",
+   "date": "2010-07-23",
+   "object": "Eduardo da Silva5",
+   "desc": "Eduardo da Silva",
+   "cats": [
+    "Eduardo da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "eduardodasilva5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "430 x 673: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Eduardo da Silva4.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva4.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Eduardo_da_Silva4.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 467,
+    "h": 526,
+    "original": true
+   },
+   "original": {
+    "w": 467,
+    "h": 526,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Eduardo_da_Silva4.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Александр Худотеплый",
+   "date": "2010-07-23",
+   "object": "Eduardo da Silva4",
+   "desc": "Eduardo da Silva",
+   "cats": [
+    "Eduardo da Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eduardo da Silva"
+    ]
+   ],
+   "photoKey": "eduardodasilva4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eduardo da Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "467 x 526: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Eduardo Da Silva3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_Da_Silva3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Eduardo_Da_Silva3.jpg/500px-Eduardo_Da_Silva3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 550,
+    "original": false
+   },
+   "original": {
+    "w": 625,
+    "h": 688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Eduardo_Da_Silva3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Валерий Дудуш",
+   "date": "2011-08-21",
+   "object": "Eduardo Da Silva3",
+   "desc": "Eduardo of is Attacking",
+   "cats": [
+    "2011-08-21 Shakhtar Donetsk vs Illichivets Mariupol",
+    "Eduardo da Silva"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eduardodasilva3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "625 x 688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Eduardo da Silva2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Eduardo_da_Silva2016.jpg/500px-Eduardo_da_Silva2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 447,
+    "original": false
+   },
+   "original": {
+    "w": 743,
+    "h": 664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Eduardo_da_Silva2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станіслав Ведмідь",
+   "date": "2016-03-13",
+   "object": "Eduardo da Silva2016",
+   "desc": "Едуардо - футболіст Шахтаря (Донецьк)",
+   "cats": [
+    "2016-03-13 Dnipro Dnipropetrovsk vs Shakhtar Donetsk",
+    "Eduardo da Silva",
+    "Sportspeople from Croatia in 2016"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eduardodasilva2016",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "743 x 664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T15:58:31.227Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q180444 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1,
+   "also in another person's category": 1,
+   "a scene, by its text": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:39:51.507Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:55:54.394Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"eduardo da silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 97,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's whole name": 1,
+   "file name: a joining word": 46,
+   "file name: another player's last name": 7,
+   "outside his category: his whole name not in its file name or title": 32,
+   "a scene, by its text": 1,
+   "outside his category: no football word in its categories or text": 1,
+   "under 400 px, or very wide": 2,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:57:31.055Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:37.378Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 11,
+   "under 400 px, or very wide": 5,
+   "a scene, by its text": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:41:39.631Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "already in his lists": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:28:59.062Z"
+ }
+}

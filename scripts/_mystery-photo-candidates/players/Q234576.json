@@ -1,0 +1,627 @@
+{
+ "id": "Q234576",
+ "name": "Teddy Sheringham",
+ "era": "stopped in 2015 or later",
+ "rank": 750,
+ "category": "Teddy Sheringham",
+ "categoriesOnRecord": [
+  "Teddy Sheringham"
+ ],
+ "p18": [
+  "Teddy Sheringham 2012.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "a scene, by its name": 2,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 3,
+  "a scene, by its text": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Teddy Sheringham"
+   ],
+   "files": 21,
+   "skipped": [
+    [
+     "Football Camp, 28 January 2024",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "1999 FA Cup Final Scholes goal celeb (cropped).jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "1999 FA Cup Final Scholes goal celeb.jpg",
+   "another player's last name",
+   "scholes"
+  ],
+  [
+   "1999 FA Cup Final Solano free kick (cropped).jpg",
+   "another player's last name",
+   "solano"
+  ],
+  [
+   "1999 FA Cup Final Solano free kick.jpg",
+   "another player's last name",
+   "solano"
+  ],
+  [
+   "Cascarino and Sheringham (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Cascarino and Sheringham.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Teddy Sheringham West Ham coach.jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Teddy Sheringham 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teddy_Sheringham_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Teddy_Sheringham_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 745,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 745,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Teddy_Sheringham_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2012",
+   "object": "Teddy Sheringham 2012",
+   "desc": "The English footballer Teddy Sheringham.",
+   "cats": [
+    "Teddy Sheringham"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Teddy Sheringham"
+    ]
+   ],
+   "photoKey": "teddysheringham2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "465 x 745: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Teddy Sheringham 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teddy_Sheringham_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Teddy_Sheringham_2011.jpg/500px-Teddy_Sheringham_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1070,
+    "original": false
+   },
+   "original": {
+    "w": 619,
+    "h": 1325,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Teddy_Sheringham_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "BillyBatty",
+   "date": "2011-02-05",
+   "object": "Teddy Sheringham 2011",
+   "desc": "Teddy Sheringham at The Den on Dockers Day.",
+   "cats": [
+    "Teddy Sheringham"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Teddy Sheringham"
+    ]
+   ],
+   "photoKey": "teddysheringham2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Teddy Sheringham\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "619 x 1325: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.199,
+     "sharp": 43,
+     "quality": null,
+     "lum": 135,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.5419886112213135,
+     "y": 0.1589535027742386,
+     "w": 0.234125018119812,
+     "h": 0.10941286385059357,
+     "conf": 0.7631354331970215
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Teddy Sheringham - 53492983124 (original).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teddy_Sheringham_-_53492983124_(original).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Teddy_Sheringham_-_53492983124_%28original%29.jpg/500px-Teddy_Sheringham_-_53492983124_%28original%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1345,
+    "h": 2017,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Teddy_Sheringham_-_53492983124_%28original%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-01-28 09:49:46",
+   "object": "Teddy Sheringham - 53492983124 (original)",
+   "desc": "Taken at Top Bins Football Camp on 28 January 2024.",
+   "cats": [
+    "Football Camp, 28 January 2024",
+    "Teddy Sheringham"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Teddy Sheringham"
+    ]
+   ],
+   "photoKey": "teddysheringham53492983124original",
+   "photoNumber": "53492983124",
+   "passed": [
+    "in his own category \"Teddy Sheringham\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1345 x 2017: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.111,
+     "sharp": 1134,
+     "quality": null,
+     "lum": 161,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.2855433225631714,
+     "y": 0.2340351790189743,
+     "w": 0.3712654709815979,
+     "h": 0.24751119315624237,
+     "conf": 0.9030182361602783
+    },
+    "crop": {
+     "x": 0.0613,
+     "y": 0.0321,
+     "s": 0.884,
+     "side": 1189,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 70,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Teddy Sheringham - 53493097595 (original).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teddy_Sheringham_-_53493097595_(original).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Teddy_Sheringham_-_53493097595_%28original%29.jpg/500px-Teddy_Sheringham_-_53493097595_%28original%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1367,
+    "h": 2050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Teddy_Sheringham_-_53493097595_%28original%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-01-28 09:38:39",
+   "object": "Teddy Sheringham - 53493097595 (original)",
+   "desc": "Taken at Top Bins Football Camp on 28 January 2024.",
+   "cats": [
+    "Football Camp, 28 January 2024",
+    "Teddy Sheringham"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Teddy Sheringham"
+    ]
+   ],
+   "photoKey": "teddysheringham53493097595original",
+   "photoNumber": "53493097595",
+   "passed": [
+    "in his own category \"Teddy Sheringham\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1367 x 2050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.107,
+     "sharp": 1785,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 156
+    },
+    "face": {
+     "x": 0.32993417978286743,
+     "y": 0.17414982616901398,
+     "w": 0.3125283718109131,
+     "h": 0.20837698876857758,
+     "conf": 0.8444188237190247
+    },
+    "crop": {
+     "x": 0.1446,
+     "y": 0.0042,
+     "s": 0.7441,
+     "side": 1017,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Teddy Sheringham West Ham United coach.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teddy_Sheringham_West_Ham_United_coach.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Teddy_Sheringham_West_Ham_United_coach.jpg/500px-Teddy_Sheringham_West_Ham_United_coach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 897,
+    "original": false
+   },
+   "original": {
+    "w": 1321,
+    "h": 2371,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Teddy_Sheringham_West_Ham_United_coach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2014-10-25 12:25:44",
+   "object": "Teddy Sheringham West Ham United coach",
+   "desc": "Former footballer, Teddy Sheringham as coach of West Ham United at the Boleyn Ground, October 2014",
+   "cats": [
+    "2014 in the London Borough of Newham",
+    "Boleyn Ground",
+    "Teddy Sheringham"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Teddy Sheringham"
+    ]
+   ],
+   "photoKey": "teddysheringhamwesthamunitedcoach",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Teddy Sheringham\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1321 x 2371: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.096,
+     "sharp": 641,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.434673547744751,
+     "y": 0.06643032282590866,
+     "w": 0.1896468997001648,
+     "h": 0.10568398982286453,
+     "conf": 0.8488048315048218
+    },
+    "crop": {
+     "x": 0.2888,
+     "y": 0,
+     "s": 0.4515,
+     "side": 596,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 4
+   }
+  },
+  {
+   "order": 6,
+   "file": "Teddy Sheringham.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teddy_Sheringham.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Teddy_Sheringham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 438,
+    "h": 591,
+    "original": true
+   },
+   "original": {
+    "w": 438,
+    "h": 591,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Teddy_Sheringham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "wonker from London, United Kingdom",
+   "date": "2006-10-31 16:15",
+   "object": "Teddy Sheringham",
+   "desc": "Teddy Sheringham",
+   "cats": [
+    "Jobserve",
+    "Teddy Sheringham"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Teddy Sheringham"
+    ]
+   ],
+   "photoKey": "teddysheringham",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Teddy Sheringham\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "438 x 591: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Teddy Sheringham - 53493097595.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Teddy_Sheringham_-_53493097595.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Teddy_Sheringham_-_53493097595.jpg/500px-Teddy_Sheringham_-_53493097595.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1136,
+    "h": 1420,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Teddy_Sheringham_-_53493097595.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-01-28 09:38:39",
+   "object": "Teddy Sheringham - 53493097595",
+   "desc": "Taken at Top Bins Football Camp on 28 January 2024.",
+   "cats": [
+    "Football Camp, 28 January 2024",
+    "Teddy Sheringham"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Teddy Sheringham"
+    ]
+   ],
+   "photoKey": "teddysheringham53493097595",
+   "photoNumber": "53493097595",
+   "passed": [
+    "in his own category \"Teddy Sheringham\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1136 x 1420: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.104,
+     "sharp": 1419,
+     "quality": null,
+     "lum": 147,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 185
+    },
+    "face": {
+     "x": 0.2919730842113495,
+     "y": 0.2363022118806839,
+     "w": 0.3699065148830414,
+     "h": 0.29591870307922363,
+     "conf": 0.8936814665794373
+    },
+    "crop": {
+     "x": 0.0704,
+     "y": 0,
+     "s": 0.8807,
+     "side": 1001,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 3
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T15:54:21.180Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:10:23.593Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 4,
+  "clean": 3,
+  "best": "Teddy Sheringham - 53492983124 (original).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q234576 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "it depicts another player too": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:34:50.668Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:13.722Z"
+ }
+}

@@ -1,0 +1,403 @@
+{
+ "id": "Q210944",
+ "name": "Tiago Mendes",
+ "era": "stopped in 2015 or later",
+ "rank": 1512,
+ "category": "Tiago Mendes",
+ "categoriesOnRecord": [
+  "Tiago Mendes"
+ ],
+ "p18": [
+  "Tiago Mendes - 01.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tiago Mendes"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Juventus v Chievo, 5 April 2009 - Chiellini, Tiago and Mellberg.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "20150616 - Portugal - Italie - Genève - Tiago Mendes devant Antonio Candreva.jpg",
+   "another player's whole name",
+   "antonio candreva"
+  ],
+  [
+   "Real Madrid vs. Atlético Madrid 28 September 2013 b.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Real Madrid vs. Atlético Madrid 28 September 2013 Set B 06.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Real Madrid vs. Atlético Madrid 28 September 2013 Set B 07.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Tiago Cardoso Mendes.JPG",
+   "another player's last name",
+   "cardoso"
+  ]
+ ],
+ "doubts": [
+  [
+   "Juventus v Chievo, 5 April 2009 - Bianconeri's celebration.jpg",
+   "its text names another player",
+   "\"giorgio chiellini\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tiago Mendes - 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tiago_Mendes_-_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Tiago_Mendes_-_01.jpg/500px-Tiago_Mendes_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Tiago_Mendes_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 14:32:27",
+   "object": "Tiago Mendes - 01",
+   "desc": "Tiago Mendes, footballer of Atlético de Madrid.",
+   "cats": [
+    "Sports warm-ups",
+    "Tiago Mendes",
+    "Warm-up shirts in association football"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tiago Mendes"
+    ]
+   ],
+   "photoKey": "tiagomendes01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -51,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.482,
+     "sharp": 482,
+     "quality": null,
+     "lum": 137,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.3289579749107361,
+     "y": 0.13649611175060272,
+     "w": 0.1556265950202942,
+     "h": 0.10375538468360901,
+     "conf": 0.7542873024940491
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Juventus v Chievo, 5 April 2009 - Tiago Mendes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juventus_v_Chievo,_5_April_2009_-_Tiago_Mendes.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Juventus_v_Chievo%2C_5_April_2009_-_Tiago_Mendes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 474,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 474,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Juventus_v_Chievo%2C_5_April_2009_-_Tiago_Mendes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Carlo \"Granchius\" Bonini",
+   "date": "2009-04-05 14:36:29",
+   "object": "Juventus v Chievo, 5 April 2009 - Tiago Mendes",
+   "desc": "Turin (Italy), Olympic Stadium, April 5, 2009. Juventus F.C. — A.C. ChievoVerona 3-3, Matchday 30 of Italian League 2008–09 Serie A: Juventus' midfielder Tiago Mendes in action.",
+   "cats": [
+    "2009 photographs of Italy",
+    "History of Juventus FC",
+    "Juventus FC team jerseys (Nike)",
+    "Juventus v Chievo, 5 April 2009",
+    "Sportspeople from Italy in 2009",
+    "Tiago Mendes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tiago Mendes"
+    ]
+   ],
+   "photoKey": "juventusvchievo5april2009tiagomendes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tiago Mendes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "474 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "20150616 - Portugal - Italie - Genève - Tiago Mendes 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Tiago_Mendes_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Tiago_Mendes_1.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Tiago_Mendes_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3188,
+    "h": 2125,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Tiago_Mendes_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 20:04:31",
+   "object": "20150616 - Portugal - Italie - Genève - Tiago Mendes 1",
+   "desc": "20150616 - Portugal - Italie - Genève - Tiago Mendes",
+   "cats": [
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20150616portugalitaliegenevetiagomendes1",
+   "photoNumber": null,
+   "query": "tiago mendes",
+   "passed": [
+    "found by a search of all of Commons for \"tiago mendes\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3188 x 2125: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "20150616 - Portugal - Italie - Genève - Tiago Mendes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Tiago_Mendes.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Tiago_Mendes.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Tiago_Mendes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2379,
+    "h": 1586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Tiago_Mendes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 19:37:09",
+   "object": "20150616 - Portugal - Italie - Genève - Tiago Mendes",
+   "desc": "20150616 - Portugal - Italie - Genève - Tiago Mendes",
+   "cats": [
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "20150616portugalitaliegenevetiagomendes",
+   "photoNumber": null,
+   "query": "tiago mendes",
+   "passed": [
+    "found by a search of all of Commons for \"tiago mendes\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2379 x 1586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": 38,
+     "eyes": 2,
+     "noseOffset": 0.668,
+     "sharp": 33,
+     "quality": null,
+     "lum": 124,
+     "pitch": -23,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.518264651298523,
+     "y": 0.19662082195281982,
+     "w": 0.051419854164123535,
+     "h": 0.07721254229545593,
+     "conf": 0.7049337029457092
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:32:04.630Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q210944 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:25:59.066Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tiago mendes\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: another player's whole name": 2,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 2,
+  "at": "2026-12-05T01:42:01.444Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T02:27:36.029Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:13.603Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:34:59.376Z"
+ }
+}

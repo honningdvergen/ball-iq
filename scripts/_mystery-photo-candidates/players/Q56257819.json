@@ -1,0 +1,252 @@
+{
+ "id": "Q56257819",
+ "name": "Zakaria Aboukhlal",
+ "era": "playing now",
+ "rank": 3537,
+ "category": "Zakaria Aboukhlal",
+ "categoriesOnRecord": [
+  "Zakaria Aboukhlal"
+ ],
+ "p18": [
+  "Aboukhlal asse tfc 2425.png"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zakaria Aboukhlal"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Zakaria Aboukhlal et Logan Costa - 2023-02-01.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Zakaria Aboukhlal et ses coéquipiers - 2023-02-01.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "doubts": [
+  [
+   "Aboukhlal.jpg",
+   "description: another player's last name",
+   "lens"
+  ],
+  [
+   "Zakaria Aboukhlal.jpg",
+   "description: another player's last name",
+   "lens"
+  ],
+  [
+   "Zakaria Aboukhlal 3.jpg",
+   "description: another player's last name",
+   "lens"
+  ],
+  [
+   "Zakaria Aboukhlal (cropped).jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zakaria Aboukhlal - 2023-02-01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zakaria_Aboukhlal_-_2023-02-01_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Zakaria_Aboukhlal_-_2023-02-01_%28cropped%29.jpg/500px-Zakaria_Aboukhlal_-_2023-02-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1025,
+    "original": false
+   },
+   "original": {
+    "w": 999,
+    "h": 2047,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Zakaria_Aboukhlal_-_2023-02-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2023-02-01 18:44:11",
+   "object": "Zakaria Aboukhlal - 2023-02-01 (cropped)",
+   "desc": "Zakaria Aboukhlal de face, en tenue d'échauffement sur la pelouse du Stadium de Toulouse.",
+   "cats": [
+    "Zakaria Aboukhlal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zakaria Aboukhlal"
+    ]
+   ],
+   "photoKey": "zakariaaboukhlal20230201",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zakaria Aboukhlal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "999 x 2047: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.11,
+     "sharp": 166,
+     "quality": null,
+     "lum": 156,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.42978107929229736,
+     "y": 0.0719495564699173,
+     "w": 0.15292078256607056,
+     "h": 0.07466910779476166,
+     "conf": 0.9009808301925659
+    },
+    "crop": {
+     "x": 0.3089,
+     "y": 0.0111,
+     "s": 0.3641,
+     "side": 364,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 26,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:11:44.111Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:20:52.742Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Zakaria Aboukhlal - 2023-02-01 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"zakaria aboukhlal\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 2,
+   "description: another player's last name": 3,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:56:54.468Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:15.567Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 4,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "the same photograph twice": 1,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:37:58.495Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 4,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:00:27.924Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56257819 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T23:10:59.272Z"
+ }
+}

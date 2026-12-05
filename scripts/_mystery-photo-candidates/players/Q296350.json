@@ -1,0 +1,182 @@
+{
+ "id": "Q296350",
+ "name": "Cesare Maldini",
+ "era": "everyone else",
+ "rank": 1342,
+ "category": "Cesare Maldini",
+ "categoriesOnRecord": [
+  "Cesare Maldini"
+ ],
+ "p18": [
+  "NEC tegen Feyenoord 0-2. A. C. Milaan hulptrainer Maldini op tribune, Bestanddeelnr 922-9044.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "art, by its name": 2,
+  "licence or author": 10,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cesare Maldini"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Italia - Turchia (1962) Fabbri, Maldini, Pascutti, Orlando, Fogli, Sormani.jpg",
+   "another player's last name",
+   "pascutti"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cesare Maldini op de tribune bij N.E.C. (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cesare_Maldini_op_de_tribune_bij_N.E.C._(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cesare_Maldini_op_de_tribune_bij_N.E.C._%28cropped%29.jpg/500px-Cesare_Maldini_op_de_tribune_bij_N.E.C._%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 618,
+    "original": false
+   },
+   "original": {
+    "w": 788,
+    "h": 974,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cesare_Maldini_op_de_tribune_bij_N.E.C._%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2",
+   "date": "1969-10-26",
+   "object": "Cesare Maldini op de tribune bij N.E.C. (cropped)",
+   "desc": "Cesare Maldini op de tribune bij N.E.C.",
+   "cats": [
+    "1968 in the Netherlands",
+    "Black and white photographs in the 1960s",
+    "Black and white photographs of the Netherlands",
+    "Cesare Maldini",
+    "NEC v Feyenoord, 26 October 1969",
+    "Portraits by Koen Suyk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cesare Maldini"
+    ]
+   ],
+   "photoKey": "cesaremaldiniopdetribunebijnec",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cesare Maldini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15",
+    "788 x 974: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -3,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.031,
+     "sharp": 1252,
+     "quality": null,
+     "lum": 87,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 169
+    },
+    "face": {
+     "x": 0.2914644777774811,
+     "y": 0.26180481910705566,
+     "w": 0.33855894207954407,
+     "h": 0.2739706039428711,
+     "conf": 0.8647497892379761
+    },
+    "crop": {
+     "x": 0.0653,
+     "y": 0.0385,
+     "s": 0.8061,
+     "side": 635,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 71,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:25:40.474Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:24:26.074Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Cesare Maldini op de tribune bij N.E.C. (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q296350 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "it depicts another player too": 1,
+   "no date, or a date outside his playing years": 2,
+   "licence or author": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T22:17:33.921Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:19.629Z"
+ }
+}

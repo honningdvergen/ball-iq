@@ -1,0 +1,462 @@
+{
+ "id": "Q31442",
+ "name": "Emiliano Sala",
+ "era": "stopped in 2015 or later",
+ "rank": 1054,
+ "category": "Emiliano Sala",
+ "categoriesOnRecord": [
+  "Emiliano Sala"
+ ],
+ "p18": [
+  "Emiliano Sala.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emiliano Sala"
+   ],
+   "files": 16,
+   "skipped": [
+    [
+     "2019 English Channel Piper PA-46 crash",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "RC Lens - FC Metz (09-02-2019) 69.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (09-02-2019) 71.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (09-02-2019) 72.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emiliano Sala.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emiliano_Sala.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Emiliano_Sala.jpg/500px-Emiliano_Sala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2765,
+    "h": 4147,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Emiliano_Sala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fabrizio Neitzke",
+   "date": "2017-05-14 21:05:20",
+   "object": "Emiliano Sala",
+   "desc": "Emiliano Sala in a match against Guingamp. Check uploader's description below.",
+   "cats": [
+    "2017 in Nantes",
+    "Emiliano Sala"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emiliano Sala"
+    ]
+   ],
+   "photoKey": "emilianosala",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2765 x 4147: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.332,
+     "sharp": 273,
+     "quality": null,
+     "lum": 93,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.36894768476486206,
+     "y": 0.08770839124917984,
+     "w": 0.1285037398338318,
+     "h": 0.08563701063394547,
+     "conf": 0.9338199496269226
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Emiliano Sala (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emiliano_Sala_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Emiliano_Sala_%28cropped%29.jpg/500px-Emiliano_Sala_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 1203,
+    "h": 1527,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Emiliano_Sala_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fabrizio Neitzke",
+   "date": "2017-05-14 21:05:20",
+   "object": "Emiliano Sala (cropped)",
+   "desc": "Emiliano Sala in a match against Guingamp. Check uploader's description below.",
+   "cats": [
+    "2017 in Nantes",
+    "Emiliano Sala"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Sala"
+    ]
+   ],
+   "photoKey": "emilianosala",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emiliano Sala\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1203 x 1527: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.312,
+     "sharp": 1261,
+     "quality": null,
+     "lum": 108,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 148
+    },
+    "face": {
+     "x": 0.22354944050312042,
+     "y": 0.1675783097743988,
+     "w": 0.29673510789871216,
+     "h": 0.2336427867412567,
+     "conf": 0.9167380928993225
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Emiliano Sala (cropped 2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emiliano_Sala_(cropped_2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Emiliano_Sala_%28cropped_2%29.jpg/500px-Emiliano_Sala_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 765,
+    "h": 923,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Emiliano_Sala_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fabrizio Neitzke",
+   "date": "2017-05-14 21:05:20",
+   "object": "Emiliano Sala (cropped 2)",
+   "desc": "Emiliano Sala in a match against Guingamp. Check uploader's description below.",
+   "cats": [
+    "2017 in Nantes",
+    "Emiliano Sala"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Sala"
+    ]
+   ],
+   "photoKey": "emilianosala",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emiliano Sala\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "765 x 923: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.311,
+     "sharp": 914,
+     "quality": null,
+     "lum": 102,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 229
+    },
+    "face": {
+     "x": 0.1424371600151062,
+     "y": 0.22991381585597992,
+     "w": 0.4582691192626953,
+     "h": 0.3799458146095276,
+     "conf": 0.7297285795211792
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Tributes at the Cardiff City Stadium for the missing Cardiff City (former FC Nantes) footballer Emiliano Sala. (32998930728).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tributes_at_the_Cardiff_City_Stadium_for_the_missing_Cardiff_City_(former_FC_Nantes)_footballer_Emiliano_Sala._(32998930728).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tributes_at_the_Cardiff_City_Stadium_for_the_missing_Cardiff_City_%28former_FC_Nantes%29_footballer_Emiliano_Sala._%2832998930728%29.jpg/500px-Tributes_at_the_Cardiff_City_Stadium_for_the_missing_Cardiff_City_%28former_FC_Nantes%29_footballer_Emiliano_Sala._%2832998930728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 314,
+    "original": false
+   },
+   "original": {
+    "w": 6003,
+    "h": 3774,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Tributes_at_the_Cardiff_City_Stadium_for_the_missing_Cardiff_City_%28former_FC_Nantes%29_footballer_Emiliano_Sala._%2832998930728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Dennis Kallmer",
+   "date": "2019-01-25 12:49",
+   "object": "Tributes at the Cardiff City Stadium for the missing Cardiff City (former FC Nantes) footballer Emiliano Sala. (32998930728)",
+   "desc": "Tributes at the Cardiff City Stadium for the missing Cardiff City (former FC Nantes) footballer Emiliano Sala.",
+   "cats": [
+    "Buildings in Cardiff photographed in 2019",
+    "Cardiff City Stadium",
+    "Emiliano Sala",
+    "Floral tributes",
+    "January 2019 in Cardiff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Sala"
+    ]
+   ],
+   "photoKey": "tributesatthecardiffcitystadiumforthemissingcardiffcityformerfcnantesfootballeremilianosala32998930728",
+   "photoNumber": "32998930728",
+   "passed": [
+    "in his own category \"Emiliano Sala\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "6003 x 3774: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "ProgresoSFE-ESala-Progreso-2005.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ProgresoSFE-ESala-Progreso-2005.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/ProgresoSFE-ESala-Progreso-2005.jpg/500px-ProgresoSFE-ESala-Progreso-2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 627,
+    "original": false
+   },
+   "original": {
+    "w": 664,
+    "h": 832,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/ProgresoSFE-ESala-Progreso-2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "El autor Gudiño ha colocado con anterioridad la foto en el Facebook del Club San Martín, de donde puede que hayan surgido copias (que si publicadas en la red, n",
+   "date": "2020-09-08 15:06:00",
+   "object": "ProgresoSFE-ESala-Progreso-2005",
+   "desc": "Mostrar al jugador más conocido surgido de las entrañas del club, con su propia camiseta. Foto de Tato Gudiño",
+   "cats": [
+    "Emiliano Sala"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "progresosfeesalaprogreso2005",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "664 x 832: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:11:08.122Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q31442 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:57:33.743Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:15:02.697Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"emiliano sala\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "under 400 px, or very wide": 3,
+   "outside his category: his whole name not in its file name or title": 5,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:14:09.066Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:45.007Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 8,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 4,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:55:22.074Z",
+  "sharpFloor": 300
+ }
+}

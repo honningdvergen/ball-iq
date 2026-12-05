@@ -1,0 +1,648 @@
+{
+ "id": "Q42847487",
+ "name": "Billy Gilmour",
+ "era": "playing now",
+ "rank": 4320,
+ "category": "Billy Gilmour (footballer)",
+ "categoriesOnRecord": [
+  "Billy Gilmour (footballer)"
+ ],
+ "p18": [
+  "Billy Gilmour 2021-08-07 1 (cropped) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Billy Gilmour (footballer)"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "First Minister meets with Scottish National Football Team - 55168603663.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Billy Gilmour 2021-08-07 1 (cropped) (cropped).jpg",
+   "description: another player's last name",
+   "james"
+  ],
+  [
+   "Billy Gilmour 2021-08-07 1 (cropped).jpg",
+   "description: another player's last name",
+   "james"
+  ],
+  [
+   "Billy Gilmour 2021-08-07 1.jpg",
+   "description: another player's last name",
+   "james"
+  ],
+  [
+   "Espana-escocia-sub19-80 (32156103257).jpg",
+   "depicts: also in a category of another player (\"Sergio Gómez Martín\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Billy Gilmour, 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Billy_Gilmour,_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Billy_Gilmour%2C_2018_%28cropped%29.jpg/500px-Billy_Gilmour%2C_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 655,
+    "h": 888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Billy_Gilmour%2C_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Goodreg3",
+   "date": "2018-12-27 23:54:26",
+   "object": "Billy Gilmour, 2018 (cropped)",
+   "desc": "Billy Gilmour",
+   "cats": [
+    "Billy Gilmour (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Billy Gilmour (footballer)"
+    ]
+   ],
+   "photoKey": "billygilmour2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Billy Gilmour (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "655 x 888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.144,
+     "sharp": 457,
+     "quality": null,
+     "lum": 126,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 418
+    },
+    "face": {
+     "x": 0.164192795753479,
+     "y": 0.2274010330438614,
+     "w": 0.835807204246521,
+     "h": 0.6540225744247437,
+     "conf": 0.8729665279388428
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Billy Gilmour, 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Billy_Gilmour,_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Billy_Gilmour%2C_2018.jpg/500px-Billy_Gilmour%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 1125,
+    "h": 1345,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Billy_Gilmour%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Goodreg3",
+   "date": "2018-12-27 23:54:26",
+   "object": "Billy Gilmour, 2018",
+   "desc": "Billy Gilmour",
+   "cats": [
+    "Billy Gilmour (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Billy Gilmour (footballer)"
+    ]
+   ],
+   "photoKey": "billygilmour2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Billy Gilmour (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1125 x 1345: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Chelsea 7 Grimsby 1 (48798190337).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_7_Grimsby_1_(48798190337).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chelsea_7_Grimsby_1_%2848798190337%29.jpg/500px-Chelsea_7_Grimsby_1_%2848798190337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Chelsea_7_Grimsby_1_%2848798190337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-09-25 18:46",
+   "object": "Chelsea 7 Grimsby 1 (48798190337)",
+   "desc": "Billy Gilmour",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Men wearing blue association football jerseys",
+    "Number 47 on association football kits",
+    "Photographs by Chelsea Debs in September 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Billy Gilmour (footballer)"
+    ]
+   ],
+   "photoKey": "chelsea7grimsby148798190337",
+   "photoNumber": "48798190337",
+   "passed": [
+    "in his own category \"Billy Gilmour (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2592 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.076,
+     "sharp": 94,
+     "quality": null,
+     "lum": 79,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.4562091827392578,
+     "y": 0.06681240350008011,
+     "w": 0.1299709677696228,
+     "h": 0.08661513775587082,
+     "conf": 0.8778262138366699
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655103818).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655103818).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Chelsea_2_Sheffield_Utd_2_%2848655103818%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655103818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2874,
+    "h": 3592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chelsea_2_Sheffield_Utd_2_%2848655103818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 15:44",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655103818)",
+   "desc": "31.8.19",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Men wearing blue association football jerseys",
+    "Number 28 on association football kits",
+    "Number 47 on association football kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655103818",
+   "photoNumber": "48655103818",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2874 x 3592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Espana-escocia-sub19-16 (46374467514).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Espana-escocia-sub19-16_(46374467514).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Espana-escocia-sub19-16_%2846374467514%29.jpg/500px-Espana-escocia-sub19-16_%2846374467514%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2667,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Espana-escocia-sub19-16_%2846374467514%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pedro Semitiel from Cehegín, España",
+   "date": "2019-02-14 12:11",
+   "object": "Espana-escocia-sub19-16 (46374467514)",
+   "desc": "espana-escocia-sub19-16",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Men with association football balls",
+    "Number 10 on association football kits",
+    "Spain U19 v Scotland U19, 14 February 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "espanaescociasub191646374467514",
+   "photoNumber": "46374467514",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2667 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Espana-escocia-sub19-16 (46374467514) (gilmour).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Espana-escocia-sub19-16_(46374467514)_(gilmour).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Espana-escocia-sub19-16_%2846374467514%29_%28gilmour%29.jpg/500px-Espana-escocia-sub19-16_%2846374467514%29_%28gilmour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 583,
+    "original": false
+   },
+   "original": {
+    "w": 844,
+    "h": 984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Espana-escocia-sub19-16_%2846374467514%29_%28gilmour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pedro Semitiel from Cehegín, España",
+   "date": "2019-02-14 12:11",
+   "object": "Espana-escocia-sub19-16 (46374467514) (gilmour)",
+   "desc": "espana-escocia-sub19-16",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Male people wearing blue association football jerseys",
+    "Number 10 on association football kits",
+    "Spain U19 v Scotland U19, 14 February 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "espanaescociasub191646374467514gilmour",
+   "photoNumber": "46374467514",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "844 x 984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.061,
+     "sharp": 439,
+     "quality": null,
+     "lum": 90,
+     "faceShare": 0.42,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 136
+    },
+    "face": {
+     "x": 0.3127644956111908,
+     "y": 0.24808627367019653,
+     "w": 0.2725353538990021,
+     "h": 0.23372206091880798,
+     "conf": 0.7682080864906311
+    },
+    "crop": {
+     "x": 0.1537,
+     "y": 0.0574,
+     "s": 0.6489,
+     "side": 548,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "Espana-escocia-sub19-3 (32156296097) (gilmour).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Espana-escocia-sub19-3_(32156296097)_(gilmour).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Espana-escocia-sub19-3_%2832156296097%29_%28gilmour%29.jpg/500px-Espana-escocia-sub19-3_%2832156296097%29_%28gilmour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 573,
+    "original": false
+   },
+   "original": {
+    "w": 529,
+    "h": 606,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Espana-escocia-sub19-3_%2832156296097%29_%28gilmour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pedro Semitiel from Cehegín, España",
+   "date": "2019-02-14 11:59",
+   "object": "Espana-escocia-sub19-3 (32156296097) (gilmour)",
+   "desc": "espana-escocia-sub19-3",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Men wearing blue association football jerseys",
+    "Number 10 on association football kits",
+    "Spain U19 v Scotland U19, 14 February 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "espanaescociasub19332156296097gilmour",
+   "photoNumber": "32156296097",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "529 x 606: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.109,
+     "sharp": 602,
+     "quality": null,
+     "lum": 73,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 112
+    },
+    "face": {
+     "x": 0.3476671576499939,
+     "y": 0.3090745508670807,
+     "w": 0.22376346588134766,
+     "h": 0.19525453448295593,
+     "conf": 0.9148657321929932
+    },
+    "crop": {
+     "x": 0.2171,
+     "y": 0.1498,
+     "s": 0.5328,
+     "side": 282,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 48,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:29:30.459Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"billy gilmour\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 7,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:01:04.444Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:30.275Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "the same photograph twice": 2,
+   "face: offCentre": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:38:22.355Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "already in his lists": 8,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 2,
+   "face: more than one face": 1,
+   "face: lookingDown": 2,
+   "face: smallFace": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:15:56.743Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q42847487 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "also in another person's category": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T23:14:02.198Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:49:47.972Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 2,
+  "clean": 0,
+  "best": "Espana-escocia-sub19-3 (32156296097) (gilmour).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

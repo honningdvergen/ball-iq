@@ -1,0 +1,155 @@
+{
+ "id": "Q218165",
+ "name": "Pauleta",
+ "era": "everyone else",
+ "rank": 1525,
+ "category": "Pedro Pauleta",
+ "categoriesOnRecord": [
+  "Pedro Pauleta"
+ ],
+ "p18": [
+  "Pauleta2011.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pedro Pauleta"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Pedro Pauleta 2012.jpg",
+   "another player's last name",
+   "pedro"
+  ],
+  [
+   "Pedro Pauleta.jpg",
+   "another player's last name",
+   "pedro"
+  ],
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Pauleta Coupe de la Ligue.jpg",
+   "its text names another player",
+   "\"pedro miguel\""
+  ],
+  [
+   "KL 2018 (12).jpg",
+   "description: another player's last name",
+   "pedro"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:32:56.622Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:35:06.156Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q218165 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:27:11.071Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pauleta\" filetype:bitmap filew:>499",
+   "\"pedro pauleta\" filetype:bitmap filew:>499"
+  ],
+  "found": 32,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 6,
+   "art, by its name": 5,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 10,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 3,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:42:41.604Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:16.924Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "a one-word name with another name beside it in its file name": 1,
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:17.184Z"
+ }
+}

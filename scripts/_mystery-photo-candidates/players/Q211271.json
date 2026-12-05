@@ -1,0 +1,734 @@
+{
+ "id": "Q211271",
+ "name": "Kurt Zouma",
+ "era": "playing now",
+ "rank": 1075,
+ "category": "Kurt Zouma",
+ "categoriesOnRecord": [
+  "Kurt Zouma"
+ ],
+ "p18": [
+  "Kurt Zouma West Ham (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 9,
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 1,
+  "file name: its name is about a club or a place, not him": 3,
+  "under 400 px, or very wide": 11,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 39
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kurt Zouma"
+   ],
+   "files": 71,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 71,
+ "someoneElse": [
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Bournemouth v West Ham 2023.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21501580231).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Derlis González and Kurt Zouma - Дерлис Гонсалес и Курт Зума (22165371039).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham v West Ham 0423.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Haaland Premier League first.jpeg",
+   "another player's last name",
+   "haaland"
+  ],
+  [
+   "John Terry, Asmir Begović, Nemanja Matić, Cesc Fàbregas, Kurt Zouma - Джон Терри, Асмир Бегович, Неманья Матич, Сеск Фабрегас, Курт Зума (22164514828).jpg",
+   "another player's whole name",
+   "john terry"
+  ],
+  [
+   "Kurt Zouma West Ham (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Kurt Zouma West Ham.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Luton v West Ham 2023.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (17).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (18).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (19).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham v Alkmaar.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham v Leverkusen April 2024.jpeg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kurt Zouma Chelsea 3 Watford 0 FA Cup 3rd round.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Diego Costa in 2015\")"
+  ],
+  [
+   "FC Chelsea Team Photo (22164215840).jpg",
+   "depicts: its text names another player",
+   "diego costa"
+  ],
+  [
+   "20-10-2015 - Champions League. FC Dynamo Kyiv - Chelsea. Динамо Киев - Челси - 0-0 (22339188442).jpg",
+   "depicts: its text names another player",
+   "diego costa"
+  ],
+  [
+   "20-10-2015 - Champions League. FC Dynamo Kyiv - Chelsea. Динамо Киев - Челси - 0-0 (22164515668).jpg",
+   "depicts: its text names another player",
+   "diego costa"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kurt Zouma (03-08-2011).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kurt_Zouma_(03-08-2011).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kurt_Zouma_%2803-08-2011%29.jpg/500px-Kurt_Zouma_%2803-08-2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1750,
+    "h": 2625,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kurt_Zouma_%2803-08-2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "KevFB",
+   "date": "2011-08-03",
+   "object": "Kurt Zouma (03-08-2011)",
+   "desc": "Football player Kurt Zouma training with AS Saint-Etienne, on August 3rd, 2011 (L'Etrat, France).",
+   "cats": [
+    "Kurt Zouma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kurt Zouma"
+    ]
+   ],
+   "photoKey": "kurtzouma03082011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kurt Zouma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1750 x 2625: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.288,
+     "sharp": 1151,
+     "quality": null,
+     "lum": 67,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 152
+    },
+    "face": {
+     "x": 0.437300443649292,
+     "y": 0.19328516721725464,
+     "w": 0.3041650652885437,
+     "h": 0.2027948498725891,
+     "conf": 0.7146697640419006
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kurt Zouma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kurt_Zouma.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kurt_Zouma.jpg/500px-Kurt_Zouma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2501,
+    "h": 3751,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Kurt_Zouma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs)",
+   "date": "2017-05-15 19:07:46",
+   "object": "Kurt Zouma",
+   "desc": "Chelsea 4 Watford 3",
+   "cats": [
+    "Kurt Zouma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kurt Zouma"
+    ]
+   ],
+   "photoKey": "kurtzouma",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kurt Zouma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2501 x 3751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 58,
+     "quality": null,
+     "lum": 116,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.5124769806861877,
+     "y": 0.08052315562963486,
+     "w": 0.1078040599822998,
+     "h": 0.07185610383749008,
+     "conf": 0.7374573349952698
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kurt Zouma October 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kurt_Zouma_October_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Kurt_Zouma_October_2014.jpg/500px-Kurt_Zouma_October_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 580,
+    "h": 688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kurt_Zouma_October_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-10-21 18:50:18",
+   "object": "Kurt Zouma October 2014",
+   "desc": "Chelsea 6 Maribor 0 Champions League",
+   "cats": [
+    "Chelsea v Maribor, 21 October 2014",
+    "Kurt Zouma",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kurt Zouma"
+    ]
+   ],
+   "photoKey": "kurtzoumaoctober2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kurt Zouma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "580 x 688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.353,
+     "sharp": 161,
+     "quality": null,
+     "lum": 103,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 164
+    },
+    "face": {
+     "x": 0.5638390779495239,
+     "y": 0.19571219384670258,
+     "w": 0.3273546099662781,
+     "h": 0.2760234475135803,
+     "conf": 0.6796579957008362
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Chelsea 1 Everton 0 (15888380654).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Everton_0_(15888380654).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Chelsea_1_Everton_0_%2815888380654%29.jpg/500px-Chelsea_1_Everton_0_%2815888380654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2037,
+    "h": 3056,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Chelsea_1_Everton_0_%2815888380654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs)",
+   "date": "2015-02-11 19:55",
+   "object": "Chelsea 1 Everton 0 (15888380654)",
+   "desc": "Chelsea 1 Everton 0",
+   "cats": [
+    "Chelsea v Everton, 11 February 2015",
+    "Kurt Zouma",
+    "Photographs by Chelsea Debs in February 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1everton015888380654",
+   "photoNumber": "15888380654",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2037 x 3056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Chelsea 1 Everton 0 (16323252028).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Everton_0_(16323252028).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Chelsea_1_Everton_0_%2816323252028%29.jpg/500px-Chelsea_1_Everton_0_%2816323252028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3344,
+    "h": 3344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Chelsea_1_Everton_0_%2816323252028%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs)",
+   "date": "2015-02-11 20:32",
+   "object": "Chelsea 1 Everton 0 (16323252028)",
+   "desc": "Chelsea 1 Everton 0",
+   "cats": [
+    "Chelsea v Everton, 11 February 2015",
+    "Kurt Zouma",
+    "Photographs by Chelsea Debs in February 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1everton016323252028",
+   "photoNumber": "16323252028",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3344 x 3344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655110728).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655110728).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Chelsea_2_Sheffield_Utd_2_%2848655110728%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655110728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2762,
+    "h": 3453,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Chelsea_2_Sheffield_Utd_2_%2848655110728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 14:34",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655110728)",
+   "desc": "31.8.19",
+   "cats": [
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Kurt Zouma",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655110728",
+   "photoNumber": "48655110728",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2762 x 3453: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Chelsea 6 Maribor 0 Champions League (14978819714).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_6_Maribor_0_Champions_League_(14978819714).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Chelsea_6_Maribor_0_Champions_League_%2814978819714%29.jpg/500px-Chelsea_6_Maribor_0_Champions_League_%2814978819714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2006,
+    "h": 3008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Chelsea_6_Maribor_0_Champions_League_%2814978819714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-10-21 19:17",
+   "object": "Chelsea 6 Maribor 0 Champions League (14978819714)",
+   "desc": "Chelsea 6 Maribor 0 Champions League",
+   "cats": [
+    "Chelsea v Maribor, 21 October 2014",
+    "Kurt Zouma",
+    "Mitja Viler",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea6maribor0championsleague14978819714",
+   "photoNumber": "14978819714",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2006 x 3008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16204857347).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_lLiverpool_0_(2-1_agg)_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley!_(16204857347).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816204857347%29.jpg/500px-Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816204857347%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2230,
+    "h": 3344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816204857347%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-27 22:26",
+   "object": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16204857347)",
+   "desc": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley!",
+   "cats": [
+    "Chelsea v Liverpool, 27 January 2015",
+    "Kurt Zouma",
+    "Photographs by Chelsea Debs in January 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1lliverpool021aggcapitalonecupsemifinal2ndlegonourwaytowembley16204857347",
+   "photoNumber": "16204857347",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2230 x 3344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:12:32.168Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q211271 filetype:bitmap filew:>499",
+  "found": 69,
+  "removed": {
+   "it depicts another player too": 41,
+   "already in his list, or already set aside there": 20,
+   "its text names another player": 3
+  },
+  "added": 5,
+  "at": "2026-12-04T21:59:29.805Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:16:30.142Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kurt zouma\" filetype:bitmap filew:>499"
+  ],
+  "found": 76,
+  "removed": {
+   "already in his list, or already set aside there": 29,
+   "file name: another player's last name": 4,
+   "file name: its name is about a club or a place, not him": 1,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 9,
+   "outside his category: his whole name not in its file name or title": 32
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:01.156Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:53.841Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 71,
+  "removed": {
+   "already in his lists": 29,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 11,
+   "also in another person's category": 29,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:56:13.962Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:31:49.093Z"
+ }
+}

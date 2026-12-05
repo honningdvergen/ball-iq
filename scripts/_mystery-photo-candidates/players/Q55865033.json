@@ -1,0 +1,320 @@
+{
+ "id": "Q55865033",
+ "name": "Maxence Caqueret",
+ "era": "playing now",
+ "rank": 8878,
+ "category": "Maxence Caqueret",
+ "categoriesOnRecord": [
+  "Maxence Caqueret"
+ ],
+ "p18": [
+  "Maxence Caqueret (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maxence Caqueret"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Maxence Caqueret (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxence_Caqueret_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Maxence_Caqueret_%28cropped%29.jpg/500px-Maxence_Caqueret_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 621,
+    "original": false
+   },
+   "original": {
+    "w": 755,
+    "h": 937,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Maxence_Caqueret_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jim Easton",
+   "date": "2021-09-16 21:39:26",
+   "object": "Maxence Caqueret (cropped)",
+   "desc": "Rangers 0 Lyon 2",
+   "cats": [
+    "Maxence Caqueret"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Maxence Caqueret"
+    ]
+   ],
+   "photoKey": "maxencecaqueret",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "755 x 937: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.029,
+     "sharp": 326,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.37028026580810547,
+     "y": 0.10176672786474228,
+     "w": 0.22117960453033447,
+     "h": 0.17807143926620483,
+     "conf": 0.9127139449119568
+    },
+    "crop": {
+     "x": 0.2261,
+     "y": 0,
+     "s": 0.5266,
+     "side": 398,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 48,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Maxence Caqueret Como 2025-1 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxence_Caqueret_Como_2025-1_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maxence_Caqueret_Como_2025-1_%28cropped%29.jpg/500px-Maxence_Caqueret_Como_2025-1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 791,
+    "original": false
+   },
+   "original": {
+    "w": 1170,
+    "h": 1850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Maxence_Caqueret_Como_2025-1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fra Casa",
+   "date": "2025-02-07",
+   "object": "Maxence Caqueret Como 2025-1 (cropped)",
+   "desc": "Maxence Cacqueret with Como 1907 before Como-Juventus (Serie A 2024-25)",
+   "cats": [
+    "Como 1907 v Juventus FC, 7 February 2025",
+    "Maxence Caqueret"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxence Caqueret"
+    ]
+   ],
+   "photoKey": "maxencecaqueretcomo20251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxence Caqueret\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1170 x 1850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.108,
+     "sharp": 85,
+     "quality": null,
+     "lum": 75,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 149
+    },
+    "face": {
+     "x": 0.3237599730491638,
+     "y": 0.10953664034605026,
+     "w": 0.2977049946784973,
+     "h": 0.18818113207817078,
+     "conf": 0.8241391181945801
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "CacqueretComo2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CacqueretComo2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/CacqueretComo2025.jpg/500px-CacqueretComo2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 546,
+    "h": 845,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/CacqueretComo2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fra Casa",
+   "date": "2025-05-10",
+   "object": "CacqueretComo2025",
+   "desc": "Maxence Cacqueret with Como in 2025",
+   "cats": [
+    "Como 1907 v Cagliari Calcio, 10 May 2025",
+    "Maxence Caqueret"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "cacqueretcomo2025",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "546 x 845: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:43:22.072Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"maxence caqueret\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:27:59.142Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:43:16.966Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 3,
+   "also in another person's category": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:25:36.918Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q55865033 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T23:21:20.224Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:50:26.365Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Maxence Caqueret (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

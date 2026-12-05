@@ -1,0 +1,683 @@
+{
+ "id": "Q17633812",
+ "name": "Hirving Lozano",
+ "era": "playing now",
+ "rank": 1734,
+ "category": "Hirving Lozano",
+ "categoriesOnRecord": [
+  "Hirving Lozano"
+ ],
+ "p18": [
+  "Spartak - Napoli (16).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 6,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hirving Lozano"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 20.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 28.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 43.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 47.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 53.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Spartak - Napoli (16).jpg",
+   "another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mex-Kor (26).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(26).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mex-Kor_%2826%29.jpg/500px-Mex-Kor_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 736,
+    "original": false
+   },
+   "original": {
+    "w": 815,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Mex-Kor_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-24 10:52:45",
+   "object": "Mex-Kor (26)",
+   "desc": "Hirving Lozano",
+   "cats": [
+    "2018 FIFA World Cup Match 28, Korea Republic v Mexico",
+    "Hirving Lozano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hirving Lozano"
+    ]
+   ],
+   "photoKey": "mexkor26",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hirving Lozano\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "815 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.173,
+     "sharp": 915,
+     "quality": null,
+     "lum": 133,
+     "faceShare": 0.419,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.3875907063484192,
+     "y": 0.08211392909288406,
+     "w": 0.1508135199546814,
+     "h": 0.10244809836149216,
+     "conf": 0.8907791376113892
+    },
+    "crop": {
+     "x": 0.3093,
+     "y": 0,
+     "s": 0.3591,
+     "side": 293,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mex-Kor (44).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(44).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mex-Kor_%2844%29.jpg/500px-Mex-Kor_%2844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 896,
+    "original": false
+   },
+   "original": {
+    "w": 670,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Mex-Kor_%2844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-24 10:51:44",
+   "object": "Mex-Kor (44)",
+   "desc": "Hirving Lozano",
+   "cats": [
+    "2018 FIFA World Cup Match 28, Korea Republic v Mexico",
+    "Hirving Lozano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hirving Lozano"
+    ]
+   ],
+   "photoKey": "mexkor44",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hirving Lozano\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "670 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.289,
+     "sharp": 637,
+     "quality": null,
+     "lum": 138,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.3597825765609741,
+     "y": 0.07263254374265671,
+     "w": 0.1566947102546692,
+     "h": 0.0874638482928276,
+     "conf": 0.8674600124359131
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ger-Mex (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ger-Mex_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ger-Mex_%2810%29.jpg/500px-Ger-Mex_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 852,
+    "original": false
+   },
+   "original": {
+    "w": 515,
+    "h": 878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ger-Mex_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-06-21 22:09:30",
+   "object": "Ger-Mex (10)",
+   "desc": "Hirving Lozano",
+   "cats": [
+    "2018 FIFA World Cup Match 11, Germany v Mexico",
+    "Hirving Lozano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hirving Lozano"
+    ]
+   ],
+   "photoKey": "germex10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hirving Lozano\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "515 x 878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.419,
+     "sharp": 433,
+     "quality": null,
+     "lum": 148,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.5210442543029785,
+     "y": 0.10685994476079941,
+     "w": 0.1762077808380127,
+     "h": 0.10338879376649857,
+     "conf": 0.7530408501625061
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ger-Mex (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ger-Mex_(11).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ger-Mex_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 495,
+    "h": 794,
+    "original": true
+   },
+   "original": {
+    "w": 495,
+    "h": 794,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ger-Mex_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-06-21 22:09:36",
+   "object": "Ger-Mex (11)",
+   "desc": "Hirving Lozano",
+   "cats": [
+    "2018 FIFA World Cup Match 11, Germany v Mexico",
+    "Hirving Lozano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hirving Lozano"
+    ]
+   ],
+   "photoKey": "germex11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hirving Lozano\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "495 x 794: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Hirving Lozano 2 at Russia 2018 FIFA World Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hirving_Lozano_2_at_Russia_2018_FIFA_World_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Hirving_Lozano_2_at_Russia_2018_FIFA_World_Cup.jpg/500px-Hirving_Lozano_2_at_Russia_2018_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 3864,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Hirving_Lozano_2_at_Russia_2018_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Weroarnau",
+   "date": "2018-06-27 15:57:37",
+   "object": "Hirving Lozano 2 at Russia 2018 FIFA World Cup",
+   "desc": "Hirving Lozano at Russia 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 44, Mexico v Sweden",
+    "Hirving Lozano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hirving Lozano"
+    ]
+   ],
+   "photoKey": "hirvinglozano2atrussia2018fifaworldcup",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hirving Lozano\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5152 x 3864: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.175,
+     "sharp": 18,
+     "quality": null,
+     "lum": 81,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.2868613004684448,
+     "y": 0.3034805655479431,
+     "w": 0.05104035139083862,
+     "h": 0.06805729866027832,
+     "conf": 0.7091884016990662
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Hirving Lozano at Russia 2018 FIFA World Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hirving_Lozano_at_Russia_2018_FIFA_World_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Hirving_Lozano_at_Russia_2018_FIFA_World_Cup.jpg/500px-Hirving_Lozano_at_Russia_2018_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 3864,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Hirving_Lozano_at_Russia_2018_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Weroarnau",
+   "date": "2018-06-27 15:57:50",
+   "object": "Hirving Lozano at Russia 2018 FIFA World Cup",
+   "desc": "Hirving Lozano at Russia 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 44, Mexico v Sweden",
+    "Hirving Lozano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hirving Lozano"
+    ]
+   ],
+   "photoKey": "hirvinglozanoatrussia2018fifaworldcup",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hirving Lozano\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5152 x 3864: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Mex-Kor (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Mex-Kor_%2811%29.jpg/500px-Mex-Kor_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 364,
+    "original": false
+   },
+   "original": {
+    "w": 1647,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mex-Kor_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-24 10:49:05",
+   "object": "Mex-Kor (11)",
+   "desc": "Hirving Lozano",
+   "cats": [
+    "2018 FIFA World Cup Match 28, Korea Republic v Mexico",
+    "Hirving Lozano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hirving Lozano"
+    ]
+   ],
+   "photoKey": "mexkor11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hirving Lozano\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1647 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Hirving Lozano.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Hirving_Lozano.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Hirving_Lozano.png/500px-Hirving_Lozano.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 502,
+    "h": 628,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hirving_Lozano.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Selección Nacional de México",
+   "date": "2025-11-13",
+   "object": "Hirving Lozano",
+   "desc": "Hirving Lozano en 2025",
+   "cats": [
+    "Association football players"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hirvinglozano",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "502 x 628: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.225,
+     "sharp": 245,
+     "quality": null,
+     "lum": 85,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 239
+    },
+    "face": {
+     "x": 0.17475876212120056,
+     "y": 0.17142635583877563,
+     "w": 0.477301687002182,
+     "h": 0.3818923830986023,
+     "conf": 0.7875367403030396
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:44:50.858Z",
+ "doubts": [
+  [
+   "Coréia do Sul x México - Futebol masculino - Olimpíada Rio 2016 (28614421050) (cropped).jpg",
+   "depicts: its text names another player",
+   "kwon chang hoon"
+  ],
+  [
+   "Coréia do Sul x México - Futebol masculino - Olimpíada Rio 2016 (28614422010) (cropped).jpg",
+   "depicts: its text names another player",
+   "kwon chang hoon"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17633812 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "its text names another player": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T22:41:30.032Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:34:55.732Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 1,
+  "clean": 0,
+  "best": "Mex-Kor (26).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hirving lozano\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "art, by its name": 5,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:00:24.586Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:18.931Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 16,
+   "its text names another player": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:15:21.962Z",
+  "sharpFloor": 600
+ }
+}

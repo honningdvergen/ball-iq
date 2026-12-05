@@ -1,0 +1,101 @@
+{
+ "id": "Q455799",
+ "name": "Baltazar",
+ "era": "everyone else",
+ "rank": 1698,
+ "category": "Baltazar Maria de Morais",
+ "categoriesOnRecord": [
+  "Baltazar Maria de Morais"
+ ],
+ "p18": [
+  "Baltazar Morais.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Baltazar Maria de Morais"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:42:40.758Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:35:44.474Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q455799 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:38:51.124Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"baltazar\" filetype:bitmap filew:>499",
+   "\"baltazar maria de morais\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: a joining word": 63,
+   "file name: another player's last name": 56,
+   "art, by its name": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 6,
+   "under 400 px, or very wide": 4,
+   "art, by its text or categories": 27,
+   "licence or author": 7,
+   "outside his category: his whole name not in its file name or title": 24,
+   "a scene, by its text": 12
+  },
+  "added": 0,
+  "at": "2026-12-05T01:57:33.057Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:01.915Z"
+ }
+}

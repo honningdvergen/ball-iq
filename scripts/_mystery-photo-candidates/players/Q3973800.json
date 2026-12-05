@@ -1,0 +1,163 @@
+{
+ "id": "Q3973800",
+ "name": "Stole Dimitrievski",
+ "era": "playing now",
+ "rank": 6738,
+ "category": "Stole Dimitrievski",
+ "categoriesOnRecord": [
+  "Stole Dimitrievski"
+ ],
+ "p18": [
+  "Real Valladolid - Rayo Vallecano 2019-01-05 51 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stole Dimitrievski"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Real Valladolid - Rayo Vallecano 2019-01-05 51.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Valladolid_-_Rayo_Vallecano_2019-01-05_51.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Real_Valladolid_-_Rayo_Vallecano_2019-01-05_51.jpg/500px-Real_Valladolid_-_Rayo_Vallecano_2019-01-05_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 391,
+    "original": false
+   },
+   "original": {
+    "w": 703,
+    "h": 550,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Real_Valladolid_-_Rayo_Vallecano_2019-01-05_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "www.realvalladolid.es",
+   "date": "2019-01-05 13:27:42",
+   "object": "Real Valladolid - Rayo Vallecano 2019-01-05 51",
+   "desc": "Real Valladolid - Rayo Vallecano, 18th fixture of the 2018-19 La Liga, January 5, 2019.",
+   "cats": [
+    "Keko Gontán",
+    "Real Valladolid-Rayo Vallecano, 2019-01-05",
+    "Stole Dimitrievski"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realvalladolidrayovallecano2019010551",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "703 x 550: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:03:38.846Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stole dimitrievski\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:34:53.037Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:01.990Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1,
+   "face: no face": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:04:06.976Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3973800 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {},
+  "added": 1,
+  "at": "2026-12-04T21:03:09.235Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:40:28.596Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

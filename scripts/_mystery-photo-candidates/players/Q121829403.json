@@ -1,0 +1,267 @@
+{
+ "id": "Q121829403",
+ "name": "Luc de Fougerolles",
+ "era": "playing now",
+ "rank": 9016,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Luc de Fougerolles Canada v Qatar 18 June 2026-092.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Luc de Fougerolles Canada v Qatar 18 June 2026-092.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-092.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-092.jpg/500px-Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-092.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-092.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 17:57:25",
+   "object": "Luc de Fougerolles Canada v Qatar 18 June 2026-092",
+   "desc": "Luc de Fougerolles during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Luc de Fougerolles",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "lucdefougerollescanadavqatar18june2026092",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.299,
+     "sharp": 876,
+     "quality": null,
+     "lum": 91,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 173
+    },
+    "face": {
+     "x": 0.2374018430709839,
+     "y": 0.17104893922805786,
+     "w": 0.3458251953125,
+     "h": 0.2305271327495575,
+     "conf": 0.7916577458381653
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Luc de Fougerolles Canada v Qatar 18 June 2026-060.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-060.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-060.jpg/500px-Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 17:52:13",
+   "object": "Luc de Fougerolles Canada v Qatar 18 June 2026-060",
+   "desc": "Luc de Fougerolles during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Luc de Fougerolles",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "lucdefougerollescanadavqatar18june2026060",
+   "photoNumber": null,
+   "query": "luc de fougerolles",
+   "passed": [
+    "found by a search of all of Commons for \"luc de fougerolles\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Luc de Fougerolles Canada v Qatar 18 June 2026-193.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-193.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-193.jpg/500px-Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 19:28:44",
+   "object": "Luc de Fougerolles Canada v Qatar 18 June 2026-193",
+   "desc": "Luc de Fougerolles during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Luc de Fougerolles",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "lucdefougerollescanadavqatar18june2026193",
+   "photoNumber": null,
+   "query": "luc de fougerolles",
+   "passed": [
+    "found by a search of all of Commons for \"luc de fougerolles\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.334,
+     "sharp": 393,
+     "quality": null,
+     "lum": 110,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.4181787967681885,
+     "y": 0.10277105867862701,
+     "w": 0.1376553773880005,
+     "h": 0.09178443253040314,
+     "conf": 0.8635708689689636
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:11:38.092Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luc de fougerolles\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 2,
+  "at": "2026-12-04T06:46:06.261Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:11:03.220Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:45.579Z"
+ }
+}

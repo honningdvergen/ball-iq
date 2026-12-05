@@ -1,0 +1,830 @@
+{
+ "id": "Q50600",
+ "name": "Carlos Tevez",
+ "era": "stopped in 2015 or later",
+ "rank": 133,
+ "category": "Carlos Tévez",
+ "categoriesOnRecord": [
+  "Carlos Tévez"
+ ],
+ "p18": [
+  "Carlos Tevez with Argentina November 2014 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 22,
+  "file name: another player's last name": 5,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 9,
+  "its text names another player": 2,
+  "description: another player's last name": 3,
+  "also in another person's category": 1,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 11,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carlos Tévez"
+   ],
+   "files": 65,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 65,
+ "someoneElse": [
+  [
+   "2009-3-14 ManUtd vs LFC Ronaldo Freekick Back.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lahm Mueller Khedira Tevez 2010.jpg",
+   "another player's last name",
+   "lahm"
+  ],
+  [
+   "Juventus line-up vs Malmoe 2014.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Carlos Tevez with Argentina at the Boleyn Ground in November 2014.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Carlos Tevez, UEFA CL match Celtic vs Manchester - by Tsutomu Takasu (Light).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Carlos Tevez, UEFA CL match Celtic vs Manchester - by Tsutomu Takasu.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Carlos Tévez, Real Madrid vs Juventus, 24 October 2013 Champions League.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Cristiano Tevez Anderson.jpg",
+   "another player's last name",
+   "anderson"
+  ],
+  [
+   "Isla Maciel, Dock Sud, Avellaneda 04.jpg",
+   "another player's last name",
+   "isla"
+  ],
+  [
+   "Jugadores de Boca contra I del Valle.jpg",
+   "another player's last name",
+   "contra"
+  ],
+  [
+   "Man U vs Chelsea ref.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Man Utd vs Arsenal 2009-04-29.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nacional vs Boca Juniors, Libertadores 2016 109.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nacional vs Boca Juniors, Libertadores 2016 111.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nacional vs Boca Juniors, Libertadores 2016 124.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nacional vs Boca Juniors, Libertadores 2016 126.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Palermo v West Ham United UEFA Cup 2006.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 24.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 26.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League 27.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 04 (cropped).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 04.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 07.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 10.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 11.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Real Madrid vs Juventus, 24 October 2013 Champions League B 12.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ronaldo Tevez.jpg",
+   "another player's last name",
+   "ronaldo"
+  ],
+  [
+   "Sol Campbell Carlos Tevez Arsenal vs. Man City @ Emirates.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Carlos Tevez, 2009 UEFA Champions League Final.jpg",
+   "its text names another player",
+   "\"sergio busquets\""
+  ],
+  [
+   "Carlos Tevez, Supercoppa Italiana 2014 (cropped).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Carlos Tevez, Supercoppa Italiana 2014.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Gökhan Inler\")"
+  ],
+  [
+   "019 men at work UEFA 2009, Rome.jpg",
+   "its text names another player",
+   "\"andres iniesta\""
+  ],
+  [
+   "CarlosTevez (cropped).jpg",
+   "description: another player's last name",
+   "west"
+  ],
+  [
+   "CarlosTevez.jpg",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Carlos Tévez '10'.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_T%C3%A9vez_%2710%27.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Carlos_T%C3%A9vez_%2710%27.JPG/500px-Carlos_T%C3%A9vez_%2710%27.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 1025,
+    "h": 1462,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Carlos_T%C3%A9vez_%2710%27.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-12-10 22:02:35",
+   "object": "Carlos Tévez '10'",
+   "desc": "Carlos Tévez with 10 against G.S..",
+   "cats": [
+    "Carlos Tévez",
+    "Galatasaray SK vs Juventus FC, 10/11 December 2013 Champions League",
+    "Juventus FC team jerseys (Nike)",
+    "Number 10 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Tévez"
+    ]
+   ],
+   "photoKey": "carlostevez10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Tévez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1025 x 1462: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Carlos Tévez'13.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_T%C3%A9vez%2713.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Carlos_T%C3%A9vez%2713.JPG/500px-Carlos_T%C3%A9vez%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 1015,
+    "h": 1376,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Carlos_T%C3%A9vez%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-12-10 22:02:22",
+   "object": "Carlos Tévez'13",
+   "desc": "Carlos Tévez",
+   "cats": [
+    "Carlos Tévez",
+    "Galatasaray SK vs Juventus FC, 10/11 December 2013 Champions League",
+    "Jeep advertisements",
+    "Juventus FC team jerseys (Nike)",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Tévez"
+    ]
+   ],
+   "photoKey": "carlostevez13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Tévez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1015 x 1376: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Carlos Tévez ManCity1 cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_T%C3%A9vez_ManCity1_cropped.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Carlos_T%C3%A9vez_ManCity1_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 647,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 647,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Carlos_T%C3%A9vez_ManCity1_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alfonso Jimenez",
+   "date": "2009-08-08 16:26:55",
+   "object": "Carlos Tévez ManCity1 cropped",
+   "desc": "en:Carlos Tévez",
+   "cats": [
+    "Carlos Tévez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Tévez"
+    ]
+   ],
+   "photoKey": "carlostevezmancity1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Tévez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "400 x 647: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Carlos Tévez ManCity2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_T%C3%A9vez_ManCity2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Carlos_T%C3%A9vez_ManCity2.jpg/500px-Carlos_T%C3%A9vez_ManCity2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 543,
+    "original": false
+   },
+   "original": {
+    "w": 624,
+    "h": 678,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Carlos_T%C3%A9vez_ManCity2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alfonso Jimenez",
+   "date": "2009-08-08 16:31:19",
+   "object": "Carlos Tévez ManCity2",
+   "desc": "Carlos Tévez playing for Manchester City",
+   "cats": [
+    "Carlos Tévez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Tévez"
+    ]
+   ],
+   "photoKey": "carlostevezmancity2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Tévez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "624 x 678: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -56,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.588,
+     "sharp": 45,
+     "quality": null,
+     "lum": 150,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.4351712763309479,
+     "y": 0.17231982946395874,
+     "w": 0.08509674668312073,
+     "h": 0.07838577032089233,
+     "conf": 0.7559292316436768
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "InddelVal-Boca (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:InddelVal-Boca_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/InddelVal-Boca_%284%29.jpg/500px-InddelVal-Boca_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 786,
+    "original": false
+   },
+   "original": {
+    "w": 755,
+    "h": 1187,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/InddelVal-Boca_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Agencia de Noticias ANDES",
+   "date": "7 July 2016, 21:49:36",
+   "object": "InddelVal-Boca (4)",
+   "desc": "Carlos Tevez",
+   "cats": [
+    "Carlos Tévez",
+    "Independiente del Valle v Boca Juniors, 7 July 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Tévez"
+    ]
+   ],
+   "photoKey": "inddelvalboca4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Tévez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "755 x 1187: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.068,
+     "sharp": 1867,
+     "quality": null,
+     "lum": 137,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 184
+    },
+    "face": {
+     "x": 0.40081191062927246,
+     "y": 0.13861550390720367,
+     "w": 0.36848700046539307,
+     "h": 0.2343597561120987,
+     "conf": 0.8439291715621948
+    },
+    "crop": {
+     "x": 0.103,
+     "y": 0,
+     "s": 0.8774,
+     "side": 662,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Tevez throw.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tevez_throw.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tevez_throw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 432,
+    "h": 659,
+    "original": true
+   },
+   "original": {
+    "w": 432,
+    "h": 659,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tevez_throw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood",
+   "date": "2008-02-10 13:56:44",
+   "object": "Tevez throw",
+   "desc": "Carlos Tévez",
+   "cats": [
+    "Carlos Tévez",
+    "Manchester United FC v Manchester City FC, 10 Feb 2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Tévez"
+    ]
+   ],
+   "photoKey": "tevezthrow",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Tévez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "432 x 659: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Carlos Tévez ManCity1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_T%C3%A9vez_ManCity1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Carlos_T%C3%A9vez_ManCity1.jpg/500px-Carlos_T%C3%A9vez_ManCity1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Carlos_T%C3%A9vez_ManCity1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alfonso Jimenez",
+   "date": "2009-08-08 16:26:55",
+   "object": "Carlos Tévez ManCity1",
+   "desc": "en:Carlos Tévez",
+   "cats": [
+    "Carlos Tévez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Tévez"
+    ]
+   ],
+   "photoKey": "carlostevezmancity1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Tévez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1024 x 682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.247,
+     "sharp": 55,
+     "quality": null,
+     "lum": 120,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.5043860077857971,
+     "y": 0.11720103025436401,
+     "w": 0.05956721305847168,
+     "h": 0.08942845463752747,
+     "conf": 0.8720460534095764
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Carlos Tévez - Argentina - 2010 FIFA World Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_T%C3%A9vez_-_Argentina_-_2010_FIFA_World_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Carlos_T%C3%A9vez_-_Argentina_-_2010_FIFA_World_Cup.jpg/500px-Carlos_T%C3%A9vez_-_Argentina_-_2010_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 615,
+    "original": false
+   },
+   "original": {
+    "w": 1009,
+    "h": 1242,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Carlos_T%C3%A9vez_-_Argentina_-_2010_FIFA_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Photo by Saadick Dhansay Cropped by Danyele",
+   "date": "2010-07-03 16:14:33",
+   "object": "Carlos Tévez - Argentina - 2010 FIFA World Cup",
+   "desc": "Carlos Tévez, Argentina vs Germany, 2010 FIFA World Cup, July 3, Cape Town (South Africa), Cape Town Stadium.",
+   "cats": [
+    "2010 FIFA World Cup Match 59, Argentina v Germany",
+    "Carlos Tévez",
+    "Number 11 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Tévez"
+    ]
+   ],
+   "photoKey": "carlostevezargentina2010fifaworldcup",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Tévez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1009 x 1242: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.4,
+     "sharp": 370,
+     "quality": null,
+     "lum": 125,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.423267662525177,
+     "y": 0.11795534193515778,
+     "w": 0.12811529636383057,
+     "h": 0.10414531826972961,
+     "conf": 0.8750486373901367
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-02T20:26:52.255Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:57:16.940Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "InddelVal-Boca (4).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"carlos tevez\" filetype:bitmap filew:>499"
+  ],
+  "found": 60,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 40,
+   "outside his category: his whole name not in its file name or title": 12,
+   "under 400 px, or very wide": 5,
+   "licence or author": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:50:51.559Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:27:51.870Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 65,
+  "removed": {
+   "already in his lists": 42,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 9,
+   "licence or author": 1,
+   "also in another person's category": 5,
+   "its text names another player": 2,
+   "a scene, by its text": 1,
+   "face: cannot reach 3x at the list size": 1,
+   "face: profile: not facing the camera": 2,
+   "face: a painted figure, not a photograph of a person (read on the before/after sheet)": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:52:44.827Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 6,
+  "removed": {
+   "his whole name is not in its file name": 3,
+   "the same photograph twice": 1,
+   "face: profile: not facing the camera": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:33:07.753Z"
+ }
+}

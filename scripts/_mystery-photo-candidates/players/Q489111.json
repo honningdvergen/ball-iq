@@ -1,0 +1,243 @@
+{
+ "id": "Q489111",
+ "name": "Antonio Adán",
+ "era": "stopped in 2015 or later",
+ "rank": 2000,
+ "category": "Antonio Adán",
+ "categoriesOnRecord": [
+  "Antonio Adán"
+ ],
+ "p18": [
+  "Antonio Adán.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Adán"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Antonio Adán at Club América & Real Madrid friendly match 2010-08-04 3 (cropped).JPG",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Antonio Adán at Club América & Real Madrid friendly match 2010-08-04 3.JPG",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 16 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 17 (2025) Tasnim.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 2 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 36 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 49 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 5 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 7 (2025) Tasnim.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 9 (2025) Tasnim.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ronaldo Busquest.jpg",
+   "another player's last name",
+   "ronaldo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Antonio Adán.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Ad%C3%A1n.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Antonio_Ad%C3%A1n.jpg/500px-Antonio_Ad%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 831,
+    "original": false
+   },
+   "original": {
+    "w": 676,
+    "h": 1124,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Antonio_Ad%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2019-09-30 20:23:05",
+   "object": "Antonio Adán",
+   "desc": "«Атлетико» готовится к матчу с «Локомотивом»",
+   "cats": [
+    "Antonio Adán"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Antonio Adán"
+    ]
+   ],
+   "photoKey": "antonioadan",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "676 x 1124: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 2726,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.3970368504524231,
+     "y": 0.12382760643959045,
+     "w": 0.24827688932418823,
+     "h": 0.14942103624343872,
+     "conf": 0.8695985078811646
+    },
+    "crop": {
+     "x": 0.2222,
+     "y": 0.0021,
+     "s": 0.5911,
+     "side": 400,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:05:29.714Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:04:24.027Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Antonio Adán.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q489111 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:03:45.217Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"antonio adan\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:25:17.904Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:36:00.767Z"
+ }
+}

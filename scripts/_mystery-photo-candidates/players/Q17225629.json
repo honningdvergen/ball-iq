@@ -1,0 +1,446 @@
+{
+ "id": "Q17225629",
+ "name": "Ado Onaiwu",
+ "era": "playing now",
+ "rank": 6621,
+ "category": "Ado Onaiwu",
+ "categoriesOnRecord": [
+  "Ado Onaiwu"
+ ],
+ "p18": [
+  "Ado Onaiwu - 2023-02-01 (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ado Onaiwu"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ado Onaiwu - 2023-02-01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ado_Onaiwu_-_2023-02-01_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Ado_Onaiwu_-_2023-02-01_%28cropped%29.jpg/500px-Ado_Onaiwu_-_2023-02-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 994,
+    "original": false
+   },
+   "original": {
+    "w": 893,
+    "h": 1776,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ado_Onaiwu_-_2023-02-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2023-02-01 18:47:17",
+   "object": "Ado Onaiwu - 2023-02-01 (cropped)",
+   "desc": "Ado Onaiwu en position de tir sur la pelouse du Stadium de Toulouse.",
+   "cats": [
+    "Ado Onaiwu",
+    "Players of Toulouse Football Club"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ado Onaiwu"
+    ]
+   ],
+   "photoKey": "adoonaiwu20230201",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "893 x 1776: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 230,
+     "quality": null,
+     "lum": 94,
+     "faceShare": 0.42,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 97
+    },
+    "face": {
+     "x": 0.425209641456604,
+     "y": 0.11534224450588226,
+     "w": 0.19316238164901733,
+     "h": 0.09717467427253723,
+     "conf": 0.8293486833572388
+    },
+    "crop": {
+     "x": 0.286,
+     "y": 0.0362,
+     "s": 0.4599,
+     "side": 411,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Onaiwu 2022-01-19 2 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Onaiwu_2022-01-19_2_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Onaiwu_2022-01-19_2_%28cropped%29.jpg/500px-Onaiwu_2022-01-19_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1006,
+    "original": false
+   },
+   "original": {
+    "w": 854,
+    "h": 1718,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Onaiwu_2022-01-19_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2022-01-19 18:43:11",
+   "object": "Onaiwu 2022-01-19 2 (cropped)",
+   "desc": "Ado Onaiwu warming up on January 19, 2022 at the Toulouse Stadium. 20th day of the season 2021-2022 of Ligue 2, Toulouse FC - AS Nancy Lorraine.",
+   "cats": [
+    "Ado Onaiwu",
+    "Players of Toulouse Football Club"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ado Onaiwu"
+    ]
+   ],
+   "photoKey": "onaiwu202201192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ado Onaiwu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "854 x 1718: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.279,
+     "sharp": 235,
+     "quality": null,
+     "lum": 102,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.16581565141677856,
+     "y": 0.07957737892866135,
+     "w": 0.20728075504302979,
+     "h": 0.10301662236452103,
+     "conf": 0.9439306855201721
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Onaiwu 2022-01-19 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Onaiwu_2022-01-19_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Onaiwu_2022-01-19_2.jpg/500px-Onaiwu_2022-01-19_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Onaiwu_2022-01-19_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2022-01-19 18:43:11",
+   "object": "Onaiwu 2022-01-19 2",
+   "desc": "Ado Onaiwu warming up on January 19, 2022 at the Toulouse Stadium. 20th day of the season 2021-2022 of Ligue 2, Toulouse FC - AS Nancy Lorraine.",
+   "cats": [
+    "Ado Onaiwu",
+    "Players of Toulouse Football Club"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ado Onaiwu"
+    ]
+   ],
+   "photoKey": "onaiwu202201192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ado Onaiwu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2592 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.178,
+     "sharp": 88,
+     "quality": null,
+     "lum": 108,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.36386722326278687,
+     "y": 0.20980501174926758,
+     "w": 0.09125453233718872,
+     "h": 0.060850679874420166,
+     "conf": 0.6408092975616455
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Onaiwu 2022-01-19 2 (cropped American).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Onaiwu_2022-01-19_2_(cropped_American).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Onaiwu_2022-01-19_2_%28cropped_American%29.jpg/500px-Onaiwu_2022-01-19_2_%28cropped_American%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 648,
+    "original": false
+   },
+   "original": {
+    "w": 854,
+    "h": 1106,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Onaiwu_2022-01-19_2_%28cropped_American%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2022-01-19 18:43:11",
+   "object": "Onaiwu 2022-01-19 2 (cropped American)",
+   "desc": "Ado Onaiwu warming up on January 19, 2022 at the Toulouse Stadium. 20th day of the season 2021-2022 of Ligue 2, Toulouse FC - AS Nancy Lorraine.",
+   "cats": [
+    "Ado Onaiwu",
+    "Players of Toulouse Football Club"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ado Onaiwu"
+    ]
+   ],
+   "photoKey": "onaiwu202201192american",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ado Onaiwu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "854 x 1106: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.23,
+     "sharp": 253,
+     "quality": null,
+     "lum": 87,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.16547325253486633,
+     "y": 0.1114320307970047,
+     "w": 0.2142728865146637,
+     "h": 0.1653491109609604,
+     "conf": 0.9358342885971069
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ado Onaiwu - 2023-02-01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ado_Onaiwu_-_2023-02-01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ado_Onaiwu_-_2023-02-01.jpg/500px-Ado_Onaiwu_-_2023-02-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ado_Onaiwu_-_2023-02-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2023-02-01 18:47:17",
+   "object": "Ado Onaiwu - 2023-02-01",
+   "desc": "Ado Onaiwu en position de tir sur la pelouse du Stadium de Toulouse.",
+   "cats": [
+    "Ado Onaiwu",
+    "Players of Toulouse Football Club"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ado Onaiwu"
+    ]
+   ],
+   "photoKey": "adoonaiwu20230201",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ado Onaiwu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T02:40:10.045Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:32:22.643Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Ado Onaiwu - 2023-02-01 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ado onaiwu\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T07:23:02.359Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:52.740Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17225629 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T23:18:23.335Z"
+ }
+}

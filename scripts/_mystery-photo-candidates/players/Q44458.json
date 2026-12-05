@@ -1,0 +1,413 @@
+{
+ "id": "Q44458",
+ "name": "Paul Breitner",
+ "era": "everyone else",
+ "rank": 343,
+ "category": "Paul Breitner",
+ "categoriesOnRecord": [
+  "Paul Breitner"
+ ],
+ "p18": [
+  "Paul Breitner 2011.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 11,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 4,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paul Breitner"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Italy v West Germany (Rome, 1974) - Breitner, Chinaglia.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Bayern Munchen tegen Aston Villa 0-1 Europa Cup. Breitner in aktie.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Bayern Munchen tegen Aston Villa 0-1 Europa Cup. Hoeness, Breitner in aktie.jpg",
+   "another player's last name",
+   "hoeness"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3085.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3086.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3098.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3101 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3101.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3113.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederland 2-1; Neeskens, Beckenbauer, Rep en Breitner.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Freiburg im Breisgau- Freiburger FC gegen Bayern München (u.a. mit Paul Breitner und Hans-Joachim Stuck) - LABW - Staatsarchiv Freiburg W 140 Nr. 00050.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Freiburg im Breisgau- SC Freiburg gegen FC Bayern München (u.a. mit Paul Breitner) - LABW - Staatsarchiv Freiburg W 140 Nr. 00771.jpeg",
+   "a joining word",
+   "mit"
+  ]
+ ],
+ "doubts": [
+  [
+   "Paul Breitner penalty 1974.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Arie Haan\")"
+  ],
+  [
+   "Europacup I Ajax tegen Bayern Munchen , spelmomenten, Bestanddeelnr 931-1315.jpg",
+   "depicts: description: another player's last name",
+   "marcel"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fussballspieler Paul Breitner (Kiel 66.967).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fussballspieler_Paul_Breitner_(Kiel_66.967).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fussballspieler_Paul_Breitner_%28Kiel_66.967%29.jpg/500px-Fussballspieler_Paul_Breitner_%28Kiel_66.967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 687,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fussballspieler_Paul_Breitner_%28Kiel_66.967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Magnussen, Friedrich (1914-1987)",
+   "date": "1975-11-14",
+   "object": "Fussballspieler Paul Breitner (Kiel 66.967)",
+   "desc": "Autogrammstunde in der Werkstatt für Behinderte am Drachensee in der Hamburger Chaussee.",
+   "cats": [
+    "Paul Breitner",
+    "Photographs by Friedrich Magnussen",
+    "Portrait images from Stadtarchiv Kiel",
+    "Stiftung Drachensee"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paul Breitner"
+    ]
+   ],
+   "photoKey": "fussballspielerpaulbreitnerkiel66967",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paul Breitner\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1975, after he was 15",
+    "1024 x 687: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "2008-05-18 PaulBreitner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2008-05-18_PaulBreitner.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2008-05-18_PaulBreitner.jpg/500px-2008-05-18_PaulBreitner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/2008-05-18_PaulBreitner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Michael Lucan",
+   "date": "2008-05-17",
+   "object": "2008-05-18 PaulBreitner",
+   "desc": "Paul Breitner, ehemaliger deutscher Fußballspieler (FC Bayern München, Real Madrid und Eintracht Braunschweig). Heute: Scout für den FC Bayern München. Titel : \"Paul Breitner im Mai 2008\"",
+   "cats": [
+    "Files by Michael Lucan",
+    "Paul Breitner"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paul Breitner"
+    ]
+   ],
+   "photoKey": "20080518paulbreitner",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paul Breitner\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.256,
+     "sharp": 841,
+     "quality": null,
+     "lum": 81,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 354
+    },
+    "face": {
+     "x": 0.2929202914237976,
+     "y": 0.2664030194282532,
+     "w": 0.7070797085762024,
+     "h": 0.4744245409965515,
+     "conf": 0.7505398988723755
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Cruijff in act, Bestanddeelnr 929-9837.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Afscheidswedstrijd_Johan_Cruijff_,_Ajax_tegen_Bayern_Munchen_0-8_Cruijff_in_act,_Bestanddeelnr_929-9837.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Afscheidswedstrijd_Johan_Cruijff_%2C_Ajax_tegen_Bayern_Munchen_0-8_Cruijff_in_act%2C_Bestanddeelnr_929-9837.jpg/500px-Afscheidswedstrijd_Johan_Cruijff_%2C_Ajax_tegen_Bayern_Munchen_0-8_Cruijff_in_act%2C_Bestanddeelnr_929-9837.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 327,
+    "original": false
+   },
+   "original": {
+    "w": 3703,
+    "h": 2424,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Afscheidswedstrijd_Johan_Cruijff_%2C_Ajax_tegen_Bayern_Munchen_0-8_Cruijff_in_act%2C_Bestanddeelnr_929-9837.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Koen Suyk / Anefo",
+   "date": "1978-11-07",
+   "object": "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Cruijff in act, Bestanddeelnr 929-9837",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8; Cruijff in actie Datum : 7 november 1978 Trefwoorden : afscheid, sport, voetbal Persoonsnaam : Bayern Munchen, Cruijff, Johan Fotograaf : Suyk, Koen / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 929-9837",
+   "cats": [
+    "Ajax v FC Bayern München, 7 November 1978 (Cruijff Testimonial)",
+    "Football photography by Koen Suyk",
+    "Johan Cruijff in 1978",
+    "Paul Breitner",
+    "Photographs by Koen Suyk in Amsterdam (1978)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "afscheidswedstrijdjohancruijffajaxtegenbayernmunchen08cruijffinactbestanddeelnr9299837",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15",
+    "3703 x 2424: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T21:13:05.325Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"paul breitner\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "file name: a joining word": 9,
+   "file name: another player's last name": 4,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T23:08:39.297Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:29:38.206Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 26,
+  "removed": {
+   "already in his lists": 18,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 1,
+   "description: another player's last name": 1,
+   "dated outside his playing years ±1": 1,
+   "face: no face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:53:48.206Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:31.253Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q44458 filetype:bitmap filew:>499",
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "it depicts another player too": 1,
+   "description: another player's last name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:21:07.417Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:51:30.675Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

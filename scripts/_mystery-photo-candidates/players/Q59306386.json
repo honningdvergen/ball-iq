@@ -1,0 +1,667 @@
+{
+ "id": "Q59306386",
+ "name": "Bukayo Saka",
+ "era": "playing now",
+ "rank": 217,
+ "category": "Bukayo Saka",
+ "categoriesOnRecord": [
+  "Bukayo Saka"
+ ],
+ "p18": [
+  "Bukayo Saka England v Ghana 23 June 2026-057 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's whole name": 4,
+  "under 400 px, or very wide": 7,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 20
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bukayo Saka"
+   ],
+   "files": 46,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 46,
+ "someoneElse": [
+  [
+   "2022 FIFA World Cup England 0-0 USA - Saka vs Pulisic.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bukayo Saka Andres Andrade England v Panama 27 June 26-130.jpg",
+   "another player's last name",
+   "andres"
+  ],
+  [
+   "Football items signed by famous players, at Soccer Shop Kamo in Harajuku (27530).jpg",
+   "another player's last name",
+   "kamo"
+  ],
+  [
+   "Gideon Mensah Bukayo Saka England v Ghana 23 June 2026-284.jpg",
+   "another player's whole name",
+   "gideon mensah"
+  ],
+  [
+   "Gideon Mensah Bukayo Saka England v Ghana 23 June 2026-286.jpg",
+   "another player's whole name",
+   "gideon mensah"
+  ],
+  [
+   "Jose Luis Rodriguez Bukayo Saka England v Panama 27 June 26-099.jpg",
+   "another player's whole name",
+   "jose luis rodriguez"
+  ],
+  [
+   "Jurrien Timber Celebrates.jpg",
+   "another player's whole name",
+   "jurrien timber"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 16 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 16.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 bukayo saka arsenal 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_bukayo_saka_arsenal_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/1_bukayo_saka_arsenal_2025_%28cropped%29.jpg/500px-1_bukayo_saka_arsenal_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 591,
+    "original": false
+   },
+   "original": {
+    "w": 2715,
+    "h": 3207,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/1_bukayo_saka_arsenal_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2025-07-23 21:10:56",
+   "object": "1 bukayo saka arsenal 2025 (cropped)",
+   "desc": "bukayo saka",
+   "cats": [
+    "Arsenal v AC Milan, 23 July 2025",
+    "Bukayo Saka",
+    "Gigapixel retouched pictures"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bukayo Saka"
+    ]
+   ],
+   "photoKey": "1bukayosakaarsenal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bukayo Saka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2715 x 3207: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.241,
+     "sharp": 1188,
+     "quality": null,
+     "lum": 134,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 173
+    },
+    "face": {
+     "x": 0.36448973417282104,
+     "y": 0.2131420373916626,
+     "w": 0.34667515754699707,
+     "h": 0.29333585500717163,
+     "conf": 0.8414924740791321
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Bukayo Saka England v Panama 27 June 26-108 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Panama_27_June_26-108_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bukayo_Saka_England_v_Panama_27_June_26-108_%28cropped%29.jpg/500px-Bukayo_Saka_England_v_Panama_27_June_26-108_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 727,
+    "original": false
+   },
+   "original": {
+    "w": 1879,
+    "h": 2731,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Bukayo_Saka_England_v_Panama_27_June_26-108_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:21:53",
+   "object": "Bukayo Saka England v Panama 27 June 26-108 (cropped)",
+   "desc": "Bukayo Saka during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Bukayo Saka",
+    "Number 7 on association football kits",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bukayo Saka"
+    ]
+   ],
+   "photoKey": "bukayosakaenglandvpanama27june26108",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bukayo Saka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1879 x 2731: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.28,
+     "sharp": 2146,
+     "quality": null,
+     "lum": 172,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 165
+    },
+    "face": {
+     "x": 0.4476968050003052,
+     "y": 0.16809923946857452,
+     "w": 0.3299146890640259,
+     "h": 0.2268957644701004,
+     "conf": 0.8322303295135498
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "1 bukayo saka arsenal 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_bukayo_saka_arsenal_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/1_bukayo_saka_arsenal_2025.jpg/500px-1_bukayo_saka_arsenal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 714,
+    "original": false
+   },
+   "original": {
+    "w": 8640,
+    "h": 12336,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/1_bukayo_saka_arsenal_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2025-07-23 21:10:56",
+   "object": "1 bukayo saka arsenal 2025",
+   "desc": "bukayo saka",
+   "cats": [
+    "Arsenal v AC Milan, 23 July 2025",
+    "Bukayo Saka",
+    "Gigapixel retouched pictures"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bukayo Saka"
+    ]
+   ],
+   "photoKey": "1bukayosakaarsenal2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bukayo Saka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "8640 x 12336: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.24,
+     "sharp": 181,
+     "quality": null,
+     "lum": 171,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.46600911021232605,
+     "y": 0.1063670963048935,
+     "w": 0.10840979218482971,
+     "h": 0.07591989636421204,
+     "conf": 0.811427116394043
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Bukayo Saka England v Panama 27 June 26-108.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Panama_27_June_26-108.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Bukayo_Saka_England_v_Panama_27_June_26-108.jpg/500px-Bukayo_Saka_England_v_Panama_27_June_26-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bukayo_Saka_England_v_Panama_27_June_26-108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:21:53",
+   "object": "Bukayo Saka England v Panama 27 June 26-108",
+   "desc": "Bukayo Saka during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Bukayo Saka",
+    "Number 7 on association football kits",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bukayo Saka"
+    ]
+   ],
+   "photoKey": "bukayosakaenglandvpanama27june26108",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bukayo Saka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.285,
+     "sharp": 1011,
+     "quality": null,
+     "lum": 141,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.43789446353912354,
+     "y": 0.1180364340543747,
+     "w": 0.18239247798919678,
+     "h": 0.12158158421516418,
+     "conf": 0.8810301423072815
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Bukayo Saka England v Panama 27 June 26-149.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Panama_27_June_26-149.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Bukayo_Saka_England_v_Panama_27_June_26-149.jpg/500px-Bukayo_Saka_England_v_Panama_27_June_26-149.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bukayo_Saka_England_v_Panama_27_June_26-149.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:42:36",
+   "object": "Bukayo Saka England v Panama 27 June 26-149",
+   "desc": "Bukayo Saka during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Bukayo Saka",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bukayo Saka"
+    ]
+   ],
+   "photoKey": "bukayosakaenglandvpanama27june26149",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bukayo Saka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.364,
+     "sharp": 191,
+     "quality": null,
+     "lum": 145,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.41542643308639526,
+     "y": 0.14344443380832672,
+     "w": 0.10990935564041138,
+     "h": 0.07330392301082611,
+     "conf": 0.740115225315094
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Prince Kwabena Adu Bukayo Saka England v Ghana 23 June 2026-296.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prince_Kwabena_Adu_Bukayo_Saka_England_v_Ghana_23_June_2026-296.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Prince_Kwabena_Adu_Bukayo_Saka_England_v_Ghana_23_June_2026-296.jpg/500px-Prince_Kwabena_Adu_Bukayo_Saka_England_v_Ghana_23_June_2026-296.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Prince_Kwabena_Adu_Bukayo_Saka_England_v_Ghana_23_June_2026-296.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 17:44:36",
+   "object": "Prince Kwabena Adu Bukayo Saka England v Ghana 23 June 2026-296",
+   "desc": "Prince Kwabena Adu Bukayo Saka during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Bukayo Saka",
+    "Prince Kwabena Adu",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bukayo Saka"
+    ]
+   ],
+   "photoKey": "princekwabenaadubukayosakaenglandvghana23june2026296",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bukayo Saka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Bukayo Saka England v Panama 27 June 26-065.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Panama_27_June_26-065.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bukayo_Saka_England_v_Panama_27_June_26-065.jpg/500px-Bukayo_Saka_England_v_Panama_27_June_26-065.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bukayo_Saka_England_v_Panama_27_June_26-065.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:03:52",
+   "object": "Bukayo Saka England v Panama 27 June 26-065",
+   "desc": "Bukayo Saka during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Bukayo Saka",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bukayo Saka"
+    ]
+   ],
+   "photoKey": "bukayosakaenglandvpanama27june26065",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bukayo Saka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T17:36:56.831Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:51:35.249Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"bukayo saka\" filetype:bitmap filew:>499"
+  ],
+  "found": 46,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "file name: another player's last name": 2,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 20,
+   "under 400 px, or very wide": 4,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:04:27.666Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 46,
+  "removed": {
+   "already in his lists": 16,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "a scene, by its text": 1,
+   "also in another person's category": 18,
+   "under 400 px, or very wide": 7,
+   "face: no face": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:15:57.145Z",
+  "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 6,
+  "listed": 46,
+  "removed": {
+   "already in his lists": 7,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "file name: another player's whole name": 4,
+   "a scene, by its text": 1,
+   "playing now: not dated 2020 or later": 1,
+   "under 400 px, or very wide": 7,
+   "face: no face": 8,
+   "face: soft or blurred face": 2,
+   "face: low face confidence": 1,
+   "face: profile: not facing the camera": 2,
+   "face: more than one face": 6
+  },
+  "measured": 19,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:41:26.740Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: another player's last name": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:28:30.558Z"
+ }
+}

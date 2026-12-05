@@ -1,0 +1,234 @@
+{
+ "id": "Q15506789",
+ "name": "Kelechi Iheanacho",
+ "era": "playing now",
+ "rank": 1488,
+ "category": "Kelechi Iheanacho",
+ "categoriesOnRecord": [
+  "Kelechi Iheanacho"
+ ],
+ "p18": [
+  "Kelechi Iheanacho 2021.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kelechi Iheanacho"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kelechi Iheanacho 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kelechi_Iheanacho_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Kelechi_Iheanacho_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 449,
+    "h": 730,
+    "original": true
+   },
+   "original": {
+    "w": 449,
+    "h": 730,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Kelechi_Iheanacho_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-10-20",
+   "object": "Kelechi Iheanacho 2021",
+   "desc": "Болельщики просили футболку Варди, Джикия опекал Ихеаначо, Дака оформил рекордный покер. «Спартак» в огненном матче уступил «Лестеру» в Лиге Европы",
+   "cats": [
+    "Kelechi Iheanacho",
+    "Spartak Moscow vs. Leicester City, 20 October 2021"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kelechi Iheanacho"
+    ]
+   ],
+   "photoKey": "kelechiiheanacho2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "449 x 730: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kelechi Iheanacho 24-02-15 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kelechi_Iheanacho_24-02-15_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Kelechi_Iheanacho_24-02-15_02.jpg/500px-Kelechi_Iheanacho_24-02-15_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1237,
+    "original": false
+   },
+   "original": {
+    "w": 702,
+    "h": 1737,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Kelechi_Iheanacho_24-02-15_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Espandero",
+   "date": "2015-02-24 19:35:21",
+   "object": "Kelechi Iheanacho 24-02-15 02",
+   "desc": "Kelechi Iheanacho avec Manchester City le 24 février 2015",
+   "cats": [
+    "Kelechi Iheanacho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kelechi Iheanacho"
+    ]
+   ],
+   "photoKey": "kelechiiheanacho24021502",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kelechi Iheanacho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "702 x 1737: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.113,
+     "sharp": 47,
+     "quality": null,
+     "lum": 82,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.3854575753211975,
+     "y": 0.07198452949523926,
+     "w": 0.20928776264190674,
+     "h": 0.08458107709884644,
+     "conf": 0.7918303608894348
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:30:22.557Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:32:00.091Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15506789 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:24:25.021Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kelechi iheanacho\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:40:29.421Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:03.306Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:06:49.969Z",
+  "sharpFloor": 600
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "id": "Q4459692",
+ "name": "Ryan Mason",
+ "era": "playing now",
+ "rank": 4243,
+ "category": "Ryan Mason",
+ "categoriesOnRecord": [
+  "Ryan Mason"
+ ],
+ "p18": [
+  "Mason 2015.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryan Mason"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ryan Mason",
+    "Ryan Mason in 2016"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Oscar, Mason 2015.jpg",
+   "another player's last name",
+   "oscar"
+  ],
+  [
+   "Hull vs Arsenal Sep 2016.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mason 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mason_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mason_2015.jpg/500px-Mason_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 930,
+    "original": false
+   },
+   "original": {
+    "w": 1126,
+    "h": 2095,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mason_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-11-29 12:21",
+   "object": "Mason 2015",
+   "desc": "Ryan Mason",
+   "cats": [
+    "Photographs by Chelsea Debs in November 2015",
+    "Ryan Mason",
+    "Tottenham Hotspur v Chelsea, 29 November 2015"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ryan Mason"
+    ]
+   ],
+   "photoKey": "mason2015",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1126 x 2095: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.231,
+     "sharp": 1333,
+     "quality": null,
+     "lum": 130,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 113
+    },
+    "face": {
+     "x": 0.2932193875312805,
+     "y": 0.10541613399982452,
+     "w": 0.22512763738632202,
+     "h": 0.12102171778678894,
+     "conf": 0.745355486869812
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ryan Mason 04102025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Mason_04102025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ryan_Mason_04102025_%281%29.jpg/500px-Ryan_Mason_04102025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 611,
+    "original": false
+   },
+   "original": {
+    "w": 2363,
+    "h": 2886,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ryan_Mason_04102025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-10-04 17:43:09",
+   "object": "Ryan Mason 04102025 (1)",
+   "desc": "Ryan Mason pictured after the Millwall and West Bromwich Albion match on 4 October 2025.",
+   "cats": [
+    "Millwall v West Bromwich Albion, 4 October 2025",
+    "Ryan Mason"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Mason"
+    ]
+   ],
+   "photoKey": "ryanmason041020251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Mason\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2363 x 2886: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ryan Mason 04102025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Mason_04102025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ryan_Mason_04102025_%282%29.jpg/500px-Ryan_Mason_04102025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 767,
+    "original": false
+   },
+   "original": {
+    "w": 2183,
+    "h": 3347,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ryan_Mason_04102025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-10-04 17:43:13",
+   "object": "Ryan Mason 04102025 (2)",
+   "desc": "Ryan Mason pictured after the Millwall and West Bromwich Albion match on 4 October 2025.",
+   "cats": [
+    "Millwall v West Bromwich Albion, 4 October 2025",
+    "Ryan Mason"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Mason"
+    ]
+   ],
+   "photoKey": "ryanmason041020252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Mason\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2183 x 3347: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.079,
+     "sharp": 1856,
+     "quality": null,
+     "lum": 71,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.4554847478866577,
+     "y": 0.1905127763748169,
+     "w": 0.3235103487968445,
+     "h": 0.21086770296096802,
+     "conf": 0.8248941898345947
+    },
+    "crop": {
+     "x": 0.2297,
+     "y": 0.0184,
+     "s": 0.7703,
+     "side": 1681,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 70,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ryan Mason 04102025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Mason_04102025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ryan_Mason_04102025_%283%29.jpg/500px-Ryan_Mason_04102025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 923,
+    "original": false
+   },
+   "original": {
+    "w": 2027,
+    "h": 3741,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ryan_Mason_04102025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-10-04 17:43:48",
+   "object": "Ryan Mason 04102025 (3)",
+   "desc": "Ryan Mason pictured after the Millwall and West Bromwich Albion match on 4 October 2025.",
+   "cats": [
+    "Millwall v West Bromwich Albion, 4 October 2025",
+    "Ryan Mason"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryan Mason"
+    ]
+   ],
+   "photoKey": "ryanmason041020253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryan Mason\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2027 x 3741: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": -21,
+     "eyes": 2,
+     "noseOffset": 0.071,
+     "sharp": 779,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.1261937916278839,
+     "y": 0.17505425214767456,
+     "w": 0.3719007968902588,
+     "h": 0.201446533203125,
+     "conf": 0.9322252869606018
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0107,
+     "s": 0.8855,
+     "side": 1795,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:43:42.666Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:13:14.451Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 0,
+  "best": "Ryan Mason 04102025 (3).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ryan mason\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: a joining word": 3,
+   "outside his category: his whole name not in its file name or title": 7,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:12:22.993Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:22.498Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 6,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:52:29.885Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q4459692 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:50:04.227Z"
+ }
+}

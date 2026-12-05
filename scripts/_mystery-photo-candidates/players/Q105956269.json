@@ -1,0 +1,346 @@
+{
+ "id": "Q105956269",
+ "name": "Iliman Ndiaye",
+ "era": "playing now",
+ "rank": 4080,
+ "category": "Iliman Ndiaye",
+ "categoriesOnRecord": [
+  "Iliman Ndiaye"
+ ],
+ "p18": [
+  "Iliman Ndiaye France v Senegal 16 June 2026-243.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Iliman Ndiaye"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Pathé Ciss France v Senegal 16 June 2026-484.jpg",
+   "another player's whole name",
+   "pathe ciss"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Iliman Ndiaye France v Senegal 16 June 2026-243.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg/500px-Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3334,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 14:29:00",
+   "object": "Iliman Ndiaye France v Senegal 16 June 2026-243",
+   "desc": "Iliman Ndiaye during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Iliman Ndiaye",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Iliman Ndiaye"
+    ]
+   ],
+   "photoKey": "ilimanndiayefrancevsenegal16june2026243",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3334 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.422,
+     "sharp": 399,
+     "quality": null,
+     "lum": 107,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 165
+    },
+    "face": {
+     "x": 0.43683135509490967,
+     "y": 0.17384670674800873,
+     "w": 0.33084678649902344,
+     "h": 0.2205507606267929,
+     "conf": 0.8412508964538574
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Iliman Ndiaye France v Senegal 16 June 2026-475.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iliman_Ndiaye_France_v_Senegal_16_June_2026-475.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Iliman_Ndiaye_France_v_Senegal_16_June_2026-475.jpg/500px-Iliman_Ndiaye_France_v_Senegal_16_June_2026-475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Iliman_Ndiaye_France_v_Senegal_16_June_2026-475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 16:48:38",
+   "object": "Iliman Ndiaye France v Senegal 16 June 2026-475",
+   "desc": "Iliman Ndiaye during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Iliman Ndiaye",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iliman Ndiaye"
+    ]
+   ],
+   "photoKey": "ilimanndiayefrancevsenegal16june2026475",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iliman Ndiaye\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Iliman Ndiaye.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Iliman_Ndiaye.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Iliman_Ndiaye.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 481,
+    "h": 677,
+    "original": true
+   },
+   "original": {
+    "w": 481,
+    "h": 677,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Iliman_Ndiaye.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Irish Football Fan TV",
+   "date": "2025-06-06",
+   "object": "Iliman Ndiaye",
+   "desc": "Iliman Ndiaye with Senegal in 2025",
+   "cats": [
+    "Iliman Ndiaye"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iliman Ndiaye"
+    ]
+   ],
+   "photoKey": "ilimanndiaye",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iliman Ndiaye\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "481 x 677: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Iliman Ndiaye France v Senegal 16 June 2026-492.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iliman_Ndiaye_France_v_Senegal_16_June_2026-492.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Iliman_Ndiaye_France_v_Senegal_16_June_2026-492.jpg/500px-Iliman_Ndiaye_France_v_Senegal_16_June_2026-492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Iliman_Ndiaye_France_v_Senegal_16_June_2026-492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 16:57:20",
+   "object": "Iliman Ndiaye France v Senegal 16 June 2026-492",
+   "desc": "Iliman Ndiaye during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Iliman Ndiaye",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iliman Ndiaye"
+    ]
+   ],
+   "photoKey": "ilimanndiayefrancevsenegal16june2026492",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iliman Ndiaye\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:43:06.570Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:12:34.335Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"iliman ndiaye\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:11:46.900Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:20.708Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 5,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:51:49.898Z",
+  "sharpFloor": 600
+ }
+}

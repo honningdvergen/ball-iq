@@ -1,0 +1,692 @@
+{
+ "id": "Q191162",
+ "name": "Emile Heskey",
+ "era": "stopped in 2015 or later",
+ "rank": 732,
+ "category": "Emile Heskey",
+ "categoriesOnRecord": [
+  "Emile Heskey"
+ ],
+ "p18": [
+  "Emile Heskey as a player of England national football team.jpg",
+  "Emile Heskey at SXSW London 2026.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 2,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emile Heskey"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Alan Hutton, Gervinho and Stiliyan Petrov (6867571990).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gervinho dribbling (7013686289).jpg",
+   "another player's last name",
+   "gervinho"
+  ],
+  [
+   "Gervinho shielding the ball (7013678675).jpg",
+   "another player's last name",
+   "gervinho"
+  ]
+ ],
+ "doubts": [
+  [
+   "Emile Heskey 2010.jpg",
+   "its text names another player",
+   "\"jamie carragher\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emile Heskey at SXSW London 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Heskey_at_SXSW_London_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Emile_Heskey_at_SXSW_London_2026.jpg/500px-Emile_Heskey_at_SXSW_London_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2378,
+    "h": 3567,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Emile_Heskey_at_SXSW_London_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mateusz Malta",
+   "date": "2026-06-04 14:35:09",
+   "object": "Emile Heskey at SXSW London 2026",
+   "desc": "Emile Heskey at SXSW London 2026",
+   "cats": [
+    "South by Southwest London 2026"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "emileheskeyatsxswlondon2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2378 x 3567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.116,
+     "sharp": 935,
+     "quality": null,
+     "lum": 80,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.38263946771621704,
+     "y": 0.21005916595458984,
+     "w": 0.2214343547821045,
+     "h": 0.14760947227478027,
+     "conf": 0.8511030673980713
+    },
+    "crop": {
+     "x": 0.2512,
+     "y": 0.0897,
+     "s": 0.5272,
+     "side": 1254,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Emile Heskey as a player of England national football team.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Heskey_as_a_player_of_England_national_football_team.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Emile_Heskey_as_a_player_of_England_national_football_team.jpg/500px-Emile_Heskey_as_a_player_of_England_national_football_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 629,
+    "original": false
+   },
+   "original": {
+    "w": 556,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Emile_Heskey_as_a_player_of_England_national_football_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ilya Khokhlov",
+   "date": "Taken on 10 October 2009, 19:21",
+   "object": "Emile Heskey as a player of England national football team",
+   "desc": "Emile Heskey as a player of England national football team",
+   "cats": [
+    "2009-10-10 Ukraine vs England",
+    "Emile Heskey"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emile Heskey"
+    ]
+   ],
+   "photoKey": "emileheskeyasaplayerofenglandnationalfootballteam",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "556 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 562,
+     "quality": null,
+     "lum": 153,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 127
+    },
+    "face": {
+     "x": 0.374877393245697,
+     "y": 0.18379905819892883,
+     "w": 0.25480300188064575,
+     "h": 0.20252680778503418,
+     "conf": 0.893927276134491
+    },
+    "crop": {
+     "x": 0.1832,
+     "y": 0.0188,
+     "s": 0.6067,
+     "side": 337,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Emile Heskey 13-10-2012 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Heskey_13-10-2012_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Emile_Heskey_13-10-2012_1.jpg/500px-Emile_Heskey_13-10-2012_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 918,
+    "original": false
+   },
+   "original": {
+    "w": 873,
+    "h": 1603,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Emile_Heskey_13-10-2012_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/14953796@N00/",
+   "date": "2012-10-13",
+   "object": "Emile Heskey 13-10-2012 1",
+   "desc": "Emile Heskey playing for Newcastle Jets against Sydney FC at the Sydney Football Stadium on 13 October 2012",
+   "cats": [
+    "Emile Heskey",
+    "Number 9 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Heskey"
+    ]
+   ],
+   "photoKey": "emileheskey131020121",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Heskey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "873 x 1603: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.042,
+     "sharp": 266,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.43004730343818665,
+     "y": 0.12786903977394104,
+     "w": 0.2270028293132782,
+     "h": 0.12364277243614197,
+     "conf": 0.9222354888916016
+    },
+    "crop": {
+     "x": 0.2669,
+     "y": 0.0271,
+     "s": 0.5405,
+     "side": 472,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 42,
+    "rank": 3
+   }
+  },
+  {
+   "order": 4,
+   "file": "Emile Heskey 1.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Heskey_1.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Emile_Heskey_1.png/500px-Emile_Heskey_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 623,
+    "original": false
+   },
+   "original": {
+    "w": 709,
+    "h": 884,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Emile_Heskey_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/42753161@N06/",
+   "date": "2006-04-29",
+   "object": "Emile Heskey 1",
+   "desc": "Emile Heskey",
+   "cats": [
+    "Emile Heskey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Heskey"
+    ]
+   ],
+   "photoKey": "emileheskey1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Heskey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "709 x 884: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Heskey BWFC 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Heskey_BWFC_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Heskey_BWFC_2015.jpg/500px-Heskey_BWFC_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 617,
+    "original": false
+   },
+   "original": {
+    "w": 2771,
+    "h": 3417,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Heskey_BWFC_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2015-04-06 14:17",
+   "object": "Heskey BWFC 2015",
+   "desc": "Emile Heskey playing for Bolton Wanderers in 2015",
+   "cats": [
+    "Emile Heskey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Heskey"
+    ]
+   ],
+   "photoKey": "heskeybwfc2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Heskey\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2771 x 3417: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "1 rafi ali 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_rafi_ali_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/1_rafi_ali_2017.jpg/500px-1_rafi_ali_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 342,
+    "original": false
+   },
+   "original": {
+    "w": 6900,
+    "h": 4725,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/1_rafi_ali_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2017-11-11 20:42:23",
+   "object": "1 rafi ali 2017",
+   "desc": "Rafi Ali Singapore Masters national stadium, 2017, Emile Heskey",
+   "cats": [
+    "Emile Heskey",
+    "Singapore national association football team"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Heskey"
+    ]
+   ],
+   "photoKey": "1rafiali2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Heskey\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "6900 x 4725: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.07,
+     "sharp": 85,
+     "quality": null,
+     "lum": 135,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.6055546402931213,
+     "y": 0.14583151042461395,
+     "w": 0.061689674854278564,
+     "h": 0.09017691016197205,
+     "conf": 0.7528923749923706
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Emile Heskey 29-04-2006 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Heskey_29-04-2006_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Emile_Heskey_29-04-2006_1.jpg/500px-Emile_Heskey_29-04-2006_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 669,
+    "h": 911,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Emile_Heskey_29-04-2006_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/42753161@N06/",
+   "date": "2006-04-29 14:44:48",
+   "object": "Emile Heskey 29-04-2006 1",
+   "desc": "Emile Heskey attending an event at the Walkers Stadium , Leicester on 29 April 2006",
+   "cats": [
+    "Emile Heskey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Heskey"
+    ]
+   ],
+   "photoKey": "emileheskey290420061",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emile Heskey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "669 x 911: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Emile Heskey - 53690807849.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emile_Heskey_-_53690807849.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Emile_Heskey_-_53690807849.jpg/500px-Emile_Heskey_-_53690807849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2923,
+    "h": 4385,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Emile_Heskey_-_53690807849.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-04-30 22:09:54",
+   "object": "Emile Heskey - 53690807849",
+   "desc": "Taken during Imagine Football Fiesta; DPMM FC vs EPL Legends on 30 April 2024.",
+   "cats": [
+    "Emile Heskey",
+    "Imagine Football Fiesta, 30 April 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emile Heskey"
+    ]
+   ],
+   "photoKey": "emileheskey53690807849",
+   "photoNumber": "53690807849",
+   "passed": [
+    "in his own category \"Emile Heskey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2923 x 4385: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.101,
+     "sharp": 1164,
+     "quality": null,
+     "lum": 95,
+     "faceShare": 0.432,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 216
+    },
+    "face": {
+     "x": 0.2297695279121399,
+     "y": 0.2355460673570633,
+     "w": 0.4316921830177307,
+     "h": 0.287700355052948,
+     "conf": 0.8000275492668152
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0101,
+     "s": 1,
+     "side": 2923,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 4
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T15:52:39.324Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:08:25.867Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 4,
+  "clean": 3,
+  "best": "Emile Heskey at SXSW London 2026.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q191162 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 12
+  },
+  "added": 0,
+  "at": "2026-12-04T21:33:02.620Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:01.854Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:28:29.072Z"
+ }
+}

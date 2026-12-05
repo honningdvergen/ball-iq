@@ -1,0 +1,319 @@
+{
+ "id": "Q18128628",
+ "name": "Matt Targett",
+ "era": "playing now",
+ "rank": 4834,
+ "category": "Matt Targett (footballer)",
+ "categoriesOnRecord": [
+  "Matt Targett (footballer)"
+ ],
+ "p18": [
+  "Matt Targett v Augsburg 2017.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 10,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matt Targett (footballer)"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "-2019-10-05 Carrow Road, Norwich city V Aston Villa, (score 1-5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (12).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (22).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (27).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (40) (cropped).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (40).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (43).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "The Sessegnon brothers, Fulham (28810736397).jpg",
+   "another player's last name",
+   "sessegnon"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matt Targett v Augsburg 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matt_Targett_v_Augsburg_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Matt_Targett_v_Augsburg_2017.jpg/500px-Matt_Targett_v_Augsburg_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 1127,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Matt_Targett_v_Augsburg_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-02 19:09",
+   "object": "Matt Targett v Augsburg 2017",
+   "desc": "Pre-season friendly Wednesday 2 August 2017 Image by Steve Hogg",
+   "cats": [
+    "Matt Targett (footballer)",
+    "Southampton vs FC Augsburg, 2 August 2017"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matt Targett (footballer)"
+    ]
+   ],
+   "photoKey": "matttargettvaugsburg2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "732 x 1127: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -41,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.363,
+     "sharp": 208,
+     "quality": null,
+     "lum": 121,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 74
+    },
+    "face": {
+     "x": 0.34509536623954773,
+     "y": 0.07979261875152588,
+     "w": 0.14796489477157593,
+     "h": 0.09609474241733551,
+     "conf": 0.8388789296150208
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Matt Targett 20140923.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matt_Targett_20140923.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Matt_Targett_20140923.jpg/500px-Matt_Targett_20140923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 1433,
+    "h": 1872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Matt_Targett_20140923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2014-09-23 20:34",
+   "object": "Matt Targett 20140923",
+   "desc": "Matt Targett playing for Southampton FC in 2014.",
+   "cats": [
+    "Matt Targett (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matt Targett (footballer)"
+    ]
+   ],
+   "photoKey": "matttargett20140923",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matt Targett (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1433 x 1872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 726,
+     "quality": null,
+     "lum": 61,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 143
+    },
+    "face": {
+     "x": 0.34333258867263794,
+     "y": 0.14482679963111877,
+     "w": 0.2858583927154541,
+     "h": 0.21890804171562195,
+     "conf": 0.8751928806304932
+    },
+    "crop": {
+     "x": 0.1866,
+     "y": 0,
+     "s": 0.6806,
+     "side": 975,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:50:00.030Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:27:23.486Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Matt Targett 20140923.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"matt targett\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "outside his category: his whole name not in its file name or title": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T06:19:30.980Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:48.923Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "already in his lists": 13,
+   "also in another person's category": 1,
+   "description: another player's last name": 1,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 3,
+   "face: low face confidence": 1
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:17:54.972Z",
+  "sharpFloor": 600
+ }
+}

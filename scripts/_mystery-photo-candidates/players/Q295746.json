@@ -1,0 +1,182 @@
+{
+ "id": "Q295746",
+ "name": "Oleg Salenko",
+ "era": "everyone else",
+ "rank": 1533,
+ "category": "Oleg Salenko",
+ "categoriesOnRecord": [
+  "Oleg Salenko"
+ ],
+ "p18": [
+  "O.Salenko.JPG"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oleg Salenko"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oleg Salenko.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleg_Salenko.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Oleg_Salenko.jpg/500px-Oleg_Salenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Oleg_Salenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ілля Хохлов",
+   "date": "2014-09-28",
+   "object": "Oleg Salenko",
+   "desc": "Олег Саленко на Матчі пам'яті Белькевича, Баля і Гусіна",
+   "cats": [
+    "2014-09-28 Dynamo Kyiv memorial match for Byalkevich, Bal and Husin",
+    "Oleg Salenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleg Salenko"
+    ]
+   ],
+   "photoKey": "olegsalenko",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleg Salenko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "598 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.412,
+     "sharp": 670,
+     "quality": null,
+     "lum": 111,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.3553336262702942,
+     "y": 0.11900490522384644,
+     "w": 0.1550072431564331,
+     "h": 0.10290145874023438,
+     "conf": 0.928371012210846
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:33:46.689Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:36:24.090Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q295746 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:27:51.958Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"oleg salenko\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T01:43:35.424Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:18.346Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 1,
+   "dated outside his playing years ±1": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:09:01.949Z",
+  "sharpFloor": 300
+ }
+}

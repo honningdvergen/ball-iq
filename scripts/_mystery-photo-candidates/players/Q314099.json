@@ -1,0 +1,393 @@
+{
+ "id": "Q314099",
+ "name": "Jô",
+ "era": "stopped in 2015 or later",
+ "rank": 962,
+ "category": "Jô",
+ "categoriesOnRecord": [
+  "Jô"
+ ],
+ "p18": [
+  "Alves Jô.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 4,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jô"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Alves Jô.jpg",
+   "another player's last name",
+   "alves"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (42).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (56).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "João Alves de Assis Silva.jpg",
+   "another player's last name",
+   "alves"
+  ]
+ ],
+ "doubts": [
+  [
+   "City v Chelsea 130908 warmup1.jpg",
+   "its text names another player",
+   "\"shaun wright phillips\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jô.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/J%C3%B4.jpg/500px-J%C3%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1221,
+    "original": false
+   },
+   "original": {
+    "w": 519,
+    "h": 1267,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/J%C3%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "George Groutas",
+   "date": "2008-09-18 19:59:27",
+   "object": "Jô",
+   "desc": "Jô",
+   "cats": [
+    "Jô"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jô"
+    ]
+   ],
+   "photoKey": "jo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jô\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "519 x 1267: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.1,
+     "sharp": 11,
+     "quality": null,
+     "lum": 127,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 108
+    },
+    "face": {
+     "x": 0.5377344489097595,
+     "y": 0.07738098502159119,
+     "w": 0.21683824062347412,
+     "h": 0.0888279378414154,
+     "conf": 0.6687935590744019
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Jô 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%B4_2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/J%C3%B4_2007.jpg/500px-J%C3%B4_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 349,
+    "original": false
+   },
+   "original": {
+    "w": 676,
+    "h": 472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/J%C3%B4_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Мельников Александр",
+   "date": "2007",
+   "object": "Jô 2007",
+   "desc": "Jô",
+   "cats": [
+    "Jô"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jô"
+    ]
+   ],
+   "photoKey": "jo2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jô\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "676 x 472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.192,
+     "sharp": 31,
+     "quality": null,
+     "lum": 153,
+     "pitch": -30,
+     "faces": 1,
+     "facePx": 44
+    },
+    "face": {
+     "x": 0.38827770948410034,
+     "y": 0.06410680711269379,
+     "w": 0.08836480975151062,
+     "h": 0.12658929824829102,
+     "conf": 0.7670447826385498
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Brazil-Japan, Confederations Cup 2013 (3) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brazil-Japan,_Confederations_Cup_2013_(3)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Brazil-Japan%2C_Confederations_Cup_2013_%283%29_%28cropped%29.jpg/500px-Brazil-Japan%2C_Confederations_Cup_2013_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 336,
+    "original": false
+   },
+   "original": {
+    "w": 1596,
+    "h": 1071,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Brazil-Japan%2C_Confederations_Cup_2013_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Fabio Rodrigues Pozzebom/ABr",
+   "date": "2014-02-22 19:12:16",
+   "object": "Brazil-Japan, Confederations Cup 2013 (3) (cropped)",
+   "desc": "Jogador Jô, em jogo entre Brasil e Japão que abriu a Copa das Confederações de 2013",
+   "cats": [
+    "Brazil - Japan, 15 Jun 2013",
+    "Jô"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jô"
+    ]
+   ],
+   "photoKey": "braziljapanconfederationscup20133",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jô\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1596 x 1071: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.526,
+     "sharp": 73,
+     "quality": null,
+     "lum": 102,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.5712526440620422,
+     "y": 0.16188733279705048,
+     "w": 0.09138756990432739,
+     "h": 0.13604851067066193,
+     "conf": 0.8515147566795349
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:07:25.924Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:52:39.736Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q314099 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:51:41.707Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jo\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: a joining word": 9,
+   "file name: another player's last name": 20,
+   "file name: another player's whole name": 19,
+   "not a picture": 4,
+   "a scene, by its name": 10,
+   "outside his category: his whole name not in its file name or title": 65,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 27,
+   "outside his category: no football word in its categories or text": 1,
+   "under 400 px, or very wide": 32,
+   "a scene, by its text": 13
+  },
+  "added": 0,
+  "at": "2026-12-05T01:08:45.298Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 9,
+  "removed": {
+   "file name: another player's last name": 3,
+   "already in his list, or already set aside there": 1,
+   "a scene, by its text": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 2,
+   "art, by its text or categories": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:03.316Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 1,
+   "face: no face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:53:01.807Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:45.434Z"
+ }
+}

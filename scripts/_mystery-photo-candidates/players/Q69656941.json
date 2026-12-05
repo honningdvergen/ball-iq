@@ -1,0 +1,155 @@
+{
+ "id": "Q69656941",
+ "name": "Andrea Cambiaso",
+ "era": "playing now",
+ "rank": 6227,
+ "category": "Andrea Cambiaso",
+ "categoriesOnRecord": [
+  "Andrea Cambiaso"
+ ],
+ "p18": [
+  "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 446 - Andrea Cambiaso (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andrea Cambiaso"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 189.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 190.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 191.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 192.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 193.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 440.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 441.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 442.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 443.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 444.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 446 - Andrea Cambiaso (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2026 Men's European Volleyball Championship - Italy vs Finland - Torino, Palavela, 23.09.2026 - 446.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:39:55.117Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:31:57.464Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andrea cambiaso\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: a joining word": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:22:52.472Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:51.610Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q69656941 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T23:18:17.300Z"
+ }
+}

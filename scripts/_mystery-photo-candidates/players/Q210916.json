@@ -1,0 +1,503 @@
+{
+ "id": "Q210916",
+ "name": "Álvaro Negredo",
+ "era": "stopped in 2015 or later",
+ "rank": 826,
+ "category": "Álvaro Negredo",
+ "categoriesOnRecord": [
+  "Álvaro Negredo"
+ ],
+ "p18": [
+  "Álvaro Negredo VCF.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "a scene, by its name": 1,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Álvaro Negredo"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Alvaro Negredo, David Villa and José Reina.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Andres Iniesta, Nacho, Koke, Alvaro Negredo, david Villa and José Reina.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Jordi Alba, Andrès Iniesta, Nacho, Koke, Alvaro Negredo, David Villa and José Reina.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Koke, Alvaro Negredo and David Villa.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Mario Suarez, Iker Casillas, Jesus Navas, Jordi Alba, Andres Iniesta, Nacho, Koke and Alvaro Negredo.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Mario Suarez, Iker Casillas, Jesus Navas, Jordi Alba, Andrès Iniesta, Nacho, Koke and Alvaro Negredo.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Mauricio Isla and Pedro Rodriguez in mid air.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Nacho, Koke and Alvaro Negredo.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Zabaleta Negredo league cup.JPG",
+   "another player's last name",
+   "zabaleta"
+  ],
+  [
+   "Álvaro Negredo Sánchez (2017).jpg",
+   "another player's last name",
+   "sanchez"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Álvaro Negredo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Negredo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%C3%81lvaro_Negredo.jpg/500px-%C3%81lvaro_Negredo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 538,
+    "original": false
+   },
+   "original": {
+    "w": 1786,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%C3%81lvaro_Negredo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Antonio M. Mora García from España",
+   "date": "2009-09-29 21:13",
+   "object": "Álvaro Negredo",
+   "desc": "Glasgow Rangers vs Sevilla FC (Champions 29/09/2009) - Negredo",
+   "cats": [
+    "Álvaro Negredo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Negredo"
+    ]
+   ],
+   "photoKey": "alvaronegredo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Negredo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1786 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 53,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.41,
+     "sharp": 21,
+     "quality": null,
+     "lum": 33,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.49228596687316895,
+     "y": 0.26121950149536133,
+     "w": 0.06217753887176514,
+     "h": 0.05778026580810547,
+     "conf": 0.6287060976028442
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Negredo 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Negredo_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Negredo_2013.jpg/500px-Negredo_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 875,
+    "original": false
+   },
+   "original": {
+    "w": 774,
+    "h": 1355,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Negredo_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2013-09-10 18:56:26",
+   "object": "Negredo 2013",
+   "desc": "Álvaro Negredo Spain - Chile - 10-09-2013",
+   "cats": [
+    "Association football players in 2013",
+    "Álvaro Negredo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Negredo"
+    ]
+   ],
+   "photoKey": "negredo2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Negredo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "774 x 1355: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.085,
+     "sharp": 1608,
+     "quality": null,
+     "lum": 187,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 169
+    },
+    "face": {
+     "x": 0.3100917637348175,
+     "y": 0.11867786198854446,
+     "w": 0.33893832564353943,
+     "h": 0.1937076449394226,
+     "conf": 0.907210111618042
+    },
+    "crop": {
+     "x": 0.1072,
+     "y": 0,
+     "s": 0.807,
+     "side": 625,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Alvaro Negredo MCFC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alvaro_Negredo_MCFC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Alvaro_Negredo_MCFC.jpg/500px-Alvaro_Negredo_MCFC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 993,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Alvaro_Negredo_MCFC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Leon Queeley",
+   "date": "2013-08-19 21:41",
+   "object": "Alvaro Negredo MCFC",
+   "desc": "Álvaro Negredo making his debut for Manchester City FC in first game of the 2013/14 season against Newcastle United on 19 August 2013.",
+   "cats": [
+    "Manchester City v Newcastle United, 19 August 2013",
+    "Number 9 on association football kits",
+    "Álvaro Negredo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Negredo"
+    ]
+   ],
+   "photoKey": "alvaronegredomcfc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Negredo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "700 x 993: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -49,
+     "roll": 19,
+     "eyes": 2,
+     "noseOffset": 0.428,
+     "sharp": 43,
+     "quality": null,
+     "lum": 116,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.37889355421066284,
+     "y": 0.11578994989395142,
+     "w": 0.1013040542602539,
+     "h": 0.07144053280353546,
+     "conf": 0.7235265970230103
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Spain - Chile - 10-09-2013 - Geneva - Alvaro Negredo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spain_-_Chile_-_10-09-2013_-_Geneva_-_Alvaro_Negredo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Spain_-_Chile_-_10-09-2013_-_Geneva_-_Alvaro_Negredo.jpg/500px-Spain_-_Chile_-_10-09-2013_-_Geneva_-_Alvaro_Negredo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 2936,
+    "h": 1944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Spain_-_Chile_-_10-09-2013_-_Geneva_-_Alvaro_Negredo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2013-09-10 20:28:40",
+   "object": "Spain - Chile - 10-09-2013 - Geneva - Alvaro Negredo",
+   "desc": "Spain - Chile - 10-09-2013 - Geneva - Alvaro Negredo",
+   "cats": [
+    "Spain - Chile, 10 Sep 2013 - Geneva",
+    "Álvaro Negredo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Negredo"
+    ]
+   ],
+   "photoKey": "spainchile10092013genevaalvaronegredo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Negredo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2936 x 1944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Negredo a la porta de Mestalla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Negredo_a_la_porta_de_Mestalla.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Negredo_a_la_porta_de_Mestalla.jpg/500px-Negredo_a_la_porta_de_Mestalla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 900,
+    "original": false
+   },
+   "original": {
+    "w": 526,
+    "h": 947,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Negredo_a_la_porta_de_Mestalla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Coentor",
+   "date": "23 January 2015 (according to Exif data)",
+   "object": "Negredo a la porta de Mestalla",
+   "desc": "Abans del partit contra el Sevilla.",
+   "cats": [
+    "January 2015 in the province of Valencia",
+    "Álvaro Negredo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "negredoalaportademestalla",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "526 x 947: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.03,
+     "sharp": 1198,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 195
+    },
+    "face": {
+     "x": 0.16321590542793274,
+     "y": 0.16710364818572998,
+     "w": 0.3891584575176239,
+     "h": 0.2162470817565918,
+     "conf": 0.938017725944519
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9266,
+     "side": 487,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T15:59:09.221Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q210916 filetype:bitmap filew:>499",
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "it depicts another player too": 9
+  },
+  "added": 1,
+  "at": "2026-12-04T21:40:45.517Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:56:00.801Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 2,
+  "clean": 1,
+  "best": "Negredo 2013.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:44.084Z"
+ }
+}

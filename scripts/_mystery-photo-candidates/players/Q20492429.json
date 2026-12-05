@@ -1,0 +1,149 @@
+{
+ "id": "Q20492429",
+ "name": "Yeray Álvarez",
+ "era": "playing now",
+ "rank": 5622,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "SM-AB 2018 (15).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SM-AB 2018 (15).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-AB_2018_(15).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/SM-AB_2018_%2815%29.jpg/500px-SM-AB_2018_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 808,
+    "original": false
+   },
+   "original": {
+    "w": 619,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/SM-AB_2018_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-02-22 22:29:36",
+   "object": "SM-AB 2018 (15)",
+   "desc": "Yeray Álvarez",
+   "cats": [
+    "Spartak Moscow VS. Athletic 15 February 2018",
+    "Yeray Álvarez"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "smab201815",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "619 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.259,
+     "sharp": 986,
+     "quality": null,
+     "lum": 139,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.4424765706062317,
+     "y": 0.10372693836688995,
+     "w": 0.15998953580856323,
+     "h": 0.09898598492145538,
+     "conf": 0.8525962233543396
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:57:06.732Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:40:34.223Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yeray alvarez\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:27:30.223Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:22.395Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q20492429 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T20:58:06.327Z"
+ }
+}

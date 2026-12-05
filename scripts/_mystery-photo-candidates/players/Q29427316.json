@@ -1,0 +1,311 @@
+{
+ "id": "Q29427316",
+ "name": "Marin Pongračić",
+ "era": "playing now",
+ "rank": 4643,
+ "category": "Marin Pongracic",
+ "categoriesOnRecord": [
+  "Marin Pongracic"
+ ],
+ "p18": [
+  "Marin Pongracic Croatia v Portugal 2 July 2026-122 (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marin Pongracic"
+   ],
+   "files": 0,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marin Pongracic Croatia v Portugal 2 July 2026-122 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marin_Pongracic_Croatia_v_Portugal_2_July_2026-122_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Marin_Pongracic_Croatia_v_Portugal_2_July_2026-122_%28cropped%29.jpg/500px-Marin_Pongracic_Croatia_v_Portugal_2_July_2026-122_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 2256,
+    "h": 3246,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Marin_Pongracic_Croatia_v_Portugal_2_July_2026-122_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:29:20",
+   "object": "Marin Pongracic Croatia v Portugal 2 July 2026-122 (cropped)",
+   "desc": "Marin Pongracic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Marin Pongračić in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "marinpongraciccroatiavportugal2july2026122",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2256 x 3246: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 1719,
+     "quality": null,
+     "lum": 92,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 174
+    },
+    "face": {
+     "x": 0.3233397305011749,
+     "y": 0.1672104299068451,
+     "w": 0.3487813174724579,
+     "h": 0.24251756072044373,
+     "conf": 0.8497719764709473
+    },
+    "crop": {
+     "x": 0.0784,
+     "y": 0,
+     "s": 0.8304,
+     "side": 1873,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 94,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marin Pongracic Croatia v Portugal 2 July 2026-066.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marin_Pongracic_Croatia_v_Portugal_2_July_2026-066.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Marin_Pongracic_Croatia_v_Portugal_2_July_2026-066.jpg/500px-Marin_Pongracic_Croatia_v_Portugal_2_July_2026-066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Marin_Pongracic_Croatia_v_Portugal_2_July_2026-066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:01:48",
+   "object": "Marin Pongracic Croatia v Portugal 2 July 2026-066",
+   "desc": "Marin Pongracic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Marin Pongračić in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "marinpongraciccroatiavportugal2july2026066",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.002,
+     "sharp": 553,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.37655264139175415,
+     "y": 0.1525679975748062,
+     "w": 0.12762999534606934,
+     "h": 0.08514019846916199,
+     "conf": 0.8840125203132629
+    },
+    "crop": {
+     "x": 0.2869,
+     "y": 0.0832,
+     "s": 0.3039,
+     "side": 1013,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Marin Pongracic Croatia v Portugal 2 July 2026-067.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marin_Pongracic_Croatia_v_Portugal_2_July_2026-067.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Marin_Pongracic_Croatia_v_Portugal_2_July_2026-067.jpg/500px-Marin_Pongracic_Croatia_v_Portugal_2_July_2026-067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Marin_Pongracic_Croatia_v_Portugal_2_July_2026-067.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:01:48",
+   "object": "Marin Pongracic Croatia v Portugal 2 July 2026-067",
+   "desc": "Marin Pongracic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Marin Pongračić in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "marinpongraciccroatiavportugal2july2026067",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.023,
+     "sharp": 3089,
+     "quality": null,
+     "lum": 80,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.3936792016029358,
+     "y": 0.14418664574623108,
+     "w": 0.23628848791122437,
+     "h": 0.15752041339874268,
+     "conf": 0.804282009601593
+    },
+    "crop": {
+     "x": 0.2334,
+     "y": 0.0157,
+     "s": 0.5626,
+     "side": 1875,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 93,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:48:09.132Z",
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T07:36:44.308Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:40:42.052Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 3,
+  "clean": 2,
+  "best": "Marin Pongracic Croatia v Portugal 2 July 2026-122 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

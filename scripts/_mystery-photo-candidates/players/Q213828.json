@@ -1,0 +1,208 @@
+{
+ "id": "Q213828",
+ "name": "Alessandro Costacurta",
+ "era": "everyone else",
+ "rank": 1076,
+ "category": "Alessandro Costacurta",
+ "categoriesOnRecord": [
+  "Alessandro Costacurta"
+ ],
+ "p18": [
+  "Billy Costacurta AC Milan Glorie 2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alessandro Costacurta"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "AC Milan vs Ajax 2003-07-21.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "AC Milan vs Ajax 2003-07-21default.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Alessandro Costacurta e Giacomo Gelmi.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Alessandro Costacurta e Paolo Giulio Pardini.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Costacurta 1992.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Costacurta_1992.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Costacurta_1992.jpg/500px-Costacurta_1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 629,
+    "h": 840,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Costacurta_1992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vecchiaguardia at Italian Wikipedia",
+   "date": "1992, originally uploaded on 9 April 200",
+   "object": "Costacurta 1992",
+   "desc": "Alessandro Costacurta, 1992",
+   "cats": [
+    "Alessandro Costacurta",
+    "Chest hair",
+    "People with Adidas clothing",
+    "White male clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alessandro Costacurta"
+    ]
+   ],
+   "photoKey": "costacurta1992",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alessandro Costacurta\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1992, after he was 15",
+    "629 x 840: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.232,
+     "sharp": 521,
+     "quality": null,
+     "lum": 121,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 227
+    },
+    "face": {
+     "x": 0.4026341736316681,
+     "y": 0.18299853801727295,
+     "w": 0.45374342799186707,
+     "h": 0.3396732807159424,
+     "conf": 0.6496387124061584
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:12:36.057Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:03:33.994Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q213828 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:59:32.898Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alessandro costacurta\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:05.072Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:54.031Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 1,
+   "dated outside his playing years ±1": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:56:20.034Z",
+  "sharpFloor": 300
+ }
+}

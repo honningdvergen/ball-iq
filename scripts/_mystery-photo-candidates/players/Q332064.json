@@ -1,0 +1,151 @@
+{
+ "id": "Q332064",
+ "name": "Juan Alberto Schiaffino",
+ "era": "everyone else",
+ "rank": 1659,
+ "category": "Juan Alberto Schiaffino",
+ "categoriesOnRecord": [
+  "Juan Alberto Schiaffino"
+ ],
+ "p18": [
+  "Schiaffino (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "art, by its name": 1,
+  "not a picture": 4,
+  "art, by its text or categories": 2,
+  "licence or author": 3,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juan Alberto Schiaffino"
+   ],
+   "files": 15,
+   "skipped": [
+    [
+     "Casa Juan Alberto Schiaffino",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Cremaschi y Schiaffino, Estadio, 1946-02-02 (142).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Schiaffino e Rivera.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Schiaffino, Máspoli y Vidal, Estadio, 1945-12-22 (136).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Juan Alberto Schiaffino.png",
+   "its text names another player",
+   "\"moacir barbosa\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:40:04.767Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:32:10.802Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q332064 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:36:01.110Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"juan alberto schiaffino\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "art, by its name": 1,
+   "art, by its text or categories": 5,
+   "licence or author": 2,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:40.557Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:48.744Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:45.131Z"
+ }
+}

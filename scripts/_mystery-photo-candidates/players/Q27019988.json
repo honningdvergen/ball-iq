@@ -1,0 +1,544 @@
+{
+ "id": "Q27019988",
+ "name": "Axel Tuanzebe",
+ "era": "playing now",
+ "rank": 3242,
+ "category": "Axel Tuanzebe",
+ "categoriesOnRecord": [
+  "Axel Tuanzebe"
+ ],
+ "p18": [
+  "Axel Tuanzebe 29112025 (1).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: its name is about a club or a place, not him": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 45
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Axel Tuanzebe"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Axel Tuanzebe",
+    "Axel Tuanzebe in 2017"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Axel Tuanzebe",
+    "Axel Tuanzebe in 2021"
+   ],
+   "files": 11,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Axel Tuanzebe",
+    "Axel Tuanzebe in 2025"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 57,
+ "someoneElse": [
+  [
+   "Dango Ouattara's goal 29112025 (1).jpg",
+   "another player's whole name",
+   "dango ouattara"
+  ],
+  [
+   "Dango Ouattara's goal 29112025 (2).jpg",
+   "another player's whole name",
+   "dango ouattara"
+  ],
+  [
+   "Lyle Foster 29112025 (3).jpg",
+   "another player's whole name",
+   "lyle foster"
+  ],
+  [
+   "West Ham United v Burnley 08112025 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham United v Burnley 08112025 (4).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Axel Tuanzebe 29112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Axel_Tuanzebe_29112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Axel_Tuanzebe_29112025_%281%29.jpg/500px-Axel_Tuanzebe_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 728,
+    "h": 1004,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Axel_Tuanzebe_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:03:29",
+   "object": "Axel Tuanzebe 29112025 (1)",
+   "desc": "Axel Tuanzebe arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Axel Tuanzebe in 2025",
+    "Brentford v Burnley, 29 November 2025"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Axel Tuanzebe",
+     "Axel Tuanzebe in 2025"
+    ]
+   ],
+   "photoKey": "axeltuanzebe291120251",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "728 x 1004: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 17,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.148,
+     "sharp": 445,
+     "quality": null,
+     "lum": 72,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 126
+    },
+    "face": {
+     "x": 0.5045415163040161,
+     "y": 0.11937838047742844,
+     "w": 0.2517337203025818,
+     "h": 0.18237844109535217,
+     "conf": 0.8233242630958557
+    },
+    "crop": {
+     "x": 0.2933,
+     "y": 0,
+     "s": 0.5994,
+     "side": 436,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Axel Tuanzebe 29112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Axel_Tuanzebe_29112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Axel_Tuanzebe_29112025_%282%29.jpg/500px-Axel_Tuanzebe_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 599,
+    "original": false
+   },
+   "original": {
+    "w": 1122,
+    "h": 1344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Axel_Tuanzebe_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:03:31",
+   "object": "Axel Tuanzebe 29112025 (2)",
+   "desc": "Axel Tuanzebe arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Axel Tuanzebe in 2025",
+    "Brentford v Burnley, 29 November 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Axel Tuanzebe",
+     "Axel Tuanzebe in 2025"
+    ]
+   ],
+   "photoKey": "axeltuanzebe291120252",
+   "photoNumber": null,
+   "passed": [
+    "in \"Axel Tuanzebe > Axel Tuanzebe in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "1122 x 1344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 43,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.434,
+     "sharp": 53,
+     "quality": null,
+     "lum": 96,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.6286770105361938,
+     "y": 0.19031009078025818,
+     "w": 0.20004284381866455,
+     "h": 0.16698139905929565,
+     "conf": 0.9067608714103699
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Burnley Players 29112025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burnley_Players_29112025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Burnley_Players_29112025_%283%29.jpg/500px-Burnley_Players_29112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 486,
+    "original": false
+   },
+   "original": {
+    "w": 2850,
+    "h": 2773,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Burnley_Players_29112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 14:25:06",
+   "object": "Burnley Players 29112025 (3)",
+   "desc": "Burnley Players warming up prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Axel Tuanzebe in 2025",
+    "Brentford v Burnley, 29 November 2025",
+    "Josh Cullen",
+    "Loum Tchaouna",
+    "Zian Flemming"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "burnleyplayers291120253",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2850 x 2773: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Burnley Players 29112025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burnley_Players_29112025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Burnley_Players_29112025_%284%29.jpg/500px-Burnley_Players_29112025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 563,
+    "original": false
+   },
+   "original": {
+    "w": 2685,
+    "h": 3024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Burnley_Players_29112025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 14:25:08",
+   "object": "Burnley Players 29112025 (4)",
+   "desc": "Burnley Players warming up prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Axel Tuanzebe in 2025",
+    "Brentford v Burnley, 29 November 2025",
+    "Florentino Luís",
+    "Josh Cullen",
+    "Josh Laurent",
+    "Loum Tchaouna",
+    "Maxime Estève",
+    "Sam Boydell",
+    "Zian Flemming"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "burnleyplayers291120254",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2685 x 3024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Burnley Players 29112025 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burnley_Players_29112025_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Burnley_Players_29112025_%287%29.jpg/500px-Burnley_Players_29112025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 458,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 2773,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Burnley_Players_29112025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 14:25:28",
+   "object": "Burnley Players 29112025 (7)",
+   "desc": "Burnley Players warming up prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Axel Tuanzebe in 2025",
+    "Brentford v Burnley, 29 November 2025",
+    "Florentino Luís",
+    "Josh Cullen",
+    "Josh Laurent",
+    "Loum Tchaouna",
+    "Maxime Estève",
+    "Quilindschy Hartman",
+    "Sam Boydell",
+    "Zian Flemming"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "burnleyplayers291120257",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3024 x 2773: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:41:46.661Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"axel tuanzebe\" filetype:bitmap filew:>499"
+  ],
+  "found": 58,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "outside his category: his whole name not in its file name or title": 46,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T06:56:24.476Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:12.920Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 57,
+  "removed": {
+   "already in his lists": 7,
+   "under 400 px, or very wide": 5,
+   "also in another person's category": 38,
+   "description: another player's last name": 4,
+   "face: no face": 1,
+   "face: low face confidence": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:00:13.789Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Manchester United v Brentford, 28 July 2021 (10).jpg",
+   "depicts: also in a category of another player (\"Brandon Williams in 2021\")",
+   ""
+  ],
+  [
+   "Украина U-21 - Англия U-21 0-2. 10 ноября 2017 года — 811592.jpg",
+   "depicts: also in a category of another player (\"Fikayo Tomori\")",
+   ""
+  ],
+  [
+   "Manchester United v Brentford, 28 July 2021 (16).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Everton, 7 August 2021 (36).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Brentford, 28 July 2021 (04).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Wigan Athletic, January 2017 (33).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Everton, 7 August 2021 (48).jpg",
+   "depicts: also in a category of another player (\"Scott McTominay in 2021\")",
+   ""
+  ],
+  [
+   "Dimitri in 2022.jpg",
+   "depicts: description: another player's last name",
+   "napoli"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27019988 filetype:bitmap filew:>499",
+  "found": 58,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "it depicts another player too": 40,
+   "also in another person's category": 3,
+   "description: another player's last name": 5
+  },
+  "added": 3,
+  "at": "2026-12-04T23:10:40.137Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:47:30.793Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 1,
+  "best": "Axel Tuanzebe 29112025 (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

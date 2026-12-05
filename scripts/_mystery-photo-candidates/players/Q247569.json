@@ -1,0 +1,177 @@
+{
+ "id": "Q247569",
+ "name": "Matthew Bingley",
+ "era": "everyone else",
+ "rank": 1823,
+ "category": "Matthew Bingley",
+ "categoriesOnRecord": [
+  "Matthew Bingley"
+ ],
+ "p18": [
+  "Matthew Bingley.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matthew Bingley"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matthew Bingley.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Bingley.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Matthew_Bingley.jpg/500px-Matthew_Bingley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 659,
+    "original": false
+   },
+   "original": {
+    "w": 759,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Matthew_Bingley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2009-06-15",
+   "object": "Matthew Bingley",
+   "desc": "Matthew Bingley playing for Manly United FC against Sydney Tigers in the 2009 NSW Premier League.",
+   "cats": [
+    "Matthew Bingley"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matthew Bingley"
+    ]
+   ],
+   "photoKey": "matthewbingley",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "759 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 576,
+     "quality": null,
+     "lum": 90,
+     "faceShare": 0.419,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.40943679213523865,
+     "y": 0.07859569787979126,
+     "w": 0.13705375790596008,
+     "h": 0.1039753258228302,
+     "conf": 0.811427116394043
+    },
+    "crop": {
+     "x": 0.3163,
+     "y": 0,
+     "s": 0.3263,
+     "side": 248,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:50:16.878Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:49:25.945Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Matthew Bingley.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q247569 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:49:21.254Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"matthew bingley\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:08:41.854Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:54.084Z"
+ }
+}

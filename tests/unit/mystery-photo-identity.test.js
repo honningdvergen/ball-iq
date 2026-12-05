@@ -5,7 +5,7 @@ import { readFileSync } from 'fs';
 import { faceCrop, headCrop, approvedPick, YAW_SHIFT, MIN_ROOM_SIDE, FACE_SHARE } from '../../src/lib/photoCrop.js';
 import {
   wholeNames, namesWhole, nameCarriedOn, relativeIn, nameIndex, otherPlayerIn,
-  subcategorySkip, identityDoubt, sameAsAny, eraOf,
+  subcategorySkip, identityDoubt, sameAsAny, eraOf, oneWordNameAlone,
 } from '../../scripts/lib/mystery-photo-identity.mjs';
 import reviewedFile from '../../src/data/mysteryPhotoReviewed.json';
 
@@ -101,10 +101,13 @@ describe('the order: players young fans know first', () => {
 });
 
 describe('what goes out names nobody', () => {
-  it('pass 3 sends a neutral User-Agent, and the shared reader has none of its own', () => {
+  // Pass 3 now identifies itself as Wikimedia asks, with the project's contact
+  // URL (asked for by Ball IQ HQ for the owner, 2 Dec 2026), the same as the
+  // cloud candidate list: still no person's name or email, and nothing from the environment.
+  it('pass 3 sends the project User-Agent with no person in it, and the shared reader has none of its own', () => {
     const src = readFileSync('scripts/mystery-photo-pass3.mjs', 'utf8');
-    expect(src).toContain("const USER_AGENT = 'player-photo-research/1.0';");
-    expect(src).not.toMatch(/balliq\.app|BallIQ\/|process\.env\.[A-Z_]*(KEY|TOKEN|SECRET|AGENT)/);
+    expect(src).toContain("const USER_AGENT = 'BallIQ-photo-candidates/1.0 (+https://balliq.app)';");
+    expect(src).not.toMatch(/[\w.+-]+@[\w-]+\.[\w.]+|mailto:|process\.env\.[A-Z_]*(KEY|TOKEN|SECRET|AGENT)/);
     expect(readFileSync('scripts/lib/mystery-photo-rules.mjs', 'utf8')).not.toMatch(/balliq|BallIQ/);
   });
 });
@@ -160,5 +163,25 @@ describe('no approved crop moves', () => {
     expect(byRule + marked.length).toBe(Object.keys(reviewedFile.ids || {}).length);
     expect(byRule).toBeGreaterThanOrEqual(186);
     expect(FACE_SHARE).toBe(0.42);
+  });
+});
+
+describe('oneWordNameAlone: a one-word name found outside his category', () => {
+  const safe = new Set(['red', 'bulls', 'v', 'san', 'diego', 'brazil', 'chelsea', 'october', 'fc', 'scores', 'at']);
+  it('rejects another player who shares the one word', () => {
+    expect(oneWordNameAlone('Oscar Verhoeven Red Bulls v San Diego 10 October 2026-069', ['oscar'], safe)).toBe(false);
+    expect(oneWordNameAlone('Devin Padelford Oscar Verhoeven Red Bulls v San Diego', ['oscar'], safe)).toBe(false);
+    expect(oneWordNameAlone('Kristen Edmonds Marta', ['marta'], safe)).toBe(false);
+    expect(oneWordNameAlone('Fabinho F7 VR', ['fabinho'], safe)).toBe(false);
+  });
+  it('keeps the name alone, or beside a number, a nation, his club or a football word', () => {
+    expect(oneWordNameAlone('Oscar', ['oscar'], safe)).toBe(true);
+    expect(oneWordNameAlone('Oscar 2014', ['oscar'], safe)).toBe(true);
+    expect(oneWordNameAlone('Oscar Brazil v Chelsea', ['oscar'], safe)).toBe(true);
+    expect(oneWordNameAlone('Marta scores at 2010 WPS Championship 1', ['marta'], safe)).toBe(true);
+  });
+  it('lets a name of two words or more through as namesWhole does, and needs the name at all', () => {
+    expect(oneWordNameAlone('Kevin De Bruyne Belgium v USA 6 July 2026-034', ['kevin de bruyne'], safe)).toBe(true);
+    expect(oneWordNameAlone('Rafael Leao 2026', ['oscar'], safe)).toBe(false);
   });
 });

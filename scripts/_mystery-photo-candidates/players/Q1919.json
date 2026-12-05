@@ -1,0 +1,1876 @@
+{
+ "id": "Q1919",
+ "name": "Mathieu Valbuena",
+ "era": "stopped in 2015 or later",
+ "rank": 927,
+ "category": "Mathieu Valbuena",
+ "categoriesOnRecord": [
+  "Mathieu Valbuena"
+ ],
+ "p18": [
+  "Mathieu Valbuena 2019.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 6,
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 3,
+  "under 400 px, or very wide": 26,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mathieu Valbuena"
+   ],
+   "files": 68,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 68,
+ "someoneElse": [
+  [
+   "ARS-OM 1314 Rosicky back defending.jpg",
+   "another player's last name",
+   "rosicky"
+  ],
+  [
+   "Arsenal vs Marseille - Valbuena corner.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brandão Valbuena.jpg",
+   "another player's last name",
+   "brandao"
+  ],
+  [
+   "Dinamo-Napoli (6).jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Florent Malouda 2010.jpg",
+   "another player's whole name",
+   "florent malouda"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 38.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 41.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 42.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Marisille Vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Olympique de Marseille - Association de la Jeunesse auxerroise 2007 2008 Mathieu Valbuena Lorik Cana.jpg",
+   "another player's whole name",
+   "lorik cana"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Herrera, Mathieu Valbuena, André Ayew, Dimitri Payet, Castro.jpg",
+   "another player's whole name",
+   "andre ayew"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Jordan Ayew, Steven Defour, Dimitri Payet et Diego Reyes.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mathieu Valbuena 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Mathieu_Valbuena_2019.jpg/500px-Mathieu_Valbuena_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 693,
+    "h": 1012,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Mathieu_Valbuena_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2019-08-27",
+   "object": "Mathieu Valbuena 2019",
+   "desc": "Mathieu Valbuena with Olympiacos FC before the Champions League qualifying game against FC Krasnodar.",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuena2019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "693 x 1012: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 14,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.13,
+     "sharp": 630,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": -19,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.4416716694831848,
+     "y": 0.09713827073574066,
+     "w": 0.2096637487411499,
+     "h": 0.14357466995716095,
+     "conf": 0.7751941680908203
+    },
+    "crop": {
+     "x": 0.2709,
+     "y": 0,
+     "s": 0.4992,
+     "side": 346,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mathieu Valbuena 5375.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_5375.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mathieu_Valbuena_5375.jpg/500px-Mathieu_Valbuena_5375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 832,
+    "original": false
+   },
+   "original": {
+    "w": 792,
+    "h": 1318,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mathieu_Valbuena_5375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Mathieu Valbuena 5375",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuena5375",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "792 x 1318: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 340,
+     "quality": null,
+     "lum": 132,
+     "faceShare": 0.421,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.401427686214447,
+     "y": 0.10457704961299896,
+     "w": 0.15715950727462769,
+     "h": 0.09441033005714417,
+     "conf": 0.9585264921188354
+    },
+    "crop": {
+     "x": 0.3104,
+     "y": 0.0276,
+     "s": 0.3742,
+     "side": 296,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 39,
+    "rank": 5
+   }
+  },
+  {
+   "order": 3,
+   "file": "Mathieu Valbuena 5321.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_5321.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mathieu_Valbuena_5321.jpg/500px-Mathieu_Valbuena_5321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 708,
+    "original": false
+   },
+   "original": {
+    "w": 737,
+    "h": 1044,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Mathieu_Valbuena_5321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Mathieu Valbuena 5321",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuena5321",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "737 x 1044: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -59,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.668,
+     "sharp": 219,
+     "quality": null,
+     "lum": 147,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.34523457288742065,
+     "y": 0.10719495266675949,
+     "w": 0.20644700527191162,
+     "h": 0.14579784870147705,
+     "conf": 0.7625983953475952
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Mathieu Valbuena in Moscow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_in_Moscow.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mathieu_Valbuena_in_Moscow.jpg/500px-Mathieu_Valbuena_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 638,
+    "original": false
+   },
+   "original": {
+    "w": 627,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mathieu_Valbuena_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Якушкин Иван",
+   "date": "2008-02-21",
+   "object": "Mathieu Valbuena in Moscow",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuenainmoscow",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "627 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.04,
+     "sharp": 125,
+     "quality": null,
+     "lum": 146,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.5136326551437378,
+     "y": 0.0945390909910202,
+     "w": 0.1374606490135193,
+     "h": 0.10773825645446777,
+     "conf": 0.8922488689422607
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Spartak-Dinamo (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-Dinamo_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Spartak-Dinamo_%283%29.jpg/500px-Spartak-Dinamo_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 623,
+    "h": 751,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Spartak-Dinamo_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2015-03-19 21:53:28",
+   "object": "Spartak-Dinamo (3)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "FC Spartak Moscow vs. FC Dinamo Moscow, 15 March 2015",
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "spartakdinamo3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "623 x 751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.028,
+     "sharp": 599,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.421,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.40946415066719055,
+     "y": 0.08704641461372375,
+     "w": 0.1256815493106842,
+     "h": 0.10423506796360016,
+     "conf": 0.8249995112419128
+    },
+    "crop": {
+     "x": 0.3237,
+     "y": 0.002,
+     "s": 0.2992,
+     "side": 186,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 4
+   }
+  },
+  {
+   "order": 6,
+   "file": "Mathieu Valbuena 5456b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_5456b.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Mathieu_Valbuena_5456b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 488,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 488,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Mathieu_Valbuena_5456b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Mathieu Valbuena 5456b",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena",
+    "Number 28 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuena5456b",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "488 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Zenit-Lion15 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Lion15_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Zenit-Lion15_%287%29.jpg/500px-Zenit-Lion15_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 942,
+    "original": false
+   },
+   "original": {
+    "w": 539,
+    "h": 1015,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Zenit-Lion15_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-10-20 23:13:53",
+   "object": "Zenit-Lion15 (7)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "zenitlion157",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "539 x 1015: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.241,
+     "sharp": 328,
+     "quality": null,
+     "lum": 110,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.7026002407073975,
+     "y": 0.08337618410587311,
+     "w": 0.20039701461791992,
+     "h": 0.10637527704238892,
+     "conf": 0.7942584753036499
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "DinamoM-Ural (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DinamoM-Ural_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/DinamoM-Ural_%287%29.jpg/500px-DinamoM-Ural_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/DinamoM-Ural_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-08-19",
+   "object": "DinamoM-Ural (7)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "dinamomural7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "533 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.138,
+     "sharp": 224,
+     "quality": null,
+     "lum": 39,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 132
+    },
+    "face": {
+     "x": 0.4837067723274231,
+     "y": 0.16722384095191956,
+     "w": 0.2633957266807556,
+     "h": 0.17558634281158447,
+     "conf": 0.893311619758606
+    },
+    "crop": {
+     "x": 0.2685,
+     "y": 0.0242,
+     "s": 0.6271,
+     "side": 334,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 10,
+    "rank": 6
+   }
+  },
+  {
+   "order": 9,
+   "file": "Tor-Din (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tor-Din_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Tor-Din_%283%29.jpg/500px-Tor-Din_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 718,
+    "original": false
+   },
+   "original": {
+    "w": 530,
+    "h": 761,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Tor-Din_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-05-11 18:11:12",
+   "object": "Tor-Din (3)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "tordin3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "530 x 761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.228,
+     "sharp": 334,
+     "quality": null,
+     "lum": 45,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 156
+    },
+    "face": {
+     "x": 0.29477423429489136,
+     "y": 0.11080531775951385,
+     "w": 0.31114864349365234,
+     "h": 0.21667777001857758,
+     "conf": 0.7964120507240295
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Dinamo-cska (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-cska_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Dinamo-cska_%284%29.jpg/500px-Dinamo-cska_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 648,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 691,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Dinamo-cska_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-15 16:52:50",
+   "object": "Dinamo-cska (4)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "dinamocska4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "533 x 691: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.252,
+     "sharp": 379,
+     "quality": null,
+     "lum": 85,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 139
+    },
+    "face": {
+     "x": 0.244653582572937,
+     "y": 0.10592606663703918,
+     "w": 0.27720147371292114,
+     "h": 0.21386155486106873,
+     "conf": 0.7938532829284668
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Zen-OL16 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-OL16_(4).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Zen-OL16_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 494,
+    "h": 743,
+    "original": true
+   },
+   "original": {
+    "w": 494,
+    "h": 743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Zen-OL16_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-09 19:25:08",
+   "object": "Zen-OL16 (4)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "zenol164",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "494 x 743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 12,
+   "file": "Tor-Din (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tor-Din_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Tor-Din_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 417,
+    "h": 757,
+    "original": true
+   },
+   "original": {
+    "w": 417,
+    "h": 757,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Tor-Din_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-05-11 21:10:16",
+   "object": "Tor-Din (8)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "tordin8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "417 x 757: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 13,
+   "file": "Dinamo-cska (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-cska_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dinamo-cska_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 422,
+    "h": 702,
+    "original": true
+   },
+   "original": {
+    "w": 422,
+    "h": 702,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dinamo-cska_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-15 16:52:00",
+   "object": "Dinamo-cska (1)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "dinamocska1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "422 x 702: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 14,
+   "file": "DinamoM-Ural (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DinamoM-Ural_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/DinamoM-Ural_%288%29.jpg/500px-DinamoM-Ural_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 499,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/DinamoM-Ural_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-08-19",
+   "object": "DinamoM-Ural (8)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "dinamomural8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "534 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -8,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.067,
+     "sharp": 581,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.3317047655582428,
+     "y": 0.21259810030460358,
+     "w": 0.3504137098789215,
+     "h": 0.35112428665161133,
+     "conf": 0.7920582294464111
+    },
+    "crop": {
+     "x": 0.1148,
+     "y": 0,
+     "s": 0.8343,
+     "side": 446,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 2
+   }
+  },
+  {
+   "order": 15,
+   "file": "Dinamo-Ufa (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Ufa_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Dinamo-Ufa_%287%29.jpg/500px-Dinamo-Ufa_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 463,
+    "original": false
+   },
+   "original": {
+    "w": 514,
+    "h": 476,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Dinamo-Ufa_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-03-09 15:55:15",
+   "object": "Dinamo-Ufa (7)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "dinamoufa7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "514 x 476: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.134,
+     "sharp": 32,
+     "quality": null,
+     "lum": 82,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.39919373393058777,
+     "y": 0.11781352013349533,
+     "w": 0.0905139148235321,
+     "h": 0.09775052219629288,
+     "conf": 0.7853083610534668
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Dinamo-Estoril (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Estoril_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dinamo-Estoril_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 452,
+    "h": 533,
+    "original": true
+   },
+   "original": {
+    "w": 452,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Dinamo-Estoril_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-09 13:53:04",
+   "object": "Dinamo-Estoril (2)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "dinamoestoril2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "452 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 17,
+   "file": "Dinamo-Omonia (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Omonia_(14).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Dinamo-Omonia_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 431,
+    "h": 531,
+    "original": true
+   },
+   "original": {
+    "w": 431,
+    "h": 531,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Dinamo-Omonia_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-08-23 00:10:57",
+   "object": "Dinamo-Omonia (14)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "dinamoomonia14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "431 x 531: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 18,
+   "file": "Dinamo-Estoril (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Estoril_(9).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Dinamo-Estoril_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 478,
+    "h": 436,
+    "original": true
+   },
+   "original": {
+    "w": 478,
+    "h": 436,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Dinamo-Estoril_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-09 13:55:06",
+   "object": "Dinamo-Estoril (9)",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "dinamoestoril9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "478 x 436: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 19,
+   "file": "ARS-OM 1314 Mathieu Valbuena attacks.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ARS-OM_1314_Mathieu_Valbuena_attacks.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/ARS-OM_1314_Mathieu_Valbuena_attacks.jpg/500px-ARS-OM_1314_Mathieu_Valbuena_attacks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4222,
+    "h": 2813,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/ARS-OM_1314_Mathieu_Valbuena_attacks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-11-26 22:00",
+   "object": "ARS-OM 1314 Mathieu Valbuena attacks",
+   "desc": "Mathieu Valbuena attacks",
+   "cats": [
+    "Arsenal FC v Olympique de Marseille, 26 Nov 2013",
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "arsom1314mathieuvalbuenaattacks",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4222 x 2813: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "Mathieu Valbuena - France v Armenia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_-_France_v_Armenia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Mathieu_Valbuena_-_France_v_Armenia.jpg/500px-Mathieu_Valbuena_-_France_v_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 420,
+    "original": false
+   },
+   "original": {
+    "w": 2788,
+    "h": 2344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Mathieu_Valbuena_-_France_v_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier NALTCHAYAN from France",
+   "date": "2014-10-14 20:04",
+   "object": "Mathieu Valbuena - France v Armenia",
+   "desc": "_MG_2896",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuenafrancevarmenia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2788 x 2344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -3,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 387,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.368600070476532,
+     "y": 0.22531771659851074,
+     "w": 0.17995911836624146,
+     "h": 0.21426838636398315,
+     "conf": 0.941422700881958
+    },
+    "crop": {
+     "x": 0.2489,
+     "y": 0.0509,
+     "s": 0.4285,
+     "side": 1195,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
+  },
+  {
+   "order": 21,
+   "file": "Olympique de Marseille - Footbal Shirt - 28 Matthieu Valbuena.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_-_Footbal_Shirt_-_28_Matthieu_Valbuena.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Olympique_de_Marseille_-_Footbal_Shirt_-_28_Matthieu_Valbuena.jpg/500px-Olympique_de_Marseille_-_Footbal_Shirt_-_28_Matthieu_Valbuena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 1288,
+    "h": 1936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Olympique_de_Marseille_-_Footbal_Shirt_-_28_Matthieu_Valbuena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "paulogyensfan from France",
+   "date": "2008-03-23",
+   "object": "Olympique de Marseille - Footbal Shirt - 28 Matthieu Valbuena",
+   "desc": "Olympique de Marseille - Footbal Shirt - #28 Mathieu Valbuena 2007-2008 Season Olympique de Marseille - Football Shirt",
+   "cats": [
+    "Mathieu Valbuena",
+    "Olympique de Marseille kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "olympiquedemarseillefootbalshirt28matthieuvalbuena",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1288 x 1936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Mathieu Valbuena à l'échauffement.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Mathieu_Valbuena_%C3%A0_l%27%C3%A9chauffement.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Mathieu_Valbuena_%C3%A0_l%27%C3%A9chauffement.jpg/500px-Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Mathieu_Valbuena_%C3%A0_l%27%C3%A9chauffement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 1466,
+    "h": 2213,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Mathieu_Valbuena_%C3%A0_l%27%C3%A9chauffement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2013-07-13 19:05:22",
+   "object": "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Mathieu Valbuena à l'échauffement",
+   "desc": "Valais Cup 2013 - OM-FC Porto - 20130713 - Mathieu Valbuena à l'échauffement",
+   "cats": [
+    "Mathieu Valbuena",
+    "OM vs FC Porto 13 july 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "valaiscup2013omfcporto13072013mathieuvalbuenaalechauffement",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1466 x 2213: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Mathieu Valbuena.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Mathieu_Valbuena.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Mathieu_Valbuena.jpg/500px-Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Mathieu_Valbuena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 2679,
+    "h": 1774,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Mathieu_Valbuena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2013-07-13 20:53:10",
+   "object": "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Mathieu Valbuena",
+   "desc": "Valais Cup 2013 - OM-FC Porto - 20130713 - Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena",
+    "OM vs FC Porto 13 july 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "valaiscup2013omfcporto13072013mathieuvalbuena",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2679 x 1774: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 24,
+   "file": "Mathieu Valbuena 5442.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_5442.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mathieu_Valbuena_5442.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 473,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 473,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mathieu_Valbuena_5442.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Mathieu Valbuena 5442",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuena5442",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "473 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 25,
+   "file": "Mathieu Valbuena 5398.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_5398.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mathieu_Valbuena_5398.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 425,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 425,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mathieu_Valbuena_5398.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Mathieu Valbuena 5398",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuena5398",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "425 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 26,
+   "file": "Mathieu Valbuena 0.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_0.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Mathieu_Valbuena_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 417,
+    "h": 611,
+    "original": true
+   },
+   "original": {
+    "w": 417,
+    "h": 611,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Mathieu_Valbuena_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Якушкин Иван",
+   "date": "2008-02-21",
+   "object": "Mathieu Valbuena 0",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuena0",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "417 x 611: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 27,
+   "file": "Mathieu Valbuena 5377.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Valbuena_5377.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Mathieu_Valbuena_5377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 417,
+    "h": 599,
+    "original": true
+   },
+   "original": {
+    "w": 417,
+    "h": 599,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Mathieu_Valbuena_5377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Mathieu Valbuena 5377",
+   "desc": "Mathieu Valbuena",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Valbuena"
+    ]
+   ],
+   "photoKey": "mathieuvalbuena5377",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Valbuena\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "417 x 599: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 28,
+   "file": "Valbuena avec l'équipe de France.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Valbuena_avec_l%27%C3%A9quipe_de_France.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Valbuena_avec_l%27%C3%A9quipe_de_France.JPG/500px-Valbuena_avec_l%27%C3%A9quipe_de_France.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 379,
+    "original": false
+   },
+   "original": {
+    "w": 1298,
+    "h": 983,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Valbuena_avec_l%27%C3%A9quipe_de_France.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Shory",
+   "date": "2013-03-22",
+   "object": "Valbuena avec l'équipe de France",
+   "desc": "Valbuena en équipe de France jouant contre la Géorgie, le 22 mars 2013",
+   "cats": [
+    "Mathieu Valbuena"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "valbuenaaveclequipedefrance",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1298 x 983: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.441,
+     "sharp": 36,
+     "quality": null,
+     "lum": 106,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.4140542149543762,
+     "y": 0.08667640388011932,
+     "w": 0.08002975583076477,
+     "h": 0.10559514164924622,
+     "conf": 0.8683823347091675
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 27,
+ "at": "2026-12-04T16:04:42.143Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1919 filetype:bitmap filew:>499",
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 23,
+   "it depicts another player too": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T21:48:31.680Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:10:44.375Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 17,
+  "pass": 6,
+  "clean": 3,
+  "best": "Mathieu Valbuena - France v Armenia.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:45.200Z"
+ }
+}

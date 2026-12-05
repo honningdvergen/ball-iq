@@ -1,0 +1,531 @@
+{
+ "id": "Q275841",
+ "name": "Masato Morishige",
+ "era": "playing now",
+ "rank": 458,
+ "category": "Masato Morishige",
+ "categoriesOnRecord": [
+  "Masato Morishige"
+ ],
+ "p18": [
+  "Masato Morishige.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Masato Morishige"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Kawasaki - corner.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Shuichi Gonda - Masato Morishige (cropped).jpg",
+   "another player's whole name",
+   "shuichi gonda"
+  ],
+  [
+   "Shuichi Gonda - Masato Morishige.jpg",
+   "another player's whole name",
+   "shuichi gonda"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Masato Morishige.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masato_Morishige.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Masato_Morishige.jpg/500px-Masato_Morishige.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 738,
+    "original": false
+   },
+   "original": {
+    "w": 776,
+    "h": 1146,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Masato_Morishige.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-04 17:35",
+   "object": "Masato Morishige",
+   "desc": "Masato Morishige cropped from Kawasaki Frontale vs FC Tokyo",
+   "cats": [
+    "Kawasaki Frontale v FC Tokyo, 4 April 2010",
+    "Masato Morishige"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Masato Morishige"
+    ]
+   ],
+   "photoKey": "masatomorishige",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "776 x 1146: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.183,
+     "sharp": 179,
+     "quality": null,
+     "lum": 80,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.4615146219730377,
+     "y": 0.1004658043384552,
+     "w": 0.14626654982566833,
+     "h": 0.09908002614974976,
+     "conf": 0.8608172535896301
+    },
+    "crop": {
+     "x": 0.3994,
+     "y": 0.0197,
+     "s": 0.3483,
+     "side": 270,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 1,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Masato Morishige 2012 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masato_Morishige_2012_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Masato_Morishige_2012_%28cropped%29.jpg/500px-Masato_Morishige_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 841,
+    "original": false
+   },
+   "original": {
+    "w": 1639,
+    "h": 2756,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Masato_Morishige_2012_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2012-04-08 18:09",
+   "object": "Masato Morishige 2012 (cropped)",
+   "desc": "Masato Morishige",
+   "cats": [
+    "Masato Morishige"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masato Morishige"
+    ]
+   ],
+   "photoKey": "masatomorishige2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masato Morishige\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1639 x 2756: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 494,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.42,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.3954213261604309,
+     "y": 0.10291890799999237,
+     "w": 0.15955162048339844,
+     "h": 0.09485487639904022,
+     "conf": 0.8204293847084045
+    },
+    "crop": {
+     "x": 0.2493,
+     "y": 0.0255,
+     "s": 0.3799,
+     "side": 623,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 18,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Masato Morishige 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masato_Morishige_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Masato_Morishige_2012.jpg/500px-Masato_Morishige_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2713,
+    "h": 4070,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Masato_Morishige_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2012-04-08 18:09",
+   "object": "Masato Morishige 2012",
+   "desc": "Masato Morishige",
+   "cats": [
+    "Masato Morishige"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masato Morishige"
+    ]
+   ],
+   "photoKey": "masatomorishige2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masato Morishige\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2713 x 4070: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.157,
+     "sharp": 143,
+     "quality": null,
+     "lum": 151,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.598335862159729,
+     "y": 0.25495418906211853,
+     "w": 0.09383875131607056,
+     "h": 0.0625792145729065,
+     "conf": 0.8954418897628784
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Masato Morishige -off.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masato_Morishige_-off.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Masato_Morishige_-off.jpg/500px-Masato_Morishige_-off.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1503,
+    "original": false
+   },
+   "original": {
+    "w": 666,
+    "h": 2002,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Masato_Morishige_-off.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-05-22 15:59",
+   "object": "Masato Morishige -off",
+   "desc": "Masato Morishige -off cropped from DSC_4428",
+   "cats": [
+    "FC Tokyo vs Albirex Niigata, 22 May 2010",
+    "Masato Morishige"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masato Morishige"
+    ]
+   ],
+   "photoKey": "masatomorishigeoff",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masato Morishige\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "666 x 2002: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -21,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.173,
+     "sharp": 524,
+     "quality": null,
+     "lum": 144,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 120
+    },
+    "face": {
+     "x": 0.40200483798980713,
+     "y": 0.08226542919874191,
+     "w": 0.23991072177886963,
+     "h": 0.07981524616479874,
+     "conf": 0.8251596093177795
+    },
+    "crop": {
+     "x": 0.2784,
+     "y": 0.0172,
+     "s": 0.5712,
+     "side": 380,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Morishige Masato FCT.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morishige_Masato_FCT.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Morishige_Masato_FCT.jpg/500px-Morishige_Masato_FCT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1045,
+    "original": false
+   },
+   "original": {
+    "w": 546,
+    "h": 1141,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Morishige_Masato_FCT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Whispered11",
+   "date": "2016-04-16 10:08:16",
+   "object": "Morishige Masato FCT",
+   "desc": "Masato Morishige after the Tamagawa Clasico - the match between FC Tokyo and Kawasaki Frontale - played at Ajinomoto Stadium 16th April 2016.",
+   "cats": [
+    "FC Tokyo vs Kawasaki Frontale, 16 April 2016",
+    "Masato Morishige"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masato Morishige"
+    ]
+   ],
+   "photoKey": "morishigemasatofct",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masato Morishige\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "546 x 1141: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.037,
+     "sharp": 77,
+     "quality": null,
+     "lum": 109,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.399474561214447,
+     "y": 0.11788247525691986,
+     "w": 0.19164526462554932,
+     "h": 0.09168410301208496,
+     "conf": 0.8967239856719971
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T17:38:12.661Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:53:09.334Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 3,
+  "clean": 1,
+  "best": "Masato Morishige -off.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"masato morishige\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-03T19:06:09.660Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 12,
+  "removed": {
+   "already in his lists": 8,
+   "a scene, by its name": 1,
+   "also in another person's category": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:17:40.849Z",
+  "sharpFloor": 600
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 3,
+  "listed": 12,
+  "removed": {
+   "file name: a joining word": 1,
+   "already in his lists": 5,
+   "a scene, by its name": 1,
+   "file name: another player's whole name": 2,
+   "playing now: not dated 2020 or later": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:50:19.095Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:54.360Z"
+ }
+}

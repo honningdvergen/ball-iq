@@ -1,0 +1,1618 @@
+{
+ "id": "Q21226404",
+ "name": "Julian Nagelsmann",
+ "era": "everyone else",
+ "rank": 721,
+ "category": "Julian Nagelsmann",
+ "categoriesOnRecord": [
+  "Julian Nagelsmann"
+ ],
+ "p18": [
+  "Julian Nagelsmann Ecuador v Germany 25 June 2026-047.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 4,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 6,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Julian Nagelsmann"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "doubts": [
+  [
+   "Julian Nagelsmann 2020.jpg",
+   "its text names another player",
+   "\"marcel sabitzer\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0225.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Marcel Halstenberg\")"
+  ],
+  [
+   "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3786 by Stepro.jpg",
+   "its text names another player",
+   "\"marcel sabitzer\""
+  ],
+  [
+   "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3789 by Stepro.jpg",
+   "its text names another player",
+   "\"marcel sabitzer\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Julian Nagelsmann Ecuador v Germany 25 June 2026-046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-046.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-046.jpg/500px-Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 15:50:40",
+   "object": "Julian Nagelsmann Ecuador v Germany 25 June 2026-046",
+   "desc": "Julian Nagelsmann during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Julian Nagelsmann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "juliannagelsmannecuadorvgermany25june2026046",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 16,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.149,
+     "sharp": 1580,
+     "quality": null,
+     "lum": 46,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 142
+    },
+    "face": {
+     "x": 0.3860945701599121,
+     "y": 0.13817870616912842,
+     "w": 0.2847021222114563,
+     "h": 0.18984049558639526,
+     "conf": 0.9340717792510986
+    },
+    "crop": {
+     "x": 0.1492,
+     "y": 0,
+     "s": 0.6779,
+     "side": 2259,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Julian Nagelsmann Ecuador v Germany 25 June 2026-047 (3x4 close-up cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_(3x4_close-up_cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_%283x4_close-up_cropped%29.jpg/500px-Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_%283x4_close-up_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 2643,
+    "h": 3522,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_%283x4_close-up_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 15:50:41",
+   "object": "Julian Nagelsmann Ecuador v Germany 25 June 2026-047 (3x4 close-up cropped)",
+   "desc": "Julian Nagelsmann during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Julian Nagelsmann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "juliannagelsmannecuadorvgermany25june20260473x4closeup",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2643 x 3522: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 13,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.107,
+     "sharp": 1153,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.5,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 250
+    },
+    "face": {
+     "x": 0.31211304664611816,
+     "y": 0.2531752586364746,
+     "w": 0.4999964237213135,
+     "h": 0.3755207657814026,
+     "conf": 0.9108115434646606
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0188,
+     "s": 1,
+     "side": 2643,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 05 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05_%28cropped%29.jpg/500px-Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 708,
+    "original": false
+   },
+   "original": {
+    "w": 1598,
+    "h": 2263,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 18:05:34",
+   "object": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 05 (cropped)",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Julian Nagelsmann giving interview after the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Julian Nagelsmann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "juliannagelsmannecuadorvgermanyat2026fifaworldcupbyyantsimages05",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1598 x 2263: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.511,
+     "sharp": 592,
+     "quality": null,
+     "lum": 124,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 267
+    },
+    "face": {
+     "x": 0.4462030529975891,
+     "y": 0.3024580478668213,
+     "w": 0.5335966348648071,
+     "h": 0.37683480978012085,
+     "conf": 0.8676786422729492
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Bahnhof Landsberg Lech Julian Nagelsmann EM 2024 (01).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bahnhof_Landsberg_Lech_Julian_Nagelsmann_EM_2024_(01).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Bahnhof_Landsberg_Lech_Julian_Nagelsmann_EM_2024_%2801%29.jpg/500px-Bahnhof_Landsberg_Lech_Julian_Nagelsmann_EM_2024_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 611,
+    "original": false
+   },
+   "original": {
+    "w": 2493,
+    "h": 3048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bahnhof_Landsberg_Lech_Julian_Nagelsmann_EM_2024_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Marion Halft",
+   "date": "2024-06-19",
+   "object": "Bahnhof Landsberg Lech Julian Nagelsmann EM 2024 (01)",
+   "desc": "Zusatzinfotafel zur EM 2024 am Bahnhof Landsberg am Lech: Heimatstadt von Julian Nagelsmann",
+   "cats": [
+    "Bahnhof Landsberg (Lech)",
+    "Julian Nagelsmann",
+    "Train station signs for 2024 UEFA European Championship",
+    "Train station signs in Bavaria",
+    "Train station signs in Germany in 1996 Deutsche Bahn design"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "bahnhoflandsberglechjuliannagelsmannem202401",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2493 x 3048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 1124 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-07-12_Fu%C3%9Fball;_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1124_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2019-07-12_Fu%C3%9Fball%3B_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1124_by_Stepro_%28cropped%29.jpg/500px-2019-07-12_Fu%C3%9Fball%3B_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1124_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 1801,
+    "h": 1877,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/2019-07-12_Fu%C3%9Fball%3B_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1124_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-07-12",
+   "object": "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 1124 by Stepro (cropped)",
+   "desc": "trial and friendly soccer match RB Leipzig vs. FC Zürich 2019-07-12; Julian Nagelsmann (RB Leipzig, Trainer, head coach)",
+   "cats": [
+    "2019-07-12 trial and friendly soccer match RB Leipzig - FC Zürich",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20190712fussballfreundschaftsspielrbleipzigfczurich1dx1124bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1801 x 1877: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.219,
+     "sharp": 1612,
+     "quality": null,
+     "lum": 95,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 126
+    },
+    "face": {
+     "x": 0.395599901676178,
+     "y": 0.17311681807041168,
+     "w": 0.2523919939994812,
+     "h": 0.2422524243593216,
+     "conf": 0.829001784324646
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3204 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3204_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3204_by_Stepro_%28cropped%29.jpg/500px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3204_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1563,
+    "h": 2086,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3204_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Steffen Prößdorf ; Derivative work: Nagae Iku",
+   "date": "2022-07-30",
+   "object": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3204 by Stepro (cropped)",
+   "desc": "Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München: Julian Nagelsmann (FC Bayern München, Trainer, head coach), applaudierend",
+   "cats": [
+    "2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20220730fussballmannerdflsupercuprbleipzigfcbayernmunchen1dx3204bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1563 x 2086: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.364,
+     "sharp": 459,
+     "quality": null,
+     "lum": 112,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.47490400075912476,
+     "y": 0.1611117720603943,
+     "w": 0.2895023226737976,
+     "h": 0.21707117557525635,
+     "conf": 0.732300341129303
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3206 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3206_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3206_by_Stepro_%28cropped%29.jpg/500px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3206_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1585,
+    "h": 2114,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3206_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Steffen Prößdorf ; Derivative work: Nagae Iku",
+   "date": "2022-07-30",
+   "object": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3206 by Stepro (cropped)",
+   "desc": "Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München: Julian Nagelsmann (FC Bayern München, Trainer, head coach), applaudierend",
+   "cats": [
+    "2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20220730fussballmannerdflsupercuprbleipzigfcbayernmunchen1dx3206bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1585 x 2114: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.362,
+     "sharp": 508,
+     "quality": null,
+     "lum": 115,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 140
+    },
+    "face": {
+     "x": 0.5026758909225464,
+     "y": 0.16345691680908203,
+     "w": 0.2808765172958374,
+     "h": 0.21054404973983765,
+     "conf": 0.8713933229446411
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg/500px-Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5774,
+    "h": 3849,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 16:16:43",
+   "object": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Head coach of Ecuador Julian Nagelsmann during the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Julian Nagelsmann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "juliannagelsmannecuadorvgermanyat2026fifaworldcupbyyantsimages01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5774 x 3849: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.196,
+     "sharp": 37,
+     "quality": null,
+     "lum": 66,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.6384240388870239,
+     "y": 0.24084895849227905,
+     "w": 0.051519036293029785,
+     "h": 0.07735303044319153,
+     "conf": 0.6684985756874084
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg/500px-Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5774,
+    "h": 3849,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 16:16:43",
+   "object": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Head coach of Ecuador Julian Nagelsmann during the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Julian Nagelsmann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "juliannagelsmannecuadorvgermanyat2026fifaworldcupbyyantsimages02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5774 x 3849: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Bahnhof Landsberg Lech Julian Nagelsmann EM 2024 (02).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bahnhof_Landsberg_Lech_Julian_Nagelsmann_EM_2024_(02).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bahnhof_Landsberg_Lech_Julian_Nagelsmann_EM_2024_%2802%29.jpg/500px-Bahnhof_Landsberg_Lech_Julian_Nagelsmann_EM_2024_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bahnhof_Landsberg_Lech_Julian_Nagelsmann_EM_2024_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Marion Halft",
+   "date": "2024-06-20",
+   "object": "Bahnhof Landsberg Lech Julian Nagelsmann EM 2024 (02)",
+   "desc": "Zusatzinfotafel zur EM 2024 am Bahnhof Landsberg am Lech: Heimatstadt von Julian Nagelsmann",
+   "cats": [
+    "Bahnhof Landsberg (Lech)",
+    "Julian Nagelsmann",
+    "Train station signs for 2024 UEFA European Championship",
+    "Train station signs in Bavaria",
+    "Train station signs in Germany in 1996 Deutsche Bahn design"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "bahnhoflandsberglechjuliannagelsmannem202402",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 1124 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-07-12_Fu%C3%9Fball;_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1124_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2019-07-12_Fu%C3%9Fball%3B_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1124_by_Stepro.jpg/500px-2019-07-12_Fu%C3%9Fball%3B_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1124_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2235,
+    "h": 3353,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/2019-07-12_Fu%C3%9Fball%3B_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_1124_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-07-12",
+   "object": "2019-07-12 Fußball; Freundschaftsspiel RB Leipzig - FC Zürich 1DX 1124 by Stepro",
+   "desc": "trial and friendly soccer match RB Leipzig vs. FC Zürich 2019-07-12; Julian Nagelsmann (RB Leipzig, Trainer, head coach)",
+   "cats": [
+    "2019-07-12 trial and friendly soccer match RB Leipzig - FC Zürich",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20190712fussballfreundschaftsspielrbleipzigfczurich1dx1124bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2235 x 3353: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.23,
+     "sharp": 693,
+     "quality": null,
+     "lum": 93,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.4346811771392822,
+     "y": 0.11450377106666565,
+     "w": 0.17816495895385742,
+     "h": 0.11872260272502899,
+     "conf": 0.8676251769065857
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2570 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-10-23_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2570_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2570_by_Stepro.jpg/500px-2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2570_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2236,
+    "h": 3354,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2570_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-23",
+   "object": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2570 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg; Julian Nagelsmann (RB Leipzig, Trainer, h ead coach);gestikulierend",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - FC Zenit St. Petersburg",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20191023fussballmanneruefachampionsleaguerbleipzigfczenitstpetersburg1dx2570bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2236 x 3354: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2572 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-10-23_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2572_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2572_by_Stepro.jpg/500px-2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2572_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2236,
+    "h": 3354,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2572_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-23",
+   "object": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2572 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg; Julian Nagelsmann (RB Leipzig, Trainer, Cheftrainer);gestikulierend",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - FC Zenit St. Petersburg",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20191023fussballmanneruefachampionsleaguerbleipzigfczenitstpetersburg1dx2572bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2236 x 3354: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.456,
+     "sharp": 153,
+     "quality": null,
+     "lum": 121,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.5245224237442017,
+     "y": 0.06574326008558273,
+     "w": 0.11985123157501221,
+     "h": 0.0799185112118721,
+     "conf": 0.8117090463638306
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0041.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0041.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0041.jpg/500px-20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2235,
+    "h": 3353,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-02",
+   "object": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0041",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais; Julian Nagelsmann (RB Leipzig, Trainer, head coach)",
+   "cats": [
+    "2019/20 CL Match RB Leipzig - Olympique Lyonnais",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20191002fussballmanneruefachampionsleaguerbleipzigolympiquelyonnaisbysteprostp0041",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2235 x 3353: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 52,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.441,
+     "sharp": 118,
+     "quality": null,
+     "lum": 103,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.49607014656066895,
+     "y": 0.1173178181052208,
+     "w": 0.11175096035003662,
+     "h": 0.07449934631586075,
+     "conf": 0.7290869355201721
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1309 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-09-20_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1309_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1309_by_Stepro.jpg/500px-2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1309_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/2020-09-20_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_1._FSV_Mainz_05_1DX_1309_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2020-09-20",
+   "object": "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1309 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05; Julian Nagelsmann (RB Leipzig, Trainer, head coach)",
+   "cats": [
+    "2020-21 Bundesliga Match RB Leipzig - FSV Mainz 05",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20200920fussballmanner1bundesligarbleipzig1fsvmainz051dx1309bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 54,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.537,
+     "sharp": 43,
+     "quality": null,
+     "lum": 167,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.47991180419921875,
+     "y": 0.07324680685997009,
+     "w": 0.059326350688934326,
+     "h": 0.08908936381340027,
+     "conf": 0.7453650832176208
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3204 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3204_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3204_by_Stepro.jpg/500px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3204_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3204_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-30",
+   "object": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3204 by Stepro",
+   "desc": "Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München: Julian Nagelsmann (FC Bayern München, Trainer, head coach), applaudierend",
+   "cats": [
+    "2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20220730fussballmannerdflsupercuprbleipzigfcbayernmunchen1dx3204bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.341,
+     "sharp": 145,
+     "quality": null,
+     "lum": 134,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.44893762469291687,
+     "y": 0.1986227035522461,
+     "w": 0.13553020358085632,
+     "h": 0.20349332690238953,
+     "conf": 0.7804923057556152
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3206 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3206_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3206_by_Stepro.jpg/500px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3206_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3206_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-30",
+   "object": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3206 by Stepro",
+   "desc": "Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München: Julian Nagelsmann (FC Bayern München, Trainer, head coach), applaudierend",
+   "cats": [
+    "2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20220730fussballmannerdflsupercuprbleipzigfcbayernmunchen1dx3206bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 148,
+     "quality": null,
+     "lum": 135,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.46565139293670654,
+     "y": 0.18450641632080078,
+     "w": 0.1348363161087036,
+     "h": 0.20245549082756042,
+     "conf": 0.8945602178573608
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg/500px-Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5774,
+    "h": 3849,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 16:16:44",
+   "object": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 03",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Head coach of Ecuador Julian Nagelsmann during the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Julian Nagelsmann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "juliannagelsmannecuadorvgermanyat2026fifaworldcupbyyantsimages03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5774 x 3849: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.272,
+     "sharp": 8,
+     "quality": null,
+     "lum": 61,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 28
+    },
+    "face": {
+     "x": 0.3456287682056427,
+     "y": 0.48825356364250183,
+     "w": 0.05512005090713501,
+     "h": 0.08273664116859436,
+     "conf": 0.6960610747337341
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2573 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-10-23_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2573_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2573_by_Stepro.jpg/500px-2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2573_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2236,
+    "h": 3354,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2573_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-23",
+   "object": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2573 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg; Julian Nagelsmann (RB Leipzig, Trainer, h ead coach);gestikulierend",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - FC Zenit St. Petersburg",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20191023fussballmanneruefachampionsleaguerbleipzigfczenitstpetersburg1dx2573bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2236 x 3354: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 52,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.494,
+     "sharp": 112,
+     "quality": null,
+     "lum": 122,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.5091214776039124,
+     "y": 0.06625257432460785,
+     "w": 0.12014704942703247,
+     "h": 0.08010782301425934,
+     "conf": 0.8956044316291809
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_04.jpg/500px-Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5774,
+    "h": 3849,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 16:16:47",
+   "object": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 04",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Head coach of Ecuador Julian Nagelsmann during the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Julian Nagelsmann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "juliannagelsmannecuadorvgermanyat2026fifaworldcupbyyantsimages04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5774 x 3849: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.074,
+     "sharp": 27,
+     "quality": null,
+     "lum": 69,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.7263590693473816,
+     "y": 0.26284006237983704,
+     "w": 0.04717355966567993,
+     "h": 0.07083505392074585,
+     "conf": 0.6352835297584534
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2796 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-10-23_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2796_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2796_by_Stepro.jpg/500px-2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2796_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3353,
+    "h": 2235,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/2019-10-23_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_FC_Zenit_St._Petersburg_1DX_2796_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-23",
+   "object": "2019-10-23 Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg 1DX 2796 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - FC Zenit St. Petersburg; Julian Nagelsmann (RB Leipzig, Trainer, head coach); gestikulierend",
+   "cats": [
+    "2019-20 CL Match RB Leipzig - FC Zenit St. Petersburg",
+    "Julian Nagelsmann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "20191023fussballmanneruefachampionsleaguerbleipzigfczenitstpetersburg1dx2796bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3353 x 2235: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05.jpg/500px-Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6981,
+    "h": 4654,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Julian_Nagelsmann_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 18:05:34",
+   "object": "Julian Nagelsmann Ecuador v Germany at 2026 Fifa World Cup by YantsImages 05",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Julian Nagelsmann giving interview after the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Julian Nagelsmann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Julian Nagelsmann"
+    ]
+   ],
+   "photoKey": "juliannagelsmannecuadorvgermanyat2026fifaworldcupbyyantsimages05",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Julian Nagelsmann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "6981 x 4654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 59,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.569,
+     "sharp": 167,
+     "quality": null,
+     "lum": 135,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.5678648352622986,
+     "y": 0.3639741837978363,
+     "w": 0.11000806093215942,
+     "h": 0.16515198349952698,
+     "conf": 0.9288963079452515
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 22,
+ "at": "2026-12-02T21:15:09.745Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:33:57.601Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 22,
+  "pass": 2,
+  "clean": 1,
+  "best": "Julian Nagelsmann Ecuador v Germany 25 June 2026-047 (3x4 close-up cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:58.658Z"
+ }
+}

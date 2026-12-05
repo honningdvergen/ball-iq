@@ -1,0 +1,250 @@
+{
+ "id": "Q558831",
+ "name": "Hideo Hashimoto",
+ "era": "stopped in 2015 or later",
+ "rank": 861,
+ "category": "Hideo Hashimoto",
+ "categoriesOnRecord": [
+  "Hideo Hashimoto"
+ ],
+ "p18": [
+  "Hideo Hashimoto-2.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hideo Hashimoto"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Douglas Maradona Campos Dangui - Michihiro Yasuda.jpg",
+   "another player's whole name",
+   "michihiro yasuda"
+  ],
+  [
+   "Hideo Hashimoto - Kazumichi Takagi - Takuya Takei.jpg",
+   "another player's whole name",
+   "kazumichi takagi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hideo Hashimoto-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hideo_Hashimoto-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Hideo_Hashimoto-2.jpg/500px-Hideo_Hashimoto-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 998,
+    "original": false
+   },
+   "original": {
+    "w": 666,
+    "h": 1330,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hideo_Hashimoto-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "25 September 2010 20:55",
+   "object": "Hideo Hashimoto-2",
+   "desc": "Kawasaki Frontale vs Gamba Osaka_439",
+   "cats": [
+    "Hideo Hashimoto",
+    "Kawasaki Frontale vs Gamba Osaka 25092010"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hideo Hashimoto"
+    ]
+   ],
+   "photoKey": "hideohashimoto2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "666 x 1330: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.118,
+     "sharp": 106,
+     "quality": null,
+     "lum": 116,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.376772940158844,
+     "y": 0.07892777025699615,
+     "w": 0.1829407811164856,
+     "h": 0.09166866540908813,
+     "conf": 0.9032806158065796
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Hideo Hashimoto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hideo_Hashimoto.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Hideo_Hashimoto.jpg/500px-Hideo_Hashimoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1134,
+    "original": false
+   },
+   "original": {
+    "w": 608,
+    "h": 1379,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hideo_Hashimoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2010-09-25 20:55",
+   "object": "Hideo Hashimoto",
+   "desc": "Kawasaki Frontale vs Gamba Osaka_442",
+   "cats": [
+    "Hideo Hashimoto",
+    "Kawasaki Frontale vs Gamba Osaka 25092010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hideo Hashimoto"
+    ]
+   ],
+   "photoKey": "hideohashimoto",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hideo Hashimoto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "608 x 1379: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.023,
+     "sharp": 85,
+     "quality": null,
+     "lum": 115,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.43182963132858276,
+     "y": 0.07417856901884079,
+     "w": 0.2229377031326294,
+     "h": 0.09830259531736374,
+     "conf": 0.9101446270942688
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:03:05.856Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:43:02.638Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q558831 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:45:22.797Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hideo hashimoto\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:01:24.312Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:59.064Z"
+ }
+}

@@ -1,0 +1,545 @@
+{
+ "id": "Q52990659",
+ "name": "Antoine Semenyo",
+ "era": "playing now",
+ "rank": 2508,
+ "category": "Antoine Semenyo",
+ "categoriesOnRecord": [
+  "Antoine Semenyo"
+ ],
+ "p18": [
+  "Antoine Semenyo England v Ghana 23 June 2026-209 (cropped2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "file name: another player's whole name": 8,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 10,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antoine Semenyo"
+   ],
+   "files": 34,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 34,
+ "someoneElse": [
+  [
+   "Alex Scott and Antoine Semenyo 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Antoine Semenyo 11, Reece James 24 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "reece james"
+  ],
+  [
+   "Antoine Semenyo and Michael Kayode 27122025 (1) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Antoine Semenyo and Michael Kayode 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Antoine Semenyo Ezri Konsa England v Ghana 23 June 2026-160.jpg",
+   "another player's whole name",
+   "ezri konsa"
+  ],
+  [
+   "Antoine Semenyo Ezri Konsa England v Ghana 23 June 2026-318.jpg",
+   "another player's whole name",
+   "ezri konsa"
+  ],
+  [
+   "Benjamin Asare England v Ghana 23 June 2026-135.jpg",
+   "another player's last name",
+   "asare"
+  ],
+  [
+   "Eli Junior Kroupi and Antoine Semenyo 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Evanilson, Rico Henry and Antoine Semenyo 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Evanilson, Rico Henry and Antoine Semenyo 27122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ezri Konsa 2, Antoine Semenyo 11 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "ezri konsa"
+  ],
+  [
+   "Ezri Konsa England v Ghana 23 June 2026-312.jpg",
+   "another player's whole name",
+   "ezri konsa"
+  ],
+  [
+   "Harry Kane England v Ghana 23 June 2026-251.jpg",
+   "another player's whole name",
+   "harry kane"
+  ],
+  [
+   "Morgan Rogers 17, Reece James 24, Antoine Semenyo 11 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "morgan rogers"
+  ],
+  [
+   "Noni Madueke England v Ghana 23 June 2026-257.jpg",
+   "another player's whole name",
+   "noni madueke"
+  ],
+  [
+   "Yehor Yarmolyuk, Antoine Semenyo and Keane Lewis-Potter 27122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Yehor Yarmolyuk, Antoine Semenyo and Keane Lewis-Potter 27122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Đorđe Petrović and Will Dennis 27122025 (2).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Antoine Semenyo England v Ghana 23 June 2026-209 (cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antoine_Semenyo_England_v_Ghana_23_June_2026-209_(cropped2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Antoine_Semenyo_England_v_Ghana_23_June_2026-209_%28cropped2%29.jpg/500px-Antoine_Semenyo_England_v_Ghana_23_June_2026-209_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 775,
+    "original": false
+   },
+   "original": {
+    "w": 1310,
+    "h": 2030,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Antoine_Semenyo_England_v_Ghana_23_June_2026-209_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:48:15",
+   "object": "Antoine Semenyo England v Ghana 23 June 2026-209 (cropped2)",
+   "desc": "Antoine Semenyo during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Antoine Semenyo",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Antoine Semenyo"
+    ]
+   ],
+   "photoKey": "antoinesemenyoenglandvghana23june2026209cropped2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1310 x 2030: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.491,
+     "sharp": 890,
+     "quality": null,
+     "lum": 158,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 204
+    },
+    "face": {
+     "x": 0.4782094657421112,
+     "y": 0.2241932600736618,
+     "w": 0.40829089283943176,
+     "h": 0.2634289860725403,
+     "conf": 0.7550522685050964
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Antoine Semenyo England v Ghana 23 June 2026-209 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antoine_Semenyo_England_v_Ghana_23_June_2026-209_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Antoine_Semenyo_England_v_Ghana_23_June_2026-209_%28cropped%29.jpg/500px-Antoine_Semenyo_England_v_Ghana_23_June_2026-209_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 528,
+    "original": false
+   },
+   "original": {
+    "w": 2666,
+    "h": 2814,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Antoine_Semenyo_England_v_Ghana_23_June_2026-209_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:48:15",
+   "object": "Antoine Semenyo England v Ghana 23 June 2026-209 (cropped)",
+   "desc": "Antoine Semenyo during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Antoine Semenyo",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antoine Semenyo"
+    ]
+   ],
+   "photoKey": "antoinesemenyoenglandvghana23june2026209",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antoine Semenyo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2666 x 2814: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.457,
+     "sharp": 610,
+     "quality": null,
+     "lum": 138,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.5175995230674744,
+     "y": 0.10969497263431549,
+     "w": 0.19777709245681763,
+     "h": 0.18726222217082977,
+     "conf": 0.8280198574066162
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Antoine Semenyo 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antoine_Semenyo_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Antoine_Semenyo_2023.jpg/500px-Antoine_Semenyo_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 864,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Antoine_Semenyo_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2023-01-27",
+   "object": "Antoine Semenyo 2023",
+   "desc": "Antoine Semenyo in his first interview with AFC Bournemouth media",
+   "cats": [
+    "Antoine Semenyo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antoine Semenyo"
+    ]
+   ],
+   "photoKey": "antoinesemenyo2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antoine Semenyo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "668 x 864: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.084,
+     "sharp": 481,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.53,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 265
+    },
+    "face": {
+     "x": 0.27442699670791626,
+     "y": 0.17335909605026245,
+     "w": 0.5304600596427917,
+     "h": 0.40994715690612793,
+     "conf": 0.8658064007759094
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 668,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Antoine Semenyo England v Ghana 23 June 2026-209.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antoine_Semenyo_England_v_Ghana_23_June_2026-209.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Antoine_Semenyo_England_v_Ghana_23_June_2026-209.jpg/500px-Antoine_Semenyo_England_v_Ghana_23_June_2026-209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Antoine_Semenyo_England_v_Ghana_23_June_2026-209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:48:15",
+   "object": "Antoine Semenyo England v Ghana 23 June 2026-209",
+   "desc": "Antoine Semenyo during England v Ghana on 23 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Antoine Semenyo",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antoine Semenyo"
+    ]
+   ],
+   "photoKey": "antoinesemenyoenglandvghana23june2026209",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antoine Semenyo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.481,
+     "sharp": 357,
+     "quality": null,
+     "lum": 120,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.4941512942314148,
+     "y": 0.09540271759033203,
+     "w": 0.15269982814788818,
+     "h": 0.10183987021446228,
+     "conf": 0.7024296522140503
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Antoine Semenyo 2026.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Antoine_Semenyo_2026.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Antoine_Semenyo_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 483,
+    "h": 646,
+    "original": true
+   },
+   "original": {
+    "w": 483,
+    "h": 646,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Antoine_Semenyo_2026.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "AFC Bournemouth",
+   "date": "2026-01-09",
+   "object": "Antoine Semenyo 2026",
+   "desc": "Antoine Semenyo in 2026",
+   "cats": [
+    "Antoine Semenyo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antoine Semenyo"
+    ]
+   ],
+   "photoKey": "antoinesemenyo2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antoine Semenyo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "483 x 646: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T18:21:20.087Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:24:55.916Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Antoine Semenyo 2023.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"antoine semenyo\" filetype:bitmap filew:>499"
+  ],
+  "found": 34,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 10,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:52:20.237Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:04.614Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 34,
+  "removed": {
+   "already in his lists": 23,
+   "also in another person's category": 10,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:36:29.916Z",
+  "sharpFloor": 600
+ }
+}

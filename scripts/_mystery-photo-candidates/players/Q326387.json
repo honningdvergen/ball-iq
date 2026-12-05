@@ -1,0 +1,216 @@
+{
+ "id": "Q326387",
+ "name": "Léo Baptistão",
+ "era": "playing now",
+ "rank": 6394,
+ "category": "Léo Baptistão",
+ "categoriesOnRecord": [
+  "Léo Baptistão"
+ ],
+ "p18": [
+  "Léo Baptistão - 01.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Léo Baptistão"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Leo-Baptistao-Santos-Corinthians-jun-2022 (cropped).jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Leo-Baptistao-Santos-Corinthians-jun-2022.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Leo-Baptistao-Santos-jul-2022.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Santos-Corinthians-Copa-do-Brasil-jul-2022-01.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC - 52173250248.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC - 52173251568.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "SÉRIE A - CORINTHIANS 0 X 0 SANTOS FC - 52173725785.jpg",
+   "another player's last name",
+   "santos"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Léo Baptistão - 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:L%C3%A9o_Baptist%C3%A3o_-_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/L%C3%A9o_Baptist%C3%A3o_-_01.jpg/500px-L%C3%A9o_Baptist%C3%A3o_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 1728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/L%C3%A9o_Baptist%C3%A3o_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 14:57:18",
+   "object": "Léo Baptistão - 01",
+   "desc": "Léo Baptistão as footballer of Atlético de Madrid.",
+   "cats": [
+    "Léo Baptistão"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Léo Baptistão"
+    ]
+   ],
+   "photoKey": "leobaptistao01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2592 x 1728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.072,
+     "sharp": 1099,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 128
+    },
+    "face": {
+     "x": 0.4419931471347809,
+     "y": 0.20873960852622986,
+     "w": 0.2560054361820221,
+     "h": 0.3843664228916168,
+     "conf": 0.8562764525413513
+    },
+    "crop": {
+     "x": 0.2839,
+     "y": 0,
+     "s": 0.6095,
+     "side": 1580,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 84,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:01:54.791Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:51:06.505Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Léo Baptistão - 01.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"leo baptistao\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T06:33:18.217Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:59.105Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q326387 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T21:01:50.396Z"
+ }
+}

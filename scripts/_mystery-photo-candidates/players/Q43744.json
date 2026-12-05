@@ -1,0 +1,593 @@
+{
+ "id": "Q43744",
+ "name": "Gerd Müller",
+ "era": "everyone else",
+ "rank": 54,
+ "category": "Gerd Müller (footballer)",
+ "categoriesOnRecord": [
+  "Gerd Müller (footballer)"
+ ],
+ "p18": [
+  "Gerd Müller c1973 (cropped).jpg"
+ ],
+ "removed": {
+  "art, by its name": 6,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 13,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 4,
+  "a scene, by its name": 1,
+  "its text names another player": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gerd Müller (footballer)"
+   ],
+   "files": 46,
+   "skipped": [
+    [
+     "Bergerstraße 4 (Nördlingen)",
+     "its title does not name him"
+    ],
+    [
+     "Gerd-Müller-Stadion",
+     "its title could be a namesake"
+    ],
+    [
+     "Gerd Müller monument (Munich)",
+     "its title could be a namesake"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 46,
+ "someoneElse": [
+  [
+   "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Sepp Maier (l), Bestanddeelnr 929-9831.jpg",
+   "another player's whole name",
+   "sepp maier"
+  ],
+  [
+   "Beckenbauer, Müller, Lattek (Muller cropped).jpg",
+   "another player's last name",
+   "beckenbauer"
+  ],
+  [
+   "Beckenbauer, Müller, Lattek.jpg",
+   "another player's last name",
+   "beckenbauer"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3074.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3080.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3083.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3097 (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3098.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3103.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3104.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3106.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederla, Bestanddeelnr 927-3108.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Finale wereldkampioenschap voetbal 1974 in Munchen, West Duitsland tegen Nederland 2-1; Neeskens, Beckenbauer, Rep en Breitner.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Gerd Müller & Udo Lattek (1973).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Gerd Müller, sous les couleurs xamaxiennes et Lev Mantula, en 1979.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Muller, Beckenbauer en trainer Schon 1974.jpg",
+   "another player's last name",
+   "beckenbauer"
+  ],
+  [
+   "Paul Breitner penalty 1974.jpg",
+   "another player's whole name",
+   "paul breitner"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gerd Muller 1978.JPG",
+   "its text names another player",
+   "\"sepp maier\""
+  ],
+  [
+   "Gerd Müller - El Gráfico 2857.jpg",
+   "description: another player's last name",
+   "julio"
+  ],
+  [
+   "Bundesarchiv B 145 Bild-F025342-0009, Bonn, Landesvertretung Bayern, Fußballmanschaft.jpg",
+   "depicts: also in a category of another player (\"Franz Beckenbauer in 1967\")",
+   ""
+  ],
+  [
+   "Bayer-Munchen traint in Olympisch Stadion, G Muller en trainer Udo Katlek, Bestanddeelnr 926-2637.jpg",
+   "depicts: also in a category of another player (\"Udo Lattek\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "BOMBERGERDMUELLER (headshot).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:BOMBERGERDMUELLER_(headshot).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/BOMBERGERDMUELLER_%28headshot%29.JPG/500px-BOMBERGERDMUELLER_%28headshot%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 448,
+    "original": false
+   },
+   "original": {
+    "w": 1298,
+    "h": 1162,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/BOMBERGERDMUELLER_%28headshot%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Promifotos.de at German Wikipedia ( Original text: Alexander Hauk / www.alexander-hauk.de )",
+   "date": "2006-06-20",
+   "object": "BOMBERGERDMUELLER (headshot)",
+   "desc": "Der ehemalige Fußballnationalspieler Gerd Müller bei einem öffentlichen Auftritt in Berlin (Juni 2006).",
+   "cats": [
+    "Gerd Müller (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerd Müller (footballer)"
+    ]
+   ],
+   "photoKey": "bombergerdmuellerheadshot",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerd Müller (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1298 x 1162: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "BOMBERGERDMUELLER.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:BOMBERGERDMUELLER.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/BOMBERGERDMUELLER.JPG/500px-BOMBERGERDMUELLER.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/BOMBERGERDMUELLER.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Promifotos.de at German Wikipedia ( Original text: Alexander Hauk / www.alexander-hauk.de )",
+   "date": "2006-06-20",
+   "object": "BOMBERGERDMUELLER",
+   "desc": "Der ehemalige Fußballnationalspieler Gerd Müller bei einem öffentlichen Auftritt in Berlin (Juni 2006).",
+   "cats": [
+    "Gerd Müller (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerd Müller (footballer)"
+    ]
+   ],
+   "photoKey": "bombergerdmueller",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerd Müller (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.233,
+     "sharp": 1306,
+     "quality": null,
+     "lum": 143,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 266
+    },
+    "face": {
+     "x": 0.3512027859687805,
+     "y": 0.28139275312423706,
+     "w": 0.5328627824783325,
+     "h": 0.39961355924606323,
+     "conf": 0.7436131834983826
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Nördlingen 12. September 2021 (23).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%B6rdlingen_12._September_2021_(23).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/N%C3%B6rdlingen_12._September_2021_%2823%29.JPG/500px-N%C3%B6rdlingen_12._September_2021_%2823%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/N%C3%B6rdlingen_12._September_2021_%2823%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Wald-Burger8",
+   "date": "Taken on 12 September 2021 (according to",
+   "object": "Nördlingen 12. September 2021 (23)",
+   "desc": "Gedenken an Gerd Müller; 2021",
+   "cats": [
+    "Gerd Müller (footballer)",
+    "Nördlingen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerd Müller (footballer)"
+    ]
+   ],
+   "photoKey": "nordlingen12september202123",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerd Müller (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4000 x 2672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Cruijff met Ge, Bestanddeelnr 929-9830.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Afscheidswedstrijd_Johan_Cruijff_,_Ajax_tegen_Bayern_Munchen_0-8_Cruijff_met_Ge,_Bestanddeelnr_929-9830.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Afscheidswedstrijd_Johan_Cruijff_%2C_Ajax_tegen_Bayern_Munchen_0-8_Cruijff_met_Ge%2C_Bestanddeelnr_929-9830.jpg/500px-Afscheidswedstrijd_Johan_Cruijff_%2C_Ajax_tegen_Bayern_Munchen_0-8_Cruijff_met_Ge%2C_Bestanddeelnr_929-9830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 327,
+    "original": false
+   },
+   "original": {
+    "w": 3703,
+    "h": 2424,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Afscheidswedstrijd_Johan_Cruijff_%2C_Ajax_tegen_Bayern_Munchen_0-8_Cruijff_met_Ge%2C_Bestanddeelnr_929-9830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Koen Suyk / Anefo",
+   "date": "1978-11-07",
+   "object": "Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8 Cruijff met Ge, Bestanddeelnr 929-9830",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Afscheidswedstrijd Johan Cruijff , Ajax tegen Bayern Munchen 0-8; Cruijff met Gerd Muller (l) Datum : 7 november 1978 Trefwoorden : afscheid, sport, voetbal Persoonsnaam : Bayern Munchen, Cruijff, Johan, Gerd Muller Fotograaf : Suyk, Koen / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 929-9830",
+   "cats": [
+    "Ajax v FC Bayern München, 7 November 1978 (Cruijff Testimonial)",
+    "Football photography by Koen Suyk",
+    "Gerd Müller (footballer)",
+    "Johan Cruijff in 1978",
+    "Photographs by Koen Suyk in Amsterdam (1978)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerd Müller (footballer)"
+    ]
+   ],
+   "photoKey": "afscheidswedstrijdjohancruijffajaxtegenbayernmunchen08cruijffmetgebestanddeelnr9299830",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerd Müller (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15",
+    "3703 x 2424: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.291,
+     "sharp": 201,
+     "quality": null,
+     "lum": 78,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.2634316682815552,
+     "y": 0.26281261444091797,
+     "w": 0.1033867597579956,
+     "h": 0.15807682275772095,
+     "conf": 0.7053051590919495
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Bundesarchiv B 145 Bild-F025342-0006, Bonn, Landesvertretung Bayern, Fußballmanschaft.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F025342-0006,_Bonn,_Landesvertretung_Bayern,_Fu%C3%9Fballmanschaft.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bundesarchiv_B_145_Bild-F025342-0006%2C_Bonn%2C_Landesvertretung_Bayern%2C_Fu%C3%9Fballmanschaft.jpg/500px-Bundesarchiv_B_145_Bild-F025342-0006%2C_Bonn%2C_Landesvertretung_Bayern%2C_Fu%C3%9Fballmanschaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 484,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Bundesarchiv_B_145_Bild-F025342-0006%2C_Bonn%2C_Landesvertretung_Bayern%2C_Fu%C3%9Fballmanschaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Detlef Gräfingholt",
+   "date": "9 August 1967 date QS:P571,+1967-08-09T0",
+   "object": "Bonn, Landesvertretung Bayern, Fußballmanschaft",
+   "desc": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . Staatsmin. Heubl, Bayer. Landesvertretung, empfängt die Fußballmannschaft Bayern-München (Europa-Cup-Sieger)",
+   "cats": [
+    "Franz Heubl",
+    "Gerd Müller (footballer)",
+    "Players of FC Bayern München 1967/1968"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bundesarchivb145bildf0253420006bonnlandesvertretungbayernfussballmanschaft",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1967, after he was 15",
+    "800 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:47:07.970Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gerd muller\" filetype:bitmap filew:>499"
+  ],
+  "found": 197,
+  "removed": {
+   "already in his list, or already set aside there": 23,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its name": 9,
+   "file name: a joining word": 11,
+   "a scene, by its name": 1,
+   "file name: another player's last name": 12,
+   "file name: another player's whole name": 1,
+   "outside his category: no date, or a date outside his playing years": 31,
+   "outside his category: his whole name not in its file name or title": 105,
+   "art, by its text or categories": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T23:03:58.534Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:31.733Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 46,
+  "removed": {
+   "art, by its name": 6,
+   "already in his lists": 23,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 4,
+   "a scene, by its name": 1,
+   "also in another person's category": 5,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 1,
+   "dated outside his playing years ±1": 3,
+   "art, by its text or categories": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:53:10.161Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: dark": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:32:44.602Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q43744 filetype:bitmap filew:>499",
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "art, by its name": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its text or categories": 1,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:10:33.374Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:42:59.205Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

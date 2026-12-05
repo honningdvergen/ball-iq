@@ -1,0 +1,328 @@
+{
+ "id": "Q274523",
+ "name": "Oriol Romeu",
+ "era": "stopped in 2015 or later",
+ "rank": 1967,
+ "category": "Oriol Romeu",
+ "categoriesOnRecord": [
+  "Oriol Romeu"
+ ],
+ "p18": [
+  "Oriol romeu.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "not a picture": 1,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 17
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oriol Romeu"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Chelsea starters vs Arsenal 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Manchester United v Southampton, 12 February 2022 (23) (Tino Livramento cropped).jpg",
+   "another player's whole name",
+   "tino livramento"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oriol romeu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oriol_romeu.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Oriol_romeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 460,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 460,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Oriol_romeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Oriol romeu",
+   "desc": "Oriol Romeu beim Training des VfB Stuttgart. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Mercedes-Benz stars",
+    "Oriol Romeu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oriol Romeu"
+    ]
+   ],
+   "photoKey": "oriolromeu",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "460 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Oriol Romeu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oriol_Romeu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Oriol_Romeu.jpg/500px-Oriol_Romeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 537,
+    "original": false
+   },
+   "original": {
+    "w": 2170,
+    "h": 2331,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Oriol_Romeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2012-04-21 12:59:47",
+   "object": "Oriol Romeu",
+   "desc": "Oriol Romeu playing for Chelsea FC.",
+   "cats": [
+    "Arsenal v Chelsea, 21 April 2012",
+    "Association football players in 2012",
+    "Oriol Romeu",
+    "Women of Spain in 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oriol Romeu"
+    ]
+   ],
+   "photoKey": "oriolromeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oriol Romeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2170 x 2331: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.015,
+     "sharp": 68,
+     "quality": null,
+     "lum": 132,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.3823831081390381,
+     "y": 0.09752832353115082,
+     "w": 0.1021193265914917,
+     "h": 0.09509384632110596,
+     "conf": 0.806820809841156
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Oriol Romeu 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oriol_Romeu_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Oriol_Romeu_2017.jpg/500px-Oriol_Romeu_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 702,
+    "original": false
+   },
+   "original": {
+    "w": 973,
+    "h": 1366,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Oriol_Romeu_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-19 15:39:44",
+   "object": "Oriol Romeu 2017",
+   "desc": "Oriol Romeu",
+   "cats": [
+    "Oriol Romeu",
+    "Southampton vs West Ham United, 19 August 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oriol Romeu"
+    ]
+   ],
+   "photoKey": "oriolromeu2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oriol Romeu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "973 x 1366: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 188,
+     "quality": null,
+     "lum": 115,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.27398961782455444,
+     "y": 0.07978805899620056,
+     "w": 0.1377893090248108,
+     "h": 0.0981481522321701,
+     "conf": 0.7340787053108215
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T17:03:31.816Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:02:27.945Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Southampton FC versus FC Augsburg (36320246246).jpg",
+   "depicts: description: another player's last name",
+   "lewis"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q274523 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 5,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:00:54.069Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"oriol romeu\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 16
+  },
+  "added": 0,
+  "at": "2026-12-05T02:19:22.762Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:43.986Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 23,
+  "removed": {
+   "already in his lists": 6,
+   "not a picture": 1,
+   "also in another person's category": 15,
+   "description: another player's last name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:25:09.308Z",
+  "sharpFloor": 300
+ }
+}

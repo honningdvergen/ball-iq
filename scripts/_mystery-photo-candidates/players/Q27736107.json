@@ -1,0 +1,1516 @@
+{
+ "id": "Q27736107",
+ "name": "Édouard Mendy",
+ "era": "playing now",
+ "rank": 1740,
+ "category": "Édouard Mendy",
+ "categoriesOnRecord": [
+  "Édouard Mendy"
+ ],
+ "p18": [
+  "Edouard Mendy France v Senegal 16 June 2026-375 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 4,
+  "a scene, by its name": 2,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 49
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Édouard Mendy"
+   ],
+   "files": 74,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 74,
+ "someoneElse": [
+  [
+   "Entrée des équipes du Senegal et du Burkina.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Kylian Mbappe France v Senegal 16 June 2026-345.jpg",
+   "another player's whole name",
+   "kylian mbappe"
+  ],
+  [
+   "Lamine Camara Aurelien Tchouameni France v Senegal 16 June 2026-415.jpg",
+   "another player's whole name",
+   "lamine camara"
+  ],
+  [
+   "Roberto Firmino no Al-Ahli (cropped).png",
+   "another player's whole name",
+   "roberto firmino"
+  ],
+  [
+   "Roberto Firmino no Al-Ahli.png",
+   "another player's whole name",
+   "roberto firmino"
+  ]
+ ],
+ "doubts": [
+  [
+   "Edouard Mendy France v Senegal 16 June 2026-372.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Adrien Rabiot\")"
+  ],
+  [
+   "Geste de Mendy Edouard.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Pape Gueye\")"
+  ],
+  [
+   "Célébration Sénégal (32).jpg",
+   "depicts: also in a category of another player (\"Tony Sylva\")",
+   ""
+  ],
+  [
+   "Finales CAN 2021 (74).jpg",
+   "depicts: also in a category of another player (\"Abdoulaye Seck (footballer, born 1992)\")",
+   ""
+  ],
+  [
+   "2021 FIFA Club World Cup Final - 37.jpg",
+   "depicts: also in a category of another player (\"Antonio Rüdiger\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Edouard Mendy France v Senegal 16 June 2026-375 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edouard_Mendy_France_v_Senegal_16_June_2026-375_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Edouard_Mendy_France_v_Senegal_16_June_2026-375_%28cropped%29.jpg/500px-Edouard_Mendy_France_v_Senegal_16_June_2026-375_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1687,
+    "h": 2529,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Edouard_Mendy_France_v_Senegal_16_June_2026-375_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:46:51",
+   "object": "Edouard Mendy France v Senegal 16 June 2026-375 (cropped)",
+   "desc": "Edouard Mendy during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "Édouard Mendy"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendyfrancevsenegal16june2026375",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1687 x 2529: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.203,
+     "sharp": 891,
+     "quality": null,
+     "lum": 151,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 176
+    },
+    "face": {
+     "x": 0.2667563557624817,
+     "y": 0.1470191478729248,
+     "w": 0.35203707218170166,
+     "h": 0.2346779704093933,
+     "conf": 0.8144021034240723
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Edouard Mendy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edouard_Mendy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Edouard_Mendy.jpg/500px-Edouard_Mendy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Edouard_Mendy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-02-02 19:29:11",
+   "object": "Edouard Mendy",
+   "desc": "le gardien de but sénégalais arrête un ballon",
+   "cats": [
+    "Burkina Faso vs Senegal, 2 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -41,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.325,
+     "sharp": 68,
+     "quality": null,
+     "lum": 128,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.45716941356658936,
+     "y": 0.15132509171962738,
+     "w": 0.08611732721328735,
+     "h": 0.05739913880825043,
+     "conf": 0.7257605791091919
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Édouard Mendy 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Mendy_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%C3%89douard_Mendy_2020.jpg/500px-%C3%89douard_Mendy_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 735,
+    "h": 970,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%C3%89douard_Mendy_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2020-10-28",
+   "object": "Édouard Mendy 2020",
+   "desc": "Senegalese association football player Édouard Mendy playing for Chelsea FC in a UEFA Champions League match against FC Krasnodar on 28 October 2020.",
+   "cats": [
+    "FC Krasnodar vs Chelsea F.C. 28-10-2020",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendy2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "735 x 970: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": 22,
+     "eyes": 2,
+     "noseOffset": 0.446,
+     "sharp": 134,
+     "quality": null,
+     "lum": 76,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.44991087913513184,
+     "y": 0.09248467534780502,
+     "w": 0.15424203872680664,
+     "h": 0.11683981865644455,
+     "conf": 0.7272055149078369
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Édouard Mendy 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Mendy_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%C3%89douard_Mendy_2021.jpg/500px-%C3%89douard_Mendy_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 786,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%C3%89douard_Mendy_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Мейер",
+   "date": "2021-09-14 23:23:36",
+   "object": "Édouard Mendy 2021",
+   "desc": "14.09.2021.Великобритания, Лондон, «Стэмфорд Бридж». Лига Чемпионов УЕФА 2021/22, группа H, «Челси» — «Зенит».",
+   "cats": [
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendy2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "668 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -56,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.818,
+     "sharp": 374,
+     "quality": null,
+     "lum": 108,
+     "pitch": -14,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.17990446090698242,
+     "y": 0.08857600390911102,
+     "w": 0.11996638774871826,
+     "h": 0.07628604769706726,
+     "conf": 0.6624367833137512
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Edouard Mendy France v Senegal 16 June 2026-312.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edouard_Mendy_France_v_Senegal_16_June_2026-312.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Edouard_Mendy_France_v_Senegal_16_June_2026-312.jpg/500px-Edouard_Mendy_France_v_Senegal_16_June_2026-312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Edouard_Mendy_France_v_Senegal_16_June_2026-312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:03:51",
+   "object": "Edouard Mendy France v Senegal 16 June 2026-312",
+   "desc": "Edouard Mendy during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendyfrancevsenegal16june2026312",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.395,
+     "sharp": 313,
+     "quality": null,
+     "lum": 121,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.48051244020462036,
+     "y": 0.14653322100639343,
+     "w": 0.15667539834976196,
+     "h": 0.10443040728569031,
+     "conf": 0.828157365322113
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Edouard Mendy France v Senegal 16 June 2026-375.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edouard_Mendy_France_v_Senegal_16_June_2026-375.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Edouard_Mendy_France_v_Senegal_16_June_2026-375.jpg/500px-Edouard_Mendy_France_v_Senegal_16_June_2026-375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Edouard_Mendy_France_v_Senegal_16_June_2026-375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:46:51",
+   "object": "Edouard Mendy France v Senegal 16 June 2026-375",
+   "desc": "Edouard Mendy during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendyfrancevsenegal16june2026375",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -18,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.198,
+     "sharp": 349,
+     "quality": null,
+     "lum": 119,
+     "faceShare": 0.42,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.4098791480064392,
+     "y": 0.14184999465942383,
+     "w": 0.16547036170959473,
+     "h": 0.11031386256217957,
+     "conf": 0.7841778993606567
+    },
+    "crop": {
+     "x": 0.321,
+     "y": 0.0519,
+     "s": 0.394,
+     "side": 1313,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 48,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "Mendy Edouard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mendy_Edouard.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Mendy_Edouard.jpg/500px-Mendy_Edouard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Mendy_Edouard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-02-02 19:25:38",
+   "object": "Mendy Edouard",
+   "desc": "le gardien Mendy et sa serviette",
+   "cats": [
+    "Senegal vs. Equatorial Guinea, 30 January 2022",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "mendyedouard",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4896 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Mendy Edouard, N* 16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mendy_Edouard,_N*_16.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mendy_Edouard%2C_N%2A_16.jpg/500px-Mendy_Edouard%2C_N%2A_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Mendy_Edouard%2C_N%2A_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 20:06:26",
+   "object": "Mendy Edouard, N* 16",
+   "desc": "le gardien Edouard Mendy porte le N* 16",
+   "cats": [
+    "Senegal vs. Equatorial Guinea, 30 January 2022",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "mendyedouardn16",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4896 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Signe du gardien.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Signe_du_gardien.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Signe_du_gardien.jpg/500px-Signe_du_gardien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Signe_du_gardien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 21:13:14",
+   "object": "Signe du gardien",
+   "desc": "Edouard Mendy donne un signe",
+   "cats": [
+    "Senegal vs. Equatorial Guinea, 30 January 2022",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "signedugardien",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Finales CAN 2021 (41).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(41).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Finales_CAN_2021_%2841%29.jpg/500px-Finales_CAN_2021_%2841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 479,
+    "original": false
+   },
+   "original": {
+    "w": 1094,
+    "h": 1048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Finales_CAN_2021_%2841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (41)",
+   "desc": "trophe de l'homme du match",
+   "cats": [
+    "Gianni Infantino",
+    "Patrice Motsepe",
+    "Senegal vs. Egypt, 6 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202141",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1094 x 1048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Dégagement.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%A9gagement.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/D%C3%A9gagement.jpg/500px-D%C3%A9gagement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/D%C3%A9gagement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 21:14:59",
+   "object": "Dégagement",
+   "desc": "le gardien Mendy dégage le ballon",
+   "cats": [
+    "Senegal vs. Equatorial Guinea, 30 January 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "degagement",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "But Burkinabé.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:But_Burkinab%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/But_Burkinab%C3%A9.jpg/500px-But_Burkinab%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/But_Burkinab%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-02-02 22:45:01",
+   "object": "But Burkinabé",
+   "desc": "le joueur Burkinabé prend le ballon après un but",
+   "cats": [
+    "Blati Touré",
+    "Burkina Faso vs Senegal, 2 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "butburkinabe",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Célébration Sénégal (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9l%C3%A9bration_S%C3%A9n%C3%A9gal_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/C%C3%A9l%C3%A9bration_S%C3%A9n%C3%A9gal_%282%29.jpg/500px-C%C3%A9l%C3%A9bration_S%C3%A9n%C3%A9gal_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 6016,
+    "h": 4016,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/C%C3%A9l%C3%A9bration_S%C3%A9n%C3%A9gal_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jeanpierrekepseu",
+   "date": "2022-02-06 22:49:49",
+   "object": "Célébration Sénégal (2)",
+   "desc": "Après avoir battu l'Egypte en finale de la CAN les joueurs sénégalais manifestent leur joie au stade Olembé de Yaoundé ,Cameroun",
+   "cats": [
+    "Senegal vs. Egypt, 6 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "celebrationsenegal2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "6016 x 4016: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Célébration Sénégal (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9l%C3%A9bration_S%C3%A9n%C3%A9gal_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/C%C3%A9l%C3%A9bration_S%C3%A9n%C3%A9gal_%283%29.jpg/500px-C%C3%A9l%C3%A9bration_S%C3%A9n%C3%A9gal_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 6016,
+    "h": 4016,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/C%C3%A9l%C3%A9bration_S%C3%A9n%C3%A9gal_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jeanpierrekepseu",
+   "date": "2022-02-06 22:49:53",
+   "object": "Célébration Sénégal (3)",
+   "desc": "Après avoir battu l'Egypte en finale de la CAN les joueurs sénégalais manifestent leur joie au stade Olembé de Yaoundé ,Cameroun",
+   "cats": [
+    "Senegal vs. Egypt, 6 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "celebrationsenegal3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "6016 x 4016: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Finales CAN 2021 (22).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(22).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Finales_CAN_2021_%2822%29.jpg/500px-Finales_CAN_2021_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Finales_CAN_2021_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (22)",
+   "desc": "phases de match",
+   "cats": [
+    "Senegal vs. Egypt, 6 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202122",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Mendy Edouard, gardien de but sénégalais.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mendy_Edouard,_gardien_de_but_s%C3%A9n%C3%A9galais.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mendy_Edouard%2C_gardien_de_but_s%C3%A9n%C3%A9galais.jpg/500px-Mendy_Edouard%2C_gardien_de_but_s%C3%A9n%C3%A9galais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Mendy_Edouard%2C_gardien_de_but_s%C3%A9n%C3%A9galais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 19:55:20",
+   "object": "Mendy Edouard, gardien de but sénégalais",
+   "desc": "Mendy Edouard, gardien de but sénégalais",
+   "cats": [
+    "Senegal vs. Equatorial Guinea, 30 January 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mendyedouardgardiendebutsenegalais",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.02,
+     "sharp": 1401,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 157
+    },
+    "face": {
+     "x": 0.31367039680480957,
+     "y": 0.22086045145988464,
+     "w": 0.31479066610336304,
+     "h": 0.2098543643951416,
+     "conf": 0.8761916756629944
+    },
+    "crop": {
+     "x": 0.0907,
+     "y": 0.0497,
+     "s": 0.7495,
+     "side": 2249,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 93,
+    "rank": 1
+   }
+  },
+  {
+   "order": 17,
+   "file": "Gardien de but.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gardien_de_but.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gardien_de_but.jpg/500px-Gardien_de_but.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Gardien_de_but.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-02-02 22:45:15",
+   "object": "Gardien de but",
+   "desc": "Le gardien de but du Senegal se désaltère",
+   "cats": [
+    "Burkina Faso vs Senegal, 2 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gardiendebut",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "Mendy Edouard, gardien de but.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mendy_Edouard,_gardien_de_but.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Mendy_Edouard%2C_gardien_de_but.jpg/500px-Mendy_Edouard%2C_gardien_de_but.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Mendy_Edouard%2C_gardien_de_but.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 21:26:03",
+   "object": "Mendy Edouard, gardien de but",
+   "desc": "le gardien Mendy a la relance du ballon",
+   "cats": [
+    "Senegal vs. Equatorial Guinea, 30 January 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mendyedouardgardiendebut",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Finales CAN 2021 (24).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(24).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Finales_CAN_2021_%2824%29.jpg/500px-Finales_CAN_2021_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Finales_CAN_2021_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (24)",
+   "desc": "phases de match",
+   "cats": [
+    "Mohanad Lasheen",
+    "Senegal vs. Egypt, 6 February 2022",
+    "Victor Gomes",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202124",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "Finales CAN 2021 (25).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(25).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Finales_CAN_2021_%2825%29.jpg/500px-Finales_CAN_2021_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Finales_CAN_2021_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (25)",
+   "desc": "phases de match",
+   "cats": [
+    "Mohanad Lasheen",
+    "Senegal vs. Egypt, 6 February 2022",
+    "Victor Gomes",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202125",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Finales CAN 2021 (26).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(26).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Finales_CAN_2021_%2826%29.jpg/500px-Finales_CAN_2021_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Finales_CAN_2021_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (26)",
+   "desc": "phases de match",
+   "cats": [
+    "Senegal vs. Egypt, 6 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202126",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Finales CAN 2021 (42).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(42).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Finales_CAN_2021_%2842%29.jpg/500px-Finales_CAN_2021_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Finales_CAN_2021_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (42)",
+   "desc": "trophe de l'homme du match",
+   "cats": [
+    "Senegal vs. Egypt, 6 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202142",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "Finales CAN 2021 (40).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(40).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Finales_CAN_2021_%2840%29.jpg/500px-Finales_CAN_2021_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 408,
+    "original": false
+   },
+   "original": {
+    "w": 1307,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Finales_CAN_2021_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (40)",
+   "desc": "trophe de l'homme du match",
+   "cats": [
+    "Gianni Infantino",
+    "Patrice Motsepe",
+    "Senegal vs. Egypt, 6 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202140",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1307 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:45:01.031Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27736107 filetype:bitmap filew:>499",
+  "found": 56,
+  "removed": {
+   "it depicts another player too": 27,
+   "already in his list, or already set aside there": 12,
+   "also in another person's category": 3
+  },
+  "added": 14,
+  "at": "2026-12-04T22:41:48.059Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:35:35.948Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 23,
+  "pass": 2,
+  "clean": 2,
+  "best": "Mendy Edouard, gardien de but sénégalais.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:19.306Z"
+ }
+}

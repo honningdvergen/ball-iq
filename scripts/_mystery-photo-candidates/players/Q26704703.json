@@ -1,0 +1,424 @@
+{
+ "id": "Q26704703",
+ "name": "Federico Chiesa",
+ "era": "playing now",
+ "rank": 491,
+ "category": "Federico Chiesa",
+ "categoriesOnRecord": [
+  "Federico Chiesa"
+ ],
+ "p18": [
+  "Federico Chiesa vs Zenit 2021-10-20 (cropped2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 12,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Federico Chiesa"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 12 (Chiesa e Juiz).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 12.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 15.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 16.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit Saint Petersburg vs. Juventus, 20 October 2021 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Federico Chiesa vs Zenit 2021-10-20 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Federico Chiesa vs Zenit 2021-10-20.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 17.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 18.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 19.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sergio Mattarella meets Italy national football team and Matteo Berrettini (12 July 2021) 20.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chiesa - Italy national football team - 2021 (51099525577) (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Federico Chiesa 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Federico_Chiesa_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Federico_Chiesa_04012026_%282%29.jpg/500px-Federico_Chiesa_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 582,
+    "original": false
+   },
+   "original": {
+    "w": 2121,
+    "h": 2469,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Federico_Chiesa_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:40:57",
+   "object": "Federico Chiesa 04012026 (2)",
+   "desc": "Federico Chiesa arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Federico Chiesa",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Chiesa"
+    ]
+   ],
+   "photoKey": "federicochiesa040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Chiesa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2121 x 2469: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.318,
+     "sharp": 315,
+     "quality": null,
+     "lum": 97,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.5512180328369141,
+     "y": 0.28237059712409973,
+     "w": 0.24207502603530884,
+     "h": 0.207956463098526,
+     "conf": 0.692841649055481
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Federico Chiesa 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Federico_Chiesa_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Federico_Chiesa_06042025_%281%29.jpg/500px-Federico_Chiesa_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 744,
+    "original": false
+   },
+   "original": {
+    "w": 1341,
+    "h": 1996,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Federico_Chiesa_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:43:43",
+   "object": "Federico Chiesa 06042025 (1)",
+   "desc": "Federico Chiesa arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Federico Chiesa",
+    "Fulham v Liverpool, 6 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Chiesa"
+    ]
+   ],
+   "photoKey": "federicochiesa060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Chiesa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1341 x 1996: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.425,
+     "sharp": 707,
+     "quality": null,
+     "lum": 106,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.47339171171188354,
+     "y": 0.16116265952587128,
+     "w": 0.14487850666046143,
+     "h": 0.0973535031080246,
+     "conf": 0.854116678237915
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Chiesa Nazionale 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiesa_Nazionale_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Chiesa_Nazionale_2021.jpg/500px-Chiesa_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 578,
+    "original": false
+   },
+   "original": {
+    "w": 2441,
+    "h": 2824,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Chiesa_Nazionale_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-06 22:10:59",
+   "object": "Chiesa Nazionale 2021",
+   "desc": "Giocatore Federico Chiesa alla semifinale di UEFA Nations League 2021 Italia-Spagna.",
+   "cats": [
+    "Federico Chiesa",
+    "Italy - Spain, 6 October 2021 (Italy national association football team)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Chiesa"
+    ]
+   ],
+   "photoKey": "chiesanazionale2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Chiesa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2441 x 2824: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.464,
+     "sharp": 7,
+     "quality": null,
+     "lum": 121,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 38
+    },
+    "face": {
+     "x": 0.381748229265213,
+     "y": 0.22478558123111725,
+     "w": 0.07525894045829773,
+     "h": 0.06510497629642487,
+     "conf": 0.760718584060669
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-02T20:14:26.630Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:35:48.006Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"federico chiesa\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 16,
+   "outside his category: his whole name not in its file name or title": 7
+  },
+  "added": 0,
+  "at": "2026-12-02T22:43:23.489Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:40.967Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 27,
+  "removed": {
+   "already in his lists": 16,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 6,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:42:18.232Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:23:13.031Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q26704703 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T20:10:40.507Z"
+ }
+}

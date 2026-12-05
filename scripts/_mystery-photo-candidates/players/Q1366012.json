@@ -1,0 +1,147 @@
+{
+ "id": "Q1366012",
+ "name": "Kazuhiko Chiba",
+ "era": "playing now",
+ "rank": 1001,
+ "category": "Kazuhiko Chiba",
+ "categoriesOnRecord": [
+  "Kazuhiko Chiba"
+ ],
+ "p18": [
+  "Kazuhiko Chiba - Albirex Niigata.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kazuhiko Chiba"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Albirex Niigata.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kazuhiko Chiba - Albirex Niigata.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kazuhiko_Chiba_-_Albirex_Niigata.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kazuhiko_Chiba_-_Albirex_Niigata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 519,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 519,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kazuhiko_Chiba_-_Albirex_Niigata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-05-22 14:10",
+   "object": "Kazuhiko Chiba - Albirex Niigata",
+   "desc": "Kazuhiko Chiba - Albirex Niigata cropped from DSC_4330",
+   "cats": [
+    "Kazuhiko Chiba"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kazuhiko Chiba"
+    ]
+   ],
+   "photoKey": "kazuhikochibaalbirexniigata",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "489 x 519: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:09:19.951Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:55:43.918Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1366012 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:54:38.841Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kazuhiko chiba\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:11:38.287Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:25.815Z"
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "id": "Q47490408",
+ "name": "Cheick Doucouré",
+ "era": "playing now",
+ "rank": 8107,
+ "category": "Cheick Doucouré",
+ "categoriesOnRecord": [
+  "Cheick Doucouré"
+ ],
+ "p18": [
+  "Lens - Sochaux (23-11-2019) 81.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cheick Doucouré"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Entraînement RC Lens - 2 août 2018 18.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Entraînement RC Lens - 2 août 2018 81.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Entraînement RC Lens - 4 janvier 2019 27.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Sochaux (23-11-2019) 53.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Sochaux (23-11-2019) 81.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens-Niort (21-12-2019) 68.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - AS Nancy-Lorraine (19-01-2019) 86.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (14-03-2021) 73.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Grenoble Foot 38 (24-11-2018) 100.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 37.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 47.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cheick Doucouré.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cheick_Doucour%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Cheick_Doucour%C3%A9.jpg/500px-Cheick_Doucour%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1226,
+    "original": false
+   },
+   "original": {
+    "w": 838,
+    "h": 2055,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Cheick_Doucour%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bigmatbasket",
+   "date": "2021-09-26 22:26:20",
+   "object": "Cheick Doucouré",
+   "desc": "Cheick Doucouré à la 83e minute du match contre l'Olympique de Marseille, le 26 septembre 2021 au stade Vélodrome de Marseille",
+   "cats": [
+    "Cheick Doucouré",
+    "Olympique de Marseille - RC Lens, 26 septembre 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cheick Doucouré"
+    ]
+   ],
+   "photoKey": "cheickdoucoure",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cheick Doucouré\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "838 x 2055: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.005,
+     "sharp": 626,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.3465833067893982,
+     "y": 0.058442216366529465,
+     "w": 0.23671436309814453,
+     "h": 0.09652133285999298,
+     "conf": 0.9355840086936951
+    },
+    "crop": {
+     "x": 0.1821,
+     "y": 0,
+     "s": 0.5636,
+     "side": 472,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:08:33.240Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:02:06.668Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Cheick Doucouré.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:37.026Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q47490408 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T21:07:44.463Z"
+ }
+}

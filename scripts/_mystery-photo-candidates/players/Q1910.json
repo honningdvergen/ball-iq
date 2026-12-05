@@ -1,0 +1,322 @@
+{
+ "id": "Q1910",
+ "name": "Yohan Cabaye",
+ "era": "stopped in 2015 or later",
+ "rank": 1160,
+ "category": "Yohan Cabaye",
+ "categoriesOnRecord": [
+  "Yohan Cabaye"
+ ],
+ "p18": [
+  "Yohan Cabaye.JPG"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 5,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yohan Cabaye"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (48).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (57).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Eric Dier of England and Yohan Cabaye of France (23100197722).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Raheem Sterling of England and Yohan Cabaye of France (23100213202).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Lille-Lyon 1.jpg",
+   "its text names another player",
+   "\"michel bastos\""
+  ],
+  [
+   "Manchester United v Crystal Palace, 30 September 2017 (07).jpg",
+   "depicts: also in a category of another player (\"Andros Townsend\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yohan Cabaye 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yohan_Cabaye_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Yohan_Cabaye_2015.jpg/500px-Yohan_Cabaye_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 4928,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Yohan_Cabaye_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "@sebastian1906",
+   "date": "2015-09-27 20:00",
+   "object": "Yohan Cabaye 2015",
+   "desc": "French association footballer Yohan Cabaye celebrating his goal for London-based team Crystal Palace FC",
+   "cats": [
+    "Watford v Crystal Palace, 27 September 2015",
+    "Yohan Cabaye"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yohan Cabaye"
+    ]
+   ],
+   "photoKey": "yohancabaye2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yohan Cabaye\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4928 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 279,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.42,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.43252214789390564,
+     "y": 0.35529187321662903,
+     "w": 0.11999520659446716,
+     "h": 0.1812501847743988,
+     "conf": 0.8475676774978638
+    },
+    "crop": {
+     "x": 0.35,
+     "y": 0.2076,
+     "s": 0.2857,
+     "side": 1408,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Cabaye PSG 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cabaye_PSG_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Cabaye_PSG_2015.jpg/500px-Cabaye_PSG_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 757,
+    "original": false
+   },
+   "original": {
+    "w": 1817,
+    "h": 2752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Cabaye_PSG_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2015-05-23 23:15:09",
+   "object": "Cabaye PSG 2015",
+   "desc": "Cabaye PSG 2015",
+   "cats": [
+    "2014–2015 Paris Saint-Germain season",
+    "Yohan Cabaye"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "cabayepsg2015",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1817 x 2752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 254,
+     "quality": null,
+     "lum": 78,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.2769795358181,
+     "y": 0.08169573545455933,
+     "w": 0.12543153762817383,
+     "h": 0.08287054300308228,
+     "conf": 0.6014337539672852
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:16:12.206Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1910 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:05:07.823Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:18:55.374Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Yohan Cabaye 2015.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yohan cabaye\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:19:57.099Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:15.456Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 8,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:58:29.912Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:07.087Z"
+ }
+}

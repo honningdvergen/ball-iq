@@ -1,0 +1,831 @@
+{
+ "id": "Q13306",
+ "name": "Alexandre Lacazette",
+ "era": "playing now",
+ "rank": 716,
+ "category": "Alexandre Lacazette",
+ "categoriesOnRecord": [
+  "Alexandre Lacazette"
+ ],
+ "p18": [
+  "Alexandre Lacazette at Baku before 2019 UEFA Europe League Final.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's last name": 1,
+  "file name: a joining word": 6,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 19,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alexandre Lacazette"
+   ],
+   "files": 43,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 43,
+ "someoneElse": [
+  [
+   "Aubameyang-Vbet.png",
+   "another player's last name",
+   "aubameyang"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 17.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 18.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lacazette vs MHSC 7 May 2023.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 41.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 42.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "1 Alexandre Lacazette 2018.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Eddie Nketiah\")"
+  ],
+  [
+   "Alexandre Lacazette 2018.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Eden Hazard in 2018\")"
+  ],
+  [
+   "RennesLyon110812 OL Echauff.JPG",
+   "its text names another player",
+   "\"anthony reveillere\""
+  ],
+  [
+   "Arsenal players training before 2019 UEFA Europa League final 23.jpg",
+   "depicts: also in a category of another player (\"Ainsley Maitland-Niles\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 Alexandre Lacazette 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_Alexandre_Lacazette_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/1_Alexandre_Lacazette_2018_%28cropped%29.jpg/500px-1_Alexandre_Lacazette_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 722,
+    "original": false
+   },
+   "original": {
+    "w": 1205,
+    "h": 1740,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/1_Alexandre_Lacazette_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2018-07-28 19:22:22",
+   "object": "1 Alexandre Lacazette 2018 (cropped)",
+   "desc": "Alexandre Lacazette Arsenal v PSG International Champions Cup 2018 Singapore National Stadium",
+   "cats": [
+    "Alexandre Lacazette",
+    "Arsenal v Paris Saint-Germain, 28 July 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexandre Lacazette"
+    ]
+   ],
+   "photoKey": "1alexandrelacazette2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexandre Lacazette\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1205 x 1740: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 1160,
+     "quality": null,
+     "lum": 110,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.3581034541130066,
+     "y": 0.09218748658895493,
+     "w": 0.3496943712234497,
+     "h": 0.24220305681228638,
+     "conf": 0.9442067742347717
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Alexandre Lacazette.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexandre_Lacazette.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Alexandre_Lacazette.jpg/500px-Alexandre_Lacazette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Alexandre_Lacazette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "(:Julien:)",
+   "date": "2011-10-07",
+   "object": "Alexandre Lacazette",
+   "desc": "Alexandre Lacazette, striker of the French U21 national team. Qualifier against Kazakhstan in Clermont-Ferrand.",
+   "cats": [
+    "Alexandre Lacazette",
+    "France national under-21 football team"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexandre Lacazette"
+    ]
+   ],
+   "photoKey": "alexandrelacazette",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexandre Lacazette\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Alexandre Lacazette 2018 May.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexandre_Lacazette_2018_May.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Alexandre_Lacazette_2018_May.jpg/500px-Alexandre_Lacazette_2018_May.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 601,
+    "original": false
+   },
+   "original": {
+    "w": 1089,
+    "h": 1310,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Alexandre_Lacazette_2018_May.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2018-05-06 17:57:50",
+   "object": "Alexandre Lacazette 2018 May",
+   "desc": "Alexandre Lacazette in 2018 May",
+   "cats": [
+    "Alexandre Lacazette"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexandre Lacazette"
+    ]
+   ],
+   "photoKey": "alexandrelacazette2018may",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexandre Lacazette\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1089 x 1310: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.395,
+     "sharp": 85,
+     "quality": null,
+     "lum": 105,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.4638286828994751,
+     "y": 0.09141295403242111,
+     "w": 0.1849423050880432,
+     "h": 0.15382349491119385,
+     "conf": 0.8508653044700623
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Lacazette, Zenit-OL 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lacazette,_Zenit-OL_2015.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Lacazette%2C_Zenit-OL_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 447,
+    "h": 920,
+    "original": true
+   },
+   "original": {
+    "w": 447,
+    "h": 920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Lacazette%2C_Zenit-OL_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-10-20 22:26:15",
+   "object": "Lacazette, Zenit-OL 2015",
+   "desc": "Alexandre Lacazette",
+   "cats": [
+    "Alexandre Lacazette",
+    "Number 10 on sportswear"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alexandre Lacazette"
+    ]
+   ],
+   "photoKey": "lacazettezenitol2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alexandre Lacazette\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "447 x 920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Lacazette (3).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lacazette_(3).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Lacazette_%283%29.JPG/500px-Lacazette_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 438,
+    "original": false
+   },
+   "original": {
+    "w": 1727,
+    "h": 1513,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lacazette_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "cropped by Shory (extracted from Jejecam 's image)",
+   "date": "2013-03-03",
+   "object": "Lacazette (3)",
+   "desc": "Match de football (Ligue 1) entre le Stade brestois 29 et l'Olympique lyonnais, le 3 mars 2013",
+   "cats": [
+    "2013-03-03 Stade Brestois - Olympique Lyonnais",
+    "Alexandre Lacazette",
+    "Photographs of Brest (France) by Jejecam"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lacazette3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1727 x 1513: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.246,
+     "sharp": 428,
+     "quality": null,
+     "lum": 98,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 97
+    },
+    "face": {
+     "x": 0.32267454266548157,
+     "y": 0.1995684802532196,
+     "w": 0.19488558173179626,
+     "h": 0.22241219878196716,
+     "conf": 0.8393288850784302
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "23 Merci Arsène - Lacazette (27086279317).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:23_Merci_Ars%C3%A8ne_-_Lacazette_(27086279317).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/23_Merci_Ars%C3%A8ne_-_Lacazette_%2827086279317%29.jpg/500px-23_Merci_Ars%C3%A8ne_-_Lacazette_%2827086279317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2118,
+    "h": 3181,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/23_Merci_Ars%C3%A8ne_-_Lacazette_%2827086279317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2018-05-06 17:57",
+   "object": "23 Merci Arsène - Lacazette (27086279317)",
+   "desc": "23 Merci Arsène - Lacazette",
+   "cats": [
+    "Alexandre Lacazette",
+    "Arsenal v Burnley, 6 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "23merciarsenelacazette27086279317",
+   "photoNumber": "27086279317",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2118 x 3181: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 62,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.556,
+     "sharp": 11,
+     "quality": null,
+     "lum": 101,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.47463259100914,
+     "y": 0.2835354506969452,
+     "w": 0.09305408596992493,
+     "h": 0.0619509220123291,
+     "conf": 0.8059439659118652
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "2013-03-03 Match Brest-OL - Lacazette.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:2013-03-03_Match_Brest-OL_-_Lacazette.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2013-03-03_Match_Brest-OL_-_Lacazette.JPG/500px-2013-03-03_Match_Brest-OL_-_Lacazette.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3672,
+    "h": 4896,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/2013-03-03_Match_Brest-OL_-_Lacazette.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jejecam",
+   "date": "2013-03-03",
+   "object": "2013-03-03 Match Brest-OL - Lacazette",
+   "desc": "Match de football (Ligue 1) entre le Stade brestois 29 et l'Olympique lyonnais, le 3 mars 2013",
+   "cats": [
+    "2013-03-03 Stade Brestois - Olympique Lyonnais",
+    "Alexandre Lacazette",
+    "Photographs of Brest (France) by Jejecam"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20130303matchbrestollacazette",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3672 x 4896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 33,
+     "quality": null,
+     "lum": 128,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.42888182401657104,
+     "y": 0.31321385502815247,
+     "w": 0.06903588771820068,
+     "h": 0.051756352186203,
+     "conf": 0.7161368727684021
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "22 Merci Arsène - Lacazette (41236838944).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:22_Merci_Ars%C3%A8ne_-_Lacazette_(41236838944).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/22_Merci_Ars%C3%A8ne_-_Lacazette_%2841236838944%29.jpg/500px-22_Merci_Ars%C3%A8ne_-_Lacazette_%2841236838944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4635,
+    "h": 3087,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/22_Merci_Ars%C3%A8ne_-_Lacazette_%2841236838944%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2018-05-06 17:57",
+   "object": "22 Merci Arsène - Lacazette (41236838944)",
+   "desc": "22 Merci Arsène - Lacazette",
+   "cats": [
+    "Alexandre Lacazette",
+    "Arsenal v Burnley, 6 May 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "22merciarsenelacazette41236838944",
+   "photoNumber": "41236838944",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4635 x 3087: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "2013-03-03 Match Brest-OL - Lacazette (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:2013-03-03_Match_Brest-OL_-_Lacazette_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2013-03-03_Match_Brest-OL_-_Lacazette_%282%29.JPG/500px-2013-03-03_Match_Brest-OL_-_Lacazette_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/2013-03-03_Match_Brest-OL_-_Lacazette_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jejecam",
+   "date": "2013-03-03",
+   "object": "2013-03-03 Match Brest-OL - Lacazette (2)",
+   "desc": "Match de football (Ligue 1) entre le Stade brestois 29 et l'Olympique lyonnais, le 3 mars 2013",
+   "cats": [
+    "2013-03-03 Stade Brestois - Olympique Lyonnais",
+    "Alexandre Lacazette",
+    "Photographs of Brest (France) by Jejecam"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20130303matchbrestollacazette2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4896 x 3672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.179,
+     "sharp": 58,
+     "quality": null,
+     "lum": 98,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 34
+    },
+    "face": {
+     "x": 0.3668349087238312,
+     "y": 0.156138613820076,
+     "w": 0.06717801094055176,
+     "h": 0.0895346999168396,
+     "conf": 0.9049645662307739
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Arsenal players training before 2019 UEFA Europa League final 19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsenal_players_training_before_2019_UEFA_Europa_League_final_19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Arsenal_players_training_before_2019_UEFA_Europa_League_final_19.jpg/500px-Arsenal_players_training_before_2019_UEFA_Europa_League_final_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Arsenal_players_training_before_2019_UEFA_Europa_League_final_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Hosseini",
+   "date": "2019-05-28",
+   "object": "Arsenal players training before 2019 UEFA Europa League final 19",
+   "desc": "تمرین تیم فوتبال آرسنال پیش از فینال لیگ قهرمانان اروپا ۲۰۱۹",
+   "cats": [
+    "2019-05-28 Arsenal F.C. training",
+    "Alexandre Lacazette"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "arsenalplayerstrainingbefore2019uefaeuropaleaguefinal19",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:17:24.887Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alexandre lacazette\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "outside his category: his whole name not in its file name or title": 20,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-02T22:46:51.536Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:55.844Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 43,
+  "removed": {
+   "already in his lists": 15,
+   "not a picture": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "its text names another player": 1,
+   "also in another person's category": 11,
+   "under 400 px, or very wide": 7,
+   "face: profile: not facing the camera": 3,
+   "face: offCentre": 1,
+   "face: soft or blurred face": 2,
+   "face: no face": 1
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:44:58.394Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "already in his lists": 1,
+   "his whole name is not in its file name": 1,
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:36:04.149Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q13306 filetype:bitmap filew:>499",
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 12,
+   "also in another person's category": 1
+  },
+  "added": 6,
+  "at": "2026-12-04T21:32:29.488Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:53:09.984Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

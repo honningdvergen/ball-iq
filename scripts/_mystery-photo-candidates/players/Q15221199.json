@@ -1,0 +1,1438 @@
+{
+ "id": "Q15221199",
+ "name": "Adama Traoré",
+ "era": "stopped in 2015 or later",
+ "rank": 1629,
+ "category": "Adama Traoré (footballer, born 1996)",
+ "categoriesOnRecord": [
+  "Adama Traoré (footballer, born 1996)"
+ ],
+ "p18": [
+  "Adama Traoré 14092024.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "file name: another player's last name": 1,
+  "file name: its name is about a club or a place, not him": 3,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adama Traoré (footballer, born 1996)"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "Adama Traore (cropped) Wolves vs West Ham United Full Time.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Adama Traore Diarra.jpg",
+   "another player's last name",
+   "diarra"
+  ],
+  [
+   "Adama Traore Wolves vs Man U 2020-01-04 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "André and Rodrigo Muniz 01112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham v West Ham United 14092024 (2).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham v West Ham United 14092024 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham v West Ham United 14092024 (4).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham vs Leicester City 24082024.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Manchester City, 11 May 2024 (7).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Hwang Hee-chan 01112025 (2).jpg",
+   "another player's whole name",
+   "hwang hee chan"
+  ],
+  [
+   "Wolves vs West Ham United Full Time.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "WWFC and Bournemouth AFC players lining up.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Yerson Mosquera, Adama Traoré and Alfie McNally 01112025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Adama Traoré 14092024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_14092024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Adama_Traor%C3%A9_14092024.jpg/500px-Adama_Traor%C3%A9_14092024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 1216,
+    "h": 1588,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Adama_Traor%C3%A9_14092024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 13:21:58",
+   "object": "Adama Traoré 14092024",
+   "desc": "Adama Traoré arrives at the stadium prior to the Premier League match between Fulham FC and West Ham United FC at Craven Cottage",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v West Ham United, 14 September 2024",
+    "Photographs by Timmy96 in September 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore14092024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1216 x 1588: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.262,
+     "sharp": 568,
+     "quality": null,
+     "lum": 110,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 153
+    },
+    "face": {
+     "x": 0.6010738611221313,
+     "y": 0.3043700158596039,
+     "w": 0.3067394495010376,
+     "h": 0.2348695695400238,
+     "conf": 0.8361204266548157
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Adama Traoré 01112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_01112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Adama_Traor%C3%A9_01112025_%281%29.jpg/500px-Adama_Traor%C3%A9_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 991,
+    "original": false
+   },
+   "original": {
+    "w": 1308,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Adama_Traor%C3%A9_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 13:32:20",
+   "object": "Adama Traoré 01112025 (1)",
+   "desc": "Adama Traoré arriving at Craven Cottage prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v Wolverhampton Wanderers, 1 November 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore011120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1308 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.081,
+     "sharp": 435,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 138
+    },
+    "face": {
+     "x": 0.3328724205493927,
+     "y": 0.29722002148628235,
+     "w": 0.27656444907188416,
+     "h": 0.13950979709625244,
+     "conf": 0.8558712601661682
+    },
+    "crop": {
+     "x": 0.1162,
+     "y": 0.1834,
+     "s": 0.6585,
+     "side": 861,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 4
+   }
+  },
+  {
+   "order": 3,
+   "file": "Adama Traoré 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Adama_Traor%C3%A9_06042025_%281%29.jpg/500px-Adama_Traor%C3%A9_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 742,
+    "original": false
+   },
+   "original": {
+    "w": 1469,
+    "h": 2179,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Adama_Traor%C3%A9_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:38:22",
+   "object": "Adama Traoré 06042025 (1)",
+   "desc": "Adama Traoré arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v Liverpool, 6 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1469 x 2179: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.525,
+     "sharp": 1357,
+     "quality": null,
+     "lum": 110,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.39780429005622864,
+     "y": 0.06314452737569809,
+     "w": 0.1535174548625946,
+     "h": 0.10344012826681137,
+     "conf": 0.7685067057609558
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "2012 2013 - Adama Traore - Flickr - Castroquini-FCB (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Adama_Traore_-_Flickr_-_Castroquini-FCB_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2012_2013_-_Adama_Traore_-_Flickr_-_Castroquini-FCB_%28cropped%29.jpg/500px-2012_2013_-_Adama_Traore_-_Flickr_-_Castroquini-FCB_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 590,
+    "original": false
+   },
+   "original": {
+    "w": 736,
+    "h": 868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/2012_2013_-_Adama_Traore_-_Flickr_-_Castroquini-FCB_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-01 13:29",
+   "object": "2012 2013 - Adama Traore - Flickr - Castroquini-FCB (cropped)",
+   "desc": "Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "20122013adamatraoreflickrcastroquinifcb",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "736 x 868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 1103,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 132
+    },
+    "face": {
+     "x": 0.39795491099357605,
+     "y": 0.16519859433174133,
+     "w": 0.26429513096809387,
+     "h": 0.2239639163017273,
+     "conf": 0.8817811608314514
+    },
+    "crop": {
+     "x": 0.1855,
+     "y": 0,
+     "s": 0.6293,
+     "side": 463,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 3
+   }
+  },
+  {
+   "order": 5,
+   "file": "2012 2013 - Adama Traore - Flickr - Castroquini-FCB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Adama_Traore_-_Flickr_-_Castroquini-FCB.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2012_2013_-_Adama_Traore_-_Flickr_-_Castroquini-FCB.jpg/500px-2012_2013_-_Adama_Traore_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2012_2013_-_Adama_Traore_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-01 13:29",
+   "object": "2012 2013 - Adama Traore - Flickr - Castroquini-FCB",
+   "desc": "Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "20122013adamatraoreflickrcastroquinifcb",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.094,
+     "sharp": 269,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.42,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.39831459522247314,
+     "y": 0.06769971549510956,
+     "w": 0.1066238284111023,
+     "h": 0.07991433143615723,
+     "conf": 0.6891674399375916
+    },
+    "crop": {
+     "x": 0.3138,
+     "y": 0.0025,
+     "s": 0.2539,
+     "side": 390,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 20,
+    "rank": 6
+   }
+  },
+  {
+   "order": 6,
+   "file": "Adama Traoré 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Adama_Traor%C3%A9_13092025_%281%29.jpg/500px-Adama_Traor%C3%A9_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 575,
+    "original": false
+   },
+   "original": {
+    "w": 2252,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Adama_Traor%C3%A9_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:32:32",
+   "object": "Adama Traoré 13092025 (1)",
+   "desc": "Adama Traoré arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2252 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.273,
+     "sharp": 236,
+     "quality": null,
+     "lum": 113,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 98
+    },
+    "face": {
+     "x": 0.607022762298584,
+     "y": 0.37928807735443115,
+     "w": 0.19612056016921997,
+     "h": 0.17049455642700195,
+     "conf": 0.8275172114372253
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Adama Traoré 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Adama_Traor%C3%A9_13092025_%282%29.jpg/500px-Adama_Traor%C3%A9_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 528,
+    "original": false
+   },
+   "original": {
+    "w": 1631,
+    "h": 1722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Adama_Traor%C3%A9_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:32:32",
+   "object": "Adama Traoré 13092025 (2)",
+   "desc": "Adama Traoré arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1631 x 1722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.219,
+     "sharp": 1698,
+     "quality": null,
+     "lum": 92,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 161
+    },
+    "face": {
+     "x": 0.5569433569908142,
+     "y": 0.5487844347953796,
+     "w": 0.3220698833465576,
+     "h": 0.3049772381782532,
+     "conf": 0.8357208967208862
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Adama Traoré 13092025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_13092025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Adama_Traor%C3%A9_13092025_%283%29.jpg/500px-Adama_Traor%C3%A9_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 1744,
+    "h": 2185,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Adama_Traor%C3%A9_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:48:59",
+   "object": "Adama Traoré 13092025 (3)",
+   "desc": "Adama Traoré training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v Leeds United, 13 September 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore130920253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1744 x 2185: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.475,
+     "sharp": 213,
+     "quality": null,
+     "lum": 167,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.5728521943092346,
+     "y": 0.12301993370056152,
+     "w": 0.11830860376358032,
+     "h": 0.09451377391815186,
+     "conf": 0.8142797946929932
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Adama Traoré 22122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_22122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Adama_Traor%C3%A9_22122025_%281%29.jpg/500px-Adama_Traor%C3%A9_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 577,
+    "original": false
+   },
+   "original": {
+    "w": 2996,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Adama_Traor%C3%A9_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 21:06:30",
+   "object": "Adama Traoré 22122025 (1)",
+   "desc": "Adama Traoré during the match between Fulham and Nottingham Forest.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v Nottingham Forest, 22 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore221220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2996 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.286,
+     "sharp": 48,
+     "quality": null,
+     "lum": 98,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.7061720490455627,
+     "y": 0.28295132517814636,
+     "w": 0.07000583410263062,
+     "h": 0.06064504384994507,
+     "conf": 0.7074095606803894
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Adama Traoré 24082024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_24082024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Adama_Traor%C3%A9_24082024_%282%29.jpg/500px-Adama_Traor%C3%A9_24082024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 577,
+    "original": false
+   },
+   "original": {
+    "w": 1150,
+    "h": 1326,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Adama_Traor%C3%A9_24082024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 13:28:10",
+   "object": "Adama Traoré 24082024 (2)",
+   "desc": "Adama Traoré arrives at the stadium prior to the Premier League match between Fulham FC and Leicester City FC at Craven Cottage",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore240820242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1150 x 1326: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.09,
+     "sharp": 953,
+     "quality": null,
+     "lum": 122,
+     "faceShare": 0.42,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.5690076351165771,
+     "y": 0.33178913593292236,
+     "w": 0.20131784677505493,
+     "h": 0.1744486689567566,
+     "conf": 0.9005705714225769
+    },
+    "crop": {
+     "x": 0.4105,
+     "y": 0.1894,
+     "s": 0.4793,
+     "side": 551,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 2
+   }
+  },
+  {
+   "order": 11,
+   "file": "Adama Traoré 24082024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_24082024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Adama_Traor%C3%A9_24082024.jpg/500px-Adama_Traor%C3%A9_24082024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 1473,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Adama_Traor%C3%A9_24082024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-08-24 13:28:09",
+   "object": "Adama Traoré 24082024",
+   "desc": "Adama Traoré arrives at the stadium prior to the Premier League match between Fulham FC and Leicester City FC at Craven Cottage",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham vs Leicester City, 24 August 2024",
+    "Photographs by Timmy96 in August 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore24082024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1024 x 1473: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 427,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": 38,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.39057716727256775,
+     "y": 0.23856796324253082,
+     "w": 0.18781664967536926,
+     "h": 0.1306460052728653,
+     "conf": 0.7941552400588989
+    },
+    "crop": {
+     "x": 0.2744,
+     "y": 0.1321,
+     "s": 0.4472,
+     "side": 458,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 5
+   }
+  },
+  {
+   "order": 12,
+   "file": "Adama Traoré 29122024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_29122024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Adama_Traor%C3%A9_29122024_%281%29.jpg/500px-Adama_Traor%C3%A9_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 684,
+    "original": false
+   },
+   "original": {
+    "w": 2235,
+    "h": 3057,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Adama_Traor%C3%A9_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:33:47",
+   "object": "Adama Traoré 29122024 (1)",
+   "desc": "Adama Traoré arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore291220241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2235 x 3057: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.184,
+     "sharp": 1521,
+     "quality": null,
+     "lum": 107,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 166
+    },
+    "face": {
+     "x": 0.4622071385383606,
+     "y": 0.18998116254806519,
+     "w": 0.33241212368011475,
+     "h": 0.2429996132850647,
+     "conf": 0.8939712643623352
+    },
+    "crop": {
+     "x": 0.1577,
+     "y": 0,
+     "s": 0.7915,
+     "side": 1769,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
+  },
+  {
+   "order": 13,
+   "file": "Adama Traoré 29122024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_29122024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Adama_Traor%C3%A9_29122024_%282%29.jpg/500px-Adama_Traor%C3%A9_29122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 804,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 3089,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Adama_Traor%C3%A9_29122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:33:48",
+   "object": "Adama Traoré 29122024 (2)",
+   "desc": "Adama Traoré arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore291220242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1920 x 3089: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.201,
+     "sharp": 1910,
+     "quality": null,
+     "lum": 92,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 181
+    },
+    "face": {
+     "x": 0.4626394510269165,
+     "y": 0.20408010482788086,
+     "w": 0.36224663257598877,
+     "h": 0.22533947229385376,
+     "conf": 0.9295203685760498
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Adama Traoré 29122024 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_29122024_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Adama_Traor%C3%A9_29122024_%283%29.jpg/500px-Adama_Traor%C3%A9_29122024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 967,
+    "original": false
+   },
+   "original": {
+    "w": 1707,
+    "h": 3301,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Adama_Traor%C3%A9_29122024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:33:49",
+   "object": "Adama Traoré 29122024 (3)",
+   "desc": "Adama Traoré arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore291220243",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1707 x 3301: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": 22,
+     "eyes": 2,
+     "noseOffset": 0.376,
+     "sharp": 1250,
+     "quality": null,
+     "lum": 98,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.4789692759513855,
+     "y": 0.2715558409690857,
+     "w": 0.37273627519607544,
+     "h": 0.19270801544189453,
+     "conf": 0.8502764701843262
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Adama Traoré 29122024 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_29122024_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Adama_Traor%C3%A9_29122024_%284%29.jpg/500px-Adama_Traor%C3%A9_29122024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 740,
+    "original": false
+   },
+   "original": {
+    "w": 2316,
+    "h": 3429,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Adama_Traor%C3%A9_29122024_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:33:51",
+   "object": "Adama Traoré 29122024 (4)",
+   "desc": "Adama Traoré arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore291220244",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2316 x 3429: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": 18,
+     "eyes": 2,
+     "noseOffset": 0.4,
+     "sharp": 1894,
+     "quality": null,
+     "lum": 129,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 173
+    },
+    "face": {
+     "x": 0.3029133081436157,
+     "y": 0.194970965385437,
+     "w": 0.34681540727615356,
+     "h": 0.2343553900718689,
+     "conf": 0.9142810106277466
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Adama Traoré 29122024 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adama_Traor%C3%A9_29122024_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Adama_Traor%C3%A9_29122024_%285%29.jpg/500px-Adama_Traor%C3%A9_29122024_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 2409,
+    "h": 3336,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Adama_Traor%C3%A9_29122024_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:33:52",
+   "object": "Adama Traoré 29122024 (5)",
+   "desc": "Adama Traoré arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Adama Traoré (footballer, born 1996)",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Adama Traoré (footballer, born 1996)"
+    ]
+   ],
+   "photoKey": "adamatraore291220245",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Adama Traoré (footballer, born 1996)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2409 x 3336: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": 18,
+     "eyes": 2,
+     "noseOffset": 0.371,
+     "sharp": 1559,
+     "quality": null,
+     "lum": 127,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 148
+    },
+    "face": {
+     "x": 0.3492051661014557,
+     "y": 0.19452114403247833,
+     "w": 0.2956100404262543,
+     "h": 0.21358297765254974,
+     "conf": 0.9224646687507629
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 16,
+ "at": "2026-12-04T16:37:54.810Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:27:07.831Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 16,
+  "pass": 6,
+  "clean": 0,
+  "best": "Adama Traoré 29122024 (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15221199 filetype:bitmap filew:>499",
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "it depicts another player too": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:33:57.216Z"
+ },
+ "doubts": [
+  [
+   "Adama Traoré 2022 A-League All-Stars.png",
+   "also in another person's category",
+   "also in a namesake's category (\"Adama Traoré (footballer, born 1990)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"adama traore\" filetype:bitmap filew:>499"
+  ],
+  "found": 112,
+  "removed": {
+   "file name: another player's last name": 12,
+   "file name: a joining word": 18,
+   "already in his list, or already set aside there": 27,
+   "art, by its name": 7,
+   "outside his category: his whole name not in its file name or title": 41,
+   "also in another person's category": 1,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "art, by its text or categories": 2,
+   "under 400 px, or very wide": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:49:33.655Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:40.900Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 31,
+  "removed": {
+   "already in his lists": 29,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:11:23.951Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: dark, offCentre": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:31.259Z"
+ }
+}

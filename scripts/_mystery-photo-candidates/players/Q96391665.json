@@ -1,0 +1,999 @@
+{
+ "id": "Q96391665",
+ "name": "Malik Tillman",
+ "era": "playing now",
+ "rank": 4339,
+ "category": "Malik Tillman",
+ "categoriesOnRecord": [
+  "Malik Tillman"
+ ],
+ "p18": [
+  "Malik Tillman Australia v USA 19 June 2026-143 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 6,
+  "file name: another player's last name": 1,
+  "file name: a joining word": 10,
+  "under 400 px, or very wide": 1,
+  "also in another person's category": 4,
+  "description: another player's last name": 8,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Malik Tillman"
+   ],
+   "files": 48,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 48,
+ "someoneElse": [
+  [
+   "Bruno Fernandes USMNT v Portugal Mar 31 2026-127.jpg",
+   "another player's whole name",
+   "bruno fernandes"
+  ],
+  [
+   "Gio Reyna Belgium v USA 6 July 2026-174.jpg",
+   "another player's last name",
+   "reyna"
+  ],
+  [
+   "Jeremy Doku Alex Freeman Belgium v USA 6 July 2026-218.jpg",
+   "another player's whole name",
+   "jeremy doku"
+  ],
+  [
+   "Malik Tillman Antonee Robinson Belgium v USA 6 July 2026-107.jpg",
+   "another player's whole name",
+   "antonee robinson"
+  ],
+  [
+   "Malik Tillman Nicolas Raskin Belgium v USA 6 July 2026-186.jpg",
+   "another player's whole name",
+   "nicolas raskin"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (06).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (08).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (09).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (14).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (15).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (16).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (17).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (18).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (19).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (21).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Nicolas Raskin Malik Tillman Belgium v USA 6 July 2026-124.jpg",
+   "another player's whole name",
+   "nicolas raskin"
+  ],
+  [
+   "Tim Ream Belgium v USA 6 July 2026-062.jpg",
+   "another player's whole name",
+   "tim ream"
+  ]
+ ],
+ "doubts": [
+  [
+   "Malik Tillman Australia v USA 19 June 2026-179.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Antonee Robinson\")"
+  ],
+  [
+   "Malik Tillman Belgium v USA 6 July 2026-187.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Nicolas Raskin\")"
+  ],
+  [
+   "Malik Tillman Belgium v USA 6 July 2026-195.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Tyler Adams\")"
+  ],
+  [
+   "Malik Tillman USMNT v Belgium Mar 28 2026-166.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Malik Tillman USMNT v Belgium Mar 28 2026-70 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Malik Tillman USMNT v Belgium Mar 28 2026-70.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Malik Tillman USMNT v Portugal Mar 31 2026-212 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Malik Tillman USMNT v Portugal Mar 31 2026-212.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Malik Tillman USMNT v Portugal Mar 31 2026-213.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Malik Tillman, 2025 CONCACAF Gold Cup, 01.jpg",
+   "description: another player's last name",
+   "austin"
+  ],
+  [
+   "Malik Tillman, 2025 CONCACAF Gold Cup, 02.jpg",
+   "description: another player's last name",
+   "austin"
+  ],
+  [
+   "Tillman, Rangers v Celtic 2 January 2023.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Alistair Johnston\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Malik Tillman Australia v USA 19 June 2026-143 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman_Australia_v_USA_19_June_2026-143_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Malik_Tillman_Australia_v_USA_19_June_2026-143_%28cropped%29.jpg/500px-Malik_Tillman_Australia_v_USA_19_June_2026-143_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 2431,
+    "h": 3426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Malik_Tillman_Australia_v_USA_19_June_2026-143_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 15:11:12",
+   "object": "Malik Tillman Australia v USA 19 June 2026-143 (cropped)",
+   "desc": "Malik Tillman during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Malik Tillman",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillmanaustraliavusa19june2026143",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2431 x 3426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.226,
+     "sharp": 1381,
+     "quality": null,
+     "lum": 47,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 177
+    },
+    "face": {
+     "x": 0.2528167963027954,
+     "y": 0.14929895102977753,
+     "w": 0.35499608516693115,
+     "h": 0.2517988085746765,
+     "conf": 0.8179413080215454
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Malik Tillman 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Malik_Tillman_2022.jpg/500px-Malik_Tillman_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 850,
+    "original": false
+   },
+   "original": {
+    "w": 2505,
+    "h": 4261,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Malik_Tillman_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jim Easton",
+   "date": "2022-10-29 15:40:07",
+   "object": "Malik Tillman 2022",
+   "desc": "Malik Tillman, Rangers vs Aberdeen 29 October 2022",
+   "cats": [
+    "Malik Tillman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillman2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2505 x 4261: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.095,
+     "sharp": 114,
+     "quality": null,
+     "lum": 115,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.44922012090682983,
+     "y": 0.07650768011808395,
+     "w": 0.15739363431930542,
+     "h": 0.0926222875714302,
+     "conf": 0.8572668433189392
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Malik-Tillman-2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik-Tillman-2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Malik-Tillman-2025.jpg/500px-Malik-Tillman-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Malik-Tillman-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2025-09-03 12:15:00",
+   "object": "Malik-Tillman-2025",
+   "desc": "Malik Tillman, deutsch-US-amerikanischer Fußballspieler",
+   "cats": [
+    "Malik Tillman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillman2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.219,
+     "sharp": 203,
+     "quality": null,
+     "lum": 112,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 144
+    },
+    "face": {
+     "x": 0.23105700314044952,
+     "y": 0.14791959524154663,
+     "w": 0.28837889432907104,
+     "h": 0.21614697575569153,
+     "conf": 0.9236143231391907
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Malik Tillman Australia v USA 19 June 2026-143.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman_Australia_v_USA_19_June_2026-143.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Malik_Tillman_Australia_v_USA_19_June_2026-143.jpg/500px-Malik_Tillman_Australia_v_USA_19_June_2026-143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Malik_Tillman_Australia_v_USA_19_June_2026-143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 15:11:12",
+   "object": "Malik Tillman Australia v USA 19 June 2026-143",
+   "desc": "Malik Tillman during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Malik Tillman",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillmanaustraliavusa19june2026143",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.223,
+     "sharp": 1597,
+     "quality": null,
+     "lum": 133,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 120
+    },
+    "face": {
+     "x": 0.3456926941871643,
+     "y": 0.18991172313690186,
+     "w": 0.24012815952301025,
+     "h": 0.16008874773979187,
+     "conf": 0.8299058079719543
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Malik Tillman Australia v USA 19 June 2026-162.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman_Australia_v_USA_19_June_2026-162.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Malik_Tillman_Australia_v_USA_19_June_2026-162.jpg/500px-Malik_Tillman_Australia_v_USA_19_June_2026-162.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Malik_Tillman_Australia_v_USA_19_June_2026-162.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 15:31:56",
+   "object": "Malik Tillman Australia v USA 19 June 2026-162",
+   "desc": "Malik Tillman during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Malik Tillman",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillmanaustraliavusa19june2026162",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Malik Tillman Belgium v USA 6 July 2026-014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman_Belgium_v_USA_6_July_2026-014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Malik_Tillman_Belgium_v_USA_6_July_2026-014.jpg/500px-Malik_Tillman_Belgium_v_USA_6_July_2026-014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Malik_Tillman_Belgium_v_USA_6_July_2026-014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 19:24:22",
+   "object": "Malik Tillman Belgium v USA 6 July 2026-014",
+   "desc": "Malik Tillman during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Malik Tillman",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillmanbelgiumvusa6july2026014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.172,
+     "sharp": 100,
+     "quality": null,
+     "lum": 88,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.39590030908584595,
+     "y": 0.10818901658058167,
+     "w": 0.09869050979614258,
+     "h": 0.14813506603240967,
+     "conf": 0.8928143978118896
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Malik Tillman Belgium v USA 6 July 2026-104.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman_Belgium_v_USA_6_July_2026-104.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Malik_Tillman_Belgium_v_USA_6_July_2026-104.jpg/500px-Malik_Tillman_Belgium_v_USA_6_July_2026-104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Malik_Tillman_Belgium_v_USA_6_July_2026-104.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 20:31:37",
+   "object": "Malik Tillman Belgium v USA 6 July 2026-104",
+   "desc": "Malik Tillman during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Malik Tillman",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillmanbelgiumvusa6july2026104",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.186,
+     "sharp": 146,
+     "quality": null,
+     "lum": 104,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.3605850040912628,
+     "y": 0.1495175063610077,
+     "w": 0.07912945747375488,
+     "h": 0.11879771947860718,
+     "conf": 0.8437732458114624
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Malik Tillman, 2025 CONCACAF Gold Cup, 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman,_2025_CONCACAF_Gold_Cup,_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Malik_Tillman%2C_2025_CONCACAF_Gold_Cup%2C_03.jpg/500px-Malik_Tillman%2C_2025_CONCACAF_Gold_Cup%2C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1366,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Malik_Tillman%2C_2025_CONCACAF_Gold_Cup%2C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "u/reepers_hellcat",
+   "date": "2025-07-06",
+   "object": "Malik Tillman, 2025 CONCACAF Gold Cup, 03",
+   "desc": "United States 1–2 Mexico, 2025 CONCACAF Gold Cup final, in Houston, Texas",
+   "cats": [
+    "2025 CONCACAF Gold Cup final",
+    "Malik Tillman"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillman2025concacafgoldcup03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1366 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.28,
+     "sharp": 112,
+     "quality": null,
+     "lum": 123,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.6064338684082031,
+     "y": 0.14367596805095673,
+     "w": 0.11103469133377075,
+     "h": 0.07400710880756378,
+     "conf": 0.8487067222595215
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Malik Tillman Australia v USA 19 June 2026-66.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman_Australia_v_USA_19_June_2026-66.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Malik_Tillman_Australia_v_USA_19_June_2026-66.jpg/500px-Malik_Tillman_Australia_v_USA_19_June_2026-66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Malik_Tillman_Australia_v_USA_19_June_2026-66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:31:30",
+   "object": "Malik Tillman Australia v USA 19 June 2026-66",
+   "desc": "Malik Tillman during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Malik Tillman",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillmanaustraliavusa19june202666",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.036,
+     "sharp": 1126,
+     "quality": null,
+     "lum": 168,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 205
+    },
+    "face": {
+     "x": 0.26273077726364136,
+     "y": 0.16669419407844543,
+     "w": 0.4097898006439209,
+     "h": 0.27319613099098206,
+     "conf": 0.8530067205429077
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9757,
+     "side": 3252,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 91,
+    "rank": 1
+   }
+  },
+  {
+   "order": 10,
+   "file": "Malik Tillman Belgium v USA 6 July 2026-121.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman_Belgium_v_USA_6_July_2026-121.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Malik_Tillman_Belgium_v_USA_6_July_2026-121.jpg/500px-Malik_Tillman_Belgium_v_USA_6_July_2026-121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Malik_Tillman_Belgium_v_USA_6_July_2026-121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 20:34:05",
+   "object": "Malik Tillman Belgium v USA 6 July 2026-121",
+   "desc": "Malik Tillman during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Malik Tillman",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillmanbelgiumvusa6july2026121",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.257,
+     "sharp": 207,
+     "quality": null,
+     "lum": 103,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.43888089060783386,
+     "y": 0.13781991600990295,
+     "w": 0.10039827227592468,
+     "h": 0.15076470375061035,
+     "conf": 0.8954516649246216
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Malik Tillman Australia v USA 19 June 2026-152.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malik_Tillman_Australia_v_USA_19_June_2026-152.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Malik_Tillman_Australia_v_USA_19_June_2026-152.jpg/500px-Malik_Tillman_Australia_v_USA_19_June_2026-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Malik_Tillman_Australia_v_USA_19_June_2026-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 15:18:00",
+   "object": "Malik Tillman Australia v USA 19 June 2026-152",
+   "desc": "Malik Tillman during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Malik Tillman",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malik Tillman"
+    ]
+   ],
+   "photoKey": "maliktillmanaustraliavusa19june2026152",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malik Tillman\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-03T23:45:26.735Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:16:00.388Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 11,
+  "pass": 1,
+  "clean": 1,
+  "best": "Malik Tillman Australia v USA 19 June 2026-66.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:32.166Z"
+ }
+}

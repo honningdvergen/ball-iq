@@ -1,0 +1,205 @@
+{
+ "id": "Q114085673",
+ "name": "Marc Casadó",
+ "era": "playing now",
+ "rank": 4071,
+ "category": "Marc Casadó",
+ "categoriesOnRecord": [
+  "Marc Casadó"
+ ],
+ "p18": [
+  "Marc Casadó, durant la gira de pretemporada a EUA. (05-08-2024) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marc Casadó"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "D'esquerra a dreta, Julián Araujo i Marc Casadó, jugadors del FCBarcelona durant la gira de pretemporada a EUA. (05-08-2024).jpg",
+   "another player's whole name",
+   "julian araujo"
+  ]
+ ],
+ "doubts": [
+  [
+   "Marc Casadó, durant la gira de pretemporada a EUA. (05-08-2024) (cropped).jpg",
+   "its text names another player",
+   "\"julian araujo\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Esapana-inglaterra-20 (48899953796).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Esapana-inglaterra-20_(48899953796).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Esapana-inglaterra-20_%2848899953796%29.jpg/500px-Esapana-inglaterra-20_%2848899953796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Esapana-inglaterra-20_%2848899953796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pedro Semitiel from Cehegín, España",
+   "date": "2019-10-14 12:44",
+   "object": "Esapana-inglaterra-20 (48899953796)",
+   "desc": "esapana-inglaterra-20. Marc Casado. Charlie Patino",
+   "cats": [
+    "Charlie Patino",
+    "Marc Casadó",
+    "Spain U17 v England U17, 14 October 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Casadó"
+    ]
+   ],
+   "photoKey": "esapanainglaterra2048899953796",
+   "photoNumber": "48899953796",
+   "passed": [
+    "in his own category \"Marc Casadó\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:42:44.556Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:11:52.319Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marc casado\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:11:34.919Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:18.448Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 3,
+   "also in another person's category": 2,
+   "dated outside his playing years ±1": 1,
+   "face: smallFace, wide": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:51:26.237Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "below the top level (turn, tilt, sharpness or face size)": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:28:21.364Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q114085673 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:32:14.806Z"
+ }
+}

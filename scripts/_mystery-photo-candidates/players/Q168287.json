@@ -1,0 +1,377 @@
+{
+ "id": "Q168287",
+ "name": "Christian Panucci",
+ "era": "everyone else",
+ "rank": 954,
+ "category": "Christian Panucci",
+ "categoriesOnRecord": [
+  "Christian Panucci"
+ ],
+ "p18": [
+  "Christian Panucci 2012.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christian Panucci"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Dida, Christian Panucci, Cristian Zaccardo, Serginho visits National Olympic Commitee of Uzbekistan.jpg",
+   "another player's whole name",
+   "cristian zaccardo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Christian Panucci 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Panucci_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Christian_Panucci_2012.jpg/500px-Christian_Panucci_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 476,
+    "original": false
+   },
+   "original": {
+    "w": 763,
+    "h": 726,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Christian_Panucci_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Садовников Дмитрий",
+   "date": "2012-10-16",
+   "object": "Christian Panucci 2012",
+   "desc": "Christian Panucci working as an assistant coach for the Russia national football team before the 2014 FIFA World Cup qualifier against Azerbaijan in Moscow in 2012.",
+   "cats": [
+    "Christian Panucci"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Christian Panucci"
+    ]
+   ],
+   "photoKey": "christianpanucci2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "763 x 726: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 15,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.141,
+     "sharp": 2088,
+     "quality": null,
+     "lum": 145,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.323641300201416,
+     "y": 0.1490219682455063,
+     "w": 0.2364543080329895,
+     "h": 0.24838624894618988,
+     "conf": 0.8526854515075684
+    },
+    "crop": {
+     "x": 0.1301,
+     "y": 0,
+     "s": 0.563,
+     "side": 430,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Christian Panucci - Alassio.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Christian_Panucci_-_Alassio.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Christian_Panucci_-_Alassio.JPG/500px-Christian_Panucci_-_Alassio.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Christian_Panucci_-_Alassio.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mystère Martin",
+   "date": "Taken on 29 December 2008",
+   "object": "Christian Panucci - Alassio",
+   "desc": "Una piastrella del Muretto di Alassio autografata da Christian Panucci",
+   "cats": [
+    "Christian Panucci",
+    "December 2008 in Liguria",
+    "Decorated tiles of the Muretto di Alassio",
+    "Signatures of sportspeople from Italy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Panucci"
+    ]
+   ],
+   "photoKey": "christianpanuccialassio",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Panucci\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "2048 x 1536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Panuccochristian.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Panuccochristian.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Panuccochristian.jpg/500px-Panuccochristian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 773,
+    "original": false
+   },
+   "original": {
+    "w": 843,
+    "h": 1304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Panuccochristian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Andrea Papaccio",
+   "date": "2020-12-21 22:40:51",
+   "object": "Panuccochristian",
+   "desc": "Christian Panucci ai tempi della Ternana",
+   "cats": [
+    "Christian Panucci",
+    "History of Ternana Calcio",
+    "Men with arm tattoos",
+    "Men with beards smiling"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Panucci"
+    ]
+   ],
+   "photoKey": "panuccochristian",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Panucci\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "843 x 1304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 7473,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 189
+    },
+    "face": {
+     "x": 0.5475793480873108,
+     "y": 0.18058210611343384,
+     "w": 0.3773685097694397,
+     "h": 0.24408799409866333,
+     "conf": 0.9401500225067139
+    },
+    "crop": {
+     "x": 0.1015,
+     "y": 0,
+     "s": 0.8985,
+     "side": 757,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Jersey of Christian Panucci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jersey_of_Christian_Panucci.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Jersey_of_Christian_Panucci.jpg/500px-Jersey_of_Christian_Panucci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 2322,
+    "h": 4128,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Jersey_of_Christian_Panucci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Дмитрий Кошелев",
+   "date": "2018-09-08 14:41:31",
+   "object": "Jersey of Christian Panucci",
+   "desc": "Футболка Кристиана Пануччи в музее Сан-Сиро.",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Christian Panucci",
+    "Number 2 on association football kits",
+    "San Siro museum - Interior"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christian Panucci"
+    ]
+   ],
+   "photoKey": "jerseyofchristianpanucci",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christian Panucci\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2322 x 4128: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:06:16.052Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:50:15.077Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Christian Panucci 2012.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q168287 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:50:34.799Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:55.868Z"
+ }
+}

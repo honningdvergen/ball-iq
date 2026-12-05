@@ -1,0 +1,162 @@
+{
+ "id": "Q118472572",
+ "name": "Marc Guiu Paz",
+ "era": "playing now",
+ "rank": 4700,
+ "category": "Marc Guiu",
+ "categoriesOnRecord": [
+  "Marc Guiu"
+ ],
+ "p18": [
+  "Marc Guiu FIFA Club World Cup final extraction.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marc Guiu"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "AH100487 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "AH100502 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea FC with Donald Trump at the 2025 FIFA Club World Cup final.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Enzo maresca chelsea gent 2024 (extracted).jpg",
+   "another player's whole name",
+   "enzo maresca"
+  ],
+  [
+   "Enzo maresca chelsea gent 2024.jpg",
+   "another player's whole name",
+   "enzo maresca"
+  ],
+  [
+   "F20250713AH-3815 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Iniesta 3-2.jpg",
+   "another player's last name",
+   "iniesta"
+  ],
+  [
+   "Iniesta 3.jpg",
+   "another player's last name",
+   "iniesta"
+  ],
+  [
+   "P20250713DT-1173 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1176 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1183 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1199 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:49:43.978Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:26:51.520Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marc guiu paz\" filetype:bitmap filew:>499",
+   "\"marc guiu\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:19:18.318Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:47.923Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q118472572 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:54:32.315Z"
+ }
+}

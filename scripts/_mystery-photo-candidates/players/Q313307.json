@@ -1,0 +1,490 @@
+{
+ "id": "Q313307",
+ "name": "Jean Beausejour",
+ "era": "stopped in 2015 or later",
+ "rank": 1542,
+ "category": "Jean Beausejour",
+ "categoriesOnRecord": [
+  "Jean Beausejour"
+ ],
+ "p18": [
+  "Jean Beausejour 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jean Beausejour"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Bachelet y la Selección Nacional de Fútbol con Copa América Centenario (28002464542).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "INDEPENDIENTE vs COLO COLO (12) cropped.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "INDEPENDIENTE vs COLO COLO (2) cropped.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Universidad de Chile - Colo-Colo, 2018-04-15 - Felipe Campos y Jean Beausejour.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jean Beausejour (10888029965).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Adam Lallana in 2013\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jean Beausejour 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jean_Beausejour_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Jean_Beausejour_2018.jpg/500px-Jean_Beausejour_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 617,
+    "original": false
+   },
+   "original": {
+    "w": 1274,
+    "h": 1571,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Jean_Beausejour_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Carlos Figueroa",
+   "date": "2018-04-15 11:05:43",
+   "object": "Jean Beausejour 2018",
+   "desc": "Universidad de Chile v Colo-Colo, Estadio Nacional, Santiago, Chile.",
+   "cats": [
+    "Jean Beausejour",
+    "Universidad de Chile v Colo-Colo, 15 April 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jean Beausejour"
+    ]
+   ],
+   "photoKey": "jeanbeausejour2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1274 x 1571: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.324,
+     "sharp": 651,
+     "quality": null,
+     "lum": 74,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.20634609460830688,
+     "y": 0.1281552016735077,
+     "w": 0.24175593256950378,
+     "h": 0.19591477513313293,
+     "conf": 0.6351814866065979
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Sebastián Piñera - Jean Beausejour.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebasti%C3%A1n_Pi%C3%B1era_-_Jean_Beausejour.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sebasti%C3%A1n_Pi%C3%B1era_-_Jean_Beausejour.jpg/500px-Sebasti%C3%A1n_Pi%C3%B1era_-_Jean_Beausejour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 344,
+    "original": false
+   },
+   "original": {
+    "w": 1606,
+    "h": 1104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sebasti%C3%A1n_Pi%C3%B1era_-_Jean_Beausejour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gobierno de Chile",
+   "date": "2010-10-19 07:33",
+   "object": "Sebastián Piñera - Jean Beausejour",
+   "desc": "El Presidente de Chile Sebastián Piñera junto al futbolista chileno Jean Beausejour, en la Visita al Parque Olímpico de Londres.",
+   "cats": [
+    "Jean Beausejour",
+    "Sebastián Piñera in 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean Beausejour"
+    ]
+   ],
+   "photoKey": "sebastianpinerajeanbeausejour",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean Beausejour\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1606 x 1104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Universidad de Chile - Colo-Colo, 2018-04-15 - Jean Beausejour.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Universidad_de_Chile_-_Colo-Colo,_2018-04-15_-_Jean_Beausejour.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Universidad_de_Chile_-_Colo-Colo%2C_2018-04-15_-_Jean_Beausejour.jpg/500px-Universidad_de_Chile_-_Colo-Colo%2C_2018-04-15_-_Jean_Beausejour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 531,
+    "original": false
+   },
+   "original": {
+    "w": 3305,
+    "h": 3508,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Universidad_de_Chile_-_Colo-Colo%2C_2018-04-15_-_Jean_Beausejour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Carlos Figueroa",
+   "date": "2018-04-15 11:05:43",
+   "object": "Universidad de Chile - Colo-Colo, 2018-04-15 - Jean Beausejour",
+   "desc": "Universidad de Chile v Colo-Colo, Estadio Nacional, Santiago, Chile.",
+   "cats": [
+    "Jean Beausejour",
+    "Universidad de Chile v Colo-Colo, 15 April 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean Beausejour"
+    ]
+   ],
+   "photoKey": "universidaddechilecolocolo20180415jeanbeausejour",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean Beausejour\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3305 x 3508: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.258,
+     "sharp": 90,
+     "quality": null,
+     "lum": 88,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 44
+    },
+    "face": {
+     "x": 0.37885597348213196,
+     "y": 0.09994588792324066,
+     "w": 0.08736279606819153,
+     "h": 0.08220931887626648,
+     "conf": 0.7758495807647705
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Universidad de Chile - Deportes Antofagasta, 2018-03-04 - Jean Beausejour - 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Universidad_de_Chile_-_Deportes_Antofagasta,_2018-03-04_-_Jean_Beausejour_-_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Universidad_de_Chile_-_Deportes_Antofagasta%2C_2018-03-04_-_Jean_Beausejour_-_01.jpg/500px-Universidad_de_Chile_-_Deportes_Antofagasta%2C_2018-03-04_-_Jean_Beausejour_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 512,
+    "original": false
+   },
+   "original": {
+    "w": 3906,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Universidad_de_Chile_-_Deportes_Antofagasta%2C_2018-03-04_-_Jean_Beausejour_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Carlos Figueroa",
+   "date": "2018-03-04 18:53:18",
+   "object": "Universidad de Chile - Deportes Antofagasta, 2018-03-04 - Jean Beausejour - 01",
+   "desc": "Jean Beausejour , Universidad de Chile v Deportes Antofagasta, Estadio Nacional, Santiago, Chile.",
+   "cats": [
+    "Jean Beausejour",
+    "Universidad de Chile v Deportes Antofagasta, 4 March 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean Beausejour"
+    ]
+   ],
+   "photoKey": "universidaddechiledeportesantofagasta20180304jeanbeausejour01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean Beausejour\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3906 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.25,
+     "sharp": 108,
+     "quality": null,
+     "lum": 63,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.44593575596809387,
+     "y": 0.19136831164360046,
+     "w": 0.07816740870475769,
+     "h": 0.07636067271232605,
+     "conf": 0.8531937599182129
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Universidad de Chile - Deportes Antofagasta, 2018-03-04 - Jean Beausejour - 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Universidad_de_Chile_-_Deportes_Antofagasta,_2018-03-04_-_Jean_Beausejour_-_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Universidad_de_Chile_-_Deportes_Antofagasta%2C_2018-03-04_-_Jean_Beausejour_-_02.jpg/500px-Universidad_de_Chile_-_Deportes_Antofagasta%2C_2018-03-04_-_Jean_Beausejour_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 357,
+    "original": false
+   },
+   "original": {
+    "w": 5090,
+    "h": 3636,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Universidad_de_Chile_-_Deportes_Antofagasta%2C_2018-03-04_-_Jean_Beausejour_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Carlos Figueroa",
+   "date": "2018-03-04 19:05:44",
+   "object": "Universidad de Chile - Deportes Antofagasta, 2018-03-04 - Jean Beausejour - 02",
+   "desc": "Jean Beausejour , Universidad de Chile v Deportes Antofagasta, Estadio Nacional, Santiago, Chile.",
+   "cats": [
+    "Jean Beausejour",
+    "Universidad de Chile v Deportes Antofagasta, 4 March 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jean Beausejour"
+    ]
+   ],
+   "photoKey": "universidaddechiledeportesantofagasta20180304jeanbeausejour02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jean Beausejour\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5090 x 3636: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:34:22.710Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:07:36.008Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q313307 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:28:39.097Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jean beausejour\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 3,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:44:41.418Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:19.992Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 14,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:09:27.960Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:41.169Z"
+ }
+}

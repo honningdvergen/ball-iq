@@ -1,0 +1,523 @@
+{
+ "id": "Q314856",
+ "name": "Sandro Mazzola",
+ "era": "everyone else",
+ "rank": 1805,
+ "category": "Sandro Mazzola",
+ "categoriesOnRecord": [
+  "Sandro Mazzola"
+ ],
+ "p18": [
+  "Sandro Mazzola (Inter Milan 1971-1972).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's last name": 5,
+  "file name: another player's whole name": 1,
+  "not a picture": 1,
+  "art, by its name": 1,
+  "a scene, by its name": 1,
+  "licence or author": 13,
+  "art, by its text or categories": 1,
+  "a relative": 1,
+  "its text names another player": 5,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sandro Mazzola"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "AC Torino (1940s) - Sandro & Valentino Mazzola.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "1960–61 Serie A - Juventus v Inter Milan - Mazzola contrasts with Sarti.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Italia-Brasile - Pelé + Sandro Mazzola.jpg",
+   "another player's last name",
+   "pele"
+  ],
+  [
+   "Italy v Soviet Union (Milan, 1966) - Mazzola, Facchetti, Juliano.jpg",
+   "another player's last name",
+   "facchetti"
+  ],
+  [
+   "Italy v Luxembourg (Genoa, 1973) - Mazzola and Rivera.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nazionale di calcio dell'Italia - Sandro Mazzola + Gianni Rivera.jpg",
+   "another player's whole name",
+   "gianni rivera"
+  ],
+  [
+   "1973–74 Inter Milan - Sandro Mazzola and Helenio Herrera.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Italy Team (Coverciano, 1974) - S. Mazzola, F. Valcareggi, F. Capello.jpg",
+   "another player's last name",
+   "valcareggi"
+  ],
+  [
+   "Alessandro Mazzola 2008.jpg",
+   "another player's last name",
+   "alessandro"
+  ],
+  [
+   "Inter anni '60, Sandro e Ferruccio Mazzola.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Jerseys of Facchetti & Mazzola.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mazzola Rivera 1971 San Siro.jpg",
+   "another player's last name",
+   "rivera"
+  ],
+  [
+   "Pietro Nicolosi a destra con Concetto Lo Bello.jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "doubts": [
+  [
+   "Valentino Sandro Mazzola.jpg",
+   "a relative",
+   "\"figlio\""
+  ],
+  [
+   "Football Club Internazionale 1963-64.jpg",
+   "its text names another player",
+   "\"jair da costa\""
+  ],
+  [
+   "Italy Team - Rome, 1965.jpg",
+   "its text names another player",
+   "\"sandro salvadore\""
+  ],
+  [
+   "Italy Team at Coverciano, 1969.jpg",
+   "its text names another player",
+   "\"ernesto castano\""
+  ],
+  [
+   "Milan — Inter 0-1 1969-1970 serie A (cropped).jpg",
+   "its text names another player",
+   "\"giovanni trapattoni\""
+  ],
+  [
+   "Milan — Inter 0-1 1969-1970 serie A.jpg",
+   "its text names another player",
+   "\"giovanni trapattoni\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sandro mazzola inter (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandro_mazzola_inter_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Sandro_mazzola_inter_%28cropped%29.jpg/500px-Sandro_mazzola_inter_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 701,
+    "h": 991,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Sandro_mazzola_inter_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "The original uploader was Snake90 at Italian Wikipedia .",
+   "date": "5 April 2009 (original upload date)",
+   "object": "Sandro mazzola inter (cropped)",
+   "desc": "Mazzola con l'Inter. Licensing Mazzola, Sandro Categoria:Immagini di Sandro Mazzola",
+   "cats": [
+    "History of FC Internazionale Milano",
+    "Sandro Mazzola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Mazzola"
+    ]
+   ],
+   "photoKey": "sandromazzolainter",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Mazzola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "701 x 991: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.3,
+     "sharp": 490,
+     "quality": null,
+     "lum": 124,
+     "pitch": -11,
+     "faces": 1,
+     "facePx": 146
+    },
+    "face": {
+     "x": 0.17791327834129333,
+     "y": 0.1831388920545578,
+     "w": 0.2926667034626007,
+     "h": 0.2069801241159439,
+     "conf": 0.840435266494751
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Sandro mazzola inter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandro_mazzola_inter.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sandro_mazzola_inter.jpg/500px-Sandro_mazzola_inter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 669,
+    "original": false
+   },
+   "original": {
+    "w": 956,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Sandro_mazzola_inter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "The original uploader was Snake90 at Italian Wikipedia .",
+   "date": "5 April 2009 (original upload date)",
+   "object": "Sandro mazzola inter",
+   "desc": "Mazzola con l'Inter. Licensing Mazzola, Sandro Categoria:Immagini di Sandro Mazzola",
+   "cats": [
+    "History of FC Internazionale Milano",
+    "Sandro Mazzola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Mazzola"
+    ]
+   ],
+   "photoKey": "sandromazzolainter",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Mazzola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "956 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.307,
+     "sharp": 410,
+     "quality": null,
+     "lum": 139,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.2553761601448059,
+     "y": 0.2505253553390503,
+     "w": 0.19738203287124634,
+     "h": 0.14752459526062012,
+     "conf": 0.7977562546730042
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "66-67 Venezia-Inter 3-2 Gol di Mazzola.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:66-67_Venezia-Inter_3-2_Gol_di_Mazzola.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/66-67_Venezia-Inter_3-2_Gol_di_Mazzola.jpg/500px-66-67_Venezia-Inter_3-2_Gol_di_Mazzola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 349,
+    "original": false
+   },
+   "original": {
+    "w": 8525,
+    "h": 5951,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/66-67_Venezia-Inter_3-2_Gol_di_Mazzola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Upload: Marquitodx",
+   "date": "1967-04-16",
+   "object": "66-67 Venezia-Inter 3-2 Gol di Mazzola",
+   "desc": "Venezia (Italia), stadio Pierluigi Penzo, 16 aprile 1967. A.C. Venezia v F.C. Internazionale 2-3, 28ª giornata del campionato italiano di Serie A 1966-67: l'interista Sandro Mazzola batte il portiere veneziano Giovanni Bubacco e sblocca il risultato al 3' di gioco.",
+   "cats": [
+    "1967 in Venice",
+    "4 males in football",
+    "April 1967 Italy photographs",
+    "Association football in Italy in 1967",
+    "Association football scoring",
+    "Black and white group photographs of men",
+    "Black and white photographs of Italy in the 1960s",
+    "Black and white photographs of association football",
+    "Giovanni Bubacco",
+    "Historical photographs of association football goals",
+    "History of FC Internazionale Milano",
+    "History of Venezia FC",
+    "Matches of FC Internazionale Milano in 1967",
+    "Matches of Venezia FC",
+    "Number 4 on association football kits",
+    "Sandro Mazzola",
+    "Serie A 1966-1967",
+    "Serie A matches in 1967",
+    "Sportspeople from Italy in 1967",
+    "Stadio Pierluigi Penzo",
+    "Telstar like footballs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Mazzola"
+    ]
+   ],
+   "photoKey": "6667veneziainter32goldimazzola",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Mazzola\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1967, after he was 15",
+    "8525 x 5951: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Inter Milan traint in Olympisch Stadion sterspeler Mazzola in actie, Bestanddeelnr 927-5645.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Milan_traint_in_Olympisch_Stadion_sterspeler_Mazzola_in_actie,_Bestanddeelnr_927-5645.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Inter_Milan_traint_in_Olympisch_Stadion_sterspeler_Mazzola_in_actie%2C_Bestanddeelnr_927-5645.jpg/500px-Inter_Milan_traint_in_Olympisch_Stadion_sterspeler_Mazzola_in_actie%2C_Bestanddeelnr_927-5645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3654,
+    "h": 2449,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Inter_Milan_traint_in_Olympisch_Stadion_sterspeler_Mazzola_in_actie%2C_Bestanddeelnr_927-5645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1974-11-05",
+   "object": "Inter Milan traint in Olympisch Stadion sterspeler Mazzola in actie, Bestanddeelnr 927-5645",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Inter Milan traint in Olympisch Stadion ; sterspeler Mazzola in actie Datum : 5 november 1974 Trefwoorden : sport, trainingen, voetbal Persoonsnaam : Inter Milan Instellingsnaam : Olympisch Stadion Fotograaf : Bogaerts, Rob / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 927-5645",
+   "cats": [
+    "Photographs by Rob Bogaerts in Amsterdam (1974)",
+    "Sandro Mazzola"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermilantraintinolympischstadionsterspelermazzolainactiebestanddeelnr9275645",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1974, after he was 15",
+    "3654 x 2449: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:49:15.021Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q314856 filetype:bitmap filew:>499",
+  "found": 33,
+  "removed": {
+   "it depicts another player too": 7,
+   "already in his list, or already set aside there": 18,
+   "not a picture": 1,
+   "a scene, by its name": 1,
+   "art, by its text or categories": 1,
+   "licence or author": 4
+  },
+  "added": 1,
+  "at": "2026-12-04T22:47:46.110Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:36:52.228Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sandro mazzola\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 21,
+   "a scene, by its name": 2,
+   "not a picture": 1,
+   "file name: another player's whole name": 1,
+   "licence or author": 13,
+   "outside his category: his whole name not in its file name or title": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:07:20.691Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:48.202Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 42,
+  "removed": {
+   "already in his lists": 23,
+   "not a picture": 1,
+   "art, by its name": 1,
+   "a scene, by its name": 1,
+   "licence or author": 13,
+   "also in another person's category": 1,
+   "description: another player's last name": 1,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:18:24.049Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 5,
+  "removed": {
+   "his whole name is not in its file name": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:40:03.249Z"
+ }
+}

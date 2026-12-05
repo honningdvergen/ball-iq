@@ -1,0 +1,195 @@
+{
+ "id": "Q64005114",
+ "name": "João Pedro",
+ "era": "playing now",
+ "rank": 3077,
+ "category": "João Pedro Junqueira de Jesus",
+ "categoriesOnRecord": [
+  "João Pedro Junqueira de Jesus"
+ ],
+ "p18": [
+  "João Pedro, 2025 FIFA Club World Cup final (54654843615).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "João Pedro Junqueira de Jesus"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "F20250713AH-3842 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1173 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1176 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1202 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1204 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1236 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:40:54.449Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:44:48.361Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "João Pedro 11 PFC Cherno More 20250731 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"João Pedro (footballer, born April 2000)\")"
+  ],
+  [
+   "João Pedro 11 PFC Cherno More 20250731 (3).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"João Pedro (footballer, born April 2000)\")"
+  ],
+  [
+   "João Pedro 11 PFC Cherno More 20250731 (1).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"João Pedro (footballer, born April 2000)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joao pedro\" filetype:bitmap filew:>499",
+   "\"joao pedro junqueira de jesus\" filetype:bitmap filew:>499"
+  ],
+  "found": 204,
+  "removed": {
+   "file name: another player's last name": 57,
+   "file name: a joining word": 22,
+   "file name: another player's whole name": 2,
+   "a scene, by its name": 2,
+   "art, by its name": 1,
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 95,
+   "outside his category: no date, or a date outside his playing years": 3,
+   "art, by its text or categories": 8,
+   "under 400 px, or very wide": 4,
+   "a scene, by its text": 1,
+   "also in another person's category": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T05:59:08.898Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:43.501Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 6,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:50:39.554Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "face: more than one face": 2,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:26:39.414Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q64005114 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:23:00.555Z"
+ }
+}

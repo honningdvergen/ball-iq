@@ -1,0 +1,127 @@
+{
+ "id": "Q22237703",
+ "name": "Gianluca Scamacca",
+ "era": "playing now",
+ "rank": 2851,
+ "category": "Gianluca Scamacca",
+ "categoriesOnRecord": [
+  "Gianluca Scamacca"
+ ],
+ "p18": [
+  "Scamacca (cropped).jpeg"
+ ],
+ "removed": {
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gianluca Scamacca"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "doubts": [
+  [
+   "Scamacca (cropped).jpeg",
+   "description: another player's last name",
+   "villa"
+  ],
+  [
+   "Scamacca.jpeg",
+   "description: another player's last name",
+   "villa"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:27:42.833Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:18:49.890Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gianluca scamacca\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:53:07.580Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:59.731Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:37:30.204Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q22237703 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:08:23.230Z"
+ }
+}

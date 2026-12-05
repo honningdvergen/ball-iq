@@ -1,0 +1,1944 @@
+{
+ "id": "Q2476368",
+ "name": "Harry Wilson",
+ "era": "playing now",
+ "rank": 3444,
+ "category": "Harry Wilson (footballer, born 1997)",
+ "categoriesOnRecord": [
+  "Harry Wilson (footballer, born 1997)"
+ ],
+ "p18": [
+  "Harry Wilson 2020.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 16,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "also in another person's category": 1,
+  "a scene, by its text": 2,
+  "his whole name is not in its name or description": 45
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "files": 93,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 93,
+ "someoneElse": [
+  [
+   "Benjamin Lecomte, Josh King, Sander Berge and Harry Wilson 01112025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dan Burn and Harry Wilson 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Burnley on 23 December 2023 (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Harry Wilson and Neco Williams 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harry Wilson, Kenny Tete and Callum Hudson-Odoi 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harry Wilson, Timothy Castagne, Joachim Andersen, Antonee Robinson and Calvin Bassey 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joachim Andersen and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joachim Andersen, Tom Cairney and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jonathan Williams 2022 FIFA World Cup (cropped).jpg",
+   "another player's last name",
+   "williams"
+  ],
+  [
+   "Neco Williams and Harry Wilson 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Raúl Jiménez, Emile Smith Rowe and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sander Berge, Harry Wilson and Josh King 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Saša Lukić and Harry Wilson 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Timothy Castagne and Harry Wilson 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Virgil van Dijk, Curtis Jones and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Harry Wilson 2023.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Pau Torres\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Harry Wilson 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Harry_Wilson_2018_%28cropped%29.jpg/500px-Harry_Wilson_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 740,
+    "original": false
+   },
+   "original": {
+    "w": 2159,
+    "h": 3197,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Harry_Wilson_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dom fellowes from UK",
+   "date": "2018-04-10 22:02",
+   "object": "Harry Wilson 2018 (cropped)",
+   "desc": "Harry Wilson",
+   "cats": [
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2159 x 3197: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 54,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.432,
+     "sharp": 75,
+     "quality": null,
+     "lum": 123,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.5131827592849731,
+     "y": 0.14333848655223846,
+     "w": 0.17530518770217896,
+     "h": 0.11841745674610138,
+     "conf": 0.7550350427627563
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Harry Wilson 01112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_01112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Harry_Wilson_01112025_%281%29.jpg/500px-Harry_Wilson_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 1547,
+    "h": 2224,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Harry_Wilson_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 13:31:22",
+   "object": "Harry Wilson 01112025 (1)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson011120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1547 x 2224: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.173,
+     "sharp": 359,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.2813662588596344,
+     "y": 0.14810605347156525,
+     "w": 0.2476160228252411,
+     "h": 0.17220307886600494,
+     "conf": 0.8840277194976807
+    },
+    "crop": {
+     "x": 0.061,
+     "y": 0.0076,
+     "s": 0.5896,
+     "side": 912,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Harry Wilson 01112025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_01112025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Harry_Wilson_01112025_%283%29.jpg/500px-Harry_Wilson_01112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 1878,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Harry_Wilson_01112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 16:08:20",
+   "object": "Harry Wilson 01112025 (3)",
+   "desc": "Harry Wilson about to return to the pitch as the second-half about to start between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson011120253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1878 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 28,
+     "quality": null,
+     "lum": 105,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.1574639528989792,
+     "y": 0.3659137487411499,
+     "w": 0.12825347483158112,
+     "h": 0.09293660521507263,
+     "conf": 0.7613791823387146
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Harry Wilson 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Harry_Wilson_04012026_%281%29.jpg/500px-Harry_Wilson_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 729,
+    "original": false
+   },
+   "original": {
+    "w": 1205,
+    "h": 1757,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Harry_Wilson_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:34:56",
+   "object": "Harry Wilson 04012026 (1)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1205 x 1757: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Harry Wilson 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Harry_Wilson_04012026_%282%29.jpg/500px-Harry_Wilson_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 1263,
+    "h": 1676,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Harry_Wilson_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:34:56",
+   "object": "Harry Wilson 04012026 (2)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1263 x 1676: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 61,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.605,
+     "sharp": 211,
+     "quality": null,
+     "lum": 137,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 177
+    },
+    "face": {
+     "x": 0.6038823127746582,
+     "y": 0.3278271555900574,
+     "w": 0.3546184301376343,
+     "h": 0.26735812425613403,
+     "conf": 0.7628421783447266
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Harry Wilson 04012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_04012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Harry_Wilson_04012026_%283%29.jpg/500px-Harry_Wilson_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 673,
+    "original": false
+   },
+   "original": {
+    "w": 2237,
+    "h": 3010,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Harry_Wilson_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:35:11",
+   "object": "Harry Wilson 04012026 (3)",
+   "desc": "Harry Wilson training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson040120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2237 x 3010: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -8,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 954,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 123
+    },
+    "face": {
+     "x": 0.3794880211353302,
+     "y": 0.14268800616264343,
+     "w": 0.24583837389945984,
+     "h": 0.18268227577209473,
+     "conf": 0.9179075360298157
+    },
+    "crop": {
+     "x": 0.2263,
+     "y": 0,
+     "s": 0.5853,
+     "side": 1309,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 1
+   }
+  },
+  {
+   "order": 7,
+   "file": "Harry Wilson 09052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_09052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Harry_Wilson_09052026_%282%29.jpg/500px-Harry_Wilson_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 637,
+    "original": false
+   },
+   "original": {
+    "w": 3053,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Harry_Wilson_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:09:39",
+   "object": "Harry Wilson 09052026 (2)",
+   "desc": "Harry Wilson during the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson090520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3053 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 17,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.146,
+     "sharp": 153,
+     "quality": null,
+     "lum": 92,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.31820017099380493,
+     "y": 0.08961649984121323,
+     "w": 0.15737879276275635,
+     "h": 0.12354286760091782,
+     "conf": 0.7860540151596069
+    },
+    "crop": {
+     "x": 0.1859,
+     "y": 0,
+     "s": 0.3747,
+     "side": 1144,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 2
+   }
+  },
+  {
+   "order": 8,
+   "file": "Harry Wilson 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Harry_Wilson_13092025_%281%29.jpg/500px-Harry_Wilson_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 495,
+    "original": false
+   },
+   "original": {
+    "w": 2617,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Harry_Wilson_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:31:34",
+   "object": "Harry Wilson 13092025 (1)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2617 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": 19,
+     "eyes": 2,
+     "noseOffset": 0.258,
+     "sharp": 259,
+     "quality": null,
+     "lum": 99,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.4291094243526459,
+     "y": 0.28773561120033264,
+     "w": 0.2106400430202484,
+     "h": 0.21278789639472961,
+     "conf": 0.7306364178657532
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Harry Wilson 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Harry_Wilson_13092025_%282%29.jpg/500px-Harry_Wilson_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 514,
+    "original": false
+   },
+   "original": {
+    "w": 2519,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Harry_Wilson_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:31:35",
+   "object": "Harry Wilson 13092025 (2)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2519 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 53,
+     "roll": 21,
+     "eyes": 2,
+     "noseOffset": 0.508,
+     "sharp": 722,
+     "quality": null,
+     "lum": 88,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 120
+    },
+    "face": {
+     "x": 0.5750535130500793,
+     "y": 0.4246387481689453,
+     "w": 0.2403404712677002,
+     "h": 0.23378372192382812,
+     "conf": 0.8326926827430725
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Harry Wilson 13092025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_13092025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Harry_Wilson_13092025_%283%29.jpg/500px-Harry_Wilson_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 844,
+    "original": false
+   },
+   "original": {
+    "w": 1202,
+    "h": 2029,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Harry_Wilson_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:45:16",
+   "object": "Harry Wilson 13092025 (3)",
+   "desc": "Harry Wilson training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson130920253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1202 x 2029: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 210,
+     "quality": null,
+     "lum": 128,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.6200077533721924,
+     "y": 0.08552467823028564,
+     "w": 0.15616631507873535,
+     "h": 0.09250988066196442,
+     "conf": 0.818252682685852
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Harry Wilson 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Harry_Wilson_20042025_%281%29.jpg/500px-Harry_Wilson_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 491,
+    "original": false
+   },
+   "original": {
+    "w": 1875,
+    "h": 1842,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Harry_Wilson_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:29:20",
+   "object": "Harry Wilson 20042025 (1)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1875 x 1842: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 399,
+     "quality": null,
+     "lum": 119,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 87
+    },
+    "face": {
+     "x": 0.6156617403030396,
+     "y": 0.22061660885810852,
+     "w": 0.17329227924346924,
+     "h": 0.17646756768226624,
+     "conf": 0.793572187423706
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Harry Wilson 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Harry_Wilson_21032026_%281%29.jpg/500px-Harry_Wilson_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 2930,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Harry_Wilson_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 13:27:35",
+   "object": "Harry Wilson 21032026 (1)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2930 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.256,
+     "sharp": 632,
+     "quality": null,
+     "lum": 101,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.4848756194114685,
+     "y": 0.08398236334323883,
+     "w": 0.3713112473487854,
+     "h": 0.28002995252609253,
+     "conf": 0.7756563425064087
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Harry Wilson 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Harry_Wilson_24012026_%281%29.jpg/500px-Harry_Wilson_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1055,
+    "original": false
+   },
+   "original": {
+    "w": 1638,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Harry_Wilson_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:27:14",
+   "object": "Harry Wilson 24012026 (1)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1638 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.546,
+     "sharp": 651,
+     "quality": null,
+     "lum": 114,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.5344551205635071,
+     "y": 0.30493462085723877,
+     "w": 0.20908260345458984,
+     "h": 0.09910213947296143,
+     "conf": 0.6865153312683105
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Harry Wilson 24012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_24012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Harry_Wilson_24012026_%282%29.jpg/500px-Harry_Wilson_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 684,
+    "original": false
+   },
+   "original": {
+    "w": 2251,
+    "h": 3078,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Harry_Wilson_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:27:15",
+   "object": "Harry Wilson 24012026 (2)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson240120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2251 x 3078: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 61,
+     "roll": 31,
+     "eyes": 2,
+     "noseOffset": 0.602,
+     "sharp": 286,
+     "quality": null,
+     "lum": 87,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.5415194034576416,
+     "y": 0.291626900434494,
+     "w": 0.17249852418899536,
+     "h": 0.12610715627670288,
+     "conf": 0.7106142640113831
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Harry Wilson 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Harry_Wilson_24052026_%281%29.jpg/500px-Harry_Wilson_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 2761,
+    "h": 3575,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Harry_Wilson_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 17:37:05",
+   "object": "Harry Wilson 24052026 (1)",
+   "desc": "Harry Wilson about to get into position during the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2761 x 3575: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -49,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.441,
+     "sharp": 173,
+     "quality": null,
+     "lum": 129,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 177
+    },
+    "face": {
+     "x": 0.1913326531648636,
+     "y": 0.17821389436721802,
+     "w": 0.3541712760925293,
+     "h": 0.27368196845054626,
+     "conf": 0.8393687605857849
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Harry Wilson 29122024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_29122024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Harry_Wilson_29122024.jpg/500px-Harry_Wilson_29122024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1006,
+    "original": false
+   },
+   "original": {
+    "w": 1405,
+    "h": 2826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Harry_Wilson_29122024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:32:26",
+   "object": "Harry Wilson 29122024",
+   "desc": "Harry Wilson arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Harry Wilson (footballer, born 1997)",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson29122024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1405 x 2826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 58,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.527,
+     "sharp": 466,
+     "quality": null,
+     "lum": 98,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.416235089302063,
+     "y": 0.1456492394208908,
+     "w": 0.19105350971221924,
+     "h": 0.09495244920253754,
+     "conf": 0.8985896110534668
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Harry Wilson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Harry_Wilson.jpg/500px-Harry_Wilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 611,
+    "original": false
+   },
+   "original": {
+    "w": 2347,
+    "h": 2869,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Harry_Wilson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fleets",
+   "date": "2016-08-22 20:32:22",
+   "object": "Harry Wilson",
+   "desc": "Harry Wilson",
+   "cats": [
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2347 x 2869: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.084,
+     "sharp": 72,
+     "quality": null,
+     "lum": 151,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.4284015893936157,
+     "y": 0.0735345184803009,
+     "w": 0.10169291496276855,
+     "h": 0.0831974446773529,
+     "conf": 0.7586076855659485
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "Harry Wilson 01112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_01112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Harry_Wilson_01112025_%282%29.jpg/500px-Harry_Wilson_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Harry_Wilson_01112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 14:23:19",
+   "object": "Harry Wilson 01112025 (2)",
+   "desc": "Harry Wilson training prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson011120252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Harry Wilson 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Harry_Wilson_09052026_%281%29.jpg/500px-Harry_Wilson_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Harry_Wilson_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 13:30:19",
+   "object": "Harry Wilson 09052026 (1)",
+   "desc": "Harry Wilson arriving at Craven Cottage prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 100,
+     "quality": null,
+     "lum": 63,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.55925452709198,
+     "y": 0.2646210789680481,
+     "w": 0.1173933744430542,
+     "h": 0.15656882524490356,
+     "conf": 0.6549007296562195
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "Harry Wilson 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Harry_Wilson_2018.jpg/500px-Harry_Wilson_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Harry_Wilson_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dom fellowes from UK",
+   "date": "2018-04-10 22:02",
+   "object": "Harry Wilson 2018",
+   "desc": "Harry Wilson",
+   "cats": [
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4896 x 3672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.432,
+     "sharp": 19,
+     "quality": null,
+     "lum": 94,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.4760768711566925,
+     "y": 0.2540437579154968,
+     "w": 0.07946905493736267,
+     "h": 0.10594165325164795,
+     "conf": 0.867642879486084
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Harry Wilson 21032026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_21032026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Harry_Wilson_21032026_%282%29.jpg/500px-Harry_Wilson_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Harry_Wilson_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 15:45:42",
+   "object": "Harry Wilson 21032026 (2)",
+   "desc": "Harry Wilson leaving the pitch at a half-time match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson210320262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Harry Wilson 21032026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_21032026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Harry_Wilson_21032026_%283%29.jpg/500px-Harry_Wilson_21032026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Harry_Wilson_21032026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 16:36:41",
+   "object": "Harry Wilson 21032026 (3)",
+   "desc": "Harry Wilson looking on during the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson210320263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.286,
+     "sharp": 19,
+     "quality": null,
+     "lum": 107,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 38
+    },
+    "face": {
+     "x": 0.27337446808815,
+     "y": 0.39387136697769165,
+     "w": 0.07695043087005615,
+     "h": 0.1026187539100647,
+     "conf": 0.8445144891738892
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "Harry Wilson 21032026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_21032026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Harry_Wilson_21032026_%284%29.jpg/500px-Harry_Wilson_21032026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Harry_Wilson_21032026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 16:42:02",
+   "object": "Harry Wilson 21032026 (4)",
+   "desc": "Harry Wilson looking on during the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson210320264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.302,
+     "sharp": 23,
+     "quality": null,
+     "lum": 106,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.30463626980781555,
+     "y": 0.27529847621917725,
+     "w": 0.06926167011260986,
+     "h": 0.09235072135925293,
+     "conf": 0.791653573513031
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 24,
+   "file": "Harry Wilson 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Wilson_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Harry_Wilson_2014.jpg/500px-Harry_Wilson_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 968,
+    "h": 1392,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Harry_Wilson_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kaosz113",
+   "date": "2014-10-01",
+   "object": "Harry Wilson 2014",
+   "desc": "Liverpool and Wales winger Harry Wilson defends a free-kick in an UEFA Youth League group match between Basel U19s and Liverpool U19s at Campus FC Basel, 1st October 2014.",
+   "cats": [
+    "Harry Wilson (footballer, born 1997)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Wilson (footballer, born 1997)"
+    ]
+   ],
+   "photoKey": "harrywilson2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Wilson (footballer, born 1997)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "968 x 1392: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.382,
+     "sharp": 46,
+     "quality": null,
+     "lum": 113,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.351421982049942,
+     "y": 0.21137642860412598,
+     "w": 0.1282210350036621,
+     "h": 0.08914434909820557,
+     "conf": 0.7796841859817505
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 25,
+   "file": "Harry wilson 2021 youtube.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_wilson_2021_youtube.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Harry_wilson_2021_youtube.jpg/500px-Harry_wilson_2021_youtube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Harry_wilson_2021_youtube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Youtube",
+   "date": "2020-03-27",
+   "object": "Harry wilson 2021 youtube",
+   "desc": "Harry Wilson Quiz Youtube",
+   "cats": [],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "harrywilson2021youtube",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "700 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.251,
+     "sharp": 367,
+     "quality": null,
+     "lum": 87,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 170
+    },
+    "face": {
+     "x": 0.37449806928634644,
+     "y": 0.16513729095458984,
+     "w": 0.33936184644699097,
+     "h": 0.3392558693885803,
+     "conf": 0.8206387758255005
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 24,
+ "at": "2026-12-03T18:47:03.786Z",
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 1,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:55.013Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2476368 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "a scene, by its text": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:24:23.444Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:32:42.161Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 25,
+  "pass": 3,
+  "clean": 2,
+  "best": "Harry Wilson 04012026 (3).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

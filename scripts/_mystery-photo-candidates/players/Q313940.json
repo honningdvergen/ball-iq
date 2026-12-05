@@ -1,0 +1,179 @@
+{
+ "id": "Q313940",
+ "name": "Hong Myung-bo",
+ "era": "everyone else",
+ "rank": 1949,
+ "category": "Hong Myung-bo",
+ "categoriesOnRecord": [
+  "Hong Myung-bo"
+ ],
+ "p18": [
+  "Hong Myung-Bo.jpg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hong Myung-bo"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "2013.09.06 Korea Rep. vs Haiti (52).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Hong Myung-bo post-match press conference Jan 29 2014.JPG",
+   "another player's last name",
+   "press"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hong Myung-Bo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Myung-Bo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hong_Myung-Bo.jpg/500px-Hong_Myung-Bo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 787,
+    "original": false
+   },
+   "original": {
+    "w": 1304,
+    "h": 2052,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hong_Myung-Bo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Republic of Korea",
+   "date": "2013-01-04 10:07:32",
+   "object": "Hong Myung-Bo",
+   "desc": "Hong Myung-bo .",
+   "cats": [
+    "Hong Myung-bo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hong Myung-bo"
+    ]
+   ],
+   "photoKey": "hongmyungbo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1304 x 2052: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.017,
+     "sharp": 2730,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 130
+    },
+    "face": {
+     "x": 0.38327091932296753,
+     "y": 0.1424318552017212,
+     "w": 0.25931602716445923,
+     "h": 0.16476628184318542,
+     "conf": 0.8983974456787109
+    },
+    "crop": {
+     "x": 0.2007,
+     "y": 0.008,
+     "s": 0.6174,
+     "side": 805,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:02:35.694Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:00:19.934Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Hong Myung-Bo.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q313940 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:59:25.164Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:30.820Z"
+ }
+}

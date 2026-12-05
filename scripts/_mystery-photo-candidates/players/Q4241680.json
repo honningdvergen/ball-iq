@@ -1,0 +1,353 @@
+{
+ "id": "Q4241680",
+ "name": "Raphaël Guerreiro",
+ "era": "stopped in 2015 or later",
+ "rank": 911,
+ "category": "Raphaël Guerreiro",
+ "categoriesOnRecord": [
+  "Raphaël Guerreiro"
+ ],
+ "p18": [
+  "Raphaël Guerreiro (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "not a picture": 2,
+  "under 400 px, or very wide": 10,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Raphaël Guerreiro"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 35.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Giorgian de Arrascaeta WC2022.jpg",
+   "another player's whole name",
+   "giorgian de arrascaeta"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Raphaël Guerreiro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Guerreiro_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rapha%C3%ABl_Guerreiro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 402,
+    "h": 645,
+    "original": true
+   },
+   "original": {
+    "w": 402,
+    "h": 645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rapha%C3%ABl_Guerreiro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-15 22:09:53",
+   "object": "Raphaël Guerreiro (cropped)",
+   "desc": "Хет-трик Роналду приносит Португалии ничью в пиренейском дерби",
+   "cats": [
+    "2018 FIFA World Cup Match 4, Portugal v Spain",
+    "Raphaël Guerreiro"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Raphaël Guerreiro"
+    ]
+   ],
+   "photoKey": "raphaelguerreiro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "402 x 645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Raphaël Guerreiro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Guerreiro.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rapha%C3%ABl_Guerreiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 436,
+    "h": 1148,
+    "original": true
+   },
+   "original": {
+    "w": 436,
+    "h": 1148,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Rapha%C3%ABl_Guerreiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-15 22:09:53",
+   "object": "Raphaël Guerreiro",
+   "desc": "Хет-трик Роналду приносит Португалии ничью в пиренейском дерби",
+   "cats": [
+    "2018 FIFA World Cup Match 4, Portugal v Spain",
+    "Raphaël Guerreiro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Raphaël Guerreiro"
+    ]
+   ],
+   "photoKey": "raphaelguerreiro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Raphaël Guerreiro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "436 x 1148: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "URU-POR (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:URU-POR_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/URU-POR_%2810%29.jpg/500px-URU-POR_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 381,
+    "original": false
+   },
+   "original": {
+    "w": 1576,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/URU-POR_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-07-02 23:02:36",
+   "object": "URU-POR (10)",
+   "desc": "Raphaël Guerreiro",
+   "cats": [
+    "2018 FIFA World Cup Match 49, Uruguay v Portugal",
+    "People with Adidas Telstar Mechta",
+    "Raphaël Guerreiro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Raphaël Guerreiro"
+    ]
+   ],
+   "photoKey": "urupor10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Raphaël Guerreiro\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1576 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.422,
+     "sharp": 106,
+     "quality": null,
+     "lum": 93,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.5380573868751526,
+     "y": 0.1286412477493286,
+     "w": 0.07110518217086792,
+     "h": 0.09330874681472778,
+     "conf": 0.8234772682189941
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "FC Lorient - June 27th 2013 training - Raphaël Guerreiro crop.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Lorient_-_June_27th_2013_training_-_Rapha%C3%ABl_Guerreiro_crop.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FC_Lorient_-_June_27th_2013_training_-_Rapha%C3%ABl_Guerreiro_crop.JPG/500px-FC_Lorient_-_June_27th_2013_training_-_Rapha%C3%ABl_Guerreiro_crop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 1470,
+    "h": 2026,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/FC_Lorient_-_June_27th_2013_training_-_Rapha%C3%ABl_Guerreiro_crop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "XIIIfromTOKYO",
+   "date": "2013-06-28 00:30:03",
+   "object": "FC Lorient - June 27th 2013 training - Raphaël Guerreiro crop",
+   "desc": "Raphaël Guerreiro lors de la reprise de l'entrainement du FC Lorient le 27 juin 2013",
+   "cats": [
+    "2013-2014 season of FC Lorient",
+    "2013 in Lorient",
+    "Raphaël Guerreiro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Raphaël Guerreiro"
+    ]
+   ],
+   "photoKey": "fclorientjune27th2013trainingraphaelguerreiro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Raphaël Guerreiro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1470 x 2026: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -3,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 437,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.614,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 307
+    },
+    "face": {
+     "x": 0.19282439351081848,
+     "y": 0.2666325867176056,
+     "w": 0.6140296459197998,
+     "h": 0.4456203877925873,
+     "conf": 0.8813538551330566
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.071,
+     "s": 1,
+     "side": 1470,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:04:15.965Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:43:48.698Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "FC Lorient - June 27th 2013 training - Raphaël Guerreiro crop.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q4241680 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "it depicts another player too": 4,
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:47:52.871Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:35.563Z"
+ }
+}

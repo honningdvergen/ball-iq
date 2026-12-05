@@ -1,0 +1,615 @@
+{
+ "id": "Q53394040",
+ "name": "Mert Müldür",
+ "era": "playing now",
+ "rank": 4051,
+ "category": "Mert Müldür",
+ "categoriesOnRecord": [
+  "Mert Müldür"
+ ],
+ "p18": [
+  "Mert Müldür 18 Fenerbahçe 20260805 (1) (cropped).JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mert Müldür"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Holender and Müldür in the international match (September 2020).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Müldür and Nagy in the international match (March 2025).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mert Müldür 18 Fenerbahçe 20260805 (1) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_(1)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%281%29_%28cropped%29.JPG/500px-Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 736,
+    "original": false
+   },
+   "original": {
+    "w": 4100,
+    "h": 6033,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-08-05 20:36:41",
+   "object": "Mert Müldür 18 Fenerbahçe 20260805 (1) (cropped)",
+   "desc": "Mert Müldür 18 Fenerbahçe 20260805",
+   "cats": [
+    "Fenerbahçe SK vs SK Sturm Graz 20260805",
+    "Mert Müldür"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mert Müldür"
+    ]
+   ],
+   "photoKey": "mertmuldur18fenerbahce202608051",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4100 x 6033: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.375,
+     "sharp": 594,
+     "quality": null,
+     "lum": 106,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 150
+    },
+    "face": {
+     "x": 0.495236873626709,
+     "y": 0.12896786630153656,
+     "w": 0.2998024821281433,
+     "h": 0.2036982625722885,
+     "conf": 0.7279745936393738
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mert Müldür 18 Fenerbahçe 20260805 (1).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_(1).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%281%29.JPG/500px-Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-08-05 20:36:41",
+   "object": "Mert Müldür 18 Fenerbahçe 20260805 (1)",
+   "desc": "Mert Müldür 18 Fenerbahçe 20260805",
+   "cats": [
+    "Fenerbahçe SK vs SK Sturm Graz 20260805",
+    "Mert Müldür"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mert Müldür"
+    ]
+   ],
+   "photoKey": "mertmuldur18fenerbahce202608051",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mert Müldür\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.37,
+     "sharp": 515,
+     "quality": null,
+     "lum": 102,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 110
+    },
+    "face": {
+     "x": 0.39746904373168945,
+     "y": 0.23219914734363556,
+     "w": 0.22084534168243408,
+     "h": 0.14722611010074615,
+     "conf": 0.7560238242149353
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Mert Müldür 18 Fenerbahçe 20260805 (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%282%29.JPG/500px-Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-08-05 20:36:53",
+   "object": "Mert Müldür 18 Fenerbahçe 20260805 (2)",
+   "desc": "Mert Müldür 18 Fenerbahçe 20260805",
+   "cats": [
+    "Fenerbahçe SK vs SK Sturm Graz 20260805",
+    "Mert Müldür"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mert Müldür"
+    ]
+   ],
+   "photoKey": "mertmuldur18fenerbahce202608052",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mert Müldür\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.495,
+     "sharp": 525,
+     "quality": null,
+     "lum": 92,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.38834935426712036,
+     "y": 0.3313523232936859,
+     "w": 0.20314335823059082,
+     "h": 0.13543885946273804,
+     "conf": 0.8243139386177063
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "SM-RV (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-RV_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/SM-RV_%281%29.jpg/500px-SM-RV_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 454,
+    "original": false
+   },
+   "original": {
+    "w": 778,
+    "h": 707,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/SM-RV_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-11-30 21:24:35",
+   "object": "SM-RV (1)",
+   "desc": "Mert Müldür",
+   "cats": [
+    "Mert Müldür",
+    "Spartak Moscow VS. Rapid Vienna 29 November 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mert Müldür"
+    ]
+   ],
+   "photoKey": "smrv1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mert Müldür\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "778 x 707: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.241,
+     "sharp": 222,
+     "quality": null,
+     "lum": 104,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.43680405616760254,
+     "y": 0.10367342829704285,
+     "w": 0.09981155395507812,
+     "h": 0.10992127656936646,
+     "conf": 0.9254752993583679
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Mert Müldür 18 Fenerbahçe 20260805 (3).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_(3).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%283%29.JPG/500px-Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-08-05 20:36:53",
+   "object": "Mert Müldür 18 Fenerbahçe 20260805 (3)",
+   "desc": "Mert Müldür 18 Fenerbahçe 20260805",
+   "cats": [
+    "Fenerbahçe SK vs SK Sturm Graz 20260805",
+    "Mert Müldür"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mert Müldür"
+    ]
+   ],
+   "photoKey": "mertmuldur18fenerbahce202608053",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mert Müldür\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.415,
+     "sharp": 485,
+     "quality": null,
+     "lum": 96,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.40855246782302856,
+     "y": 0.2974056601524353,
+     "w": 0.21734237670898438,
+     "h": 0.14490368962287903,
+     "conf": 0.6937127709388733
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Mert Müldür 18 Fenerbahçe 20260805 (4).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_(4).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%284%29.JPG/500px-Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-08-05 20:37:04",
+   "object": "Mert Müldür 18 Fenerbahçe 20260805 (4)",
+   "desc": "Mert Müldür 18 Fenerbahçe 20260805",
+   "cats": [
+    "Fenerbahçe SK vs SK Sturm Graz 20260805",
+    "Mert Müldür"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mert Müldür"
+    ]
+   ],
+   "photoKey": "mertmuldur18fenerbahce202608054",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mert Müldür\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Mert Müldür 18 Fenerbahçe 20260805 (5).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_(5).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%285%29.JPG/500px-Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-08-05 20:38:14",
+   "object": "Mert Müldür 18 Fenerbahçe 20260805 (5)",
+   "desc": "Mert Müldür 18 Fenerbahçe 20260805",
+   "cats": [
+    "Fenerbahçe SK vs SK Sturm Graz 20260805",
+    "Mert Müldür"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mert Müldür"
+    ]
+   ],
+   "photoKey": "mertmuldur18fenerbahce202608055",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mert Müldür\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.034,
+     "sharp": 708,
+     "quality": null,
+     "lum": 80,
+     "faceShare": 0.42,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.31313884258270264,
+     "y": 0.3374485373497009,
+     "w": 0.3230353593826294,
+     "h": 0.2153509259223938,
+     "conf": 0.9503625631332397
+    },
+    "crop": {
+     "x": 0.1212,
+     "y": 0.1618,
+     "s": 0.7691,
+     "side": 3963,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T02:28:42.531Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:25:09.643Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 1,
+  "clean": 0,
+  "best": "Mert Müldür 18 Fenerbahçe 20260805 (5).JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mert muldur\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:00:18.432Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:26.947Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 22,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 5,
+   "face: low face confidence": 1,
+   "face: profile: not facing the camera": 1,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:14:18.510Z",
+  "sharpFloor": 600
+ }
+}

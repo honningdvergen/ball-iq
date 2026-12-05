@@ -1,0 +1,245 @@
+{
+ "id": "Q317201",
+ "name": "Txiki Begiristain",
+ "era": "everyone else",
+ "rank": 890,
+ "category": "Txiki Begiristain",
+ "categoriesOnRecord": [
+  "Txiki Begiristain"
+ ],
+ "p18": [
+  "Txiki Begiristain 2016 (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Txiki Begiristain"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Txiki Begiristain 2016 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Txiki_Begiristain_2016_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Txiki_Begiristain_2016_%28cropped%29.jpg/500px-Txiki_Begiristain_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 737,
+    "original": false
+   },
+   "original": {
+    "w": 1060,
+    "h": 1563,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Txiki_Begiristain_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2016-05-20 20:35:45",
+   "object": "Txiki Begiristain 2016 (cropped)",
+   "desc": "Aitor \"Txiki\" Begiristain Mujika (born 12 August 1964) is a retired Spanish footballer who played mainly a left winger but also as a forward, and is the director of football of English club Manchester City.",
+   "cats": [
+    "Txiki Begiristain"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Txiki Begiristain"
+    ]
+   ],
+   "photoKey": "txikibegiristain2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1060 x 1563: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.091,
+     "sharp": 1030,
+     "quality": null,
+     "lum": 175,
+     "faceShare": 0.453,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 226
+    },
+    "face": {
+     "x": 0.21039459109306335,
+     "y": 0.19242402911186218,
+     "w": 0.4527539312839508,
+     "h": 0.30716830492019653,
+     "conf": 0.8368331789970398
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1060,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Txiki Begiristain 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Txiki_Begiristain_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Txiki_Begiristain_2016.jpg/500px-Txiki_Begiristain_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 691,
+    "original": false
+   },
+   "original": {
+    "w": 1359,
+    "h": 1879,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Txiki_Begiristain_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2016-05-20 20:35:45",
+   "object": "Txiki Begiristain 2016",
+   "desc": "Aitor \"Txiki\" Begiristain Mujika (born 12 August 1964) is a retired Spanish footballer who played mainly a left winger but also as a forward, and is the director of football of English club Manchester City.",
+   "cats": [
+    "Txiki Begiristain"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Txiki Begiristain"
+    ]
+   ],
+   "photoKey": "txikibegiristain2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Txiki Begiristain\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1359 x 1879: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.087,
+     "sharp": 1288,
+     "quality": null,
+     "lum": 165,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 179
+    },
+    "face": {
+     "x": 0.2641012370586395,
+     "y": 0.2393609583377838,
+     "w": 0.35707738995552063,
+     "h": 0.25837039947509766,
+     "conf": 0.864587664604187
+    },
+    "crop": {
+     "x": 0.0519,
+     "y": 0.0288,
+     "s": 0.8502,
+     "side": 1155,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 70,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:03:37.831Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:43:24.671Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 2,
+  "best": "Txiki Begiristain 2016.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q317201 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:46:50.772Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:07.307Z"
+ }
+}

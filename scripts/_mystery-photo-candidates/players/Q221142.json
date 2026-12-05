@@ -1,0 +1,320 @@
+{
+ "id": "Q221142",
+ "name": "Angelos Basinas",
+ "era": "everyone else",
+ "rank": 1925,
+ "category": "Angelos Basinas",
+ "categoriesOnRecord": [
+  "Angelos Basinas"
+ ],
+ "p18": [
+  "Basinas 2008.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Angelos Basinas"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "PA110087Basinas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110087Basinas.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/PA110087Basinas.jpg/500px-PA110087Basinas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 835,
+    "original": false
+   },
+   "original": {
+    "w": 740,
+    "h": 1236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/PA110087Basinas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110087Basinas",
+   "desc": "Angelos Basinas Greece vs Moldova",
+   "cats": [
+    "Angelos Basinas",
+    "Men's association football players from Greece"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Angelos Basinas"
+    ]
+   ],
+   "photoKey": "pa110087basinas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Angelos Basinas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "740 x 1236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 4,
+     "quality": null,
+     "lum": 132,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.6137574911117554,
+     "y": 0.2029227614402771,
+     "w": 0.12199735641479492,
+     "h": 0.0730641782283783,
+     "conf": 0.8104450702667236
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "PA110072Basinas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110072Basinas.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/PA110072Basinas.jpg/500px-PA110072Basinas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 841,
+    "original": false
+   },
+   "original": {
+    "w": 735,
+    "h": 1236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/PA110072Basinas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110072Basinas",
+   "desc": "Angelos Basinas Greece vs Moldova",
+   "cats": [
+    "Angelos Basinas",
+    "Men's association football players from Greece"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Angelos Basinas"
+    ]
+   ],
+   "photoKey": "pa110072basinas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Angelos Basinas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "735 x 1236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 6,
+     "quality": null,
+     "lum": 109,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.4282468557357788,
+     "y": 0.13275907933712006,
+     "w": 0.13389450311660767,
+     "h": 0.07957957684993744,
+     "conf": 0.921066164970398
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Angelos Basinas (November 2020).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Angelos_Basinas_(November_2020).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Angelos_Basinas_%28November_2020%29.png/500px-Angelos_Basinas_%28November_2020%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 512,
+    "original": false
+   },
+   "original": {
+    "w": 1037,
+    "h": 1061,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Angelos_Basinas_%28November_2020%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Gazzetta.gr",
+   "date": "2020-11-08",
+   "object": "Angelos Basinas (November 2020)",
+   "desc": "Ο Έλληνας πρώην διεθνής ποδοσφαιριστής Άγγελος Μπασινάς, τον Νοέμβριο του 2020.",
+   "cats": [
+    "Angelos Basinas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Angelos Basinas"
+    ]
+   ],
+   "photoKey": "angelosbasinasnovember2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Angelos Basinas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1037 x 1061: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.058,
+     "sharp": 357,
+     "quality": null,
+     "lum": 132,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 152
+    },
+    "face": {
+     "x": 0.3513698875904083,
+     "y": 0.15658295154571533,
+     "w": 0.30445656180381775,
+     "h": 0.2973007261753082,
+     "conf": 0.9119192957878113
+    },
+    "crop": {
+     "x": 0.1587,
+     "y": 0,
+     "s": 0.7249,
+     "side": 752,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T17:01:05.622Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:57:58.103Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Angelos Basinas (November 2020).png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q221142 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:57:27.180Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"angelos basinas\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:15:51.902Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:18.547Z"
+ }
+}

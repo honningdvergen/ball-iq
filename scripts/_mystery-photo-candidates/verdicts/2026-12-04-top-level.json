@@ -1,0 +1,187 @@
+{
+ "by": "Alex",
+ "on": "2026-12-04",
+ "page": "https://claude.ai/artifact/BVsSGQJNaJMK3VHzUVAW5z (version 1)",
+ "note": "Alex tapped Approve or Reject on each top-level frame; read back from the page database. review-set.json holds the exact file, crop and face box of each circle he saw (rebuilt and checked byte-identical to the page). decisions/ is in the shape scripts/apply-mystery-photo-approvals.mjs reads. Not yet in src/data.",
+ "approved": 218,
+ "rejected": 27,
+ "undecided": [],
+ "rejectedList": [
+  {
+   "id": "Q13014035",
+   "name": "Jordan Pickford",
+   "file": "Team England England v Ghana at 2026 Fifa World Cup by YantsImages 03 (cropped).jpg",
+   "why": "bad crop"
+  },
+  {
+   "id": "Q13467456",
+   "name": "Chuba Akpom",
+   "file": "Chuba Akpom (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q17496370",
+   "name": "Lewis Cook",
+   "file": "Lewis Cook 27122025 (7).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q20630956",
+   "name": "Ritsu Dōan",
+   "file": "Ritsudoanfcgroningen (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q20810726",
+   "name": "Patson Daka",
+   "file": "FC Salzburg gegen Olympique Marseille (3. Mai 2018) 05.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q209942",
+   "name": "Sadio Mané",
+   "file": "Bundesliga FC Red Bull Salzburg gegen SK Rapid Wien 24.JPG",
+   "why": "looks too old"
+  },
+  {
+   "id": "Q21091691",
+   "name": "Alex Iwobi",
+   "file": "Alex Iwobi (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q23884186",
+   "name": "Ferland Mendy",
+   "file": "MENDY DIOS.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q2476368",
+   "name": "Harry Wilson",
+   "file": "Harry Wilson 04012026 (3).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q25175970",
+   "name": "Gabriel Magalhães",
+   "file": "1 Gabriel Magalhães 2026 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q2637408",
+   "name": "Bartosz Salamon",
+   "file": "Bartosz Salamon01.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q26719541",
+   "name": "Ferdi Kadıoğlu",
+   "file": "Ferdi Kadıoğlu 2024.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q27037962",
+   "name": "Cucho Hernández",
+   "file": "Hernandez Cucho Columbus Crew Meet the Team 2022.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q27832634",
+   "name": "Ibrahim Sangaré",
+   "file": "Ibrahim Sangaré (2018-05-09).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q27839155",
+   "name": "Ben White",
+   "file": "Ben White 2023 cropped.jpg",
+   "why": "not him"
+  },
+  {
+   "id": "Q30036972",
+   "name": "Pedro Neto",
+   "file": "Pedro Neto USMNT v Portugal Mar 31 2026-48 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q30080273",
+   "name": "Romano Schmid",
+   "file": "FC Salzburg versus AC Sparta Prag (UEFA Youth-League 21. November 2017) 48.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q309966",
+   "name": "Bernd Leno",
+   "file": "Bernd-Leno.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q3187831",
+   "name": "Jordi Masip",
+   "file": "Real Valladolid - FC Barcelona, 2018-08-25 (14).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q4125587",
+   "name": "Victor Lindelöf",
+   "file": "Victor Lindelof France v Sweden 6.30.26-236.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q50233588",
+   "name": "Leonardo Balerdi",
+   "file": "Leonardo Balerdi OM (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q63067287",
+   "name": "Nathan Collins",
+   "file": "Nathan Collins, Brentford F.C. footballer, August 2025.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q666506",
+   "name": "Ricardo Rodriguez",
+   "file": "Ricardo Rodríguez (football).JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q6886437",
+   "name": "Munas Dabbur",
+   "file": "FC Red Bull Salzburg gegen Wolfsberger AC (1. Oktober 2017) 20.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q7612264",
+   "name": "Steve Cook",
+   "file": "Steve Cook 05042025 (1).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q823071",
+   "name": "Marcel Halstenberg",
+   "file": "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 7940.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q83498",
+   "name": "Danny Rose",
+   "file": "Danny Rose 15-11-2014 2.jpg",
+   "why": "not him"
+  }
+ ],
+ "later": [
+  {
+   "said": "yes add him",
+   "by": "Alex",
+   "on": "2026-12-04",
+   "about": "Mario Balotelli (Q129700), the frame on the review page"
+  },
+  {
+   "said": "yeah diaz candidate is good",
+   "by": "Alex",
+   "on": "2026-12-04",
+   "about": "Brahim Díaz (Q26973015): the next-best frame, Brahim Diaz Morocco v Norway 7 June 2026-36 (cropped 3-4).jpg, replaces the rejected Brahim Diaz Morocco v Norway 7 June 2026-36 (cropped).jpg (rejected: bad crop) in review-set.json"
+  }
+ ]
+}

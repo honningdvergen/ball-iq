@@ -1,0 +1,165 @@
+{
+ "id": "Q2427306",
+ "name": "Stephen Laybutt",
+ "era": "everyone else",
+ "rank": 1602,
+ "category": "Stephen Laybutt",
+ "categoriesOnRecord": [
+  "Stephen Laybutt"
+ ],
+ "p18": [
+  "SteveLaybut.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stephen Laybutt"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SteveLaybut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SteveLaybut.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SteveLaybut.jpg/500px-SteveLaybut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 513,
+    "h": 651,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/SteveLaybut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kevin Airs",
+   "date": null,
+   "object": "SteveLaybut",
+   "desc": "Stephen Laybutt at Newcastle Jets training.",
+   "cats": [
+    "Stephen Laybutt"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stephen Laybutt"
+    ]
+   ],
+   "photoKey": "stevelaybut",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "513 x 651: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 82,
+     "quality": null,
+     "lum": 155,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.3191906213760376,
+     "y": 0.1000024676322937,
+     "w": 0.20779633522033691,
+     "h": 0.16361767053604126,
+     "conf": 0.8583035469055176
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:37:10.755Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:24:01.219Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2427306 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:32:21.076Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stephen laybutt\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:47:48.616Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:37.650Z"
+ }
+}

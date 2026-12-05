@@ -1,0 +1,336 @@
+{
+ "id": "Q433120",
+ "name": "Milan Badelj",
+ "era": "stopped in 2015 or later",
+ "rank": 1832,
+ "category": "Milan Badelj",
+ "categoriesOnRecord": [
+  "Milan Badelj"
+ ],
+ "p18": [
+  "Russia-Croatia15 (8) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Milan Badelj"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Frosinone Calcio - Benito Stirpe - vs Genoa 14 5 2023 - ANT 6486 gioco 3 mainstand.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Frosinone Calcio - Benito Stirpe - vs Genoa 14 5 2023 - ANT 6980 mazzitelli 2 mainstand.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Frosinone Calcio - Benito Stirpe - vs Genoa 14 5 2023 - ANT 7455 gioco Main Stand.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Milan Badelj 04-2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milan_Badelj_04-2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Milan_Badelj_04-2009.jpg/500px-Milan_Badelj_04-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 670,
+    "original": false
+   },
+   "original": {
+    "w": 632,
+    "h": 847,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Milan_Badelj_04-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ex13",
+   "date": "2009",
+   "object": "Milan Badelj 04-2009",
+   "desc": "Milan Badelj",
+   "cats": [
+    "Milan Badelj"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Milan Badelj"
+    ]
+   ],
+   "photoKey": "milanbadelj042009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Milan Badelj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "632 x 847: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.074,
+     "sharp": 157,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.3861902356147766,
+     "y": 0.15801161527633667,
+     "w": 0.20578211545944214,
+     "h": 0.15358951687812805,
+     "conf": 0.8781942129135132
+    },
+    "crop": {
+     "x": 0.2604,
+     "y": 0.0328,
+     "s": 0.49,
+     "side": 310,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Milan Badelj 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milan_Badelj_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Milan_Badelj_2023.jpg/500px-Milan_Badelj_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 947,
+    "original": false
+   },
+   "original": {
+    "w": 539,
+    "h": 1021,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Milan_Badelj_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Antonio Fraioli",
+   "date": "2023-05-13 17:37:59",
+   "object": "Milan Badelj 2023",
+   "desc": "Frosinone - Genoa 3-2 - Frosinone wins the serie B league. Back to Serie A!",
+   "cats": [
+    "2022-23 Serie B - Frosinone Calcio v Genoa",
+    "Milan Badelj"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Milan Badelj"
+    ]
+   ],
+   "photoKey": "milanbadelj2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Milan Badelj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "539 x 1021: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.276,
+     "sharp": 363,
+     "quality": null,
+     "lum": 151,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 136
+    },
+    "face": {
+     "x": 0.21763765811920166,
+     "y": 0.09744223207235336,
+     "w": 0.27156394720077515,
+     "h": 0.1433519721031189,
+     "conf": 0.9431660771369934
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Milan Badelj 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milan_Badelj_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Milan_Badelj_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 434,
+    "h": 516,
+    "original": true
+   },
+   "original": {
+    "w": 434,
+    "h": 516,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Milan_Badelj_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat (flickr: kaddyyy)",
+   "date": "2013-07-25 11:25:45",
+   "object": "Milan Badelj 2013",
+   "desc": "Milan Badelj beim HSV-Training am 25. Juli 2013.",
+   "cats": [
+    "Association football players in 2013",
+    "July 2013 in Hamburg",
+    "Milan Badelj",
+    "Sportspeople from Croatia in 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Milan Badelj"
+    ]
+   ],
+   "photoKey": "milanbadelj2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Milan Badelj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "434 x 516: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:50:48.963Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:49:57.911Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Milan Badelj 04-2009.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q433120 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:50:09.240Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"milan badelj\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:09:24.665Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:56.498Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 6,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:19:22.022Z",
+  "sharpFloor": 300
+ }
+}

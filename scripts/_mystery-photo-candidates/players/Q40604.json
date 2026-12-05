@@ -1,0 +1,880 @@
+{
+ "id": "Q40604",
+ "name": "Kieran Gibbs",
+ "era": "stopped in 2015 or later",
+ "rank": 930,
+ "category": "Kieran Gibbs",
+ "categoriesOnRecord": [
+  "Kieran Gibbs"
+ ],
+ "p18": [
+  "Kieran Gibbs 05-10-2014 1.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 21,
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kieran Gibbs"
+   ],
+   "files": 54,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Alan Hutton, Gervinho and Kieran Gibbs (6867554850).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Arsenal Vs Burnley (24108295524).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9611225657).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9611227779).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9614463788).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9614464010).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Fenerbahce (9614464320).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Danny Graham, Laurent Koscielny, Nathan Dyer & Kieran Gibbs.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Aaron Ramsey ^ Kieran Gibbs.jpg",
+   "another player's whole name",
+   "aaron ramsey"
+  ],
+  [
+   "Gervinho (6867654156).jpg",
+   "another player's last name",
+   "gervinho"
+  ],
+  [
+   "Kieran Gibbs & Angel Rangel.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Kieran Gibbs & Daniel Sturridge 2 (6954423348).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Kieran Gibbs & Daniel Sturridge.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Kieran Gibbs vs Swansea.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kieran Gibbs, Gennaro Gattuso, Ignazio Abate, Jack Wilshere & Samir Nasri (4866989135).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ludogorets vs Arsenal 2-3, 1-11-2016.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Marco Borriello, Kieran Gibbs & Ignazio Abate (4867545034).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Markovic (32854788496).jpg",
+   "another player's last name",
+   "markovic"
+  ],
+  [
+   "Nacho with a manly high five (9611225443).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (02).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Papastathopoulos & Gibbs Emirates Cup 2010.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ramsey and Gibbs FA cup.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ramsey Scores (9611225165).jpg",
+   "another player's last name",
+   "ramsey"
+  ],
+  [
+   "Sokratis Papastathopoulos & Kieran Gibbs 2 (4866965943).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Thomas Vermaelen, Kieran Gibbs, Laurent Koscielny & Samir Nasri (4867513848).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Arsenal end of 2008-09 season walkabout.jpg",
+   "its text names another player",
+   "\"abou diaby\""
+  ],
+  [
+   "Arsenal FA Cup Winners Parade (18345801922).jpg",
+   "its text names another player",
+   "\"danny welbeck\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kieran Gibbs 05-10-2014 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Gibbs_05-10-2014_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kieran_Gibbs_05-10-2014_1.jpg/500px-Kieran_Gibbs_05-10-2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 846,
+    "original": false
+   },
+   "original": {
+    "w": 788,
+    "h": 1333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kieran_Gibbs_05-10-2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Londonpixels",
+   "date": "2014-10-05",
+   "object": "Kieran Gibbs 05-10-2014 1",
+   "desc": "Kieran Gibbs playing for Arsenal against Chelsea at Stamford Bridge , Fulham on 5 October 2014",
+   "cats": [
+    "Kieran Gibbs",
+    "Number 3 on association football kits"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kieran Gibbs"
+    ]
+   ],
+   "photoKey": "kierangibbs051020141",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "788 x 1333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -14,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.12,
+     "sharp": 841,
+     "quality": null,
+     "lum": 167,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.4526315927505493,
+     "y": 0.09667985141277313,
+     "w": 0.176832914352417,
+     "h": 0.10452929139137268,
+     "conf": 0.91802978515625
+    },
+    "crop": {
+     "x": 0.3525,
+     "y": 0.0114,
+     "s": 0.421,
+     "side": 332,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kieran Gibbs* (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Gibbs*_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Kieran_Gibbs%2A_%28cropped%29.jpg/500px-Kieran_Gibbs%2A_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 985,
+    "original": false
+   },
+   "original": {
+    "w": 1401,
+    "h": 2761,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Kieran_Gibbs%2A_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "23 November 2013, 16:34:01",
+   "object": "Kieran Gibbs* (cropped)",
+   "desc": "Kieran Gibbs in 2013",
+   "cats": [
+    "Kieran Gibbs",
+    "Number 28 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Gibbs"
+    ]
+   ],
+   "photoKey": "kierangibbs",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Gibbs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1401 x 2761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kieran Gibbs.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Gibbs.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kieran_Gibbs.jpg/500px-Kieran_Gibbs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 987,
+    "original": false
+   },
+   "original": {
+    "w": 1560,
+    "h": 3080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kieran_Gibbs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ronnie Macdonald",
+   "date": "2011-09-10",
+   "object": "Kieran Gibbs",
+   "desc": "Kieran Gibbs of Arsenal, taken during the match vs. Swansea, September 10 2011,",
+   "cats": [
+    "Kieran Gibbs",
+    "Number 28 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Gibbs"
+    ]
+   ],
+   "photoKey": "kierangibbs",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Gibbs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1560 x 3080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.244,
+     "sharp": 114,
+     "quality": null,
+     "lum": 116,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.35727623105049133,
+     "y": 0.08758199959993362,
+     "w": 0.1664958894252777,
+     "h": 0.08436652272939682,
+     "conf": 0.9184399247169495
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Kieran Gibbs*.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Gibbs*.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kieran_Gibbs%2A.jpg/500px-Kieran_Gibbs%2A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5051,
+    "h": 3367,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Kieran_Gibbs%2A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2013-11-23 16:34:01",
+   "object": "Kieran Gibbs*",
+   "desc": "Kieran Gibbs in 2013",
+   "cats": [
+    "FA Premier League season 2013-2014",
+    "Kieran Gibbs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Gibbs"
+    ]
+   ],
+   "photoKey": "kierangibbs",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Gibbs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "5051 x 3367: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Kieran Gibbs@.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Gibbs@.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kieran_Gibbs%40.jpg/500px-Kieran_Gibbs%40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kieran_Gibbs%40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2009-10-04 13:13:43",
+   "object": "Kieran Gibbs@",
+   "desc": "Gibbs in October of 2009",
+   "cats": [
+    "Arsenal v Blackburn Rovers, 4 October 2009",
+    "Kieran Gibbs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Gibbs"
+    ]
+   ],
+   "photoKey": "kierangibbs",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Gibbs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Kieran GibbsvChelsea Oct 2014.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_GibbsvChelsea_Oct_2014.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Kieran_GibbsvChelsea_Oct_2014.JPG/500px-Kieran_GibbsvChelsea_Oct_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 2030,
+    "h": 2310,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Kieran_GibbsvChelsea_Oct_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff London Pixels",
+   "date": "2014-10-05 15:56:42",
+   "object": "Kieran GibbsvChelsea Oct 2014",
+   "desc": "Kieran Gibbs playing away to Chelsea Oct 2014",
+   "cats": [
+    "Chelsea v Arsenal, 5 October 2014",
+    "Kieran Gibbs",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Gibbs"
+    ]
+   ],
+   "photoKey": "kierangibbsvchelseaoct2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Gibbs\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2030 x 2310: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Gibbs, Kieran.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gibbs,_Kieran.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gibbs%2C_Kieran.jpg/500px-Gibbs%2C_Kieran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Gibbs%2C_Kieran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2009-01-25 14:14",
+   "object": "Gibbs, Kieran",
+   "desc": "Photo of English footballer Kieran Gibbs",
+   "cats": [
+    "Kieran Gibbs"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Gibbs"
+    ]
+   ],
+   "photoKey": "gibbskieran",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Gibbs\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -38,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.318,
+     "sharp": 82,
+     "quality": null,
+     "lum": 109,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.5244011282920837,
+     "y": 0.3354828953742981,
+     "w": 0.10241907835006714,
+     "h": 0.1365795135498047,
+     "conf": 0.8791465759277344
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Kieran Gibbs v Stoke 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Gibbs_v_Stoke_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Kieran_Gibbs_v_Stoke_2013.jpg/500px-Kieran_Gibbs_v_Stoke_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4180,
+    "h": 2785,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Kieran_Gibbs_v_Stoke_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-09-22 13:41",
+   "object": "Kieran Gibbs v Stoke 2013",
+   "desc": "Kieran Gibbs playing for Arsenal",
+   "cats": [
+    "Arsenal v Stoke City, 22 September 2013",
+    "Kieran Gibbs",
+    "Number 28 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Gibbs"
+    ]
+   ],
+   "photoKey": "kierangibbsvstoke2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Gibbs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4180 x 2785: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Kieran Gibbs (12142707656).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Gibbs_(12142707656).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kieran_Gibbs_%2812142707656%29.jpg/500px-Kieran_Gibbs_%2812142707656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Kieran_Gibbs_%2812142707656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2014-01-24 20:13",
+   "object": "Kieran Gibbs (12142707656)",
+   "desc": "Kieran Gibbs",
+   "cats": [
+    "Kieran Gibbs",
+    "Players of Arsenal F.C. in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Gibbs"
+    ]
+   ],
+   "photoKey": "kierangibbs12142707656",
+   "photoNumber": "12142707656",
+   "passed": [
+    "in his own category \"Kieran Gibbs\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Gibbs 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gibbs_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Gibbs_2014.jpg/500px-Gibbs_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 882,
+    "original": false
+   },
+   "original": {
+    "w": 741,
+    "h": 1307,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Gibbs_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-10-05 13:58",
+   "object": "Gibbs 2014",
+   "desc": "Premier League match between Chelsea and Arsenal at Stamford Bridge on 5 October 2014.",
+   "cats": [
+    "Chelsea v Arsenal, 5 October 2014",
+    "Kieran Gibbs",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gibbs2014",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "741 x 1307: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.107,
+     "sharp": 38,
+     "quality": null,
+     "lum": 126,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.4991186261177063,
+     "y": 0.0719844177365303,
+     "w": 0.15260004997253418,
+     "h": 0.08656959980726242,
+     "conf": 0.9173122048377991
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:04:54.063Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q40604 filetype:bitmap filew:>499",
+  "found": 50,
+  "removed": {
+   "already in his list, or already set aside there": 35,
+   "it depicts another player too": 13,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:48:47.734Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:10:52.291Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 10,
+  "pass": 1,
+  "clean": 1,
+  "best": "Kieran Gibbs 05-10-2014 1.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:49.221Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:29:53.212Z"
+ }
+}

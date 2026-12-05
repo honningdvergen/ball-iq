@@ -1,0 +1,416 @@
+{
+ "id": "Q107031318",
+ "name": "Conor Bradley",
+ "era": "playing now",
+ "rank": 5007,
+ "category": "Conor Bradley",
+ "categoriesOnRecord": [
+  "Conor Bradley"
+ ],
+ "p18": [
+  "Conor Bradley in 2021.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4,
+  "a scene, by its text": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Conor Bradley"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Conor Bradley,Virgil van Dijk and Florian Wirtz 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Curtis Jones, Conor Bradley, Virgil van Dijk and Florian Wirtz 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Northern Ireland national football team in 2021.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Ryan Gravenberch, Dominik Szoboszlai and Conor Bradley 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Conor Bradley in 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Bradley_in_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Conor_Bradley_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 490,
+    "h": 653,
+    "original": true
+   },
+   "original": {
+    "w": 490,
+    "h": 653,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Conor_Bradley_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2021-10-12 21:46:07",
+   "object": "Conor Bradley in 2021",
+   "desc": "Northern Ireland national football team, before game with Bulgaria, Sofia,12-10-2021.",
+   "cats": [
+    "Association football in Northern Ireland in 2021",
+    "Conor Bradley",
+    "Group photographs of national association football teams in 2021"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Conor Bradley"
+    ]
+   ],
+   "photoKey": "conorbradleyin2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "490 x 653: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Conor Bradley 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Bradley_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Conor_Bradley_04012026_%281%29.jpg/500px-Conor_Bradley_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 1923,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Conor_Bradley_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:40:50",
+   "object": "Conor Bradley 04012026 (1)",
+   "desc": "Conor Bradley arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Conor Bradley",
+    "Fulham v Liverpool, 4 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Conor Bradley"
+    ]
+   ],
+   "photoKey": "conorbradley040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Conor Bradley\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1923 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.066,
+     "sharp": 132,
+     "quality": null,
+     "lum": 88,
+     "pitch": 38,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.5027241110801697,
+     "y": 0.09403286129236221,
+     "w": 0.2146626114845276,
+     "h": 0.1591888964176178,
+     "conf": 0.8504710793495178
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Conor Bradley 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conor_Bradley_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Conor_Bradley_06042025_%281%29.jpg/500px-Conor_Bradley_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 876,
+    "original": false
+   },
+   "original": {
+    "w": 1037,
+    "h": 1817,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Conor_Bradley_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:43:17",
+   "object": "Conor Bradley 06042025 (1)",
+   "desc": "Conor Bradley arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025",
+   "cats": [
+    "Conor Bradley",
+    "Fulham v Liverpool, 6 April 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Conor Bradley"
+    ]
+   ],
+   "photoKey": "conorbradley060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Conor Bradley\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1037 x 1817: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.236,
+     "sharp": 1610,
+     "quality": null,
+     "lum": 118,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.3442653715610504,
+     "y": 0.07714992016553879,
+     "w": 0.17725655436515808,
+     "h": 0.1011509820818901,
+     "conf": 0.6560970544815063
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Northern Ireland national football team in 2021 (Conor Bradley).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Northern_Ireland_national_football_team_in_2021_(Conor_Bradley).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Northern_Ireland_national_football_team_in_2021_%28Conor_Bradley%29.jpg/500px-Northern_Ireland_national_football_team_in_2021_%28Conor_Bradley%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 637,
+    "h": 941,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Northern_Ireland_national_football_team_in_2021_%28Conor_Bradley%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Biser Todorov",
+   "date": "2021-10-12 21:46:07",
+   "object": "Northern Ireland national football team in 2021 (Conor Bradley)",
+   "desc": "Northern Ireland national football team, before game with Bulgaria, Sofia,12-10-2021.",
+   "cats": [
+    "Association football in Northern Ireland in 2021",
+    "Conor Bradley",
+    "Group photographs of national association football teams in 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Conor Bradley"
+    ]
+   ],
+   "photoKey": "northernirelandnationalfootballteamin2021conorbradley",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Conor Bradley\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "637 x 941: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.162,
+     "sharp": 603,
+     "quality": null,
+     "lum": 147,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 158
+    },
+    "face": {
+     "x": 0.4948393702507019,
+     "y": 0.13902480900287628,
+     "w": 0.3152897357940674,
+     "h": 0.21332265436649323,
+     "conf": 0.8890596628189087
+    },
+    "crop": {
+     "x": 0.2139,
+     "y": 0,
+     "s": 0.7507,
+     "side": 478,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:54:28.780Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:35:30.046Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Northern Ireland national football team in 2021 (Conor Bradley).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"conor bradley\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 4,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:23:07.015Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:08.451Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 8,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 4,
+   "a scene, by its text": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:48:42.124Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q107031318 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:55:48.300Z"
+ }
+}

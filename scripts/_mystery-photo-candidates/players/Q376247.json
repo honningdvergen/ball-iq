@@ -1,0 +1,808 @@
+{
+ "id": "Q376247",
+ "name": "Dimitri Payet",
+ "era": "stopped in 2015 or later",
+ "rank": 402,
+ "category": "Dimitri Payet",
+ "categoriesOnRecord": [
+  "Dimitri Payet"
+ ],
+ "p18": [
+  "Payet April 2016.jpeg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "file name: another player's last name": 12,
+  "file name: a joining word": 7,
+  "file name: another player's whole name": 3,
+  "a scene, by its name": 3,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "art, by its name": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 4,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dimitri Payet"
+   ],
+   "files": 51,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 51,
+ "someoneElse": [
+  [
+   "Dimitri Payet - Lens v Marseille (03-02-2021).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Dimitri Payet West Ham January 2016.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 09.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Florian Thauvin en 2018.jpg",
+   "another player's whole name",
+   "florian thauvin"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 12 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 12.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 52.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 6.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (03-02-2021) 9.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (22-01-2022) 18 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (22-01-2022) 18.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Marseille (22-01-2022) 3.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Payet cobra uma falta contra o Hull City em 2016.jpg",
+   "another player's last name",
+   "contra"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Choc entre Dimitri Payet et Jackson.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Dimitri Payet, Diego Reyes et Castro.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Herrera, Mathieu Valbuena, André Ayew, Dimitri Payet, Castro.jpg",
+   "another player's whole name",
+   "mathieu valbuena"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Jordan Ayew, Steven Defour, Dimitri Payet et Diego Reyes.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Maicon et Jordan Ayew 1.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Maicon et Jordan Ayew.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Remplacement de Morgan Amalfitano par Dimitri Payet.jpg",
+   "another player's whole name",
+   "morgan amalfitano"
+  ],
+  [
+   "Vasco da Gama X Nova Iguaçu, semifinal do Campeonato Carioca de 2024 (cropped).jpg",
+   "another player's last name",
+   "carioca"
+  ],
+  [
+   "WBA v West Ham United 2016.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham United Vs Manchester City (24107068693).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Accéleration de Dimitri Payet.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Héctor Herrera\")"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Dimitri Payet au milieu de la défense portugaise.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Benoît Cheyrou\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dimitri Payet (LOSC).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Payet_(LOSC).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Dimitri_Payet_%28LOSC%29.JPG/500px-Dimitri_Payet_%28LOSC%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1116,
+    "original": false
+   },
+   "original": {
+    "w": 1068,
+    "h": 2384,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Dimitri_Payet_%28LOSC%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Liondartois",
+   "date": "2012-08-17",
+   "object": "Dimitri Payet (LOSC)",
+   "desc": "Dimitri Payet (Lille LOSC)",
+   "cats": [
+    "Dimitri Payet"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dimitri Payet"
+    ]
+   ],
+   "photoKey": "dimitripayetlosc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dimitri Payet\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1068 x 2384: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.412,
+     "sharp": 159,
+     "quality": null,
+     "lum": 94,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.34859538078308105,
+     "y": 0.06782353669404984,
+     "w": 0.19723188877105713,
+     "h": 0.08835119754076004,
+     "conf": 0.8683595061302185
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Dimitri Payet West Brom 2016.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Payet_West_Brom_2016.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Dimitri_Payet_West_Brom_2016.jpeg/500px-Dimitri_Payet_West_Brom_2016.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 599,
+    "original": false
+   },
+   "original": {
+    "w": 1282,
+    "h": 1536,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Dimitri_Payet_West_Brom_2016.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Egghead06",
+   "date": "2016-04-30 14:26:18",
+   "object": "Dimitri Payet West Brom 2016",
+   "desc": "West Ham United player, Dimitri Payet warming up before their Premier League game v West Bromwich Albion at The Hawthorns.",
+   "cats": [
+    "Dimitri Payet",
+    "The Hawthorns"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dimitri Payet"
+    ]
+   ],
+   "photoKey": "dimitripayetwestbrom2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dimitri Payet\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1282 x 1536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Payet April 2016 (cropped2).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Payet_April_2016_(cropped2).jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Payet_April_2016_%28cropped2%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 447,
+    "h": 537,
+    "original": true
+   },
+   "original": {
+    "w": 447,
+    "h": 537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Payet_April_2016_%28cropped2%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2016-04-02 14:59:36",
+   "object": "Payet April 2016 (cropped2)",
+   "desc": "West Ham United player Dimitri Payet playing against Crystal Palace at the Boleyn Ground, in the Premier League.",
+   "cats": [
+    "Dimitri Payet",
+    "West Ham United v Crystal Palace, 2 April 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dimitri Payet"
+    ]
+   ],
+   "photoKey": "payetapril2016cropped2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dimitri Payet\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "447 x 537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Dimitri Payet free kick.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Payet_free_kick.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dimitri_Payet_free_kick.jpeg/500px-Dimitri_Payet_free_kick.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 919,
+    "original": false
+   },
+   "original": {
+    "w": 630,
+    "h": 1158,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Dimitri_Payet_free_kick.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2016-04-09 13:14:08",
+   "object": "Dimitri Payet free kick",
+   "desc": "West Ham United player Dimitri Payet takes a free-kick against Arsenal in the Premier League at the Boleyn Ground.",
+   "cats": [
+    "Dimitri Payet",
+    "Males looking down",
+    "West Ham United v Arsenal, 9 April 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dimitri Payet"
+    ]
+   ],
+   "photoKey": "dimitripayetfreekick",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dimitri Payet\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "630 x 1158: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.022,
+     "sharp": 175,
+     "quality": null,
+     "lum": 147,
+     "faceShare": 0.419,
+     "pitch": 37,
+     "faces": 1,
+     "facePx": 84
+    },
+    "face": {
+     "x": 0.42430704832077026,
+     "y": 0.08218470215797424,
+     "w": 0.1677824854850769,
+     "h": 0.09123913943767548,
+     "conf": 0.7953425049781799
+    },
+    "crop": {
+     "x": 0.3129,
+     "y": 0.0077,
+     "s": 0.3995,
+     "side": 252,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 26,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Dimitri Payet - France v Armenia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dimitri_Payet_-_France_v_Armenia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Dimitri_Payet_-_France_v_Armenia.jpg/500px-Dimitri_Payet_-_France_v_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 1535,
+    "h": 2040,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Dimitri_Payet_-_France_v_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier NALTCHAYAN from France",
+   "date": "2014-10-14 19:02",
+   "object": "Dimitri Payet - France v Armenia",
+   "desc": "Dimitri Payet",
+   "cats": [
+    "Dimitri Payet"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dimitri Payet"
+    ]
+   ],
+   "photoKey": "dimitripayetfrancevarmenia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dimitri Payet\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1535 x 2040: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.147,
+     "sharp": 264,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 116
+    },
+    "face": {
+     "x": 0.29245269298553467,
+     "y": 0.18683330714702606,
+     "w": 0.23103904724121094,
+     "h": 0.1739821583032608,
+     "conf": 0.8026174902915955
+    },
+    "crop": {
+     "x": 0.1822,
+     "y": 0.0451,
+     "s": 0.5501,
+     "side": 844,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 17,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "OM - FC Porto - Valais Cup 2013 - Dimitri Payet.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OM_-_FC_Porto_-_Valais_Cup_2013_-_Dimitri_Payet.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/OM_-_FC_Porto_-_Valais_Cup_2013_-_Dimitri_Payet.jpg/500px-OM_-_FC_Porto_-_Valais_Cup_2013_-_Dimitri_Payet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2304,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/OM_-_FC_Porto_-_Valais_Cup_2013_-_Dimitri_Payet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2013-07-13 22:01:05",
+   "object": "OM - FC Porto - Valais Cup 2013 - Dimitri Payet",
+   "desc": "OM - FC Porto - Valais Cup 2013 - Dimitri Payet",
+   "cats": [
+    "Dimitri Payet",
+    "OM vs FC Porto 13 july 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dimitri Payet"
+    ]
+   ],
+   "photoKey": "omfcportovalaiscup2013dimitripayet",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dimitri Payet\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2304 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.565,
+     "sharp": 73,
+     "quality": null,
+     "lum": 123,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.49154770374298096,
+     "y": 0.10682741552591324,
+     "w": 0.11261451244354248,
+     "h": 0.07511929422616959,
+     "conf": 0.6712885499000549
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_Olympique_Marseille_(3._Mai_2018)_38.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_38.jpg/500px-FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 464,
+    "original": false
+   },
+   "original": {
+    "w": 2279,
+    "h": 2117,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-05-03 21:35:55",
+   "object": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 38",
+   "desc": "UEFA Euroleague semifinal 2nd leg",
+   "cats": [
+    "Andre Ramalho Silva in 2018",
+    "Dimitri Payet",
+    "FC Salzburg gegen Olympique Marseille (3. Mai 2018)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgversusolympiquemarseille3mai201838",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2279 x 2117: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 47.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_Olympique_Marseille_(3._Mai_2018)_47.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_47.jpg/500px-FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 383,
+    "original": false
+   },
+   "original": {
+    "w": 2666,
+    "h": 2040,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-05-03 21:35:55",
+   "object": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 47",
+   "desc": "UEFA Euroleague semifinal 2nd leg",
+   "cats": [
+    "Dimitri Payet",
+    "FC Salzburg gegen Olympique Marseille (3. Mai 2018)",
+    "Jordan Amavi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgversusolympiquemarseille3mai201847",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2666 x 2040: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-02T20:34:20.924Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dimitri payet\" filetype:bitmap filew:>499"
+  ],
+  "found": 47,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "a scene, by its name": 2,
+   "already in his list, or already set aside there": 29,
+   "file name: another player's last name": 2,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 10,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T22:57:25.638Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "not a picture": 1,
+   "a scene, by its name": 1,
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:00.633Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 51,
+  "removed": {
+   "not a picture": 2,
+   "already in his lists": 31,
+   "a scene, by its name": 3,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its name": 1,
+   "under 400 px, or very wide": 4,
+   "also in another person's category": 7,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:59:43.075Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: no face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:49.352Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q376247 filetype:bitmap filew:>499",
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "it depicts another player too": 6,
+   "file name: another player's last name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:22:59.425Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:05.650Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 2,
+  "clean": 0,
+  "best": "Dimitri Payet free kick.jpeg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

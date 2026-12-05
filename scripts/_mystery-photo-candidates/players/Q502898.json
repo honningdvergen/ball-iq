@@ -1,0 +1,676 @@
+{
+ "id": "Q502898",
+ "name": "Andrej Kramarić",
+ "era": "stopped in 2015 or later",
+ "rank": 783,
+ "category": "Andrej Kramarić",
+ "categoriesOnRecord": [
+  "Andrej Kramarić"
+ ],
+ "p18": [
+  "Andrej Kramaric Croatia v Portugal 2 July 2026-014.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "not a picture": 1,
+  "under 400 px, or very wide": 3,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andrej Kramarić"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "doubts": [
+  [
+   "Андрей Крамарич против Романа Зобнина 2018.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Roman Zobnin in 2018\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andrej Kramaric Croatia v Portugal 2 July 2026-014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrej_Kramaric_Croatia_v_Portugal_2_July_2026-014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Andrej_Kramaric_Croatia_v_Portugal_2_July_2026-014.jpg/500px-Andrej_Kramaric_Croatia_v_Portugal_2_July_2026-014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Andrej_Kramaric_Croatia_v_Portugal_2_July_2026-014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:24:06",
+   "object": "Andrej Kramaric Croatia v Portugal 2 July 2026-014",
+   "desc": "Andrej Kramaric during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Andrej Kramarić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Andrej Kramarić"
+    ]
+   ],
+   "photoKey": "andrejkramariccroatiavportugal2july2026014",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.263,
+     "sharp": 1091,
+     "quality": null,
+     "lum": 84,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 146
+    },
+    "face": {
+     "x": 0.4380270838737488,
+     "y": 0.13684427738189697,
+     "w": 0.29253989458084106,
+     "h": 0.19506385922431946,
+     "conf": 0.8091449737548828
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Andrej Kramarić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrej_Kramari%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Andrej_Kramari%C4%87.jpg/500px-Andrej_Kramari%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 555,
+    "original": false
+   },
+   "original": {
+    "w": 661,
+    "h": 734,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Andrej_Kramari%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fajberglas",
+   "date": "2010",
+   "object": "Andrej Kramarić",
+   "desc": "Andrej Kramarić",
+   "cats": [
+    "Andrej Kramarić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrej Kramarić"
+    ]
+   ],
+   "photoKey": "andrejkramaric",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrej Kramarić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "661 x 734: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 216,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 115
+    },
+    "face": {
+     "x": 0.40675029158592224,
+     "y": 0.18423567712306976,
+     "w": 0.2295462191104889,
+     "h": 0.20679329335689545,
+     "conf": 0.8408176302909851
+    },
+    "crop": {
+     "x": 0.2691,
+     "y": 0.0157,
+     "s": 0.5465,
+     "side": 361,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 23,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Andrej Kramarić 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrej_Kramari%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Andrej_Kramari%C4%87_2018.jpg/500px-Andrej_Kramari%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 666,
+    "h": 992,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Andrej_Kramari%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-11 15:13:22",
+   "object": "Andrej Kramarić 2018",
+   "desc": "Сборная Хорватии провела первую тренировку в России",
+   "cats": [
+    "Andrej Kramarić",
+    "Croatia at the 2018 FIFA World Cup",
+    "Sportspeople from Croatia in 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrej Kramarić"
+    ]
+   ],
+   "photoKey": "andrejkramaric2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrej Kramarić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "666 x 992: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.251,
+     "sharp": 1055,
+     "quality": null,
+     "lum": 105,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 305
+    },
+    "face": {
+     "x": 0.06680789589881897,
+     "y": 0.2134302258491516,
+     "w": 0.6093554496765137,
+     "h": 0.4088296890258789,
+     "conf": 0.7256469130516052
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "AndrejKramaric.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AndrejKramaric.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/AndrejKramaric.jpg/500px-AndrejKramaric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 839,
+    "original": false
+   },
+   "original": {
+    "w": 1429,
+    "h": 2399,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/AndrejKramaric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 15:18:59",
+   "object": "AndrejKramaric",
+   "desc": "Der Fussballprofi Andrej Kramarić im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Andrej Kramarić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrej Kramarić"
+    ]
+   ],
+   "photoKey": "andrejkramaric",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrej Kramarić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1429 x 2399: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 163,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.47332313656806946,
+     "y": 0.07485780864953995,
+     "w": 0.13676688075065613,
+     "h": 0.08147735148668289,
+     "conf": 0.9416552782058716
+    },
+    "crop": {
+     "x": 0.3932,
+     "y": 0.0084,
+     "s": 0.3256,
+     "side": 465,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 33,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Andrej Kramaric.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrej_Kramaric.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Andrej_Kramaric.jpg/500px-Andrej_Kramaric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Andrej_Kramaric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-07-08",
+   "object": "Andrej Kramaric",
+   "desc": "Andrej Kramaric at the 2018 World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 59, Russia v Croatia",
+    "Andrej Kramarić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrej Kramarić"
+    ]
+   ],
+   "photoKey": "andrejkramaric",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrej Kramarić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.098,
+     "sharp": 194,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": -12,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.4513373374938965,
+     "y": 0.18557295203208923,
+     "w": 0.07988262176513672,
+     "h": 0.11995965242385864,
+     "conf": 0.7852624654769897
+    },
+    "crop": {
+     "x": 0.4028,
+     "y": 0.0879,
+     "s": 0.1902,
+     "side": 342,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "Andrej Kramaric playing for Leicester City F.C. in 2015 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrej_Kramaric_playing_for_Leicester_City_F.C._in_2015_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Andrej_Kramaric_playing_for_Leicester_City_F.C._in_2015_%281%29.jpg/500px-Andrej_Kramaric_playing_for_Leicester_City_F.C._in_2015_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 1960,
+    "h": 2416,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Andrej_Kramaric_playing_for_Leicester_City_F.C._in_2015_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ian Johnson",
+   "date": "2015-02-07",
+   "object": "Andrej Kramaric playing for Leicester City F.C. in 2015 (1)",
+   "desc": "Andrej Kramarić playing for Leicester City F.C. against Crystal Palace.",
+   "cats": [
+    "Andrej Kramarić",
+    "Leicester City v Crystal Palace, 7 February 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrej Kramarić"
+    ]
+   ],
+   "photoKey": "andrejkramaricplayingforleicestercityfcin20151",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrej Kramarić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1960 x 2416: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.6,
+     "sharp": 28,
+     "quality": null,
+     "lum": 102,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.5047697424888611,
+     "y": 0.15693466365337372,
+     "w": 0.13104265928268433,
+     "h": 0.10633526742458344,
+     "conf": 0.8544930815696716
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Andrej Kramaric playing for Leicester City F.C. in 2015 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrej_Kramaric_playing_for_Leicester_City_F.C._in_2015_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Andrej_Kramaric_playing_for_Leicester_City_F.C._in_2015_%282%29.jpg/500px-Andrej_Kramaric_playing_for_Leicester_City_F.C._in_2015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 726,
+    "original": false
+   },
+   "original": {
+    "w": 1450,
+    "h": 2105,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Andrej_Kramaric_playing_for_Leicester_City_F.C._in_2015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ian Johnson",
+   "date": "2015-04-18",
+   "object": "Andrej Kramaric playing for Leicester City F.C. in 2015 (2)",
+   "desc": "Andrej Kramarić playing for Leicester City F.C. against Swansea City.",
+   "cats": [
+    "Andrej Kramarić",
+    "Leicester City v Swansea City, 18 April 2015",
+    "Sportspeople from Croatia in 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrej Kramarić"
+    ]
+   ],
+   "photoKey": "andrejkramaricplayingforleicestercityfcin20152",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrej Kramarić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1450 x 2105: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.193,
+     "sharp": 236,
+     "quality": null,
+     "lum": 64,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.4431757926940918,
+     "y": 0.13047686219215393,
+     "w": 0.23637068271636963,
+     "h": 0.16274362802505493,
+     "conf": 0.8577819466590881
+    },
+    "crop": {
+     "x": 0.2379,
+     "y": 0,
+     "s": 0.5628,
+     "side": 816,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 15,
+    "rank": 4
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T15:56:17.197Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:11:43.886Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 4,
+  "clean": 1,
+  "best": "AndrejKramaric.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q502898 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T21:37:02.644Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andrej kramaric\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "art, by its name": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T00:54:48.983Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:25.066Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:28:45.052Z"
+ }
+}

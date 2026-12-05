@@ -1,0 +1,366 @@
+{
+ "id": "Q18921648",
+ "name": "Ismael Díaz",
+ "era": "playing now",
+ "rank": 5564,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Ismael Diaz England v Panama 27 June 26-176.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ismael Diaz England v Panama 27 June 26-176.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ismael_Diaz_England_v_Panama_27_June_26-176.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ismael_Diaz_England_v_Panama_27_June_26-176.jpg/500px-Ismael_Diaz_England_v_Panama_27_June_26-176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ismael_Diaz_England_v_Panama_27_June_26-176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:50:12",
+   "object": "Ismael Diaz England v Panama 27 June 26-176",
+   "desc": "Ismael Diaz during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ismael Díaz",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "ismaeldiazenglandvpanama27june26176",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.292,
+     "sharp": 1155,
+     "quality": null,
+     "lum": 163,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 178
+    },
+    "face": {
+     "x": 0.24405130743980408,
+     "y": 0.21039389073848724,
+     "w": 0.35648027062416077,
+     "h": 0.23763121664524078,
+     "conf": 0.754695475101471
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ismael Diaz England v Panama 27 June 26-228.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ismael_Diaz_England_v_Panama_27_June_26-228.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ismael_Diaz_England_v_Panama_27_June_26-228.jpg/500px-Ismael_Diaz_England_v_Panama_27_June_26-228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ismael_Diaz_England_v_Panama_27_June_26-228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:33:26",
+   "object": "Ismael Diaz England v Panama 27 June 26-228",
+   "desc": "Ismael Diaz during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ismael Díaz",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ismaeldiazenglandvpanama27june26228",
+   "photoNumber": null,
+   "query": "ismael diaz",
+   "passed": [
+    "found by a search of all of Commons for \"ismael diaz\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.166,
+     "sharp": 605,
+     "quality": null,
+     "lum": 157,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.5065188407897949,
+     "y": 0.09576468914747238,
+     "w": 0.14921295642852783,
+     "h": 0.09948062151670456,
+     "conf": 0.7998385429382324
+    },
+    "crop": {
+     "x": 0.3762,
+     "y": 0.0147,
+     "s": 0.3553,
+     "side": 1184,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ismael Diaz England v Panama 27 June 26-250.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ismael_Diaz_England_v_Panama_27_June_26-250.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Ismael_Diaz_England_v_Panama_27_June_26-250.jpg/500px-Ismael_Diaz_England_v_Panama_27_June_26-250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ismael_Diaz_England_v_Panama_27_June_26-250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:47:54",
+   "object": "Ismael Diaz England v Panama 27 June 26-250",
+   "desc": "Ismael Diaz during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ismael Díaz",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ismaeldiazenglandvpanama27june26250",
+   "photoNumber": null,
+   "query": "ismael diaz",
+   "passed": [
+    "found by a search of all of Commons for \"ismael diaz\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.044,
+     "sharp": 46,
+     "quality": null,
+     "lum": 146,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.5658000111579895,
+     "y": 0.18521219491958618,
+     "w": 0.04852306842803955,
+     "h": 0.07283088564872742,
+     "conf": 0.6209022402763367
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ismael Diaz England v Panama 27 June 26-253.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ismael_Diaz_England_v_Panama_27_June_26-253.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ismael_Diaz_England_v_Panama_27_June_26-253.jpg/500px-Ismael_Diaz_England_v_Panama_27_June_26-253.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ismael_Diaz_England_v_Panama_27_June_26-253.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 18:48:29",
+   "object": "Ismael Diaz England v Panama 27 June 26-253",
+   "desc": "Ismael Diaz during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ismael Díaz",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "ismaeldiazenglandvpanama27june26253",
+   "photoNumber": null,
+   "query": "ismael diaz",
+   "passed": [
+    "found by a search of all of Commons for \"ismael diaz\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.116,
+     "sharp": 31,
+     "quality": null,
+     "lum": 111,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.5001346468925476,
+     "y": 0.24464163184165955,
+     "w": 0.04747462272644043,
+     "h": 0.07122522592544556,
+     "conf": 0.7568807601928711
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:56:54.726Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ismael diaz\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 4,
+   "file name: another player's whole name": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 7,
+   "art, by its text or categories": 3
+  },
+  "added": 3,
+  "at": "2026-12-04T06:27:21.008Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:09:17.170Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Ismael Diaz England v Panama 27 June 26-228.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's whole name": 1,
+   "file name: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:21.768Z"
+ }
+}

@@ -1,0 +1,469 @@
+{
+ "id": "Q1587689",
+ "name": "Mathew Ryan",
+ "era": "playing now",
+ "rank": 1993,
+ "category": "Mathew Ryan",
+ "categoriesOnRecord": [
+  "Mathew Ryan"
+ ],
+ "p18": [
+  "Mathew Ryan Australia v USA 19 June 2026-119.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 1,
+  "a scene, by its text": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 22,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mathew Ryan"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "20180601 FIFA Friendly Match Czech Republic vs. Australia Matthew Ryan 850 0230.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180601 FIFA Friendly Match Czech Republic vs. Australia Team Australien 850 0291.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chile VS. Australia (14) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Go Ahead Eagles - AZ - 53717900770.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham v Alkmaar.jpeg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mathew Ryan Australia v USA 19 June 2026-119.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jason Geria\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mathew Ryan Australia v USA 19 June 2026-15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathew_Ryan_Australia_v_USA_19_June_2026-15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Mathew_Ryan_Australia_v_USA_19_June_2026-15.jpg/500px-Mathew_Ryan_Australia_v_USA_19_June_2026-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mathew_Ryan_Australia_v_USA_19_June_2026-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:10:05",
+   "object": "Mathew Ryan Australia v USA 19 June 2026-15",
+   "desc": "Mathew Ryan during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Mathew Ryan",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathew Ryan"
+    ]
+   ],
+   "photoKey": "mathewryanaustraliavusa19june202615",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathew Ryan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.141,
+     "sharp": 1975,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 195
+    },
+    "face": {
+     "x": 0.24635997414588928,
+     "y": 0.16519096493721008,
+     "w": 0.3896693289279938,
+     "h": 0.2596942186355591,
+     "conf": 0.9076108932495117
+    },
+    "crop": {
+     "x": 0.0408,
+     "y": 0,
+     "s": 0.9278,
+     "side": 3092,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mathew Ryan, Asian Cup 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathew_Ryan,_Asian_Cup_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mathew_Ryan%2C_Asian_Cup_2015.jpg/500px-Mathew_Ryan%2C_Asian_Cup_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 586,
+    "original": false
+   },
+   "original": {
+    "w": 3267,
+    "h": 3826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mathew_Ryan%2C_Asian_Cup_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Patrick-Leigh",
+   "date": "2015-01-16 20:59",
+   "object": "Mathew Ryan, Asian Cup 2015",
+   "desc": "Australia v Sth Korea AFC Asian Cup",
+   "cats": [
+    "Matches of AFC Asian Cup 2015",
+    "Mathew Ryan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathew Ryan"
+    ]
+   ],
+   "photoKey": "mathewryanasiancup2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathew Ryan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3267 x 3826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.031,
+     "sharp": 1795,
+     "quality": null,
+     "lum": 94,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.3636162579059601,
+     "y": 0.1261654645204544,
+     "w": 0.23653778433799744,
+     "h": 0.20181263983249664,
+     "conf": 0.937279224395752
+    },
+    "crop": {
+     "x": 0.1944,
+     "y": 0,
+     "s": 0.5632,
+     "side": 1840,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 85,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "2017 Confederation Cup - CHIAUS - Mathew Ryan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_CHIAUS_-_Mathew_Ryan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2017_Confederation_Cup_-_CHIAUS_-_Mathew_Ryan.jpg/500px-2017_Confederation_Cup_-_CHIAUS_-_Mathew_Ryan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1039,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 2244,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/2017_Confederation_Cup_-_CHIAUS_-_Mathew_Ryan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-06-25 18:37:17",
+   "object": "2017 Confederation Cup - CHIAUS - Mathew Ryan",
+   "desc": "Мэтью Райан Матч Чили – Австралия",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 12, Chile v Australia",
+    "Mathew Ryan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathew Ryan"
+    ]
+   ],
+   "photoKey": "2017confederationcupchiausmathewryan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathew Ryan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1080 x 2244: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.283,
+     "sharp": 2292,
+     "quality": null,
+     "lum": 137,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.4457687735557556,
+     "y": 0.07420672476291656,
+     "w": 0.169200599193573,
+     "h": 0.08141039311885834,
+     "conf": 0.7514551877975464
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Mathew Ryan Club Brugge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathew_Ryan_Club_Brugge.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mathew_Ryan_Club_Brugge.jpg/500px-Mathew_Ryan_Club_Brugge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 373,
+    "original": false
+   },
+   "original": {
+    "w": 645,
+    "h": 481,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mathew_Ryan_Club_Brugge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Michel Berix",
+   "date": "2014-03-21 14:38:13",
+   "object": "Mathew Ryan Club Brugge",
+   "desc": "Mathew Ryan, speler van Club Brugge",
+   "cats": [
+    "Mathew Ryan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathew Ryan"
+    ]
+   ],
+   "photoKey": "mathewryanclubbrugge",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathew Ryan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "645 x 481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "cannot reach 3x at the list size",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.03,
+     "sharp": 196,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.419,
+     "pitch": 38,
+     "faces": 1,
+     "facePx": 37
+    },
+    "face": {
+     "x": 0.5890761613845825,
+     "y": 0.10623309016227722,
+     "w": 0.07476776838302612,
+     "h": 0.10019153356552124,
+     "conf": 0.7742846608161926
+    },
+    "crop": {
+     "x": 0.5352,
+     "y": 0.0244,
+     "s": 0.178,
+     "side": 115,
+     "serves": {
+      "hero": false,
+      "list": false
+     }
+    },
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:13:56.076Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:09:36.339Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Mathew Ryan, Asian Cup 2015.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mathew ryan\" filetype:bitmap filew:>499"
+  ],
+  "found": 34,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "outside his category: his whole name not in its file name or title": 20,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T05:46:23.936Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:34:42.990Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 37,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 10,
+   "the same photograph twice": 3,
+   "under 400 px, or very wide": 4,
+   "a scene, by its text": 1,
+   "no standard-width thumbnail": 2,
+   "face: soft or blurred face": 1,
+   "face: no face": 2,
+   "face: profile: not facing the camera": 4
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:28:52.485Z",
+  "sharpFloor": 600
+ }
+}

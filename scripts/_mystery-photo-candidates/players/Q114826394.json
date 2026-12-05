@@ -1,0 +1,239 @@
+{
+ "id": "Q114826394",
+ "name": "Archie Gray",
+ "era": "playing now",
+ "rank": 7432,
+ "category": "Archie Gray",
+ "categoriesOnRecord": [
+  "Archie Gray"
+ ],
+ "p18": [
+  "Rangers v Tottenham Hotspur - 54202663229 (Archie Gray).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Archie Gray"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rangers v Tottenham Hotspur - 54202663229 (Archie Gray).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rangers_v_Tottenham_Hotspur_-_54202663229_(Archie_Gray).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rangers_v_Tottenham_Hotspur_-_54202663229_%28Archie_Gray%29.jpg/500px-Rangers_v_Tottenham_Hotspur_-_54202663229_%28Archie_Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 869,
+    "original": false
+   },
+   "original": {
+    "w": 1102,
+    "h": 1915,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Rangers_v_Tottenham_Hotspur_-_54202663229_%28Archie_Gray%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jim Easton",
+   "date": "2024-12-12 22:53:10",
+   "object": "Rangers v Tottenham Hotspur - 54202663229 (Archie Gray)",
+   "desc": "Rangers v Tottenham Hotspur",
+   "cats": [
+    "Archie Gray",
+    "Rangers vs Tottenham Hotspur, 12 December 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Archie Gray"
+    ]
+   ],
+   "photoKey": "rangersvtottenhamhotspur54202663229archiegray",
+   "photoNumber": "54202663229",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1102 x 1915: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.277,
+     "sharp": 398,
+     "quality": null,
+     "lum": 121,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.3734559416770935,
+     "y": 0.0647459477186203,
+     "w": 0.15763092041015625,
+     "h": 0.09067712724208832,
+     "conf": 0.6741276979446411
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Rangers v Tottenham Hotspur - 54202663229.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rangers_v_Tottenham_Hotspur_-_54202663229.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Rangers_v_Tottenham_Hotspur_-_54202663229.jpg/500px-Rangers_v_Tottenham_Hotspur_-_54202663229.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 342,
+    "original": false
+   },
+   "original": {
+    "w": 5187,
+    "h": 3547,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Rangers_v_Tottenham_Hotspur_-_54202663229.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jim Easton",
+   "date": "2024-12-12 22:53:10",
+   "object": "Rangers v Tottenham Hotspur - 54202663229",
+   "desc": "Rangers v Tottenham Hotspur",
+   "cats": [
+    "Archie Gray",
+    "Cyriel Dessers",
+    "Mohamed Diomande",
+    "Pape Matar Sarr",
+    "Rangers vs Tottenham Hotspur, 12 December 2024"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "rangersvtottenhamhotspur54202663229",
+   "photoNumber": "54202663229",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5187 x 3547: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:06:48.853Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"archie gray\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:39:52.175Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:38:27.655Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 2,
+  "removed": {
+   "already in his lists": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:08:12.141Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q114826394 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:06:03.278Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:41:47.291Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

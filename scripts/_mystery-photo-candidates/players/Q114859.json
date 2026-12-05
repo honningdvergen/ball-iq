@@ -1,0 +1,558 @@
+{
+ "id": "Q114859",
+ "name": "Loïc Rémy",
+ "era": "stopped in 2015 or later",
+ "rank": 1677,
+ "category": "Loïc Rémy",
+ "categoriesOnRecord": [
+  "Loïc Rémy"
+ ],
+ "p18": [
+  "Chelsea 2 West Brom 0 The Blues go marching on (15672771328).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 1,
+  "file name: a joining word": 2,
+  "a scene, by its name": 2,
+  "file name: another player's whole name": 4,
+  "under 400 px, or very wide": 9,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 12,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Loïc Rémy"
+   ],
+   "files": 38,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Chelsea 2 West Brom 0 The Blues go marching on (15672771328).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea 3 Sunderland 1 Coates Costa Remy.jpg",
+   "another player's last name",
+   "coates"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21305200188).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "César Azpilicueta 5322.jpg",
+   "another player's whole name",
+   "cesar azpilicueta"
+  ],
+  [
+   "Filipe Luís Kasmirski, Loïc Rémy, Chelsea 3 Watford 0 FA Cup 3rd round.jpg",
+   "another player's whole name",
+   "filipe luis"
+  ],
+  [
+   "Loïc Rémy Diego Costa Chelsea 3 Watford 0 FA Cup 3rd round.jpg",
+   "another player's whole name",
+   "diego costa"
+  ],
+  [
+   "Martin Stranzl 5405.jpg",
+   "another player's whole name",
+   "martin stranzl"
+  ],
+  [
+   "Rod Fanni, Jeremy Morel, Loic Remy and Morgan Amalfitano - TdC 2011.JPG",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Arsenal 1 Chelsea 0 (20071401648).jpg",
+   "its text names another player",
+   "\"nemanja matic\""
+  ],
+  [
+   "Chelsea 1 Schalke 1 (15085874758).jpg",
+   "depicts: also in a category of another player (\"Diego Costa in 2014\")",
+   ""
+  ],
+  [
+   "Chelsea 1 Schalke 1 (15085731740).jpg",
+   "depicts: also in a category of another player (\"Diego Costa in 2014\")",
+   ""
+  ],
+  [
+   "Chelsea 2 Newcastle 0 (16066924450).jpg",
+   "depicts: also in a category of another player (\"Mike Williamson\")",
+   ""
+  ],
+  [
+   "Chelsea 1 Man City 1 (16227922459).jpg",
+   "depicts: also in a category of another player (\"Bacary Sagna in 2015\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Loïc Rémy 5372.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lo%C3%AFc_R%C3%A9my_5372.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Lo%C3%AFc_R%C3%A9my_5372.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 440,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 440,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Lo%C3%AFc_R%C3%A9my_5372.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Loïc Rémy 5372",
+   "desc": "Loïc Rémy",
+   "cats": [
+    "Loïc Rémy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïc Rémy"
+    ]
+   ],
+   "photoKey": "loicremy5372",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïc Rémy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "440 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Loïc Rémy 5291.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lo%C3%AFc_R%C3%A9my_5291.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lo%C3%AFc_R%C3%A9my_5291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 483,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 483,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lo%C3%AFc_R%C3%A9my_5291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2010-11-23",
+   "object": "Loïc Rémy 5291",
+   "desc": "Loïc Rémy",
+   "cats": [
+    "Loïc Rémy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïc Rémy"
+    ]
+   ],
+   "photoKey": "loicremy5291",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïc Rémy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "483 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "NYRB-Chelsea (3) - копия.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NYRB-Chelsea_(3)_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/NYRB-Chelsea_%283%29_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg/500px-NYRB-Chelsea_%283%29_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 925,
+    "original": false
+   },
+   "original": {
+    "w": 1081,
+    "h": 1999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/NYRB-Chelsea_%283%29_-_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Arturo Pardavila III",
+   "date": "2015-07-22 20:33:17",
+   "object": "NYRB-Chelsea (3) - копия",
+   "desc": "Chelsea striker Loïc Rémy moves the ball against the Red Bulls.",
+   "cats": [
+    "Loïc Rémy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïc Rémy"
+    ]
+   ],
+   "photoKey": "nyrbchelsea3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïc Rémy\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1081 x 1999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -41,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.335,
+     "sharp": 757,
+     "quality": null,
+     "lum": 80,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 81
+    },
+    "face": {
+     "x": 0.22364729642868042,
+     "y": 0.08937491476535797,
+     "w": 0.1627744436264038,
+     "h": 0.08798205852508545,
+     "conf": 0.8856419324874878
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Loic Remy - France v Armenia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loic_Remy_-_France_v_Armenia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Loic_Remy_-_France_v_Armenia.jpg/500px-Loic_Remy_-_France_v_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4272,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Loic_Remy_-_France_v_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier NALTCHAYAN from France",
+   "date": "2014-10-14 19:24",
+   "object": "Loic Remy - France v Armenia",
+   "desc": "Loic Remy playing for France national football team.",
+   "cats": [
+    "Loïc Rémy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïc Rémy"
+    ]
+   ],
+   "photoKey": "loicremyfrancevarmenia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïc Rémy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4272 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Loïc Rémy Chelsea 3 Watford 0 FA Cup 3rd round.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lo%C3%AFc_R%C3%A9my_Chelsea_3_Watford_0_FA_Cup_3rd_round.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Lo%C3%AFc_R%C3%A9my_Chelsea_3_Watford_0_FA_Cup_3rd_round.jpg/500px-Lo%C3%AFc_R%C3%A9my_Chelsea_3_Watford_0_FA_Cup_3rd_round.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2166,
+    "h": 3248,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Lo%C3%AFc_R%C3%A9my_Chelsea_3_Watford_0_FA_Cup_3rd_round.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-04 17:31",
+   "object": "Loïc Rémy Chelsea 3 Watford 0 FA Cup 3rd round",
+   "desc": "Loïc Rémy of Chelsea",
+   "cats": [
+    "Chelsea FC vs Watford FC, F.A. Cup 3rd round, 4 January 2015",
+    "Loïc Rémy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïc Rémy"
+    ]
+   ],
+   "photoKey": "loicremychelsea3watford0facup3rdround",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïc Rémy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2166 x 3248: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 34,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.282,
+     "sharp": 119,
+     "quality": null,
+     "lum": 91,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.48118823766708374,
+     "y": 0.14392535388469696,
+     "w": 0.11632972955703735,
+     "h": 0.07754474878311157,
+     "conf": 0.8888317346572876
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16693907211).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_(16693907211).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_%2816693907211%29.jpg/500px-Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_%2816693907211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4380,
+    "h": 2920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_%2816693907211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-03-01 18:13",
+   "object": "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16693907211)",
+   "desc": "Chelsea 2 Spurs 0 Capital One Cup winners 2015",
+   "cats": [
+    "2015 Football League Cup Final",
+    "Loïc Rémy",
+    "Photographs by Chelsea Debs in March 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2spurs0capitalonecupwinners201516693907211",
+   "photoNumber": "16693907211",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4380 x 2920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:41:08.916Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q114859 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 6,
+   "also in another person's category": 4
+  },
+  "added": 1,
+  "at": "2026-12-04T22:37:22.031Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:32:05.239Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"loic remy\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 7,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:53:28.598Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:51.903Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 38,
+  "removed": {
+   "already in his lists": 19,
+   "a scene, by its name": 2,
+   "also in another person's category": 7,
+   "under 400 px, or very wide": 9,
+   "a scene, by its text": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:13:31.997Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:57.136Z"
+ }
+}

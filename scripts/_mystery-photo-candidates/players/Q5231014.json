@@ -1,0 +1,234 @@
+{
+ "id": "Q5231014",
+ "name": "David Babunski",
+ "era": "stopped in 2015 or later",
+ "rank": 2008,
+ "category": "David Babunski",
+ "categoriesOnRecord": [
+  "David Babunski"
+ ],
+ "p18": [
+  "David Babunski in Juvenil A.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "David Babunski"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "David Babunski in Juvenil A.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Babunski_in_Juvenil_A.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/David_Babunski_in_Juvenil_A.jpg/500px-David_Babunski_in_Juvenil_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/David_Babunski_in_Juvenil_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-09-16 13:23:42",
+   "object": "David Babunski in Juvenil A",
+   "desc": "David Babunski in a 2012-13 FC Barcelona/FC Barcelona B home kit. Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "David Babunski",
+    "Players of FC Barcelona Juvenil A"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "David Babunski"
+    ]
+   ],
+   "photoKey": "davidbabunskiinjuvenila",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.404,
+     "sharp": 134,
+     "quality": null,
+     "lum": 123,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.40892308950424194,
+     "y": 0.0860724151134491,
+     "w": 0.11117464303970337,
+     "h": 0.08335535228252411,
+     "conf": 0.8148382306098938
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "2012 2013 - David Babunski - Flickr - Castroquini-FCB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_David_Babunski_-_Flickr_-_Castroquini-FCB.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2012_2013_-_David_Babunski_-_Flickr_-_Castroquini-FCB.jpg/500px-2012_2013_-_David_Babunski_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2012_2013_-_David_Babunski_-_Flickr_-_Castroquini-FCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Castroquini-FCB",
+   "date": "2012-11-01 13:10",
+   "object": "2012 2013 - David Babunski - Flickr - Castroquini-FCB",
+   "desc": "Foto realizada por Javier Segura (@castroquini)",
+   "cats": [
+    "David Babunski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David Babunski"
+    ]
+   ],
+   "photoKey": "20122013davidbabunskiflickrcastroquinifcb",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David Babunski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.272,
+     "sharp": 225,
+     "quality": null,
+     "lum": 104,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.36369454860687256,
+     "y": 0.07158663868904114,
+     "w": 0.11869913339614868,
+     "h": 0.0889967828989029,
+     "conf": 0.8350569605827332
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:05:49.702Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:05:14.029Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q5231014 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:04:13.197Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"david babunski\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:25:31.110Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:36:02.264Z"
+ }
+}

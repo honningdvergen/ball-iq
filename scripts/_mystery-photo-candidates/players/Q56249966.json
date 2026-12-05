@@ -1,0 +1,942 @@
+{
+ "id": "Q56249966",
+ "name": "Illan Meslier",
+ "era": "playing now",
+ "rank": 6802,
+ "category": "Illan Meslier",
+ "categoriesOnRecord": [
+  "Illan Meslier"
+ ],
+ "p18": [
+  "Illan Meslier April 2019.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 3,
+  "description: another player's last name": 1,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Illan Meslier"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Karl Darlow and Illan Meslier 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Karl Darlow and Illan Meslier 13092025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Karl Darlow, Alex Cairns and Illan Meslier 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "RC Lens - FC Lorient (23-04-2019) 33.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Lorient (23-04-2019) 37.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Lorient (23-04-2019) 4.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Illan Meslier April 2019.jpg",
+   "description: another player's last name",
+   "lens"
+  ],
+  [
+   "Illan Meslier France U21 Serbie U21.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Pierre Kalulu\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Illan Meslier 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Illan_Meslier_13092025_%281%29.jpg/500px-Illan_Meslier_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 637,
+    "original": false
+   },
+   "original": {
+    "w": 2034,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Illan_Meslier_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:50:37",
+   "object": "Illan Meslier 13092025 (1)",
+   "desc": "Illan Meslier arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2034 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.286,
+     "sharp": 52,
+     "quality": null,
+     "lum": 106,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.5994743704795837,
+     "y": 0.1732284128665924,
+     "w": 0.09845387935638428,
+     "h": 0.07729417085647583,
+     "conf": 0.7350014448165894
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Illan Meslier 13092025 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Illan_Meslier_13092025_%2811%29.jpg/500px-Illan_Meslier_13092025_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 563,
+    "original": false
+   },
+   "original": {
+    "w": 2303,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Illan_Meslier_13092025_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:32:31",
+   "object": "Illan Meslier 13092025 (11)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier1309202511",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2303 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": -19,
+     "eyes": 2,
+     "noseOffset": 0.224,
+     "sharp": 42,
+     "quality": null,
+     "lum": 107,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.7684123516082764,
+     "y": 0.3522549271583557,
+     "w": 0.08239096403121948,
+     "h": 0.0731663703918457,
+     "conf": 0.8248797655105591
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Illan Meslier 13092025 (10) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(10)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Illan_Meslier_13092025_%2810%29_%28cropped%29.jpg/500px-Illan_Meslier_13092025_%2810%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 630,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 650,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Illan_Meslier_13092025_%2810%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:30:10",
+   "object": "Illan Meslier 13092025 (10) (cropped)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier1309202510",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "516 x 650: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.257,
+     "sharp": 52,
+     "quality": null,
+     "lum": 110,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.2639145255088806,
+     "y": 0.17453230917453766,
+     "w": 0.32388418912887573,
+     "h": 0.2570379972457886,
+     "conf": 0.9315937757492065
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Illan Meslier 13092025 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Illan_Meslier_13092025_%2810%29.jpg/500px-Illan_Meslier_13092025_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 339,
+    "original": false
+   },
+   "original": {
+    "w": 1597,
+    "h": 1082,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Illan_Meslier_13092025_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:30:10",
+   "object": "Illan Meslier 13092025 (10)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier1309202510",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1597 x 1082: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.27,
+     "sharp": 53,
+     "quality": null,
+     "lum": 110,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.4857938885688782,
+     "y": 0.24848543107509613,
+     "w": 0.10113215446472168,
+     "h": 0.1491251140832901,
+     "conf": 0.9591400027275085
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Illan Meslier 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Illan_Meslier_13092025_%282%29.jpg/500px-Illan_Meslier_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Illan_Meslier_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:11:53",
+   "object": "Illan Meslier 13092025 (2)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Illan Meslier 13092025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Illan_Meslier_13092025_%283%29.jpg/500px-Illan_Meslier_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Illan_Meslier_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:13:28",
+   "object": "Illan Meslier 13092025 (3)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier130920253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Illan Meslier 13092025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Illan_Meslier_13092025_%284%29.jpg/500px-Illan_Meslier_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Illan_Meslier_13092025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:13:29",
+   "object": "Illan Meslier 13092025 (4)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier130920254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Illan Meslier 13092025 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Illan_Meslier_13092025_%285%29.jpg/500px-Illan_Meslier_13092025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Illan_Meslier_13092025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:13:31",
+   "object": "Illan Meslier 13092025 (5)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier130920255",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Illan Meslier 13092025 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Illan_Meslier_13092025_%286%29.jpg/500px-Illan_Meslier_13092025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Illan_Meslier_13092025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:29:43",
+   "object": "Illan Meslier 13092025 (6)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier130920256",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Illan Meslier 13092025 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Illan_Meslier_13092025_%287%29.jpg/500px-Illan_Meslier_13092025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Illan_Meslier_13092025_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:29:46",
+   "object": "Illan Meslier 13092025 (7)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier130920257",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.188,
+     "sharp": 52,
+     "quality": null,
+     "lum": 106,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 28
+    },
+    "face": {
+     "x": 0.559776782989502,
+     "y": 0.1515769064426422,
+     "w": 0.056508779525756836,
+     "h": 0.08481481671333313,
+     "conf": 0.8845195174217224
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Illan Meslier 13092025 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Illan_Meslier_13092025_%288%29.jpg/500px-Illan_Meslier_13092025_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Illan_Meslier_13092025_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:29:46",
+   "object": "Illan Meslier 13092025 (8)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier130920258",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.229,
+     "sharp": 21,
+     "quality": null,
+     "lum": 115,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.49623093008995056,
+     "y": 0.16715961694717407,
+     "w": 0.05913260579109192,
+     "h": 0.08879110217094421,
+     "conf": 0.8376302123069763
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Illan Meslier 13092025 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illan_Meslier_13092025_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Illan_Meslier_13092025_%289%29.jpg/500px-Illan_Meslier_13092025_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Illan_Meslier_13092025_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 14:29:47",
+   "object": "Illan Meslier 13092025 (9)",
+   "desc": "Illan Meslier training at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Illan Meslier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Illan Meslier"
+    ]
+   ],
+   "photoKey": "illanmeslier130920259",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Illan Meslier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.18,
+     "sharp": 18,
+     "quality": null,
+     "lum": 131,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.46089503169059753,
+     "y": 0.25973787903785706,
+     "w": 0.05478206276893616,
+     "h": 0.08228254318237305,
+     "conf": 0.7719237208366394
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-04T00:03:58.905Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:52:47.055Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 12,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"illan meslier\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:35:05.022Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:03.301Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:31:37.604Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56249966 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:03:20.359Z"
+ }
+}

@@ -1,0 +1,1604 @@
+{
+ "id": "Q68039",
+ "name": "Zbigniew Boniek",
+ "era": "everyone else",
+ "rank": 505,
+ "category": "Zbigniew Boniek",
+ "categoriesOnRecord": [
+  "Zbigniew Boniek"
+ ],
+ "p18": [
+  "Boniek Zbigniew.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "file name: another player's last name": 6,
+  "not a picture": 1,
+  "art, by its text or categories": 2,
+  "under 400 px, or very wide": 6,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zbigniew Boniek"
+   ],
+   "files": 54,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Kees Kist in duel met Poolse doelman Keelka, Bestanddeelnr 930-4946.jpg",
+   "another player's whole name",
+   "kees kist"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spelers Pools nationaal elftal in centrum Amsterdam v.l.n.r. Smolarek, Boniek e, Bestanddeelnr 933-8180 (Boniek cropped).jpg",
+   "another player's last name",
+   "smolarek"
+  ],
+  [
+   "Spelers Pools nationaal elftal in centrum Amsterdam v.l.n.r. Smolarek, Boniek e, Bestanddeelnr 933-8180.jpg",
+   "another player's last name",
+   "smolarek"
+  ],
+  [
+   "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4928 (Boniek cropped).jpg",
+   "another player's last name",
+   "lato"
+  ],
+  [
+   "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4928.jpg",
+   "another player's last name",
+   "lato"
+  ],
+  [
+   "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4929 (Boniek cropped).jpg",
+   "another player's last name",
+   "lato"
+  ],
+  [
+   "V.l.n.r. Lato, Boniek en trainer Kulesza, Bestanddeelnr 930-4929.jpg",
+   "another player's last name",
+   "lato"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zbigniew Boniek 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Zbigniew_Boniek_2015.jpg/500px-Zbigniew_Boniek_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 735,
+    "original": false
+   },
+   "original": {
+    "w": 879,
+    "h": 1292,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Zbigniew_Boniek_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gor",
+   "date": "2015-04-09 16:39",
+   "object": "Zbigniew Boniek 2015",
+   "desc": "Zbigniew Boniek przed meczem półfinału Pucharu Polski, Lech Poznań - Błękitni Stargard Szczeciński w 2015 roku",
+   "cats": [
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "879 x 1292: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.182,
+     "sharp": 798,
+     "quality": null,
+     "lum": 82,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 324
+    },
+    "face": {
+     "x": 0.08421164751052856,
+     "y": 0.2732737362384796,
+     "w": 0.6471574306488037,
+     "h": 0.4402242600917816,
+     "conf": 0.7628616690635681
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Zbigniew Boniek (6254544711).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_(6254544711).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Zbigniew_Boniek_%286254544711%29.jpg/500px-Zbigniew_Boniek_%286254544711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Zbigniew_Boniek_%286254544711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:12",
+   "object": "Zbigniew Boniek (6254544711)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek6254544711",
+   "photoNumber": "6254544711",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "768 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -36,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.292,
+     "sharp": 386,
+     "quality": null,
+     "lum": 82,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 168
+    },
+    "face": {
+     "x": 0.2501053214073181,
+     "y": 0.10689492523670197,
+     "w": 0.3357674479484558,
+     "h": 0.251695454120636,
+     "conf": 0.9065291881561279
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Gwiazda Zbigniew Boniek.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Gwiazda_Zbigniew_Boniek.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Gwiazda_Zbigniew_Boniek.JPG/500px-Gwiazda_Zbigniew_Boniek.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 2448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Gwiazda_Zbigniew_Boniek.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Lukasz2",
+   "date": "2015-08-05",
+   "object": "Gwiazda Zbigniew Boniek",
+   "desc": "Gwiazda w Alei Gwiazd sportu we Władysławowie",
+   "cats": [
+    "Avenue of the Sports Stars in Władysławowo",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "gwiazdazbigniewboniek",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3264 x 2448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Boniek - Internazionali BNL d'Italia (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boniek_-_Internazionali_BNL_d%27Italia_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Boniek_-_Internazionali_BNL_d%27Italia_%28cropped%29.jpg/500px-Boniek_-_Internazionali_BNL_d%27Italia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 351,
+    "original": false
+   },
+   "original": {
+    "w": 1962,
+    "h": 1378,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Boniek_-_Internazionali_BNL_d%27Italia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hengist Decius",
+   "date": "2008-05-12 18:53:16",
+   "object": "Boniek - Internazionali BNL d'Italia (cropped)",
+   "desc": "Zbigniew Boniek during 2008 Internazionali BNL d'Italia (women's first round).",
+   "cats": [
+    "2008 Internazionali d'Italia",
+    "Internazionali d'Italia",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "boniekinternazionalibnlditalia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1962 x 1378: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Bydgoskie Autografy - Zbigniew Boniek 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bydgoskie_Autografy_-_Zbigniew_Boniek_2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Bydgoskie_Autografy_-_Zbigniew_Boniek_2007.jpg/500px-Bydgoskie_Autografy_-_Zbigniew_Boniek_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bydgoskie_Autografy_-_Zbigniew_Boniek_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Pit1233",
+   "date": "2010",
+   "object": "Bydgoskie Autografy - Zbigniew Boniek 2007",
+   "desc": "Bydgoska Aleja Autografów - Zbogniew Boniek, 2007",
+   "cats": [
+    "Bydgoska Aleja Autografów",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "bydgoskieautografyzbigniewboniek2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1024 x 752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Gianni Infantino i Zbigniew Boniek (6254538187).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gianni_Infantino_i_Zbigniew_Boniek_(6254538187).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gianni_Infantino_i_Zbigniew_Boniek_%286254538187%29.jpg/500px-Gianni_Infantino_i_Zbigniew_Boniek_%286254538187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Gianni_Infantino_i_Zbigniew_Boniek_%286254538187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:07",
+   "object": "Gianni Infantino i Zbigniew Boniek (6254538187)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "Gianni Infantino",
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "gianniinfantinoizbigniewboniek6254538187",
+   "photoNumber": "6254538187",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Gianni Infantino i Zbigniew Boniek (6255068104).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gianni_Infantino_i_Zbigniew_Boniek_(6255068104).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gianni_Infantino_i_Zbigniew_Boniek_%286255068104%29.jpg/500px-Gianni_Infantino_i_Zbigniew_Boniek_%286255068104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gianni_Infantino_i_Zbigniew_Boniek_%286255068104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:06",
+   "object": "Gianni Infantino i Zbigniew Boniek (6255068104)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "Gianni Infantino",
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "gianniinfantinoizbigniewboniek6255068104",
+   "photoNumber": "6255068104",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Boniek - Internazionali BNL d'Italia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boniek_-_Internazionali_BNL_d%27Italia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Boniek_-_Internazionali_BNL_d%27Italia.jpg/500px-Boniek_-_Internazionali_BNL_d%27Italia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Boniek_-_Internazionali_BNL_d%27Italia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hengist Decius",
+   "date": "2008-05-12 18:53:16",
+   "object": "Boniek - Internazionali BNL d'Italia",
+   "desc": "Zbigniew Boniek during 2008 Internazionali BNL d'Italia (women's first round).",
+   "cats": [
+    "2008 Internazionali d'Italia",
+    "Internazionali d'Italia",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "boniekinternazionalibnlditalia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Euro 2012 qualifying play-offs draw (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Euro_2012_qualifying_play-offs_draw_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Euro_2012_qualifying_play-offs_draw_%282%29.jpg/500px-Euro_2012_qualifying_play-offs_draw_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Euro_2012_qualifying_play-offs_draw_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik",
+   "date": "2011-10-13 11:13:01",
+   "object": "Euro 2012 qualifying play-offs draw (2)",
+   "desc": "Gianni Infantino (left) and Zbigniew Boniek (right) during UEFA EURO 2012 qualifying play-offs draw, that took place in Sheraton Hotel in Cracow.",
+   "cats": [
+    "Gianni Infantino",
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "euro2012qualifyingplayoffsdraw2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Aleja Gwiazd Piłki Nożnej Stadion Narodowy Zbigniew Boniek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleja_Gwiazd_Pi%C5%82ki_No%C5%BCnej_Stadion_Narodowy_Zbigniew_Boniek.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Aleja_Gwiazd_Pi%C5%82ki_No%C5%BCnej_Stadion_Narodowy_Zbigniew_Boniek.jpg/500px-Aleja_Gwiazd_Pi%C5%82ki_No%C5%BCnej_Stadion_Narodowy_Zbigniew_Boniek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 7360,
+    "h": 4912,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Aleja_Gwiazd_Pi%C5%82ki_No%C5%BCnej_Stadion_Narodowy_Zbigniew_Boniek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 pl",
+   "author": "Adrian Grycuk",
+   "date": "2018-06-15 18:06:31",
+   "object": "Aleja Gwiazd Piłki Nożnej Stadion Narodowy Zbigniew Boniek",
+   "desc": "Aleja Gwiazd Piłki Nożnej na promenadzie Stadionu Narodowego w Warszawie. Wmurowana tablica z odciskami stóp Zbigniewa Bońka",
+   "cats": [
+    "Aleja Gwiazd Piłki Nożnej",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "alejagwiazdpilkinoznejstadionnarodowyzbigniewboniek",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "7360 x 4912: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Zbigniew Boniek (6254545711).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_(6254545711).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Zbigniew_Boniek_%286254545711%29.jpg/500px-Zbigniew_Boniek_%286254545711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Zbigniew_Boniek_%286254545711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:12",
+   "object": "Zbigniew Boniek (6254545711)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek6254545711",
+   "photoNumber": "6254545711",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "768 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 235,
+     "quality": null,
+     "lum": 83,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 138
+    },
+    "face": {
+     "x": 0.053593069314956665,
+     "y": 0.12563523650169373,
+     "w": 0.27653101086616516,
+     "h": 0.20726609230041504,
+     "conf": 0.6794018745422363
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Gianni Infantino i Zbigniew Boniek (6255072060).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gianni_Infantino_i_Zbigniew_Boniek_(6255072060).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Gianni_Infantino_i_Zbigniew_Boniek_%286255072060%29.jpg/500px-Gianni_Infantino_i_Zbigniew_Boniek_%286255072060%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Gianni_Infantino_i_Zbigniew_Boniek_%286255072060%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:09",
+   "object": "Gianni Infantino i Zbigniew Boniek (6255072060)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "Gianni Infantino",
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "gianniinfantinoizbigniewboniek6255072060",
+   "photoNumber": "6255072060",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Zbigniew Boniek (6255082712).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_(6255082712).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Zbigniew_Boniek_%286255082712%29.jpg/500px-Zbigniew_Boniek_%286255082712%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Zbigniew_Boniek_%286255082712%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:25",
+   "object": "Zbigniew Boniek (6255082712)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek6255082712",
+   "photoNumber": "6255082712",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "768 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Gianni Infantino i Zbigniew Boniek (6255074324).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gianni_Infantino_i_Zbigniew_Boniek_(6255074324).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gianni_Infantino_i_Zbigniew_Boniek_%286255074324%29.jpg/500px-Gianni_Infantino_i_Zbigniew_Boniek_%286255074324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gianni_Infantino_i_Zbigniew_Boniek_%286255074324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:11",
+   "object": "Gianni Infantino i Zbigniew Boniek (6255074324)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "Gianni Infantino",
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "gianniinfantinoizbigniewboniek6255074324",
+   "photoNumber": "6255074324",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Zbigniew Boniek 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Zbigniew_Boniek_2011.jpg/500px-Zbigniew_Boniek_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Zbigniew_Boniek_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "DrabikPany",
+   "date": "2011-10-13",
+   "object": "Zbigniew Boniek 2011",
+   "desc": "Zbigniew Boniek in 2011.",
+   "cats": [
+    "Red beards",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "768 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.151,
+     "sharp": 791,
+     "quality": null,
+     "lum": 69,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 264
+    },
+    "face": {
+     "x": 0.1539355367422104,
+     "y": 0.16143842041492462,
+     "w": 0.5289134383201599,
+     "h": 0.39650630950927734,
+     "conf": 0.8104091882705688
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Gianni Infantino i Zbigniew Boniek (6255080094).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gianni_Infantino_i_Zbigniew_Boniek_(6255080094).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Gianni_Infantino_i_Zbigniew_Boniek_%286255080094%29.jpg/500px-Gianni_Infantino_i_Zbigniew_Boniek_%286255080094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Gianni_Infantino_i_Zbigniew_Boniek_%286255080094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:14",
+   "object": "Gianni Infantino i Zbigniew Boniek (6255080094)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "Gianni Infantino",
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "gianniinfantinoizbigniewboniek6255080094",
+   "photoNumber": "6255080094",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Zbigniew Boniek 2011 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_2011_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Zbigniew_Boniek_2011_%281%29.jpg/500px-Zbigniew_Boniek_2011_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 754,
+    "h": 1005,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Zbigniew_Boniek_2011_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik",
+   "date": "2011-10-13 11:11:22",
+   "object": "Zbigniew Boniek 2011 (1)",
+   "desc": "Zbigniew Boniek during UEFA EURO 2012 qualifying play-offs draw, that took place in Sheraton Hotel in Cracow.",
+   "cats": [
+    "Red beards",
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek20111",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "754 x 1005: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.169,
+     "sharp": 1018,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 182
+    },
+    "face": {
+     "x": 0.31617194414138794,
+     "y": 0.15950298309326172,
+     "w": 0.3638274669647217,
+     "h": 0.273052453994751,
+     "conf": 0.8130673170089722
+    },
+    "crop": {
+     "x": 0.1337,
+     "y": 0,
+     "s": 0.8663,
+     "side": 653,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 36,
+    "rank": 1
+   }
+  },
+  {
+   "order": 18,
+   "file": "Zbigniew Boniek 2011 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_2011_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Zbigniew_Boniek_2011_%282%29.jpg/500px-Zbigniew_Boniek_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 606,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 931,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Zbigniew_Boniek_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik",
+   "date": "2011-10-13 11:25:33",
+   "object": "Zbigniew Boniek 2011 (2)",
+   "desc": "Zbigniew Boniek after UEFA EURO 2012 qualifying play-offs draw, that took place in Sheraton Hotel in Cracow.",
+   "cats": [
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek20112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "768 x 931: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.276,
+     "sharp": 314,
+     "quality": null,
+     "lum": 91,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.4135556221008301,
+     "y": 0.166678786277771,
+     "w": 0.2080974578857422,
+     "h": 0.17166075110435486,
+     "conf": 0.7882692813873291
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Zbigniew Boniek (6254565201).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_(6254565201).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Zbigniew_Boniek_%286254565201%29.jpg/500px-Zbigniew_Boniek_%286254565201%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 555,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Zbigniew_Boniek_%286254565201%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 09:57",
+   "object": "Zbigniew Boniek (6254565201)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek6254565201",
+   "photoNumber": "6254565201",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "768 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 878,
+     "quality": null,
+     "lum": 96,
+     "faceShare": 0.42,
+     "pitch": 36,
+     "faces": 1,
+     "facePx": 115
+    },
+    "face": {
+     "x": 0.42410677671432495,
+     "y": 0.22223271429538727,
+     "w": 0.2301785945892334,
+     "h": 0.20731939375400543,
+     "conf": 0.8597036004066467
+    },
+    "crop": {
+     "x": 0.2216,
+     "y": 0.0533,
+     "s": 0.548,
+     "side": 421,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 26,
+    "rank": 2
+   }
+  },
+  {
+   "order": 20,
+   "file": "Zbigniew Boniek (6254539161).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_(6254539161).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Zbigniew_Boniek_%286254539161%29.jpg/500px-Zbigniew_Boniek_%286254539161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Zbigniew_Boniek_%286254539161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:08",
+   "object": "Zbigniew Boniek (6254539161)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek6254539161",
+   "photoNumber": "6254539161",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.26,
+     "sharp": 70,
+     "quality": null,
+     "lum": 84,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.6220049262046814,
+     "y": 0.3978017568588257,
+     "w": 0.18487101793289185,
+     "h": 0.2465178370475769,
+     "conf": 0.7992114424705505
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Zbigniew Boniek (6254547949).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_(6254547949).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Zbigniew_Boniek_%286254547949%29.jpg/500px-Zbigniew_Boniek_%286254547949%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Zbigniew_Boniek_%286254547949%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:13",
+   "object": "Zbigniew Boniek (6254547949)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek6254547949",
+   "photoNumber": "6254547949",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.342,
+     "sharp": 62,
+     "quality": null,
+     "lum": 81,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.06908633559942245,
+     "y": 0.15648417174816132,
+     "w": 0.1219773069024086,
+     "h": 0.16265739500522614,
+     "conf": 0.8823887705802917
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Zbigniew Boniek (6255071066).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zbigniew_Boniek_(6255071066).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Zbigniew_Boniek_%286255071066%29.jpg/500px-Zbigniew_Boniek_%286255071066%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Zbigniew_Boniek_%286255071066%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik from Poland",
+   "date": "2011-10-13 11:07",
+   "object": "Zbigniew Boniek (6255071066)",
+   "desc": "Zdjęcie zrobione podczas losowania par barażowych eliminacji EURO 2012 w Krakowie.",
+   "cats": [
+    "UEFA Euro 2012 qualifying play-offs draw",
+    "Zbigniew Boniek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zbigniew Boniek"
+    ]
+   ],
+   "photoKey": "zbigniewboniek6255071066",
+   "photoNumber": "6255071066",
+   "passed": [
+    "in his own category \"Zbigniew Boniek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -49,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.453,
+     "sharp": 83,
+     "quality": null,
+     "lum": 99,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.6752079725265503,
+     "y": 0.35848110914230347,
+     "w": 0.1853194236755371,
+     "h": 0.247087299823761,
+     "conf": 0.7552316784858704
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 22,
+ "at": "2026-12-02T21:13:54.956Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:32:34.024Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 22,
+  "pass": 2,
+  "clean": 0,
+  "best": "Zbigniew Boniek 2011 (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"zbigniew boniek\" filetype:bitmap filew:>499"
+  ],
+  "found": 47,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 30,
+   "outside his category: his whole name not in its file name or title": 13,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:12:12.020Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:29:48.639Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 54,
+  "removed": {
+   "already in his lists": 30,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "not a picture": 1,
+   "art, by its text or categories": 2,
+   "licence or author": 1,
+   "dated outside his playing years ±1": 15,
+   "description: another player's last name": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:11:07.155Z",
+  "sharpFloor": 300
+ },
+ "doubts": [
+  [
+   "Spelers Pools nationaal elftal in centrum Amsterdam Boniek in poffertjeskraam o, Bestanddeelnr 933-8181.jpg",
+   "depicts: description: another player's last name",
+   "holland"
+  ],
+  [
+   "Nederland tegen Polen 0-0 in Olympisch Stadion in Amsterdam Lazarek, nr. 11, 12, Bestanddeelnr 933-8193 (cropped).jpg",
+   "depicts: description: another player's last name",
+   "holland"
+  ],
+  [
+   "Nederland tegen Polen 0-0 in Olympisch Stadion in Amsterdam Lazarek, nr. 11, 12, Bestanddeelnr 933-8193.jpg",
+   "depicts: description: another player's last name",
+   "holland"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q68039 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "description: another player's last name": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:25:59.432Z"
+ }
+}

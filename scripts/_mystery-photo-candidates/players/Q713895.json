@@ -1,0 +1,1772 @@
+{
+ "id": "Q713895",
+ "name": "Dušan Tadić",
+ "era": "playing now",
+ "rank": 1432,
+ "category": "Dušan Tadić",
+ "categoriesOnRecord": [
+  "Dušan Tadić"
+ ],
+ "p18": [
+  "Dušan Tadić (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 28
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dušan Tadić"
+   ],
+   "files": 51,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 51,
+ "someoneElse": [
+  [
+   "Chelsea 4 Ajax 4 (49022677533) (cropped, Kurt Zouma and Nicolás Tagliafico).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 049.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 067.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 101.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (14).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (17).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Snajperinjo with Dusan Tadic and Filip Kostic.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Audi- quattro-Cup 47 (Dusan Tadic).JPG",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dušan Tadić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Du%C5%A1an_Tadi%C4%87.jpg/500px-Du%C5%A1an_Tadi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Du%C5%A1an_Tadi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-27 20:27:18",
+   "object": "Dušan Tadić",
+   "desc": "Сборная Бразилии оставляет Сербию за бортом ЧМ-2018 и выходит в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Dušan Tadić",
+    "Number 10 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "564 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.207,
+     "sharp": 397,
+     "quality": null,
+     "lum": 123,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 122
+    },
+    "face": {
+     "x": 0.24737276136875153,
+     "y": 0.1024920642375946,
+     "w": 0.24301408231258392,
+     "h": 0.17138981819152832,
+     "conf": 0.8337103724479675
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Dušan Tadić 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Du%C5%A1an_Tadi%C4%87_2018.jpg/500px-Du%C5%A1an_Tadi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 531,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Du%C5%A1an_Tadi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-27",
+   "object": "Dušan Tadić 2018",
+   "desc": "Serbian footballer Dušan Tadić on 27 June 2018, during the 2018 FIFA World Cup group stage match between Serbia and Brazil.",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Dušan Tadić",
+    "Number 10 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadic2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "531 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.206,
+     "sharp": 386,
+     "quality": null,
+     "lum": 126,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 127
+    },
+    "face": {
+     "x": 0.23391905426979065,
+     "y": 0.10433418303728104,
+     "w": 0.2547333538532257,
+     "h": 0.1691579818725586,
+     "conf": 0.8625876307487488
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Dusan Tadic Beerschot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dusan_Tadic_Beerschot.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Dusan_Tadic_Beerschot.jpg/500px-Dusan_Tadic_Beerschot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3056,
+    "h": 2292,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Dusan_Tadic_Beerschot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Postma1989",
+   "date": "2011-07-09",
+   "object": "Dusan Tadic Beerschot",
+   "desc": "Tadiç during the game FC Groningen - Beerschot AC",
+   "cats": [
+    "Dušan Tadić",
+    "FC Groningen v Beerschot AC, 9 July 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicbeerschot",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3056 x 2292: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ser-Swi (36).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ser-Swi_(36).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ser-Swi_%2836%29.jpg/500px-Ser-Swi_%2836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 762,
+    "original": false
+   },
+   "original": {
+    "w": 614,
+    "h": 936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ser-Swi_%2836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "Taken on 24 June 2018, 00:42:51",
+   "object": "Ser-Swi (36)",
+   "desc": "Dušan Tadić",
+   "cats": [
+    "2018 FIFA World Cup Match 26, Serbia v Switzerland",
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "serswi36",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "614 x 936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.049,
+     "sharp": 1195,
+     "quality": null,
+     "lum": 150,
+     "pitch": 36,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.5579447746276855,
+     "y": 0.035493120551109314,
+     "w": 0.14575690031051636,
+     "h": 0.09557637572288513,
+     "conf": 0.8744353652000427
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Dusan Tadic v Sevilla 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dusan_Tadic_v_Sevilla_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dusan_Tadic_v_Sevilla_2017.jpg/500px-Dusan_Tadic_v_Sevilla_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 605,
+    "original": false
+   },
+   "original": {
+    "w": 676,
+    "h": 818,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Dusan_Tadic_v_Sevilla_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:46",
+   "object": "Dusan Tadic v Sevilla 2017",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicvsevilla2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "676 x 818: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 176,
+     "quality": null,
+     "lum": 159,
+     "faceShare": 0.421,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.19593383371829987,
+     "y": 0.06817998737096786,
+     "w": 0.10523204505443573,
+     "h": 0.08698339015245438,
+     "conf": 0.7053605914115906
+    },
+    "crop": {
+     "x": 0.1301,
+     "y": 0,
+     "s": 0.2506,
+     "side": 169,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 39,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Dusan Tadic EURO2024.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Dusan_Tadic_EURO2024.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dusan_Tadic_EURO2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 490,
+    "h": 848,
+    "original": true
+   },
+   "original": {
+    "w": 490,
+    "h": 848,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dusan_Tadic_EURO2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "3 SPORTS RWANDA",
+   "date": "2024-06-15",
+   "object": "Dusan Tadic EURO2024",
+   "desc": "Screenshot from the YouTube clip of Dusana Tadic's press conference at EURO2024.",
+   "cats": [
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadiceuro2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "490 x 848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Dušan Tadić, Fenerbahçe v. Ankaragücü.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87,_Fenerbah%C3%A7e_v._Ankarag%C3%BCc%C3%BC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Du%C5%A1an_Tadi%C4%87%2C_Fenerbah%C3%A7e_v._Ankarag%C3%BCc%C3%BC.jpg/500px-Du%C5%A1an_Tadi%C4%87%2C_Fenerbah%C3%A7e_v._Ankarag%C3%BCc%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 2868,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Du%C5%A1an_Tadi%C4%87%2C_Fenerbah%C3%A7e_v._Ankarag%C3%BCc%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bjelica",
+   "date": "2024-01-28 20:18:31",
+   "object": "Dušan Tadić, Fenerbahçe v. Ankaragücü",
+   "desc": "Dušan Tadić, Fenerbahçe v. Ankaragücü",
+   "cats": [
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicfenerbahcevankaragucu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2868 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 115,
+     "quality": null,
+     "lum": 138,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.438850462436676,
+     "y": 0.4149452745914459,
+     "w": 0.07029825448989868,
+     "h": 0.04997292160987854,
+     "conf": 0.7894861698150635
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Dušan Tadić ve Zaferin Rengi tanıtım.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87_ve_Zaferin_Rengi_tan%C4%B1t%C4%B1m.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Du%C5%A1an_Tadi%C4%87_ve_Zaferin_Rengi_tan%C4%B1t%C4%B1m.jpg/500px-Du%C5%A1an_Tadi%C4%87_ve_Zaferin_Rengi_tan%C4%B1t%C4%B1m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Du%C5%A1an_Tadi%C4%87_ve_Zaferin_Rengi_tan%C4%B1t%C4%B1m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bjelica",
+   "date": "2024-01-21 15:21:24",
+   "object": "Dušan Tadić ve Zaferin Rengi tanıtım",
+   "desc": "Fenerbahçe vs. Samsunspor maçında Dušan Tadić ve arka planda Zaferin Rengi film tanıtımı",
+   "cats": [
+    "2023–24 Fenerbahçe SK season",
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicvezaferinrengitanitim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Dusan Tadic penalty against Arsenal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dusan_Tadic_penalty_against_Arsenal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Dusan_Tadic_penalty_against_Arsenal.jpg/500px-Dusan_Tadic_penalty_against_Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3774,
+    "h": 2516,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Dusan_Tadic_penalty_against_Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2014-09-23 20:05:57",
+   "object": "Dusan Tadic penalty against Arsenal",
+   "desc": "Southampton's Dusan Tadic scoring a penalty, his first goal for the club, as they defated Arsenal in 2014",
+   "cats": [
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicpenaltyagainstarsenal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3774 x 2516: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Dušan Tadić na utakmici protiv Crne Gore 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg/500px-Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 21:10:20",
+   "object": "Dušan Tadić na utakmici protiv Crne Gore 2",
+   "desc": "Dušan Tadić at the game against Montenegro im Podgorica, 27. march 2023.",
+   "cats": [
+    "Dušan Tadić",
+    "UEFA Euro 2024 qualifier Montenegro v Serbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicnautakmiciprotivcrnegore2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Dušan Tadić na utakmici protiv Crne Gore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore.jpg/500px-Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 507,
+    "original": false
+   },
+   "original": {
+    "w": 1601,
+    "h": 1624,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 20:27:32",
+   "object": "Dušan Tadić na utakmici protiv Crne Gore",
+   "desc": "Dušan Tadić at the game against Montenegro im Podgorica, 27. march 2023.",
+   "cats": [
+    "Dušan Tadić",
+    "UEFA Euro 2024 qualifier Montenegro v Serbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicnautakmiciprotivcrnegore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1601 x 1624: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Chelsea 4 Ajax 4 (49022677533) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_4_Ajax_4_(49022677533)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Chelsea_4_Ajax_4_%2849022677533%29_%28cropped%29.jpg/500px-Chelsea_4_Ajax_4_%2849022677533%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1083,
+    "original": false
+   },
+   "original": {
+    "w": 933,
+    "h": 2021,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Chelsea_4_Ajax_4_%2849022677533%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-11-05 20:32",
+   "object": "Chelsea 4 Ajax 4 (49022677533) (cropped)",
+   "desc": "5.11.19",
+   "cats": [
+    "Chelsea vs. Ajax - 4 November 2019",
+    "Dušan Tadić"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea4ajax449022677533",
+   "photoNumber": "49022677533",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "933 x 2021: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Chelsea 1 Southampton 3 (21319070484).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Southampton_3_(21319070484).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chelsea_1_Southampton_3_%2821319070484%29.jpg/500px-Chelsea_1_Southampton_3_%2821319070484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 968,
+    "original": false
+   },
+   "original": {
+    "w": 1327,
+    "h": 2569,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Chelsea_1_Southampton_3_%2821319070484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-10-03 17:17",
+   "object": "Chelsea 1 Southampton 3 (21319070484)",
+   "desc": "Chelsea 1 Southampton 3",
+   "cats": [
+    "Chelsea v Southampton, 3 October 2015",
+    "Dušan Tadić",
+    "Photographs by Chelsea Debs in October 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1southampton321319070484",
+   "photoNumber": "21319070484",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1327 x 2569: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "GAE - Ajax - 52788069121.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788069121.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/GAE_-_Ajax_-_52788069121.jpg/500px-GAE_-_Ajax_-_52788069121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/GAE_-_Ajax_-_52788069121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 13:09:02",
+   "object": "GAE - Ajax - 52788069121",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Dušan Tadić",
+    "Gerrit Nauber",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Jay Idzes",
+    "Jeffrey de Lange",
+    "Jumping catch",
+    "Lorenzo Lucca",
+    "Men jumping",
+    "Number 3 on association football kits",
+    "Sander van der Eijk"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gaeajax52788069121",
+   "photoNumber": "52788069121",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 2667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "GAE - Ajax - 52788073421.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788073421.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/GAE_-_Ajax_-_52788073421.jpg/500px-GAE_-_Ajax_-_52788073421.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/GAE_-_Ajax_-_52788073421.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:37:02",
+   "object": "GAE - Ajax - 52788073421",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Dušan Tadić",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Number 10 on association football kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gaeajax52788073421",
+   "photoNumber": "52788073421",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 2667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Southampton FC versus Sevilla (35555660644).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35555660644).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Southampton_FC_versus_Sevilla_%2835555660644%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835555660644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3689,
+    "h": 2459,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Southampton_FC_versus_Sevilla_%2835555660644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:44",
+   "object": "Southampton FC versus Sevilla (35555660644)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35555660644",
+   "photoNumber": "35555660644",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3689 x 2459: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Southampton FC versus Sevilla (35994619870).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35994619870).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Southampton_FC_versus_Sevilla_%2835994619870%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835994619870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1797,
+    "h": 1198,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Southampton_FC_versus_Sevilla_%2835994619870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:07",
+   "object": "Southampton FC versus Sevilla (35994619870)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35994619870",
+   "photoNumber": "35994619870",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1797 x 1198: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "GAE - Ajax - 52788074071.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788074071.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/GAE_-_Ajax_-_52788074071.jpg/500px-GAE_-_Ajax_-_52788074071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/GAE_-_Ajax_-_52788074071.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:24:55",
+   "object": "GAE - Ajax - 52788074071",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Association football captain armbands",
+    "Dušan Tadić",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gaeajax52788074071",
+   "photoNumber": "52788074071",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 2667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Southampton FC versus Sevilla (35994700290).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35994700290).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Southampton_FC_versus_Sevilla_%2835994700290%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835994700290%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4531,
+    "h": 3021,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Southampton_FC_versus_Sevilla_%2835994700290%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:09",
+   "object": "Southampton FC versus Sevilla (35994700290)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35994700290",
+   "photoNumber": "35994700290",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4531 x 3021: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "GAE - Ajax - 52788077786.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788077786.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/GAE_-_Ajax_-_52788077786.jpg/500px-GAE_-_Ajax_-_52788077786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/GAE_-_Ajax_-_52788077786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 10:58:59",
+   "object": "GAE - Ajax - 52788077786",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Dušan Tadić",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gaeajax52788077786",
+   "photoNumber": "52788077786",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 2667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Southampton FC versus Sevilla (36223330392).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36223330392).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Southampton_FC_versus_Sevilla_%2836223330392%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836223330392%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2643,
+    "h": 1762,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Southampton_FC_versus_Sevilla_%2836223330392%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:39",
+   "object": "Southampton FC versus Sevilla (36223330392)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36223330392",
+   "photoNumber": "36223330392",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2643 x 1762: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "GAE - Ajax - 52788306269.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788306269.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/GAE_-_Ajax_-_52788306269.jpg/500px-GAE_-_Ajax_-_52788306269.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2666,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/GAE_-_Ajax_-_52788306269.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:24:54",
+   "object": "GAE - Ajax - 52788306269",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Association football captain armbands",
+    "Dušan Tadić",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gaeajax52788306269",
+   "photoNumber": "52788306269",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 2666: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "Southampton FC versus Sevilla (36346330426).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36346330426).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Southampton_FC_versus_Sevilla_%2836346330426%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836346330426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3316,
+    "h": 2211,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Southampton_FC_versus_Sevilla_%2836346330426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:41",
+   "object": "Southampton FC versus Sevilla (36346330426)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36346330426",
+   "photoNumber": "36346330426",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3316 x 2211: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 24,
+   "file": "GAE - Ajax - 52788306604.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788306604.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/GAE_-_Ajax_-_52788306604.jpg/500px-GAE_-_Ajax_-_52788306604.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/GAE_-_Ajax_-_52788306604.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:24:40",
+   "object": "GAE - Ajax - 52788306604",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Dušan Tadić",
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Isac Lidberg"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gaeajax52788306604",
+   "photoNumber": "52788306604",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 2667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 25,
+   "file": "Southampton FC versus Sevilla (36346411496).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36346411496).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Southampton_FC_versus_Sevilla_%2836346411496%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836346411496%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4550,
+    "h": 3033,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Southampton_FC_versus_Sevilla_%2836346411496%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:09",
+   "object": "Southampton FC versus Sevilla (36346411496)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36346411496",
+   "photoNumber": "36346411496",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4550 x 3033: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 26,
+   "file": "Southampton FC versus Sevilla (36391232355).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36391232355).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Southampton_FC_versus_Sevilla_%2836391232355%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836391232355%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1895,
+    "h": 1263,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Southampton_FC_versus_Sevilla_%2836391232355%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:22",
+   "object": "Southampton FC versus Sevilla (36391232355)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36391232355",
+   "photoNumber": "36391232355",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1895 x 1263: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 27,
+   "file": "Southampton FC versus Sevilla (36391283675).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36391283675).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Southampton_FC_versus_Sevilla_%2836391283675%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836391283675%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5015,
+    "h": 3343,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Southampton_FC_versus_Sevilla_%2836391283675%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:09",
+   "object": "Southampton FC versus Sevilla (36391283675)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36391283675",
+   "photoNumber": "36391283675",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5015 x 3343: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 28,
+   "file": "Southampton FC versus Sevilla (36254357551).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36254357551).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Southampton_FC_versus_Sevilla_%2836254357551%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836254357551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1330,
+    "h": 887,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Southampton_FC_versus_Sevilla_%2836254357551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:46",
+   "object": "Southampton FC versus Sevilla (36254357551)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36254357551",
+   "photoNumber": "36254357551",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1330 x 887: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-04T16:28:12.560Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q713895 filetype:bitmap filew:>499",
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "it depicts another player too": 10
+  },
+  "added": 17,
+  "at": "2026-12-04T22:22:25.981Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:26:55.986Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 27,
+  "pass": 1,
+  "clean": 0,
+  "best": "Dusan Tadic v Sevilla 2017.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dusan tadic\" filetype:bitmap filew:>499"
+  ],
+  "found": 46,
+  "removed": {
+   "already in his list, or already set aside there": 37,
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:38:59.428Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:49.934Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 51,
+  "removed": {
+   "already in his lists": 40,
+   "also in another person's category": 9,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:06:37.935Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:34:33.184Z"
+ }
+}

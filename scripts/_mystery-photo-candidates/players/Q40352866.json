@@ -1,0 +1,200 @@
+{
+ "id": "Q40352866",
+ "name": "Michaël Cuisance",
+ "era": "playing now",
+ "rank": 5335,
+ "category": "Michaël Cuisance",
+ "categoriesOnRecord": [
+  "Michaël Cuisance"
+ ],
+ "p18": [
+  "Cuisance 20250416.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michaël Cuisance"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Cuisance (Lens) (Michał Skóraś).jpg",
+   "another player's whole name",
+   "michal skoras"
+  ],
+  [
+   "Cuisance (Lens).jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cuisance 20250416.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuisance_20250416.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cuisance_20250416.jpg/500px-Cuisance_20250416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 1496,
+    "h": 1984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cuisance_20250416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Metroit1984",
+   "date": "2025-04-16",
+   "object": "Cuisance 20250416",
+   "desc": "Michaël Cuisance 2025",
+   "cats": [
+    "Michaël Cuisance"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Michaël Cuisance"
+    ]
+   ],
+   "photoKey": "cuisance20250416",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1496 x 1984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -14,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.152,
+     "sharp": 1003,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.628,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 314
+    },
+    "face": {
+     "x": 0.10480807721614838,
+     "y": 0.2962144911289215,
+     "w": 0.6277807950973511,
+     "h": 0.47343841195106506,
+     "conf": 0.8772676587104797
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0967,
+     "s": 1,
+     "side": 1496,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:32:24.477Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:29:51.433Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Cuisance 20250416.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:40.212Z"
+ },
+ "doubts": [
+  [
+   "Francia-usa-58.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Mickaël Cuisance.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-59.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Mickaël Cuisance (cropped).jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q40352866 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "description: another player's last name": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T23:16:24.231Z"
+ }
+}

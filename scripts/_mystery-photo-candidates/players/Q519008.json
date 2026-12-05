@@ -1,0 +1,939 @@
+{
+ "id": "Q519008",
+ "name": "André Gomes",
+ "era": "playing now",
+ "rank": 1104,
+ "category": "André Gomes",
+ "categoriesOnRecord": [
+  "André Gomes"
+ ],
+ "p18": [
+  "Andre Gomes NYCFC v Columbus 10 May 2026-65 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 7,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "André Gomes"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "André Filipe Tavares Gomes.jpg",
+   "another player's last name",
+   "tavares"
+  ],
+  [
+   "André Gomes and Bert Klemmer.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "André Gomes and Karl-Eerik Luigend.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "André Gomes and Nikita Martõnov.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "André Gomes and Nikita Martõnov2.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "André Gomes and Nikita Martõnov3.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14839156696).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Portugal U-19 squad vs Spain.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Portugal U-19 vs Estonia.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Rudy Camacho NYCFC v Columbus 10 May 2026-136.jpg",
+   "another player's last name",
+   "rudy"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andre Gomes NYCFC v Columbus 10 May 2026-65 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andre_Gomes_NYCFC_v_Columbus_10_May_2026-65_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Andre_Gomes_NYCFC_v_Columbus_10_May_2026-65_%28cropped%29.jpg/500px-Andre_Gomes_NYCFC_v_Columbus_10_May_2026-65_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3003,
+    "h": 4502,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Andre_Gomes_NYCFC_v_Columbus_10_May_2026-65_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-05-10 16:34:58",
+   "object": "Andre Gomes NYCFC v Columbus 10 May 2026-65 (cropped)",
+   "desc": "Andre Gomes during New York City FC vs Columbus Crew on May 10, 2026",
+   "cats": [
+    "André Gomes",
+    "New York City FC v Columbus Crew, 10 May 2026",
+    "WikiPortraits at 2026 Major League Soccer season (New York City FC v Columbus Crew, 10 May 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomesnycfcvcolumbus10may202665",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3003 x 4502: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.114,
+     "sharp": 1207,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.498,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 249
+    },
+    "face": {
+     "x": 0.19166865944862366,
+     "y": 0.17025797069072723,
+     "w": 0.49766990542411804,
+     "h": 0.3316594362258911,
+     "conf": 0.854640007019043
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3003,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "André Gomes (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Gomes_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Andr%C3%A9_Gomes_%281%29.jpg/500px-Andr%C3%A9_Gomes_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 1939,
+    "h": 2787,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Andr%C3%A9_Gomes_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-03 21:18",
+   "object": "André Gomes (1)",
+   "desc": "U-19 Estonia vs Portugal.",
+   "cats": [
+    "André Gomes",
+    "Estonia U-19 - Portugal U-19, 3 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomes1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1939 x 2787: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.06,
+     "sharp": 759,
+     "quality": null,
+     "lum": 130,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.3946756422519684,
+     "y": 0.08659271895885468,
+     "w": 0.2140798270702362,
+     "h": 0.1488981544971466,
+     "conf": 0.8393779397010803
+    },
+    "crop": {
+     "x": 0.2373,
+     "y": 0,
+     "s": 0.5097,
+     "side": 988,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "André Gomes (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Gomes_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Andr%C3%A9_Gomes_%282%29.jpg/500px-Andr%C3%A9_Gomes_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 720,
+    "original": false
+   },
+   "original": {
+    "w": 1552,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Andr%C3%A9_Gomes_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-03 22:12",
+   "object": "André Gomes (2)",
+   "desc": "U-19 Estonia vs Portugal.",
+   "cats": [
+    "André Gomes",
+    "Estonia U-19 - Portugal U-19, 3 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomes2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1552 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.152,
+     "sharp": 139,
+     "quality": null,
+     "lum": 113,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.27534019947052,
+     "y": 0.08293990045785904,
+     "w": 0.13299018144607544,
+     "h": 0.09233296662569046,
+     "conf": 0.8696565628051758
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Andre Gomes NYCFC v Columbus 10 May 2026-165.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andre_Gomes_NYCFC_v_Columbus_10_May_2026-165.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Andre_Gomes_NYCFC_v_Columbus_10_May_2026-165.jpg/500px-Andre_Gomes_NYCFC_v_Columbus_10_May_2026-165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Andre_Gomes_NYCFC_v_Columbus_10_May_2026-165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-05-10 17:53:05",
+   "object": "Andre Gomes NYCFC v Columbus 10 May 2026-165",
+   "desc": "Andre Gomes during New York City FC vs Columbus Crew on May 10, 2026",
+   "cats": [
+    "André Gomes",
+    "New York City FC v Columbus Crew, 10 May 2026",
+    "WikiPortraits at 2026 Major League Soccer season (New York City FC v Columbus Crew, 10 May 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomesnycfcvcolumbus10may2026165",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.246,
+     "sharp": 124,
+     "quality": null,
+     "lum": 115,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.4645935893058777,
+     "y": 0.19782397150993347,
+     "w": 0.10202324390411377,
+     "h": 0.06803196668624878,
+     "conf": 0.8881332874298096
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Andre Gomes NYCFC v Columbus 10 May 2026-182.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andre_Gomes_NYCFC_v_Columbus_10_May_2026-182.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Andre_Gomes_NYCFC_v_Columbus_10_May_2026-182.jpg/500px-Andre_Gomes_NYCFC_v_Columbus_10_May_2026-182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Andre_Gomes_NYCFC_v_Columbus_10_May_2026-182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-05-10 17:59:56",
+   "object": "Andre Gomes NYCFC v Columbus 10 May 2026-182",
+   "desc": "Andre Gomes during New York City FC vs Columbus Crew on May 10, 2026",
+   "cats": [
+    "André Gomes",
+    "New York City FC v Columbus Crew, 10 May 2026",
+    "WikiPortraits at 2026 Major League Soccer season (New York City FC v Columbus Crew, 10 May 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomesnycfcvcolumbus10may2026182",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.25,
+     "sharp": 282,
+     "quality": null,
+     "lum": 114,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.44989538192749023,
+     "y": 0.1144881621003151,
+     "w": 0.12077027559280396,
+     "h": 0.08055859059095383,
+     "conf": 0.9450799226760864
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Andre Gomes POR U19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andre_Gomes_POR_U19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Andre_Gomes_POR_U19.jpg/500px-Andre_Gomes_POR_U19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1375,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 2750,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Andre_Gomes_POR_U19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "6 July 2012 21:21, (Edited) 8 August 201",
+   "object": "Andre Gomes POR U19",
+   "desc": "André Gomes playing for Portugal U19 in a 2012 UEFA U19 Championship group match against Spain U19",
+   "cats": [
+    "André Gomes",
+    "Portugal U-19 - Spain U-19, 6 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomesporu19",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1000 x 2750: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.319,
+     "sharp": 15,
+     "quality": null,
+     "lum": 136,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 137
+    },
+    "face": {
+     "x": 0.6835127472877502,
+     "y": 0.0845322459936142,
+     "w": 0.27392399311065674,
+     "h": 0.09958532452583313,
+     "conf": 0.8605301380157471
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "André Gomes, Nikita Martõnov (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Gomes,_Nikita_Mart%C3%B5nov_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Andr%C3%A9_Gomes%2C_Nikita_Mart%C3%B5nov_%281%29.jpg/500px-Andr%C3%A9_Gomes%2C_Nikita_Mart%C3%B5nov_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 2047,
+    "h": 2935,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Andr%C3%A9_Gomes%2C_Nikita_Mart%C3%B5nov_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-03 21:18",
+   "object": "André Gomes, Nikita Martõnov (1)",
+   "desc": "U-19 Estonia vs Portugal.",
+   "cats": [
+    "André Gomes",
+    "Estonia U-19 - Portugal U-19, 3 July 2012",
+    "Nikita Martõnov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomesnikitamartonov1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2047 x 2935: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "André Gomes, Nikita Martõnov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Gomes,_Nikita_Mart%C3%B5nov.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Andr%C3%A9_Gomes%2C_Nikita_Mart%C3%B5nov.jpg/500px-Andr%C3%A9_Gomes%2C_Nikita_Mart%C3%B5nov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 313,
+    "original": false
+   },
+   "original": {
+    "w": 4401,
+    "h": 2756,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Andr%C3%A9_Gomes%2C_Nikita_Mart%C3%B5nov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-03 21:18",
+   "object": "André Gomes, Nikita Martõnov",
+   "desc": "U-19 Estonia vs Portugal.",
+   "cats": [
+    "André Gomes",
+    "Estonia U-19 - Portugal U-19, 3 July 2012",
+    "Nikita Martõnov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomesnikitamartonov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4401 x 2756: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "André Gomes2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Gomes2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Andr%C3%A9_Gomes2.jpg/500px-Andr%C3%A9_Gomes2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 716,
+    "original": false
+   },
+   "original": {
+    "w": 1889,
+    "h": 2705,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Andr%C3%A9_Gomes2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik",
+   "date": "2012-07-03 20:59:33",
+   "object": "André Gomes2",
+   "desc": "André Gomes",
+   "cats": [
+    "André Gomes",
+    "Estonia U-19 - Portugal U-19, 3 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomes2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1889 x 2705: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 1779,
+     "quality": null,
+     "lum": 145,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 137
+    },
+    "face": {
+     "x": 0.6009982824325562,
+     "y": 0.20028704404830933,
+     "w": 0.2748165726661682,
+     "h": 0.19180646538734436,
+     "conf": 0.6821745038032532
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Andre Gomes NYCFC v Columbus 10 May 2026-65.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andre_Gomes_NYCFC_v_Columbus_10_May_2026-65.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Andre_Gomes_NYCFC_v_Columbus_10_May_2026-65.jpg/500px-Andre_Gomes_NYCFC_v_Columbus_10_May_2026-65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Andre_Gomes_NYCFC_v_Columbus_10_May_2026-65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-05-10 16:34:58",
+   "object": "Andre Gomes NYCFC v Columbus 10 May 2026-65",
+   "desc": "Andre Gomes during New York City FC vs Columbus Crew on May 10, 2026",
+   "cats": [
+    "André Gomes",
+    "New York City FC v Columbus Crew, 10 May 2026",
+    "WikiPortraits at 2026 Major League Soccer season (New York City FC v Columbus Crew, 10 May 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomesnycfcvcolumbus10may202665",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.116,
+     "sharp": 1311,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.443,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 222
+    },
+    "face": {
+     "x": 0.20876076817512512,
+     "y": 0.18200626969337463,
+     "w": 0.4430524408817291,
+     "h": 0.29529619216918945,
+     "conf": 0.8302519917488098
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3333,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 1
+   }
+  },
+  {
+   "order": 11,
+   "file": "André Gomes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Gomes.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Andr%C3%A9_Gomes.jpg/500px-Andr%C3%A9_Gomes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2546,
+    "h": 1696,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Andr%C3%A9_Gomes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik",
+   "date": "2012-07-03 20:57:16",
+   "object": "André Gomes",
+   "desc": "André Gomes",
+   "cats": [
+    "André Gomes",
+    "Estonia U-19 - Portugal U-19, 3 July 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Gomes"
+    ]
+   ],
+   "photoKey": "andregomes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2546 x 1696: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 7,
+     "quality": null,
+     "lum": 102,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.37068575620651245,
+     "y": 0.11565318703651428,
+     "w": 0.0546877384185791,
+     "h": 0.08212912082672119,
+     "conf": 0.7478420734405518
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-04T16:14:14.244Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:07:01.794Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 11,
+  "pass": 3,
+  "clean": 3,
+  "best": "Andre Gomes NYCFC v Columbus 10 May 2026-65.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Everton 2 Chelsea 0 (33595229888).jpg",
+   "depicts: also in a category of another player (\"David Luiz in 2019\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q519008 filetype:bitmap filew:>499",
+  "found": 24,
+  "removed": {
+   "it depicts another player too": 4,
+   "already in his list, or already set aside there": 19,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:01:45.767Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:59.380Z"
+ }
+}

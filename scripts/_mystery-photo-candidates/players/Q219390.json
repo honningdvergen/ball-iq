@@ -1,0 +1,245 @@
+{
+ "id": "Q219390",
+ "name": "Giacinto Facchetti",
+ "era": "everyone else",
+ "rank": 834,
+ "category": "Giacinto Facchetti",
+ "categoriesOnRecord": [
+  "Giacinto Facchetti"
+ ],
+ "p18": [
+  "1966–67 Inter Milan - Giacinto Facchetti.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 2,
+  "file name: another player's last name": 6,
+  "file name: a joining word": 3,
+  "not a picture": 1,
+  "art, by its name": 1,
+  "licence or author": 16,
+  "art, by its text or categories": 2,
+  "description: another player's last name": 1,
+  "its text names another player": 4,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giacinto Facchetti"
+   ],
+   "files": 41,
+   "skipped": [
+    [
+     "Gianfelice Facchetti",
+     "its title does not name him"
+    ],
+    [
+     "Things named after Giacinto Facchetti",
+     "not photographs of him (\"named after\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 41,
+ "someoneElse": [
+  [
+   "1964–65 Inter Milan - Giacinto Facchetti, Helenio Herrera.jpg",
+   "another player's whole name",
+   "helenio herrera"
+  ],
+  [
+   "Italy v Soviet Union (Milan, 1966) - Mazzola, Facchetti, Juliano.jpg",
+   "another player's last name",
+   "mazzola"
+  ],
+  [
+   "1966–67 Serie A - AC Mantova v Inter Milan - Facchetti consoles Sarti.jpg",
+   "another player's last name",
+   "sarti"
+  ],
+  [
+   "UEFA Euro 1968 Final - Italy v Yugoslavia - Ilija Petković and Giacinto Facchetti.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Giacinto Facchetti during Roma-Inter (1968–69 Serie A).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "1970–71 Inter Milan - Heriberto Herrera and Facchetti.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1971–72 Serie A - Juventus v Inter Milan - Causio's hat-trick.jpg",
+   "another player's last name",
+   "causio"
+  ],
+  [
+   "Italy v Switzerland 1973-10-20 Odermatt - Camacho Jiménez - Facchetti.jpg",
+   "another player's last name",
+   "camacho"
+  ],
+  [
+   "ITA v USA 1975 Roma.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Jerseys of Facchetti & Mazzola.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Op de voorgrond voetballer Giacinto Facchetti, Bestanddeelnr 925-6248.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Football Club Internazionale 1963-64.jpg",
+   "its text names another player",
+   "\"jair da costa\""
+  ],
+  [
+   "Italy Team - Rome, 1965.jpg",
+   "its text names another player",
+   "\"sandro salvadore\""
+  ],
+  [
+   "Italy Team at Coverciano, 1969.jpg",
+   "its text names another player",
+   "\"ernesto castano\""
+  ],
+  [
+   "1975-09-10 Italy v FC Basel.jpg",
+   "its text names another player",
+   "\"dino zoff\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:59:41.295Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:16:23.511Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q219390 filetype:bitmap filew:>499",
+  "found": 18,
+  "removed": {
+   "not a picture": 1,
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 9,
+   "a scene, by its name": 2,
+   "licence or author": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T21:41:23.538Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"giacinto facchetti\" filetype:bitmap filew:>499"
+  ],
+  "found": 40,
+  "removed": {
+   "not a picture": 1,
+   "already in his list, or already set aside there": 15,
+   "a scene, by its name": 2,
+   "art, by its name": 2,
+   "licence or author": 17,
+   "outside his category: his whole name not in its file name or title": 1,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:59:20.998Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:48.456Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 41,
+  "removed": {
+   "already in his lists": 15,
+   "a scene, by its name": 2,
+   "not a picture": 1,
+   "art, by its name": 1,
+   "licence or author": 16,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 1,
+   "art, by its text or categories": 2,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:42:21.633Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 5,
+  "removed": {
+   "his whole name is not in its file name": 4,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:29:31.298Z"
+ }
+}

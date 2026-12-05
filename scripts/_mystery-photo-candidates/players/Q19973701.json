@@ -1,0 +1,157 @@
+{
+ "id": "Q19973701",
+ "name": "Robert Skov",
+ "era": "playing now",
+ "rank": 4030,
+ "category": "Robert Skov",
+ "categoriesOnRecord": [
+  "Robert Skov"
+ ],
+ "p18": [
+  "Robert Skov, Dinamarca x África do Sul - Olimpíadas Rio 2016 (cropped).jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 2,
+  "also in another person's category": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Robert Skov"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "doubts": [
+  [
+   "Robert Skov, Dinamarca x África do Sul - Olimpíadas Rio 2016 (cropped).jpg",
+   "description: another player's last name",
+   "mane"
+  ],
+  [
+   "Dinamarca x África do Sul - Futebol masculino - Olimpíadas Rio 2016 (28731014422).jpg",
+   "description: another player's last name",
+   "mane"
+  ],
+  [
+   "Dinamarca x África do Sul - Futebol masculino - Olimpíadas Rio 2016 (28759743051).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jacob Bruun Larsen\")"
+  ],
+  [
+   "Dinamarca x África do Sul - Futebol masculino - Olimpíadas Rio 2016 (28759744731).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jacob Bruun Larsen\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:41:34.531Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:02:46.536Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"robert skov\" filetype:bitmap filew:>499"
+  ],
+  "found": 38,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 2,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 31
+  },
+  "added": 0,
+  "at": "2026-12-04T06:10:05.141Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:12.960Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:49:57.861Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 4,
+  "removed": {
+   "his whole name is not in its file name": 3,
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:27:59.130Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19973701 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:31:34.793Z"
+ }
+}

@@ -1,0 +1,1978 @@
+{
+ "id": "Q15943423",
+ "name": "Joachim Andersen",
+ "era": "playing now",
+ "rank": 3720,
+ "category": "Joachim Andersen (footballer)",
+ "categoriesOnRecord": [
+  "Joachim Andersen (footballer)"
+ ],
+ "p18": [
+  "Joachim Andersen 22122024 (3).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: a joining word": 16,
+  "his whole name is not in its name or description": 60,
+  "a scene, by its text": 1,
+  "its text names another player": 2,
+  "under 400 px, or very wide": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joachim Andersen (footballer)"
+   ],
+   "files": 109,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 109,
+ "someoneElse": [
+  [
+   "Fulham v West Ham United 14092024 (2).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham v West Ham United 14092024 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fulham vs Brighton & Hove Albion 24012026 (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Harry Wilson, Timothy Castagne, Joachim Andersen, Antonee Robinson and Calvin Bassey 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joachim Andersen and Gonçalo Santos 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joachim Andersen and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joachim Andersen and Rodrigo Muniz 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joachim Andersen, Sander Berge and Alex Iwobi 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joachim Andersen, Tom Cairney and Harry Wilson 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Joe Gelhardt, Joachim Andersen, Ryan Sessegnon, Hidemasa Morita, Kenny Tete and Ryan Giles 17102026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jorge Cuenca and Joachim Andersen 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jorge Cuenca, Fernando Ferreira and Joachim Andersen 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jorge Cuenca, Fernando Ferreira and Joachim Andersen 22122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kyle Walker, Timothy Castagne and Joachim Andersen 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Steve Stone and Ian Woan 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Tom Cairney and Joachim Andersen 04012026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Zian Flemming and Joachim Andersen 21032026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0111.jpg",
+   "its text names another player",
+   "\"yussuf poulsen\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0129.jpg",
+   "its text names another player",
+   "\"willi orban\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joachim Andersen 22122024 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_22122024_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Joachim_Andersen_22122024_%283%29.jpg/500px-Joachim_Andersen_22122024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Joachim_Andersen_22122024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-22 16:47:19",
+   "object": "Joachim Andersen 22122024 (3)",
+   "desc": "Joachim Andersen signing autographs after the Fulham and Southampton match.",
+   "cats": [
+    "Fulham v Southampton, 22 December 2024",
+    "Joachim Andersen (footballer)",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen221220243",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.034,
+     "sharp": 252,
+     "quality": null,
+     "lum": 73,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 173
+    },
+    "face": {
+     "x": 0.23206226527690887,
+     "y": 0.34207871556282043,
+     "w": 0.34564101696014404,
+     "h": 0.2590351402759552,
+     "conf": 0.8364773392677307
+    },
+    "crop": {
+     "x": 0.0098,
+     "y": 0.1306,
+     "s": 0.823,
+     "side": 2489,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 5
+   }
+  },
+  {
+   "order": 2,
+   "file": "Joachim Andersen 04012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_04012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Joachim_Andersen_04012026_%281%29.jpg/500px-Joachim_Andersen_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 1458,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Joachim_Andersen_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:34:20",
+   "object": "Joachim Andersen 04012026 (1)",
+   "desc": "Joachim Andersen arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen040120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1458 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 17,
+     "eyes": 2,
+     "noseOffset": 0.066,
+     "sharp": 1745,
+     "quality": null,
+     "lum": 94,
+     "faceShare": 0.42,
+     "pitch": 44,
+     "faces": 1,
+     "facePx": 164
+    },
+    "face": {
+     "x": 0.34183183312416077,
+     "y": 0.16115915775299072,
+     "w": 0.3276425302028656,
+     "h": 0.18420517444610596,
+     "conf": 0.7404729127883911
+    },
+    "crop": {
+     "x": 0.0466,
+     "y": 0.0108,
+     "s": 0.7801,
+     "side": 1137,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 9
+   }
+  },
+  {
+   "order": 3,
+   "file": "Joachim Andersen 04012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_04012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Joachim_Andersen_04012026_%282%29.jpg/500px-Joachim_Andersen_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 833,
+    "original": false
+   },
+   "original": {
+    "w": 1502,
+    "h": 2503,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Joachim_Andersen_04012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 13:34:20",
+   "object": "Joachim Andersen 04012026 (2)",
+   "desc": "Joachim Andersen arriving at Craven Cottage prior to the match between Fulham and Liverpool",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen040120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1502 x 2503: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 38,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.23,
+     "sharp": 452,
+     "quality": null,
+     "lum": 122,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 149
+    },
+    "face": {
+     "x": 0.40884268283843994,
+     "y": 0.2079208344221115,
+     "w": 0.2975243926048279,
+     "h": 0.17855556309223175,
+     "conf": 0.7706029415130615
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Joachim Andersen 04012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_04012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Joachim_Andersen_04012026_%283%29.jpg/500px-Joachim_Andersen_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1066,
+    "original": false
+   },
+   "original": {
+    "w": 1369,
+    "h": 2919,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Joachim_Andersen_04012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-04 14:23:00",
+   "object": "Joachim Andersen 04012026 (3)",
+   "desc": "Joachim Andersen training prior to the match between Fulham and Liverpool.",
+   "cats": [
+    "Fulham v Liverpool, 4 January 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen040120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1369 x 2919: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.095,
+     "sharp": 1068,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.42,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.418803334236145,
+     "y": 0.11229297518730164,
+     "w": 0.18216150999069214,
+     "h": 0.08545887470245361,
+     "conf": 0.8470256924629211
+    },
+    "crop": {
+     "x": 0.3162,
+     "y": 0.0426,
+     "s": 0.4337,
+     "side": 594,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 48,
+    "rank": 8
+   }
+  },
+  {
+   "order": 5,
+   "file": "Joachim Andersen 06042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_06042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Joachim_Andersen_06042025_%281%29.jpg/500px-Joachim_Andersen_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 964,
+    "original": false
+   },
+   "original": {
+    "w": 1072,
+    "h": 2066,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Joachim_Andersen_06042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-06 12:36:51",
+   "object": "Joachim Andersen 06042025 (1)",
+   "desc": "Joachim Andersen arriving at Craven Cottage prior to the Premier League match between Fulham and Liverpool on 6 April 2025.",
+   "cats": [
+    "Fulham v Liverpool, 6 April 2025",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen060420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1072 x 2066: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.265,
+     "sharp": 1156,
+     "quality": null,
+     "lum": 107,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.4683344066143036,
+     "y": 0.10427789390087128,
+     "w": 0.18023279309272766,
+     "h": 0.09349784255027771,
+     "conf": 0.8166530132293701
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Joachim Andersen 07112026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_07112026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Joachim_Andersen_07112026_%281%29.jpg/500px-Joachim_Andersen_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 582,
+    "original": false
+   },
+   "original": {
+    "w": 2611,
+    "h": 3038,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Joachim_Andersen_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 14:45:06",
+   "object": "Joachim Andersen 07112026 (1)",
+   "desc": "Joachim Andersen prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 7 November 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen071120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2611 x 3038: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 43,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.43,
+     "sharp": 96,
+     "quality": null,
+     "lum": 110,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 131
+    },
+    "face": {
+     "x": 0.40997838973999023,
+     "y": 0.1836923062801361,
+     "w": 0.2612227201461792,
+     "h": 0.22436922788619995,
+     "conf": 0.7649803757667542
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Joachim Andersen 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Joachim_Andersen_09052026_%281%29.jpg/500px-Joachim_Andersen_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 604,
+    "original": false
+   },
+   "original": {
+    "w": 3142,
+    "h": 3793,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Joachim_Andersen_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 15:52:12",
+   "object": "Joachim Andersen 09052026 (1)",
+   "desc": "Joachim Andersen leaving the pitch after being sent-off during the ongoing match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 9 May 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen090520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3142 x 3793: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.464,
+     "sharp": 28,
+     "quality": null,
+     "lum": 149,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.5860625505447388,
+     "y": 0.12087871879339218,
+     "w": 0.15316855907440186,
+     "h": 0.12677651643753052,
+     "conf": 0.7272095680236816
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Joachim Andersen 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Joachim_Andersen_13092025_%281%29.jpg/500px-Joachim_Andersen_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 485,
+    "original": false
+   },
+   "original": {
+    "w": 2672,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Joachim_Andersen_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:31:18",
+   "object": "Joachim Andersen 13092025 (1)",
+   "desc": "Joachim Andersen arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen130920251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2672 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 16,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.124,
+     "sharp": 242,
+     "quality": null,
+     "lum": 109,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.32590916752815247,
+     "y": 0.14017289876937866,
+     "w": 0.2077067792415619,
+     "h": 0.21409937739372253,
+     "conf": 0.8678472638130188
+    },
+    "crop": {
+     "x": 0.1533,
+     "y": 0,
+     "s": 0.4945,
+     "side": 1321,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 13
+   }
+  },
+  {
+   "order": 9,
+   "file": "Joachim Andersen 13092025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_13092025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Joachim_Andersen_13092025_%282%29.jpg/500px-Joachim_Andersen_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 527,
+    "original": false
+   },
+   "original": {
+    "w": 2460,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Joachim_Andersen_13092025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:31:18",
+   "object": "Joachim Andersen 13092025 (2)",
+   "desc": "Joachim Andersen arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen130920252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2460 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.171,
+     "sharp": 804,
+     "quality": null,
+     "lum": 97,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.3427937924861908,
+     "y": 0.2542773485183716,
+     "w": 0.2334977090358734,
+     "h": 0.22155454754829407,
+     "conf": 0.9173426628112793
+    },
+    "crop": {
+     "x": 0.1413,
+     "y": 0.0735,
+     "s": 0.5559,
+     "side": 1368,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 10
+   }
+  },
+  {
+   "order": 10,
+   "file": "Joachim Andersen 13092025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_13092025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Joachim_Andersen_13092025_%283%29.jpg/500px-Joachim_Andersen_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 606,
+    "original": false
+   },
+   "original": {
+    "w": 2139,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Joachim_Andersen_13092025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:31:18",
+   "object": "Joachim Andersen 13092025 (3)",
+   "desc": "Joachim Andersen arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen130920253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2139 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.195,
+     "sharp": 1598,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.42,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 156
+    },
+    "face": {
+     "x": 0.3483494520187378,
+     "y": 0.39742404222488403,
+     "w": 0.311995267868042,
+     "h": 0.2574942111968994,
+     "conf": 0.9365251064300537
+    },
+    "crop": {
+     "x": 0.073,
+     "y": 0.1875,
+     "s": 0.7428,
+     "side": 1589,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 7
+   }
+  },
+  {
+   "order": 11,
+   "file": "Joachim Andersen 14092024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_14092024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Joachim_Andersen_14092024_%281%29.jpg/500px-Joachim_Andersen_14092024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 840,
+    "original": false
+   },
+   "original": {
+    "w": 1514,
+    "h": 2543,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Joachim_Andersen_14092024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 13:20:13",
+   "object": "Joachim Andersen 14092024 (1)",
+   "desc": "Joachim Andersen arrives at the stadium prior to the Premier League match between Fulham FC and West Ham United FC at Craven Cottage",
+   "cats": [
+    "Fulham v West Ham United, 14 September 2024",
+    "Joachim Andersen (footballer)",
+    "Photographs by Timmy96 in September 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen140920241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1514 x 2543: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.166,
+     "sharp": 226,
+     "quality": null,
+     "lum": 66,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 99
+    },
+    "face": {
+     "x": 0.3429631292819977,
+     "y": 0.1609710156917572,
+     "w": 0.19854769110679626,
+     "h": 0.11818593740463257,
+     "conf": 0.9139546155929565
+    },
+    "crop": {
+     "x": 0.1718,
+     "y": 0.0646,
+     "s": 0.4727,
+     "side": 716,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 2,
+    "rank": 15
+   }
+  },
+  {
+   "order": 12,
+   "file": "Joachim Andersen 14092024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_14092024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Joachim_Andersen_14092024_%282%29.jpg/500px-Joachim_Andersen_14092024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 577,
+    "original": false
+   },
+   "original": {
+    "w": 1862,
+    "h": 2149,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Joachim_Andersen_14092024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-09-14 13:20:13",
+   "object": "Joachim Andersen 14092024 (2)",
+   "desc": "Joachim Andersen arrives at the stadium prior to the Premier League match between Fulham FC and West Ham United FC at Craven Cottage",
+   "cats": [
+    "Fulham v West Ham United, 14 September 2024",
+    "Joachim Andersen (footballer)",
+    "Photographs by Timmy96 in September 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen140920242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1862 x 2149: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.001,
+     "sharp": 763,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.42,
+     "pitch": 34,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.31634002923965454,
+     "y": 0.2099742293357849,
+     "w": 0.1608300805091858,
+     "h": 0.13934975862503052,
+     "conf": 0.8536219000816345
+    },
+    "crop": {
+     "x": 0.2069,
+     "y": 0.0963,
+     "s": 0.3829,
+     "side": 713,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 6
+   }
+  },
+  {
+   "order": 13,
+   "file": "Joachim Andersen 17102026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_17102026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Joachim_Andersen_17102026_%281%29.jpg/500px-Joachim_Andersen_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 482,
+    "original": false
+   },
+   "original": {
+    "w": 3428,
+    "h": 3306,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Joachim_Andersen_17102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:44:13",
+   "object": "Joachim Andersen 17102026 (1)",
+   "desc": "Joachim Andersen warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen171020261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3428 x 3306: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.017,
+     "sharp": 556,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.23721911013126373,
+     "y": 0.21252082288265228,
+     "w": 0.3332151174545288,
+     "h": 0.34571731090545654,
+     "conf": 0.8706675171852112
+    },
+    "crop": {
+     "x": 0.0103,
+     "y": 0,
+     "s": 0.7934,
+     "side": 2720,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 80,
+    "rank": 1
+   }
+  },
+  {
+   "order": 14,
+   "file": "Joachim Andersen 17102026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_17102026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Joachim_Andersen_17102026_%282%29.jpg/500px-Joachim_Andersen_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 457,
+    "original": false
+   },
+   "original": {
+    "w": 4250,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Joachim_Andersen_17102026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-17 14:44:16",
+   "object": "Joachim Andersen 17102026 (2)",
+   "desc": "Joachim Andersen warming up prior to the match between Fulham and Hull City.",
+   "cats": [
+    "Fulham v Hull City, 17 October 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen171020262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4250 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -8,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.063,
+     "sharp": 463,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.2483917623758316,
+     "y": 0.2984098196029663,
+     "w": 0.32523977756500244,
+     "h": 0.35594940185546875,
+     "conf": 0.7444628477096558
+    },
+    "crop": {
+     "x": 0.0469,
+     "y": 0.0087,
+     "s": 0.7744,
+     "side": 3291,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 70,
+    "rank": 2
+   }
+  },
+  {
+   "order": 15,
+   "file": "Joachim Andersen 21032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_21032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Joachim_Andersen_21032026_%281%29.jpg/500px-Joachim_Andersen_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 495,
+    "original": false
+   },
+   "original": {
+    "w": 3427,
+    "h": 3396,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Joachim_Andersen_21032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 13:27:24",
+   "object": "Joachim Andersen 21032026 (1)",
+   "desc": "Joachim Andersen arriving at Craven Cottage prior to the match between Fulham and Burnley.",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen210320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3427 x 3396: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 17,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.132,
+     "sharp": 587,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 165
+    },
+    "face": {
+     "x": 0.36392712593078613,
+     "y": 0.26244109869003296,
+     "w": 0.33051788806915283,
+     "h": 0.333850622177124,
+     "conf": 0.8376826047897339
+    },
+    "crop": {
+     "x": 0.0869,
+     "y": 0,
+     "s": 0.7869,
+     "side": 2697,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 3
+   }
+  },
+  {
+   "order": 16,
+   "file": "Joachim Andersen 21032026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_21032026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Joachim_Andersen_21032026_%282%29.jpg/500px-Joachim_Andersen_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 2689,
+    "h": 3765,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Joachim_Andersen_21032026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-21 15:59:35",
+   "object": "Joachim Andersen 21032026 (2)",
+   "desc": "Joachim Andersen returning to the pitch, as the second-half match between Fulham and Burnley about to start",
+   "cats": [
+    "Fulham v Burnley, 21 March 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen210320262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2689 x 3765: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.2,
+     "sharp": 728,
+     "quality": null,
+     "lum": 177,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 183
+    },
+    "face": {
+     "x": 0.12363855540752411,
+     "y": 0.16359056532382965,
+     "w": 0.36681050062179565,
+     "h": 0.2620190382003784,
+     "conf": 0.8785215616226196
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.8734,
+     "side": 2348,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 4
+   }
+  },
+  {
+   "order": 17,
+   "file": "Joachim Andersen 22122024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_22122024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Joachim_Andersen_22122024_%281%29.jpg/500px-Joachim_Andersen_22122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 578,
+    "original": false
+   },
+   "original": {
+    "w": 2222,
+    "h": 2570,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Joachim_Andersen_22122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-22 16:47:07",
+   "object": "Joachim Andersen 22122024 (1)",
+   "desc": "Joachim Andersen signing autographs after the Fulham and Southampton match.",
+   "cats": [
+    "Fulham v Southampton, 22 December 2024",
+    "Joachim Andersen (footballer)",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen221220241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2222 x 2570: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.107,
+     "sharp": 316,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 147
+    },
+    "face": {
+     "x": 0.37682870030403137,
+     "y": 0.29111772775650024,
+     "w": 0.29481568932533264,
+     "h": 0.25502604246139526,
+     "conf": 0.906779408454895
+    },
+    "crop": {
+     "x": 0.1342,
+     "y": 0.0833,
+     "s": 0.7019,
+     "side": 1560,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 12
+   }
+  },
+  {
+   "order": 18,
+   "file": "Joachim Andersen 22122024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_22122024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Joachim_Andersen_22122024_%282%29.jpg/500px-Joachim_Andersen_22122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Joachim_Andersen_22122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-22 16:47:13",
+   "object": "Joachim Andersen 22122024 (2)",
+   "desc": "Joachim Andersen signing autographs after the Fulham and Southampton match.",
+   "cats": [
+    "Fulham v Southampton, 22 December 2024",
+    "Joachim Andersen (footballer)",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen221220242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.122,
+     "sharp": 550,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": 31,
+     "faces": 1,
+     "facePx": 152
+    },
+    "face": {
+     "x": 0.1957632452249527,
+     "y": 0.24610958993434906,
+     "w": 0.3037305474281311,
+     "h": 0.22774051129817963,
+     "conf": 0.9021831154823303
+    },
+    "crop": {
+     "x": 0.0437,
+     "y": 0.0603,
+     "s": 0.7232,
+     "side": 2187,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 39,
+    "rank": 11
+   }
+  },
+  {
+   "order": 19,
+   "file": "Joachim Andersen 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Joachim_Andersen_24012026_%281%29.jpg/500px-Joachim_Andersen_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 530,
+    "original": false
+   },
+   "original": {
+    "w": 2309,
+    "h": 2447,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Joachim_Andersen_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:24:43",
+   "object": "Joachim Andersen 24012026 (1)",
+   "desc": "Joachim Andersen arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen240120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2309 x 2447: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 24,
+     "eyes": 2,
+     "noseOffset": 0.361,
+     "sharp": 717,
+     "quality": null,
+     "lum": 120,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 180
+    },
+    "face": {
+     "x": 0.6107900142669678,
+     "y": 0.42011594772338867,
+     "w": 0.36072278022766113,
+     "h": 0.34028446674346924,
+     "conf": 0.7919986248016357
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "Joachim Andersen 29122024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_29122024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Joachim_Andersen_29122024_%281%29.jpg/500px-Joachim_Andersen_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 912,
+    "original": false
+   },
+   "original": {
+    "w": 1539,
+    "h": 2808,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Joachim_Andersen_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:30:59",
+   "object": "Joachim Andersen 29122024 (1)",
+   "desc": "Joachim Andersen arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Joachim Andersen (footballer)",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen291220241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1539 x 2808: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.385,
+     "sharp": 173,
+     "quality": null,
+     "lum": 103,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.6627624034881592,
+     "y": 0.10964550077915192,
+     "w": 0.1506258249282837,
+     "h": 0.08258646726608276,
+     "conf": 0.9143075346946716
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Joachim Andersen 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Joachim_Andersen_2019.jpg/500px-Joachim_Andersen_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 732,
+    "original": false
+   },
+   "original": {
+    "w": 633,
+    "h": 927,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Joachim_Andersen_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2019-11-27",
+   "object": "Joachim Andersen 2019",
+   "desc": "Joachim Andersen with Lyon in a Champions League game against FC Zenit Saint Petersburg.",
+   "cats": [
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "633 x 927: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Joachim Andersen 01112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_01112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Joachim_Andersen_01112025_%281%29.jpg/500px-Joachim_Andersen_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 357,
+    "original": false
+   },
+   "original": {
+    "w": 1933,
+    "h": 1379,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Joachim_Andersen_01112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-01 13:30:47",
+   "object": "Joachim Andersen 01112025 (1)",
+   "desc": "Joachim Andersen arriving at Craven Cottage prior to the match between Fulham and Wolverhampton Wanderers.",
+   "cats": [
+    "Fulham v Wolverhampton Wanderers, 1 November 2025",
+    "Joachim Andersen (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joachim Andersen (footballer)"
+    ]
+   ],
+   "photoKey": "joachimandersen011120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joachim Andersen (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1933 x 1379: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.158,
+     "sharp": 203,
+     "quality": null,
+     "lum": 154,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.22527681291103363,
+     "y": 0.25476783514022827,
+     "w": 0.21206404268741608,
+     "h": 0.29700374603271484,
+     "conf": 0.8624715805053711
+    },
+    "crop": {
+     "x": 0.0393,
+     "y": 0.0123,
+     "s": 0.5049,
+     "side": 976,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 18,
+    "rank": 14
+   }
+  }
+ ],
+ "measuredOnMac": 22,
+ "at": "2026-12-03T23:37:11.920Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:58:26.510Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 22,
+  "pass": 15,
+  "clean": 3,
+  "best": "Joachim Andersen 17102026 (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joachim andersen\" filetype:bitmap filew:>499"
+  ],
+  "found": 109,
+  "removed": {
+   "already in his list, or already set aside there": 42,
+   "outside his category: his whole name not in its file name or title": 60,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T06:06:22.970Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:03.029Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 109,
+  "removed": {
+   "already in his lists": 42,
+   "also in another person's category": 49,
+   "a scene, by its text": 1,
+   "its text names another player": 11,
+   "under 400 px, or very wide": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:36:55.652Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:27:29.146Z"
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "id": "Q311155",
+ "name": "Lorik Cana",
+ "era": "stopped in 2015 or later",
+ "rank": 1537,
+ "category": "Lorik Cana",
+ "categoriesOnRecord": [
+  "Lorik Cana"
+ ],
+ "p18": [
+  "Lorik cana crop.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lorik Cana"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "AUT vs. ALB 2016-03-26 (004).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Olympique de Marseille - Association de la Jeunesse auxerroise 2007 2008 Mathieu Valbuena Lorik Cana.jpg",
+   "another player's whole name",
+   "mathieu valbuena"
+  ]
+ ],
+ "doubts": [
+  [
+   "Joueurs de l'OM fêtant un but.jpg",
+   "its text names another player",
+   "\"bostjan cesar\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lorik cana crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lorik_cana_crop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lorik_cana_crop.jpg/500px-Lorik_cana_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 673,
+    "original": false
+   },
+   "original": {
+    "w": 1297,
+    "h": 1745,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Lorik_cana_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 fr",
+   "author": "Guillaume Chagnard",
+   "date": "2006-01-28",
+   "object": "Lorik cana crop",
+   "desc": "Picture of Lorik Cana during round of 32 of \"Coupe de France\" Versus FC Metz",
+   "cats": [
+    "Lorik Cana"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lorik Cana"
+    ]
+   ],
+   "photoKey": "lorikcana",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1297 x 1745: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.211,
+     "sharp": 419,
+     "quality": null,
+     "lum": 139,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 113
+    },
+    "face": {
+     "x": 0.3270208537578583,
+     "y": 0.11808312684297562,
+     "w": 0.22672870755195618,
+     "h": 0.1684110164642334,
+     "conf": 0.7167640924453735
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Lorik cana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lorik_cana.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Lorik_cana.jpg/500px-Lorik_cana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 344,
+    "original": false
+   },
+   "original": {
+    "w": 2871,
+    "h": 1974,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lorik_cana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 fr",
+   "author": "Guillaume Chagnard",
+   "date": "2006-01-28",
+   "object": "Lorik cana",
+   "desc": "Picture of Lorik Cana during round of 32 of \"Coupe de France\" Versus FC Metz",
+   "cats": [
+    "Lorik Cana"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lorik Cana"
+    ]
+   ],
+   "photoKey": "lorikcana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lorik Cana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "2871 x 1974: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.202,
+     "sharp": 144,
+     "quality": null,
+     "lum": 92,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.48348018527030945,
+     "y": 0.2198675125837326,
+     "w": 0.10425344109535217,
+     "h": 0.1515483409166336,
+     "conf": 0.8806713819503784
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "LorikCana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LorikCana.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/LorikCana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 407,
+    "h": 760,
+    "original": true
+   },
+   "original": {
+    "w": 407,
+    "h": 760,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/LorikCana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Якушкин Иван",
+   "date": "2008-02-21",
+   "object": "LorikCana",
+   "desc": "Lorik Cana",
+   "cats": [
+    "Lorik Cana"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lorik Cana"
+    ]
+   ],
+   "photoKey": "lorikcana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lorik Cana\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "407 x 760: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Olympique de Marseille - Footbal Shirt - -19 Lorik Cana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_-_Footbal_Shirt_-_-19_Lorik_Cana.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Olympique_de_Marseille_-_Footbal_Shirt_-_-19_Lorik_Cana.jpg/500px-Olympique_de_Marseille_-_Footbal_Shirt_-_-19_Lorik_Cana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 1288,
+    "h": 1936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Olympique_de_Marseille_-_Footbal_Shirt_-_-19_Lorik_Cana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "paulogyensfan from France",
+   "date": "2008-03-23",
+   "object": "Olympique de Marseille - Footbal Shirt - -19 Lorik Cana",
+   "desc": "Olympique de Marseille - Footbal Shirt - #19 Lorik Cana 2007-2008",
+   "cats": [
+    "Lorik Cana",
+    "Olympique de Marseille kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lorik Cana"
+    ]
+   ],
+   "photoKey": "olympiquedemarseillefootbalshirt19lorikcana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lorik Cana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1288 x 1936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "FBBP01 - FCN - 20151028 - Coupe de la Ligue - Lorik Cana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FBBP01_-_FCN_-_20151028_-_Coupe_de_la_Ligue_-_Lorik_Cana.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/FBBP01_-_FCN_-_20151028_-_Coupe_de_la_Ligue_-_Lorik_Cana.jpg/500px-FBBP01_-_FCN_-_20151028_-_Coupe_de_la_Ligue_-_Lorik_Cana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 1420,
+    "h": 2128,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/FBBP01_-_FCN_-_20151028_-_Coupe_de_la_Ligue_-_Lorik_Cana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-10-28 20:53:55",
+   "object": "FBBP01 - FCN - 20151028 - Coupe de la Ligue - Lorik Cana",
+   "desc": "FBBP01 - FCN - 20151028 - Coupe de la Ligue - Lorik Cana",
+   "cats": [
+    "Coupe de la ligue 2016 - FBBP01 vs FCN",
+    "Lorik Cana"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lorik Cana"
+    ]
+   ],
+   "photoKey": "fbbp01fcn20151028coupedelaliguelorikcana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lorik Cana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1420 x 2128: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.059,
+     "sharp": 2661,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.598,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 299
+    },
+    "face": {
+     "x": 0.2578601837158203,
+     "y": 0.2636866569519043,
+     "w": 0.5976606011390686,
+     "h": 0.3988151550292969,
+     "conf": 0.7992021441459656
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0796,
+     "s": 1,
+     "side": 1420,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 82,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Olympique de Marseille - Association de la Jeunesse auxerroise 2007 2008 Lorik Cana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_-_Association_de_la_Jeunesse_auxerroise_2007_2008_Lorik_Cana.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Olympique_de_Marseille_-_Association_de_la_Jeunesse_auxerroise_2007_2008_Lorik_Cana.jpg/500px-Olympique_de_Marseille_-_Association_de_la_Jeunesse_auxerroise_2007_2008_Lorik_Cana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 591,
+    "h": 814,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Olympique_de_Marseille_-_Association_de_la_Jeunesse_auxerroise_2007_2008_Lorik_Cana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Harfang from France",
+   "date": "2008-03-03",
+   "object": "Olympique de Marseille - Association de la Jeunesse auxerroise 2007 2008 Lorik Cana",
+   "desc": "Olympique de Marseille - Association de la Jeunesse auxerroise Lorik Cana saison 2007-2008 1 ere division France",
+   "cats": [
+    "Lorik Cana"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lorik Cana"
+    ]
+   ],
+   "photoKey": "olympiquedemarseilleassociationdelajeunesseauxerroise20072008lorikcana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lorik Cana\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "591 x 814: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 52,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.582,
+     "sharp": 58,
+     "quality": null,
+     "lum": 56,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 38
+    },
+    "face": {
+     "x": 0.4956764578819275,
+     "y": 0.2458520382642746,
+     "w": 0.07666796445846558,
+     "h": 0.05564887821674347,
+     "conf": 0.8159611225128174
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:34:02.733Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:43:33.066Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 1,
+  "best": "FBBP01 - FCN - 20151028 - Coupe de la Ligue - Lorik Cana.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311155 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "shown for another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:28:11.095Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:19.080Z"
+ }
+}

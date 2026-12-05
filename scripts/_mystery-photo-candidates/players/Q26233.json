@@ -1,0 +1,595 @@
+{
+ "id": "Q26233",
+ "name": "Roman Neustädter",
+ "era": "playing now",
+ "rank": 4064,
+ "category": "Roman Neustädter",
+ "categoriesOnRecord": [
+  "Roman Neustädter"
+ ],
+ "p18": [
+  "Neustadter 2015.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 7,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 4,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roman Neustädter"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Gomis and Neustädter in a header duel (October 2017) - Pic2.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gomis and Neustädter in a header duel (October 2017).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Neustädter and Ordets.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Robin van Persie scored his second goal against Galatasaray (Intercontinental Derby - November 2016).png",
+   "another player's whole name",
+   "robin van persie"
+  ]
+ ],
+ "doubts": [
+  [
+   "Roman Neustädter Germany.jpg",
+   "description: another player's last name",
+   "washington"
+  ],
+  [
+   "Rus-SK2017 (14).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Mário Fernandes\")"
+  ],
+  [
+   "Neustädter Germany.jpg",
+   "depicts: description: another player's last name",
+   "washington"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Neustadter 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Neustadter_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Neustadter_2015.jpg/500px-Neustadter_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 1872,
+    "h": 2657,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Neustadter_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Daniel Kraski",
+   "date": "2015-04-16",
+   "object": "Neustadter 2015",
+   "desc": "German footballer Roman Neustädter.",
+   "cats": [
+    "Roman Neustädter"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Roman Neustädter"
+    ]
+   ],
+   "photoKey": "neustadter2015",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1872 x 2657: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.062,
+     "sharp": 960,
+     "quality": null,
+     "lum": 134,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 350
+    },
+    "face": {
+     "x": 0.17973023653030396,
+     "y": 0.28386440873146057,
+     "w": 0.7007504105567932,
+     "h": 0.4934733211994171,
+     "conf": 0.8944844007492065
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Roman Neustädter 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Neust%C3%A4dter_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Roman_Neust%C3%A4dter_2020.jpg/500px-Roman_Neust%C3%A4dter_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 569,
+    "h": 908,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Roman_Neust%C3%A4dter_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2020-10-18 00:38:21",
+   "object": "Roman Neustädter 2020",
+   "desc": "Истекающий кровью Карпов, свирепый Шунин и потрясающая глава ЦСКА TV. «Армейцы» обыграли «Динамо» на своем поле",
+   "cats": [
+    "Roman Neustädter"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Neustädter"
+    ]
+   ],
+   "photoKey": "romanneustadter2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Neustädter\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "569 x 908: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.233,
+     "sharp": 605,
+     "quality": null,
+     "lum": 133,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.46293726563453674,
+     "y": 0.08968830853700638,
+     "w": 0.1880027949810028,
+     "h": 0.11778464168310165,
+     "conf": 0.7486437559127808
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "TreningRus (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TreningRus_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/TreningRus_%284%29.jpg/500px-TreningRus_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 876,
+    "original": false
+   },
+   "original": {
+    "w": 571,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/TreningRus_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-26 11:40:17",
+   "object": "TreningRus (4)",
+   "desc": "Roman Neustädter",
+   "cats": [
+    "Roman Neustädter"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Neustädter"
+    ]
+   ],
+   "photoKey": "treningrus4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Neustädter\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "571 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.106,
+     "sharp": 230,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.421,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.35816630721092224,
+     "y": 0.14305059611797333,
+     "w": 0.13409531116485596,
+     "h": 0.07651373744010925,
+     "conf": 0.8348034620285034
+    },
+    "crop": {
+     "x": 0.2518,
+     "y": 0.0806,
+     "s": 0.3193,
+     "side": 182,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Roman Neustädter Russia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Neust%C3%A4dter_Russia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Roman_Neust%C3%A4dter_Russia.jpg/500px-Roman_Neust%C3%A4dter_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 796,
+    "original": false
+   },
+   "original": {
+    "w": 568,
+    "h": 904,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Roman_Neust%C3%A4dter_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-03-27 20:46:29",
+   "object": "Roman Neustädter Russia",
+   "desc": "Сборная России проиграла французам",
+   "cats": [
+    "Roman Neustädter",
+    "Russia vs. France, 27 March 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Neustädter"
+    ]
+   ],
+   "photoKey": "romanneustadterrussia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Neustädter\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "568 x 904: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 637,
+     "quality": null,
+     "lum": 138,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.6947794556617737,
+     "y": 0.11317478120326996,
+     "w": 0.1697285771369934,
+     "h": 0.10660317540168762,
+     "conf": 0.7723115086555481
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "090722-P-TS FCDundee-Roman Neustaedter-0520.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:090722-P-TS_FCDundee-Roman_Neustaedter-0520.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/090722-P-TS_FCDundee-Roman_Neustaedter-0520.jpg/500px-090722-P-TS_FCDundee-Roman_Neustaedter-0520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/090722-P-TS_FCDundee-Roman_Neustaedter-0520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Olaf Kozany",
+   "date": "2009-07-22",
+   "object": "090722-P-TS FCDundee-Roman Neustaedter-0520",
+   "desc": "Roman Neustädter sucht seine Mitspieler - Borussia Mönchengladbachs Neuzugang beim Testspiel gegen den FC Dundee",
+   "cats": [
+    "Roman Neustädter"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Neustädter"
+    ]
+   ],
+   "photoKey": "090722ptsfcdundeeromanneustaedter0520",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Neustädter\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.396,
+     "sharp": 223,
+     "quality": null,
+     "lum": 118,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.5523868799209595,
+     "y": 0.07365107536315918,
+     "w": 0.11685758829116821,
+     "h": 0.08762291073799133,
+     "conf": 0.7049475312232971
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Shalke tran (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shalke_tran_(6).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Shalke_tran_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 497,
+    "h": 438,
+    "original": true
+   },
+   "original": {
+    "w": 497,
+    "h": 438,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Shalke_tran_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-02-19 23:00:52",
+   "object": "Shalke tran (6)",
+   "desc": "Roman Neustädter",
+   "cats": [
+    "2016-02-17 FC Schalke 04 open training",
+    "Roman Neustädter"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Neustädter"
+    ]
+   ],
+   "photoKey": "shalketran6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Neustädter\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "497 x 438: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T23:42:28.811Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:11:36.487Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "TreningRus (4).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"roman neustadter\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "under 400 px, or very wide": 6,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:11:28.920Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:17.553Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 23,
+  "removed": {
+   "already in his lists": 12,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 7,
+   "description: another player's last name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:51:19.898Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:28:11.159Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q26233 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 3,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:32:07.672Z"
+ }
+}

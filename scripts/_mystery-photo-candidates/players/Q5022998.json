@@ -1,0 +1,583 @@
+{
+ "id": "Q5022998",
+ "name": "Callum Wilson",
+ "era": "playing now",
+ "rank": 3008,
+ "category": "Callum Wilson",
+ "categoriesOnRecord": [
+  "Callum Wilson"
+ ],
+ "p18": [
+  "Callum Wilson 2023.png"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: its name is about a club or a place, not him": 1,
+  "description: another player's last name": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Callum Wilson"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Callum Wilson and El Hadji Malick Diouf 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Calvin Bassey and Callum Wilson 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Crysencio Summerville and Callum Wilson 04032026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "West Ham United v Burnley 08112025 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Callum Wilson 2021-08-07 1.jpg",
+   "description: another player's last name",
+   "james"
+  ],
+  [
+   "Callum Wilson in 2021.jpg",
+   "description: another player's last name",
+   "james"
+  ],
+  [
+   "Callum Wilson.jpg",
+   "its text names another player",
+   "\"crysencio summerville\""
+  ],
+  [
+   "Callum Wilson 01062025 (1).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Callum Wilson (footballer, born 1997)\")"
+  ],
+  [
+   "Callum Wilson 01062025 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Callum Wilson (footballer, born 1997)\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Callum Wilson 2023.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Callum_Wilson_2023.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Callum_Wilson_2023.png/500px-Callum_Wilson_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 639,
+    "original": false
+   },
+   "original": {
+    "w": 667,
+    "h": 853,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Callum_Wilson_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "TNT Sports",
+   "date": "2023-12-13",
+   "object": "Callum Wilson 2023",
+   "desc": "Callum Wilson with Newcastle in 2023",
+   "cats": [
+    "Callum Wilson"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Callum Wilson"
+    ]
+   ],
+   "photoKey": "callumwilson2023",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "667 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Callum Wilson 04032026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Callum_Wilson_04032026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Callum_Wilson_04032026_%281%29.jpg/500px-Callum_Wilson_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 567,
+    "original": false
+   },
+   "original": {
+    "w": 3431,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Callum_Wilson_04032026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-03-04 19:06:23",
+   "object": "Callum Wilson 04032026 (1)",
+   "desc": "Callum Wilson warming up prior to the match between Fulham and West Ham United.",
+   "cats": [
+    "Callum Wilson",
+    "Fulham v West Ham United, 4 March 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Callum Wilson"
+    ]
+   ],
+   "photoKey": "callumwilson040320261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Callum Wilson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3431 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.416,
+     "sharp": 377,
+     "quality": null,
+     "lum": 116,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.26284268498420715,
+     "y": 0.08789622038602829,
+     "w": 0.2041177749633789,
+     "h": 0.1799764633178711,
+     "conf": 0.834096372127533
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Premier League Newcastle-Arsenal 2023-05-07 36 (cropped Callum Wilson).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Premier_League_Newcastle-Arsenal_2023-05-07_36_(cropped_Callum_Wilson).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Premier_League_Newcastle-Arsenal_2023-05-07_36_%28cropped_Callum_Wilson%29.jpg/500px-Premier_League_Newcastle-Arsenal_2023-05-07_36_%28cropped_Callum_Wilson%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1111,
+    "original": false
+   },
+   "original": {
+    "w": 720,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Premier_League_Newcastle-Arsenal_2023-05-07_36_%28cropped_Callum_Wilson%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2023-05-07 22:25:30",
+   "object": "Premier League Newcastle-Arsenal 2023-05-07 36 (cropped Callum Wilson)",
+   "desc": "Callum Wilson",
+   "cats": [
+    "Callum Wilson",
+    "Newcastle United vs Arsenal, 7 May 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Callum Wilson"
+    ]
+   ],
+   "photoKey": "premierleaguenewcastlearsenal2023050736callumwilson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Callum Wilson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "720 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 6,
+     "quality": null,
+     "lum": 95,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.3080834746360779,
+     "y": 0.11603765934705734,
+     "w": 0.15606749057769775,
+     "h": 0.07025737315416336,
+     "conf": 0.7303081154823303
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Callum Wilson 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Callum_Wilson_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Callum_Wilson_05092026_%281%29.jpg/500px-Callum_Wilson_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 388,
+    "original": false
+   },
+   "original": {
+    "w": 3370,
+    "h": 2618,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Callum_Wilson_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 13:23:54",
+   "object": "Callum Wilson 05092026 (1)",
+   "desc": "Callum Wilson arriving at Brentford Community Stadium prior to the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Callum Wilson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Callum Wilson"
+    ]
+   ],
+   "photoKey": "callumwilson050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Callum Wilson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3370 x 2618: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.305,
+     "sharp": 26,
+     "quality": null,
+     "lum": 101,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 195
+    },
+    "face": {
+     "x": 0.05827775597572327,
+     "y": 0.31921911239624023,
+     "w": 0.38979142904281616,
+     "h": 0.5023143291473389,
+     "conf": 0.6732800602912903
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Callum Wilson 05092026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Callum_Wilson_05092026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Callum_Wilson_05092026_%282%29.jpg/500px-Callum_Wilson_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Callum_Wilson_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 16:58:54",
+   "object": "Callum Wilson 05092026 (2)",
+   "desc": "Callum Wilson during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Callum Wilson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Callum Wilson"
+    ]
+   ],
+   "photoKey": "callumwilson050920262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Callum Wilson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Callum Wilson 2018.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Callum_Wilson_2018.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Callum_Wilson_2018.png/500px-Callum_Wilson_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 597,
+    "h": 797,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Callum_Wilson_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2018-05-21",
+   "object": "Callum Wilson 2018",
+   "desc": "Callum Wilson in 2018",
+   "cats": [
+    "Callum Wilson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Callum Wilson"
+    ]
+   ],
+   "photoKey": "callumwilson2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Callum Wilson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "597 x 797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 359,
+     "quality": null,
+     "lum": 108,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 278
+    },
+    "face": {
+     "x": 0.2195352017879486,
+     "y": 0.15753063559532166,
+     "w": 0.5566580295562744,
+     "h": 0.4166882336139679,
+     "conf": 0.8741324543952942
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:38:21.685Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:36:50.274Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"callum wilson\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 6,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T05:56:54.329Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:36.582Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 21,
+  "removed": {
+   "already in his lists": 13,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:46:57.566Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 5,
+  "removed": {
+   "face: profile: not facing the camera": 5
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:26:31.593Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q5022998 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:22:20.557Z"
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "id": "Q16211837",
+ "name": "Srđan Babić",
+ "era": "playing now",
+ "rank": 5998,
+ "category": "Srđan Babić",
+ "categoriesOnRecord": [
+  "Srđan Babić"
+ ],
+ "p18": [
+  "Srđan Babić in 2025.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Srđan Babić"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Srđan Babić in 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sr%C4%91an_Babi%C4%87_in_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sr%C4%91an_Babi%C4%87_in_2025.jpg/500px-Sr%C4%91an_Babi%C4%87_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 683,
+    "original": false
+   },
+   "original": {
+    "w": 707,
+    "h": 966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Sr%C4%91an_Babi%C4%87_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Мейер",
+   "date": "2025-03-16",
+   "object": "Srđan Babić in 2025",
+   "desc": "16.03.2025. Россия, Москва, Стадион «Лукойл Арена». Мир Российская Премьер-Лига 2024/25, 21-й тур, «Спартак» — «Зенит».",
+   "cats": [
+    "Srđan Babić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Srđan Babić"
+    ]
+   ],
+   "photoKey": "srdanbabicin2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "707 x 966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.373,
+     "sharp": 575,
+     "quality": null,
+     "lum": 115,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.5313541889190674,
+     "y": 0.05774281919002533,
+     "w": 0.1425732970237732,
+     "h": 0.10439929366111755,
+     "conf": 0.7709155678749084
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Krasnodar-CZ (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-CZ_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Krasnodar-CZ_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 481,
+    "h": 968,
+    "original": true
+   },
+   "original": {
+    "w": 481,
+    "h": 968,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Krasnodar-CZ_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2017-08-19 12:12:14",
+   "object": "Krasnodar-CZ (2)",
+   "desc": "Srđan Babić",
+   "cats": [
+    "Krasnodar vs Crvena Zvezda, 19 August 2017",
+    "Srđan Babić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Srđan Babić"
+    ]
+   ],
+   "photoKey": "krasnodarcz2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Srđan Babić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "481 x 968: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Srđan Babić o5a2450.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sr%C4%91an_Babi%C4%87_o5a2450.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sr%C4%91an_Babi%C4%87_o5a2450.jpg/500px-Sr%C4%91an_Babi%C4%87_o5a2450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 740,
+    "h": 493,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Sr%C4%91an_Babi%C4%87_o5a2450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2017-08-17",
+   "object": "Srđan Babić o5a2450",
+   "desc": "Уклизавање штопера Црвене звезде, Срђана Бабића и Вујадина Савића на Михаила Ристића, везног играча Краснодара.",
+   "cats": [
+    "Mihailo Ristić",
+    "Srđan Babić",
+    "Vujadin Savić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Srđan Babić"
+    ]
+   ],
+   "photoKey": "srdanbabico5a2450",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Srđan Babić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "740 x 493: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 33,
+     "eyes": 2,
+     "noseOffset": 0.168,
+     "sharp": 16,
+     "quality": null,
+     "lum": 79,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.35015392303466797,
+     "y": 0.11579304933547974,
+     "w": 0.05827012658119202,
+     "h": 0.0875212550163269,
+     "conf": 0.7185609936714172
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "FC Salzburg FK Roter Stern Belgrad 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_FK_Roter_Stern_Belgrad_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/FC_Salzburg_FK_Roter_Stern_Belgrad_04.jpg/500px-FC_Salzburg_FK_Roter_Stern_Belgrad_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 483,
+    "original": false
+   },
+   "original": {
+    "w": 2256,
+    "h": 2180,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/FC_Salzburg_FK_Roter_Stern_Belgrad_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-08-29 19:06:25",
+   "object": "FC Salzburg FK Roter Stern Belgrad 04",
+   "desc": "CL play off 2nd leg",
+   "cats": [
+    "Branko Jovičić",
+    "Dušan Jovančić",
+    "FC Salzburg gegen FK Roter Stern Belgrad (CL PLay off 29. August 2018)",
+    "Marko Gobeljić in 2018",
+    "Milan Jevtović",
+    "Nikola Stojiljković",
+    "Slavoljub Srnić",
+    "Srđan Babić",
+    "Veljko Simić",
+    "Zoran Popović"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgfkrotersternbelgrad04",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2256 x 2180: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:59:12.808Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"srdan babic\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:29:52.957Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:37.959Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 3,
+   "the same photograph twice": 1,
+   "no standard-width thumbnail": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:55:06.469Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16211837 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:59:49.206Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:39:21.322Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

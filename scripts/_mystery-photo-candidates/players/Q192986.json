@@ -1,0 +1,468 @@
+{
+ "id": "Q192986",
+ "name": "John Carew",
+ "era": "everyone else",
+ "rank": 1766,
+ "category": "John Carew",
+ "categoriesOnRecord": [
+  "John Carew"
+ ],
+ "p18": [
+  "Carew.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "John Carew"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "John Carew and Brede Hangeland.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "John Carew vs Fulham.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "John Carew, Gabriel Aghbonlahor & Joe Cole.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Serata di beneficenza con i calciatori John Carew(Lione) ,Olivier Dacourt (a.s Roma), Donati Lorenzo(al-Shamal).jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "doubts": [
+  [
+   "Carew NR-C Wrestling.JPG",
+   "its text names another player",
+   "\"nigel reo coker\""
+  ],
+  [
+   "Norwegianchristians.png",
+   "depicts: description: another player's last name",
+   "hansen"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "JohnCarewWHU.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JohnCarewWHU.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/JohnCarewWHU.jpg/500px-JohnCarewWHU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1168,
+    "original": false
+   },
+   "original": {
+    "w": 928,
+    "h": 2168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/JohnCarewWHU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Egghead06",
+   "date": "2011-09-24",
+   "object": "JohnCarewWHU",
+   "desc": "John Carew warming-up for West Ham United",
+   "cats": [
+    "2011 in the London Borough of Newham",
+    "Boleyn Ground",
+    "John Carew",
+    "September 2011 in London"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Carew"
+    ]
+   ],
+   "photoKey": "johncarewwhu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Carew\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "928 x 2168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.147,
+     "sharp": 67,
+     "quality": null,
+     "lum": 73,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.3798355460166931,
+     "y": 0.06625233590602875,
+     "w": 0.208510160446167,
+     "h": 0.08926014602184296,
+     "conf": 0.822965681552887
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "John Carew close.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Carew_close.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/John_Carew_close.jpg/500px-John_Carew_close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 602,
+    "h": 812,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/John_Carew_close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/suetonius/",
+   "date": "2008-10-16",
+   "object": "John Carew close",
+   "desc": "en:John Carew",
+   "cats": [
+    "John Carew"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Carew"
+    ]
+   ],
+   "photoKey": "johncarewclose",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Carew\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "602 x 812: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.04,
+     "sharp": 2206,
+     "quality": null,
+     "lum": 137,
+     "faceShare": 0.428,
+     "pitch": 33,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.1888854056596756,
+     "y": 0.13398262858390808,
+     "w": 0.4279478192329407,
+     "h": 0.3174683451652527,
+     "conf": 0.905195415019989
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 602,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Carewkit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carewkit.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Carewkit.jpg/500px-Carewkit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Carewkit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Arnemann at English Wikipedia",
+   "date": "2 September 2007 (original upload date)",
+   "object": "Carewkit",
+   "desc": "John Carew's kit at the Norwegian national team. From the dressing room at Ullevaal Stadion",
+   "cats": [
+    "John Carew",
+    "Ullevaal Stadion"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Carew"
+    ]
+   ],
+   "photoKey": "carewkit",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Carew\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "CarewSerious.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:CarewSerious.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/CarewSerious.JPG/500px-CarewSerious.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 867,
+    "h": 1383,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/CarewSerious.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Steelback at English Wikipedia",
+   "date": "18 May 2009 (original upload date)",
+   "object": "CarewSerious",
+   "desc": "Carew gets serious... Picture by Gus Stephens",
+   "cats": [
+    "John Carew"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "carewserious",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "867 x 1383: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.139,
+     "sharp": 223,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.42,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.33963027596473694,
+     "y": 0.08383241295814514,
+     "w": 0.13624268770217896,
+     "h": 0.08535832166671753,
+     "conf": 0.7976464033126831
+    },
+    "crop": {
+     "x": 0.2213,
+     "y": 0.0142,
+     "s": 0.3244,
+     "side": 281,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 13,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:45:38.859Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q192986 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "description: another player's last name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:42:54.036Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:35:52.469Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 0,
+  "best": "John Carew close.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"john carew\" filetype:bitmap filew:>499"
+  ],
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: another player's last name": 6,
+   "file name: another player's whole name": 1,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 3,
+   "art, by its text or categories": 4,
+   "licence or author": 1,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:01:54.615Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:24.576Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 10,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:16:08.004Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:39:05.126Z"
+ }
+}

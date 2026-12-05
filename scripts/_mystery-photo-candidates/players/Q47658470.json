@@ -1,0 +1,490 @@
+{
+ "id": "Q47658470",
+ "name": "Joe Rodon",
+ "era": "playing now",
+ "rank": 4322,
+ "category": "Joe Rodon",
+ "categoriesOnRecord": [
+  "Joe Rodon"
+ ],
+ "p18": [
+  "Wales-Switzerland match at Euro 2020 in Baku 5 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "a scene, by its name": 2,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 13,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joe Rodon"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Ethan Ampadu Joe Rodon 13092025 (1).jpg",
+   "another player's whole name",
+   "ethan ampadu"
+  ],
+  [
+   "Joe Rodon and Pascal Struijk 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Wales-Switzerland match at Euro 2020 in Baku 5 (cropped).jpg",
+   "another player's last name",
+   "baku"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joe Rodon 15032025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Rodon_15032025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Joe_Rodon_15032025_%281%29.jpg/500px-Joe_Rodon_15032025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 978,
+    "original": false
+   },
+   "original": {
+    "w": 1789,
+    "h": 3498,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Joe_Rodon_15032025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-03-15 15:24:16",
+   "object": "Joe Rodon 15032025 (1)",
+   "desc": "Joe Rodon pictured after the Queens Park Rangers and Leeds United match.",
+   "cats": [
+    "Joe Rodon",
+    "Queens Park Rangers v Leeds United, 15 March 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Rodon"
+    ]
+   ],
+   "photoKey": "joerodon150320251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Rodon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1789 x 3498: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -60,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.754,
+     "sharp": 683,
+     "quality": null,
+     "lum": 136,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 244
+    },
+    "face": {
+     "x": 0,
+     "y": 0.16716578602790833,
+     "w": 0.4879589080810547,
+     "h": 0.24945199489593506,
+     "conf": 0.7897390127182007
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Joe Rodon 15032025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Rodon_15032025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Joe_Rodon_15032025_%282%29.jpg/500px-Joe_Rodon_15032025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 464,
+    "original": false
+   },
+   "original": {
+    "w": 1535,
+    "h": 1426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Joe_Rodon_15032025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-03-15 15:23:48",
+   "object": "Joe Rodon 15032025 (2)",
+   "desc": "Joe Rodon pictured after the Queens Park Rangers and Leeds United match.",
+   "cats": [
+    "Joe Rodon",
+    "Queens Park Rangers v Leeds United, 15 March 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Rodon"
+    ]
+   ],
+   "photoKey": "joerodon150320252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Rodon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1535 x 1426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Joe Rodon 15032025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Rodon_15032025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Joe_Rodon_15032025_%283%29.jpg/500px-Joe_Rodon_15032025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 2214,
+    "h": 2646,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Joe_Rodon_15032025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-03-15 15:23:51",
+   "object": "Joe Rodon 15032025 (3)",
+   "desc": "Joe Rodon pictured after the Queens Park Rangers and Leeds United match.",
+   "cats": [
+    "Joe Rodon",
+    "Queens Park Rangers v Leeds United, 15 March 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Rodon"
+    ]
+   ],
+   "photoKey": "joerodon150320253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Rodon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2214 x 2646: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.272,
+     "sharp": 1858,
+     "quality": null,
+     "lum": 115,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 123
+    },
+    "face": {
+     "x": 0.19947759807109833,
+     "y": 0.28272995352745056,
+     "w": 0.245432510972023,
+     "h": 0.20517975091934204,
+     "conf": 0.866058886051178
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Joe Rodon 15032025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Rodon_15032025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Joe_Rodon_15032025_%284%29.jpg/500px-Joe_Rodon_15032025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 1664,
+    "h": 1719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Joe_Rodon_15032025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-03-15 15:23:53",
+   "object": "Joe Rodon 15032025 (4)",
+   "desc": "Joe Rodon pictured after the Queens Park Rangers and Leeds United match.",
+   "cats": [
+    "Joe Rodon",
+    "Queens Park Rangers v Leeds United, 15 March 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Rodon"
+    ]
+   ],
+   "photoKey": "joerodon150320254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Rodon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1664 x 1719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 52,
+     "roll": 18,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 1367,
+     "quality": null,
+     "lum": 109,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 140
+    },
+    "face": {
+     "x": 0.3827460706233978,
+     "y": 0.41892391443252563,
+     "w": 0.28055086731910706,
+     "h": 0.27130889892578125,
+     "conf": 0.6735619902610779
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Joe Rodon 15032025 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joe_Rodon_15032025_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Joe_Rodon_15032025_%285%29.jpg/500px-Joe_Rodon_15032025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 2579,
+    "h": 3367,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Joe_Rodon_15032025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-03-15 15:23:56",
+   "object": "Joe Rodon 15032025 (5)",
+   "desc": "Joe Rodon pictured after the Queens Park Rangers and Leeds United match.",
+   "cats": [
+    "Joe Rodon",
+    "Queens Park Rangers v Leeds United, 15 March 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joe Rodon"
+    ]
+   ],
+   "photoKey": "joerodon150320255",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joe Rodon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2579 x 3367: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.14,
+     "sharp": 800,
+     "quality": null,
+     "lum": 121,
+     "faceShare": 0.42,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 130
+    },
+    "face": {
+     "x": 0.2660728693008423,
+     "y": 0.2460753321647644,
+     "w": 0.25966358184814453,
+     "h": 0.19881409406661987,
+     "conf": 0.9048457741737366
+    },
+    "crop": {
+     "x": 0.0338,
+     "y": 0.0839,
+     "s": 0.6182,
+     "side": 1594,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:44:48.659Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:14:28.646Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Joe Rodon 15032025 (5).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joe rodon\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "a scene, by its name": 2,
+   "already in his list, or already set aside there": 7,
+   "outside his category: his whole name not in its file name or title": 13,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:13:20.957Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:25.221Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 25,
+  "removed": {
+   "already in his lists": 8,
+   "a scene, by its name": 2,
+   "also in another person's category": 13,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:53:57.960Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q47658470 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "a scene, by its name": 2,
+   "it depicts another player too": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:50:58.293Z"
+ }
+}

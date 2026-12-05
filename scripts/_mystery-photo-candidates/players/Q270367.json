@@ -1,0 +1,173 @@
+{
+ "id": "Q270367",
+ "name": "Luis Suárez",
+ "era": "everyone else",
+ "rank": 1217,
+ "category": "Luis Suárez Miramontes",
+ "categoriesOnRecord": [
+  "Luis Suárez Miramontes"
+ ],
+ "p18": [
+  "Luis Suárez Miramontes.JPG"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "art, by its name": 1,
+  "file name: a joining word": 1,
+  "not a picture": 1,
+  "file name: another player's last name": 1,
+  "licence or author": 9,
+  "art, by its text or categories": 3,
+  "a namesake": 2,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luis Suárez Miramontes"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Luis Del Sol y Luis Suárez (Selección de España) - El Gráfico 2230.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Wereldelftal. Gento, Bestanddeelnr 915-6598.jpg",
+   "another player's last name",
+   "gento"
+  ]
+ ],
+ "doubts": [
+  [
+   "Casa natal de Luis Suárez (2).JPG",
+   "a namesake",
+   "a namesake is in the game and the date does not settle it"
+  ],
+  [
+   "Football Club Internazionale 1963-64.jpg",
+   "its text names another player",
+   "\"jair da costa\""
+  ],
+  [
+   "Casaluissuarez.png",
+   "a namesake",
+   "a namesake is in the game and the date does not settle it"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:21:08.380Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:17:45.876Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q270367 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "not a picture": 1,
+   "already in his list, or already set aside there": 1,
+   "licence or author": 3,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:11:11.873Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luis suarez\" filetype:bitmap filew:>499",
+   "\"luis suarez miramontes\" filetype:bitmap filew:>499"
+  ],
+  "found": 205,
+  "removed": {
+   "file name: a joining word": 26,
+   "file name: another player's whole name": 9,
+   "shown for another player": 2,
+   "file name: another player's last name": 28,
+   "a scene, by its name": 5,
+   "already in his list, or already set aside there": 4,
+   "not a picture": 1,
+   "outside his category: no date, or a date outside his playing years": 41,
+   "outside his category: his whole name not in its file name or title": 68,
+   "under 400 px, or very wide": 11,
+   "art, by its text or categories": 4,
+   "licence or author": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T01:26:31.566Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 35,
+  "removed": {
+   "file name: another player's last name": 3,
+   "shown for another player": 2,
+   "file name: a joining word": 2,
+   "outside his category: no date, or a date outside his playing years": 25,
+   "under 400 px, or very wide": 2,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:49.223Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:39.414Z"
+ }
+}

@@ -1,0 +1,728 @@
+{
+ "id": "Q30148558",
+ "name": "Jadon Sancho",
+ "era": "stopped in 2015 or later",
+ "rank": 413,
+ "category": "Jadon Sancho",
+ "categoriesOnRecord": [
+  "Jadon Sancho"
+ ],
+ "p18": [
+  "Manchester United v Liverpool, 22 August 2022 (33) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 7,
+  "file name: a joining word": 2,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 59,
+  "under 400 px, or very wide": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jadon Sancho"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2017"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2020"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2021"
+   ],
+   "files": 42,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2022"
+   ],
+   "files": 31,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jadon Sancho",
+    "Jadon Sancho by year",
+    "Jadon Sancho in 2025"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 87,
+ "someoneElse": [
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (01).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (07).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (15).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (05).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (06).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (19).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 September 2021 (20).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v Brighton & Hove Albion, 7 August 2022 (14).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Manchester United v Southampton, 12 February 2022 (23) (Tino Livramento cropped).jpg",
+   "another player's whole name",
+   "tino livramento"
+  ],
+  [
+   "Manchester United v Tottenham Hotspur, 12 March 2022 (44).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Jadon Sancho warming up pitchside vs Southampton.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jadon Sancho 2021.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Jadon Sancho 2022.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Watford, 26 February 2022 (28).jpg",
+   "depicts: also in a category of another player (\"Luke Shaw in 2022\")",
+   ""
+  ],
+  [
+   "Manchester United v Leeds United, 14 August 2021 (02).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Newcastle United, 11 September 2021 (03).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Everton, 2 October 2021 (02).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Southampton, 12 February 2022 (32).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Leeds United, 14 August 2021 (24).jpg",
+   "depicts: also in a category of another player (\"Anthony Martial in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Leeds United, 14 August 2021 (20).jpg",
+   "depicts: also in a category of another player (\"Daniel James (footballer)\")",
+   ""
+  ],
+  [
+   "Manchester United v Norwich City, 16 April 2022 (12).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Atalanta BC, 20 October 2021 (26).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Everton, 2 October 2021 (45).jpg",
+   "depicts: also in a category of another player (\"Aaron Wan-Bissaka in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Arsenal, 2 December 2021 (47).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Atalanta BC, 20 October 2021 (42).jpg",
+   "depicts: also in a category of another player (\"Aaron Wan-Bissaka in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Villarreal CF, 29 September 2021 (15).jpg",
+   "depicts: also in a category of another player (\"Raphaël Varane in 2021\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jadon Sancho 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jadon_Sancho_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Jadon_Sancho_20042025_%281%29.jpg/500px-Jadon_Sancho_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 864,
+    "original": false
+   },
+   "original": {
+    "w": 1055,
+    "h": 1823,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Jadon_Sancho_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:34:17",
+   "object": "Jadon Sancho 20042025 (1)",
+   "desc": "Jadon Sancho arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Jadon Sancho in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2025"
+    ]
+   ],
+   "photoKey": "jadonsancho200420251",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "1055 x 1823: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.252,
+     "sharp": 204,
+     "quality": null,
+     "lum": 94,
+     "pitch": 33,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.653068482875824,
+     "y": 0.15713158249855042,
+     "w": 0.1839827299118042,
+     "h": 0.1064680814743042,
+     "conf": 0.8959560394287109
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Jadon Sancho 20042025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jadon_Sancho_20042025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Jadon_Sancho_20042025_%282%29.jpg/500px-Jadon_Sancho_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 927,
+    "original": false
+   },
+   "original": {
+    "w": 1066,
+    "h": 1976,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jadon_Sancho_20042025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:34:18",
+   "object": "Jadon Sancho 20042025 (2)",
+   "desc": "Jadon Sancho arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Jadon Sancho in 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2025"
+    ]
+   ],
+   "photoKey": "jadonsancho200420252",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "1066 x 1976: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 124,
+     "quality": null,
+     "lum": 103,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.7631851434707642,
+     "y": 0.15297652781009674,
+     "w": 0.2130523920059204,
+     "h": 0.11492504179477692,
+     "conf": 0.649187445640564
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 09 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Manchester_City_FC_(U19_8._Februar_2017)_09_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09_%28cropped%29.jpg/500px-FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 789,
+    "h": 1221,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 18:46:43",
+   "object": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 09 (cropped)",
+   "desc": "UEFA Youth League play off match. Jadon Sancho (right)",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Jadon Sancho in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2017"
+    ]
+   ],
+   "photoKey": "fcsalzburggegenmanchestercityfcu198februar201709",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "789 x 1221: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -56,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.546,
+     "sharp": 299,
+     "quality": null,
+     "lum": 74,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.3198728859424591,
+     "y": 0.17312580347061157,
+     "w": 0.20847377181053162,
+     "h": 0.13467207551002502,
+     "conf": 0.8436075448989868
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Manchester_City_FC_(U19_8._Februar_2017)_09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09.jpg/500px-FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 446,
+    "original": false
+   },
+   "original": {
+    "w": 2202,
+    "h": 1964,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 18:46:43",
+   "object": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 09",
+   "desc": "UEFA Youth League play off match. Jadon Sancho (right)",
+   "cats": [
+    "Aaron Nemane",
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Jadon Sancho in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2017"
+    ]
+   ],
+   "photoKey": "fcsalzburggegenmanchestercityfcu198februar201709",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "2202 x 1964: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Jadon Sancho 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jadon_Sancho_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jadon_Sancho_2020.jpg/500px-Jadon_Sancho_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 728,
+    "h": 1037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Jadon_Sancho_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2020-10-28 23:05:05",
+   "object": "Jadon Sancho 2020",
+   "desc": "28.10.2020.Германия, Дортмунд, «Сигнал Идуна Парк». Лига Чемпионов УЕФА 2020/21, группа F, «Боруссия» — «Зенит».",
+   "cats": [
+    "Jadon Sancho in 2020"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jadon Sancho",
+     "Jadon Sancho by year",
+     "Jadon Sancho in 2020"
+    ]
+   ],
+   "photoKey": "jadonsancho2020",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jadon Sancho > Jadon Sancho by year > Jadon Sancho in 2020\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15, agreeing with its subcategory's year",
+    "728 x 1037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 80.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(_8._Februar_2017)_80.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_80.jpg/500px-UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 519,
+    "original": false
+   },
+   "original": {
+    "w": 2347,
+    "h": 2435,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 19:48:18",
+   "object": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 80",
+   "desc": "Uefa Youth league Play off match",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Hannes Wolf (footballer, born 1999) in 2017",
+    "Jadon Sancho in 2017",
+    "Kristo Tohver",
+    "Paolo Fernandes Cantin",
+    "Rodney Kongolo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uefayouthleaguefcsalzburggegenmanchestercityfc8februar201780",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2347 x 2435: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-02T20:34:55.224Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jadon sancho\" filetype:bitmap filew:>499"
+  ],
+  "found": 87,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 17,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 60,
+   "under 400 px, or very wide": 7
+  },
+  "added": 0,
+  "at": "2026-12-02T22:57:51.731Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:01.064Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 87,
+  "removed": {
+   "already in his lists": 18,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 50,
+   "under 400 px, or very wide": 8,
+   "description: another player's last name": 8,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:50:10.285Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: smallFace": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:54.946Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q30148558 filetype:bitmap filew:>499",
+  "found": 85,
+  "removed": {
+   "it depicts another player too": 52,
+   "already in his list, or already set aside there": 17,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 6,
+   "description: another player's last name": 7
+  },
+  "added": 1,
+  "at": "2026-12-04T21:23:11.476Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:08.786Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "id": "Q42303600",
+ "name": "Edon Zhegrova",
+ "era": "playing now",
+ "rank": 8006,
+ "category": "Edon Zhegrova",
+ "categoriesOnRecord": [
+  "Edon Zhegrova"
+ ],
+ "p18": [
+  "Zhegrova asselosc 2425 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Edon Zhegrova"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "RC Lens - Lille OSC (08-10-2023) 13.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 16 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 16.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 8.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zhegrova asselosc 2425 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zhegrova_asselosc_2425_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Zhegrova_asselosc_2425_%28cropped%29.jpg/500px-Zhegrova_asselosc_2425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 641,
+    "original": false
+   },
+   "original": {
+    "w": 530,
+    "h": 679,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Zhegrova_asselosc_2425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Paté kroute",
+   "date": "2024-09-14",
+   "object": "Zhegrova asselosc 2425 (cropped)",
+   "desc": "Zhegrova asselosc 2425",
+   "cats": [
+    "AS Saint-Étienne v Lille OSC, 13 September 2024",
+    "Edon Zhegrova"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zhegrovaasselosc2425",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "530 x 679: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 38,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.268,
+     "sharp": 128,
+     "quality": null,
+     "lum": 133,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 142
+    },
+    "face": {
+     "x": 0.4339931905269623,
+     "y": 0.16985075175762177,
+     "w": 0.2849424183368683,
+     "h": 0.2222800999879837,
+     "conf": 0.7982240915298462
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:42:30.058Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"edon zhegrova\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:26:35.150Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:43:12.506Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 4,
+   "under 400 px, or very wide": 2,
+   "the same photograph twice": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:24:50.891Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q42303600 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "the same photograph twice": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T23:20:18.240Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:50:21.859Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

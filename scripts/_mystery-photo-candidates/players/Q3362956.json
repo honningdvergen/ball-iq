@@ -1,0 +1,164 @@
+{
+ "id": "Q3362956",
+ "name": "Papy Djilobodji",
+ "era": "playing now",
+ "rank": 6297,
+ "category": "Papy Djilobodji",
+ "categoriesOnRecord": [
+  "Papy Djilobodji"
+ ],
+ "p18": [
+  "Papy Djilobodji 2014.png"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Papy Djilobodji"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Papy Djilobodji 2014.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Papy_Djilobodji_2014.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Papy_Djilobodji_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 609,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 609,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Papy_Djilobodji_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "PAD666",
+   "date": "2014-07-23 21:17:44",
+   "object": "Papy Djilobodji 2014",
+   "desc": "2014: joueur du FC Nantes.",
+   "cats": [
+    "FC Nantes v SCO Angers, 16 July 2014",
+    "Papy Djilobodji"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Papy Djilobodji"
+    ]
+   ],
+   "photoKey": "papydjilobodji2014",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "454 x 609: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:01:12.789Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:50:43.241Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"papy djilobodji\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:32:38.997Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:53.053Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 2,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:57:44.693Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Mac sonuclari.jpg",
+   "depicts: also in a category of another player (\"Alexander Merkel\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3362956 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:01:07.213Z"
+ }
+}

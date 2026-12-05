@@ -1,0 +1,1102 @@
+{
+ "id": "Q2301910",
+ "name": "Michy Batshuayi",
+ "era": "playing now",
+ "rank": 1015,
+ "category": "Michy Batshuayi",
+ "categoriesOnRecord": [
+  "Michy Batshuayi"
+ ],
+ "p18": [
+  "Michy Batshuayi WC2022.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 11,
+  "his whole name is not in its name or description": 31
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michy Batshuayi"
+   ],
+   "files": 62,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 62,
+ "someoneElse": [
+  [
+   "Beşiktaş vs Antalyaspor 20220206 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 04.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 36.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 20.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "2017 RUS v BEL exhibition - Michy Batshuayi.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Michy Batshuayi WC2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi_WC2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Michy_Batshuayi_WC2022.jpg/500px-Michy_Batshuayi_WC2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 738,
+    "original": false
+   },
+   "original": {
+    "w": 720,
+    "h": 1063,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Michy_Batshuayi_WC2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hossein Zohrevand",
+   "date": "2022-12-03 13:31:35",
+   "object": "Michy Batshuayi WC2022",
+   "desc": "Michy Batshuayi con la nazionale belga ai Mondiali 2022",
+   "cats": [
+    "2022 FIFA World Cup Match 12, Belgium v Canada",
+    "Michy Batshuayi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayiwc2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "720 x 1063: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 107,
+     "quality": null,
+     "lum": 125,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.44113656878471375,
+     "y": 0.3268800377845764,
+     "w": 0.12568524479866028,
+     "h": 0.08517515659332275,
+     "conf": 0.8040246367454529
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Michy Batshuayi 2014 cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi_2014_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Michy_Batshuayi_2014_cropped.jpg/500px-Michy_Batshuayi_2014_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 418,
+    "original": false
+   },
+   "original": {
+    "w": 2967,
+    "h": 2481,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Michy_Batshuayi_2014_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "bobo_300",
+   "date": "2014-03-30 19:40:36",
+   "object": "Michy Batshuayi 2014 cropped",
+   "desc": "Michy Batshuayi avec le Standard de Liège.",
+   "cats": [
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayi2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2967 x 2481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.583,
+     "sharp": 83,
+     "quality": null,
+     "lum": 91,
+     "pitch": -15,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.7580153346061707,
+     "y": 0.17490103840827942,
+     "w": 0.14582550525665283,
+     "h": 0.17441290616989136,
+     "conf": 0.790122389793396
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Michy Batshuayi 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi_11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Michy_Batshuayi_11.jpg/500px-Michy_Batshuayi_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1035,
+    "original": false
+   },
+   "original": {
+    "w": 1005,
+    "h": 2081,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Michy_Batshuayi_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2016-11-05 19:42:14",
+   "object": "Michy Batshuayi 11",
+   "desc": "Michy Batshuayi",
+   "cats": [
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayi11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1005 x 2081: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 20,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.172,
+     "sharp": 315,
+     "quality": null,
+     "lum": 80,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.434298574924469,
+     "y": 0.10244730859994888,
+     "w": 0.18677592277526855,
+     "h": 0.09019414335489273,
+     "conf": 0.8198085427284241
+    },
+    "crop": {
+     "x": 0.2734,
+     "y": 0.0289,
+     "s": 0.4447,
+     "side": 447,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 33,
+    "rank": 3
+   }
+  },
+  {
+   "order": 4,
+   "file": "Michy Batshuayi 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Michy_Batshuayi_2019.jpg/500px-Michy_Batshuayi_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Michy_Batshuayi_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2019-11-16",
+   "object": "Michy Batshuayi 2019",
+   "desc": "Belgian association football player Michy Batshuayi on 16 November 2019, during the 2020 UEFA European Championship qualifying match between Belgium and Russia in Saint Petersburg.",
+   "cats": [
+    "Men with buns",
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayi2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "700 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.036,
+     "sharp": 1320,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.563,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 281
+    },
+    "face": {
+     "x": 0.18547512590885162,
+     "y": 0.32686471939086914,
+     "w": 0.5629486441612244,
+     "h": 0.4103594422340393,
+     "conf": 0.8172222375869751
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.1162,
+     "s": 1,
+     "side": 700,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Michy Batshuayi chelsea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi_chelsea.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Michy_Batshuayi_chelsea.jpg/500px-Michy_Batshuayi_chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 1566,
+    "h": 2190,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Michy_Batshuayi_chelsea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff- London Pixels",
+   "date": "2017-08-12 14:39:16",
+   "object": "Michy Batshuayi chelsea",
+   "desc": "Chelsea FC's Michy Batshuayi warms up before the game at home to Burnley August 2017",
+   "cats": [
+    "Chelsea v Burnley, 12 August 2017",
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayichelsea",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1566 x 2190: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.344,
+     "sharp": 350,
+     "quality": null,
+     "lum": 130,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.38249582052230835,
+     "y": 0.09506770223379135,
+     "w": 0.12834829092025757,
+     "h": 0.09179297834634781,
+     "conf": 0.8550944328308105
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Michy Batshuayi v Burnley.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi_v_Burnley.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Michy_Batshuayi_v_Burnley.jpg/500px-Michy_Batshuayi_v_Burnley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 767,
+    "original": false
+   },
+   "original": {
+    "w": 1171,
+    "h": 1797,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Michy_Batshuayi_v_Burnley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff- London Pixels",
+   "date": "2017-08-12 16:02:07",
+   "object": "Michy Batshuayi v Burnley",
+   "desc": "Chelsea F.C's Michy Batshuayi against Burnley at Stamford Bridge, August 2017",
+   "cats": [
+    "Chelsea v Burnley, 12 August 2017",
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayivburnley",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1171 x 1797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.101,
+     "sharp": 258,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.421,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.5007437467575073,
+     "y": 0.07823027670383453,
+     "w": 0.12281990051269531,
+     "h": 0.08007115125656128,
+     "conf": 0.788507342338562
+    },
+    "crop": {
+     "x": 0.4287,
+     "y": 0.013,
+     "s": 0.2924,
+     "side": 342,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 2
+   }
+  },
+  {
+   "order": 7,
+   "file": "ENG-BEL (28).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ENG-BEL_(28).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/ENG-BEL_%2828%29.jpg/500px-ENG-BEL_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 497,
+    "original": false
+   },
+   "original": {
+    "w": 1006,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/ENG-BEL_%2828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 29 June 2018, 22:02:33",
+   "object": "ENG-BEL (28)",
+   "desc": "Michy Batshuayi",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "engbel28",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1006 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.547,
+     "sharp": 2410,
+     "quality": null,
+     "lum": 127,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 81
+    },
+    "face": {
+     "x": 0.25448694825172424,
+     "y": 0.17847061157226562,
+     "w": 0.1620827317237854,
+     "h": 0.16307604312896729,
+     "conf": 0.7536435127258301
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Michy Batshuayi fouled.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi_fouled.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Michy_Batshuayi_fouled.jpg/500px-Michy_Batshuayi_fouled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 353,
+    "original": false
+   },
+   "original": {
+    "w": 3331,
+    "h": 2353,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Michy_Batshuayi_fouled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff- London Pixels",
+   "date": "2017-08-12 15:45:13",
+   "object": "Michy Batshuayi fouled",
+   "desc": "Chelsea F.C.'s Michy Batshuayi is fouled in the home game against Burnley, August 2017",
+   "cats": [
+    "Chelsea v Burnley, 12 August 2017",
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayifouled",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3331 x 2353: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Michy oct 2019-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_oct_2019-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Michy_oct_2019-1.jpg/500px-Michy_oct_2019-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 4592,
+    "h": 3064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Michy_oct_2019-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff London-Pixels",
+   "date": "2019-09-28 14:27:00",
+   "object": "Michy oct 2019-1",
+   "desc": "Michy Batshuayi Chelsea v Brighton October 2019",
+   "cats": [
+    "FA Premier League season 2019-2020",
+    "Michy Batshuayi",
+    "Stamford Bridge (stadium)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michyoct20191",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4592 x 3064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.344,
+     "sharp": 353,
+     "quality": null,
+     "lum": 161,
+     "pitch": -19,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.41576075553894043,
+     "y": 0.21764278411865234,
+     "w": 0.11332374811172485,
+     "h": 0.16969570517539978,
+     "conf": 0.7676764726638794
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Michey oct 2019-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michey_oct_2019-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Michey_oct_2019-2.jpg/500px-Michey_oct_2019-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 2840,
+    "h": 2082,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Michey_oct_2019-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brian Minkoff London-Pixels",
+   "date": "2019-09-28 14:26:47",
+   "object": "Michey oct 2019-2",
+   "desc": "Michy Batshuayi v Brighton October 2019",
+   "cats": [
+    "FA Premier League season 2019-2020",
+    "Michy Batshuayi",
+    "September 2019 in London",
+    "Stamford Bridge (stadium)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "micheyoct20192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2840 x 2082: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "ENG-BEL (26).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ENG-BEL_(26).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/ENG-BEL_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 486,
+    "h": 1000,
+    "original": true
+   },
+   "original": {
+    "w": 486,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/ENG-BEL_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 29 June 2018, 22:01:17",
+   "object": "ENG-BEL (26)",
+   "desc": "Michy Batshuayi",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "engbel26",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "486 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 12,
+   "file": "Michy Batshuayi1876.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi1876.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Michy_Batshuayi1876.jpg/500px-Michy_Batshuayi1876.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 855,
+    "original": false
+   },
+   "original": {
+    "w": 1051,
+    "h": 1797,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Michy_Batshuayi1876.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2016-10-26 18:55:22",
+   "object": "Michy Batshuayi1876",
+   "desc": "Michy Batshuayi",
+   "cats": [
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayi1876",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1051 x 1797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.345,
+     "sharp": 2064,
+     "quality": null,
+     "lum": 62,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 134
+    },
+    "face": {
+     "x": 0.12140554189682007,
+     "y": 0.15388336777687073,
+     "w": 0.2671194076538086,
+     "h": 0.1562063992023468,
+     "conf": 0.8485584855079651
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Michy Batshuayi 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Michy_Batshuayi_2014.jpg/500px-Michy_Batshuayi_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 435,
+    "original": false
+   },
+   "original": {
+    "w": 2815,
+    "h": 2448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Michy_Batshuayi_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "bobo_300",
+   "date": "2014-03-30 19:40",
+   "object": "Michy Batshuayi 2014",
+   "desc": "Michy Batshuayi playing for Standard Liege in 2014.",
+   "cats": [
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayi2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2815 x 2448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.603,
+     "sharp": 76,
+     "quality": null,
+     "lum": 92,
+     "pitch": -16,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.7699395418167114,
+     "y": 0.16349464654922485,
+     "w": 0.14310508966445923,
+     "h": 0.16454890370368958,
+     "conf": 0.9120322465896606
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Michy Batshuayi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michy_Batshuayi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Michy_Batshuayi.jpg/500px-Michy_Batshuayi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 876,
+    "original": false
+   },
+   "original": {
+    "w": 566,
+    "h": 992,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Michy_Batshuayi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 29 June 2018, 15:45:49",
+   "object": "Michy Batshuayi",
+   "desc": "Второй состав сборной Бельгии оказался сильнее резерва англичан на ЧМ-2018",
+   "cats": [
+    "2018 FIFA World Cup Match 45, England v Belgium",
+    "Michy Batshuayi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michy Batshuayi"
+    ]
+   ],
+   "photoKey": "michybatshuayi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michy Batshuayi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "566 x 992: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 14,
+ "at": "2026-12-03T17:44:59.107Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:44:12.189Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 13,
+  "pass": 3,
+  "clean": 3,
+  "best": "Michy Batshuayi 2019.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"michy batshuayi\" filetype:bitmap filew:>499"
+  ],
+  "found": 58,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "under 400 px, or very wide": 8,
+   "outside his category: his whole name not in its file name or title": 31
+  },
+  "added": 0,
+  "at": "2026-12-04T05:37:01.880Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T07:28:38.479Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 62,
+  "removed": {
+   "already in his lists": 21,
+   "under 400 px, or very wide": 10,
+   "also in another person's category": 27,
+   "its text names another player": 1,
+   "face: more than one face": 2,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T07:44:35.132Z",
+  "sharpFloor": 600
+ }
+}

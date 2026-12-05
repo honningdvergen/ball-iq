@@ -1,0 +1,249 @@
+{
+ "id": "Q513874",
+ "name": "José Ángel Crespo",
+ "era": "playing now",
+ "rank": 7207,
+ "category": "José Ángel Crespo",
+ "categoriesOnRecord": [
+  "José Ángel Crespo"
+ ],
+ "p18": [
+  "Crespo2018.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Ángel Crespo"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "José Ángel Crespo.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_%C3%81ngel_Crespo.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jos%C3%A9_%C3%81ngel_Crespo.JPG/500px-Jos%C3%A9_%C3%81ngel_Crespo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 507,
+    "original": false
+   },
+   "original": {
+    "w": 1423,
+    "h": 1443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Jos%C3%A9_%C3%81ngel_Crespo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Roi González Villa (Vivaelcelta)",
+   "date": "2015-02-01 00:27:51",
+   "object": "José Ángel Crespo",
+   "desc": "O futbolista José Ángel Crespo",
+   "cats": [
+    "José Ángel Crespo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Ángel Crespo"
+    ]
+   ],
+   "photoKey": "joseangelcrespo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Ángel Crespo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1423 x 1443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.162,
+     "sharp": 859,
+     "quality": null,
+     "lum": 63,
+     "faceShare": 0.528,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 264
+    },
+    "face": {
+     "x": 0.19776828587055206,
+     "y": 0.2864738404750824,
+     "w": 0.5276429057121277,
+     "h": 0.5201542377471924,
+     "conf": 0.8213406205177307
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1423,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Paok-spartak (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paok-spartak_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Paok-spartak_%281%29.jpg/500px-Paok-spartak_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 384,
+    "original": false
+   },
+   "original": {
+    "w": 1302,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Paok-spartak_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2018-08-11 16:28:39",
+   "object": "Paok-spartak (1)",
+   "desc": "PAOK VS. Spartak Moscow 8 august 2018",
+   "cats": [
+    "Aleksandr Lomovitskiy",
+    "Dimitris Pelkas",
+    "José Ángel Crespo",
+    "PAOK VS. Spartak Moscow 8 august 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "paokspartak1",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1302 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:06:00.879Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose angel crespo\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:38:30.135Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:10.178Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 1,
+   "under 400 px, or very wide": 3,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:07:38.136Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q513874 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:05:05.234Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:41:43.160Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "José Ángel Crespo.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

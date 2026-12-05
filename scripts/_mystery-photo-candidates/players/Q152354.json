@@ -1,0 +1,203 @@
+{
+ "id": "Q152354",
+ "name": "Hans-Jörg Butt",
+ "era": "everyone else",
+ "rank": 1956,
+ "category": "Hans Jörg Butt",
+ "categoriesOnRecord": [
+  "Hans Jörg Butt"
+ ],
+ "p18": [
+  "Jörg Butt – Tag der Legenden 2016 04.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hans Jörg Butt"
+   ],
+   "files": 7,
+   "skipped": [
+    [
+     "Jörg Butt - Tag der Legenden 2016",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Messi Podolski Boateng bench 2010.jpg",
+   "another player's last name",
+   "messi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hans-Jörg Butt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-J%C3%B6rg_Butt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Hans-J%C3%B6rg_Butt.jpg/500px-Hans-J%C3%B6rg_Butt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 709,
+    "h": 1094,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Hans-J%C3%B6rg_Butt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Alexander Hüsing",
+   "date": "2010-04-11 19:23:15",
+   "object": "Hans-Jörg Butt",
+   "desc": "Hans-Jörg Butt",
+   "cats": [
+    "Hans Jörg Butt",
+    "Players of FC Bayern München 2009/2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hans Jörg Butt"
+    ]
+   ],
+   "photoKey": "hansjorgbutt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hans Jörg Butt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "709 x 1094: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.542,
+     "sharp": 29,
+     "quality": null,
+     "lum": 83,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.2544165253639221,
+     "y": 0.09223954379558563,
+     "w": 0.12141615152359009,
+     "h": 0.07859809696674347,
+     "conf": 0.9014601707458496
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:02:47.735Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:00:41.943Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q152354 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:59:56.075Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hans jorg butt\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:18:18.682Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:38.925Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 3,
+   "under 400 px, or very wide": 3,
+   "a scene, by its text": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:24:39.279Z",
+  "sharpFloor": 300
+ }
+}

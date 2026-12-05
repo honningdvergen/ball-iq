@@ -1,0 +1,260 @@
+{
+ "id": "Q108159340",
+ "name": "Arda Güler",
+ "era": "playing now",
+ "rank": 321,
+ "category": "Arda Güler",
+ "categoriesOnRecord": [
+  "Arda Güler"
+ ],
+ "p18": [
+  "Arda Güler 2025 (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "not a picture": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: a joining word": 2,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Arda Güler"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Modric in LIV VS RMA 2024 (cropped) (Arda Guler).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Modric in LIV VS RMA 2024 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Serdar Dursun (2021-22 Süper Lig) - Resim3.png",
+   "another player's last name",
+   "serdar"
+  ]
+ ],
+ "doubts": [
+  [
+   "Arda Güler (2021-22 Süper Lig) - Resim3 (cropped).png",
+   "description: another player's last name",
+   "serdar"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Arda Güler Fenerbahçe Forması İle lig kupası maçında.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg/500px-Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 1933,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Arda_G%C3%BCler_Fenerbah%C3%A7e_Formas%C4%B1_%C4%B0le_lig_kupas%C4%B1_ma%C3%A7%C4%B1nda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mintone97",
+   "date": "2023-01-19",
+   "object": "Arda Güler Fenerbahçe Forması İle lig kupası maçında",
+   "desc": "Arda Güler in the league cup match with Fenerbahçe Jersey",
+   "cats": [
+    "Arda Güler",
+    "Fenerbahçe SK (association football)",
+    "Çaykur Rizespor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Arda Güler"
+    ]
+   ],
+   "photoKey": "ardagulerfenerbahceformasiileligkupasimacinda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Arda Güler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1933 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "World Cup 2026 Qualifiers (Morocco v Niger) 33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:World_Cup_2026_Qualifiers_(Morocco_v_Niger)_33.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/World_Cup_2026_Qualifiers_%28Morocco_v_Niger%29_33.jpg/500px-World_Cup_2026_Qualifiers_%28Morocco_v_Niger%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5568,
+    "h": 3712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/World_Cup_2026_Qualifiers_%28Morocco_v_Niger%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Reda benkhadra",
+   "date": "2025-09-05",
+   "object": "World Cup 2026 Qualifiers (Morocco v Niger) 33",
+   "desc": "Morocco vs Niger match in the 2026 FIFA World Cup qualifiers at the Moulay Abdellah Stadium in Rabat, September 5, 2025.",
+   "cats": [
+    "Morocco v Niger, 5 September 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "worldcup2026qualifiersmoroccovniger33",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5568 x 3712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:12:04.538Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"arda guler\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "a scene, by its name": 1,
+   "file name: another player's whole name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:40:49.435Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:19.052Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2022 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:23:07.145Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q108159340 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:07:25.886Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:21:59.468Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

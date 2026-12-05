@@ -1,0 +1,509 @@
+{
+ "id": "Q11091593",
+ "name": "Júnior Alonso",
+ "era": "playing now",
+ "rank": 7708,
+ "category": "Junior Alonso",
+ "categoriesOnRecord": [
+  "Junior Alonso"
+ ],
+ "p18": [
+  "Junior Alonso France v Paraguay 4 July 2026-129.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Junior Alonso"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Junior Alonso France v Paraguay 4 July 2026-129.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Junior_Alonso_France_v_Paraguay_4_July_2026-129.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Junior_Alonso_France_v_Paraguay_4_July_2026-129.jpg/500px-Junior_Alonso_France_v_Paraguay_4_July_2026-129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Junior_Alonso_France_v_Paraguay_4_July_2026-129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 17:44:34",
+   "object": "Junior Alonso France v Paraguay 4 July 2026-129",
+   "desc": "Junior Alonso during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "Junior Alonso",
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Junior Alonso"
+    ]
+   ],
+   "photoKey": "junioralonsofrancevparaguay4july2026129",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.078,
+     "sharp": 1411,
+     "quality": null,
+     "lum": 167,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 188
+    },
+    "face": {
+     "x": 0.33069413900375366,
+     "y": 0.1573013812303543,
+     "w": 0.3761676549911499,
+     "h": 0.25083494186401367,
+     "conf": 0.913894534111023
+    },
+    "crop": {
+     "x": 0.1044,
+     "y": 0,
+     "s": 0.8956,
+     "side": 2985,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 83,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Junior Alonso France v Paraguay 4 July 2026-129 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Junior_Alonso_France_v_Paraguay_4_July_2026-129_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Junior_Alonso_France_v_Paraguay_4_July_2026-129_%28cropped%29.jpg/500px-Junior_Alonso_France_v_Paraguay_4_July_2026-129_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2780,
+    "h": 3475,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Junior_Alonso_France_v_Paraguay_4_July_2026-129_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 17:44:34",
+   "object": "Junior Alonso France v Paraguay 4 July 2026-129 (cropped)",
+   "desc": "Junior Alonso during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "Junior Alonso",
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Junior Alonso"
+    ]
+   ],
+   "photoKey": "junioralonsofrancevparaguay4july2026129",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Junior Alonso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2780 x 3475: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.074,
+     "sharp": 1173,
+     "quality": null,
+     "lum": 162,
+     "faceShare": 0.434,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 217
+    },
+    "face": {
+     "x": 0.25629922747612,
+     "y": 0.19815529882907867,
+     "w": 0.43350163102149963,
+     "h": 0.34677648544311523,
+     "conf": 0.8459080457687378
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2780,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 84,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Júnior Alonso 20180612.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%BAnior_Alonso_20180612.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/J%C3%BAnior_Alonso_20180612.jpg/500px-J%C3%BAnior_Alonso_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/J%C3%BAnior_Alonso_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko",
+   "date": "2018-06",
+   "object": "Júnior Alonso 20180612",
+   "desc": "Júnior Alonso",
+   "cats": [
+    "Junior Alonso",
+    "Sportspeople from Paraguay in 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Junior Alonso"
+    ]
+   ],
+   "photoKey": "junioralonso20180612",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Junior Alonso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -56,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.675,
+     "sharp": 37,
+     "quality": null,
+     "lum": 116,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 38
+    },
+    "face": {
+     "x": 0.4105095863342285,
+     "y": 0.20549455285072327,
+     "w": 0.0759228765964508,
+     "h": 0.11401188373565674,
+     "conf": 0.8980666399002075
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Junior Alonso France v Paraguay 4 July 2026-034.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Junior_Alonso_France_v_Paraguay_4_July_2026-034.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Junior_Alonso_France_v_Paraguay_4_July_2026-034.jpg/500px-Junior_Alonso_France_v_Paraguay_4_July_2026-034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Junior_Alonso_France_v_Paraguay_4_July_2026-034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 16:18:42",
+   "object": "Junior Alonso France v Paraguay 4 July 2026-034",
+   "desc": "Junior Alonso during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "junioralonsofrancevparaguay4july2026034",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 20,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.176,
+     "sharp": 1242,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.454,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 227
+    },
+    "face": {
+     "x": 0.3013896942138672,
+     "y": 0.16526968777179718,
+     "w": 0.4542067050933838,
+     "h": 0.3027878403663635,
+     "conf": 0.8694102168083191
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3333,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 3
+   }
+  },
+  {
+   "order": 5,
+   "file": "Junior Alonso France v Paraguay 4 July 2026-181.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Junior_Alonso_France_v_Paraguay_4_July_2026-181.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Junior_Alonso_France_v_Paraguay_4_July_2026-181.jpg/500px-Junior_Alonso_France_v_Paraguay_4_July_2026-181.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Junior_Alonso_France_v_Paraguay_4_July_2026-181.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:50:02",
+   "object": "Junior Alonso France v Paraguay 4 July 2026-181",
+   "desc": "Junior Alonso during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "junioralonsofrancevparaguay4july2026181",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Junior Alonso France v Paraguay 4 July 2026-180.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Junior_Alonso_France_v_Paraguay_4_July_2026-180.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Junior_Alonso_France_v_Paraguay_4_July_2026-180.jpg/500px-Junior_Alonso_France_v_Paraguay_4_July_2026-180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Junior_Alonso_France_v_Paraguay_4_July_2026-180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:49:56",
+   "object": "Junior Alonso France v Paraguay 4 July 2026-180",
+   "desc": "Junior Alonso during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "junioralonsofrancevparaguay4july2026180",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.23,
+     "sharp": 180,
+     "quality": null,
+     "lum": 118,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.44798657298088074,
+     "y": 0.10751789808273315,
+     "w": 0.10614565014839172,
+     "h": 0.1593588888645172,
+     "conf": 0.9039576649665833
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:07:06.929Z",
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "the same photograph twice": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T07:38:29.621Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:40:50.982Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 3,
+  "clean": 3,
+  "best": "Junior Alonso France v Paraguay 4 July 2026-129 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

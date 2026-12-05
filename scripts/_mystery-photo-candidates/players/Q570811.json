@@ -1,0 +1,378 @@
+{
+ "id": "Q570811",
+ "name": "Ricardo Carvalho",
+ "era": "stopped in 2015 or later",
+ "rank": 289,
+ "category": "Ricardo Carvalho",
+ "categoriesOnRecord": [
+  "Ricardo Carvalho"
+ ],
+ "p18": [
+  "Carvalho in 2010-11 Real Madrid.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 5,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 11,
+  "his whole name is not in its name or description": 4,
+  "a scene, by its text": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ricardo Carvalho"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "\"Cristiano Ronaldo\" (5014441554).jpg",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "Aguero y Carvalho (5155846701).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Aguero y Pepe (5156458190) (cropped).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Aguero y Pepe (5156458190).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Ibra and Carvalho.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pato and Carvalho.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ricardo Carvalho recebe o Alvará da concessão da Ordem do Mérito das mãos de Marcelo Rebelo de Sousa.png",
+   "another player's last name",
+   "sousa"
+  ]
+ ],
+ "doubts": [
+  [
+   "Portugal 2-3 Denmark.jpg",
+   "its text names another player",
+   "\"paulo ferreira\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ricardo Carvalho.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Carvalho.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ricardo_Carvalho.JPG/500px-Ricardo_Carvalho.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 821,
+    "h": 1181,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ricardo_Carvalho.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Lynchg",
+   "date": "2009-12-28",
+   "object": "Ricardo Carvalho",
+   "desc": "Ricardo Carvalho in action against Fulham at Stamford Bridge",
+   "cats": [
+    "Ricardo Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Carvalho"
+    ]
+   ],
+   "photoKey": "ricardocarvalho",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Carvalho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "821 x 1181: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 16,
+     "quality": null,
+     "lum": 96,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.609115481376648,
+     "y": 0.08497719466686249,
+     "w": 0.11389327049255371,
+     "h": 0.07919436693191528,
+     "conf": 0.6651344895362854
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Carvalho1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carvalho1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Carvalho1.jpg/500px-Carvalho1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 555,
+    "original": false
+   },
+   "original": {
+    "w": 1153,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Carvalho1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2010-09-15 22:43:37",
+   "object": "Carvalho1",
+   "desc": "Ricardo Carvalho (Amarante, May 18, 1978) is a Portuguese football player who plays as central defense in Real Madrid C.F. of La Liga.",
+   "cats": [
+    "Real Madrid v AFC Ajax, 15 September 2010",
+    "Ricardo Carvalho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ricardo Carvalho"
+    ]
+   ],
+   "photoKey": "carvalho1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ricardo Carvalho\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1153 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Real Madrid v Celta Vigo in Copa del Rey quarter-finals 0435.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Madrid_v_Celta_Vigo_in_Copa_del_Rey_quarter-finals_0435.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Real_Madrid_v_Celta_Vigo_in_Copa_del_Rey_quarter-finals_0435.JPG/500px-Real_Madrid_v_Celta_Vigo_in_Copa_del_Rey_quarter-finals_0435.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Real_Madrid_v_Celta_Vigo_in_Copa_del_Rey_quarter-finals_0435.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "LauraHale",
+   "date": "2013-01-10 08:36:18",
+   "object": "Real Madrid v Celta Vigo in Copa del Rey quarter-finals 0435",
+   "desc": "Real Madrid v Celta Vigo in Copa del Rey quarter-finals on 9 January 2012 in Madrid at Santiago Bernabeu stadium.",
+   "cats": [
+    "Real Madrid CF vs Celta Vigo, 9 January 2012",
+    "Ricardo Carvalho"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realmadridvceltavigoincopadelreyquarterfinals0435",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:32:04.857Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ricardo carvalho\" filetype:bitmap filew:>499"
+  ],
+  "found": 110,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 6,
+   "file name: a joining word": 10,
+   "file name: another player's whole name": 1,
+   "art, by its name": 4,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 25,
+   "under 400 px, or very wide": 12,
+   "a scene, by its text": 1,
+   "art, by its text or categories": 37,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T22:54:00.039Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:28:32.426Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 28,
+  "removed": {
+   "already in his lists": 12,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 2,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 9,
+   "its text names another player": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:48:58.222Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:09.436Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q570811 filetype:bitmap filew:>499",
+  "found": 22,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "it depicts another player too": 9,
+   "already in his list, or already set aside there": 9,
+   "a scene, by its text": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:19:13.387Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:49:39.808Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

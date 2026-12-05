@@ -1,0 +1,375 @@
+{
+ "id": "Q509809",
+ "name": "Jason Steele",
+ "era": "playing now",
+ "rank": 8553,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Jason Steele.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jason Steele.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Steele.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Jason_Steele.jpg/500px-Jason_Steele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 785,
+    "original": false
+   },
+   "original": {
+    "w": 1334,
+    "h": 2095,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Jason_Steele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2016-08-17 20:20:45",
+   "object": "Jason Steele",
+   "desc": "Footballer Jason Steele playing for Blackburn Rovers.",
+   "cats": [
+    "2012 Summer Olympics association football players from Great Britain",
+    "England men's youth international footballers",
+    "Men's association football goalkeepers from England",
+    "Players of Blackburn Rovers FC",
+    "Players of Brighton & Hove Albion FC",
+    "Players of Great Britain men's national association football team",
+    "Players of Middlesbrough FC",
+    "Players of Northampton Town FC",
+    "Players of Sunderland AFC"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "jasonsteele",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1334 x 2095: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -7,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.048,
+     "sharp": 218,
+     "quality": null,
+     "lum": 108,
+     "faceShare": 0.421,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.4701172113418579,
+     "y": 0.2590448558330536,
+     "w": 0.10813361406326294,
+     "h": 0.0688910186290741,
+     "conf": 0.8531888127326965
+    },
+    "crop": {
+     "x": 0.4022,
+     "y": 0.2029,
+     "s": 0.2575,
+     "side": 343,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 36,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Jason Steele 24012026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Steele_24012026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jason_Steele_24012026_%282%29.jpg/500px-Jason_Steele_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 2491,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jason_Steele_24012026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 14:15:48",
+   "object": "Jason Steele 24012026 (2)",
+   "desc": "Jason Steele arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Jason Steele"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "jasonsteele240120262",
+   "photoNumber": null,
+   "query": "jason steele",
+   "passed": [
+    "found by a search of all of Commons for \"jason steele\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2491 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -51,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.479,
+     "sharp": 1101,
+     "quality": null,
+     "lum": 113,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.16705608367919922,
+     "y": 0.3014271855354309,
+     "w": 0.24294400215148926,
+     "h": 0.17501124739646912,
+     "conf": 0.7859037518501282
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Jason Steele 24012026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Steele_24012026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Jason_Steele_24012026_%283%29.jpg/500px-Jason_Steele_24012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 534,
+    "original": false
+   },
+   "original": {
+    "w": 3235,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Jason_Steele_24012026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 14:17:58",
+   "object": "Jason Steele 24012026 (3)",
+   "desc": "Jason Steele arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Jason Steele"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "jasonsteele240120263",
+   "photoNumber": null,
+   "query": "jason steele",
+   "passed": [
+    "found by a search of all of Commons for \"jason steele\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3235 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -46,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.484,
+     "sharp": 277,
+     "quality": null,
+     "lum": 135,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.511540412902832,
+     "y": 0.18452522158622742,
+     "w": 0.166246235370636,
+     "h": 0.15568611025810242,
+     "conf": 0.7144001722335815
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Jason Steele 24012026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jason_Steele_24012026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jason_Steele_24012026_%281%29.jpg/500px-Jason_Steele_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Jason_Steele_24012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-01-24 13:34:23",
+   "object": "Jason Steele 24012026 (1)",
+   "desc": "Jason Steele arriving at Craven Cottage prior to the match between Fulham and Brighton and Hove Albion.",
+   "cats": [
+    "Fulham vs Brighton & Hove Albion, 24 January 2026",
+    "Jason Steele"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "jasonsteele240120261",
+   "photoNumber": null,
+   "query": "jason steele",
+   "passed": [
+    "found by a search of all of Commons for \"jason steele\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 58,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.689,
+     "sharp": 673,
+     "quality": null,
+     "lum": 86,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.5986855626106262,
+     "y": 0.10002803802490234,
+     "w": 0.2892865538597107,
+     "h": 0.4342867136001587,
+     "conf": 0.760877251625061
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:10:32.618Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jason steele\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: a joining word": 1,
+   "a scene, by its name": 1,
+   "licence or author": 2
+  },
+  "added": 3,
+  "at": "2026-12-04T06:43:58.252Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:10:59.139Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Jason Steele.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:41.026Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q509809 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:08:42.370Z"
+ }
+}

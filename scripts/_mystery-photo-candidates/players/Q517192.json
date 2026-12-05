@@ -1,0 +1,663 @@
+{
+ "id": "Q517192",
+ "name": "Radja Nainggolan",
+ "era": "playing now",
+ "rank": 859,
+ "category": "Radja Nainggolan",
+ "categoriesOnRecord": [
+  "Radja Nainggolan"
+ ],
+ "p18": [
+  "Radja Nainggolan in 2014 (cropped) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 1,
+  "description: another player's last name": 4,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Radja Nainggolan"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "CSKA-Roma (5).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Nainggolan roma.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Radja Nainggolan in allenamento con la Spal.jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "doubts": [
+  [
+   "2017 RUS v BEL exhibition - Radja Nainggolan (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "2017 RUS v BEL exhibition - Radja Nainggolan.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Radja Nainggolan Antwerp 202203.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Radja Nainggolan in 2014 (cropped).jpg",
+   "description: another player's last name",
+   "fonte"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "NainggolanInter (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NainggolanInter_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/NainggolanInter_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 419,
+    "h": 775,
+    "original": true
+   },
+   "original": {
+    "w": 419,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/NainggolanInter_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sandrino 14",
+   "date": "2019-03-01",
+   "object": "NainggolanInter (cropped)",
+   "desc": "Radja Nainggolan at FC Internazionale Milano",
+   "cats": [
+    "Radja Nainggolan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Radja Nainggolan"
+    ]
+   ],
+   "photoKey": "nainggolaninter",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Radja Nainggolan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "419 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Nainggolan Inter (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nainggolan_Inter_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Nainggolan_Inter_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 419,
+    "h": 714,
+    "original": true
+   },
+   "original": {
+    "w": 419,
+    "h": 714,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Nainggolan_Inter_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sandrino 14",
+   "date": "2019-03-01",
+   "object": "Nainggolan Inter (cropped)",
+   "desc": "Radja Nainggolan at FC Internazionale Milano",
+   "cats": [
+    "Radja Nainggolan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Radja Nainggolan"
+    ]
+   ],
+   "photoKey": "nainggolaninter",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Radja Nainggolan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "419 x 714: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "DSC 0762 nainggolan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DSC_0762_nainggolan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/DSC_0762_nainggolan.jpg/500px-DSC_0762_nainggolan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3696,
+    "h": 2448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/DSC_0762_nainggolan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "romazone",
+   "date": "2014-08-12 18:00:03",
+   "object": "DSC 0762 nainggolan",
+   "desc": "Radja Nainggolan on the pitch in 2014",
+   "cats": [
+    "Radja Nainggolan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Radja Nainggolan"
+    ]
+   ],
+   "photoKey": "dsc0762nainggolan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Radja Nainggolan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3696 x 2448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.231,
+     "sharp": 18,
+     "quality": null,
+     "lum": 63,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.5830258727073669,
+     "y": 0.24266722798347473,
+     "w": 0.05184215307235718,
+     "h": 0.07829225063323975,
+     "conf": 0.8169571757316589
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Radja Ninja.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Radja_Ninja.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Radja_Ninja.png/500px-Radja_Ninja.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 577,
+    "original": false
+   },
+   "original": {
+    "w": 622,
+    "h": 718,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Radja_Ninja.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kayman2016",
+   "date": "2021-04-11",
+   "object": "Radja Ninja",
+   "desc": "Radja Nainggolan in 2021 (MILAN, ITALY)",
+   "cats": [
+    "Radja Nainggolan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Radja Nainggolan"
+    ]
+   ],
+   "photoKey": "radjaninja",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Radja Nainggolan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "622 x 718: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Radja Nainggolan belgium.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Radja_Nainggolan_belgium.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Radja_Nainggolan_belgium.JPG/500px-Radja_Nainggolan_belgium.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 384,
+    "original": false
+   },
+   "original": {
+    "w": 3375,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Radja_Nainggolan_belgium.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Delval Loïc",
+   "date": "2006-01-01 18:04:06",
+   "object": "Radja Nainggolan belgium",
+   "desc": "Radja Nainggolan during a training session with the belgian Red Devils",
+   "cats": [
+    "Radja Nainggolan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Radja Nainggolan"
+    ]
+   ],
+   "photoKey": "radjanainggolanbelgium",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Radja Nainggolan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "3375 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 43,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.244,
+     "sharp": 420,
+     "quality": null,
+     "lum": 115,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 117
+    },
+    "face": {
+     "x": 0.6249375343322754,
+     "y": 0.12947554886341095,
+     "w": 0.23370587825775146,
+     "h": 0.30426448583602905,
+     "conf": 0.8652582764625549
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "NainggolanInter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NainggolanInter.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/NainggolanInter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 419,
+    "h": 1333,
+    "original": true
+   },
+   "original": {
+    "w": 419,
+    "h": 1333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/NainggolanInter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sandrino 14",
+   "date": "2019-03-01",
+   "object": "NainggolanInter",
+   "desc": "Radja Nainggolan at FC Internazionale Milano",
+   "cats": [
+    "Radja Nainggolan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Radja Nainggolan"
+    ]
+   ],
+   "photoKey": "nainggolaninter",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Radja Nainggolan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "419 x 1333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Radja Nainggolan01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Radja_Nainggolan01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Radja_Nainggolan01.jpg/500px-Radja_Nainggolan01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 649,
+    "original": false
+   },
+   "original": {
+    "w": 574,
+    "h": 745,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Radja_Nainggolan01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2023-04-25 21:18:33",
+   "object": "Radja Nainggolan01",
+   "desc": "Radja Nainggolan centrocampista della Spal",
+   "cats": [
+    "Radja Nainggolan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Radja Nainggolan"
+    ]
+   ],
+   "photoKey": "radjanainggolan01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Radja Nainggolan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "574 x 745: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.099,
+     "sharp": 183,
+     "quality": null,
+     "lum": 164,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 410
+    },
+    "face": {
+     "x": 0.01972728967666626,
+     "y": 0.2233416587114334,
+     "w": 0.8201991319656372,
+     "h": 0.6318632960319519,
+     "conf": 0.855553150177002
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:03:01.886Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:42:58.768Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q517192 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T21:45:16.847Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"radja nainggolan\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: another player's whole name": 1,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:01:20.970Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:58.681Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 14,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Radja Naingollan bij Patro Eisden 17-01-2026 20-31-23.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Radja_Naingollan_bij_Patro_Eisden_17-01-2026_20-31-23.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Radja_Naingollan_bij_Patro_Eisden_17-01-2026_20-31-23.jpg/500px-Radja_Naingollan_bij_Patro_Eisden_17-01-2026_20-31-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 665,
+     "original": false
+    },
+    "original": {
+     "w": 978,
+     "h": 1301,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Radja_Naingollan_bij_Patro_Eisden_17-01-2026_20-31-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Paul Hermans",
+    "date": "2026-01-17 20:31:23",
+    "object": "Radja Naingollan bij Patro Eisden 17-01-2026 20-31-23",
+    "desc": "Radja Naingollan bij Patro Eisden 17-01-2026",
+    "cats": [
+     "Players of K. Patro Eisden Maasmechelen",
+     "Radja Nainggolan"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Radja Nainggolan"
+     ]
+    ],
+    "photoKey": "radjanaingollanbijpatroeisden17012026203123",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Radja Nainggolan\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "978 x 1301: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 23,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.161,
+      "sharp": 1705,
+      "quality": null,
+      "lum": 70,
+      "faceShare": 0.474,
+      "pitch": 13,
+      "faces": 1,
+      "facePx": 237
+     },
+     "face": {
+      "x": 0.2953786253929138,
+      "y": 0.1997257024049759,
+      "w": 0.47396719455718994,
+      "h": 0.35635584592819214,
+      "conf": 0.8638345003128052
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 978,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 54,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-05T02:49:52.149Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 4,
+  "removed": {
+   "playing now, and not dated 2020 or later": 3,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:29:43.089Z"
+ }
+}

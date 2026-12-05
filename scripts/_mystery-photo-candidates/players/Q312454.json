@@ -1,0 +1,205 @@
+{
+ "id": "Q312454",
+ "name": "Paulo Roberto Falcão",
+ "era": "everyone else",
+ "rank": 1088,
+ "category": "Paulo Roberto Falcão",
+ "categoriesOnRecord": [
+  "Paulo Roberto Falcão"
+ ],
+ "p18": [
+  "Paulo Roberto Falcão, Roma 1983-84.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 1,
+  "licence or author": 5,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paulo Roberto Falcão"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Falcao roma v napoli 1983.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Passarella vs brazil.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Paulo Roberto Falcão, Roma 1983-84.jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Falcao 1980.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Falcao_1980.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Falcao_1980.jpg/500px-Falcao_1980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 678,
+    "h": 933,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Falcao_1980.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "El Gráfico",
+   "date": "1980-08-19",
+   "object": "Falcao 1980",
+   "desc": "Paulo Roberto Falcão en 1980",
+   "cats": [
+    "Association football in El Gráfico in 1980",
+    "Paulo Roberto Falcão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paulo Roberto Falcão"
+    ]
+   ],
+   "photoKey": "falcao1980",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paulo Roberto Falcão\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1980, after he was 15",
+    "678 x 933: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.109,
+     "sharp": 171,
+     "quality": null,
+     "lum": 39,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.2911122441291809,
+     "y": 0.07488428056240082,
+     "w": 0.12321484088897705,
+     "h": 0.08956009149551392,
+     "conf": 0.797344446182251
+    },
+    "crop": {
+     "x": 0.224,
+     "y": 0.0019,
+     "s": 0.2934,
+     "side": 199,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": -1,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:13:16.095Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:04:55.755Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Falcao 1980.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q312454 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:00:33.778Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"paulo roberto falcao\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's whole name": 1,
+   "licence or author": 5,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:51.092Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:56.343Z"
+ }
+}

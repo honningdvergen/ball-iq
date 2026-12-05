@@ -1,0 +1,601 @@
+{
+ "id": "Q214886",
+ "name": "Maxi Pereira",
+ "era": "stopped in 2015 or later",
+ "rank": 1651,
+ "category": "Maxi Pereira",
+ "categoriesOnRecord": [
+  "Maxi Pereira"
+ ],
+ "p18": [
+  "20171114 AUT URU 4527.jpg"
+ ],
+ "removed": {
+  "not a picture": 26,
+  "file name: another player's whole name": 5,
+  "file name: another player's last name": 1,
+  "file name: its name is about a club or a place, not him": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 12,
+  "also in another person's category": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maxi Pereira"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year",
+    "Maxi Pereira in 2010"
+   ],
+   "files": 17,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year",
+    "Maxi Pereira in 2014"
+   ],
+   "files": 21,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year",
+    "Maxi Pereira in 2015"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year",
+    "Maxi Pereira in 2017"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 57,
+ "someoneElse": [
+  [
+   "A07 Marko Arnautović U16 Maximiliano Pereira 3232.jpg",
+   "another player's whole name",
+   "marko arnautovic"
+  ],
+  [
+   "A10 Zlatko Junuzović U16 Maximiliano Pereira 3028.jpg",
+   "another player's whole name",
+   "zlatko junuzovic"
+  ],
+  [
+   "A13 Markus Suttner U11 Christian Stuani 3204.jpg",
+   "another player's whole name",
+   "markus suttner"
+  ],
+  [
+   "A27 David Alaba U16 Maximiliano Pereira 3179.jpg",
+   "another player's whole name",
+   "david alaba"
+  ],
+  [
+   "A27 David Alaba U16 Maximiliano Pereira 3244.jpg",
+   "another player's whole name",
+   "david alaba"
+  ],
+  [
+   "U11 Christian Stuani 3197.jpg",
+   "another player's last name",
+   "christian"
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (1).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Netherlands Uruguay 6.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Diego Forlán in 2010\")"
+  ],
+  [
+   "20171114 AUT URU 7801 (cropped) 2.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "20171114 AUT URU 7801.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20171114 AUT URU 4527.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4527.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/20171114_AUT_URU_4527.jpg/500px-20171114_AUT_URU_4527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1422,
+    "h": 948,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/20171114_AUT_URU_4527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:42:05",
+   "object": "20171114 AUT URU 4527",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Maxi Pereira (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Maxi Pereira",
+    "Maxi Pereira in 2017"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Maxi Pereira"
+    ],
+    [
+     "Maxi Pereira",
+     "Maxi Pereira by year",
+     "Maxi Pereira in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu4527",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1422 x 948: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.143,
+     "sharp": 1297,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 134
+    },
+    "face": {
+     "x": 0.32460832595825195,
+     "y": 0.22693458199501038,
+     "w": 0.26835203170776367,
+     "h": 0.4029160439968109,
+     "conf": 0.8910037875175476
+    },
+    "crop": {
+     "x": 0.1743,
+     "y": 0,
+     "s": 0.6389,
+     "side": 909,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Maxi Pereira-jikatu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxi_Pereira-jikatu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Maxi_Pereira-jikatu.jpg/500px-Maxi_Pereira-jikatu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1365,
+    "h": 2047,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Maxi_Pereira-jikatu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius from Montevideo, Uruguay",
+   "date": "2013-09-10 22:45",
+   "object": "Maxi Pereira-jikatu",
+   "desc": "Maxi Pereira playing for Uruguay.",
+   "cats": [
+    "2013 in association football",
+    "Maxi Pereira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxi Pereira"
+    ]
+   ],
+   "photoKey": "maxipereirajikatu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxi Pereira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1365 x 2047: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.236,
+     "sharp": 116,
+     "quality": null,
+     "lum": 107,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.4209931492805481,
+     "y": 0.18844963610172272,
+     "w": 0.1312958002090454,
+     "h": 0.08753077685832977,
+     "conf": 0.7654492855072021
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "LocM-Por (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LocM-Por_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/LocM-Por_%286%29.jpg/500px-LocM-Por_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 533,
+    "original": false
+   },
+   "original": {
+    "w": 552,
+    "h": 588,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/LocM-Por_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-30 14:01:36",
+   "object": "LocM-Por (6)",
+   "desc": "Maxi Pereira",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Porto, 24 October 2018",
+    "Maxi Pereira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxi Pereira"
+    ]
+   ],
+   "photoKey": "locmpor6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxi Pereira\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "552 x 588: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.309,
+     "sharp": 298,
+     "quality": null,
+     "lum": 99,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 233
+    },
+    "face": {
+     "x": 0.4017983078956604,
+     "y": 0.16084299981594086,
+     "w": 0.4658620357513428,
+     "h": 0.4368607997894287,
+     "conf": 0.7079539895057678
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "U16 Maximiliano Pereira 3027.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U16_Maximiliano_Pereira_3027.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/U16_Maximiliano_Pereira_3027.jpg/500px-U16_Maximiliano_Pereira_3027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1104,
+    "h": 1104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/U16_Maximiliano_Pereira_3027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-03-05 20:46:26",
+   "object": "U16 Maximiliano Pereira 3027",
+   "desc": "Freundschaftliches Länderspiel Österreich - Uruguay am 5. März 2014 in Klagenfurt: Maximiliano Pereira",
+   "cats": [
+    "Austria - Uruguay, March 5 2014",
+    "Maxi Pereira in 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "u16maximilianopereira3027",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1104 x 1104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "U16 Maximiliano Pereira 7562.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U16_Maximiliano_Pereira_7562.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/U16_Maximiliano_Pereira_7562.jpg/500px-U16_Maximiliano_Pereira_7562.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 531,
+    "original": false
+   },
+   "original": {
+    "w": 919,
+    "h": 976,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/U16_Maximiliano_Pereira_7562.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-03-05 20:29:04",
+   "object": "U16 Maximiliano Pereira 7562",
+   "desc": "Freundschaftliches Länderspiel Österreich - Uruguay am 5. März 2014 in Klagenfurt: Maximiliano Pereira",
+   "cats": [
+    "Austria - Uruguay, March 5 2014",
+    "Maxi Pereira in 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "u16maximilianopereira7562",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "919 x 976: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 34,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.303,
+     "sharp": 447,
+     "quality": null,
+     "lum": 101,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 219
+    },
+    "face": {
+     "x": 0.35352838039398193,
+     "y": 0.23465533554553986,
+     "w": 0.4384050965309143,
+     "h": 0.4128190875053406,
+     "conf": 0.7327858209609985
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:39:32.952Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q214886 filetype:bitmap filew:>499",
+  "found": 25,
+  "removed": {
+   "it depicts another player too": 10,
+   "already in his list, or already set aside there": 13
+  },
+  "added": 2,
+  "at": "2026-12-04T22:35:29.991Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:31:50.696Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "20171114 AUT URU 4527.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"maxi pereira\" filetype:bitmap filew:>499"
+  ],
+  "found": 54,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 32,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:08.581Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:47.264Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 57,
+  "removed": {
+   "already in his lists": 16,
+   "not a picture": 26,
+   "also in another person's category": 8,
+   "under 400 px, or very wide": 5,
+   "a relative": 1,
+   "its text names another player": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:12:26.018Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "his whole name is not in its file name": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:37.125Z"
+ }
+}

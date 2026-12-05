@@ -1,0 +1,125 @@
+{
+ "id": "Q418121",
+ "name": "Akihiro Ienaga",
+ "era": "playing now",
+ "rank": 853,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Akihiro Ienaga (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Akihiro Ienaga (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Akihiro_Ienaga_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Akihiro_Ienaga_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 475,
+    "h": 715,
+    "original": true
+   },
+   "original": {
+    "w": 475,
+    "h": 715,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Akihiro_Ienaga_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2023-12-09 14:15:26",
+   "object": "Akihiro Ienaga (cropped)",
+   "desc": "2023年12月9日、東京都新宿区の国立競技場で行われた、天皇杯 JFA 第103回全日本サッカー選手権大会の決勝戦、 川崎フロンターレ 対 柏レイソル の試合。前半14分、ボールを競り合う柏レイソルの マテウス・サヴィオ (背番号10・中央)と川崎フロンターレの 山根視来 (背番号13・左)。右は川崎フロンターレの 家長昭博 (背番号41)。",
+   "cats": [
+    "Akihiro Ienaga in 2023",
+    "Kawasaki Frontale v Kashiwa Reysol, 9 December 2023"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "akihiroienaga",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "475 x 715: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:02:43.808Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:18:12.221Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q418121 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:44:54.793Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"akihiro ienaga\" filetype:bitmap filew:>499"
+  ],
+  "found": 116,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 116
+  },
+  "added": 0,
+  "at": "2026-12-05T01:01:11.174Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:28:57.520Z"
+ }
+}

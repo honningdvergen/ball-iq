@@ -1,0 +1,573 @@
+{
+ "id": "Q43402334",
+ "name": "Sandro Tonali",
+ "era": "playing now",
+ "rank": 2349,
+ "category": "Sandro Tonali",
+ "categoriesOnRecord": [
+  "Sandro Tonali"
+ ],
+ "p18": [
+  "Norway Italy - June 2025 B 03.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 39
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sandro Tonali"
+   ],
+   "files": 52,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 52,
+ "someoneElse": [
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. AC Mailand (UEFA Championsleague 2022-09-06) 59.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Messias e Tonali.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Pulisic e Tonali.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Tonali e Adjapong.png",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Norway Italy - June 2025 D 04 (Sandro Tonali).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Destiny Udogie\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sandro Tonali 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sandro_Tonali_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sandro_Tonali_24052026_%281%29.jpg/500px-Sandro_Tonali_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 920,
+    "original": false
+   },
+   "original": {
+    "w": 2113,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sandro_Tonali_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 14:26:36",
+   "object": "Sandro Tonali 24052026 (1)",
+   "desc": "Sandro Tonali arriving at Craven Cottage prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Sandro Tonali"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Tonali"
+    ]
+   ],
+   "photoKey": "sandrotonali240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Tonali\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2113 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.263,
+     "sharp": 233,
+     "quality": null,
+     "lum": 93,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 155
+    },
+    "face": {
+     "x": 0.6589043736457825,
+     "y": 0.19782190024852753,
+     "w": 0.3106505870819092,
+     "h": 0.16884775459766388,
+     "conf": 0.9143838882446289
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Tonali Milan 2022 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tonali_Milan_2022_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tonali_Milan_2022_%28cropped%29.jpg/500px-Tonali_Milan_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 863,
+    "original": false
+   },
+   "original": {
+    "w": 642,
+    "h": 1108,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Tonali_Milan_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2022-02-13 13:14:19",
+   "object": "Tonali Milan 2022 (cropped)",
+   "desc": "Sandro Tonali in Milan-Sampdoria 2021-2022.",
+   "cats": [
+    "A.C. Milan team jerseys (Puma)",
+    "Sandro Tonali"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Tonali"
+    ]
+   ],
+   "photoKey": "tonalimilan2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Tonali\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "642 x 1108: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.052,
+     "sharp": 9,
+     "quality": null,
+     "lum": 157,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.45942965149879456,
+     "y": 0.08868707716464996,
+     "w": 0.13991984724998474,
+     "h": 0.08107282221317291,
+     "conf": 0.8829258680343628
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Tonali Milan 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tonali_Milan_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Tonali_Milan_2022.jpg/500px-Tonali_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 2329,
+    "h": 2428,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Tonali_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2022-02-13 13:14:19",
+   "object": "Tonali Milan 2022",
+   "desc": "Sandro Tonali in Milan-Sampdoria 2021-2022.",
+   "cats": [
+    "A.C. Milan team jerseys (Puma)",
+    "Sandro Tonali"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Tonali"
+    ]
+   ],
+   "photoKey": "tonalimilan2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Tonali\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2329 x 2428: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.039,
+     "sharp": 14,
+     "quality": null,
+     "lum": 155,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.4355015158653259,
+     "y": 0.3445308208465576,
+     "w": 0.04881903529167175,
+     "h": 0.04684153199195862,
+     "conf": 0.7490688562393188
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Tonali 2 Milan-Torino 2021-22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tonali_2_Milan-Torino_2021-22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Tonali_2_Milan-Torino_2021-22.jpg/500px-Tonali_2_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1039,
+    "original": false
+   },
+   "original": {
+    "w": 736,
+    "h": 1529,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Tonali_2_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-26 22:44:27",
+   "object": "Tonali 2 Milan-Torino 2021-22",
+   "desc": "Giocatore Sandro Tonali dopo la partita Milan-Torino del campionato 2021-2022.",
+   "cats": [
+    "2021-2022 Serie A Milan vs Torino",
+    "A.C. Milan team jerseys (Puma)",
+    "Sandro Tonali"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Tonali"
+    ]
+   ],
+   "photoKey": "tonali2milantorino202122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Tonali\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "736 x 1529: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.02,
+     "sharp": 17,
+     "quality": null,
+     "lum": 99,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.4719043970108032,
+     "y": 0.11052610725164413,
+     "w": 0.17119765281677246,
+     "h": 0.0823684111237526,
+     "conf": 0.9311295747756958
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Tonali Milan Newcastle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tonali_Milan_Newcastle.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Tonali_Milan_Newcastle.jpg/500px-Tonali_Milan_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 446,
+    "original": false
+   },
+   "original": {
+    "w": 2061,
+    "h": 1837,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tonali_Milan_Newcastle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2023-09-19 20:11:50",
+   "object": "Tonali Milan Newcastle",
+   "desc": "Sandro Tonali nella partita tra AC Milan e Newcastle United del 2023.",
+   "cats": [
+    "AC Milan vs. Newcastle United FC, 19. September 2023",
+    "Sandro Tonali"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Tonali"
+    ]
+   ],
+   "photoKey": "tonalimilannewcastle",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Tonali\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2061 x 1837: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Tonali Milan-Torino 2021-22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tonali_Milan-Torino_2021-22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Tonali_Milan-Torino_2021-22.jpg/500px-Tonali_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 430,
+    "original": false
+   },
+   "original": {
+    "w": 2736,
+    "h": 2352,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Tonali_Milan-Torino_2021-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2021-10-26 20:58:19",
+   "object": "Tonali Milan-Torino 2021-22",
+   "desc": "Giocatore Sandro Tonali durante la partita Milan-Torino del campionato 2021-2022.",
+   "cats": [
+    "2021-2022 Serie A Milan vs Torino",
+    "A.C. Milan team jerseys (Puma)",
+    "Sandro Tonali"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sandro Tonali"
+    ]
+   ],
+   "photoKey": "tonalimilantorino202122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sandro Tonali\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2736 x 2352: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:18:36.108Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:21:46.107Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sandro tonali\" filetype:bitmap filew:>499"
+  ],
+  "found": 52,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "outside his category: his whole name not in its file name or title": 39,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:50:08.343Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:34:56.511Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 52,
+  "removed": {
+   "already in his lists": 12,
+   "also in another person's category": 31,
+   "under 400 px, or very wide": 1,
+   "no standard-width thumbnail": 1,
+   "face: no face": 2,
+   "face: offCentre": 1,
+   "face: profile: not facing the camera": 3,
+   "face: a scene, not a portrait (\"supporters\")": 1
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:33:38.175Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: low face confidence": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:25:07.663Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q43402334 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:19:08.496Z"
+ }
+}

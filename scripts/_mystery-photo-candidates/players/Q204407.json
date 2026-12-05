@@ -1,0 +1,430 @@
+{
+ "id": "Q204407",
+ "name": "Ramires",
+ "era": "stopped in 2015 or later",
+ "rank": 1179,
+ "category": "Ramires",
+ "categoriesOnRecord": [
+  "Ramires"
+ ],
+ "p18": [
+  "Ramires santos do nascimento.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 15,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 17,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ramires"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "Alan Hutton 3 (5575849802).jpg",
+   "another player's whole name",
+   "alan hutton"
+  ],
+  [
+   "André Santos, Neymar and Ramires celebrate Neymars goal.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (42).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (22).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Mexico match at the FIFA World Cup 2014-06-17 (17).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21306136599).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21466815416) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21466815416).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "David Luiz & Ramires Champions League Final 2012.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Emerson falls 2012 FIFA Club World Cup.jpg",
+   "another player's last name",
+   "emerson"
+  ],
+  [
+   "Lucas Leiva, Neymar and Ramires celebrate Neymars goal 2 (5575110815).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Luis Suarez against Chelsea.jpg",
+   "another player's whole name",
+   "luis suarez"
+  ],
+  [
+   "Newcastle United FC vs Chelsea FC, 28 November 2010 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Paulo Andre vs Fernando Torres 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ramires Chelsea vs AS-Roma 10AUG2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ramires santos do nascimento.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Snodgrass vs Brazil.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chelsea FC 2012 Club World Cup Final starting XI.jpg",
+   "its text names another player",
+   "\"juan mata\""
+  ],
+  [
+   "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16486126137).jpg",
+   "depicts: also in a category of another player (\"Eden Hazard in 2015\")",
+   ""
+  ],
+  [
+   "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16507631498).jpg",
+   "depicts: also in a category of another player (\"Nemanja Matić in 2015\")",
+   ""
+  ],
+  [
+   "Ramires - Рамирес (22165369849).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ramires'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ramires%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ramires%2714.JPG/500px-Ramires%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 715,
+    "original": false
+   },
+   "original": {
+    "w": 1665,
+    "h": 2381,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ramires%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-26 23:15:40",
+   "object": "Ramires'14",
+   "desc": "Ramires",
+   "cats": [
+    "Ramires"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ramires"
+    ]
+   ],
+   "photoKey": "ramires14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ramires\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1665 x 2381: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Chelsea 1 Man City 1 (16413207122).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Man_City_1_(16413207122).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Chelsea_1_Man_City_1_%2816413207122%29.jpg/500px-Chelsea_1_Man_City_1_%2816413207122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1786,
+    "h": 2679,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Chelsea_1_Man_City_1_%2816413207122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-31 18:03",
+   "object": "Chelsea 1 Man City 1 (16413207122)",
+   "desc": "Chelsea 1 Man City 1",
+   "cats": [
+    "Chelsea v Manchester City, 31 January 2015",
+    "Photographs by Chelsea Debs in January 2015",
+    "Ramires"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1mancity116413207122",
+   "photoNumber": "16413207122",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1786 x 2679: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16389853192).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_lLiverpool_0_(2-1_agg)_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley!_(16389853192).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816389853192%29.jpg/500px-Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816389853192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2061,
+    "h": 3092,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816389853192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-27 21:29",
+   "object": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16389853192)",
+   "desc": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley!",
+   "cats": [
+    "Chelsea v Liverpool, 27 January 2015",
+    "Photographs by Chelsea Debs in January 2015",
+    "Ramires"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1lliverpool021aggcapitalonecupsemifinal2ndlegonourwaytowembley16389853192",
+   "photoNumber": "16389853192",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2061 x 3092: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:17:22.288Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q204407 filetype:bitmap filew:>499",
+  "found": 33,
+  "removed": {
+   "it depicts another player too": 11,
+   "already in his list, or already set aside there": 17,
+   "also in another person's category": 2,
+   "the same photograph twice": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:06:45.849Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:19:16.362Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ramires\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 25,
+   "file name: another player's last name": 27,
+   "file name: a joining word": 31,
+   "art, by its name": 3,
+   "file name: another player's whole name": 20,
+   "a scene, by its name": 6,
+   "outside his category: his whole name not in its file name or title": 51,
+   "under 400 px, or very wide": 7,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 6,
+   "art, by its text or categories": 22,
+   "its text names another player": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:21:27.536Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:19.478Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 42,
+  "removed": {
+   "already in his lists": 26,
+   "also in another person's category": 11,
+   "under 400 px, or very wide": 4,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:59:42.232Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:23.861Z"
+ }
+}

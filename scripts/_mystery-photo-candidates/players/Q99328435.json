@@ -1,0 +1,459 @@
+{
+ "id": "Q99328435",
+ "name": "Amadou Onana",
+ "era": "playing now",
+ "rank": 4076,
+ "category": "Amadou Onana",
+ "categoriesOnRecord": [
+  "Amadou Onana"
+ ],
+ "p18": [
+  "Amadou Onana USMNT v Belgium Mar 28 2026-96 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "also in another person's category": 2,
+  "description: another player's last name": 4,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Amadou Onana"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "RC Lens - Lille OSC (17-09-2021) 10.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 41.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 9 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 9.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 08 (Célio Pompeu, Amadou Onana).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tim Ream USMNT v Belgium Mar 28 2026-165.jpg",
+   "another player's whole name",
+   "tim ream"
+  ]
+ ],
+ "doubts": [
+  [
+   "Amadou Onana Belgium v USA 6 July 2026-070.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Weston McKennie\")"
+  ],
+  [
+   "Amadou Onana USMNT v Belgium Mar 28 2026-135.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Amadou Onana USMNT v Belgium Mar 28 2026-77.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Amadou Onana USMNT v Belgium Mar 28 2026-96 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Amadou Onana USMNT v Belgium Mar 28 2026-96.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Amadou Onana WC2022.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Stephen Eustáquio\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Amadou Sow 12 Niners Chemnitz EuroCup 20251015 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_%281%29.jpg/500px-Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Zafer",
+   "date": "15 October 2025, 19:56",
+   "object": "Amadou Sow 12 Niners Chemnitz EuroCup 20251015 (1)",
+   "desc": "Amadou Sow (basketball) 12 Niners Chemnitz EuroCup 20251015",
+   "cats": [
+    "Amadou Onana",
+    "Amadou Sow (basketball)",
+    "Beşiktaş MB vs Niners Chemnitz EuroCup 20251015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "amadousow12ninerschemnitzeurocup202510151",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Amadou Sow 12 Niners Chemnitz EuroCup 20251015 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_%282%29.jpg/500px-Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Zafer",
+   "date": "15 October 2025, 20:01",
+   "object": "Amadou Sow 12 Niners Chemnitz EuroCup 20251015 (2)",
+   "desc": "Amadou Sow (basketball) 12 Niners Chemnitz EuroCup 20251015",
+   "cats": [
+    "Amadou Onana",
+    "Amadou Sow (basketball)",
+    "Beşiktaş MB vs Niners Chemnitz EuroCup 20251015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "amadousow12ninerschemnitzeurocup202510152",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Amadou Sow 12 Niners Chemnitz EuroCup 20251015 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_%283%29.jpg/500px-Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Amadou_Sow_12_Niners_Chemnitz_EuroCup_20251015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Zafer",
+   "date": "15 October 2025, 20:22",
+   "object": "Amadou Sow 12 Niners Chemnitz EuroCup 20251015 (3)",
+   "desc": "Amadou Sow (basketball) 12 Niners Chemnitz EuroCup 20251015",
+   "cats": [
+    "Amadou Onana",
+    "Amadou Sow (basketball)",
+    "Beşiktaş MB vs Niners Chemnitz EuroCup 20251015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "amadousow12ninerschemnitzeurocup202510153",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:42:54.736Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"amadou onana\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "outside his category: his whole name not in its file name or title": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T06:11:42.929Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:20.066Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 22,
+  "removed": {
+   "already in his lists": 14,
+   "also in another person's category": 3,
+   "face: no face": 1,
+   "face: profile: not facing the camera": 2,
+   "face: low face confidence": 1
+  },
+  "measured": 5,
+  "kept": 1,
+  "list": [
+   {
+    "order": 3,
+    "file": "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 79 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_OSC_Lille_(Cl-Gruppenphase_29._September_2021)_79_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_79_%28cropped%29.jpg/500px-FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_79_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 675,
+     "original": false
+    },
+    "original": {
+     "w": 1101,
+     "h": 1486,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_79_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2021-09-29 19:42:50",
+    "object": "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 79 (cropped)",
+    "desc": "Championsleague",
+    "cats": [
+     "Amadou Onana",
+     "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021)"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Amadou Onana"
+     ]
+    ],
+    "photoKey": "fcsalzburggegenosclilleclgruppenphase29september202179",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Amadou Onana\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2021, after he was 15",
+     "1101 x 1486: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -17,
+      "roll": -19,
+      "eyes": 2,
+      "noseOffset": 0.166,
+      "sharp": 693,
+      "quality": null,
+      "lum": 109,
+      "faceShare": 0.42,
+      "pitch": 6,
+      "faces": 1,
+      "facePx": 61
+     },
+     "face": {
+      "x": 0.3301607370376587,
+      "y": 0.09150494635105133,
+      "w": 0.12244606018066406,
+      "h": 0.09067763388156891,
+      "conf": 0.8438554406166077
+     },
+     "crop": {
+      "x": 0.2636,
+      "y": 0.0175,
+      "s": 0.2915,
+      "side": 321,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 44,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T09:51:46.075Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 6,
+  "removed": {
+   "the same photograph twice": 1,
+   "face: offCentre": 1,
+   "face: no face": 1,
+   "below the top level (turn, tilt, sharpness or face size)": 1,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:28:33.560Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q99328435 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "it depicts another player too": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T20:32:27.672Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:38:03.933Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

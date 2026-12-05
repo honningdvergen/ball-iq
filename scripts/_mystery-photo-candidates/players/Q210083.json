@@ -1,0 +1,330 @@
+{
+ "id": "Q210083",
+ "name": "Enzo Francescoli",
+ "era": "everyone else",
+ "rank": 1329,
+ "category": "Enzo Francescoli",
+ "categoriesOnRecord": [
+  "Enzo Francescoli"
+ ],
+ "p18": [
+  "Enzo Francescoli 2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 4,
+  "a scene, by its name": 1,
+  "licence or author": 33,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Enzo Francescoli"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli on El Gráfico covers"
+   ],
+   "files": 19,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli by year",
+    "Enzo Francescoli in 1983"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli by year",
+    "Enzo Francescoli in 1984"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli by year",
+    "Enzo Francescoli in 1985"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli by year",
+    "Enzo Francescoli in 1986"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli by year",
+    "Enzo Francescoli in 1987"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli by year",
+    "Enzo Francescoli in 1996"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli by year",
+    "Enzo Francescoli in 2011"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Enzo Francescoli",
+    "Enzo Francescoli by year",
+    "Enzo Francescoli in 2013"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 47,
+ "someoneElse": [
+  [
+   "Francescoli vs Huracan (1983).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Elgrafico 3370 francescoli insua.jpg",
+   "another player's last name",
+   "insua"
+  ],
+  [
+   "Elgrafico 3377 francescoli alves.jpg",
+   "another player's last name",
+   "alves"
+  ],
+  [
+   "Francescoli vs ferro.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Francescoli alonso.jpg",
+   "another player's last name",
+   "alonso"
+  ],
+  [
+   "Alzamendi francescoli uruguay.jpg",
+   "another player's last name",
+   "alzamendi"
+  ],
+  [
+   "Mauricio Macri participó de un partido de fútbol con Ariel Ortega y Enzo Francéscoli (9723452045).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Mauricio Macri participó de un partido de fútbol con Ariel Ortega y Enzo Francéscoli (9726677172).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Mauricio Macri participó de un partido de fútbol con Ariel Ortega y Enzo Francéscoli (9726679860).jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "doubts": [
+  [
+   "Enzo Francescoli, 2013.jpg",
+   "its text names another player",
+   "\"ariel ortega\""
+  ],
+  [
+   "Varios futbolistas elgrafico 1984.jpg",
+   "its text names another player",
+   "\"ricardo gareca\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Uruguay v scotland 1986 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uruguay_v_scotland_1986_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Uruguay_v_scotland_1986_02.jpg/500px-Uruguay_v_scotland_1986_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 489,
+    "original": false
+   },
+   "original": {
+    "w": 614,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Uruguay_v_scotland_1986_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Humberto Speranza",
+   "date": "13 June 1986",
+   "object": "Uruguay v scotland 1986 02",
+   "desc": "Enzo Francescoli",
+   "cats": [
+    "Enzo Francescoli in 1986",
+    "Uruguay v Scotland, 13 June 1986"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Enzo Francescoli",
+     "Enzo Francescoli by year",
+     "Enzo Francescoli in 1986"
+    ]
+   ],
+   "photoKey": "uruguayvscotland198602",
+   "photoNumber": null,
+   "passed": [
+    "in \"Enzo Francescoli > Enzo Francescoli by year > Enzo Francescoli in 1986\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1986, after he was 15, agreeing with its subcategory's year",
+    "614 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:24:18.551Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:21:48.081Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q210083 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 3,
+   "licence or author": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T22:16:35.903Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"enzo francescoli\" filetype:bitmap filew:>499"
+  ],
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "a scene, by its name": 1,
+   "file name: a joining word": 2,
+   "licence or author": 13
+  },
+  "added": 0,
+  "at": "2026-12-05T01:31:57.402Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:17.238Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:33:01.102Z"
+ }
+}

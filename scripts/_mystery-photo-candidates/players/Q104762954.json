@@ -1,0 +1,984 @@
+{
+ "id": "Q104762954",
+ "name": "Elliot Anderson",
+ "era": "playing now",
+ "rank": 2693,
+ "category": "Elliot Anderson",
+ "categoriesOnRecord": [
+  "Elliot Anderson"
+ ],
+ "p18": [
+  "Elliot Anderson England v Ghana 23 June 2026-059 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 9,
+  "file name: a joining word": 2,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 17
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Elliot Anderson"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "Andres Andrade Elliot Anderson England v Panama 27 June 26-188.jpg",
+   "another player's last name",
+   "andres"
+  ],
+  [
+   "Anthony Gordon 18 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "anthony gordon"
+  ],
+  [
+   "Caleb Yirenkyi 3, Harry Kane 9 England v Ghana at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "caleb yirenkyi"
+  ],
+  [
+   "Declan Rice England v Ghana 23 June 2026-143.jpg",
+   "another player's whole name",
+   "declan rice"
+  ],
+  [
+   "Elliot Anderson 8, Caleb Yirenkyi 3 England v Ghana at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "caleb yirenkyi"
+  ],
+  [
+   "Elliot Anderson 8, Caleb Yirenkyi 3 England v Ghana at 2026 Fifa World Cup.jpg",
+   "another player's whole name",
+   "caleb yirenkyi"
+  ],
+  [
+   "Elliot Anderson Caleb Yirenkyi England v Ghana 23 June 2026-190.jpg",
+   "another player's whole name",
+   "caleb yirenkyi"
+  ],
+  [
+   "Elliot Anderson Ismael Diaz England v Panama 27 June 26-237.jpg",
+   "another player's whole name",
+   "ismael diaz"
+  ],
+  [
+   "Elliot Anderson Jordan Ayew England v Ghana 23 June 2026-244.jpg",
+   "another player's whole name",
+   "jordan ayew"
+  ],
+  [
+   "Elliot Anderson, Steve Stone and Ian Woan 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Igor Jesus and Elliot Anderson 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Jordan Ayew England v Ghana 23 June 2026-163.jpg",
+   "another player's whole name",
+   "jordan ayew"
+  ],
+  [
+   "Jose Fajardo Elliot Anderson England v Panama 27 June 26-192.jpg",
+   "another player's last name",
+   "jose"
+  ]
+ ],
+ "doubts": [
+  [
+   "Elliot Anderson 8 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Ezri Konsa\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Elliot Anderson England v Ghana 23 June 2026-059 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Ghana_23_June_2026-059_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Elliot_Anderson_England_v_Ghana_23_June_2026-059_%28cropped%29.jpg/500px-Elliot_Anderson_England_v_Ghana_23_June_2026-059_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 1974,
+    "h": 2943,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Elliot_Anderson_England_v_Ghana_23_June_2026-059_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:30:59",
+   "object": "Elliot Anderson England v Ghana 23 June 2026-059 (cropped)",
+   "desc": "Elliot Anderson during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotandersonenglandvghana23june2026059",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1974 x 2943: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.213,
+     "sharp": 840,
+     "quality": null,
+     "lum": 142,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 196
+    },
+    "face": {
+     "x": 0.25785744190216064,
+     "y": 0.1440984308719635,
+     "w": 0.39254581928253174,
+     "h": 0.2634870111942291,
+     "conf": 0.9283419251441956
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Elliot Anderson England v Ghana 23 June 2026-159 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Ghana_23_June_2026-159_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Elliot_Anderson_England_v_Ghana_23_June_2026-159_%28cropped%29.jpg/500px-Elliot_Anderson_England_v_Ghana_23_June_2026-159_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 996,
+    "h": 1589,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Elliot_Anderson_England_v_Ghana_23_June_2026-159_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:19:11",
+   "object": "Elliot Anderson England v Ghana 23 June 2026-159 (cropped)",
+   "desc": "Elliot Anderson during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotandersonenglandvghana23june2026159",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "996 x 1589: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -10,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.079,
+     "sharp": 1488,
+     "quality": null,
+     "lum": 141,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 205
+    },
+    "face": {
+     "x": 0.296676903963089,
+     "y": 0.17981629073619843,
+     "w": 0.40936562418937683,
+     "h": 0.2565200924873352,
+     "conf": 0.9058712720870972
+    },
+    "crop": {
+     "x": 0.0253,
+     "y": 0,
+     "s": 0.9747,
+     "side": 971,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Elliot Anderson England v Ghana 23 June 2026-059.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Ghana_23_June_2026-059.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Elliot_Anderson_England_v_Ghana_23_June_2026-059.jpg/500px-Elliot_Anderson_England_v_Ghana_23_June_2026-059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Elliot_Anderson_England_v_Ghana_23_June_2026-059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 15:30:59",
+   "object": "Elliot Anderson England v Ghana 23 June 2026-059",
+   "desc": "Elliot Anderson during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotandersonenglandvghana23june2026059",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.224,
+     "sharp": 697,
+     "quality": null,
+     "lum": 126,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.3367058038711548,
+     "y": 0.13961434364318848,
+     "w": 0.2219659686088562,
+     "h": 0.14794006943702698,
+     "conf": 0.9491824507713318
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Elliot Anderson England v Ghana 23 June 2026-147.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Ghana_23_June_2026-147.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Elliot_Anderson_England_v_Ghana_23_June_2026-147.jpg/500px-Elliot_Anderson_England_v_Ghana_23_June_2026-147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Elliot_Anderson_England_v_Ghana_23_June_2026-147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:16:12",
+   "object": "Elliot Anderson England v Ghana 23 June 2026-147",
+   "desc": "Elliot Anderson during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotandersonenglandvghana23june2026147",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 17,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.107,
+     "sharp": 449,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.4506164789199829,
+     "y": 0.1425633579492569,
+     "w": 0.12227201461791992,
+     "h": 0.08150868117809296,
+     "conf": 0.8352785706520081
+    },
+    "crop": {
+     "x": 0.3483,
+     "y": 0.0761,
+     "s": 0.2911,
+     "side": 970,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 4
+   }
+  },
+  {
+   "order": 5,
+   "file": "Elliot Anderson England v Panama 27 June 26-075.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Panama_27_June_26-075.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Elliot_Anderson_England_v_Panama_27_June_26-075.jpg/500px-Elliot_Anderson_England_v_Panama_27_June_26-075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Elliot_Anderson_England_v_Panama_27_June_26-075.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:07:38",
+   "object": "Elliot Anderson England v Panama 27 June 26-075",
+   "desc": "Elliot Anderson during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotandersonenglandvpanama27june26075",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 20,
+     "eyes": 2,
+     "noseOffset": 0.098,
+     "sharp": 524,
+     "quality": null,
+     "lum": 145,
+     "pitch": 32,
+     "faces": 1,
+     "facePx": 60
+    },
+    "face": {
+     "x": 0.47668761014938354,
+     "y": 0.17208635807037354,
+     "w": 0.11932134628295898,
+     "h": 0.07954427599906921,
+     "conf": 0.6026092171669006
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Elliot Anderson 8 England v Ghana at 2026 Fifa World Cup by YantsImages 03 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_8_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Elliot_Anderson_8_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28cropped%29.jpg/500px-Elliot_Anderson_8_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 782,
+    "original": false
+   },
+   "original": {
+    "w": 1162,
+    "h": 1817,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Elliot_Anderson_8_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-24 01:06:31",
+   "object": "Elliot Anderson 8 England v Ghana at 2026 Fifa World Cup by YantsImages 03 (cropped)",
+   "desc": "FOXBOROUGH, UNITED STATES - June 23: Elliot Anderson #8 of England during the FIFA World Cup 2026 Group L match between England and Ghana on June 23, 2026 Boston Stadium , Foxborough, Massachusetts",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotanderson8englandvghanaat2026fifaworldcupbyyantsimages03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1162 x 1817: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.001,
+     "sharp": 730,
+     "quality": null,
+     "lum": 197,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 198
+    },
+    "face": {
+     "x": 0.2745845317840576,
+     "y": 0.13452763855457306,
+     "w": 0.39520251750946045,
+     "h": 0.25269126892089844,
+     "conf": 0.9393888115882874
+    },
+    "crop": {
+     "x": 0.0063,
+     "y": 0,
+     "s": 0.941,
+     "side": 1093,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 5
+   }
+  },
+  {
+   "order": 7,
+   "file": "Elliot Anderson Bristol Rovers.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_Bristol_Rovers.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elliot_Anderson_Bristol_Rovers.jpg/500px-Elliot_Anderson_Bristol_Rovers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1282,
+    "original": false
+   },
+   "original": {
+    "w": 767,
+    "h": 1967,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elliot_Anderson_Bristol_Rovers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "CLEMENATOR",
+   "date": "2022-04-04",
+   "object": "Elliot Anderson Bristol Rovers",
+   "desc": "Elliot Anderson at Bristol Rovers in 2022",
+   "cats": [
+    "Elliot Anderson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotandersonbristolrovers",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "767 x 1967: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 15,
+     "quality": null,
+     "lum": 120,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.19823914766311646,
+     "y": 0.07028093934059143,
+     "w": 0.2109317183494568,
+     "h": 0.08229418098926544,
+     "conf": 0.7445844411849976
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Elliot Anderson England v Panama 27 June 26-073.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Panama_27_June_26-073.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Elliot_Anderson_England_v_Panama_27_June_26-073.jpg/500px-Elliot_Anderson_England_v_Panama_27_June_26-073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Elliot_Anderson_England_v_Panama_27_June_26-073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-27 17:07:05",
+   "object": "Elliot Anderson England v Panama 27 June 26-073",
+   "desc": "Elliot Anderson during England v Panama on 27 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Panama, 27 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotandersonenglandvpanama27june26073",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Elliot Anderson 8 England v Ghana at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_8_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Elliot_Anderson_8_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg/500px-Elliot_Anderson_8_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3613,
+    "h": 5420,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Elliot_Anderson_8_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-24 01:06:31",
+   "object": "Elliot Anderson 8 England v Ghana at 2026 Fifa World Cup by YantsImages 03",
+   "desc": "FOXBOROUGH, UNITED STATES - June 23: Elliot Anderson #8 of England during the FIFA World Cup 2026 Group L match between England and Ghana on June 23, 2026 Boston Stadium , Foxborough, Massachusetts",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotanderson8englandvghanaat2026fifaworldcupbyyantsimages03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3613 x 5420: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 172,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.4814845323562622,
+     "y": 0.13626086711883545,
+     "w": 0.11133831739425659,
+     "h": 0.07418970763683319,
+     "conf": 0.8910652995109558
+    },
+    "crop": {
+     "x": 0.4058,
+     "y": 0.0757,
+     "s": 0.2651,
+     "side": 958,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 2
+   }
+  },
+  {
+   "order": 10,
+   "file": "Elliot Anderson England v Ghana 23 June 2026-159.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Ghana_23_June_2026-159.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Elliot_Anderson_England_v_Ghana_23_June_2026-159.jpg/500px-Elliot_Anderson_England_v_Ghana_23_June_2026-159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Elliot_Anderson_England_v_Ghana_23_June_2026-159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 16:19:11",
+   "object": "Elliot Anderson England v Ghana 23 June 2026-159",
+   "desc": "Elliot Anderson during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotandersonenglandvghana23june2026159",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -9,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.077,
+     "sharp": 373,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4447512626647949,
+     "y": 0.11982835829257965,
+     "w": 0.11436766386032104,
+     "h": 0.07623706758022308,
+     "conf": 0.8265496492385864
+    },
+    "crop": {
+     "x": 0.3749,
+     "y": 0.0577,
+     "s": 0.2723,
+     "side": 908,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 3
+   }
+  },
+  {
+   "order": 11,
+   "file": "Elliot Anderson England v Ghana 23 June 2026-279.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elliot_Anderson_England_v_Ghana_23_June_2026-279.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Elliot_Anderson_England_v_Ghana_23_June_2026-279.jpg/500px-Elliot_Anderson_England_v_Ghana_23_June_2026-279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Elliot_Anderson_England_v_Ghana_23_June_2026-279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-23 17:32:09",
+   "object": "Elliot Anderson England v Ghana 23 June 2026-279",
+   "desc": "Elliot Anderson during England v Ghana on 23 June 2026 at the 2026 FIFA World CupWikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)",
+   "cats": [
+    "2026 FIFA World Cup Match 45, England v Ghana",
+    "Elliot Anderson",
+    "WikiPortraits at 2026 FIFA World Cup (England v Ghana, 23 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Elliot Anderson"
+    ]
+   ],
+   "photoKey": "elliotandersonenglandvghana23june2026279",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Elliot Anderson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.306,
+     "sharp": 335,
+     "quality": null,
+     "lum": 110,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4463984966278076,
+     "y": 0.18412502110004425,
+     "w": 0.1136513352394104,
+     "h": 0.07574911415576935,
+     "conf": 0.8234366178512573
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-03T18:26:32.961Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:33:38.243Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 11,
+  "pass": 5,
+  "clean": 4,
+  "best": "Elliot Anderson England v Ghana 23 June 2026-159 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:13.382Z"
+ }
+}

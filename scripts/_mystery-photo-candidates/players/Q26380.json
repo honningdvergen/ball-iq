@@ -1,0 +1,1784 @@
+{
+ "id": "Q26380",
+ "name": "Iago Aspas",
+ "era": "playing now",
+ "rank": 718,
+ "category": "Iago Aspas",
+ "categoriesOnRecord": [
+  "Iago Aspas"
+ ],
+ "p18": [
+  "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 10.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Iago Aspas"
+   ],
+   "files": 39,
+   "skipped": [
+    [
+     "Campo do Casal – Iago Aspas",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 39,
+ "someoneElse": [
+  [
+   "Aspas y Park en Balaídos.JPG",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Brendan Rodgers and Iago Aspas.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Park, Túñez y Iago.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 18.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 35.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 38.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 39.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Iago Aspas LFC 2013.jpg",
+   "its text names another player",
+   "\"brendan rodgers\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Iago Aspas 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Iago_Aspas_2011.jpg/500px-Iago_Aspas_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 627,
+    "original": false
+   },
+   "original": {
+    "w": 1454,
+    "h": 1822,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Iago_Aspas_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2011-10-12 12:45:28",
+   "object": "Iago Aspas 2011",
+   "desc": "Iago Aspas no encontro Celta de Vigo - Real Valladolid de Copa do Rei en Balaídos",
+   "cats": [
+    "Celta de Vigo vs Real Valladolid, 2011-10-12",
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspas2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1454 x 1822: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": -33,
+     "eyes": 2,
+     "noseOffset": 0.293,
+     "sharp": 15,
+     "quality": null,
+     "lum": 134,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 42
+    },
+    "face": {
+     "x": 0.4887365400791168,
+     "y": 0.1650981307029724,
+     "w": 0.08387801051139832,
+     "h": 0.0668644905090332,
+     "conf": 0.7684957981109619
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Iago Aspas 2015.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_2015.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Iago_Aspas_2015.JPG/500px-Iago_Aspas_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1037,
+    "h": 1297,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Iago_Aspas_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Roi González Villa (Vivaelcelta)",
+   "date": "2015-05-10 23:41:38",
+   "object": "Iago Aspas 2015",
+   "desc": "O futbolista Iago Aspas",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspas2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1037 x 1297: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.072,
+     "sharp": 723,
+     "quality": null,
+     "lum": 147,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 328
+    },
+    "face": {
+     "x": 0.30924248695373535,
+     "y": 0.24313154816627502,
+     "w": 0.6562014818191528,
+     "h": 0.5249143838882446,
+     "conf": 0.915887713432312
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Iago Aspas POTM dec2020.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_POTM_dec2020.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Iago_Aspas_POTM_dec2020.png/500px-Iago_Aspas_POTM_dec2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 714,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 1000,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Iago_Aspas_POTM_dec2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Brgesto",
+   "date": "2021",
+   "object": "Iago Aspas POTM dec2020",
+   "desc": "Iago Aspas Player of the Month December 2020",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspaspotmdec2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "700 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 65,
+     "quality": null,
+     "lum": 38,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.5373893976211548,
+     "y": 0.1902044266462326,
+     "w": 0.14409959316253662,
+     "h": 0.10091365873813629,
+     "conf": 0.8393728137016296
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Iago Aspas - Celta de Vigo - WMES 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Iago_Aspas_-_Celta_de_Vigo_-_WMES_01.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 356,
+    "original": false
+   },
+   "original": {
+    "w": 4252,
+    "h": 3025,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Iago_Aspas_-_Celta_de_Vigo_-_WMES_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:44:39",
+   "object": "Iago Aspas - Celta de Vigo - WMES 01",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4252 x 3025: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Iago Aspas - Celta de Vigo - WMES 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Iago_Aspas_-_Celta_de_Vigo_-_WMES_02.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 336,
+    "original": false
+   },
+   "original": {
+    "w": 5020,
+    "h": 3373,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Iago_Aspas_-_Celta_de_Vigo_-_WMES_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:48:18",
+   "object": "Iago Aspas - Celta de Vigo - WMES 02",
+   "desc": "Iago Aspas junto a Santiago Jaime Latre - Celta de Vigo",
+   "cats": [
+    "Iago Aspas",
+    "Santiago Jaime Latre"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5020 x 3373: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Iago Aspas en el Estadio Santiago Bernabéu.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_en_el_Estadio_Santiago_Bernab%C3%A9u.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Iago_Aspas_en_el_Estadio_Santiago_Bernab%C3%A9u.JPG/500px-Iago_Aspas_en_el_Estadio_Santiago_Bernab%C3%A9u.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Iago_Aspas_en_el_Estadio_Santiago_Bernab%C3%A9u.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ruben Ortega",
+   "date": "2016-03-05 16:25:24",
+   "object": "Iago Aspas en el Estadio Santiago Bernabéu",
+   "desc": "Iago Aspas en el Estadio Santiago Bernabéu",
+   "cats": [
+    "Iago Aspas",
+    "Real Madrid - Celta de Vigo, 5 March 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasenelestadiosantiagobernabeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Iago Aspas.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Iago_Aspas.JPG/500px-Iago_Aspas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1024,
+    "original": false
+   },
+   "original": {
+    "w": 575,
+    "h": 1178,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Iago_Aspas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Tomás Rodríguez Ontiveros",
+   "date": "2012-09-22 19:25:06",
+   "object": "Iago Aspas",
+   "desc": "R.C. Celta de Vigo player Iago Aspas pictured on the match between Celta Vigo and Getafe C.F. at Balaídos Stadium on September 22nd., 2012.",
+   "cats": [
+    "Iago Aspas",
+    "Li Ning Company"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "575 x 1178: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.169,
+     "sharp": 55,
+     "quality": null,
+     "lum": 144,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 98
+    },
+    "face": {
+     "x": 0.327902615070343,
+     "y": 0.05161144584417343,
+     "w": 0.19599169492721558,
+     "h": 0.09573494642972946,
+     "conf": 0.8904063105583191
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Iago Aspas - Celta de Vigo - WMES 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Iago_Aspas_-_Celta_de_Vigo_-_WMES_03.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 316,
+    "original": false
+   },
+   "original": {
+    "w": 5485,
+    "h": 3469,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Iago_Aspas_-_Celta_de_Vigo_-_WMES_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:56:04",
+   "object": "Iago Aspas - Celta de Vigo - WMES 03",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5485 x 3469: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Iago Aspas 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Iago_Aspas_2018.jpg/500px-Iago_Aspas_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 842,
+    "original": false
+   },
+   "original": {
+    "w": 535,
+    "h": 901,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Iago_Aspas_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-01",
+   "object": "Iago Aspas 2018",
+   "desc": "Iago Aspas playing for Spain in a 2018 FIFA World Cup game against Russia.",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspas2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "535 x 901: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.293,
+     "sharp": 313,
+     "quality": null,
+     "lum": 133,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.6421610713005066,
+     "y": 0.08628305792808533,
+     "w": 0.1519661545753479,
+     "h": 0.09022341668605804,
+     "conf": 0.7772545218467712
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Iago Aspas - Celta de Vigo - WMES 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Iago_Aspas_-_Celta_de_Vigo_-_WMES_04.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 355,
+    "original": false
+   },
+   "original": {
+    "w": 5044,
+    "h": 3577,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Iago_Aspas_-_Celta_de_Vigo_-_WMES_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:56:04",
+   "object": "Iago Aspas - Celta de Vigo - WMES 04",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5044 x 3577: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.273,
+     "sharp": 31,
+     "quality": null,
+     "lum": 118,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.4232639670372009,
+     "y": 0.14382947981357574,
+     "w": 0.07001405954360962,
+     "h": 0.09858709573745728,
+     "conf": 0.6454418897628784
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Iago Aspas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Iago_Aspas.jpg/500px-Iago_Aspas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 907,
+    "h": 1397,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Iago_Aspas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Lobezno1",
+   "date": "2003-01-08 15:26:24",
+   "object": "Iago Aspas",
+   "desc": "Iago Aspas, Celta Vigo striker",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2003, after he was 15",
+    "907 x 1397: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.254,
+     "sharp": 135,
+     "quality": null,
+     "lum": 126,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 88
+    },
+    "face": {
+     "x": 0.2633534371852875,
+     "y": 0.10033173859119415,
+     "w": 0.1754385232925415,
+     "h": 0.11391326785087585,
+     "conf": 0.8689318299293518
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Iago Aspas - Celta de Vigo - WMES 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Iago_Aspas_-_Celta_de_Vigo_-_WMES_05.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5788,
+    "h": 3862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Iago_Aspas_-_Celta_de_Vigo_-_WMES_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:35:44",
+   "object": "Iago Aspas - Celta de Vigo - WMES 05",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes05",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5788 x 3862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Iago Aspas - Celta de Vigo - WMES 06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Iago_Aspas_-_Celta_de_Vigo_-_WMES_06.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 336,
+    "original": false
+   },
+   "original": {
+    "w": 4693,
+    "h": 3157,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Iago_Aspas_-_Celta_de_Vigo_-_WMES_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:48:11",
+   "object": "Iago Aspas - Celta de Vigo - WMES 06",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes06",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4693 x 3157: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.18,
+     "sharp": 23,
+     "quality": null,
+     "lum": 121,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.39883285760879517,
+     "y": 0.22213126718997955,
+     "w": 0.05206093192100525,
+     "h": 0.07743416726589203,
+     "conf": 0.648009181022644
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Iago Aspas - Celta de Vigo - WMES 07.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_07.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Iago_Aspas_-_Celta_de_Vigo_-_WMES_07.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 340,
+    "original": false
+   },
+   "original": {
+    "w": 5317,
+    "h": 3613,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Iago_Aspas_-_Celta_de_Vigo_-_WMES_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:56:05",
+   "object": "Iago Aspas - Celta de Vigo - WMES 07",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes07",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5317 x 3613: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Iago Aspas - Celta de Vigo - WMES 08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Iago_Aspas_-_Celta_de_Vigo_-_WMES_08.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 318,
+    "original": false
+   },
+   "original": {
+    "w": 4492,
+    "h": 2857,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Iago_Aspas_-_Celta_de_Vigo_-_WMES_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:51:41",
+   "object": "Iago Aspas - Celta de Vigo - WMES 08",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes08",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4492 x 2857: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Iago Aspas - Celta de Vigo - WMES 09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Iago_Aspas_-_Celta_de_Vigo_-_WMES_09.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 344,
+    "original": false
+   },
+   "original": {
+    "w": 5029,
+    "h": 3457,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Iago_Aspas_-_Celta_de_Vigo_-_WMES_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:40:11",
+   "object": "Iago Aspas - Celta de Vigo - WMES 09",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes09",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5029 x 3457: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.179,
+     "sharp": 31,
+     "quality": null,
+     "lum": 121,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 32
+    },
+    "face": {
+     "x": 0.27129215002059937,
+     "y": 0.1830323189496994,
+     "w": 0.06305769085884094,
+     "h": 0.09162451326847076,
+     "conf": 0.7341276407241821
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Iago Aspas - Celta de Vigo - WMES 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Iago_Aspas_-_Celta_de_Vigo_-_WMES_10.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 341,
+    "original": false
+   },
+   "original": {
+    "w": 5080,
+    "h": 3466,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Iago_Aspas_-_Celta_de_Vigo_-_WMES_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:49:25",
+   "object": "Iago Aspas - Celta de Vigo - WMES 10",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5080 x 3466: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 18,
+   "file": "Iago Aspas - Celta de Vigo - WMES 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Iago_Aspas_-_Celta_de_Vigo_-_WMES_11.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5788,
+    "h": 3862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Iago_Aspas_-_Celta_de_Vigo_-_WMES_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:43:38",
+   "object": "Iago Aspas - Celta de Vigo - WMES 11",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5788 x 3862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.39,
+     "sharp": 32,
+     "quality": null,
+     "lum": 108,
+     "pitch": -19,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.4557245671749115,
+     "y": 0.2119501233100891,
+     "w": 0.054620951414108276,
+     "h": 0.08174052834510803,
+     "conf": 0.6092087030410767
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "Iago Aspas - Celta de Vigo - WMES 12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iago_Aspas_-_Celta_de_Vigo_-_WMES_12.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5788,
+    "h": 3862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Iago_Aspas_-_Celta_de_Vigo_-_WMES_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:43:38",
+   "object": "Iago Aspas - Celta de Vigo - WMES 12",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes12",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5788 x 3862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 20,
+   "file": "Iago Aspas - Celta de Vigo - WMES 13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Iago_Aspas_-_Celta_de_Vigo_-_WMES_13.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5788,
+    "h": 3862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Iago_Aspas_-_Celta_de_Vigo_-_WMES_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:40:11",
+   "object": "Iago Aspas - Celta de Vigo - WMES 13",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5788 x 3862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Iago Aspas - Celta de Vigo - WMES 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Iago_Aspas_-_Celta_de_Vigo_-_WMES_14.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 342,
+    "original": false
+   },
+   "original": {
+    "w": 5044,
+    "h": 3454,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Iago_Aspas_-_Celta_de_Vigo_-_WMES_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:49:46",
+   "object": "Iago Aspas - Celta de Vigo - WMES 14",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5044 x 3454: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.416,
+     "sharp": 47,
+     "quality": null,
+     "lum": 116,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 33
+    },
+    "face": {
+     "x": 0.34419408440589905,
+     "y": 0.20171643793582916,
+     "w": 0.06613165140151978,
+     "h": 0.09671108424663544,
+     "conf": 0.8622117638587952
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 22,
+   "file": "Iago Aspas - Celta de Vigo - WMES 15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Iago_Aspas_-_Celta_de_Vigo_-_WMES_15.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 4873,
+    "h": 3205,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Iago_Aspas_-_Celta_de_Vigo_-_WMES_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 22:40:10",
+   "object": "Iago Aspas - Celta de Vigo - WMES 15",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes15",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4873 x 3205: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 25,
+     "quality": null,
+     "lum": 131,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.40806087851524353,
+     "y": 0.08578667044639587,
+     "w": 0.060158371925354004,
+     "h": 0.09142619371414185,
+     "conf": 0.7699488401412964
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "Iago Aspas - Celta de Vigo - WMES 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Iago_Aspas_-_Celta_de_Vigo_-_WMES_17.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 317,
+    "original": false
+   },
+   "original": {
+    "w": 4765,
+    "h": 3025,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Iago_Aspas_-_Celta_de_Vigo_-_WMES_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:49:18",
+   "object": "Iago Aspas - Celta de Vigo - WMES 17",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4765 x 3025: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 55,
+     "roll": 30,
+     "eyes": 2,
+     "noseOffset": 0.569,
+     "sharp": 33,
+     "quality": null,
+     "lum": 130,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.4720032513141632,
+     "y": 0.22866320610046387,
+     "w": 0.05758294463157654,
+     "h": 0.09077531099319458,
+     "conf": 0.6554778814315796
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 24,
+   "file": "Iago Aspas - Celta de Vigo - WMES 18.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iago_Aspas_-_Celta_de_Vigo_-_WMES_18.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Iago_Aspas_-_Celta_de_Vigo_-_WMES_18.jpg/500px-Iago_Aspas_-_Celta_de_Vigo_-_WMES_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 325,
+    "original": false
+   },
+   "original": {
+    "w": 2917,
+    "h": 1897,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Iago_Aspas_-_Celta_de_Vigo_-_WMES_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:48:15",
+   "object": "Iago Aspas - Celta de Vigo - WMES 18",
+   "desc": "Iago Aspas - Celta de Vigo",
+   "cats": [
+    "Iago Aspas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Iago Aspas"
+    ]
+   ],
+   "photoKey": "iagoaspasceltadevigowmes18",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Iago Aspas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2917 x 1897: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 23,
+     "quality": null,
+     "lum": 160,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.40734297037124634,
+     "y": 0.25616657733917236,
+     "w": 0.07987505197525024,
+     "h": 0.1229051947593689,
+     "conf": 0.8737177848815918
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 25,
+   "file": "Partido Galicia - Panamá en Balaídos 38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_38.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_38.jpg/500px-Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-05-31 19:52:25",
+   "object": "Partido Galicia - Panamá en Balaídos 38",
+   "desc": "Partido Galicia - Panamá en Balaídos",
+   "cats": [
+    "Galicia - Panamá, 2024-05-31",
+    "Iago Aspas"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidogaliciapanamaenbalaidos38",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "6000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 5
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 24,
+ "at": "2026-12-02T20:17:33.157Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"iago aspas\" filetype:bitmap filew:>499"
+  ],
+  "found": 44,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 33,
+   "file name: another player's last name": 2,
+   "art, by its name": 1,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-02T22:47:01.557Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:56.335Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "already in his lists": 34,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:45:14.319Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:36:08.181Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q26380 filetype:bitmap filew:>499",
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 33,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:32:35.486Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:53:22.366Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 25,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

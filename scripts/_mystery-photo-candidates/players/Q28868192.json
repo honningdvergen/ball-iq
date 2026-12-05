@@ -1,0 +1,652 @@
+{
+ "id": "Q28868192",
+ "name": "Kevin Danso",
+ "era": "playing now",
+ "rank": 3517,
+ "category": "Kevin Danso",
+ "categoriesOnRecord": [
+  "Kevin Danso"
+ ],
+ "p18": [
+  "RC Lens - Lille OSC (17-09-2021) 46.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 13,
+  "file name: a joining word": 3,
+  "its text names another player": 4,
+  "his whole name is not in its name or description": 15
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Danso"
+   ],
+   "files": 41,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 41,
+ "someoneElse": [
+  [
+   "Austria national under-21 football team - Teamcamp October 2019 (35).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp October 2019 (36) (cropped).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp October 2019 (36).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp October 2019 (37).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp October 2019 (81).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp October 2019 (82).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp October 2019 (83).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Austria national under-21 football team - Teamcamp October 2019 (84).jpg",
+   "another player's last name",
+   "under"
+  ],
+  [
+   "Enzo Le Fée and Kevin Danso 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kevin Danso and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 65.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 60.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Nantes (28-10-2023) 40.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 34.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 46.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Thomas Bramall, Kevin Danso and Robin Roefs 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kevin Danso.png",
+   "its text names another player",
+   "\"mikkel damsgaard\""
+  ],
+  [
+   "Brentford v Sunderland 05092026 (02).jpg",
+   "its text names another player",
+   "\"robin roefs\""
+  ],
+  [
+   "Brentford v Sunderland 05092026 (05).jpg",
+   "its text names another player",
+   "\"nordi mukiele\""
+  ],
+  [
+   "Brentford v Sunderland 05092026 (08).jpg",
+   "its text names another player",
+   "\"mikkel damsgaard\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kevin Danso 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Danso_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Kevin_Danso_05092026_%281%29.jpg/500px-Kevin_Danso_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 549,
+    "original": false
+   },
+   "original": {
+    "w": 2708,
+    "h": 2976,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Kevin_Danso_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 13:19:46",
+   "object": "Kevin Danso 05092026 (1)",
+   "desc": "Kevin Danso arriving at Brentford Community Stadium prior to the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Kevin Danso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Danso"
+    ]
+   ],
+   "photoKey": "kevindanso050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Danso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2708 x 2976: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -13,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.131,
+     "sharp": 35,
+     "quality": null,
+     "lum": 74,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.21950247883796692,
+     "y": 0.1336059868335724,
+     "w": 0.28974661231040955,
+     "h": 0.2638947069644928,
+     "conf": 0.8769374489784241
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kevin Danso 05092026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Danso_05092026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kevin_Danso_05092026_%282%29.jpg/500px-Kevin_Danso_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 449,
+    "original": false
+   },
+   "original": {
+    "w": 3545,
+    "h": 3184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kevin_Danso_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 13:19:47",
+   "object": "Kevin Danso 05092026 (2)",
+   "desc": "Kevin Danso arriving at Brentford Community Stadium prior to the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Kevin Danso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Danso"
+    ]
+   ],
+   "photoKey": "kevindanso050920262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Danso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3545 x 3184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.263,
+     "sharp": 95,
+     "quality": null,
+     "lum": 114,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 129
+    },
+    "face": {
+     "x": 0.2068055421113968,
+     "y": 0.13056080043315887,
+     "w": 0.25803154706954956,
+     "h": 0.2872620224952698,
+     "conf": 0.942895233631134
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "20171114 AUT URU 4836.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4836.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/20171114_AUT_URU_4836.jpg/500px-20171114_AUT_URU_4836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1333,
+    "h": 1999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/20171114_AUT_URU_4836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 21:17:48",
+   "object": "20171114 AUT URU 4836",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Kevin Danso (AUT).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Kevin Danso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Danso"
+    ]
+   ],
+   "photoKey": "20171114auturu4836",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Danso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1333 x 1999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 149,
+     "quality": null,
+     "lum": 147,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.4842677116394043,
+     "y": 0.09778077900409698,
+     "w": 0.098563551902771,
+     "h": 0.06570518016815186,
+     "conf": 0.7669402360916138
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Kevin Danso v Southampton 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Danso_v_Southampton_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Kevin_Danso_v_Southampton_2017.jpg/500px-Kevin_Danso_v_Southampton_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 1178,
+    "h": 1618,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Kevin_Danso_v_Southampton_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-02 18:57",
+   "object": "Kevin Danso v Southampton 2017",
+   "desc": "Pre-season friendly Wednesday 2 August 2017 Image by Steve Hogg",
+   "cats": [
+    "Kevin Danso",
+    "Southampton vs FC Augsburg, 2 August 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Danso"
+    ]
+   ],
+   "photoKey": "kevindansovsouthampton2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Danso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1178 x 1618: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Kevin Danso ASSE RCL 2425.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Danso_ASSE_RCL_2425.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Kevin_Danso_ASSE_RCL_2425.jpg/500px-Kevin_Danso_ASSE_RCL_2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 904,
+    "original": false
+   },
+   "original": {
+    "w": 860,
+    "h": 1555,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kevin_Danso_ASSE_RCL_2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Paté kroute",
+   "date": "2024-10-19",
+   "object": "Kevin Danso ASSE RCL 2425",
+   "desc": "Danso ASSE RCL 2425",
+   "cats": [
+    "AS Saint-Étienne v RC Lens, 19 October 2024",
+    "Kevin Danso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Danso"
+    ]
+   ],
+   "photoKey": "kevindansoassercl2425",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Danso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "860 x 1555: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.443,
+     "sharp": 160,
+     "quality": null,
+     "lum": 120,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.5269829034805298,
+     "y": 0.108122318983078,
+     "w": 0.21264445781707764,
+     "h": 0.11759372055530548,
+     "conf": 0.7511847019195557
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "20171114 AUT URU 5015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_5015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/20171114_AUT_URU_5015.jpg/500px-20171114_AUT_URU_5015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 948,
+    "h": 948,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/20171114_AUT_URU_5015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 21:55:06",
+   "object": "20171114 AUT URU 5015",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Kevin Danso (AUT).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Kevin Danso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Danso"
+    ]
+   ],
+   "photoKey": "20171114auturu5015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Danso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "948 x 948: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 64,
+     "quality": null,
+     "lum": 151,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.31494709849357605,
+     "y": 0.10510386526584625,
+     "w": 0.09059441089630127,
+     "h": 0.09058082103729248,
+     "conf": 0.7473567128181458
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:48:50.642Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:49:01.102Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kevin danso\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "outside his category: his whole name not in its file name or title": 15
+  },
+  "added": 0,
+  "at": "2026-12-04T06:03:20.879Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:58.800Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 41,
+  "removed": {
+   "already in his lists": 26,
+   "also in another person's category": 11,
+   "dated outside his playing years ±1": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:06:11.442Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 4,
+  "removed": {
+   "his whole name is not in its file name": 3,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:27:15.533Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q28868192 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "no date, or a date outside his playing years": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T20:24:57.446Z"
+ }
+}

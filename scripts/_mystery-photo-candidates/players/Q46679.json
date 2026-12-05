@@ -1,0 +1,257 @@
+{
+ "id": "Q46679",
+ "name": "Idrissa Gueye",
+ "era": "stopped in 2015 or later",
+ "rank": 1168,
+ "category": "Idrissa Gueye",
+ "categoriesOnRecord": [
+  "Idrissa Gueye"
+ ],
+ "p18": [
+  "Idrissa Gueye (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 4,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 5,
+  "file name: a joining word": 1,
+  "a scene, by its name": 2,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 50
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Idrissa Gueye"
+   ],
+   "files": 73,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 73,
+ "someoneElse": [
+  [
+   "160430 Watford v Aston Villa-355 (26681544012).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-532 (26775352765).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-533 (26502533960).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-534 (26775343075).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Aurelien Tchouameni Ibrahim Mbaye France v Senegal 16 June 2026-457.jpg",
+   "another player's whole name",
+   "aurelien tchouameni"
+  ],
+  [
+   "Corchia, Eto'o, Gueye.JPG",
+   "another player's last name",
+   "corchia"
+  ],
+  [
+   "Entrée des équipes du Senegal et du Burkina.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Idrissa Gueye - Lens v PSG (10-09-2020).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lamine Camara Aurelien Tchouameni France v Senegal 16 June 2026-415.jpg",
+   "another player's whole name",
+   "lamine camara"
+  ],
+  [
+   "Lens - PSG (10-09-2020) 11.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - PSG (10-09-2020) 32.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - PSG (10-09-2020) 38.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Krasnodar-Lille (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-Lille_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Krasnodar-Lille_%281%29.jpg/500px-Krasnodar-Lille_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 465,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 497,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Krasnodar-Lille_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владислав Федченко",
+   "date": "2014-11-28 16:20:55",
+   "object": "Krasnodar-Lille (1)",
+   "desc": "Idrissa Gueye",
+   "cats": [
+    "Idrissa Gueye"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Idrissa Gueye"
+    ]
+   ],
+   "photoKey": "krasnodarlille1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Idrissa Gueye\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 497: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.113,
+     "sharp": 34,
+     "quality": null,
+     "lum": 138,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.4354245364665985,
+     "y": 0.09829746931791306,
+     "w": 0.09655609726905823,
+     "h": 0.10382429510354996,
+     "conf": 0.876846194267273
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:16:50.320Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:11:07.917Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q46679 filetype:bitmap filew:>499",
+  "found": 65,
+  "removed": {
+   "it depicts another player too": 54,
+   "already in his list, or already set aside there": 11
+  },
+  "added": 0,
+  "at": "2026-12-04T22:06:01.011Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"idrissa gueye\" filetype:bitmap filew:>499"
+  ],
+  "found": 67,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "a scene, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 49,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:33.178Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:17.949Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 73,
+  "removed": {
+   "already in his lists": 13,
+   "a scene, by its name": 2,
+   "also in another person's category": 48,
+   "its text names another player": 1,
+   "under 400 px, or very wide": 8,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:59:05.949Z",
+  "sharpFloor": 300
+ }
+}

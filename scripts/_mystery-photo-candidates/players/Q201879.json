@@ -1,0 +1,358 @@
+{
+ "id": "Q201879",
+ "name": "Dimitris Salpingidis",
+ "era": "stopped in 2015 or later",
+ "rank": 1522,
+ "category": "Dimitrios Salpingidis",
+ "categoriesOnRecord": [
+  "Dimitrios Salpingidis"
+ ],
+ "p18": [
+  "Dimitris Salpingidis.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dimitrios Salpingidis"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dimitris Salpingidis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dimitris_Salpingidis.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dimitris_Salpingidis.jpg/500px-Dimitris_Salpingidis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 550,
+    "original": false
+   },
+   "original": {
+    "w": 514,
+    "h": 565,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Dimitris_Salpingidis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 00:01, 18 November 2010 (UTC)",
+   "date": "2010-11-17",
+   "object": "Dimitris Salpingidis",
+   "desc": "Greece national football team against the Austrian national football team (2:1)",
+   "cats": [
+    "Dimitrios Salpingidis"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Dimitrios Salpingidis"
+    ]
+   ],
+   "photoKey": "dimitrissalpingidis",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "514 x 565: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.058,
+     "sharp": 238,
+     "quality": null,
+     "lum": 74,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 157
+    },
+    "face": {
+     "x": 0.3854893743991852,
+     "y": 0.18540434539318085,
+     "w": 0.3146299421787262,
+     "h": 0.28600001335144043,
+     "conf": 0.8084750175476074
+    },
+    "crop": {
+     "x": 0.1459,
+     "y": 0,
+     "s": 0.7491,
+     "side": 385,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 33,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "PA110163Salpi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110163Salpi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/PA110163Salpi.jpg/500px-PA110163Salpi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 891,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/PA110163Salpi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110163Salpi",
+   "desc": "Dimitris Salpigidis Greece vs Moldova",
+   "cats": [
+    "Dimitrios Salpingidis",
+    "Men's association football players from Greece"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "pa110163salpi",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "864 x 1540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Salpigidis-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salpigidis-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Salpigidis-2.jpg/500px-Salpigidis-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 830,
+    "h": 1106,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Salpigidis-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Salpigidis.jpg : Sportingn derivative work: Kostisl ( talk )",
+   "date": "2009-02-05 13:17",
+   "object": "Salpigidis-2",
+   "desc": "Dimitris Salpigidis from Sport Show 2007 in Ellinikon International Airport",
+   "cats": [
+    "Dimitrios Salpingidis"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "salpigidis2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "830 x 1106: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Salpigidis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Salpigidis.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Salpigidis.jpg/500px-Salpigidis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Salpigidis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-09-16",
+   "object": "Salpigidis",
+   "desc": "Dimitris Salpigidis at airport with the national team Ellinikon International Airport",
+   "cats": [
+    "Cosmote",
+    "Dimitrios Salpingidis",
+    "Fashion in 2008",
+    "Females with baseball caps",
+    "Green female clothing",
+    "Men's association football players from Greece",
+    "Players of Larissa FC"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "salpigidis",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 5
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:32:44.617Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q201879 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:26:57.942Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:28:46.190Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Dimitris Salpingidis.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dimitris salpingidis\" filetype:bitmap filew:>499",
+   "\"dimitrios salpingidis\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:42:31.496Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:16.367Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 2,
+   "licence or author": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:08:43.942Z",
+  "sharpFloor": 300
+ }
+}

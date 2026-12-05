@@ -1,0 +1,290 @@
+{
+ "id": "Q15396247",
+ "name": "José Luis Gayà",
+ "era": "playing now",
+ "rank": 1745,
+ "category": "José Luis Gayà",
+ "categoriesOnRecord": [
+  "José Luis Gayà"
+ ],
+ "p18": [
+  "Jose Gaya 2015 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 11,
+  "its text names another player": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Luis Gayà"
+   ],
+   "files": 21,
+   "skipped": [
+    [
+     "Inauguració penya valencianista Paco Alcácer",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Emirates Cup - Benfica v Valencia (14675505889).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (10).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (12).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (13).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (2).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (24).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (25).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (31) (better cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (31) (cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (31).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (39).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jose Luis Gayà.jpg",
+   "its text names another player",
+   "\"paco alcacer\""
+  ],
+  [
+   "José Luis Gayà VCF.JPG",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Jose Gaya 2015.jpg",
+   "depicts: description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jose Luís Gayà.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jose_Lu%C3%ADs_Gay%C3%A0.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Jose_Lu%C3%ADs_Gay%C3%A0.jpg/500px-Jose_Lu%C3%ADs_Gay%C3%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 553,
+    "h": 761,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jose_Lu%C3%ADs_Gay%C3%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "DSanchez17 from St Albans, England",
+   "date": "2014-08-03 14:19",
+   "object": "Jose Luís Gayà",
+   "desc": "Emirates Cup, 3 d'agost de 2014.",
+   "cats": [
+    "Benfica - Valencia, 3-VIII-2014",
+    "José Luis Gayà"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Luis Gayà"
+    ]
+   ],
+   "photoKey": "joseluisgaya",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Luis Gayà\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "553 x 761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.061,
+     "sharp": 26,
+     "quality": null,
+     "lum": 128,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.28006207942962646,
+     "y": 0.10777518153190613,
+     "w": 0.22869282960891724,
+     "h": 0.16623824834823608,
+     "conf": 0.9101980328559875
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:12:33.494Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:05:20.066Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose luis gaya\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:43:41.921Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:29:13.931Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 21,
+  "removed": {
+   "already in his lists": 14,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 4,
+   "description: another player's last name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:15:32.635Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "already in his lists": 1,
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:24:06.719Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15396247 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "it depicts another player too": 2,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:15:39.375Z"
+ }
+}

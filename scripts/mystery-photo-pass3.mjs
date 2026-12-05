@@ -14,6 +14,19 @@
 //                           (also now | recent | older: the three groups
 //                           below) per player: his category and its subcategories,
 //                           the files' records, up to CANDS pictures measured
+//     import <dir> [ids…] [--check]
+//                           instead of "search": the candidate lists made in
+//                           the cloud by scripts/mystery-photo-candidates.mjs
+//                           (<dir>/players/<id>.json), checked again against
+//                           the owner's own decisions here, then measured as
+//                           "search" measures (up to CANDS each, the same
+//                           order). No category is read again: only each
+//                           candidate's thumbnail, at the standard width the
+//                           cloud recorded, never the original file; a file
+//                           too small to have one is left out and counted
+//                           (IMPORT_PAUSE= ms between pictures, 3000). When
+//                           the cloud measured faces too, its clean frames
+//                           are measured first
 //     choose                the best picture per player, the crops, sheets and
 //                           lists in <outdir> (OUT=, default <workdir>/../review-set-3)
 //     report                the numbers, again, from the saved state
@@ -41,6 +54,7 @@
 // in <workdir>/players/, so it can be stopped and started at any time.
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, renameSync, readdirSync, rmSync } from 'fs';
 import { execFileSync } from 'child_process';
+import { createHash } from 'crypto';
 import { homedir } from 'os';
 import { dirname, join } from 'path';
 import sharp from 'sharp';
@@ -57,7 +71,7 @@ import { CLUB_NICKNAMES } from '../src/lib/clubSearch.js';
 import { cutCrop, sheet } from './lib/mystery-photo-draw.mjs';
 
 const [WORK, PHASE, ...ARGS] = process.argv.slice(2);
-if (!WORK || !['plan', 'search', 'choose', 'report'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-pass3.mjs <workdir> plan | search [top300|rest|all|ids…] | choose | report'); process.exit(1); }
+if (!WORK || !['plan', 'search', 'import', 'choose', 'report'].includes(PHASE)) { console.error('usage: node scripts/mystery-photo-pass3.mjs <workdir> plan | search [top300|rest|all|ids…] | import <candidates dir> [ids…] | choose | report'); process.exit(1); }
 const PORTRAIT = process.env.PORTRAIT || `${WORK}/portrait`;
 const HEADSPAN = process.env.HEADSPAN || `${WORK}/headspan`;
 const OUT = process.env.OUT || join(dirname(WORK.replace(/\/$/, '')), 'review-set-3');
@@ -67,9 +81,13 @@ const SHOWN = join(AUDIT, '2026-11-26/mystery/review-set');
 const CHOICES = join(AUDIT, '2026-12-01/photo-decisions-d/decisions2');
 const PASS2_STATE = join(AUDIT, '2026-11-26/mystery/photo-work-2/state.json');
 
-// ⚠️ Nothing sent to an outside service may name the project or anyone in it.
+// Every phase (2 Dec 2026, asked for by Ball IQ HQ for the owner): an
+// identifying User-Agent with a contact URL, the same as the cloud candidate
+// list, as Wikimedia's rules ask (a compliant one is allowed 200 requests a
+// minute, an unidentified client 10). It names no person and no email.
 // Refused? Stop and say so. Never swap it for another.
-const USER_AGENT = 'player-photo-research/1.0';
+const USER_AGENT = 'BallIQ-photo-candidates/1.0 (+https://balliq.app)';
+const UA = USER_AGENT;
 // Goes up when a rule changes: a player searched under older rules is searched
 // again. The pictures he still has as candidates keep their measures.
 // 2: someone else in a file name or description (mystery-photo-people.mjs).
@@ -140,7 +158,7 @@ const isDone = (id) => { if (!existsSync(playerPath(id))) return false; const d 
 // ── One run at a time, and a clean stop ─────────────────────────────────────
 const PID = `${WORK}/run.pid`;
 const CHECK = ARGS.includes('--check');
-if (['plan', 'search', 'choose'].includes(PHASE) && !CHECK) {
+if (['plan', 'search', 'import', 'choose'].includes(PHASE) && !CHECK) {
   const other = existsSync(PID) ? Number(readFileSync(PID, 'utf8')) : 0;
   let command = '';
   if (other) try { command = execFileSync('/bin/ps', ['-p', String(other), '-o', 'command='], { encoding: 'utf8' }); } catch { /* not running */ }
@@ -169,7 +187,7 @@ let records = null;
 const namesOf = (player) => { records ||= existsSync(PLAN) ? read(PLAN).records : {}; return wholeNames(player, records[player.id]?.cats[0]); };
 const nameDoubt = (f, player) => fileNameDoubt(f, player, namesOf(player), people, known, pass.othersNamed);
 const pass = photoPass({
-  userAgent: USER_AGENT, S, save, work: WORK, portrait: PORTRAIT, pool, careers, cands: CANDS, descMax: 3000, followContinue: true, pause: macReady,
+  userAgent: UA, S, save, work: WORK, portrait: PORTRAIT, pool, careers, cands: CANDS, descMax: 3000, followContinue: true, pause: macReady,
   ...politeHooks({ line: (l) => appendFileSync(`${WORK}/requests.log`, l + '\n'), stop }), exits: { blocked: EXIT.blocked, limited: EXIT.limited },
   othersNamedRule: (f, player) => !!nameDoubt(f, player),
   // judge() hands the crop rule a measured face, which carries its yaw.
@@ -387,6 +405,93 @@ if (PHASE === 'search') {
   for (const id of left) { await searchOne(id, pass2); if (isDone(id)) console.log(`${stamp()} ${++n} of ${list.length} done`); }
   const open = list.filter((id) => !isDone(id));
   console.log(`${stamp()} ${open.length ? `${open.length} not finished, run the same command again: ${open.join(', ')}` : 'finished this list'}; paused ${pauses.count} times, ${Math.round(pauses.seconds / 60)} minutes`);
+  if (open.length) process.exitCode = EXIT.unfinished;
+}
+
+// ── phase: import ───────────────────────────────────────────────────────────
+// The cloud read every category and record with pass 3's own rule files and
+// wrote what passed (scripts/mystery-photo-candidates.mjs). Here the owner's
+// decisions, which only this Mac has, are applied again, and the pictures are
+// measured exactly as searchOne() measures them. A player done here is done
+// for "choose", as if "search" had done him.
+const RULE_FILES = ['scripts/lib/mystery-photo-rules.mjs', 'scripts/lib/mystery-photo-identity.mjs', 'scripts/lib/mystery-photo-people.mjs'];
+const IMPORT_PAUSE = Number(process.env.IMPORT_PAUSE || 3000);
+
+/** Is the candidate's thumbnail a Commons thumbnail at this standard width, not the original? */
+const isStandardThumb = (c, w) => !c.thumb?.original && /^https:\/\/(upload|thumb)\.wikimedia\.org\/wikipedia\/commons\/thumb\//.test(c.thumb?.url || '') && (c.thumb.url.includes(`/${w}px-`));
+
+async function importOne(id, man, dir, pass2) {
+  const player = byId.get(id);
+  const old = existsSync(playerPath(id)) ? read(playerPath(id)) : null;
+  S.meta = {}; S.m = old?.m || {};
+  current = { id, name: player.name, rank: rank.get(id), category: man.category, p18: man.p18, removed: { ...man.removed }, done: false, rules: RULES, m: S.m,
+    from: { candidates: dir, at: man.at, thumbWidth: man.thumbWidth, rulesHash: man.rulesHash } };
+  const bump = (k, n = 1) => { if (n) current.removed[k] = (current.removed[k] || 0) + n; };
+  current.categories = man.categoriesRead; current.capped = man.capped; current.listed = man.listed;
+  if (man.someoneElse) current.someoneElse = man.someoneElse;
+  if (man.doubts) current.doubts = man.doubts;
+  const no = rejectedFiles(id), theirs = othersFiles(id);
+  const metas = [];
+  for (const c of man.candidates) {
+    // Only a real thumbnail at the manifest's standard width: never the original file.
+    if (!isStandardThumb(c, man.thumbWidth)) { bump('no standard-width thumbnail (only the original file, 500 px or less)'); continue; }
+    if (sameAsAny(c.file, no)) { bump('the owner rejected this photograph'); continue; }
+    if (sameAsAny(c.file, theirs)) { bump('shown for another player'); continue; }
+    // The record as metaFor() keeps it; the thumbnail is the cloud's standard width.
+    const m = { file: c.file, w: c.original.w, h: c.original.h, mime: c.original.mime, url: c.original.url, thumb600: c.thumb.url, page: c.page,
+      licence: c.licence, author: c.author, desc: c.desc, object: c.object, date: c.date || '', cats: c.cats };
+    S.meta[c.file] = m;
+    metas.push(Object.assign({ ...m }, { paths: c.paths, direct: c.how !== 'subcategory', isP18: c.how === 'P18' }));
+  }
+  // With the cloud's face measures (candidates "faces" phase), the frames it
+  // found clean go first, best first, then those that passed with a flag, then
+  // the rest in pass 3's own order: Vision still measures every one it reaches.
+  const cloud = new Map(man.faces ? man.candidates.map((c) => [c.file, c.cloud]) : []);
+  const tier = (m) => { const c = cloud.get(m.file); return !c ? 2 : c.clean ? 0 : c.ok ? 1 : 2; };
+  const own = measureOrder(metas, player, (f) => metas.find((x) => x.file === f)?.direct);
+  const order = cloud.size ? own.map((m, i) => ({ m, i })).sort((a, b) => tier(a.m) - tier(b.m) || (cloud.get(b.m.file)?.score ?? 0) - (cloud.get(a.m.file)?.score ?? 0) || a.i - b.i).map((x) => x.m) : own;
+  order.sort((a, b) => (b.isP18 === true) - (a.isP18 === true));
+  if (cloud.size) current.cloudOrder = true;
+  bump(`past the ${CANDS} measured`, Math.max(0, order.length - CANDS));
+  const chosen = order.slice(0, CANDS);
+  current.candidates = chosen;
+  current.passedRecords = order.length;
+  for (const m of chosen) {
+    const was = pass2.meta[m.file];
+    if (!(m.file in S.m) && pass2.m[m.file] && was?.w === m.w && was?.h === m.h) { S.m[m.file] = pass2.m[m.file]; current.reused = (current.reused || 0) + 1; }
+  }
+  save();
+  for (const m of chosen) if (!(m.file in S.m)) { await measureBatch([m.file]); await sleep(IMPORT_PAUSE); }
+  for (const m of chosen) if (!(m.file in S.m)) { await measureBatch([m.file]); await sleep(IMPORT_PAUSE); if (!(m.file in S.m)) S.m[m.file] = { faces: 0, err: 'not fetched' }; }
+  current.done = true;
+  save();
+  const clean = chosen.filter((m) => isClean(judge(m.file, player, 'category'))).length;
+  console.log(`${stamp()} ${ERAS[era(id)]}, ${String(current.rank).padStart(4)} ${id} ${player.name}: from the cloud ${man.candidates.length}, ${order.length} after the owner's decisions, ${chosen.length} measured (${current.reused || 0} from pass 2), ${clean} pass everything`);
+  current = null;
+}
+
+if (PHASE === 'import') {
+  const [dir, ...ids] = ARGS.filter((a) => !a.startsWith('--'));
+  if (!dir || !existsSync(`${dir}/players`)) { console.error('usage: node scripts/mystery-photo-pass3.mjs <workdir> import <candidates dir> [ids…] [--check]'); process.exit(1); }
+  const hash = createHash('sha1').update(RULE_FILES.map((f) => readFileSync(f)).join('\n')).digest('hex').slice(0, 12);
+  const list = ids.length ? targets.filter((i) => ids.includes(i)) : targets;
+  const manOf = (id) => { const p = `${dir}/players/${id}.json`; if (!existsSync(p)) return null; const m = read(p); return m.done ? m : null; };
+  const has = list.filter((id) => manOf(id));
+  const otherHash = has.filter((id) => manOf(id).rulesHash !== hash);
+  const cloudOnly = readdirSync(`${dir}/players`).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).filter((id) => !targets.includes(id));
+  console.log(`${stamp()} targets ${list.length}: a cloud list for ${has.length}, none for ${list.length - has.length}, already done here ${list.filter(isDone).length}`);
+  if (otherHash.length) console.log(`  ⚠️ ${otherHash.length} lists were made with rule files that differ from these (${hash}): ${otherHash.slice(0, 5).join(', ')}…; their rules are older or newer than this branch`);
+  if (cloudOnly.length) console.log(`  the cloud listed ${cloudOnly.length} players that are not targets here (approved since, or another target list): ${cloudOnly.slice(0, 8).join(', ')}${cloudOnly.length > 8 ? '…' : ''}`);
+  const small = has.reduce((n, id) => n + manOf(id).candidates.filter((c) => !isStandardThumb(c, manOf(id).thumbWidth)).length, 0);
+  console.log(`  candidates with no standard-width thumbnail, left out: ${small}`);
+  if (CHECK) { console.log(`User-Agent: ${UA} · the Mac now: ${pauseReason(macState()) || 'free'} · nothing was sent`); process.exit(EXIT.done); }
+  if (!existsSync(`${WORK}/pass2-state-copy.json`)) writeFileSync(`${WORK}/pass2-state-copy.json`, readFileSync(PASS2_STATE));
+  const p2 = read(`${WORK}/pass2-state-copy.json`);
+  const pass2 = { m: p2.m, meta: Object.fromEntries(Object.entries(p2.meta).filter(([, v]) => v).map(([k, v]) => [k, { w: v.w, h: v.h }])) };
+  let n = 0;
+  for (const id of list) { if (isDone(id)) continue; const man = manOf(id); if (!man) continue; await importOne(id, man, dir, pass2); if (isDone(id)) n++; }
+  const open = list.filter((id) => !isDone(id));
+  console.log(`${stamp()} measured ${n} players; ${open.length ? `not done ${open.length} (no cloud list yet, or stopped): ${open.join(', ')}` : 'every target is done'}; paused ${pauses.count} times, ${Math.round(pauses.seconds / 60)} minutes`);
   if (open.length) process.exitCode = EXIT.unfinished;
 }
 

@@ -1,0 +1,398 @@
+{
+ "id": "Q73825355",
+ "name": "Destiny Udogie",
+ "era": "playing now",
+ "rank": 7416,
+ "category": "Destiny Udogie",
+ "categoriesOnRecord": [
+  "Destiny Udogie"
+ ],
+ "p18": [
+  "Norway Italy - June 2025 A 37 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 21
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Destiny Udogie"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Norway Italy - June 2025 D 04 (Sandro Tonali).jpg",
+   "another player's whole name",
+   "sandro tonali"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Norway Italy - June 2025 A 37 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_37_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Norway_Italy_-_June_2025_A_37_%28cropped%29.jpg/500px-Norway_Italy_-_June_2025_A_37_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2968,
+    "h": 3712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Norway_Italy_-_June_2025_A_37_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-06-06 19:40:55",
+   "object": "Norway Italy - June 2025 A 37 (cropped)",
+   "desc": "Norway 3 - Italy 0. World Cup 2026 Qualifications",
+   "cats": [
+    "Destiny Udogie",
+    "Norway vs Italy, 6 June 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwayitalyjune2025a37",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2968 x 3712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Norway Italy - June 2025 A 29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_29.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Norway_Italy_-_June_2025_A_29.jpg/500px-Norway_Italy_-_June_2025_A_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5773,
+    "h": 3849,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Norway_Italy_-_June_2025_A_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-06-06 18:24:43",
+   "object": "Norway Italy - June 2025 A 29",
+   "desc": "Norway 3 - Italy 0. World Cup 2026 Qualifications",
+   "cats": [
+    "Destiny Udogie",
+    "Male people with headphones",
+    "Norway vs Italy, 6 June 2025",
+    "Sports in rain"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwayitalyjune2025a29",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5773 x 3849: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Norway Italy - June 2025 B 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Norway_Italy_-_June_2025_B_10.jpg/500px-Norway_Italy_-_June_2025_B_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5779,
+    "h": 3853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Norway_Italy_-_June_2025_B_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-06-06 19:58:45",
+   "object": "Norway Italy - June 2025 B 10",
+   "desc": "Norway 3 - Italy 0. World Cup 2026 Qualification",
+   "cats": [
+    "Destiny Udogie",
+    "Norway vs Italy, 6 June 2025",
+    "Torbjørn Heggem"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwayitalyjune2025b10",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5779 x 3853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:06:38.955Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"destiny udogie\" filetype:bitmap filew:>499"
+  ],
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 21
+  },
+  "added": 0,
+  "at": "2026-12-04T06:39:44.194Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:25.986Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 22,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 16,
+   "the same photograph twice": 2,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 1
+  },
+  "measured": 3,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Norway Italy - June 2025 A 29 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_29_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Norway_Italy_-_June_2025_A_29_%28cropped%29.jpg/500px-Norway_Italy_-_June_2025_A_29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 625,
+     "original": false
+    },
+    "original": {
+     "w": 2041,
+     "h": 2553,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Norway_Italy_-_June_2025_A_29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "MichaelEmilio",
+    "date": "2025-06-06 18:24:43",
+    "object": "Norway Italy - June 2025 A 29 (cropped)",
+    "desc": "Norway 3 - Italy 0. World Cup 2026 Qualifications",
+    "cats": [
+     "Destiny Udogie",
+     "Male people with headphones",
+     "Norway vs Italy, 6 June 2025"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Destiny Udogie"
+     ]
+    ],
+    "photoKey": "norwayitalyjune2025a29",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Destiny Udogie\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2025, after he was 15",
+     "2041 x 2553: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 23,
+      "roll": 5,
+      "eyes": 2,
+      "noseOffset": 0.193,
+      "sharp": 875,
+      "quality": null,
+      "lum": 133,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 138
+     },
+     "face": {
+      "x": 0.47569185495376587,
+      "y": 0.17464444041252136,
+      "w": 0.2754552960395813,
+      "h": 0.22039371728897095,
+      "conf": 0.877345860004425
+     },
+     "crop": {
+      "x": 0.2325,
+      "y": 0,
+      "s": 0.6558,
+      "side": 1339,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 53,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T11:08:06.294Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Norway Italy - June 2025 B 34.jpg",
+   "depicts: also in a category of another player (\"Alessandro Bastoni\")",
+   ""
+  ],
+  [
+   "Norway Italy - June 2025 D 07.jpg",
+   "depicts: also in a category of another player (\"Alessandro Bastoni\")",
+   ""
+  ],
+  [
+   "Norway Italy - June 2025 A 28.jpg",
+   "depicts: also in a category of another player (\"Cesare Casadei\")",
+   ""
+  ],
+  [
+   "Norway Italy - June 2025 D 26.jpg",
+   "depicts: also in a category of another player (\"Alexander Sørloth\")",
+   ""
+  ],
+  [
+   "Norway Italy - June 2025 D 27.jpg",
+   "depicts: also in a category of another player (\"Alexander Sørloth\")",
+   ""
+  ],
+  [
+   "Norway Italy - June 2025 D 25.jpg",
+   "depicts: also in a category of another player (\"Alexander Sørloth\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q73825355 filetype:bitmap filew:>499",
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "it depicts another player too": 10,
+   "also in another person's category": 6,
+   "the same photograph twice": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T21:05:55.253Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:41:45.248Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

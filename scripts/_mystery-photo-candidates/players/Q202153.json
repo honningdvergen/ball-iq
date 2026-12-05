@@ -1,0 +1,273 @@
+{
+ "id": "Q202153",
+ "name": "Gary Speed",
+ "era": "everyone else",
+ "rank": 1783,
+ "category": "Gary Speed",
+ "categoriesOnRecord": [
+  "Gary Speed"
+ ],
+ "p18": [
+  "Gary Speed 2011.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gary Speed"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "1999 FA Cup Final Scholes goal celeb.jpg",
+   "another player's last name",
+   "scholes"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gary Speed 2011.jpg",
+   "description: another player's last name",
+   "andrew"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gary Speed.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gary_Speed.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Gary_Speed.jpg/500px-Gary_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 580,
+    "original": false
+   },
+   "original": {
+    "w": 747,
+    "h": 867,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Gary_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2011-09-02 20:21:34",
+   "object": "Gary Speed",
+   "desc": "02/09/11 Wales V Montenegro, Euro 2012 qualifying, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Gary Speed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gary Speed"
+    ]
+   ],
+   "photoKey": "garyspeed",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gary Speed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "747 x 867: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.029,
+     "sharp": 42,
+     "quality": null,
+     "lum": 83,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.3886442482471466,
+     "y": 0.11392863094806671,
+     "w": 0.09315794706344604,
+     "h": 0.08024851977825165,
+     "conf": 0.9552137851715088
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gary Speed on the Sideline.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gary_Speed_on_the_Sideline.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gary_Speed_on_the_Sideline.jpg/500px-Gary_Speed_on_the_Sideline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 436,
+    "original": false
+   },
+   "original": {
+    "w": 1395,
+    "h": 1217,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Gary_Speed_on_the_Sideline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2011-09-02 19:21:47",
+   "object": "Gary Speed on the Sideline",
+   "desc": "02/09/11 Wales V Montenegro, Euro 2012 qualifying, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Gary Speed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gary Speed"
+    ]
+   ],
+   "photoKey": "garyspeedonthesideline",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gary Speed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1395 x 1217: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:46:44.837Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:45:14.331Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q202153 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:44:23.163Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gary speed\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "art, by its text or categories": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:03:18.624Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:31.045Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 3,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:17:18.008Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:39:39.265Z"
+ }
+}

@@ -1,0 +1,766 @@
+{
+ "id": "Q348199",
+ "name": "Mehmet Topal",
+ "era": "stopped in 2015 or later",
+ "rank": 1924,
+ "category": "Mehmet Topal",
+ "categoriesOnRecord": [
+  "Mehmet Topal"
+ ],
+ "p18": [
+  "AUT vs. TUR 2016-03-29 (320).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 16,
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 20,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 2,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mehmet Topal"
+   ],
+   "files": 48,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 48,
+ "someoneElse": [
+  [
+   "AUT vs. TUR 2016-03-29 (001).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (028).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (084).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (085).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (192).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (259).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (318).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (319).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (320).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (321).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (322).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (323).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (324).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (325).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (326).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (349).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Loco-Fener (14) (Kjaer, Souza, Gonul).jpg",
+   "another player's last name",
+   "kjaer"
+  ],
+  [
+   "Loco-Fener (Josef de Souza Dias) (cropped).jpg",
+   "another player's last name",
+   "souza"
+  ]
+ ],
+ "doubts": [
+  [
+   "GalatasaraySKFootballTeam.JPG",
+   "its text names another player",
+   "\"morgan de sanctis\""
+  ],
+  [
+   "Loco-Fener (14).jpg",
+   "its text names another player",
+   "\"robin van persie\""
+  ],
+  [
+   "FC Salzburg Fenerbahce Istanbul 02.JPG",
+   "depicts: also in a category of another player (\"Andreas Ulmer in 2013\")",
+   ""
+  ],
+  [
+   "FC Salzburg Fenerbahce Istanbul 01.JPG",
+   "depicts: also in a category of another player (\"Kevin Kampl in 2013\")",
+   ""
+  ],
+  [
+   "Fenerbahçe - Cagliari Calcio 20170807 (62).jpg",
+   "depicts: also in a category of another player (\"Salih Uçan\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mehmet Topal 2014.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Topal_2014.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mehmet_Topal_2014.JPG/500px-Mehmet_Topal_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 698,
+    "original": false
+   },
+   "original": {
+    "w": 1286,
+    "h": 1796,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Mehmet_Topal_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-16 19:25:17",
+   "object": "Mehmet Topal 2014",
+   "desc": "Mehmet Topal 2014'te Kasımpaşa maçında",
+   "cats": [
+    "Mehmet Topal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Topal"
+    ]
+   ],
+   "photoKey": "mehmettopal2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Topal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1286 x 1796: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mehmet Topal 2013 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Topal_2013_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mehmet_Topal_2013_1.jpg/500px-Mehmet_Topal_2013_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 667,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Mehmet_Topal_2013_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas Rodenbücher",
+   "date": "2013-05-28 20:56:57",
+   "object": "Mehmet Topal 2013 1",
+   "desc": "Turkish international football player Mehmet Topal",
+   "cats": [
+    "Mehmet Topal",
+    "Photographs by Thomas Rodenbücher"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Topal"
+    ]
+   ],
+   "photoKey": "mehmettopal20131",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Topal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "667 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 887,
+     "quality": null,
+     "lum": 131,
+     "faceShare": 0.504,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 252
+    },
+    "face": {
+     "x": 0.38987505435943604,
+     "y": 0.3019428849220276,
+     "w": 0.5039737224578857,
+     "h": 0.3359043002128601,
+     "conf": 0.8661107420921326
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0944,
+     "s": 1,
+     "side": 667,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "MehmetTopal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MehmetTopal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/MehmetTopal.jpg/500px-MehmetTopal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 640,
+    "original": false
+   },
+   "original": {
+    "w": 1749,
+    "h": 2238,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/MehmetTopal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2011-11-11",
+   "object": "MehmetTopal",
+   "desc": "mehmet topal playing for turkey against croatia",
+   "cats": [
+    "Mehmet Topal",
+    "Men of Turkey in 2011",
+    "Sportspeople from Turkey in 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Topal"
+    ]
+   ],
+   "photoKey": "mehmettopal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Topal\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1749 x 2238: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Mehmet Topal Fenerbahce.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Topal_Fenerbahce.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mehmet_Topal_Fenerbahce.JPG/500px-Mehmet_Topal_Fenerbahce.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 765,
+    "original": false
+   },
+   "original": {
+    "w": 889,
+    "h": 1361,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Mehmet_Topal_Fenerbahce.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-12-04 20:25:48",
+   "object": "Mehmet Topal Fenerbahce",
+   "desc": "Topal with F.B.",
+   "cats": [
+    "Mehmet Topal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Topal"
+    ]
+   ],
+   "photoKey": "mehmettopalfenerbahce",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Topal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "889 x 1361: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Mehmet Topal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Topal.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mehmet_Topal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 407,
+    "h": 552,
+    "original": true
+   },
+   "original": {
+    "w": 407,
+    "h": 552,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mehmet_Topal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 12:02, 7 September 2011 (UTC)",
+   "date": "2011-09-06",
+   "object": "Mehmet Topal",
+   "desc": "Turkey national football team against Austria 2011-09-06 (0:0)",
+   "cats": [
+    "Mehmet Topal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Topal"
+    ]
+   ],
+   "photoKey": "mehmettopal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Topal\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "407 x 552: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (186).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(186).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28186%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sakhalinio",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (186)",
+   "desc": "File:Fenerbahçe - Cagliari Calcio.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Mehmet Topal"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fenerbahcecagliaricalcio20170807186",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (215).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(215).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28215%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28215%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28215%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sakhalinio",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (215)",
+   "desc": "File:Fenerbahçe - Cagliari Calcio.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Mehmet Topal"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fenerbahcecagliaricalcio20170807215",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (216).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(216).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28216%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sakhalinio",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (216)",
+   "desc": "File:Fenerbahçe - Cagliari Calcio.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Mehmet Topal"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fenerbahcecagliaricalcio20170807216",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (217).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(217).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28217%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28217%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28217%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sakhalinio",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (217)",
+   "desc": "File:Fenerbahçe - Cagliari Calcio.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Mehmet Topal"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fenerbahcecagliaricalcio20170807217",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T17:01:01.847Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q348199 filetype:bitmap filew:>499",
+  "found": 29,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "it depicts another player too": 7,
+   "also in another person's category": 3
+  },
+  "added": 4,
+  "at": "2026-12-04T22:57:24.325Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:41:47.953Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 1,
+  "clean": 0,
+  "best": "Mehmet Topal 2013 1.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mehmet topal\" filetype:bitmap filew:>499"
+  ],
+  "found": 44,
+  "removed": {
+   "already in his list, or already set aside there": 29,
+   "outside his category: his whole name not in its file name or title": 13,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:15:50.759Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:18.361Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 48,
+  "removed": {
+   "already in his lists": 32,
+   "also in another person's category": 13,
+   "under 400 px, or very wide": 2,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:23:43.326Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:41:35.324Z"
+ }
+}

@@ -1,0 +1,439 @@
+{
+ "id": "Q321330",
+ "name": "Mile Jedinak",
+ "era": "stopped in 2015 or later",
+ "rank": 1193,
+ "category": "Mile Jedinak",
+ "categoriesOnRecord": [
+  "Mile Jedinak"
+ ],
+ "p18": [
+  "Mile Jedinak-Australia.jpg",
+  "Mile Jedinak Antalyaspor.JPG"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mile Jedinak"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mile Jedinak Antalyaspor.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mile_Jedinak_Antalyaspor.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mile_Jedinak_Antalyaspor.JPG/500px-Mile_Jedinak_Antalyaspor.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 717,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Mile_Jedinak_Antalyaspor.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "AntalyasporFC",
+   "date": "2009-02-12",
+   "object": "Mile Jedinak Antalyaspor",
+   "desc": "Jedinak with Antalya",
+   "cats": [
+    "2009 in association football",
+    "Mile Jedinak"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mile Jedinak"
+    ]
+   ],
+   "photoKey": "milejedinakantalyaspor",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "717 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 819,
+     "quality": null,
+     "lum": 71,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 178
+    },
+    "face": {
+     "x": 0.35280412435531616,
+     "y": 0.1898123174905777,
+     "w": 0.3561321496963501,
+     "h": 0.23644424974918365,
+     "conf": 0.919369101524353
+    },
+    "crop": {
+     "x": 0.1431,
+     "y": 0,
+     "s": 0.8479,
+     "side": 608,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mile Jedinak-Australia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mile_Jedinak-Australia.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Mile_Jedinak-Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Mile_Jedinak-Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2010-10-09",
+   "object": "Mile Jedinak-Australia",
+   "desc": "Mile Jedinak representing the Australian national football team against Paraguay at the Sydney Football Stadium.",
+   "cats": [
+    "Association football balls on grass",
+    "Men with association football balls",
+    "Mile Jedinak",
+    "Number 15 on sportswear"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mile Jedinak"
+    ]
+   ],
+   "photoKey": "milejedinakaustralia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "489 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Mile Jedinak 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mile_Jedinak_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Mile_Jedinak_2014.jpg/500px-Mile_Jedinak_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 866,
+    "original": false
+   },
+   "original": {
+    "w": 1493,
+    "h": 2586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Mile_Jedinak_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2014-02-02 17:25:32",
+   "object": "Mile Jedinak 2014",
+   "desc": "Mile Jedinak playing for Crystal Palace",
+   "cats": [
+    "Arsenal v Crystal Palace, 2 February 2014",
+    "Mile Jedinak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mile Jedinak"
+    ]
+   ],
+   "photoKey": "milejedinak2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mile Jedinak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1493 x 2586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 4,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.035,
+     "sharp": 263,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.44250980019569397,
+     "y": 0.0765986293554306,
+     "w": 0.16091832518577576,
+     "h": 0.0928945541381836,
+     "conf": 0.7895591259002686
+    },
+    "crop": {
+     "x": 0.3257,
+     "y": 0.0008,
+     "s": 0.3831,
+     "side": 572,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Mile Jedinak.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mile_Jedinak.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mile_Jedinak.jpg/500px-Mile_Jedinak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 534,
+    "original": false
+   },
+   "original": {
+    "w": 937,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Mile_Jedinak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "1 November 2008, 06:14:33 (according to ",
+   "object": "Mile Jedinak",
+   "desc": "Mile Jedinak playing for the Central Coast Mariners against Sydney FC in round 10 of the 08/09 A-League",
+   "cats": [
+    "Mile Jedinak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mile Jedinak"
+    ]
+   ],
+   "photoKey": "milejedinak",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mile Jedinak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "937 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 57,
+     "roll": 36,
+     "eyes": 2,
+     "noseOffset": 0.347,
+     "sharp": 100,
+     "quality": null,
+     "lum": 139,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.7106205224990845,
+     "y": 0.12301168590784073,
+     "w": 0.08612579107284546,
+     "h": 0.08063528686761856,
+     "conf": 0.7479016184806824
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Mile Jedinak WC 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mile_Jedinak_WC_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mile_Jedinak_WC_2018.jpg/500px-Mile_Jedinak_WC_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 984,
+    "original": false
+   },
+   "original": {
+    "w": 634,
+    "h": 1248,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Mile_Jedinak_WC_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Александр Вепрёв",
+   "date": "2018-06-26",
+   "object": "Mile Jedinak WC 2018",
+   "desc": "26 июня 2018 года сборная Перу выиграла у сборной Австралии со счётом 2:0, на ЧМ-2018 на стадионе Фишт.",
+   "cats": [
+    "2018 FIFA World Cup Match 38, Australia v Peru",
+    "Mile Jedinak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mile Jedinak"
+    ]
+   ],
+   "photoKey": "milejedinakwc2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mile Jedinak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "634 x 1248: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 58,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.585,
+     "sharp": 51,
+     "quality": null,
+     "lum": 119,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 81
+    },
+    "face": {
+     "x": 0.4685260057449341,
+     "y": 0.08428078889846802,
+     "w": 0.16129273176193237,
+     "h": 0.08197781443595886,
+     "conf": 0.8786463737487793
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:19:32.228Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:13:39.892Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Mile Jedinak Antalyaspor.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q321330 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T22:09:08.950Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:28.516Z"
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "id": "Q27037962",
+ "name": "Cucho Hernández",
+ "era": "playing now",
+ "rank": 4910,
+ "category": "Cucho Hernández",
+ "categoriesOnRecord": [
+  "Cucho Hernández"
+ ],
+ "p18": [
+  "Cucho Hernández, Colombia NT presidential send-off, Jun 2026.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cucho Hernández"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Lucas Zelarayán.jpg",
+   "another player's last name",
+   "lucas"
+  ],
+  [
+   "Mohamed Farsi, Steven Moreira, Cucho Hernandez.jpg",
+   "another player's last name",
+   "mohamed"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cucho Hernández, Colombia NT presidential send-off, Jun 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cucho_Hern%C3%A1ndez,_Colombia_NT_presidential_send-off,_Jun_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Cucho_Hern%C3%A1ndez%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg/500px-Cucho_Hern%C3%A1ndez%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 698,
+    "original": false
+   },
+   "original": {
+    "w": 1037,
+    "h": 1447,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Cucho_Hern%C3%A1ndez%2C_Colombia_NT_presidential_send-off%2C_Jun_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fotografía oficial de la Presidencia de Colombia",
+   "date": "2026-06-04",
+   "object": "Cucho Hernández, Colombia NT presidential send-off, Jun 2026",
+   "desc": "Cucho Hernández , Colombian footballer, during the presidential farewell of the Colombia national football team, prior to their trip for the 2026 FIFA World Cup .",
+   "cats": [
+    "2026 FIFA World Cup presidential send-off of Colombia national football team",
+    "Cucho Hernández"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Cucho Hernández"
+    ]
+   ],
+   "photoKey": "cuchohernandezcolombiantpresidentialsendoffjun2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1037 x 1447: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.126,
+     "sharp": 1292,
+     "quality": null,
+     "lum": 56,
+     "faceShare": 0.537,
+     "pitch": -16,
+     "faces": 1,
+     "facePx": 269
+    },
+    "face": {
+     "x": 0.17863449454307556,
+     "y": 0.2067219465970993,
+     "w": 0.5370703935623169,
+     "h": 0.38481777906417847,
+     "conf": 0.8117548227310181
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1037,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Cucho Hernandez (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cucho_Hernandez_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cucho_Hernandez_%28cropped%29.jpg/500px-Cucho_Hernandez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 632,
+    "original": false
+   },
+   "original": {
+    "w": 948,
+    "h": 1199,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cucho_Hernandez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hayden Schiff",
+   "date": "2023-05-20 18:30:27",
+   "object": "Cucho Hernandez (cropped)",
+   "desc": "FC Cincinnati vs Columbus Crew at TQL Stadium on May 20, 2023. CIN won 3-2.",
+   "cats": [
+    "Cucho Hernández",
+    "FC Cincinnati vs. Columbus Crew, 2023-05-20"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cucho Hernández"
+    ]
+   ],
+   "photoKey": "cuchohernandez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cucho Hernández\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "948 x 1199: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 222,
+     "quality": null,
+     "lum": 86,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 189
+    },
+    "face": {
+     "x": 0.37666288018226624,
+     "y": 0.20131541788578033,
+     "w": 0.37813255190849304,
+     "h": 0.29915136098861694,
+     "conf": 0.833209216594696
+    },
+    "crop": {
+     "x": 0.0535,
+     "y": 0,
+     "s": 0.9003,
+     "side": 853,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Hernandez Cucho Columbus Crew Meet the Team 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hernandez_Cucho_Columbus_Crew_Meet_the_Team_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hernandez_Cucho_Columbus_Crew_Meet_the_Team_2022.jpg/500px-Hernandez_Cucho_Columbus_Crew_Meet_the_Team_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 634,
+    "original": false
+   },
+   "original": {
+    "w": 2605,
+    "h": 3305,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Hernandez_Cucho_Columbus_Crew_Meet_the_Team_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jay eyem",
+   "date": "2022-07-24 16:08:24",
+   "object": "Hernandez Cucho Columbus Crew Meet the Team 2022",
+   "desc": "Picture of Cucho Hernandez at a Columbus Crew Meet the Team event in 2022.",
+   "cats": [
+    "Cucho Hernández"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cucho Hernández"
+    ]
+   ],
+   "photoKey": "hernandezcuchocolumbuscrewmeettheteam2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cucho Hernández\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2605 x 3305: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 1641,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 155
+    },
+    "face": {
+     "x": 0.2751464545726776,
+     "y": 0.24233117699623108,
+     "w": 0.3102410137653351,
+     "h": 0.24465709924697876,
+     "conf": 0.9581977128982544
+    },
+    "crop": {
+     "x": 0.0644,
+     "y": 0.043,
+     "s": 0.7387,
+     "side": 1924,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 92,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:50:18.030Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:28:05.471Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 3,
+  "clean": 2,
+  "best": "Hernandez Cucho Columbus Crew Meet the Team 2022.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:49.748Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27037962 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:54:56.284Z"
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "id": "Q18336397",
+ "name": "Dominic Solanke",
+ "era": "playing now",
+ "rank": 2521,
+ "category": "Dominic Solanke",
+ "categoriesOnRecord": [
+  "Dominic Solanke"
+ ],
+ "p18": [
+  "Dominic Solanke YouTube 2024.png"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "art, by its name": 2,
+  "file name: a joining word": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dominic Solanke"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Bournemouth v West Ham 2023.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "WWFC and Bournemouth AFC players lining up.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chelsea 2 Manchester City 1 (5-2 Agg).jpg",
+   "its text names another player",
+   "\"ola aina\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dominic Solanke YouTube 2024.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Solanke_YouTube_2024.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dominic_Solanke_YouTube_2024.png/500px-Dominic_Solanke_YouTube_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 788,
+    "original": false
+   },
+   "original": {
+    "w": 683,
+    "h": 1077,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Dominic_Solanke_YouTube_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2024-02-29",
+   "object": "Dominic Solanke YouTube 2024",
+   "desc": "Dominic Solanke in 2024",
+   "cats": [
+    "Dominic Solanke"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Dominic Solanke"
+    ]
+   ],
+   "photoKey": "dominicsolankeyoutube2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "683 x 1077: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.171,
+     "sharp": 350,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.6,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 300
+    },
+    "face": {
+     "x": 0.13424664735794067,
+     "y": 0.258498877286911,
+     "w": 0.6004013419151306,
+     "h": 0.3809746205806732,
+     "conf": 0.7015904188156128
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0843,
+     "s": 1,
+     "side": 683,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Dominic Solanke 2019.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Solanke_2019.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dominic_Solanke_2019.png/500px-Dominic_Solanke_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 612,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 896,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Dominic_Solanke_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2019-01-04",
+   "object": "Dominic Solanke 2019",
+   "desc": "Dominic Solanke in 2019",
+   "cats": [
+    "Dominic Solanke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dominic Solanke"
+    ]
+   ],
+   "photoKey": "dominicsolanke2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dominic Solanke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "732 x 896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.148,
+     "sharp": 285,
+     "quality": null,
+     "lum": 31,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.2800767421722412,
+     "y": 0.24727220833301544,
+     "w": 0.3494798541069031,
+     "h": 0.28551536798477173,
+     "conf": 0.8619274497032166
+    },
+    "crop": {
+     "x": 0.0855,
+     "y": 0.0144,
+     "s": 0.8321,
+     "side": 609,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Dominic Solanke v Maribor 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dominic_Solanke_v_Maribor_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Dominic_Solanke_v_Maribor_2014.jpg/500px-Dominic_Solanke_v_Maribor_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 776,
+    "original": false
+   },
+   "original": {
+    "w": 1666,
+    "h": 2585,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Dominic_Solanke_v_Maribor_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-10-21 20:24",
+   "object": "Dominic Solanke v Maribor 2014",
+   "desc": "Chelsea 6 Maribor 0 Champions League",
+   "cats": [
+    "Chelsea v Maribor, 21 October 2014",
+    "Dominic Solanke",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dominic Solanke"
+    ]
+   ],
+   "photoKey": "dominicsolankevmaribor2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dominic Solanke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1666 x 2585: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.472,
+     "sharp": 47,
+     "quality": null,
+     "lum": 108,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.6813951730728149,
+     "y": 0.0651446282863617,
+     "w": 0.12740349769592285,
+     "h": 0.08209843933582306,
+     "conf": 0.8864554166793823
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T18:21:32.096Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:25:07.793Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "Dominic Solanke YouTube 2024.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dominic solanke\" filetype:bitmap filew:>499"
+  ],
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's whole name": 1,
+   "art, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 12
+  },
+  "added": 0,
+  "at": "2026-12-04T05:52:26.235Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:05.024Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 21,
+  "removed": {
+   "already in his lists": 7,
+   "art, by its name": 2,
+   "also in another person's category": 10,
+   "face: profile: not facing the camera": 1,
+   "face: more than one face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:36:40.505Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:25:45.489Z"
+ }
+}

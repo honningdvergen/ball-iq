@@ -1,0 +1,266 @@
+{
+ "id": "Q194311",
+ "name": "Javier Aguirre",
+ "era": "everyone else",
+ "rank": 1072,
+ "category": "Javier Aguirre Onaindía",
+ "categoriesOnRecord": [
+  "Javier Aguirre Onaindía"
+ ],
+ "p18": [
+  "Javier Aguirre in Moscow.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Javier Aguirre Onaindía"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Javier Aguirre in Moscow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Aguirre_in_Moscow.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Javier_Aguirre_in_Moscow.jpg/500px-Javier_Aguirre_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 409,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 491,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Javier_Aguirre_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2007-10-25",
+   "object": "Javier Aguirre in Moscow",
+   "desc": "Javier Aguirre",
+   "cats": [
+    "Javier Aguirre Onaindía"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Javier Aguirre Onaindía"
+    ]
+   ],
+   "photoKey": "javieraguirreinmoscow",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "600 x 491: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.036,
+     "sharp": 1423,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 144
+    },
+    "face": {
+     "x": 0.3167831301689148,
+     "y": 0.18558135628700256,
+     "w": 0.2878917455673218,
+     "h": 0.3519224226474762,
+     "conf": 0.8796897530555725
+    },
+    "crop": {
+     "x": 0.1061,
+     "y": 0,
+     "s": 0.6855,
+     "side": 411,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Wiki javier aguirre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wiki_javier_aguirre.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wiki_javier_aguirre.jpg/500px-Wiki_javier_aguirre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 3543,
+    "h": 2835,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Wiki_javier_aguirre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Juancamartos",
+   "date": "2013-12-08 20:23:15",
+   "object": "Wiki javier aguirre",
+   "desc": "Real Jaén RCD Espanyol (8-12-2013)",
+   "cats": [
+    "Javier Aguirre Onaindía"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Aguirre Onaindía"
+    ]
+   ],
+   "photoKey": "wikijavieraguirre",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Aguirre Onaindía\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3543 x 2835: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.152,
+     "sharp": 2000,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.2304086834192276,
+     "y": 0.22734051942825317,
+     "w": 0.289337694644928,
+     "h": 0.3616531491279602,
+     "conf": 0.9430938959121704
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.6889,
+     "side": 2441,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:12:18.047Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:03:09.789Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 0,
+  "best": "Javier Aguirre in Moscow.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q194311 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:59:10.851Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"javier aguirre\" filetype:bitmap filew:>499",
+   "\"javier aguirre onaindia\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 3,
+   "file name: a joining word": 2,
+   "file name: another player's whole name": 2,
+   "outside his category: his whole name not in its file name or title": 6,
+   "licence or author": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:14:43.108Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:53.249Z"
+ }
+}

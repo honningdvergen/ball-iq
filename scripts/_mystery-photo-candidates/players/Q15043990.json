@@ -1,0 +1,262 @@
+{
+ "id": "Q15043990",
+ "name": "Przemysław Frankowski",
+ "era": "playing now",
+ "rank": 4588,
+ "category": "Przemysław Frankowski",
+ "categoriesOnRecord": [
+  "Przemysław Frankowski"
+ ],
+ "p18": [
+  "Przemysław Frankowski ASSE rcl 2425 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Przemysław Frankowski"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Lens - Reims (12-05-2023) 43.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 46.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 35.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 36.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 73.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Przemysław Frankowski ASSE rcl 2425 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Przemys%C5%82aw_Frankowski_ASSE_rcl_2425_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Przemys%C5%82aw_Frankowski_ASSE_rcl_2425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 426,
+    "h": 602,
+    "original": true
+   },
+   "original": {
+    "w": 426,
+    "h": 602,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Przemys%C5%82aw_Frankowski_ASSE_rcl_2425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Paté kroute",
+   "date": "2024-10-19",
+   "object": "Przemysław Frankowski ASSE rcl 2425 (cropped)",
+   "desc": "Frankowski ASSE rcl 2425",
+   "cats": [
+    "AS Saint-Étienne v RC Lens, 19 October 2024",
+    "Przemysław Frankowski"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Przemysław Frankowski"
+    ]
+   ],
+   "photoKey": "przemyslawfrankowskiassercl2425",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "426 x 602: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Przemysław Frankowski ASSE rcl 2425.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Przemys%C5%82aw_Frankowski_ASSE_rcl_2425.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Przemys%C5%82aw_Frankowski_ASSE_rcl_2425.jpg/500px-Przemys%C5%82aw_Frankowski_ASSE_rcl_2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 840,
+    "original": false
+   },
+   "original": {
+    "w": 798,
+    "h": 1340,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Przemys%C5%82aw_Frankowski_ASSE_rcl_2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Paté kroute",
+   "date": "2024-10-19",
+   "object": "Przemysław Frankowski ASSE rcl 2425",
+   "desc": "Frankowski ASSE rcl 2425",
+   "cats": [
+    "AS Saint-Étienne v RC Lens, 19 October 2024",
+    "Przemysław Frankowski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Przemysław Frankowski"
+    ]
+   ],
+   "photoKey": "przemyslawfrankowskiassercl2425",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Przemysław Frankowski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "798 x 1340: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.284,
+     "sharp": 160,
+     "quality": null,
+     "lum": 115,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.46403780579566956,
+     "y": 0.15986324846744537,
+     "w": 0.18493232131004333,
+     "h": 0.11007092893123627,
+     "conf": 0.9120576977729797
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:30:08.478Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:26:59.434Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"przemyslaw frankowski\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "outside his category: no football word in its categories or text": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:01:48.389Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:32.255Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 7,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:16:38.281Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15043990 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T23:14:31.305Z"
+ }
+}

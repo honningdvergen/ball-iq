@@ -1,0 +1,233 @@
+{
+ "id": "Q56282611",
+ "name": "Youssouf Fofana",
+ "era": "playing now",
+ "rank": 2678,
+ "category": "Youssouf Fofana (footballer, born 1999)",
+ "categoriesOnRecord": [
+  "Youssouf Fofana (footballer, born 1999)"
+ ],
+ "p18": [
+  "Youssouf Fofana (footballer, born 1999) (cropped).jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Youssouf Fofana (footballer, born 1999)"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "doubts": [
+  [
+   "Youssouf Fofana (footballer, born 1999) (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Youssouf Fofana (footballer, born 1999).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-9.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-23.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-44.jpg",
+   "depicts: also in a category of another player (\"Chris Richards (soccer player)\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Milan Cagliari 2025 - Fofana.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milan_Cagliari_2025_-_Fofana.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Milan_Cagliari_2025_-_Fofana.jpg/500px-Milan_Cagliari_2025_-_Fofana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 547,
+    "original": false
+   },
+   "original": {
+    "w": 908,
+    "h": 993,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Milan_Cagliari_2025_-_Fofana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Saggittarius A",
+   "date": "2025-01-11 21:31:35",
+   "object": "Milan Cagliari 2025 - Fofana",
+   "desc": "Youssouf Fofana durante la partita Milan - Cagliari nella stagione 2024-25.",
+   "cats": [
+    "Youssouf Fofana (footballer, born 1999)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Youssouf Fofana (footballer, born 1999)"
+    ]
+   ],
+   "photoKey": "milancagliari2025fofana",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Youssouf Fofana (footballer, born 1999)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "908 x 993: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 48,
+     "quality": null,
+     "lum": 88,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 33
+    },
+    "face": {
+     "x": 0.4572867155075073,
+     "y": 0.1401750147342682,
+     "w": 0.0658184289932251,
+     "h": 0.06017331779003143,
+     "conf": 0.8132265210151672
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:25:24.392Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:18:03.824Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"youssouf fofana\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T06:52:30.350Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:41:57.909Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "playing now, and not dated 2020 or later": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:37:28.245Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 3,
+   "also in another person's category": 3,
+   "description: another player's last name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:52:17.861Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56282611 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "it depicts another player too": 1,
+   "description: another player's last name": 2,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:07:38.175Z"
+ }
+}

@@ -1,0 +1,582 @@
+{
+ "id": "Q2092409",
+ "name": "Juan Fernando Quintero",
+ "era": "playing now",
+ "rank": 1711,
+ "category": "Juan Fernando Quintero",
+ "categoriesOnRecord": [
+  "Juan Fernando Quintero"
+ ],
+ "p18": [
+  "Juan Quintero (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 7,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juan Fernando Quintero"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Colombia and Ivory Coast match at the FIFA World Cup 2014-06-19 (16).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 15.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Entrainement SRFC Dinan 20150902 - Joueurs (1).JPG",
+   "description: another player's last name",
+   "moreira"
+  ],
+  [
+   "Quintero 2018.png",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (1) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_(1)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29_%28cropped%29.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 756,
+    "original": false
+   },
+   "original": {
+    "w": 607,
+    "h": 918,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 17:04:13",
+   "object": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (1) (cropped)",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Juan Fernando Quintero .",
+   "cats": [
+    "Juan Fernando Quintero",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Fernando Quintero"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902juanfernandoquintero1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Fernando Quintero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "607 x 918: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.672,
+     "sharp": 396,
+     "quality": null,
+     "lum": 137,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 193
+    },
+    "face": {
+     "x": 0.08193245530128479,
+     "y": 0.21730802953243256,
+     "w": 0.38545340299606323,
+     "h": 0.2548931837081909,
+     "conf": 0.8026787638664246
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (1).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_(1).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 1943,
+    "h": 2772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 17:04:13",
+   "object": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (1)",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Juan Fernando Quintero .",
+   "cats": [
+    "Juan Fernando Quintero",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Fernando Quintero"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902juanfernandoquintero1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Fernando Quintero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1943 x 2772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 434,
+     "quality": null,
+     "lum": 114,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.3502817749977112,
+     "y": 0.17205455899238586,
+     "w": 0.13576769828796387,
+     "h": 0.09521722793579102,
+     "conf": 0.8070383667945862
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%282%29.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 545,
+    "original": false
+   },
+   "original": {
+    "w": 2141,
+    "h": 2334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 17:05:36",
+   "object": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (2)",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Juan Fernando Quintero .",
+   "cats": [
+    "Juan Fernando Quintero",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Fernando Quintero"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902juanfernandoquintero2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Fernando Quintero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2141 x 2334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": -22,
+     "eyes": 2,
+     "noseOffset": 0.392,
+     "sharp": 42,
+     "quality": null,
+     "lum": 89,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.2354225069284439,
+     "y": 0.15906429290771484,
+     "w": 0.095207080245018,
+     "h": 0.08736298978328705,
+     "conf": 0.8143579363822937
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (3).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_(3).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%283%29.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 1848,
+    "h": 2346,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 17:55:05",
+   "object": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (3)",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Juan Fernando Quintero signe des autographes.",
+   "cats": [
+    "Juan Fernando Quintero",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Fernando Quintero"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902juanfernandoquintero3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Fernando Quintero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1848 x 2346: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Juan Quintero (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Quintero_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Juan_Quintero_%28cropped%29.jpg/500px-Juan_Quintero_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Juan_Quintero_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "RamosFils2Chèvre",
+   "date": "2016-03-16 18:21:55",
+   "object": "Juan Quintero (cropped)",
+   "desc": "Photo du joueur de balle au pied colombien, Juan Quintero, prise le 16 mars 2016 après un entraînement du Stade Rennais à la Piverdière.",
+   "cats": [
+    "2015-2016 season of Stade rennais FC",
+    "Centre d'entraînement Henri-Guérin",
+    "Juan Fernando Quintero"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "juanquintero",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 1192,
+     "quality": null,
+     "lum": 150,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 330
+    },
+    "face": {
+     "x": 0.18460260331630707,
+     "y": 0.2685335874557495,
+     "w": 0.6594842076301575,
+     "h": 0.49438899755477905,
+     "conf": 0.8004301190376282
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Juan Quintero Piverdière 16 mars 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juan_Quintero_Piverdi%C3%A8re_16_mars_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Juan_Quintero_Piverdi%C3%A8re_16_mars_2016.jpg/500px-Juan_Quintero_Piverdi%C3%A8re_16_mars_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 769,
+    "original": false
+   },
+   "original": {
+    "w": 1124,
+    "h": 1728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Juan_Quintero_Piverdi%C3%A8re_16_mars_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "RamosFils2Chèvre",
+   "date": "2016-03-16 18:21:55",
+   "object": "Juan Quintero Piverdière 16 mars 2016",
+   "desc": "Photo du joueur de balle au pied colombien, Juan Quintero, prise le 16 mars 2016 après un entraînement du Stade Rennais à la Piverdière.",
+   "cats": [
+    "2015-2016 season of Stade rennais FC",
+    "Centre d'entraînement Henri-Guérin",
+    "Juan Fernando Quintero"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "juanquinteropiverdiere16mars2016",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1124 x 1728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.028,
+     "sharp": 1716,
+     "quality": null,
+     "lum": 168,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 170
+    },
+    "face": {
+     "x": 0.5610079765319824,
+     "y": 0.3195861876010895,
+     "w": 0.3397475481033325,
+     "h": 0.22089865803718567,
+     "conf": 0.931685745716095
+    },
+    "crop": {
+     "x": 0.1911,
+     "y": 0.1393,
+     "s": 0.8089,
+     "side": 909,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:43:42.838Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2092409 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T22:39:46.018Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:33:38.310Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Juan Quintero Piverdière 16 mars 2016.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"juan fernando quintero\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T01:58:44.606Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:05.078Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 11,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:14:34.166Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:38:09.166Z"
+ }
+}

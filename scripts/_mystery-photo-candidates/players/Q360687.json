@@ -1,0 +1,784 @@
+{
+ "id": "Q360687",
+ "name": "Fernando Santos",
+ "era": "everyone else",
+ "rank": 1100,
+ "category": "Fernando Santos",
+ "categoriesOnRecord": [
+  "Fernando Santos"
+ ],
+ "p18": [
+  "Fernando Santos 20240116 1.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 12,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fernando Santos"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Ana Abrunhosa and Humberto Marques and Fernando Santos 2020.png",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ana Abrunhosa e Humberto Marques entregam a Medalha de Mérito Municipal de Óbidos a Fernando Santos (2020-01-11).png",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Fernando Manuel Fernandes da Costa Santos.jpg",
+   "another player's whole name",
+   "manuel fernandes"
+  ],
+  [
+   "Fernando Santos press conference before Iran match1 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match10 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match11 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match12 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match2 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match3 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match4 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match5 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match6 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match7 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match8 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Fernando Santos press conference before Iran match9 (Mehr, 2018).jpg",
+   "another player's last name",
+   "press"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fernando Santos 2020.png",
+   "description: another player's last name",
+   "marques"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fernando Santos 20240116 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Santos_20240116_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fernando_Santos_20240116_1.jpg/500px-Fernando_Santos_20240116_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 468,
+    "original": false
+   },
+   "original": {
+    "w": 2791,
+    "h": 2613,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Fernando_Santos_20240116_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2024-01-09 12:13",
+   "object": "Fernando Santos 20240116 1",
+   "desc": "Fernando Santos 20240119",
+   "cats": [
+    "Fernando Santos"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Fernando Santos"
+    ]
+   ],
+   "photoKey": "fernandosantos202401161",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2791 x 2613: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.108,
+     "sharp": 2932,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 174
+    },
+    "face": {
+     "x": 0.39177414774894714,
+     "y": 0.17313891649246216,
+     "w": 0.3475022614002228,
+     "h": 0.37125658988952637,
+     "conf": 0.7539501190185547
+    },
+    "crop": {
+     "x": 0.1232,
+     "y": 0,
+     "s": 0.8274,
+     "side": 2309,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 5
+   }
+  },
+  {
+   "order": 2,
+   "file": "Fernando Santos 2024 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Santos_2024_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fernando_Santos_2024_%28cropped%29.jpg/500px-Fernando_Santos_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 648,
+    "original": false
+   },
+   "original": {
+    "w": 2016,
+    "h": 2613,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fernando_Santos_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2024-01-09 12:13",
+   "object": "Fernando Santos 2024 (cropped)",
+   "desc": "Fernando Santos 20240119",
+   "cats": [
+    "Fernando Santos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Santos"
+    ]
+   ],
+   "photoKey": "fernandosantos2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2016 x 2613: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 8,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.093,
+     "sharp": 2320,
+     "quality": null,
+     "lum": 110,
+     "faceShare": 0.491,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 245
+    },
+    "face": {
+     "x": 0.30786192417144775,
+     "y": 0.1744757890701294,
+     "w": 0.4906975030899048,
+     "h": 0.3786596655845642,
+     "conf": 0.8125044703483582
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2016,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Fernando Santos 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Santos_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Fernando_Santos_2018_%28cropped%29.jpg/500px-Fernando_Santos_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1081,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Fernando_Santos_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-15 22:21:13",
+   "object": "Fernando Santos 2018 (cropped)",
+   "desc": "Хет-трик Роналду приносит Португалии ничью в пиренейском дерби",
+   "cats": [
+    "2018 FIFA World Cup Match 4, Portugal v Spain",
+    "Fernando Santos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Santos"
+    ]
+   ],
+   "photoKey": "fernandosantos2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "800 x 1081: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.209,
+     "sharp": 1852,
+     "quality": null,
+     "lum": 86,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 284
+    },
+    "face": {
+     "x": 0.13415904343128204,
+     "y": 0.18982599675655365,
+     "w": 0.5671476125717163,
+     "h": 0.41947364807128906,
+     "conf": 0.8814594149589539
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Fernando Santos 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Santos_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Fernando_Santos_2024.jpg/500px-Fernando_Santos_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 468,
+    "original": false
+   },
+   "original": {
+    "w": 2791,
+    "h": 2613,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Fernando_Santos_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2024-01-09 12:13",
+   "object": "Fernando Santos 2024",
+   "desc": "Fernando Santos 20240119",
+   "cats": [
+    "Fernando Santos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Santos"
+    ]
+   ],
+   "photoKey": "fernandosantos2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2791 x 2613: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.101,
+     "sharp": 2907,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 173
+    },
+    "face": {
+     "x": 0.39187946915626526,
+     "y": 0.17544983327388763,
+     "w": 0.3464811146259308,
+     "h": 0.37016814947128296,
+     "conf": 0.7687215209007263
+    },
+    "crop": {
+     "x": 0.1262,
+     "y": 0,
+     "s": 0.825,
+     "side": 2302,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 4
+   }
+  },
+  {
+   "order": 5,
+   "file": "20150616 - Portugal - Italie - Genève - Fernando Santos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Fernando_Santos.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Fernando_Santos.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Fernando_Santos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3530,
+    "h": 3530,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Fernando_Santos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 21:35:29",
+   "object": "20150616 - Portugal - Italie - Genève - Fernando Santos",
+   "desc": "20150616 - Portugal - Italie - Genève - Fernando Santos",
+   "cats": [
+    "Fernando Santos",
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Santos"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegenevefernandosantos",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3530 x 3530: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -9,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.083,
+     "sharp": 855,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.523,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 262
+    },
+    "face": {
+     "x": 0.21099962294101715,
+     "y": 0.268867552280426,
+     "w": 0.5232786536216736,
+     "h": 0.5233644247055054,
+     "conf": 0.8069971799850464
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3530,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 71,
+    "rank": 2
+   }
+  },
+  {
+   "order": 6,
+   "file": "Raków-Górnik (4) (Fernando Santos).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rak%C3%B3w-G%C3%B3rnik_(4)_(Fernando_Santos).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Rak%C3%B3w-G%C3%B3rnik_%284%29_%28Fernando_Santos%29.jpg/500px-Rak%C3%B3w-G%C3%B3rnik_%284%29_%28Fernando_Santos%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 524,
+    "h": 744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Rak%C3%B3w-G%C3%B3rnik_%284%29_%28Fernando_Santos%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Monisiolek",
+   "date": "2023-02-18",
+   "object": "Raków-Górnik (4) (Fernando Santos)",
+   "desc": "Mecz Ekstraklasy Raków Częstochowa - Górnik Zabrze (2:0).",
+   "cats": [
+    "Fernando Santos",
+    "Raków Częstochowa vs Górnik Zabrze, 18 February, 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Santos"
+    ]
+   ],
+   "photoKey": "rakowgornik4fernandosantos",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "524 x 744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.14,
+     "sharp": 191,
+     "quality": null,
+     "lum": 138,
+     "faceShare": 0.543,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 271
+    },
+    "face": {
+     "x": 0.11541032791137695,
+     "y": 0.21615564823150635,
+     "w": 0.5426226854324341,
+     "h": 0.38214588165283203,
+     "conf": 0.8973953127861023
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0073,
+     "s": 1,
+     "side": 524,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 3
+   }
+  },
+  {
+   "order": 7,
+   "file": "Fernando Santos 20240119 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Santos_20240119_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Fernando_Santos_20240119_2.jpg/500px-Fernando_Santos_20240119_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 787,
+    "original": false
+   },
+   "original": {
+    "w": 1308,
+    "h": 2058,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Fernando_Santos_20240119_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2024-01-16 20:26",
+   "object": "Fernando Santos 20240119 2",
+   "desc": "Fernando Santos 20240119",
+   "cats": [
+    "Fernando Santos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Santos"
+    ]
+   ],
+   "photoKey": "fernandosantos202401192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1308 x 2058: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Fernando Santos 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Santos_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Fernando_Santos_2018.jpg/500px-Fernando_Santos_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 838,
+    "h": 1224,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Fernando_Santos_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-06-15 22:21:13",
+   "object": "Fernando Santos 2018",
+   "desc": "Хет-трик Роналду приносит Португалии ничью в пиренейском дерби",
+   "cats": [
+    "2018 FIFA World Cup Match 4, Portugal v Spain",
+    "Fernando Santos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Santos"
+    ]
+   ],
+   "photoKey": "fernandosantos2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "838 x 1224: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.194,
+     "sharp": 2013,
+     "quality": null,
+     "lum": 82,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 276
+    },
+    "face": {
+     "x": 0.12860630452632904,
+     "y": 0.1842181384563446,
+     "w": 0.5512648224830627,
+     "h": 0.3775452673435211,
+     "conf": 0.6407898664474487
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T16:13:58.162Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:06:22.068Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 5,
+  "clean": 3,
+  "best": "Fernando Santos 2024 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q360687 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "no date, or a date outside his playing years": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T22:01:25.821Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:58.624Z"
+ }
+}

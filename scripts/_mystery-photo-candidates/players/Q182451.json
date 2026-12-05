@@ -1,0 +1,279 @@
+{
+ "id": "Q182451",
+ "name": "Alberto Gilardino",
+ "era": "stopped in 2015 or later",
+ "rank": 281,
+ "category": "Alberto Gilardino",
+ "categoriesOnRecord": [
+  "Alberto Gilardino"
+ ],
+ "p18": [
+  "Alberto Gilardino.jpg"
+ ],
+ "removed": {
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 2,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alberto Gilardino"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Frosinone Calcio - Benito Stirpe - vs Genoa 14 5 2023 - ANT 6619 gilardino panchina (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Frosinone Calcio - Benito Stirpe - vs Genoa 14 5 2023 - ANT 6619 gilardino panchina.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mexico 1 x 2 Italy, Confederations Cup 2013 (1) - Balotelli & Gilardino (edited).jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gilardino Lazio Fiorentina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilardino_Lazio_Fiorentina.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gilardino_Lazio_Fiorentina.jpg/500px-Gilardino_Lazio_Fiorentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 930,
+    "original": false
+   },
+   "original": {
+    "w": 656,
+    "h": 1220,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Gilardino_Lazio_Fiorentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrew",
+   "date": "2008-09-24",
+   "object": "Gilardino Lazio Fiorentina",
+   "desc": "Alberto Gilardino against S.S. Lazio",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Alberto Gilardino",
+    "SS Lazio v ACF Fiorentina, 24 September 2008"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alberto Gilardino"
+    ]
+   ],
+   "photoKey": "gilardinolaziofiorentina",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alberto Gilardino\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "656 x 1220: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.023,
+     "sharp": 139,
+     "quality": null,
+     "lum": 119,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.15242063999176025,
+     "y": 0.2479666918516159,
+     "w": 0.18215936422348022,
+     "h": 0.09794430434703827,
+     "conf": 0.6708549857139587
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Italy-Haiti 2-2, 2013-06-11 (01) - Alberto Gilardino (edited).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Italy-Haiti_2-2,_2013-06-11_(01)_-_Alberto_Gilardino_(edited).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Italy-Haiti_2-2%2C_2013-06-11_%2801%29_-_Alberto_Gilardino_%28edited%29.jpg/500px-Italy-Haiti_2-2%2C_2013-06-11_%2801%29_-_Alberto_Gilardino_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 780,
+    "h": 1069,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Italy-Haiti_2-2%2C_2013-06-11_%2801%29_-_Alberto_Gilardino_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Original: Fabio Rodrigues Pozzebom/ABr / Derivative work: Danyele",
+   "date": "Taken on 11 June 2013",
+   "object": "Italy-Haiti 2-2, 2013-06-11 (01) - Alberto Gilardino (edited)",
+   "desc": "Rio de Janeiro (Brazil), São Januário Stadium, June 11, 2013. Italy v Haiti, friendly: Italian forward and captain Alberto Gilardino.",
+   "cats": [
+    "Alberto Gilardino",
+    "Italy - Haiti, 11 Jun 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alberto Gilardino"
+    ]
+   ],
+   "photoKey": "italyhaiti222013061101albertogilardino",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alberto Gilardino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "780 x 1069: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.114,
+     "sharp": 68,
+     "quality": null,
+     "lum": 117,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.3643541932106018,
+     "y": 0.103753961622715,
+     "w": 0.11172264814376831,
+     "h": 0.08154665678739548,
+     "conf": 0.7183868885040283
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-02T20:32:00.679Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:03:44.901Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alberto gilardino\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-02T22:53:35.541Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-03T10:28:31.139Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his lists": 5,
+   "a scene, by its text": 1,
+   "dated outside his playing years ±1": 1,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:48:50.011Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q182451 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T21:19:06.514Z"
+ }
+}

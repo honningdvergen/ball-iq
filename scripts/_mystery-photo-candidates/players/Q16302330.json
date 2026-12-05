@@ -1,0 +1,1394 @@
+{
+ "id": "Q16302330",
+ "name": "Lucas Torreira",
+ "era": "playing now",
+ "rank": 1152,
+ "category": "Lucas Torreira",
+ "categoriesOnRecord": [
+  "Lucas Torreira"
+ ],
+ "p18": [
+  "Lucas Torreira Galatasaray 20261123 (1) (cropped).JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "not a picture": 11,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 6,
+  "its text names another player": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lucas Torreira"
+   ],
+   "files": 19,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lucas Torreira",
+    "Lucas Torreira in 2014"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lucas Torreira",
+    "Lucas Torreira in 2018"
+   ],
+   "files": 16,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Lucas Torreira",
+    "Lucas Torreira in 2022"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 49,
+ "someoneElse": [
+  [
+   "Abel Hernández, delantero del Palermo de la Serie A de Italia y Lucas Torreira, delantero del Pescara Calcio de Italia.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Lucas Torreira 2019.jpg",
+   "description: another player's last name",
+   "baku"
+  ],
+  [
+   "Lucas Torreira, militante del pescara.jpg",
+   "description: another player's last name",
+   "julio"
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7037-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7083-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7104-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7118-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7270-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7274-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7275-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7278-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lucas Torreira Galatasaray 20261123 (1) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(1)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Lucas_Torreira_Galatasaray_20261123_%281%29_%28cropped%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 579,
+    "original": false
+   },
+   "original": {
+    "w": 1965,
+    "h": 2275,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Lucas_Torreira_Galatasaray_20261123_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:00:36",
+   "object": "Lucas Torreira Galatasaray 20261123 (1) (cropped)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611231",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1965 x 2275: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 1695,
+     "quality": null,
+     "lum": 110,
+     "faceShare": 0.42,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.3267500698566437,
+     "y": 0.12596212327480316,
+     "w": 0.22807684540748596,
+     "h": 0.19696791470050812,
+     "conf": 0.7858460545539856
+    },
+    "crop": {
+     "x": 0.177,
+     "y": 0,
+     "s": 0.543,
+     "side": 1067,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Lucas Torreira Galatasaray 20261123 (2) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(2)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Lucas_Torreira_Galatasaray_20261123_%282%29_%28cropped%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%282%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 790,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Lucas_Torreira_Galatasaray_20261123_%282%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:00:37",
+   "object": "Lucas Torreira Galatasaray 20261123 (2) (cropped)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611232",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "615 x 790: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 1041,
+     "quality": null,
+     "lum": 152,
+     "pitch": 31,
+     "faces": 1,
+     "facePx": 345
+    },
+    "face": {
+     "x": 0.19809667766094208,
+     "y": 0.3356161117553711,
+     "w": 0.6908217668533325,
+     "h": 0.537913978099823,
+     "conf": 0.7254056334495544
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Lucas Torreira Galatasaray 20261123 (1).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(1).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Lucas_Torreira_Galatasaray_20261123_%281%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Lucas_Torreira_Galatasaray_20261123_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:00:36",
+   "object": "Lucas Torreira Galatasaray 20261123 (1)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611231",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Lucas Torreira Galatasaray 20261123 (10).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(10).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Lucas_Torreira_Galatasaray_20261123_%2810%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%2810%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Lucas_Torreira_Galatasaray_20261123_%2810%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:11:55",
+   "object": "Lucas Torreira Galatasaray 20261123 (10)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray2026112310",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.119,
+     "sharp": 108,
+     "quality": null,
+     "lum": 114,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 37
+    },
+    "face": {
+     "x": 0.4681418538093567,
+     "y": 0.4167163372039795,
+     "w": 0.07396066188812256,
+     "h": 0.049306511878967285,
+     "conf": 0.8280325531959534
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Lucas Torreira.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lucas_Torreira.jpg/500px-Lucas_Torreira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 986,
+    "original": false
+   },
+   "original": {
+    "w": 572,
+    "h": 1128,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Lucas_Torreira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-20 18:51:34",
+   "object": "Lucas Torreira",
+   "desc": "Лукас Торрейра",
+   "cats": [
+    "2018 FIFA World Cup Match 18, Uruguay v Saudi Arabia",
+    "Lucas Torreira in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lucas Torreira",
+     "Lucas Torreira in 2018"
+    ]
+   ],
+   "photoKey": "lucastorreira",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lucas Torreira > Lucas Torreira in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "572 x 1128: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.002,
+     "sharp": 461,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.421,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 98
+    },
+    "face": {
+     "x": 0.3829849660396576,
+     "y": 0.08899005502462387,
+     "w": 0.19565311074256897,
+     "h": 0.09921541064977646,
+     "conf": 0.7879306674003601
+    },
+    "crop": {
+     "x": 0.2462,
+     "y": 0.0081,
+     "s": 0.4658,
+     "side": 266,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 4
+   }
+  },
+  {
+   "order": 6,
+   "file": "El gran juvenil del Pescara..jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_gran_juvenil_del_Pescara..jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/El_gran_juvenil_del_Pescara..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 474,
+    "h": 474,
+    "original": true
+   },
+   "original": {
+    "w": 474,
+    "h": 474,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/El_gran_juvenil_del_Pescara..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Enzo Retamosa",
+   "date": "2014-07-27 17:46:04",
+   "object": "El gran juvenil del Pescara.",
+   "desc": "Lucas Torreira",
+   "cats": [
+    "Lucas Torreira in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Lucas Torreira",
+     "Lucas Torreira in 2014"
+    ]
+   ],
+   "photoKey": "elgranjuvenildelpescara",
+   "photoNumber": null,
+   "passed": [
+    "in \"Lucas Torreira > Lucas Torreira in 2014\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "474 x 474: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Lucas Torreira Galatasaray 20261123 (11).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(11).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lucas_Torreira_Galatasaray_20261123_%2811%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%2811%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Lucas_Torreira_Galatasaray_20261123_%2811%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:11:55",
+   "object": "Lucas Torreira Galatasaray 20261123 (11)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray2026112311",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Lucas Torreira Galatasaray 20261123 (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lucas_Torreira_Galatasaray_20261123_%282%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lucas_Torreira_Galatasaray_20261123_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:00:37",
+   "object": "Lucas Torreira Galatasaray 20261123 (2)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611232",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.06,
+     "sharp": 318,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.47017425298690796,
+     "y": 0.33767688274383545,
+     "w": 0.09784424304962158,
+     "h": 0.06521612405776978,
+     "conf": 0.8712044358253479
+    },
+    "crop": {
+     "x": 0.3966,
+     "y": 0.2845,
+     "s": 0.233,
+     "side": 1088,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 3
+   }
+  },
+  {
+   "order": 9,
+   "file": "Lucas Torreira Galatasaray 20261123 (3).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(3).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Lucas_Torreira_Galatasaray_20261123_%283%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lucas_Torreira_Galatasaray_20261123_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:00:38",
+   "object": "Lucas Torreira Galatasaray 20261123 (3)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611233",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 427,
+     "quality": null,
+     "lum": 107,
+     "faceShare": 0.42,
+     "pitch": 34,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.5437234044075012,
+     "y": 0.32569122314453125,
+     "w": 0.10972720384597778,
+     "h": 0.07314601540565491,
+     "conf": 0.8142833113670349
+    },
+    "crop": {
+     "x": 0.4699,
+     "y": 0.266,
+     "s": 0.2613,
+     "side": 1221,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 2
+   }
+  },
+  {
+   "order": 10,
+   "file": "Lucas Torreira Galatasaray 20261123 (4).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(4).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lucas_Torreira_Galatasaray_20261123_%284%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Lucas_Torreira_Galatasaray_20261123_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:03:25",
+   "object": "Lucas Torreira Galatasaray 20261123 (4)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611234",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 206,
+     "quality": null,
+     "lum": 98,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 42
+    },
+    "face": {
+     "x": 0.434612512588501,
+     "y": 0.41404157876968384,
+     "w": 0.08303147554397583,
+     "h": 0.05534815788269043,
+     "conf": 0.7766996622085571
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Lucas Torreira Galatasaray 20261123 (5).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(5).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Lucas_Torreira_Galatasaray_20261123_%285%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lucas_Torreira_Galatasaray_20261123_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:03:26",
+   "object": "Lucas Torreira Galatasaray 20261123 (5)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611235",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 141,
+     "quality": null,
+     "lum": 95,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.390131413936615,
+     "y": 0.4057953655719757,
+     "w": 0.07775920629501343,
+     "h": 0.051852136850357056,
+     "conf": 0.7700823545455933
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Lucas Torreira Galatasaray 20261123 (6).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(6).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lucas_Torreira_Galatasaray_20261123_%286%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%286%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Lucas_Torreira_Galatasaray_20261123_%286%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:05:56",
+   "object": "Lucas Torreira Galatasaray 20261123 (6)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611236",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 53,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.526,
+     "sharp": 15,
+     "quality": null,
+     "lum": 115,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 37
+    },
+    "face": {
+     "x": 0.3372570872306824,
+     "y": 0.3143101632595062,
+     "w": 0.07370299100875854,
+     "h": 0.04908955097198486,
+     "conf": 0.647443950176239
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Lucas Torreira Galatasaray 20261123 (7).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(7).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Lucas_Torreira_Galatasaray_20261123_%287%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%287%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Lucas_Torreira_Galatasaray_20261123_%287%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:11:54",
+   "object": "Lucas Torreira Galatasaray 20261123 (7)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611237",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Lucas Torreira Galatasaray 20261123 (8).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(8).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Lucas_Torreira_Galatasaray_20261123_%288%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%288%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Lucas_Torreira_Galatasaray_20261123_%288%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:11:55",
+   "object": "Lucas Torreira Galatasaray 20261123 (8)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611238",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.147,
+     "sharp": 104,
+     "quality": null,
+     "lum": 112,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.5578509569168091,
+     "y": 0.393849641084671,
+     "w": 0.06969934701919556,
+     "h": 0.04648074507713318,
+     "conf": 0.7275933027267456
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Lucas Torreira Galatasaray 20261123 (9).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Torreira_Galatasaray_20261123_(9).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lucas_Torreira_Galatasaray_20261123_%289%29.JPG/500px-Lucas_Torreira_Galatasaray_20261123_%289%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4672,
+    "h": 7008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Lucas_Torreira_Galatasaray_20261123_%289%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-11-23 14:11:55",
+   "object": "Lucas Torreira Galatasaray 20261123 (9)",
+   "desc": "Lucas Torreira Galatasaray 20261123",
+   "cats": [
+    "Galatasaray SK press conference 20261123",
+    "Lucas Torreira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Torreira"
+    ]
+   ],
+   "photoKey": "lucastorreiragalatasaray202611239",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Torreira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4672 x 7008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.156,
+     "sharp": 69,
+     "quality": null,
+     "lum": 113,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 33
+    },
+    "face": {
+     "x": 0.5015766620635986,
+     "y": 0.3993900716304779,
+     "w": 0.06593942642211914,
+     "h": 0.043912529945373535,
+     "conf": 0.6992294192314148
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Preseleccionado Uruguay Sub 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Preseleccionado_Uruguay_Sub_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Preseleccionado_Uruguay_Sub_17.jpg/500px-Preseleccionado_Uruguay_Sub_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 692,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Preseleccionado_Uruguay_Sub_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Enzo Retamosa",
+   "date": "2014-07-28 14:49:37",
+   "object": "Preseleccionado Uruguay Sub 17",
+   "desc": "Preseleccionado Uruguay Sub 17",
+   "cats": [
+    "Lucas Torreira"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "preseleccionadouruguaysub17",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "960 x 692: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Lucas Sebastian Torreira militante del Pescara.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Sebastian_Torreira_militante_del_Pescara.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lucas_Sebastian_Torreira_militante_del_Pescara.jpg/500px-Lucas_Sebastian_Torreira_militante_del_Pescara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 556,
+    "h": 417,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Lucas_Sebastian_Torreira_militante_del_Pescara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Enzo Retamosa",
+   "date": "2014-07-27 18:21:26",
+   "object": "Lucas Sebastian Torreira militante del Pescara",
+   "desc": "Italia",
+   "cats": [
+    "Lucas Torreira in 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lucassebastiantorreiramilitantedelpescara",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "556 x 417: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.247,
+     "sharp": 50,
+     "quality": null,
+     "lum": 143,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.5324889421463013,
+     "y": 0.1928897351026535,
+     "w": 0.07114231586456299,
+     "h": 0.09486289322376251,
+     "conf": 0.7657570838928223
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 15,
+ "at": "2026-12-04T16:16:08.355Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16302330 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 15
+  },
+  "added": 2,
+  "at": "2026-12-04T22:04:59.796Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:18:53.465Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 16,
+  "pass": 4,
+  "clean": 0,
+  "best": "Lucas Torreira Galatasaray 20261123 (1) (cropped).JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lucas torreira\" filetype:bitmap filew:>499"
+  ],
+  "found": 74,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "file name: another player's whole name": 1,
+   "file name: a joining word": 2,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 37,
+   "under 400 px, or very wide": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T01:19:51.150Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:15.086Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 49,
+  "removed": {
+   "already in his lists": 29,
+   "not a picture": 11,
+   "under 400 px, or very wide": 5,
+   "also in another person's category": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:58:25.855Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 10,
+  "removed": {
+   "his whole name is not in its file name": 8,
+   "playing now, and not dated 2020 or later": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:07.085Z"
+ }
+}

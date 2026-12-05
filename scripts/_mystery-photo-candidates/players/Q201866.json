@@ -1,0 +1,1862 @@
+{
+ "id": "Q201866",
+ "name": "Aleksandr Kerzhakov",
+ "era": "stopped in 2015 or later",
+ "rank": 329,
+ "category": "Aleksandr Kerzhakov",
+ "categoriesOnRecord": [
+  "Aleksandr Kerzhakov"
+ ],
+ "p18": [
+  "Kerzhakov 2017.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 14,
+  "his whole name is not in its name or description": 6,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aleksandr Kerzhakov"
+   ],
+   "files": 52,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 52,
+ "someoneElse": [
+  [
+   "Ioniță and Kerzhakov (at Russia-Moldova on 12.10.2014).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aleksandr Kerzhakov 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Kerzhakov_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Aleksandr_Kerzhakov_2017.jpg/500px-Aleksandr_Kerzhakov_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 740,
+    "h": 1036,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Aleksandr_Kerzhakov_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2017-03-19 21:22:33",
+   "object": "Aleksandr Kerzhakov 2017",
+   "desc": "19.03.2017. Россия, Санкт-Петербург, «Петровский», Большая арена. РОСГОССТРАХ-Чемпионат России 2016/17, 20-й тур, «Зенит» — «Арсенал».",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "aleksandrkerzhakov2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "740 x 1036: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 12,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.112,
+     "sharp": 1061,
+     "quality": null,
+     "lum": 126,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.4119710326194763,
+     "y": 0.2180691957473755,
+     "w": 0.21239978075027466,
+     "h": 0.1516880989074707,
+     "conf": 0.8820318579673767
+    },
+    "crop": {
+     "x": 0.2439,
+     "y": 0.0943,
+     "s": 0.5057,
+     "side": 374,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "AKerzh.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:AKerzh.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/AKerzh.JPG/500px-AKerzh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 489,
+    "original": false
+   },
+   "original": {
+    "w": 1178,
+    "h": 1152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/AKerzh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "11 July 2009",
+   "object": "AKerzh",
+   "desc": "Aleksandr Kerzhakov as a player of FC Dinamo Moscow",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "akerzh",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1178 x 1152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.019,
+     "sharp": 662,
+     "quality": null,
+     "lum": 130,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 350
+    },
+    "face": {
+     "x": 0.12984341382980347,
+     "y": 0.28298118710517883,
+     "w": 0.6993173956871033,
+     "h": 0.7150123119354248,
+     "conf": 0.7832081913948059
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "397808 sPICT.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:397808_sPICT.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/397808_sPICT.jpg/500px-397808_sPICT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 744,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/397808_sPICT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-19 18:21:52",
+   "object": "397808 sPICT",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "397808spict",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "744 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Aleksandr Kerzhakov 4856.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Kerzhakov_4856.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Aleksandr_Kerzhakov_4856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 436,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 436,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Aleksandr_Kerzhakov_4856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Amarhgil",
+   "date": "2010-10-27",
+   "object": "Aleksandr Kerzhakov 4856",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "aleksandrkerzhakov4856",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "436 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "Zenit-Ural (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Ural_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Zenit-Ural_%284%29.jpg/500px-Zenit-Ural_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 539,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 1034,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Zenit-Ural_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-03-07 20:51:28",
+   "object": "Zenit-Ural (4)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zenitural4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "960 x 1034: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 1141,
+     "quality": null,
+     "lum": 27,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.5619043707847595,
+     "y": 0.25849080085754395,
+     "w": 0.2148740291595459,
+     "h": 0.19934597611427307,
+     "conf": 0.8379738330841064
+    },
+    "crop": {
+     "x": 0.3922,
+     "y": 0.0958,
+     "s": 0.5116,
+     "side": 491,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 5
+   }
+  },
+  {
+   "order": 6,
+   "file": "Zen-SM 17 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SM_17_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Zen-SM_17_%2811%29.jpg/500px-Zen-SM_17_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 509,
+    "original": false
+   },
+   "original": {
+    "w": 983,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Zen-SM_17_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-08-12 13:31:24",
+   "object": "Zen-SM 17 (11)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zensm1711",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "983 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.364,
+     "sharp": 1657,
+     "quality": null,
+     "lum": 84,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.1365642547607422,
+     "y": 0.13935668766498566,
+     "w": 0.24810093641281128,
+     "h": 0.24367932975292206,
+     "conf": 0.7743354439735413
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Zen-SM 17 (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SM_17_(14).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Zen-SM_17_%2814%29.jpg/500px-Zen-SM_17_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 527,
+    "original": false
+   },
+   "original": {
+    "w": 949,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Zen-SM_17_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-08-12 13:32:14",
+   "object": "Zen-SM 17 (14)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zensm1714",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "949 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Zen-SporLis (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SporLis_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Zen-SporLis_%283%29.jpg/500px-Zen-SporLis_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 719,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Zen-SporLis_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-16 20:07:03",
+   "object": "Zen-SporLis (3)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zensporlis3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "719 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -18,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.154,
+     "sharp": 590,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.332558274269104,
+     "y": 0.19715607166290283,
+     "w": 0.187713623046875,
+     "h": 0.12859925627708435,
+     "conf": 0.9349256157875061
+    },
+    "crop": {
+     "x": 0.232,
+     "y": 0.0924,
+     "s": 0.4469,
+     "side": 321,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 3
+   }
+  },
+  {
+   "order": 9,
+   "file": "Kerzh2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerzh2009.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kerzh2009.JPG/500px-Kerzh2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 915,
+    "original": false
+   },
+   "original": {
+    "w": 528,
+    "h": 966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Kerzh2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "11 July 2009",
+   "object": "Kerzh2009",
+   "desc": "Aleksandr Kerzhakov in action for FC Dinamo Moscow",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "kerzh2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "528 x 966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.009,
+     "sharp": 41,
+     "quality": null,
+     "lum": 103,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.5727856755256653,
+     "y": 0.08530518412590027,
+     "w": 0.1840667724609375,
+     "h": 0.10058213770389557,
+     "conf": 0.9395209550857544
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Kerzhakov2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerzhakov2009.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Kerzhakov2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 456,
+    "h": 1047,
+    "original": true
+   },
+   "original": {
+    "w": 456,
+    "h": 1047,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Kerzhakov2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "11 July 2009",
+   "object": "Kerzhakov2009",
+   "desc": "Aleksandr Kerzhakov in action for FC Dinamo Moscow",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "kerzhakov2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "456 x 1047: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 11,
+   "file": "Aleksandr Kerzhakov 2011 Russia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Kerzhakov_2011_Russia.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Aleksandr_Kerzhakov_2011_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 451,
+    "h": 577,
+    "original": true
+   },
+   "original": {
+    "w": 451,
+    "h": 577,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Aleksandr_Kerzhakov_2011_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2011-08-30",
+   "object": "Aleksandr Kerzhakov 2011 Russia",
+   "desc": "Aleksandr Kerzhakov with the Russia national football team in 2011.",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "aleksandrkerzhakov2011russia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "451 x 577: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 12,
+   "file": "Kerzhak2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerzhak2009.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kerzhak2009.JPG/500px-Kerzhak2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 357,
+    "original": false
+   },
+   "original": {
+    "w": 856,
+    "h": 612,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Kerzhak2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "11 July 2009",
+   "object": "Kerzhak2009",
+   "desc": "Aleksandr Kerzhakov as a player of FC Dinamo Moscow",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "kerzhak2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "856 x 612: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: face at the side edge",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.173,
+     "sharp": 671,
+     "quality": null,
+     "lum": 127,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 220
+    },
+    "face": {
+     "x": 0.1977563351392746,
+     "y": 0.28481340408325195,
+     "w": 0.44065672159194946,
+     "h": 0.617379367351532,
+     "conf": 0.8628926277160645
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Zenit-Rubin 2015 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Rubin_2015_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Zenit-Rubin_2015_%283%29.jpg/500px-Zenit-Rubin_2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 356,
+    "original": false
+   },
+   "original": {
+    "w": 1545,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Zenit-Rubin_2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-04-12 15:23:26",
+   "object": "Zenit-Rubin 2015 (3)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zenitrubin20153",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1545 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.083,
+     "sharp": 184,
+     "quality": null,
+     "lum": 51,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.5013158321380615,
+     "y": 0.3722526431083679,
+     "w": 0.10810613632202148,
+     "h": 0.15182656049728394,
+     "conf": 0.8986235857009888
+    },
+    "crop": {
+     "x": 0.4377,
+     "y": 0.2484,
+     "s": 0.2574,
+     "side": 398,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 16,
+    "rank": 6
+   }
+  },
+  {
+   "order": 14,
+   "file": "Kerzh-out.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kerzh-out.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kerzh-out.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 432,
+    "h": 878,
+    "original": true
+   },
+   "original": {
+    "w": 432,
+    "h": 878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kerzh-out.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mikhail Slain",
+   "date": "11 July 2009",
+   "object": "Kerzh-out",
+   "desc": "Aleksandr Kerzhakov in action for FC Dinamo Moscow",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "kerzhout",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "432 x 878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 15,
+   "file": "Zenit-Terek (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Terek_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Zenit-Terek_%283%29.jpg/500px-Zenit-Terek_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 639,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Zenit-Terek_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2014-11-09 14:19:47",
+   "object": "Zenit-Terek (3)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zenitterek3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 639: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -48,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.5,
+     "sharp": 490,
+     "quality": null,
+     "lum": 67,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 253
+    },
+    "face": {
+     "x": 0,
+     "y": 0.1861209124326706,
+     "w": 0.5050334930419922,
+     "h": 0.4222501516342163,
+     "conf": 0.6578945517539978
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "Rus-Por2012 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Por2012_(3).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Rus-Por2012_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 475,
+    "h": 636,
+    "original": true
+   },
+   "original": {
+    "w": 475,
+    "h": 636,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Rus-Por2012_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-11-02 10:03:00",
+   "object": "Rus-Por2012 (3)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "ruspor20123",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "475 x 636: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 17,
+   "file": "Trenirovka sbornoy (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trenirovka_sbornoy_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Trenirovka_sbornoy_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 402,
+    "h": 507,
+    "original": true
+   },
+   "original": {
+    "w": 402,
+    "h": 507,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Trenirovka_sbornoy_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2014-09-03 18:13:17",
+   "object": "Trenirovka sbornoy (2)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "trenirovkasbornoy2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "402 x 507: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 18,
+   "file": "Zenit-Ufa16 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Ufa16_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Zenit-Ufa16_%289%29.jpg/500px-Zenit-Ufa16_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 445,
+    "original": false
+   },
+   "original": {
+    "w": 1102,
+    "h": 981,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Zenit-Ufa16_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-08-06 16:53:17",
+   "object": "Zenit-Ufa16 (9)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zenitufa169",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1102 x 981: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 19,
+   "file": "AAKerzahkov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AAKerzahkov.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/AAKerzahkov.jpg/500px-AAKerzahkov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 423,
+    "original": false
+   },
+   "original": {
+    "w": 573,
+    "h": 485,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/AAKerzahkov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Мельников Александр",
+   "date": "8.09.2007",
+   "object": "AAKerzahkov",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "aakerzahkov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "573 x 485: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 15,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.129,
+     "sharp": 220,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.506,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.367190420627594,
+     "y": 0.24372322857379913,
+     "w": 0.42859750986099243,
+     "h": 0.5066147446632385,
+     "conf": 0.8913958668708801
+    },
+    "crop": {
+     "x": 0.1017,
+     "y": 0,
+     "s": 0.8464,
+     "side": 485,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 4
+   }
+  },
+  {
+   "order": 20,
+   "file": "Russia-Aizer (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-Aizer_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Russia-Aizer_%286%29.jpg/500px-Russia-Aizer_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 344,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 551,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Russia-Aizer_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-09-07 23:18:04",
+   "object": "Russia-Aizer (6)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "russiaaizer6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "800 x 551: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.317,
+     "sharp": 192,
+     "quality": null,
+     "lum": 122,
+     "pitch": -25,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.4800354838371277,
+     "y": 0.09668712317943573,
+     "w": 0.09313547611236572,
+     "h": 0.1354047656059265,
+     "conf": 0.8714989423751831
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 21,
+   "file": "Zen-SM 17 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SM_17_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Zen-SM_17_%2810%29.jpg/500px-Zen-SM_17_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 535,
+    "original": false
+   },
+   "original": {
+    "w": 934,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Zen-SM_17_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-08-12 13:31:15",
+   "object": "Zen-SM 17 (10)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zensm1710",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "934 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.079,
+     "sharp": 577,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 149
+    },
+    "face": {
+     "x": 0.28595462441444397,
+     "y": 0.3850975036621094,
+     "w": 0.297746866941452,
+     "h": 0.2782444953918457,
+     "conf": 0.9472166895866394
+    },
+    "crop": {
+     "x": 0.051,
+     "y": 0.1584,
+     "s": 0.7089,
+     "side": 662,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 2
+   }
+  },
+  {
+   "order": 22,
+   "file": "Aleksandr Kerzhakov 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Kerzhakov_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Aleksandr_Kerzhakov_2022.jpg/500px-Aleksandr_Kerzhakov_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 591,
+    "original": false
+   },
+   "original": {
+    "w": 694,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Aleksandr_Kerzhakov_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2022-07-08",
+   "object": "Aleksandr Kerzhakov 2022",
+   "desc": "Связка Кержаков — Аршавин, тактичный Романцев и не только. Фоторепортаж с матча легенд «Зенита» и «Спартака»",
+   "cats": [
+    "Aleksandr Kerzhakov",
+    "Match of legends FC Zenit vs. FC Spartak, 8 July 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "aleksandrkerzhakov2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "694 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.302,
+     "sharp": 684,
+     "quality": null,
+     "lum": 77,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 155
+    },
+    "face": {
+     "x": 0.3386836647987366,
+     "y": 0.12169063836336136,
+     "w": 0.3095228672027588,
+     "h": 0.26181021332740784,
+     "conf": 0.8255535960197449
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 23,
+   "file": "Aleksandr Kerzhakov 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Kerzhakov_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Aleksandr_Kerzhakov_2012.jpg/500px-Aleksandr_Kerzhakov_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 328,
+    "original": false
+   },
+   "original": {
+    "w": 745,
+    "h": 489,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Aleksandr_Kerzhakov_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Степиньш Ольга",
+   "date": "2012-03-16",
+   "object": "Aleksandr Kerzhakov 2012",
+   "desc": "Aleksandr Kerzhakov with FC Zenit in 2012.",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "aleksandrkerzhakov2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "745 x 489: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 24,
+   "file": "Zen-SM 17 (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SM_17_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Zen-SM_17_%2813%29.jpg/500px-Zen-SM_17_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 382,
+    "original": false
+   },
+   "original": {
+    "w": 1308,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Zen-SM_17_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-08-12 13:31:48",
+   "object": "Zen-SM 17 (13)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zensm1713",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1308 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 25,
+   "file": "Zen-SM 17 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SM_17_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Zen-SM_17_%289%29.jpg/500px-Zen-SM_17_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 417,
+    "original": false
+   },
+   "original": {
+    "w": 1198,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Zen-SM_17_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-08-12 13:29:59",
+   "object": "Zen-SM 17 (9)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zensm179",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1198 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 62,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.767,
+     "sharp": 88,
+     "quality": null,
+     "lum": 90,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 36
+    },
+    "face": {
+     "x": 0.3032110333442688,
+     "y": 0.05873174965381622,
+     "w": 0.07103860378265381,
+     "h": 0.0851898342370987,
+     "conf": 0.7239099144935608
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 26,
+   "file": "Zen-SM 17 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SM_17_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Zen-SM_17_%288%29.jpg/500px-Zen-SM_17_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 321,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 962,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Zen-SM_17_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-08-12 13:29:30",
+   "object": "Zen-SM 17 (8)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zensm178",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1500 x 962: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 27,
+   "file": "Zen-SM 17 (15).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SM_17_(15).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Zen-SM_17_%2815%29.jpg/500px-Zen-SM_17_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 318,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 953,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Zen-SM_17_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-08-12 13:32:22",
+   "object": "Zen-SM 17 (15)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zensm1715",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1500 x 953: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 28,
+   "file": "Zen-SM 17 (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SM_17_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Zen-SM_17_%2812%29.jpg/500px-Zen-SM_17_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 313,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 938,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Zen-SM_17_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-08-12 13:31:36",
+   "object": "Zen-SM 17 (12)",
+   "desc": "Aleksandr Kerzhakov",
+   "cats": [
+    "Aleksandr Kerzhakov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandr Kerzhakov"
+    ]
+   ],
+   "photoKey": "zensm1712",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandr Kerzhakov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1500 x 938: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 28,
+ "at": "2026-12-02T20:33:15.061Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:07:15.002Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 22,
+  "pass": 6,
+  "clean": 4,
+  "best": "Aleksandr Kerzhakov 2017.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:28:46.350Z"
+ }
+}

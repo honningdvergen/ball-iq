@@ -1,0 +1,406 @@
+{
+ "id": "Q21130285",
+ "name": "Marcos Llorente",
+ "era": "playing now",
+ "rank": 921,
+ "category": "Marcos Llorente",
+ "categoriesOnRecord": [
+  "Marcos Llorente"
+ ],
+ "p18": [
+  "Marcos Llorente France v Spain 7.24.26-020.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "a scene, by its text": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcos Llorente"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "FC Salzburg vs. Atletico Madrid (2025-01-29 UEFA Championsleague) 66.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFAAH-306525 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306534 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306559 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (10).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "P20260719DT-2387 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Yeremy Pino Argentina v Spain 19 July 2026-317.jpg",
+   "another player's whole name",
+   "yeremy pino"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcos Llorente France v Spain 7.24.26-020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Llorente_France_v_Spain_7.24.26-020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Marcos_Llorente_France_v_Spain_7.24.26-020.jpg/500px-Marcos_Llorente_France_v_Spain_7.24.26-020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Marcos_Llorente_France_v_Spain_7.24.26-020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 14:55:44",
+   "object": "Marcos Llorente France v Spain 7.24.26-020",
+   "desc": "Marcos Llorente during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "Marcos Llorente",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcos Llorente"
+    ]
+   ],
+   "photoKey": "marcosllorentefrancevspain72426020",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marcos Llorente.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Llorente.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Marcos_Llorente.JPG/500px-Marcos_Llorente.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2842,
+    "h": 3789,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Marcos_Llorente.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Lampman",
+   "date": "2015-10-17 16:35:45",
+   "object": "Marcos Llorente",
+   "desc": "Marcos Llorente in his La Liga debut match against Levante, 17 October 2015.",
+   "cats": [
+    "Marcos Llorente"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Llorente"
+    ]
+   ],
+   "photoKey": "marcosllorente",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Llorente\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2842 x 3789: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.236,
+     "sharp": 57,
+     "quality": null,
+     "lum": 100,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.33406925201416016,
+     "y": 0.09297936409711838,
+     "w": 0.1146668791770935,
+     "h": 0.08593884855508804,
+     "conf": 0.6857209801673889
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Marcos Llorente 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Llorente_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Marcos_Llorente_2019.jpg/500px-Marcos_Llorente_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 631,
+    "original": false
+   },
+   "original": {
+    "w": 932,
+    "h": 1176,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Marcos_Llorente_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2019-09-30 20:38:22",
+   "object": "Marcos Llorente 2019",
+   "desc": "«Атлетико» готовится к матчу с «Локомотивом»",
+   "cats": [
+    "Marcos Llorente"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Llorente"
+    ]
+   ],
+   "photoKey": "marcosllorente2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Llorente\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "932 x 1176: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 1809,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 164
+    },
+    "face": {
+     "x": 0.32536718249320984,
+     "y": 0.162936732172966,
+     "w": 0.3289046585559845,
+     "h": 0.2605763077735901,
+     "conf": 0.7813320755958557
+    },
+    "crop": {
+     "x": 0.0551,
+     "y": 0,
+     "s": 0.7831,
+     "side": 730,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Marcos Llorente Argentina v Spain 19 July 2026-011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Llorente_Argentina_v_Spain_19_July_2026-011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Marcos_Llorente_Argentina_v_Spain_19_July_2026-011.jpg/500px-Marcos_Llorente_Argentina_v_Spain_19_July_2026-011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Marcos_Llorente_Argentina_v_Spain_19_July_2026-011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:23:09",
+   "object": "Marcos Llorente Argentina v Spain 19 July 2026-011",
+   "desc": "Marcos Llorente during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Marcos Llorente",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Llorente"
+    ]
+   ],
+   "photoKey": "marcosllorenteargentinavspain19july2026011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Llorente\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 16,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.15,
+     "sharp": 1069,
+     "quality": null,
+     "lum": 78,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 186
+    },
+    "face": {
+     "x": 0.35315918922424316,
+     "y": 0.1538969725370407,
+     "w": 0.3714451193809509,
+     "h": 0.2476145476102829,
+     "conf": 0.9234641790390015
+    },
+    "crop": {
+     "x": 0.0442,
+     "y": 0,
+     "s": 0.8844,
+     "side": 2948,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:42:55.176Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:59:19.156Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Marcos Llorente Argentina v Spain 19 July 2026-011.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:28:37.024Z"
+ }
+}

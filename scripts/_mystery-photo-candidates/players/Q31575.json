@@ -1,0 +1,544 @@
+{
+ "id": "Q31575",
+ "name": "Marcelo Bielsa",
+ "era": "everyone else",
+ "rank": 809,
+ "category": "Marcelo Bielsa",
+ "categoriesOnRecord": [
+  "Marcelo Bielsa"
+ ],
+ "p18": [
+  "Marcelo Bielsa.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcelo Bielsa"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Casa Bielsa, St James' Street, Wetherby (20th February 2021).jpg",
+   "another player's last name",
+   "james"
+  ],
+  [
+   "House on St James' Street, Wetherby decorated in honour of Leeds United's promotion to the Premier League (18th July 2020) 003.jpg",
+   "another player's last name",
+   "james"
+  ],
+  [
+   "Interior of the Royal Oak, Wetherby (21st March 2024) 018.jpg",
+   "another player's last name",
+   "royal"
+  ],
+  [
+   "Marcelo Bielsa lors de Olympique de Marseille VS Evian Thonon Gaillard (16232757927).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcelo Bielsa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Bielsa.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Marcelo_Bielsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 533,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Marcelo_Bielsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Рыбакова Елена",
+   "date": "2012-02-16",
+   "object": "Marcelo Bielsa",
+   "desc": "Marcelo Bielsa",
+   "cats": [
+    "2012 in association football",
+    "Marcelo Bielsa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcelo Bielsa"
+    ]
+   ],
+   "photoKey": "marcelobielsa",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "489 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marcelo Bielsa 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Bielsa_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Marcelo_Bielsa_2018_%28cropped%29.jpg/500px-Marcelo_Bielsa_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 803,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Marcelo_Bielsa_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Newell's Old Boys",
+   "date": "2018-11-05",
+   "object": "Marcelo Bielsa 2018 (cropped)",
+   "desc": "Marcelo Bielsa in 2018",
+   "cats": [
+    "Marcelo Bielsa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Bielsa"
+    ]
+   ],
+   "photoKey": "marcelobielsa2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Bielsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "803 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.002,
+     "sharp": 1009,
+     "quality": null,
+     "lum": 133,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 352
+    },
+    "face": {
+     "x": 0.16412627696990967,
+     "y": 0.2401975691318512,
+     "w": 0.7048734426498413,
+     "h": 0.5306425094604492,
+     "conf": 0.8492761254310608
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Marcelo Bielsa OM 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Bielsa_OM_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Marcelo_Bielsa_OM_2015.jpg/500px-Marcelo_Bielsa_OM_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 561,
+    "original": false
+   },
+   "original": {
+    "w": 1608,
+    "h": 1803,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Marcelo_Bielsa_OM_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Mathieu from Marseille, France",
+   "date": "2015-01-31 16:53",
+   "object": "Marcelo Bielsa OM 2015",
+   "desc": "Marcelo Bielsa as a coach of Olympique de Marseille",
+   "cats": [
+    "Marcelo Bielsa",
+    "People sitting on water cooler box",
+    "Powerade coolers in sports"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Bielsa"
+    ]
+   ],
+   "photoKey": "marcelobielsaom2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Bielsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1608 x 1803: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.067,
+     "sharp": 119,
+     "quality": null,
+     "lum": 92,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.3832109570503235,
+     "y": 0.1344359666109085,
+     "w": 0.13183081150054932,
+     "h": 0.11749942600727081,
+     "conf": 0.8898070454597473
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Marcelo Bielsa OM 2015 Cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Bielsa_OM_2015_Cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Marcelo_Bielsa_OM_2015_Cropped.jpg/500px-Marcelo_Bielsa_OM_2015_Cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 597,
+    "original": false
+   },
+   "original": {
+    "w": 571,
+    "h": 682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Marcelo_Bielsa_OM_2015_Cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Mathieu from Marseille, France",
+   "date": "2015-01-31 16:53",
+   "object": "Marcelo Bielsa OM 2015 Cropped",
+   "desc": "Marcelo Bielsa as a coach of Olympique de Marseille",
+   "cats": [
+    "Marcelo Bielsa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Bielsa"
+    ]
+   ],
+   "photoKey": "marcelobielsaom2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Bielsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "571 x 682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.068,
+     "sharp": 382,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 194
+    },
+    "face": {
+     "x": 0.26206010580062866,
+     "y": 0.20923888683319092,
+     "w": 0.38840287923812866,
+     "h": 0.32525867223739624,
+     "conf": 0.8737464547157288
+    },
+    "crop": {
+     "x": 0.015,
+     "y": 0,
+     "s": 0.9248,
+     "side": 528,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Marcelo Bielsa 2009-03-03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Bielsa_2009-03-03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Marcelo_Bielsa_2009-03-03.jpg/500px-Marcelo_Bielsa_2009-03-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 1944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Marcelo_Bielsa_2009-03-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Alejandro Vásquez Núñez",
+   "date": "2009-03-03",
+   "object": "Marcelo Bielsa 2009-03-03",
+   "desc": "Marcelo Bielsa at a press conference in 2009.",
+   "cats": [
+    "Marcelo Bielsa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Bielsa"
+    ]
+   ],
+   "photoKey": "marcelobielsa20090303",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Bielsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2592 x 1944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.358,
+     "sharp": 159,
+     "quality": null,
+     "lum": 149,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.4687595069408417,
+     "y": 0.2748359441757202,
+     "w": 0.13635900616645813,
+     "h": 0.18182462453842163,
+     "conf": 0.9107012748718262
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Marcelo Bielsa - Athletic 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelo_Bielsa_-_Athletic_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Marcelo_Bielsa_-_Athletic_2011.jpg/500px-Marcelo_Bielsa_-_Athletic_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 883,
+    "h": 884,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Marcelo_Bielsa_-_Athletic_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fernandopascullo",
+   "date": "2011-09-29",
+   "object": "Marcelo Bielsa - Athletic 2011",
+   "desc": "Football coach Marcelo Bielsa, during Europa League match between Athletic Bilbao - PSG.",
+   "cats": [
+    "2011 in association football",
+    "Marcelo Bielsa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelo Bielsa"
+    ]
+   ],
+   "photoKey": "marcelobielsaathletic2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelo Bielsa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "883 x 884: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T15:57:45.199Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:13:45.607Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Marcelo Bielsa OM 2015 Cropped.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q31575 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:39:07.499Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marcelo bielsa\" filetype:bitmap filew:>499"
+  ],
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 3,
+   "outside his category: his whole name not in its file name or title": 3,
+   "licence or author": 6,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:57:01.004Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:33.210Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 11,
+   "under 400 px, or very wide": 1,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:40:51.562Z",
+  "sharpFloor": 300
+ }
+}

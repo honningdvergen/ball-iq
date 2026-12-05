@@ -1,0 +1,370 @@
+{
+ "id": "Q245011",
+ "name": "Demetrio Albertini",
+ "era": "everyone else",
+ "rank": 1359,
+ "category": "Demetrio Albertini",
+ "categoriesOnRecord": [
+  "Demetrio Albertini"
+ ],
+ "p18": [
+  "Demetrio Albertini.JPG"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "licence or author": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Demetrio Albertini"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "doubts": [
+  [
+   "Albertini Milan 1991 1992.jpg",
+   "description: another player's last name",
+   "adriano"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Demetrio Albertini.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Demetrio_Albertini.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Demetrio_Albertini.JPG/500px-Demetrio_Albertini.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 769,
+    "original": false
+   },
+   "original": {
+    "w": 1301,
+    "h": 2001,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Demetrio_Albertini.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "User:Mbx",
+   "date": "2010-02-01 22:30",
+   "object": "Demetrio Albertini",
+   "desc": "Demetrio Albertini",
+   "cats": [
+    "Demetrio Albertini"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Demetrio Albertini"
+    ]
+   ],
+   "photoKey": "demetrioalbertini",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1301 x 2001: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.014,
+     "sharp": 792,
+     "quality": null,
+     "lum": 78,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 358
+    },
+    "face": {
+     "x": 0.07267871499061584,
+     "y": 0.27179718017578125,
+     "w": 0.715003490447998,
+     "h": 0.4647083878517151,
+     "conf": 0.8663469552993774
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Demetrio Albertini in 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Demetrio_Albertini_in_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Demetrio_Albertini_in_2016.jpg/500px-Demetrio_Albertini_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 584,
+    "original": false
+   },
+   "original": {
+    "w": 1617,
+    "h": 1890,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Demetrio_Albertini_in_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Biser Todorov",
+   "date": "2016-05-20 21:11:02",
+   "object": "Demetrio Albertini in 2016",
+   "desc": "Demetrio Albertini (born 23 August 1971) is the sporting director of Parma and a former professional Italian football midfielder and vice-president of the Italian Football Federation (FIGC). He is widely considered as one of the legends of the A.C. Milan side of the 90s[1] and a fundamental player for the Italian national team of the same period. He spent most of his career with Milan of the Italian Serie A, winning many trophies, including five Serie A titles and two UEFA Champions League titles with the club. He also played his final season for FC Barcelona, winning the Spanish League before retiring that year.",
+   "cats": [
+    "Demetrio Albertini",
+    "Men with beards",
+    "Sportspeople from Italy in 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Demetrio Albertini"
+    ]
+   ],
+   "photoKey": "demetrioalbertiniin2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Demetrio Albertini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1617 x 1890: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Maglia di demetrio albertini indossata nel 2000, 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Maglia_di_demetrio_albertini_indossata_nel_2000,_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Maglia_di_demetrio_albertini_indossata_nel_2000%2C_01.JPG/500px-Maglia_di_demetrio_albertini_indossata_nel_2000%2C_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 672,
+    "original": false
+   },
+   "original": {
+    "w": 2406,
+    "h": 3234,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Maglia_di_demetrio_albertini_indossata_nel_2000%2C_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Sailko",
+   "date": "2014-05-06 17:26:22",
+   "object": "Maglia di demetrio albertini indossata nel 2000, 01",
+   "desc": "Collections of the Museo del Calcio (Florence)",
+   "cats": [
+    "2000 UEFA European Championship",
+    "Association football jerseys of Kappa",
+    "Collections of the Museo del Calcio (Florence)",
+    "Demetrio Albertini",
+    "History of Italy national association football team",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Demetrio Albertini"
+    ]
+   ],
+   "photoKey": "magliadidemetrioalbertiniindossatanel200001",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Demetrio Albertini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2406 x 3234: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Maglia di demetrio albertini indossata nel 2000, 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Maglia_di_demetrio_albertini_indossata_nel_2000,_02.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Maglia_di_demetrio_albertini_indossata_nel_2000%2C_02.JPG/500px-Maglia_di_demetrio_albertini_indossata_nel_2000%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 764,
+    "original": false
+   },
+   "original": {
+    "w": 2298,
+    "h": 3510,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Maglia_di_demetrio_albertini_indossata_nel_2000%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Sailko",
+   "date": "2014-05-06 17:26:30",
+   "object": "Maglia di demetrio albertini indossata nel 2000, 02",
+   "desc": "Collections of the Museo del Calcio (Florence)",
+   "cats": [
+    "2000 UEFA European Championship",
+    "Association football jerseys of Kappa",
+    "Collections of the Museo del Calcio (Florence)",
+    "Demetrio Albertini",
+    "History of Italy national association football team"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Demetrio Albertini"
+    ]
+   ],
+   "photoKey": "magliadidemetrioalbertiniindossatanel200002",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Demetrio Albertini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2298 x 3510: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:27:04.512Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:26:36.064Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q245011 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:19:03.008Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"demetrio albertini\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "a scene, by its name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:34:00.611Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:32.129Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:33:35.257Z"
+ }
+}

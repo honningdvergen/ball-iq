@@ -1,0 +1,568 @@
+{
+ "id": "Q1361462",
+ "name": "Morgan Schneiderlin",
+ "era": "stopped in 2015 or later",
+ "rank": 1863,
+ "category": "Morgan Schneiderlin",
+ "categoriesOnRecord": [
+  "Morgan Schneiderlin"
+ ],
+ "p18": [
+  "Cskamu 50.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Morgan Schneiderlin"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Morgan Schneiderlin",
+    "Morgan Schneiderlin in 2012"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Morgan Schneiderlin",
+    "Morgan Schneiderlin in 2014"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Morgan Schneiderlin",
+    "Morgan Schneiderlin in 2015"
+   ],
+   "files": 9,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Morgan Schneiderlin",
+    "Morgan Schneiderlin in 2016"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Morgan Schneiderlin",
+    "Morgan Schneiderlin in 2017"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Barkley Schneiderlin (23125437211).jpg",
+   "another player's last name",
+   "barkley"
+  ],
+  [
+   "England striker Harry Kane and France midfielder Morgan Schneiderlin (22721788819).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "England striker Wayne Rooney and France midfielder Morgan Schneiderlin (23114034985).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Michael Carrick - July 2015.jpg",
+   "another player's whole name",
+   "michael carrick"
+  ],
+  [
+   "Young, Schneiderlin - July 2015.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "Young, Schneiderlin, Shaw - July 2015.jpg",
+   "another player's last name",
+   "young"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Morgan Schneiderlin 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Schneiderlin_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Morgan_Schneiderlin_2.jpg/500px-Morgan_Schneiderlin_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 559,
+    "original": false
+   },
+   "original": {
+    "w": 1160,
+    "h": 1298,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Morgan_Schneiderlin_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2014-09-23 20:34",
+   "object": "Morgan Schneiderlin 2",
+   "desc": "Morgan Schneiderlin playing for Southampton FC in 2014",
+   "cats": [
+    "Morgan Schneiderlin in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Morgan Schneiderlin",
+     "Morgan Schneiderlin in 2014"
+    ]
+   ],
+   "photoKey": "morganschneiderlin2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Morgan Schneiderlin > Morgan Schneiderlin in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1160 x 1298: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.013,
+     "sharp": 792,
+     "quality": null,
+     "lum": 182,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 147
+    },
+    "face": {
+     "x": 0.3684942126274109,
+     "y": 0.1960691511631012,
+     "w": 0.29386401176452637,
+     "h": 0.2628489136695862,
+     "conf": 0.7966424226760864
+    },
+    "crop": {
+     "x": 0.1683,
+     "y": 0,
+     "s": 0.6997,
+     "side": 812,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Morgan Schneiderlin (Euro 2016).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Schneiderlin_(Euro_2016).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Morgan_Schneiderlin_%28Euro_2016%29.jpg/500px-Morgan_Schneiderlin_%28Euro_2016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1214,
+    "original": false
+   },
+   "original": {
+    "w": 1322,
+    "h": 3211,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Morgan_Schneiderlin_%28Euro_2016%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2016-06-19 19:39:02",
+   "object": "Morgan Schneiderlin (Euro 2016)",
+   "desc": "Morgan Schneiderlin (Euro 2016)",
+   "cats": [
+    "Morgan Schneiderlin in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Morgan Schneiderlin",
+     "Morgan Schneiderlin in 2016"
+    ]
+   ],
+   "photoKey": "morganschneiderlineuro2016",
+   "photoNumber": null,
+   "passed": [
+    "in \"Morgan Schneiderlin > Morgan Schneiderlin in 2016\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1322 x 3211: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.016,
+     "sharp": 285,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.37949544191360474,
+     "y": 0.06923045963048935,
+     "w": 0.20443964004516602,
+     "h": 0.08420398086309433,
+     "conf": 0.9042896628379822
+    },
+    "crop": {
+     "x": 0.2408,
+     "y": 0.0006,
+     "s": 0.4868,
+     "side": 643,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Morgan Schneiderlin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Schneiderlin.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Morgan_Schneiderlin.jpg/500px-Morgan_Schneiderlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 887,
+    "original": false
+   },
+   "original": {
+    "w": 563,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Morgan_Schneiderlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2012-09-15 16:46:22",
+   "object": "Morgan Schneiderlin",
+   "desc": "Morgan Schneiderlin v Arsenal.",
+   "cats": [
+    "Morgan Schneiderlin in 2012"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Morgan Schneiderlin",
+     "Morgan Schneiderlin in 2012"
+    ]
+   ],
+   "photoKey": "morganschneiderlin",
+   "photoNumber": null,
+   "passed": [
+    "in \"Morgan Schneiderlin > Morgan Schneiderlin in 2012\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15, agreeing with its subcategory's year",
+    "563 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Morgan Schneiderlin Manchester United.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Schneiderlin_Manchester_United.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Morgan_Schneiderlin_Manchester_United.jpg/500px-Morgan_Schneiderlin_Manchester_United.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Morgan_Schneiderlin_Manchester_United.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "Дмитрий Голубович",
+   "date": "2015-10-21",
+   "object": "Morgan Schneiderlin Manchester United",
+   "desc": "מורגן שיינדרלין במדי מנצ'סטר יונייטד, 2015",
+   "cats": [
+    "CSKA Moscow v Manchester United, 21 October 2015",
+    "Morgan Schneiderlin in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Morgan Schneiderlin",
+     "Morgan Schneiderlin in 2015"
+    ]
+   ],
+   "photoKey": "morganschneiderlinmanchesterunited",
+   "photoNumber": null,
+   "passed": [
+    "in \"Morgan Schneiderlin > Morgan Schneiderlin in 2015\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.114,
+     "sharp": 131,
+     "quality": null,
+     "lum": 74,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.2789144515991211,
+     "y": 0.12847305834293365,
+     "w": 0.22835171222686768,
+     "h": 0.17113156616687775,
+     "conf": 0.9271217584609985
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Morgan Schneiderlin - France v Armenia 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_Schneiderlin_-_France_v_Armenia_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Morgan_Schneiderlin_-_France_v_Armenia_2014.jpg/500px-Morgan_Schneiderlin_-_France_v_Armenia_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 631,
+    "h": 761,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Morgan_Schneiderlin_-_France_v_Armenia_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier NALTCHAYAN from France",
+   "date": "2014-10-14 18:33",
+   "object": "Morgan Schneiderlin - France v Armenia 2014",
+   "desc": "Morgan Schneiderlin playing for France in 2014.",
+   "cats": [
+    "Morgan Schneiderlin in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Morgan Schneiderlin",
+     "Morgan Schneiderlin in 2014"
+    ]
+   ],
+   "photoKey": "morganschneiderlinfrancevarmenia2014",
+   "photoNumber": null,
+   "passed": [
+    "in \"Morgan Schneiderlin > Morgan Schneiderlin in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "631 x 761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -13,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 211,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.437,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 218
+    },
+    "face": {
+     "x": 0.21513724327087402,
+     "y": 0.23990121483802795,
+     "w": 0.4367832541465759,
+     "h": 0.3621760308742523,
+     "conf": 0.8476031422615051
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 631,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:52:47.174Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:53:00.120Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 3,
+  "clean": 2,
+  "best": "Morgan Schneiderlin (Euro 2016).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1361462 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T22:52:21.236Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"morgan schneiderlin\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: another player's last name": 1,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 14,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:11:20.732Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:04.128Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 26,
+  "removed": {
+   "already in his lists": 11,
+   "under 400 px, or very wide": 2,
+   "its text names another player": 1,
+   "also in another person's category": 12
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:20:34.060Z",
+  "sharpFloor": 300
+ }
+}

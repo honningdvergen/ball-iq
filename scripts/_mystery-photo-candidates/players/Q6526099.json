@@ -1,0 +1,332 @@
+{
+ "id": "Q6526099",
+ "name": "Leonardo Spinazzola",
+ "era": "playing now",
+ "rank": 1294,
+ "category": "Leonardo Spinazzola",
+ "categoriesOnRecord": [
+  "Leonardo Spinazzola"
+ ],
+ "p18": [
+  "Leonardo Spinazzola 03.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Leonardo Spinazzola"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Leonardo Spinazzola 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Leonardo_Spinazzola_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Leonardo_Spinazzola_01.JPG/500px-Leonardo_Spinazzola_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 1005,
+    "h": 1428,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Leonardo_Spinazzola_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "Taken on 31 August 2014, 17:59:26",
+   "object": "Leonardo Spinazzola 01",
+   "desc": "Italian footballer Leonardo Spinazzola warming up for Atalanta BC in the 2014–15 season.",
+   "cats": [
+    "Leonardo Spinazzola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Spinazzola"
+    ]
+   ],
+   "photoKey": "leonardospinazzola01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Spinazzola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1005 x 1428: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.286,
+     "sharp": 32,
+     "quality": null,
+     "lum": 103,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.40641507506370544,
+     "y": 0.11428556591272354,
+     "w": 0.10563352704048157,
+     "h": 0.07436884194612503,
+     "conf": 0.8494791984558105
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Leonardo Spinazzola 01 (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Leonardo_Spinazzola_01_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Leonardo_Spinazzola_01_%28cropped%29.JPG/500px-Leonardo_Spinazzola_01_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 577,
+    "original": false
+   },
+   "original": {
+    "w": 513,
+    "h": 592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Leonardo_Spinazzola_01_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Ago76 / Derivative work: Danyele",
+   "date": "Taken on 31 August 2014, 17:59:26",
+   "object": "Leonardo Spinazzola 01 (cropped)",
+   "desc": "Italian footballer Leonardo Spinazzola warming up for Atalanta BC in the 2014–15 season.",
+   "cats": [
+    "Leonardo Spinazzola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Spinazzola"
+    ]
+   ],
+   "photoKey": "leonardospinazzola01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Spinazzola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "513 x 592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.276,
+     "sharp": 50,
+     "quality": null,
+     "lum": 107,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 115
+    },
+    "face": {
+     "x": 0.3506125211715698,
+     "y": 0.17220602929592133,
+     "w": 0.23058080673217773,
+     "h": 0.19986401498317719,
+     "conf": 0.8002005219459534
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Leonardo Spinazzola 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Leonardo_Spinazzola_02.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Leonardo_Spinazzola_02.JPG/500px-Leonardo_Spinazzola_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 813,
+    "original": false
+   },
+   "original": {
+    "w": 985,
+    "h": 1602,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Leonardo_Spinazzola_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2014-08-31 17:59:19",
+   "object": "Leonardo Spinazzola 02",
+   "desc": "Leonardo Spinazzola, calciatore italiano, con la maglia dell'Atalanta",
+   "cats": [
+    "Leonardo Spinazzola"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Spinazzola"
+    ]
+   ],
+   "photoKey": "leonardospinazzola02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Spinazzola\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "985 x 1602: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.514,
+     "sharp": 32,
+     "quality": null,
+     "lum": 93,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.4636664390563965,
+     "y": 0.09710884094238281,
+     "w": 0.1068500280380249,
+     "h": 0.06572586297988892,
+     "conf": 0.8706364035606384
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:48:33.055Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:07:25.943Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"leonardo spinazzola\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:47:24.220Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:29.887Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 3,
+   "description: another player's last name": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:45:51.719Z",
+  "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Italy national football team - 2021 (51099525577) (cropped).jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6526099 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:14:43.877Z"
+ }
+}

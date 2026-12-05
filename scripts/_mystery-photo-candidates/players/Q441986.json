@@ -1,0 +1,549 @@
+{
+ "id": "Q441986",
+ "name": "Willy Caballero",
+ "era": "stopped in 2015 or later",
+ "rank": 1833,
+ "category": "Wilfredo Caballero",
+ "categoriesOnRecord": [
+  "Wilfredo Caballero"
+ ],
+ "p18": [
+  "Wilfredo Caballero.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 5,
+  "his whole name is not in its name or description": 14,
+  "under 400 px, or very wide": 6,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wilfredo Caballero"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Chelsea 0 Valencia 1 (48768872271).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 23.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 23.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 24.JPG",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Goalies.jpg",
+   "its text names another player",
+   "\"kepa arrizabalaga\""
+  ],
+  [
+   "Chelsea 4 Hull 0 (39626034164).jpg",
+   "depicts: also in a category of another player (\"Álvaro Morata\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wilfredo Caballero.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfredo_Caballero.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Wilfredo_Caballero.jpg/500px-Wilfredo_Caballero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 607,
+    "original": false
+   },
+   "original": {
+    "w": 824,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Wilfredo_Caballero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-26 20:27:56",
+   "object": "Wilfredo Caballero",
+   "desc": "Гол Рохо в концовке выводит Аргентину в плей-офф чемпионата мира",
+   "cats": [
+    "2018 FIFA World Cup Match 39, Nigeria v Argentina",
+    "Wilfredo Caballero"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Wilfredo Caballero"
+    ]
+   ],
+   "photoKey": "wilfredocaballero",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "824 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.481,
+     "sharp": 1543,
+     "quality": null,
+     "lum": 76,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 129
+    },
+    "face": {
+     "x": 0.24549366533756256,
+     "y": 0.1181102842092514,
+     "w": 0.2581278085708618,
+     "h": 0.21261660754680634,
+     "conf": 0.8642861843109131
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Willy Caballero.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Willy_Caballero.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Willy_Caballero.jpg/500px-Willy_Caballero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 704,
+    "original": false
+   },
+   "original": {
+    "w": 1082,
+    "h": 1523,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Willy_Caballero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2014-10-25 11:58:43",
+   "object": "Willy Caballero",
+   "desc": "Manchester City goalkeeper, Willy Caballero warming up before their Premier League defeat to West Ham United at the Boleyn Ground, October 2014",
+   "cats": [
+    "2014 in the London Borough of Newham",
+    "Boleyn Ground",
+    "Wilfredo Caballero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfredo Caballero"
+    ]
+   ],
+   "photoKey": "willycaballero",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfredo Caballero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1082 x 1523: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.207,
+     "sharp": 303,
+     "quality": null,
+     "lum": 87,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 74
+    },
+    "face": {
+     "x": 0.24287422001361847,
+     "y": 0.058863136917352676,
+     "w": 0.14872018992900848,
+     "h": 0.10563422739505768,
+     "conf": 0.8986842036247253
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Willy Caballero 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Willy_Caballero_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Willy_Caballero_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 488,
+    "h": 680,
+    "original": true
+   },
+   "original": {
+    "w": 488,
+    "h": 680,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Willy_Caballero_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:33:25",
+   "object": "Willy Caballero 20042025 (1)",
+   "desc": "Willy Caballero arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Wilfredo Caballero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfredo Caballero"
+    ]
+   ],
+   "photoKey": "willycaballero200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfredo Caballero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "488 x 680: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Wilfredo Caballero 2012.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfredo_Caballero_2012.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Wilfredo_Caballero_2012.JPG/500px-Wilfredo_Caballero_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1135,
+    "original": false
+   },
+   "original": {
+    "w": 556,
+    "h": 1262,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Wilfredo_Caballero_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mess",
+   "date": "2012-08-04",
+   "object": "Wilfredo Caballero 2012",
+   "desc": "Wilfredo Caballero during the friendly match Juventus-Málaga played in Salerno",
+   "cats": [
+    "Juventus FC vs Málaga CF, 4 August 2012, Exhibition Game",
+    "Wilfredo Caballero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfredo Caballero"
+    ]
+   ],
+   "photoKey": "wilfredocaballero2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfredo Caballero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "556 x 1262: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.129,
+     "sharp": 19,
+     "quality": null,
+     "lum": 99,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.3155320882797241,
+     "y": 0.06069084629416466,
+     "w": 0.2147042155265808,
+     "h": 0.09457919001579285,
+     "conf": 0.8750055432319641
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Willy Caballero 20180106.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Willy_Caballero_20180106.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Willy_Caballero_20180106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 643,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 643,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Willy_Caballero_20180106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2018-01-06 18:12",
+   "object": "Willy Caballero 20180106",
+   "desc": "FA Cup 3rd round 6.1.18",
+   "cats": [
+    "Norwich City v Chelsea, 6 January 2018",
+    "Photographs by Chelsea Debs in January 2018",
+    "Wilfredo Caballero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfredo Caballero"
+    ]
+   ],
+   "photoKey": "willycaballero20180106",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfredo Caballero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "489 x 643: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Despeje (5496351791).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Despeje_(5496351791).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Despeje_%285496351791%29.jpg/500px-Despeje_%285496351791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1005,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Despeje_%285496351791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2011-03-03 23:45",
+   "object": "Despeje (5496351791)",
+   "desc": "Despeje",
+   "cats": [
+    "Real Madrid v Malaga, 3 March 2011",
+    "Wilfredo Caballero"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "despeje5496351791",
+   "photoNumber": "5496351791",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1500 x 1005: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:50:53.013Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q441986 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "it depicts another player too": 5,
+   "already in his list, or already set aside there": 4,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:50:16.184Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:38:43.985Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"willy caballero\" filetype:bitmap filew:>499",
+   "\"wilfredo caballero\" filetype:bitmap filew:>499"
+  ],
+  "found": 29,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "under 400 px, or very wide": 5,
+   "outside his category: his whole name not in its file name or title": 12
+  },
+  "added": 0,
+  "at": "2026-12-05T02:09:34.668Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:56.698Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 32,
+  "removed": {
+   "already in his lists": 14,
+   "also in another person's category": 11,
+   "under 400 px, or very wide": 6,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:19:32.154Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:40:41.146Z"
+ }
+}

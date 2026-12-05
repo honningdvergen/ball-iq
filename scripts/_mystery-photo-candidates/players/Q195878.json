@@ -1,0 +1,243 @@
+{
+ "id": "Q195878",
+ "name": "Emanuele Giaccherini",
+ "era": "stopped in 2015 or later",
+ "rank": 1910,
+ "category": "Emanuele Giaccherini",
+ "categoriesOnRecord": [
+  "Emanuele Giaccherini"
+ ],
+ "p18": [
+  "Emanuele Giaccherini BGR-ITA 2012.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emanuele Giaccherini"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Cardiff v Sunderland Steven Fletcher.jpg",
+   "another player's whole name",
+   "steven fletcher"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emanuele Giaccherini BGR-ITA 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emanuele_Giaccherini_BGR-ITA_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Emanuele_Giaccherini_BGR-ITA_2012.jpg/500px-Emanuele_Giaccherini_BGR-ITA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 801,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Emanuele_Giaccherini_BGR-ITA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biser Todorov (original picture), Mess (derivative work)",
+   "date": "2012-09-07 21:44:30",
+   "object": "Emanuele Giaccherini BGR-ITA 2012",
+   "desc": "Emanuele Giaccherini before the football game with Bulgaria, \"Vasil Levski\" stadium, Sofia, Bulgaria, September 7, 2012",
+   "cats": [
+    "Emanuele Giaccherini"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emanuele Giaccherini"
+    ]
+   ],
+   "photoKey": "emanuelegiaccherinibgrita2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 801: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.118,
+     "sharp": 765,
+     "quality": null,
+     "lum": 109,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 197
+    },
+    "face": {
+     "x": 0.2799793481826782,
+     "y": 0.18466264009475708,
+     "w": 0.3944326639175415,
+     "h": 0.2956772446632385,
+     "conf": 0.9043161869049072
+    },
+    "crop": {
+     "x": 0.0593,
+     "y": 0,
+     "s": 0.9391,
+     "side": 563,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 48,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Cardiff v Sunderland - Emanuele Giaccherini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cardiff_v_Sunderland_-_Emanuele_Giaccherini.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cardiff_v_Sunderland_-_Emanuele_Giaccherini.jpg/500px-Cardiff_v_Sunderland_-_Emanuele_Giaccherini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 1840,
+    "h": 1349,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Cardiff_v_Sunderland_-_Emanuele_Giaccherini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Original: Jon Candy from Cardiff, Wales / Derivative work: Danyele",
+   "date": "Taken on 28 December 2013, 19:08:04",
+   "object": "Cardiff v Sunderland - Emanuele Giaccherini",
+   "desc": "Cardiff v Sunderland, 2013, Emanuele Giaccherini.",
+   "cats": [
+    "Emanuele Giaccherini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emanuele Giaccherini"
+    ]
+   ],
+   "photoKey": "cardiffvsunderlandemanuelegiaccherini",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emanuele Giaccherini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1840 x 1349: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 66,
+     "quality": null,
+     "lum": 103,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.5506888628005981,
+     "y": 0.29967188835144043,
+     "w": 0.13390737771987915,
+     "h": 0.18240433931350708,
+     "conf": 0.761059582233429
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:00:09.580Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:56:40.070Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Emanuele Giaccherini BGR-ITA 2012.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q195878 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:56:29.165Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:13.634Z"
+ }
+}

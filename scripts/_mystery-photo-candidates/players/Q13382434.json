@@ -1,0 +1,229 @@
+{
+ "id": "Q13382434",
+ "name": "Diego Llorente",
+ "era": "playing now",
+ "rank": 2483,
+ "category": "Diego Llorente",
+ "categoriesOnRecord": [
+  "Diego Llorente"
+ ],
+ "p18": [
+  "Real Sociedad - Red Bull Salzburgo 62 (26433581918) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 35
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Diego Llorente"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "ZENIT VS. REAL SOCIEDAD 3 - 1 (10).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "ZENIT VS. REAL SOCIEDAD 3 - 1 (3).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "ZENIT VS. REAL SOCIEDAD 3 - 1 (6).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "ZENIT VS. REAL SOCIEDAD 3 - 1 (7).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Diego Llorente (dorsal 2).png",
+   "also in another person's category",
+   "also in a category of another player (\"Fernando Pacheco Flores\")"
+  ],
+  [
+   "CSC 0038 (45822082844).jpg",
+   "depicts: also in a category of another player (\"Héctor Moreno (association football player)\")",
+   ""
+  ],
+  [
+   "Real Sociedad - Red Bull Salzburgo 58 (38496602480).jpg",
+   "depicts: also in a category of another player (\"Igor Zubeldia\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Real Sociedad - Red Bull Salzburgo 138 (38496599960).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_138_(38496599960).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Real_Sociedad_-_Red_Bull_Salzburgo_138_%2838496599960%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_138_%2838496599960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Real_Sociedad_-_Red_Bull_Salzburgo_138_%2838496599960%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 19:38",
+   "object": "Real Sociedad - Red Bull Salzburgo 138 (38496599960)",
+   "desc": "138",
+   "cats": [
+    "Diego Llorente",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo13838496599960",
+   "photoNumber": "38496599960",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:20:02.222Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"diego llorente\" filetype:bitmap filew:>499"
+  ],
+  "found": 42,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 37,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:51:20.301Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:34:59.934Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 42,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 34,
+   "dated outside his playing years ±1": 1,
+   "under 400 px, or very wide": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:34:52.092Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:25:19.276Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q13382434 filetype:bitmap filew:>499",
+  "found": 39,
+  "removed": {
+   "it depicts another player too": 32,
+   "already in his list, or already set aside there": 4,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:19:31.424Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:29:38.440Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

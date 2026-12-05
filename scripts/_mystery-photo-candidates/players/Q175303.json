@@ -1,0 +1,414 @@
+{
+ "id": "Q175303",
+ "name": "Aaron Lennon",
+ "era": "stopped in 2015 or later",
+ "rank": 739,
+ "category": "Aaron Lennon",
+ "categoriesOnRecord": [
+  "Aaron Lennon"
+ ],
+ "p18": [
+  "Aaron Lennon Brighton v Spurs Amex Opening 30711.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aaron Lennon"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Aaron Lennon March 2009 vs Chelsea.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Aaron Lennon, Andrey Arshavin, Alan Hutton.jpg",
+   "another player's whole name",
+   "andrey arshavin"
+  ],
+  [
+   "Jermaine Jenas, Andrey Arshavin & Alan Hutton 1 (5195072632).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mido Training.jpg",
+   "another player's last name",
+   "mido"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aaron Lennon Brighton v Spurs Amex Opening 30711.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711.jpg/500px-Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1282,
+    "h": 1923,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 16:55:16",
+   "object": "Aaron Lennon Brighton v Spurs Amex Opening 30711",
+   "desc": "Aaron Lennon of Tottenham Hotspur",
+   "cats": [
+    "Aaron Lennon",
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Aaron Lennon"
+    ]
+   ],
+   "photoKey": "aaronlennonbrightonvspursamexopening30711",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1282 x 1923: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.312,
+     "sharp": 887,
+     "quality": null,
+     "lum": 132,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 192
+    },
+    "face": {
+     "x": 0.40719085931777954,
+     "y": 0.15544240176677704,
+     "w": 0.38416439294815063,
+     "h": 0.2561108469963074,
+     "conf": 0.7873537540435791
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Aaron Lennon Brighton v Spurs Amex Opening 30711 2 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711_2_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711_2_%28cropped%29.jpg/500px-Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 724,
+    "original": false
+   },
+   "original": {
+    "w": 1372,
+    "h": 1987,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 16:18:03",
+   "object": "Aaron Lennon Brighton v Spurs Amex Opening 30711 2 (cropped)",
+   "desc": "Aaron Lennon of Tottenham Hotspur",
+   "cats": [
+    "Aaron Lennon",
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Lennon"
+    ]
+   ],
+   "photoKey": "aaronlennonbrightonvspursamexopening307112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Lennon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1372 x 1987: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.059,
+     "sharp": 239,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.472036749124527,
+     "y": 0.08850956708192825,
+     "w": 0.13470062613487244,
+     "h": 0.09303612262010574,
+     "conf": 0.9263120889663696
+    },
+    "crop": {
+     "x": 0.3713,
+     "y": 0.0127,
+     "s": 0.3207,
+     "side": 440,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Aaron Lennon Brighton v Spurs Amex Opening 30711 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711_2.jpg/500px-Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Aaron_Lennon_Brighton_v_Spurs_Amex_Opening_30711_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 16:18:03",
+   "object": "Aaron Lennon Brighton v Spurs Amex Opening 30711 2",
+   "desc": "Aaron Lennon of Tottenham Hotspur",
+   "cats": [
+    "Aaron Lennon",
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aaron Lennon"
+    ]
+   ],
+   "photoKey": "aaronlennonbrightonvspursamexopening307112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aaron Lennon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.088,
+     "sharp": 27,
+     "quality": null,
+     "lum": 147,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.4743509292602539,
+     "y": 0.1995900273323059,
+     "w": 0.048277974128723145,
+     "h": 0.07247903943061829,
+     "conf": 0.611565887928009
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Lennon Chelsea 3 Spurs 0 (15333040844).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lennon_Chelsea_3_Spurs_0_(15333040844).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lennon_Chelsea_3_Spurs_0_%2815333040844%29.jpg/500px-Lennon_Chelsea_3_Spurs_0_%2815333040844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 981,
+    "h": 1269,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Lennon_Chelsea_3_Spurs_0_%2815333040844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2014-12-03 20:38",
+   "object": "Lennon Chelsea 3 Spurs 0 (15333040844)",
+   "desc": "Chelsea 3 Spurs 0",
+   "cats": [
+    "Aaron Lennon",
+    "Chelsea v Tottenham Hotspur, 3 December 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lennonchelsea3spurs015333040844",
+   "photoNumber": "15333040844",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "981 x 1269: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 22,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 876,
+     "quality": null,
+     "lum": 155,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.44785743951797485,
+     "y": 0.13240675628185272,
+     "w": 0.22246158123016357,
+     "h": 0.1719047874212265,
+     "conf": 0.9174546599388123
+    },
+    "crop": {
+     "x": 0.2533,
+     "y": 0,
+     "s": 0.5297,
+     "side": 520,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T15:53:19.126Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q175303 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:33:45.467Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:53:33.542Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Aaron Lennon Brighton v Spurs Amex Opening 30711 2 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:09.281Z"
+ }
+}

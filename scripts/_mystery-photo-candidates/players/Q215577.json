@@ -1,0 +1,309 @@
+{
+ "id": "Q215577",
+ "name": "Eren Derdiyok",
+ "era": "stopped in 2015 or later",
+ "rank": 1331,
+ "category": "Eren Derdiyok",
+ "categoriesOnRecord": [
+  "Eren Derdiyok"
+ ],
+ "p18": [
+  "AUT vs. SUI 2015-11-17 (213).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eren Derdiyok"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "AUT vs. SUI 2015-11-17 (213).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (214).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (215).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (216).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (217).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (247).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Eren Derdiyok, 2017 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eren_Derdiyok,_2017_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Eren_Derdiyok%2C_2017_%28cropped%29.jpg/500px-Eren_Derdiyok%2C_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 816,
+    "original": false
+   },
+   "original": {
+    "w": 835,
+    "h": 1363,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Eren_Derdiyok%2C_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "senolsengul",
+   "date": "Published on 7 November 2017",
+   "object": "Eren Derdiyok, 2017 (cropped)",
+   "desc": "Eren Derdiyok on November 3, 2017",
+   "cats": [
+    "Eren Derdiyok"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eren Derdiyok"
+    ]
+   ],
+   "photoKey": "erenderdiyok2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eren Derdiyok\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "835 x 1363: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.38,
+     "sharp": 193,
+     "quality": null,
+     "lum": 116,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 125
+    },
+    "face": {
+     "x": 0.43491634726524353,
+     "y": 0.07317895442247391,
+     "w": 0.24984851479530334,
+     "h": 0.15310651063919067,
+     "conf": 0.8264832496643066
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "080603 Derdiyok.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:080603_Derdiyok.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/080603_Derdiyok.jpg/500px-080603_Derdiyok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/080603_Derdiyok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.sportreporter.ch",
+   "date": "2008-06-03",
+   "object": "080603 Derdiyok",
+   "desc": "Eren Derdiyok im Trainingslager der Schweizer Fussballnationalmannschaft vor der Euro 2008",
+   "cats": [
+    "Eren Derdiyok",
+    "Schweizer Nationalmannschaft (Training, 3 Jun 2008)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eren Derdiyok"
+    ]
+   ],
+   "photoKey": "080603derdiyok",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eren Derdiyok\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"reporter\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Eren Derdiyok, 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eren_Derdiyok,_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Eren_Derdiyok%2C_2017.jpg/500px-Eren_Derdiyok%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5616,
+    "h": 3744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Eren_Derdiyok%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "senolsengul",
+   "date": "Published on 7 November 2017",
+   "object": "Eren Derdiyok, 2017",
+   "desc": "Eren Derdiyok in November 3, 2017",
+   "cats": [
+    "Eren Derdiyok"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eren Derdiyok"
+    ]
+   ],
+   "photoKey": "erenderdiyok2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eren Derdiyok\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5616 x 3744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:24:26.370Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:22:06.088Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q215577 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T22:16:43.054Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"eren derdiyok\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:32:10.706Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:32:17.604Z"
+ }
+}

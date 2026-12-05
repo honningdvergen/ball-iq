@@ -1,0 +1,351 @@
+{
+ "id": "Q192840",
+ "name": "Sami Hyypiä",
+ "era": "everyone else",
+ "rank": 942,
+ "category": "Sami Hyypiä",
+ "categoriesOnRecord": [
+  "Sami Hyypiä"
+ ],
+ "p18": [
+  "Sami Hyypia 2012.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sami Hyypiä"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "2009-3-14 ManUtd vs LFC Ronaldo Freekick Back.JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Hyypia.jpg",
+   "description: another player's last name",
+   "chambers"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sami Hyypia 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sami_Hyypia_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sami_Hyypia_2012.jpg/500px-Sami_Hyypia_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 466,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sami_Hyypia_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Неймырок/Dmitry Neymyrok/Dmitrij Nejmyrok",
+   "date": "2012-11-22 09:36:44",
+   "object": "Sami Hyypia 2012",
+   "desc": "Finnish football coach and former player Sami Hyypiä",
+   "cats": [
+    "2012-11-21 Bayer Leverkusen open training",
+    "Sami Hyypiä"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sami Hyypiä"
+    ]
+   ],
+   "photoKey": "samihyypia2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "700 x 466: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 781,
+     "quality": null,
+     "lum": 70,
+     "faceShare": 0.491,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.33425477147102356,
+     "y": 0.21546584367752075,
+     "w": 0.32673802971839905,
+     "h": 0.4906161427497864,
+     "conf": 0.8738142251968384
+    },
+    "crop": {
+     "x": 0.197,
+     "y": 0,
+     "s": 0.6657,
+     "side": 466,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Sami Hyypia BHA.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sami_Hyypia_BHA.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sami_Hyypia_BHA.jpg/500px-Sami_Hyypia_BHA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 349,
+    "original": false
+   },
+   "original": {
+    "w": 2469,
+    "h": 1723,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sami_Hyypia_BHA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2014-07-05 14:20",
+   "object": "Sami Hyypia BHA",
+   "desc": "Lewes v BHA pre season July 5th 2014 66",
+   "cats": [
+    "Sami Hyypiä"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sami Hyypiä"
+    ]
+   ],
+   "photoKey": "samihyypiabha",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sami Hyypiä\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2469 x 1723: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.163,
+     "sharp": 522,
+     "quality": null,
+     "lum": 166,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.41514062881469727,
+     "y": 0.22354523837566376,
+     "w": 0.20114630460739136,
+     "h": 0.28817808628082275,
+     "conf": 0.7959383726119995
+    },
+    "crop": {
+     "x": 0.3097,
+     "y": 0,
+     "s": 0.4789,
+     "side": 1182,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Metallist-Bayer-04 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metallist-Bayer-04_(3).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Metallist-Bayer-04_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 468,
+    "h": 441,
+    "original": true
+   },
+   "original": {
+    "w": 468,
+    "h": 441,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Metallist-Bayer-04_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Неймырок",
+   "date": "2015-01-30 20:34:39",
+   "object": "Metallist-Bayer-04 (3)",
+   "desc": "Sami Hyypiä",
+   "cats": [
+    "2012-11-22 Metalist Kharkiv vs Bayer Leverkusen",
+    "Sami Hyypiä"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sami Hyypiä"
+    ]
+   ],
+   "photoKey": "metallistbayer043",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sami Hyypiä\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "468 x 441: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:05:29.905Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:48:23.212Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 0,
+  "best": "Sami Hyypia 2012.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q192840 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:49:38.826Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sami hyypia\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:05:03.051Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:29:50.935Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:30:01.249Z"
+ }
+}

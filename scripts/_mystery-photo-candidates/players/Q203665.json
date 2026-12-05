@@ -1,0 +1,255 @@
+{
+ "id": "Q203665",
+ "name": "Simão Sabrosa",
+ "era": "stopped in 2015 or later",
+ "rank": 1518,
+ "category": "Simão Sabrosa",
+ "categoriesOnRecord": [
+  "Simão Sabrosa"
+ ],
+ "p18": [
+  "Simão Sabrosa (cropped).jpg",
+  "SimaoSabrosaBJK.JPG"
+ ],
+ "removed": {
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Simão Sabrosa"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "doubts": [
+  [
+   "Simão Sabrosa (cropped).jpg",
+   "its text names another player",
+   "\"sidney govou\""
+  ],
+  [
+   "KL 2018 (11).jpg",
+   "its text names another player",
+   "\"sidney govou\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Simao (Madrid).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Simao_(Madrid).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Simao_%28Madrid%29.jpg/500px-Simao_%28Madrid%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Simao_%28Madrid%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "George Groutas",
+   "date": "2009-11-25 23:04:28",
+   "object": "Simao (Madrid)",
+   "desc": "APOEL-Atlético Champions League 2009-2010",
+   "cats": [
+    "Association football players in 2009",
+    "Simão Sabrosa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "simaomadrid",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2592 x 3872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "SimaoSabrosaBJK.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:SimaoSabrosaBJK.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/SimaoSabrosaBJK.JPG/500px-SimaoSabrosaBJK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 791,
+    "h": 954,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/SimaoSabrosaBJK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-02-26",
+   "object": "SimaoSabrosaBJK",
+   "desc": "Simao Beşiktaş formasıyla GS derbisinde",
+   "cats": [
+    "Simão Sabrosa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "simaosabrosabjk",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "791 x 954: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:32:28.655Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q203665 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:26:33.956Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:28:27.056Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"simao sabrosa\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 5,
+   "outside his category: no football word in its categories or text": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:42:17.448Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:14.674Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 2,
+   "its text names another player": 1,
+   "face: cannot reach 3x at the list size": 1,
+   "face: no face": 2
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:08:32.162Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:13.323Z"
+ }
+}

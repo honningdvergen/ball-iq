@@ -1,0 +1,254 @@
+{
+ "id": "Q310723",
+ "name": "Gojko Kačar",
+ "era": "everyone else",
+ "rank": 840,
+ "category": "Gojko Kačar",
+ "categoriesOnRecord": [
+  "Gojko Kačar"
+ ],
+ "p18": [
+  "Gojko Kačar - Hertha BSC Berlin (1).jpg"
+ ],
+ "removed": {
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gojko Kačar"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gojko Kačar - Hertha BSC Berlin (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gojko_Ka%C4%8Dar_-_Hertha_BSC_Berlin_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Gojko_Ka%C4%8Dar_-_Hertha_BSC_Berlin_%281%29.jpg/500px-Gojko_Ka%C4%8Dar_-_Hertha_BSC_Berlin_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Gojko_Ka%C4%8Dar_-_Hertha_BSC_Berlin_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 20:59, 16 July 2009 (UTC)",
+   "date": "2009-07-11",
+   "object": "Gojko Kačar - Hertha BSC Berlin (1)",
+   "desc": "de:Gojko Kačar – de:Hertha BSC Berlin (1)",
+   "cats": [
+    "Gojko Kačar"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gojko Kačar"
+    ]
+   ],
+   "photoKey": "gojkokacarherthabscberlin1",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.327,
+     "sharp": 251,
+     "quality": null,
+     "lum": 109,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 238
+    },
+    "face": {
+     "x": 0.10633066296577454,
+     "y": 0.24064937233924866,
+     "w": 0.47516706585884094,
+     "h": 0.3167608678340912,
+     "conf": 0.8776232004165649
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gojko Kačar - Hertha BSC Berlin (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gojko_Ka%C4%8Dar_-_Hertha_BSC_Berlin_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gojko_Ka%C4%8Dar_-_Hertha_BSC_Berlin_%282%29.jpg/500px-Gojko_Ka%C4%8Dar_-_Hertha_BSC_Berlin_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Gojko_Ka%C4%8Dar_-_Hertha_BSC_Berlin_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 21:02, 16 July 2009 (UTC)",
+   "date": "2009-07-11",
+   "object": "Gojko Kačar - Hertha BSC Berlin (2)",
+   "desc": "de:Gojko Kačar – de:Hertha BSC Berlin (2)",
+   "cats": [
+    "Gojko Kačar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gojko Kačar"
+    ]
+   ],
+   "photoKey": "gojkokacarherthabscberlin2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gojko Kačar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.293,
+     "sharp": 500,
+     "quality": null,
+     "lum": 165,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 140
+    },
+    "face": {
+     "x": 0.3957213759422302,
+     "y": 0.433548241853714,
+     "w": 0.2791534662246704,
+     "h": 0.41919979453086853,
+     "conf": 0.7782123684883118
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:01:45.930Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:17:13.814Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q310723 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:44:04.754Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gojko kacar\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T00:59:58.972Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:50.573Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 2,
+   "a scene, by its text": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:48:57.762Z",
+  "sharpFloor": 300
+ }
+}

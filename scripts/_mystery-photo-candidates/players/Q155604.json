@@ -1,0 +1,343 @@
+{
+ "id": "Q155604",
+ "name": "Vedad Ibišević",
+ "era": "stopped in 2015 or later",
+ "rank": 1353,
+ "category": "Vedad Ibišević",
+ "categoriesOnRecord": [
+  "Vedad Ibišević"
+ ],
+ "p18": [
+  "Vedad Ibišević, Hertha BSC vs. West Ham United 20190731 (077).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vedad Ibišević"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Vedad Ibišević, Hertha BSC vs. West Ham United 20190731 (077).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20150331 2202 AUT BIH 2609 Vedad Ibišević.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150331_2202_AUT_BIH_2609_Vedad_Ibi%C5%A1evi%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/20150331_2202_AUT_BIH_2609_Vedad_Ibi%C5%A1evi%C4%87.jpg/500px-20150331_2202_AUT_BIH_2609_Vedad_Ibi%C5%A1evi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2186,
+    "h": 3285,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/20150331_2202_AUT_BIH_2609_Vedad_Ibi%C5%A1evi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2015-03-31",
+   "object": "20150331 2202 AUT BIH 2609 Vedad Ibišević",
+   "desc": "International friendly Austria vs. Bosnia and Herzegovina, 2015-03-31, Vienna",
+   "cats": [
+    "Austria vs. Bosnia and Herzegovina 2015-03-31",
+    "Vedad Ibišević"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vedad Ibišević"
+    ]
+   ],
+   "photoKey": "201503312202autbih2609vedadibisevic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vedad Ibišević\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2186 x 3285: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.148,
+     "sharp": 432,
+     "quality": null,
+     "lum": 107,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.4777555763721466,
+     "y": 0.043264105916023254,
+     "w": 0.13861867785453796,
+     "h": 0.09227891266345978,
+     "conf": 0.9619777798652649
+    },
+    "crop": {
+     "x": 0.3606,
+     "y": 0,
+     "s": 0.33,
+     "side": 721,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Vedad ibisevic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vedad_ibisevic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Vedad_ibisevic.jpg/500px-Vedad_ibisevic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 604,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Vedad_ibisevic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Vedad ibisevic",
+   "desc": "Neuzugang 2012: Ibisevic bei seinem ersten VfB-Training. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Players of VfB Stuttgart 2011/2012",
+    "Vedad Ibišević"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vedad Ibišević"
+    ]
+   ],
+   "photoKey": "vedadibisevic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vedad Ibišević\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "604 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.064,
+     "sharp": 305,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 191
+    },
+    "face": {
+     "x": 0.22651883959770203,
+     "y": 0.15950259566307068,
+     "w": 0.38297709822654724,
+     "h": 0.28924793004989624,
+     "conf": 0.829977810382843
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9119,
+     "side": 551,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "20150331 2210 AUT BIH 2653.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150331_2210_AUT_BIH_2653.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/20150331_2210_AUT_BIH_2653.jpg/500px-20150331_2210_AUT_BIH_2653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1404,
+    "h": 2110,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/20150331_2210_AUT_BIH_2653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2015-03-31",
+   "object": "20150331 2210 AUT BIH 2653",
+   "desc": "International friendly Austria vs. Bosnia and Herzegovina, 2015-03-31, Vienna",
+   "cats": [
+    "Austria vs. Bosnia and Herzegovina 2015-03-31",
+    "Vedad Ibišević"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "201503312210autbih2653",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1404 x 2110: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:26:24.435Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q155604 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T22:18:33.891Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:25:55.377Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "20150331 2202 AUT BIH 2609 Vedad Ibišević.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vedad ibisevic\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:33:17.343Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:29.329Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 4,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:04:41.925Z",
+  "sharpFloor": 300
+ }
+}

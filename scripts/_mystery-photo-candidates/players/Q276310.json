@@ -1,0 +1,173 @@
+{
+ "id": "Q276310",
+ "name": "Duncan Edwards",
+ "era": "everyone else",
+ "rank": 1826,
+ "category": "Duncan Edwards",
+ "categoriesOnRecord": [
+  "Duncan Edwards"
+ ],
+ "p18": [
+  "DuncanEdwards1.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "not a picture": 1,
+  "description: another player's last name": 1,
+  "art, by its text or categories": 5,
+  "a relative": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Duncan Edwards"
+   ],
+   "files": 9,
+   "skipped": [
+    [
+     "Duncan Edwards Leisure Centre",
+     "its title is about something else"
+    ],
+    [
+     "Duncan Edwards statue, Dudley",
+     "art or objects (\"statue\")"
+    ],
+    [
+     "Munich air disaster, 1958",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Busby babes 1955.jpg",
+   "another player's last name",
+   "busby"
+  ]
+ ],
+ "doubts": [
+  [
+   "Duncan Edwards honoured as Dell Stadium declared Peace Field site (51669095962).jpg",
+   "description: another player's last name",
+   "clark"
+  ],
+  [
+   "Duncan Edwards honoured as Dell Stadium declared Peace Field site (51670111098).jpg",
+   "a relative",
+   "\"children\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:50:28.943Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:49:41.990Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q276310 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:49:42.128Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"duncan edwards\" filetype:bitmap filew:>499"
+  ],
+  "found": 83,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 4,
+   "art, by its name": 19,
+   "file name: a joining word": 2,
+   "art, by its text or categories": 16,
+   "outside his category: his whole name not in its file name or title": 13,
+   "under 400 px, or very wide": 4,
+   "outside his category: no date, or a date outside his playing years": 22
+  },
+  "added": 0,
+  "at": "2026-12-05T02:09:09.020Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:55.602Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "already in his lists": 3,
+   "not a picture": 1,
+   "art, by its text or categories": 4,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:19:18.015Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:40:41.142Z"
+ }
+}

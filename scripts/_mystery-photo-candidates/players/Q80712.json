@@ -1,0 +1,582 @@
+{
+ "id": "Q80712",
+ "name": "Michael Keane",
+ "era": "playing now",
+ "rank": 1950,
+ "category": "Michael Keane",
+ "categoriesOnRecord": [
+  "Michael Keane"
+ ],
+ "p18": [
+  "Michael Keane 2017.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 39
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michael Keane"
+   ],
+   "files": 54,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Antonio Mirko Čolak and Michael Keane 2.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Antonio Mirko Čolak and Michael Keane 3.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Antonio Mirko Čolak and Michael Keane.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Arsenal Vs Burnley (24108353364).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal Vs Burnley (24642895021).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "England U19 squad v Greece U19.jpg",
+   "its text names another player",
+   "\"sam johnstone\""
+  ],
+  [
+   "Manchester United v Everton, 17 September 2017 (32).jpg",
+   "depicts: also in a category of another player (\"Marouane Fellaini in 2017\")",
+   ""
+  ],
+  [
+   "Everton 0 Chelsea 0 (27471937519).jpg",
+   "depicts: also in a category of another player (\"Eden Hazard in 2017\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Michael Keane 3 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Keane_3_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Michael_Keane_3_%28cropped%29.jpg/500px-Michael_Keane_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 382,
+    "original": false
+   },
+   "original": {
+    "w": 1583,
+    "h": 1209,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Michael_Keane_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik",
+   "date": "2012-07-03 17:51:53",
+   "object": "Michael Keane 3 (cropped)",
+   "desc": "Michael Keane playing for England U-19",
+   "cats": [
+    "England U-19 - Croatia U-19, 3 July 2012",
+    "Michael Keane"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Keane"
+    ]
+   ],
+   "photoKey": "michaelkeane3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Keane\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1583 x 1209: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Michael Keane 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Keane_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Michael_Keane_2.jpg/500px-Michael_Keane_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 728,
+    "original": false
+   },
+   "original": {
+    "w": 2111,
+    "h": 3074,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Michael_Keane_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik",
+   "date": "2012-07-03 17:48:18",
+   "object": "Michael Keane 2",
+   "desc": "Michael Keane playing for England U-19",
+   "cats": [
+    "England U-19 - Croatia U-19, 3 July 2012",
+    "Michael Keane"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Keane"
+    ]
+   ],
+   "photoKey": "michaelkeane2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Keane\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2111 x 3074: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 406,
+     "quality": null,
+     "lum": 121,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.4634673297405243,
+     "y": 0.16564755141735077,
+     "w": 0.20019903779029846,
+     "h": 0.13753940165042877,
+     "conf": 0.8469365835189819
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Michael Keane 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Keane_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Michael_Keane_3.jpg/500px-Michael_Keane_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1583,
+    "h": 2376,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Michael_Keane_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik",
+   "date": "2012-07-03 17:51:53",
+   "object": "Michael Keane 3",
+   "desc": "Michael Keane playing for England U-19",
+   "cats": [
+    "England U-19 - Croatia U-19, 3 July 2012",
+    "Michael Keane"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Keane"
+    ]
+   ],
+   "photoKey": "michaelkeane3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Keane\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1583 x 2376: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.131,
+     "sharp": 214,
+     "quality": null,
+     "lum": 119,
+     "pitch": -18,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.5061689019203186,
+     "y": 0.03568991646170616,
+     "w": 0.14681023359298706,
+     "h": 0.09785906970500946,
+     "conf": 0.708500325679779
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Keane Michael.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Keane_Michael.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Keane_Michael.jpg/500px-Keane_Michael.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3447,
+    "h": 2297,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Keane_Michael.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik",
+   "date": "2012-07-03 17:54:15",
+   "object": "Keane Michael",
+   "desc": "Michael Keane",
+   "cats": [
+    "England U-19 - Croatia U-19, 3 July 2012",
+    "Michael Keane"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Keane"
+    ]
+   ],
+   "photoKey": "keanemichael",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Keane\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3447 x 2297: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Michael Keane 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Keane_4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Michael_Keane_4.jpg/500px-Michael_Keane_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2024,
+    "h": 3039,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Michael_Keane_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik",
+   "date": "2012-07-03 19:23:18",
+   "object": "Michael Keane 4",
+   "desc": "Michael Keane",
+   "cats": [
+    "England U-19 - Croatia U-19, 3 July 2012",
+    "Michael Keane"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Keane"
+    ]
+   ],
+   "photoKey": "michaelkeane4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Keane\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2024 x 3039: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.312,
+     "sharp": 610,
+     "quality": null,
+     "lum": 112,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.2315359115600586,
+     "y": 0.1864953637123108,
+     "w": 0.2908717393875122,
+     "h": 0.19370198249816895,
+     "conf": 0.7468554973602295
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Michael Keane.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Keane.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Michael_Keane.jpg/500px-Michael_Keane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2024,
+    "h": 3039,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Michael_Keane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik",
+   "date": "2012-07-03 17:40:44",
+   "object": "Michael Keane",
+   "desc": "Michael Keane playing for England U19",
+   "cats": [
+    "England U-19 - Croatia U-19, 3 July 2012",
+    "Michael Keane"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Keane"
+    ]
+   ],
+   "photoKey": "michaelkeane",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Keane\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2024 x 3039: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 226,
+     "quality": null,
+     "lum": 108,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.5908248424530029,
+     "y": 0.052735231816768646,
+     "w": 0.10569345951080322,
+     "h": 0.07034432888031006,
+     "conf": 0.62284255027771
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T18:12:47.612Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:08:28.614Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"michael keane\" filetype:bitmap filew:>499"
+  ],
+  "found": 86,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: another player's last name": 28,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 43,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T05:45:31.976Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:34:42.573Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 54,
+  "removed": {
+   "already in his lists": 12,
+   "also in another person's category": 38,
+   "under 400 px, or very wide": 3,
+   "description: another player's last name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:18:20.727Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:24:24.733Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q80712 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "it depicts another player too": 2,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:17:03.386Z"
+ }
+}

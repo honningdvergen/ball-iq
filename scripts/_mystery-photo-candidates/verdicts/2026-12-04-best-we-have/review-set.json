@@ -1,0 +1,7408 @@
+[
+ {
+  "id": "Q368441",
+  "name": "James Rodríguez",
+  "file": "James Rodríguez (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Rodr%C3%ADguez_(cropped).jpg",
+  "crop": {
+   "x": 0.3204,
+   "y": 0.0349,
+   "s": 0.4835
+  },
+  "face": {
+   "x": 0.4588639736175537,
+   "y": 0.1075315922498703,
+   "w": 0.18136322498321533,
+   "h": 0.08378604054450989
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2014-06-19",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q1911",
+  "name": "Olivier Giroud",
+  "file": "Olivier Giroud (51100321546) (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Olivier_Giroud_(51100321546)_(cropped).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0058,
+   "s": 1
+  },
+  "face": {
+   "x": 0.31022101640701294,
+   "y": 0.20548179745674133,
+   "w": 0.5132997632026672,
+   "h": 0.3848990499973297
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2017-10-07 21:48",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q251683",
+  "name": "Ángel Di María",
+  "file": "Ángel Di María 2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%81ngel_Di_Mar%C3%ADa_2017.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0053,
+   "s": 1
+  },
+  "face": {
+   "x": 0.23169788718223572,
+   "y": 0.1852494329214096,
+   "w": 0.6139931678771973,
+   "h": 0.40986019372940063
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2017-11-11 21:26:42",
+  "dateFits": true,
+  "wholeHead": false
+ },
+ {
+  "id": "Q152377",
+  "name": "Marco Reus",
+  "file": "Marco Reus 2014.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marco_Reus_2014.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0336,
+   "s": 0.9957
+  },
+  "face": {
+   "x": 0.1956517994403839,
+   "y": 0.2465774118900299,
+   "w": 0.3775644600391388,
+   "h": 0.251719206571579
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2014-08-09",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q168740",
+  "name": "Juan Mata",
+  "file": "Juan Mata 271801a.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Juan_Mata_271801a.jpg",
+  "crop": {
+   "x": 0.1541,
+   "y": 0,
+   "s": 0.8459
+  },
+  "face": {
+   "x": 0.3668752908706665,
+   "y": 0.18857638537883759,
+   "w": 0.35804808139801025,
+   "h": 0.33536309003829956
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2012-05-21",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q192671",
+  "name": "Arturo Vidal",
+  "file": "Arturo Vidal 2019 03 17 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arturo_Vidal_2019_03_17_1.jpg",
+  "crop": {
+   "x": 0.3024,
+   "y": 0,
+   "s": 0.4128
+  },
+  "face": {
+   "x": 0.426362007856369,
+   "y": 0.06107212230563164,
+   "w": 0.1874963343143463,
+   "h": 0.11435297131538391
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2019-03-17",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q26932598",
+  "name": "Achraf Hakimi",
+  "file": "Achraf Hakimi France v Morocco 9 July 2026-037.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Achraf_Hakimi_France_v_Morocco_9_July_2026-037.jpg",
+  "crop": {
+   "x": 0.3864,
+   "y": 0.022,
+   "s": 0.2468
+  },
+  "face": {
+   "x": 0.4662153720855713,
+   "y": 0.10352551937103271,
+   "w": 0.11847567558288574,
+   "h": 0.1778947412967682
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2026-07-09 15:33:54",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q180553",
+  "name": "Alexis Sánchez",
+  "file": "Alexis Sánchez 2011.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexis_S%C3%A1nchez_2011.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0765,
+   "s": 1
+  },
+  "face": {
+   "x": 0.2657164931297302,
+   "y": 0.2792596220970154,
+   "w": 0.46479910612106323,
+   "h": 0.36816859245300293
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2011-12-28 10:26:10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q165772",
+  "name": "Harry Maguire",
+  "file": "Harry Maguire 17-12-2016 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harry_Maguire_17-12-2016_1.jpg",
+  "crop": {
+   "x": 0.031,
+   "y": 0.0711,
+   "s": 0.5859
+  },
+  "face": {
+   "x": 0.09452235698699951,
+   "y": 0.145990788936615,
+   "w": 0.2550808787345886,
+   "h": 0.12310624122619629
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2016-12-17 17:09:41",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q294951",
+  "name": "Christian Eriksen",
+  "file": "Christian Eriksen v Arsenal 1314.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Christian_Eriksen_v_Arsenal_1314.jpg",
+  "crop": {
+   "x": 0.2889,
+   "y": 0.0496,
+   "s": 0.4817
+  },
+  "face": {
+   "x": 0.4298116862773895,
+   "y": 0.15776315331459045,
+   "w": 0.19354775547981262,
+   "h": 0.145735502243042
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2014-01-04 17:20:23",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q59306386",
+  "name": "Bukayo Saka",
+  "file": "Bukayo Saka England v Panama 27 June 26-108 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Panama_27_June_26-108_(cropped).jpg",
+  "crop": {
+   "x": 0.1341,
+   "y": 0.0143,
+   "s": 0.792
+  },
+  "face": {
+   "x": 0.44682663679122925,
+   "y": 0.16774815320968628,
+   "w": 0.3312750458717346,
+   "h": 0.2278311848640442
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-27 17:21:53",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q776878",
+  "name": "Takumi Minamino",
+  "file": "FC Salzburg gegen Liverpool FC (UEFA Champions League 10.Dezember 2019) 66.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Liverpool_FC_(UEFA_Champions_League_10.Dezember_2019)_66.jpg",
+  "crop": {
+   "x": 0.1442,
+   "y": 0,
+   "s": 0.6859
+  },
+  "face": {
+   "x": 0.3677784502506256,
+   "y": 0.1516750603914261,
+   "w": 0.26490411162376404,
+   "h": 0.18893374502658844
+  },
+  "how": "second look",
+  "names": false,
+  "look": "second look",
+  "date": "2019-12-10 18:40:40",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q6147586",
+  "name": "Jamie Vardy",
+  "file": "Jamie Vardy 18 Ağustos 2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jamie_Vardy_18_A%C4%9Fustos_2019.jpg",
+  "crop": {
+   "x": 0.2387,
+   "y": 0.0183,
+   "s": 0.4996
+  },
+  "face": {
+   "x": 0.3351477384567261,
+   "y": 0.10080960392951965,
+   "w": 0.20547455549240112,
+   "h": 0.1175900399684906
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2019-08-18 16:42:43",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19509544",
+  "name": "Federico Valverde",
+  "file": "20171114 AUT URU 4530.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4530.jpg",
+  "crop": {
+   "x": 0.1509,
+   "y": 0,
+   "s": 0.666
+  },
+  "face": {
+   "x": 0.28039366006851196,
+   "y": 0.3185461461544037,
+   "w": 0.35251104831695557,
+   "h": 0.5293081998825073
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2017-11-14 20:42:07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q30729096",
+  "name": "Phil Foden",
+  "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2724 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2724_(cropped).jpg",
+  "crop": {
+   "x": 0.2222,
+   "y": 0.0044,
+   "s": 0.2805
+  },
+  "face": {
+   "x": 0.2906182110309601,
+   "y": 0.05438275262713432,
+   "w": 0.12830016016960144,
+   "h": 0.0943591445684433
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2023-10-04",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q3529022",
+  "name": "Timo Werner",
+  "file": "Timo werner.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Timo_werner.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.20289403200149536,
+   "y": 0.19081290066242218,
+   "w": 0.45596176385879517,
+   "h": 0.3937486410140991
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2013-07-06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q29491",
+  "name": "Chris Smalling",
+  "file": "CSKA-MU 2017 (8).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CSKA-MU_2017_(8).jpg",
+  "crop": {
+   "x": 0.116,
+   "y": 0.0389,
+   "s": 0.4813
+  },
+  "face": {
+   "x": 0.27906033396720886,
+   "y": 0.12213512510061264,
+   "w": 0.21716684103012085,
+   "h": 0.15100106596946716
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2017-09-28 11:37:59",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q3195361",
+  "name": "Kepa Arrizabalaga",
+  "file": "Kepa Arrizabalaga 29122024 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kepa_Arrizabalaga_29122024_(1).jpg",
+  "crop": {
+   "x": 0.4115,
+   "y": 0.087,
+   "s": 0.4936
+  },
+  "face": {
+   "x": 0.6091071367263794,
+   "y": 0.18116511404514313,
+   "w": 0.1850287914276123,
+   "h": 0.10862229764461517
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2024-12-29 13:37:58",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q28801927",
+  "name": "Cody Gakpo",
+  "file": "Cody Gakpo Liverpool FC 20261103 (1).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_Liverpool_FC_20261103_(1).JPG",
+  "crop": {
+   "x": 0.1916,
+   "y": 0.0355,
+   "s": 0.5879
+  },
+  "face": {
+   "x": 0.4304566979408264,
+   "y": 0.132505401968956,
+   "w": 0.26600784063339233,
+   "h": 0.17732150852680206
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-11-03 19:20:37",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q42728914",
+  "name": "Rodrygo",
+  "file": "Rodrygo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rodrygo.jpg",
+  "crop": {
+   "x": 0.0219,
+   "y": 0.0244,
+   "s": 0.7267
+  },
+  "face": {
+   "x": 0.20160189270973206,
+   "y": 0.15286582708358765,
+   "w": 0.28023362159729004,
+   "h": 0.1576177179813385
+  },
+  "how": "commons search",
+  "names": true,
+  "look": null,
+  "date": "2026",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q275841",
+  "name": "Masato Morishige",
+  "file": "Masato Morishige -off.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Masato_Morishige_-off.jpg",
+  "crop": {
+   "x": 0.2445,
+   "y": 0.0131,
+   "s": 0.639
+  },
+  "face": {
+   "x": 0.40238749980926514,
+   "y": 0.08219409734010696,
+   "w": 0.2396068572998047,
+   "h": 0.07971452921628952
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2010-05-22 15:59",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q26704703",
+  "name": "Federico Chiesa",
+  "file": "Federico Chiesa 06042025 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Federico_Chiesa_06042025_(1).jpg",
+  "crop": {
+   "x": 0.3016,
+   "y": 0.0764,
+   "s": 0.3868
+  },
+  "face": {
+   "x": 0.47309964895248413,
+   "y": 0.1608627289533615,
+   "w": 0.14507818222045898,
+   "h": 0.09748737514019012
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-04-06 12:43:43",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q28861547",
+  "name": "Raphinha",
+  "file": "Raphinha Brazil V Morocco 13 June 2026-208.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-208.jpg",
+  "crop": {
+   "x": 0.1934,
+   "y": 0.0464,
+   "s": 0.5437
+  },
+  "face": {
+   "x": 0.4168873429298401,
+   "y": 0.13206133246421814,
+   "w": 0.2521483898162842,
+   "h": 0.16808858513832092
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-13 19:11:33",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q59490",
+  "name": "Serge Gnabry",
+  "file": "Rusu21vsGeru21 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rusu21vsGeru21_(1).jpg",
+  "crop": {
+   "x": 0.0574,
+   "y": 0,
+   "s": 0.7299
+  },
+  "face": {
+   "x": 0.27734237909317017,
+   "y": 0.27038490772247314,
+   "w": 0.2846192717552185,
+   "h": 0.3445560932159424
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2016-03-29",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q558874",
+  "name": "Shūichi Gonda",
+  "file": "Shuichi Gonda (2010).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shuichi_Gonda_(2010).jpg",
+  "crop": {
+   "x": 0.1421,
+   "y": 0,
+   "s": 0.6322
+  },
+  "face": {
+   "x": 0.3328689932823181,
+   "y": 0.16844402253627777,
+   "w": 0.25498831272125244,
+   "h": 0.25490468740463257
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2010-05-22 15:59",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18924954",
+  "name": "Lucas Hernandez",
+  "file": "Lucas Hernandez France v Senegal 16 June 2026-394.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lucas_Hernandez_France_v_Senegal_16_June_2026-394.jpg",
+  "crop": {
+   "x": 0.1846,
+   "y": 0.0335,
+   "s": 0.656
+  },
+  "face": {
+   "x": 0.2766806483268738,
+   "y": 0.12969103455543518,
+   "w": 0.3148951530456543,
+   "h": 0.20992955565452576
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-16 15:54:35",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q23762815",
+  "name": "Dušan Vlahović",
+  "file": "Dušan Vlahović 20261002 (1) (cropped).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Vlahovi%C4%87_20261002_(1)_(cropped).JPG",
+  "crop": {
+   "x": 0.0765,
+   "y": 0,
+   "s": 0.7148
+  },
+  "face": {
+   "x": 0.35650157928466797,
+   "y": 0.12493614107370377,
+   "w": 0.30112695693969727,
+   "h": 0.22181373834609985
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-10-02 20:12:04",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q558890",
+  "name": "Shusaku Nishikawa",
+  "file": "Shusaku Nishikawa 2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shusaku_Nishikawa_2026.jpg",
+  "crop": {
+   "x": 0.0931,
+   "y": 0,
+   "s": 0.8306
+  },
+  "face": {
+   "x": 0.3673741817474365,
+   "y": 0.17043893039226532,
+   "w": 0.31141167879104614,
+   "h": 0.20765985548496246
+  },
+  "how": "commons search",
+  "names": true,
+  "look": null,
+  "date": "2026-06-13 14:52:12",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q509374",
+  "name": "Juan Cuadrado",
+  "file": "Cuadrado 2017 (edited).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cuadrado_2017_(edited).jpg",
+  "crop": {
+   "x": 0.2069,
+   "y": 0.0505,
+   "s": 0.4981
+  },
+  "face": {
+   "x": 0.3430963158607483,
+   "y": 0.17190033197402954,
+   "w": 0.18681859970092773,
+   "h": 0.1400263011455536
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2017-05-21 15:37:53",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q14947422",
+  "name": "Héctor Bellerín",
+  "file": "Hector Bellerin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hector_Bellerin.jpg",
+  "crop": {
+   "x": 0.2149,
+   "y": 0,
+   "s": 0.4911
+  },
+  "face": {
+   "x": 0.395212858915329,
+   "y": 0.0819670632481575,
+   "w": 0.1841900646686554,
+   "h": 0.09744194895029068
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2012-05-02 18:59:00",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q326240",
+  "name": "Ross Barkley",
+  "file": "Ross Barkley6.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ross_Barkley6.jpg",
+  "crop": {
+   "x": 0.0513,
+   "y": 0.0648,
+   "s": 0.7036
+  },
+  "face": {
+   "x": 0.2245379388332367,
+   "y": 0.21707819402217865,
+   "w": 0.26382482051849365,
+   "h": 0.1756594032049179
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2012-07-03 19:23:36",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q982113",
+  "name": "Mū Kanazaki",
+  "file": "Mu Kanazaki FCN 2013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mu_Kanazaki_FCN_2013.jpg",
+  "crop": {
+   "x": 0.1974,
+   "y": 0.0065,
+   "s": 0.711
+  },
+  "face": {
+   "x": 0.4136136770248413,
+   "y": 0.17613056302070618,
+   "w": 0.2666998505592346,
+   "h": 0.1958254873752594
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2013-06-23",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q1083432",
+  "name": "Kieran Trippier",
+  "file": "Kieran Trippier 2018-07-14.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kieran_Trippier_2018-07-14.jpg",
+  "crop": {
+   "x": 0.1018,
+   "y": 0,
+   "s": 0.4657
+  },
+  "face": {
+   "x": 0.29456037282943726,
+   "y": 0.1802964210510254,
+   "w": 0.1874019205570221,
+   "h": 0.28131821751594543
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-07-14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19392",
+  "name": "Éver Banega",
+  "file": "Spartak-Sevilla (6).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spartak-Sevilla_(6).jpg",
+  "crop": {
+   "x": 0.4316,
+   "y": 0.1073,
+   "s": 0.2692
+  },
+  "face": {
+   "x": 0.5294510126113892,
+   "y": 0.22294959425926208,
+   "w": 0.11398446559906006,
+   "h": 0.17689833045005798
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2017-10-18 20:46:51",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q94699949",
+  "name": "Florian Wirtz",
+  "file": "Florian Wirtz Ecuador v Germany 25 June 2026-007.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-007.jpg",
+  "crop": {
+   "x": 0.1565,
+   "y": 0.0444,
+   "s": 0.6941
+  },
+  "face": {
+   "x": 0.31834304332733154,
+   "y": 0.18382279574871063,
+   "w": 0.27671104669570923,
+   "h": 0.18447767198085785
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-25 15:23:41",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15915040",
+  "name": "Andy Robertson",
+  "file": "Andy Robertson Scotland v Bolivia 6 June 2026-34.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Andy_Robertson_Scotland_v_Bolivia_6_June_2026-34.jpg",
+  "crop": {
+   "x": 0.277,
+   "y": 0.0321,
+   "s": 0.4178
+  },
+  "face": {
+   "x": 0.40601789951324463,
+   "y": 0.11509260535240173,
+   "w": 0.1680648922920227,
+   "h": 0.11203600466251373
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-06 15:39:59",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20090225",
+  "name": "Nicolò Barella",
+  "file": "Nicolò Barella in 2021 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nicol%C3%B2_Barella_in_2021_(cropped).jpg",
+  "crop": {
+   "x": 0.0858,
+   "y": 0,
+   "s": 0.8105
+  },
+  "face": {
+   "x": 0.26946064829826355,
+   "y": 0.19048386812210083,
+   "w": 0.36112889647483826,
+   "h": 0.3419954180717468
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-03-28 22:58:24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15956282",
+  "name": "Breel Embolo",
+  "file": "Breel Embolo 2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Breel_Embolo_2018.jpg",
+  "crop": {
+   "x": 0.2856,
+   "y": 0,
+   "s": 0.6621
+  },
+  "face": {
+   "x": 0.5772518515586853,
+   "y": 0.09182257205247879,
+   "w": 0.2799943685531616,
+   "h": 0.1500207781791687
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-10-01 20:07:57",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q29624459",
+  "name": "Scott McTominay",
+  "file": "Scott McTominay Scotland v Bolivia 6 June 2026-41.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Scott_McTominay_Scotland_v_Bolivia_6_June_2026-41.jpg",
+  "crop": {
+   "x": 0.0337,
+   "y": 0,
+   "s": 0.9391
+  },
+  "face": {
+   "x": 0.21590080857276917,
+   "y": 0.1713952124118805,
+   "w": 0.39437106251716614,
+   "h": 0.2629096210002899
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-06 15:58:09",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q16648816",
+  "name": "Yerry Mina",
+  "file": "Yerry Mina, Colombia NT presidential send-off, Jun 2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yerry_Mina,_Colombia_NT_presidential_send-off,_Jun_2026.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0122,
+   "s": 1
+  },
+  "face": {
+   "x": 0.10040348768234253,
+   "y": 0.18931370973587036,
+   "w": 0.5132003426551819,
+   "h": 0.37620067596435547
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-04",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q56332606",
+  "name": "Ronald Araújo",
+  "file": "Матч «Динамо» - «Барселона» 0-1. 2 листопада 2021 року — 1289463 (Ronald Araújo).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%91%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0%C2%BB_0-1._2_%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%B0%D0%B4%D0%B0_2021_%D1%80%D0%BE%D0%BA%D1%83_%E2%80%94_1289463_(Ronald_Ara%C3%BAjo).jpg",
+  "crop": {
+   "x": 0.3223,
+   "y": 0,
+   "s": 0.5556
+  },
+  "face": {
+   "x": 0.5865197777748108,
+   "y": 0.17412155866622925,
+   "w": 0.2309722900390625,
+   "h": 0.3181001842021942
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-11-02",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q96396963",
+  "name": "Nuno Mendes",
+  "file": "Nuno Mendes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nuno_Mendes.jpg",
+  "crop": {
+   "x": 0.194,
+   "y": 0,
+   "s": 0.7234
+  },
+  "face": {
+   "x": 0.41563260555267334,
+   "y": 0.17822566628456116,
+   "w": 0.3016427755355835,
+   "h": 0.3573998510837555
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-04-02",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q62085431",
+  "name": "Ayase Ueda",
+  "file": "Go Ahead Eagles - Feyenoord - 53679351240 (Ayase Ueda 02).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679351240_(Ayase_Ueda_02).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0436,
+   "s": 1
+  },
+  "face": {
+   "x": 0.35508236289024353,
+   "y": 0.20796751976013184,
+   "w": 0.5467104911804199,
+   "h": 0.36399030685424805
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2024-04-25 19:35:23",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q16972254",
+  "name": "Dani Ceballos",
+  "file": "Dani Ceballos, Real Madrid, 2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dani_Ceballos,_Real_Madrid,_2022.jpg",
+  "crop": {
+   "x": 0.1017,
+   "y": 0.1766,
+   "s": 0.708
+  },
+  "face": {
+   "x": 0.16236922144889832,
+   "y": 0.2943711280822754,
+   "w": 0.3185100555419922,
+   "h": 0.21213483810424805
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2022-05-29 17:34",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15406583",
+  "name": "Corentin Tolisso",
+  "file": "Portrait Corentin Tolisso (fév 2023).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_Corentin_Tolisso_(f%C3%A9v_2023).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.1016,
+   "s": 1
+  },
+  "face": {
+   "x": 0.25612562894821167,
+   "y": 0.3127041757106781,
+   "w": 0.5828911066055298,
+   "h": 0.43696776032447815
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2023-02-09 20:23:54",
+  "dateFits": true,
+  "wholeHead": false
+ },
+ {
+  "id": "Q339252",
+  "name": "Loris Karius",
+  "file": "Loris-Karius-2015-07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Loris-Karius-2015-07.jpg",
+  "crop": {
+   "x": 0.2887,
+   "y": 0.0029,
+   "s": 0.517
+  },
+  "face": {
+   "x": 0.48162296414375305,
+   "y": 0.10964751988649368,
+   "w": 0.20353373885154724,
+   "h": 0.13713118433952332
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2015-07-11",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q2092171",
+  "name": "Denís Suárez",
+  "file": "Denis Suárez (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez_(3).jpg",
+  "crop": {
+   "x": 0.184,
+   "y": 0.0004,
+   "s": 0.6144
+  },
+  "face": {
+   "x": 0.3139048218727112,
+   "y": 0.13471347093582153,
+   "w": 0.2622527480125427,
+   "h": 0.20979782938957214
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2012-07-06 19:34",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q21484766",
+  "name": "Ademola Lookman",
+  "file": "Ademola Lookman (2019).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ademola_Lookman_(2019).jpg",
+  "crop": {
+   "x": 0.2705,
+   "y": 0.1479,
+   "s": 0.4731
+  },
+  "face": {
+   "x": 0.39589154720306396,
+   "y": 0.25699570775032043,
+   "w": 0.1861070990562439,
+   "h": 0.13988453149795532
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2019-07-24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q56254739",
+  "name": "Hidemasa Morita",
+  "file": "Hidemasa Morita 17102026 (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hidemasa_Morita_17102026_(3).jpg",
+  "crop": {
+   "x": 0.1964,
+   "y": 0,
+   "s": 0.6159
+  },
+  "face": {
+   "x": 0.2761510908603668,
+   "y": 0.11736472696065903,
+   "w": 0.28204092383384705,
+   "h": 0.23086166381835938
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-10-17 14:47:22",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15963873",
+  "name": "Thomas Partey",
+  "file": "Thomas Partey 5 England v Ghana at 2026 Fifa World Cup by YantsImages 02 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Partey_5_England_v_Ghana_at_2026_Fifa_World_Cup_by_YantsImages_02_(cropped).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0265,
+   "s": 1
+  },
+  "face": {
+   "x": 0.42136549949645996,
+   "y": 0.20313841104507446,
+   "w": 0.4295227527618408,
+   "h": 0.2796311378479004
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-24 01:03:48",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15065431",
+  "name": "Aleksandr Golovin",
+  "file": "Aleksandr Golovin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Golovin.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0329,
+   "s": 1
+  },
+  "face": {
+   "x": 0.2777177691459656,
+   "y": 0.23123854398727417,
+   "w": 0.44013649225234985,
+   "h": 0.29329800605773926
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2017-06-17 15:51:17",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q45179405",
+  "name": "Anthony Gordon",
+  "file": "Anthony Gordon England v Ghana 23 June 2026-017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Anthony_Gordon_England_v_Ghana_23_June_2026-017.jpg",
+  "crop": {
+   "x": 0.1583,
+   "y": 0.0435,
+   "s": 0.6275
+  },
+  "face": {
+   "x": 0.39611655473709106,
+   "y": 0.1488901823759079,
+   "w": 0.281188428401947,
+   "h": 0.18744300305843353
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-23 15:16:55",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q21693199",
+  "name": "Christopher Nkunku",
+  "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3321 by Stepro (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3321_by_Stepro_(cropped).jpg",
+  "crop": {
+   "x": 0.324,
+   "y": 0,
+   "s": 0.5224
+  },
+  "face": {
+   "x": 0.49680963158607483,
+   "y": 0.10137498378753662,
+   "w": 0.23717167973518372,
+   "h": 0.22208821773529053
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2022-07-30",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q26255506",
+  "name": "Diogo Dalot",
+  "file": "Portrait - Diogo Dalot (Man's Health).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_-_Diogo_Dalot_(Man%27s_Health).jpg",
+  "crop": {
+   "x": 0.274,
+   "y": 0.1381,
+   "s": 0.4478
+  },
+  "face": {
+   "x": 0.33986520767211914,
+   "y": 0.22371023893356323,
+   "w": 0.18514806032180786,
+   "h": 0.12342128157615662
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2021-03-15",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q26266244",
+  "name": "Noussair Mazraoui",
+  "file": "Noussair Mazraoui France v Morocco 9 July 2026-125 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Noussair_Mazraoui_France_v_Morocco_9_July_2026-125_(cropped).jpg",
+  "crop": {
+   "x": 0.1957,
+   "y": 0.0053,
+   "s": 0.655
+  },
+  "face": {
+   "x": 0.40310239791870117,
+   "y": 0.12727893888950348,
+   "w": 0.3093351721763611,
+   "h": 0.25263601541519165
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-07-09 16:51:00",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q26934107",
+  "name": "Justin Kluivert",
+  "file": "Justin Kluivert 2023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Justin_Kluivert_2023.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0353,
+   "s": 1
+  },
+  "face": {
+   "x": 0.16119053959846497,
+   "y": 0.2624534070491791,
+   "w": 0.4974239766597748,
+   "h": 0.39974114298820496
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2023-06-23",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q65925174",
+  "name": "Xavi Simons",
+  "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2672 (Xavi Simons).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2672_(Xavi_Simons).jpg",
+  "crop": {
+   "x": 0.2759,
+   "y": 0.0287,
+   "s": 0.564
+  },
+  "face": {
+   "x": 0.4268116056919098,
+   "y": 0.14883941411972046,
+   "w": 0.2121623456478119,
+   "h": 0.13958337903022766
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2023-10-04",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19345715",
+  "name": "Exequiel Palacios",
+  "file": "Exequiel Palacios Argentina v Spain 19 July 2026-022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Exequiel_Palacios_Argentina_v_Spain_19_July_2026-022.jpg",
+  "crop": {
+   "x": 0.1749,
+   "y": 0.0101,
+   "s": 0.6483
+  },
+  "face": {
+   "x": 0.3043127655982971,
+   "y": 0.12838619947433472,
+   "w": 0.27637720108032227,
+   "h": 0.18425700068473816
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-07-19 14:32:45",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19956709",
+  "name": "Dominic Calvert-Lewin",
+  "file": "Dominic Calvert-Lewin 13092025 (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dominic_Calvert-Lewin_13092025_(4).jpg",
+  "crop": {
+   "x": 0.34,
+   "y": 0.0551,
+   "s": 0.66
+  },
+  "face": {
+   "x": 0.6598573327064514,
+   "y": 0.18359684944152832,
+   "w": 0.2941877245903015,
+   "h": 0.22526544332504272
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-09-13 18:01:46",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q27476",
+  "name": "Florian Thauvin",
+  "file": "FRA-ARG (6).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FRA-ARG_(6).jpg",
+  "crop": {
+   "x": 0.2116,
+   "y": 0.0515,
+   "s": 0.3872
+  },
+  "face": {
+   "x": 0.3923076391220093,
+   "y": 0.13510698080062866,
+   "w": 0.17498987913131714,
+   "h": 0.15214979648590088
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2018-07-02 22:30:44",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q14831282",
+  "name": "Giovanni Di Lorenzo",
+  "file": "Norway Italy - June 2025 A 20 - Giovanni Di Lorenzo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_20_-_Giovanni_Di_Lorenzo.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0333,
+   "s": 1
+  },
+  "face": {
+   "x": 0.41582489013671875,
+   "y": 0.2384014129638672,
+   "w": 0.4922255873680115,
+   "h": 0.3645409941673279
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2025-06-06 18:23:55",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q74548",
+  "name": "Chris Wood",
+  "file": "Chris Wood (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chris_Wood_(cropped).jpg",
+  "crop": {
+   "x": 0.2286,
+   "y": 0.0676,
+   "s": 0.5121
+  },
+  "face": {
+   "x": 0.39414674043655396,
+   "y": 0.17212387919425964,
+   "w": 0.19196665287017822,
+   "h": 0.12062281370162964
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2025-07-19 13:46:05",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q5879014",
+  "name": "Gerónimo Rulli",
+  "file": "Geronimo Rulli Argentina v Spain 19 July 2026-055.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Geronimo_Rulli_Argentina_v_Spain_19_July_2026-055.jpg",
+  "crop": {
+   "x": 0.0467,
+   "y": 0.0056,
+   "s": 0.8557
+  },
+  "face": {
+   "x": 0.19708466529846191,
+   "y": 0.16109265387058258,
+   "w": 0.36575937271118164,
+   "h": 0.24384133517742157
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-07-19 14:57:56",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q63384759",
+  "name": "Martín Zubimendi",
+  "file": "Martin Zubimendi Argentina v Spain 19 July 2026-231 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Martin_Zubimendi_Argentina_v_Spain_19_July_2026-231_(cropped).jpg",
+  "crop": {
+   "x": 0.2523,
+   "y": 0.0223,
+   "s": 0.2939
+  },
+  "face": {
+   "x": 0.3412761986255646,
+   "y": 0.09568887948989868,
+   "w": 0.11803528666496277,
+   "h": 0.09887774288654327
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-07-19 17:41:55",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q155049",
+  "name": "Ron-Robert Zieler",
+  "file": "Ron-Robert Zieler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ron-Robert_Zieler.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.2983647882938385,
+   "y": 0.20774978399276733,
+   "w": 0.47649064660072327,
+   "h": 0.38179028034210205
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2017-07-12",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q24084301",
+  "name": "Donyell Malen",
+  "file": "Donyell Malen 2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Donyell_Malen_2021.jpg",
+  "crop": {
+   "x": 0.1206,
+   "y": 0,
+   "s": 0.5124
+  },
+  "face": {
+   "x": 0.22103065252304077,
+   "y": 0.09119940549135208,
+   "w": 0.19209665060043335,
+   "h": 0.11802224069833755
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-11-06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q78752401",
+  "name": "Malo Gusto",
+  "file": "Malo Gusto France v Senegal 16 June 2026-399.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Malo_Gusto_France_v_Senegal_16_June_2026-399.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.2092587649822235,
+   "y": 0.1540517807006836,
+   "w": 0.4262251555919647,
+   "h": 0.28410524129867554
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-16 15:54:50",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q99617367",
+  "name": "Francisco Conceição",
+  "file": "Francisco Conceição.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Francisco_Concei%C3%A7%C3%A3o.jpg",
+  "crop": {
+   "x": 0.1716,
+   "y": 0.0385,
+   "s": 0.7271
+  },
+  "face": {
+   "x": 0.4214617609977722,
+   "y": 0.212204247713089,
+   "w": 0.2725626826286316,
+   "h": 0.2004782259464264
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2023-04-02 13:07:35",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q313089",
+  "name": "Jack Butland",
+  "file": "Butland 2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Butland_2018.jpg",
+  "crop": {
+   "x": 0.1302,
+   "y": 0,
+   "s": 0.6875
+  },
+  "face": {
+   "x": 0.3648701012134552,
+   "y": 0.1094980537891388,
+   "w": 0.2881908118724823,
+   "h": 0.20433834195137024
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2018-06-24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q80712",
+  "name": "Michael Keane",
+  "file": "Michael Keane 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Keane_2.jpg",
+  "crop": {
+   "x": 0.4131,
+   "y": 0.0761,
+   "s": 0.4717
+  },
+  "face": {
+   "x": 0.46349582076072693,
+   "y": 0.1658795177936554,
+   "w": 0.19946447014808655,
+   "h": 0.13703584671020508
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2012-07-03 17:48:18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q356797",
+  "name": "Joel Campbell",
+  "file": "Joel Campbell - Costa Rica (2015).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joel_Campbell_-_Costa_Rica_(2015).jpg",
+  "crop": {
+   "x": 0.0188,
+   "y": 0.0184,
+   "s": 0.9032
+  },
+  "face": {
+   "x": 0.2889939844608307,
+   "y": 0.19994229078292847,
+   "w": 0.37955400347709656,
+   "h": 0.2726995348930359
+  },
+  "how": "commons search",
+  "names": true,
+  "look": null,
+  "date": "2015-07-19 17:47:10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15999945",
+  "name": "Nick Pope",
+  "file": "Nick Pope 18-01-2014 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nick_Pope_18-01-2014_1.jpg",
+  "crop": {
+   "x": 0.2071,
+   "y": 0.037,
+   "s": 0.5079
+  },
+  "face": {
+   "x": 0.4172592759132385,
+   "y": 0.13361401855945587,
+   "w": 0.20616811513900757,
+   "h": 0.13334958255290985
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2014-01-18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q27469970",
+  "name": "Robin Le Normand",
+  "file": "Robin Le Normand 2122.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robin_Le_Normand_2122.jpg",
+  "crop": {
+   "x": 0.2538,
+   "y": 0,
+   "s": 0.4736
+  },
+  "face": {
+   "x": 0.4820554256439209,
+   "y": 0.10695800185203552,
+   "w": 0.17767393589019775,
+   "h": 0.1420784443616867
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2023-10-18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q28561068",
+  "name": "Alessandro Bastoni",
+  "file": "Norway Italy - June 2025 B 35 - Bastoni (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_35_-_Bastoni_(cropped).jpg",
+  "crop": {
+   "x": 0.2951,
+   "y": 0.0287,
+   "s": 0.5171
+  },
+  "face": {
+   "x": 0.5376508831977844,
+   "y": 0.13715212047100067,
+   "w": 0.21737319231033325,
+   "h": 0.16291256248950958
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "Taken on 6 June 2025, 20:11:21",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q72603655",
+  "name": "Amad Diallo",
+  "file": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-256 (cropped 2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_(cropped_2).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0455,
+   "s": 1
+  },
+  "face": {
+   "x": 0.38128024339675903,
+   "y": 0.22841668128967285,
+   "w": 0.4717862010002136,
+   "h": 0.314538836479187
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-14 21:03:38",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q357912",
+  "name": "Tom Heaton",
+  "file": "Tom Heaton.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tom_Heaton.jpg",
+  "crop": {
+   "x": 0.1304,
+   "y": 0,
+   "s": 0.5578
+  },
+  "face": {
+   "x": 0.31543922424316406,
+   "y": 0.1303044557571411,
+   "w": 0.21436011791229248,
+   "h": 0.17860174179077148
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2011-05-02 18:19",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q24050378",
+  "name": "Tammy Abraham",
+  "file": "Tammy Abraham 20160511.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tammy_Abraham_20160511.jpg",
+  "crop": {
+   "x": 0.2675,
+   "y": 0.0242,
+   "s": 0.4827
+  },
+  "face": {
+   "x": 0.3575652539730072,
+   "y": 0.11581429839134216,
+   "w": 0.1952296793460846,
+   "h": 0.12528200447559357
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2016-05-11 18:31",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q44737408",
+  "name": "Conor Gallagher",
+  "file": "Conor Gallagher 2024 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Conor_Gallagher_2024_(cropped).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0552,
+   "s": 0.9503
+  },
+  "face": {
+   "x": 0.16129106283187866,
+   "y": 0.27547043561935425,
+   "w": 0.3898535966873169,
+   "h": 0.31187838315963745
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-04-13 16:38:51",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q53952196",
+  "name": "Jurriën Timber",
+  "file": "JURRIEN TIMBER.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JURRIEN_TIMBER.jpg",
+  "crop": {
+   "x": 0.0345,
+   "y": 0,
+   "s": 0.8252
+  },
+  "face": {
+   "x": 0.17937061190605164,
+   "y": 0.1712951958179474,
+   "w": 0.317853718996048,
+   "h": 0.24367785453796387
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2023-04-02 11:19:13",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q28059260",
+  "name": "Dean Henderson",
+  "file": "Dean Henderson England v Panama 27 June 26-039.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dean_Henderson_England_v_Panama_27_June_26-039.jpg",
+  "crop": {
+   "x": 0.1195,
+   "y": 0.0078,
+   "s": 0.7232
+  },
+  "face": {
+   "x": 0.36998116970062256,
+   "y": 0.14749270677566528,
+   "w": 0.296673059463501,
+   "h": 0.19779977202415466
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-27 16:53:05",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q97999586",
+  "name": "Riccardo Calafiori",
+  "file": "1 Riccardo Calafiori 2026 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1_Riccardo_Calafiori_2026_(cropped).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0553,
+   "s": 1
+  },
+  "face": {
+   "x": 0.1765715777873993,
+   "y": 0.2143111228942871,
+   "w": 0.5206316709518433,
+   "h": 0.3475281596183777
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-05-24 16:37:28",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q54060",
+  "name": "Isaac Cuenca",
+  "file": "蹴球選手1 - Isaac Cuenca.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%B9%B4%E7%90%83%E9%81%B8%E6%89%8B1_-_Isaac_Cuenca.jpg",
+  "crop": {
+   "x": 0.0703,
+   "y": 0,
+   "s": 0.7531
+  },
+  "face": {
+   "x": 0.17727679014205933,
+   "y": 0.14777874946594238,
+   "w": 0.3145486116409302,
+   "h": 0.25370821356773376
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2021-04-27",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q60340",
+  "name": "Sven Ulreich",
+  "file": "2022 Sven Ulreich (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2022_Sven_Ulreich_(cropped).jpg",
+  "crop": {
+   "x": 0.0345,
+   "y": 0,
+   "s": 0.9078
+  },
+  "face": {
+   "x": 0.37796562910079956,
+   "y": 0.15664860606193542,
+   "w": 0.3913220167160034,
+   "h": 0.2561144232749939
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2022-07-30",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q66358",
+  "name": "Jannik Vestergaard",
+  "file": "Jannik Vestergaard 24082024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jannik_Vestergaard_24082024.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.1236,
+   "s": 0.6286
+  },
+  "face": {
+   "x": 0.24808360636234283,
+   "y": 0.2553706169128418,
+   "w": 0.2660459280014038,
+   "h": 0.2015797197818756
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-08-24 13:39:09",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q6373051",
+  "name": "Karol Linetty",
+  "file": "Karol Linetty 2013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Karol_Linetty_2013.jpg",
+  "crop": {
+   "x": 0.2904,
+   "y": 0.0021,
+   "s": 0.4678
+  },
+  "face": {
+   "x": 0.46172529458999634,
+   "y": 0.16811606287956238,
+   "w": 0.17542362213134766,
+   "h": 0.19151484966278076
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2013-07-16 14:42",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q21622039",
+  "name": "Alex Meret",
+  "file": "Alex Meret.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alex_Meret.jpg",
+  "crop": {
+   "x": 0.2363,
+   "y": 0.189,
+   "s": 0.502
+  },
+  "face": {
+   "x": 0.3935844302177429,
+   "y": 0.3112683892250061,
+   "w": 0.18827098608016968,
+   "h": 0.14112335443496704
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2017-08-16",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q21622362",
+  "name": "Matteo Pessina",
+  "file": "Matteo Pessina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Matteo_Pessina.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.1111,
+   "s": 1
+  },
+  "face": {
+   "x": 0.166551873087883,
+   "y": 0.32147976756095886,
+   "w": 0.5096757411956787,
+   "h": 0.38204267621040344
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-10-07 17:27:07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q28872567",
+  "name": "Nayef Aguerd",
+  "file": "Nayef Aguerd2023 (cropped).jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nayef_Aguerd2023_(cropped).jpeg",
+  "crop": {
+   "x": 0.1388,
+   "y": 0.0613,
+   "s": 0.7024
+  },
+  "face": {
+   "x": 0.33599311113357544,
+   "y": 0.2166222631931305,
+   "w": 0.2634561061859131,
+   "h": 0.1791936159133911
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2023-08-12 16:54",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q44395063",
+  "name": "Kaoru Mitoma",
+  "file": "Kaoru Mitoma (2022).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaoru_Mitoma_(2022).jpg",
+  "crop": {
+   "x": 0.5665,
+   "y": 0.0364,
+   "s": 0.3876
+  },
+  "face": {
+   "x": 0.7182705402374268,
+   "y": 0.12596523761749268,
+   "w": 0.14537018537521362,
+   "h": 0.10337215662002563
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2022-07-30 16:48:41",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q56043276",
+  "name": "Robert Sánchez",
+  "file": "Robert Sanchez 2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_Sanchez_2022.jpg",
+  "crop": {
+   "x": 0.1735,
+   "y": 0,
+   "s": 0.6547
+  },
+  "face": {
+   "x": 0.422931045293808,
+   "y": 0.12466102093458176,
+   "w": 0.2842395603656769,
+   "h": 0.2127973437309265
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2022-07-30 14:59:11",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q56752774",
+  "name": "Harvey Elliott",
+  "file": "Harvey Elliott in 2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harvey_Elliott_in_2022.jpg",
+  "crop": {
+   "x": 0.0109,
+   "y": 0.0192,
+   "s": 0.844
+  },
+  "face": {
+   "x": 0.3313036859035492,
+   "y": 0.20520806312561035,
+   "w": 0.3431791365146637,
+   "h": 0.2575734853744507
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2022-07-21",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18616995",
+  "name": "Ruben Loftus-Cheek",
+  "file": "Loftus-Cheek 20180624.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Loftus-Cheek_20180624.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0059,
+   "s": 1
+  },
+  "face": {
+   "x": 0.24294231832027435,
+   "y": 0.19929516315460205,
+   "w": 0.5099101066589355,
+   "h": 0.38225603103637695
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-06-24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q111280241",
+  "name": "Warren Zaïre-Emery",
+  "file": "Warren Zaire-Emery France v Senegal 16 June 2026-271.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warren_Zaire-Emery_France_v_Senegal_16_June_2026-271.jpg",
+  "crop": {
+   "x": 0.3511,
+   "y": 0.0104,
+   "s": 0.324
+  },
+  "face": {
+   "x": 0.47014254331588745,
+   "y": 0.0753607451915741,
+   "w": 0.12935972213745117,
+   "h": 0.08622358739376068
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2026-06-16 14:38:11",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q348813",
+  "name": "Fraser Forster",
+  "file": "Fraser Forster 09052026 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fraser_Forster_09052026_(1).jpg",
+  "crop": {
+   "x": 0.1174,
+   "y": 0,
+   "s": 0.6595
+  },
+  "face": {
+   "x": 0.2907378673553467,
+   "y": 0.1154981181025505,
+   "w": 0.26641273498535156,
+   "h": 0.17548319697380066
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-05-09 14:11:01",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q869214",
+  "name": "Ørjan Nyland",
+  "file": "Orjan Nyland France v Norway 26 June 26-023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Orjan_Nyland_France_v_Norway_26_June_26-023.jpg",
+  "crop": {
+   "x": 0.2656,
+   "y": 0.0916,
+   "s": 0.5267
+  },
+  "face": {
+   "x": 0.49153149127960205,
+   "y": 0.17733603715896606,
+   "w": 0.24005401134490967,
+   "h": 0.16000431776046753
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-26 14:32:43",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q5951550",
+  "name": "Juan Musso",
+  "file": "Juan Musso Argentina v Spain 19 July 2026-261.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg",
+  "crop": {
+   "x": 0.0907,
+   "y": 0.025,
+   "s": 0.765
+  },
+  "face": {
+   "x": 0.38787949085235596,
+   "y": 0.16764917969703674,
+   "w": 0.321494996547699,
+   "h": 0.21436282992362976
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-07-19 18:20:24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q36184031",
+  "name": "Gregor Kobel",
+  "file": "Gregor Kobel in October 2026, match against Sabah 05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gregor_Kobel_in_October_2026,_match_against_Sabah_05.jpg",
+  "crop": {
+   "x": 0.3047,
+   "y": 0.112,
+   "s": 0.5735
+  },
+  "face": {
+   "x": 0.39439672231674194,
+   "y": 0.23938944935798645,
+   "w": 0.24152284860610962,
+   "h": 0.19223365187644958
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-10-20 22:49:38",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q52990659",
+  "name": "Antoine Semenyo",
+  "file": "Antoine Semenyo 2023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antoine_Semenyo_2023.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.273060142993927,
+   "y": 0.1720990091562271,
+   "w": 0.5338435173034668,
+   "h": 0.4125613570213318
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2023-01-27",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18336397",
+  "name": "Dominic Solanke",
+  "file": "Dominic Solanke YouTube 2024.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Dominic_Solanke_YouTube_2024.png",
+  "crop": {
+   "x": 0,
+   "y": 0.0868,
+   "s": 1
+  },
+  "face": {
+   "x": 0.13298508524894714,
+   "y": 0.25778141617774963,
+   "w": 0.6034001111984253,
+   "h": 0.3828766644001007
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-02-29",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q112184628",
+  "name": "Dean Huijsen",
+  "file": "Dean Huijsen 2024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dean_Huijsen_2024.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0114,
+   "s": 1
+  },
+  "face": {
+   "x": 0.1624315083026886,
+   "y": 0.17405551671981812,
+   "w": 0.49450400471687317,
+   "h": 0.3405453562736511
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-07-31",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q129810",
+  "name": "Kevin Volland",
+  "file": "Kevin-Volland-August2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kevin-Volland-August2018.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0517,
+   "s": 1
+  },
+  "face": {
+   "x": 0.22869883477687836,
+   "y": 0.23851503431797028,
+   "w": 0.5376483798027039,
+   "h": 0.40317684412002563
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2018-08-19 14:17:40",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q23887939",
+  "name": "Nikola Milenković",
+  "file": "Nikola Milenković 2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nikola_Milenkovi%C4%87_2018.jpg",
+  "crop": {
+   "x": 0.1064,
+   "y": 0,
+   "s": 0.6068
+  },
+  "face": {
+   "x": 0.22225867211818695,
+   "y": 0.09697932004928589,
+   "w": 0.26666975021362305,
+   "h": 0.19991198182106018
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2018-06-27 20:39:03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q99529077",
+  "name": "Giorgi Mamardashvili",
+  "file": "Giorgi Mamardashvili 04012026 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Giorgi_Mamardashvili_04012026_(2).jpg",
+  "crop": {
+   "x": 0.3314,
+   "y": 0.0184,
+   "s": 0.4033
+  },
+  "face": {
+   "x": 0.42927852272987366,
+   "y": 0.09482346475124359,
+   "w": 0.15127357840538025,
+   "h": 0.0882304459810257
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-01-04 14:09:06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q509489",
+  "name": "Pascal Groß",
+  "file": "PASCAL GROSS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PASCAL_GROSS.jpg",
+  "crop": {
+   "x": 0.161,
+   "y": 0,
+   "s": 0.7561
+  },
+  "face": {
+   "x": 0.5105233192443848,
+   "y": 0.16423651576042175,
+   "w": 0.2961459755897522,
+   "h": 0.25928398966789246
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-08-03 20:06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q822781",
+  "name": "Jonas Hofmann",
+  "file": "Jonas Hofmann 2013 in Wilhelmshaven.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jonas_Hofmann_2013_in_Wilhelmshaven.jpeg",
+  "crop": {
+   "x": 0.1367,
+   "y": 0.023,
+   "s": 0.4977
+  },
+  "face": {
+   "x": 0.33292558789253235,
+   "y": 0.11153269559144974,
+   "w": 0.19322916865348816,
+   "h": 0.11026575416326523
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2013-08-03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q4162928",
+  "name": "Marko Dmitrović",
+  "file": "Marko Dmitrovic (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marko_Dmitrovic_(cropped).jpg",
+  "crop": {
+   "x": 0.1473,
+   "y": 0,
+   "s": 0.7288
+  },
+  "face": {
+   "x": 0.28980135917663574,
+   "y": 0.13204103708267212,
+   "w": 0.2830432057380676,
+   "h": 0.1777952015399933
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2015-03-07 16:53:34",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15830919",
+  "name": "Daniele Rugani",
+  "file": "Norway Italy - June 2025 A 27 (Daniele Rugani).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_27_(Daniele_Rugani).jpg",
+  "crop": {
+   "x": 0.0354,
+   "y": 0.0079,
+   "s": 0.8646
+  },
+  "face": {
+   "x": 0.36405277252197266,
+   "y": 0.18102103471755981,
+   "w": 0.35357457399368286,
+   "h": 0.24317413568496704
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2025-06-06 18:24:31",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20992981",
+  "name": "Benjamin Henrichs",
+  "file": "Benjamin-Henrichs-2015-08.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Benjamin-Henrichs-2015-08.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.1093,
+   "s": 1
+  },
+  "face": {
+   "x": 0.21874265372753143,
+   "y": 0.3105800151824951,
+   "w": 0.5709642767906189,
+   "h": 0.4281838536262512
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2015-08-09",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q42328360",
+  "name": "Lutsharel Geertruida",
+  "file": "Go Ahead Eagles - Feyenoord - 53679251479 (Lutsharel Geertruida).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679251479_(Lutsharel_Geertruida).jpg",
+  "crop": {
+   "x": 0.2175,
+   "y": 0,
+   "s": 0.6312
+  },
+  "face": {
+   "x": 0.4217221438884735,
+   "y": 0.1273617148399353,
+   "w": 0.23671093583106995,
+   "h": 0.15450099110603333
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2024-04-25 22:05:42",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q49561427",
+  "name": "Bryan Mbeumo",
+  "file": "Bryan Mbeumo 2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bryan_Mbeumo_2018.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.13524700701236725,
+   "y": 0.20730353891849518,
+   "w": 0.49718594551086426,
+   "h": 0.49227070808410645
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-12-07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q55820249",
+  "name": "Emile Smith Rowe",
+  "file": "Emile Smith Rowe 04032026 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Emile_Smith_Rowe_04032026_(1).jpg",
+  "crop": {
+   "x": 0.289,
+   "y": 0.0068,
+   "s": 0.5577
+  },
+  "face": {
+   "x": 0.49223482608795166,
+   "y": 0.24849443137645721,
+   "w": 0.20911765098571777,
+   "h": 0.27883243560791016
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-03-04 19:13:03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q713627",
+  "name": "Lukas Hradecky",
+  "file": "Lukáš Hrádecký, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luk%C3%A1%C5%A1_Hr%C3%A1deck%C3%BD,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(1).jpg",
+  "crop": {
+   "x": 0.0884,
+   "y": 0,
+   "s": 0.8476
+  },
+  "face": {
+   "x": 0.26176193356513977,
+   "y": 0.14151853322982788,
+   "w": 0.3551780879497528,
+   "h": 0.27403977513313293
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2022-07-31 13:45:13",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q133698867",
+  "name": "Yan Diomande",
+  "file": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-17 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-17_(cropped).jpg",
+  "crop": {
+   "x": 0.082,
+   "y": 0.0007,
+   "s": 0.8489
+  },
+  "face": {
+   "x": 0.28359341621398926,
+   "y": 0.1505160629749298,
+   "w": 0.36956197023391724,
+   "h": 0.2463616132736206
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-14 18:20:14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q2876432",
+  "name": "Aïssa Mandi",
+  "file": "Algérie - Arménie - 20140531 - Aissa Mandi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Aissa_Mandi.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0788,
+   "s": 1
+  },
+  "face": {
+   "x": 0.2867294251918793,
+   "y": 0.26797911524772644,
+   "w": 0.4352859556674957,
+   "h": 0.28827783465385437
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2014-05-31 17:01:28",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20994068",
+  "name": "Pervis Estupiñán",
+  "file": "Pervis Estupinan Cote D'Ivoire v Ecuador 14 June 2026-73.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pervis_Estupinan_Cote_D%27Ivoire_v_Ecuador_14_June_2026-73.jpg",
+  "crop": {
+   "x": 0.1227,
+   "y": 0.0965,
+   "s": 0.7322
+  },
+  "face": {
+   "x": 0.1913251280784607,
+   "y": 0.2047334462404251,
+   "w": 0.3502289652824402,
+   "h": 0.2334873527288437
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-14 18:54:38",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q23887767",
+  "name": "Axel Disasi",
+  "file": "AxelDisasi (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AxelDisasi_(cropped).jpg",
+  "crop": {
+   "x": 0.1733,
+   "y": 0.0844,
+   "s": 0.7338
+  },
+  "face": {
+   "x": 0.2721427083015442,
+   "y": 0.2177816927433014,
+   "w": 0.3357285261154175,
+   "h": 0.25168439745903015
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2019-09-01",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q36371294",
+  "name": "Matvey Safonov",
+  "file": "Matvei Safonov 2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Matvei_Safonov_2020.jpg",
+  "crop": {
+   "x": 0.2661,
+   "y": 0.0099,
+   "s": 0.4998
+  },
+  "face": {
+   "x": 0.3887292444705963,
+   "y": 0.11506887525320053,
+   "w": 0.2004891335964203,
+   "h": 0.1411885917186737
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2020-03-09",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q36696865",
+  "name": "Trevoh Chalobah",
+  "file": "Trevoh Chalobah England v Panama 27 June 26-051.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trevoh_Chalobah_England_v_Panama_27_June_26-051.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0702,
+   "s": 0.967
+  },
+  "face": {
+   "x": 0.29982125759124756,
+   "y": 0.24007414281368256,
+   "w": 0.4222097396850586,
+   "h": 0.2813904285430908
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-27 16:56:07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18637185",
+  "name": "Sofiane Boufal",
+  "file": "Boufal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boufal.jpg",
+  "crop": {
+   "x": 0.2332,
+   "y": 0.0007,
+   "s": 0.6484
+  },
+  "face": {
+   "x": 0.4961159825325012,
+   "y": 0.11628983914852142,
+   "w": 0.25804418325424194,
+   "h": 0.1523257941007614
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2017-04-26",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18224850",
+  "name": "Guido Rodríguez",
+  "file": "Guido Rodríguez Of West Ham United.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guido_Rodr%C3%ADguez_Of_West_Ham_United.jpeg",
+  "crop": {
+   "x": 0.231,
+   "y": 0.0214,
+   "s": 0.5168
+  },
+  "face": {
+   "x": 0.420309841632843,
+   "y": 0.08477284759283066,
+   "w": 0.19381284713745117,
+   "h": 0.07307898253202438
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2024-08-24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18614641",
+  "name": "Ainsley Maitland-Niles",
+  "file": "Ainsley Maitland-Niles*.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ainsley_Maitland-Niles*.jpg",
+  "crop": {
+   "x": 0.0242,
+   "y": 0.0263,
+   "s": 0.5335
+  },
+  "face": {
+   "x": 0.2221214771270752,
+   "y": 0.06457077711820602,
+   "w": 0.25615978240966797,
+   "h": 0.08352474123239517
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2015-04-13 20:25:28",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q69812902",
+  "name": "Micky van de Ven",
+  "file": "Micky van de Ven FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 21 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Micky_van_de_Ven_FC_Salzburg_gegen_VfL_Wolfsburg_(CL-Gruppenphase_20._Oktober_2021)_21_(cropped).jpg",
+  "crop": {
+   "x": 0.1923,
+   "y": 0.0854,
+   "s": 0.6385
+  },
+  "face": {
+   "x": 0.44178372621536255,
+   "y": 0.15550966560840607,
+   "w": 0.2480459213256836,
+   "h": 0.08746349811553955
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-10-20 18:11:35",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q16239602",
+  "name": "Lukas Klostermann",
+  "file": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3669 by Stepro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3669_by_Stepro.jpg",
+  "crop": {
+   "x": 0.0888,
+   "y": 0.0409,
+   "s": 0.9106
+  },
+  "face": {
+   "x": 0.22357071936130524,
+   "y": 0.30010074377059937,
+   "w": 0.37824374437332153,
+   "h": 0.3782579302787781
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2020-03-10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q21055388",
+  "name": "Stefano Sensi",
+  "file": "St. Sensi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:St._Sensi.jpg",
+  "crop": {
+   "x": 0.3244,
+   "y": 0.0257,
+   "s": 0.4424
+  },
+  "face": {
+   "x": 0.5162689685821533,
+   "y": 0.1263514757156372,
+   "w": 0.16976219415664673,
+   "h": 0.12214690446853638
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-07-09 22:35:07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q27019988",
+  "name": "Axel Tuanzebe",
+  "file": "Axel Tuanzebe 29112025 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Axel_Tuanzebe_29112025_(1).jpg",
+  "crop": {
+   "x": 0.3283,
+   "y": 0.034,
+   "s": 0.5293
+  },
+  "face": {
+   "x": 0.5036454796791077,
+   "y": 0.11840322613716125,
+   "w": 0.2541194558143616,
+   "h": 0.18410620093345642
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2025-11-29 13:03:29",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q30045780",
+  "name": "Amine Gouiri",
+  "file": "Amine Gouiri (2017).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amine_Gouiri_(2017).jpg",
+  "crop": {
+   "x": 0.2914,
+   "y": 0.0133,
+   "s": 0.4787
+  },
+  "face": {
+   "x": 0.428298681974411,
+   "y": 0.11009113490581512,
+   "w": 0.18876102566719055,
+   "h": 0.12483587861061096
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2017-12-01 11:35",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q33296979",
+  "name": "Santiago Giménez",
+  "file": "Santiago Giménez.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Santiago_Gim%C3%A9nez.png",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.3108922839164734,
+   "y": 0.1880854219198227,
+   "w": 0.47923457622528076,
+   "h": 0.383259654045105
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2025-03-17",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18649709",
+  "name": "Borja Mayoral",
+  "file": "Borja Mayoral 2016.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Borja_Mayoral_2016.png",
+  "crop": {
+   "x": 0.0119,
+   "y": 0,
+   "s": 0.97
+  },
+  "face": {
+   "x": 0.23062071204185486,
+   "y": 0.22697758674621582,
+   "w": 0.4959935247898102,
+   "h": 0.51134192943573
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2016-03-03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q57456997",
+  "name": "Brian Brobbey",
+  "file": "GAE - Ajax - 53464014017 (Brian Brobbey).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_53464014017_(Brian_Brobbey).jpg",
+  "crop": {
+   "x": 0.4041,
+   "y": 0.0014,
+   "s": 0.4113
+  },
+  "face": {
+   "x": 0.5633349418640137,
+   "y": 0.08331926167011261,
+   "w": 0.15426886081695557,
+   "h": 0.09451836347579956
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2024-01-14 14:45:14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q59782306",
+  "name": "Adam Hložek",
+  "file": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (2) (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adam_Hlo%C5%BEek,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(2)_(cropped).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0182,
+   "s": 1
+  },
+  "face": {
+   "x": 0.30530786514282227,
+   "y": 0.22619037330150604,
+   "w": 0.45957493782043457,
+   "h": 0.3200457692146301
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2022-07-31 13:41:27",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q123289726",
+  "name": "Franco Mastantuono",
+  "file": "Franco Mastantuono in 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Franco_Mastantuono_in_2025.jpg",
+  "crop": {
+   "x": 0.149,
+   "y": 0.2876,
+   "s": 0.4967
+  },
+  "face": {
+   "x": 0.28816062211990356,
+   "y": 0.39828959107398987,
+   "w": 0.18634462356567383,
+   "h": 0.12775638699531555
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "11 May 2025 (according to Exif data)",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q85872272",
+  "name": "Julio César Enciso",
+  "file": "Julio Enciso France v Paraguay 4 July 2026-039.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Julio_Enciso_France_v_Paraguay_4_July_2026-039.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.3196102976799011,
+   "y": 0.16582167148590088,
+   "w": 0.420715868473053,
+   "h": 0.28046903014183044
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-07-04 16:19:36",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q17517223",
+  "name": "Vanja Milinković-Savić",
+  "file": "Vanja Milinković-Savić.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vanja_Milinkovi%C4%87-Savi%C4%87.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0336,
+   "s": 1
+  },
+  "face": {
+   "x": 0.13141563534736633,
+   "y": 0.2385071963071823,
+   "w": 0.47982099652290344,
+   "h": 0.42765259742736816
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-12-06 19:55:42",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18142105",
+  "name": "Paddy McNair",
+  "file": "Paddy McNair 17102026 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paddy_McNair_17102026_(2).jpg",
+  "crop": {
+   "x": 0.3014,
+   "y": 0,
+   "s": 0.6296
+  },
+  "face": {
+   "x": 0.49290305376052856,
+   "y": 0.10312273353338242,
+   "w": 0.2674124836921692,
+   "h": 0.19379922747612
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-10-17 14:47:03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20047360",
+  "name": "Joelinton",
+  "file": "Joelinton (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joelinton_(cropped).jpg",
+  "crop": {
+   "x": 0.153,
+   "y": 0.0015,
+   "s": 0.7188
+  },
+  "face": {
+   "x": 0.40029293298721313,
+   "y": 0.1664893478155136,
+   "w": 0.2768731713294983,
+   "h": 0.20180027186870575
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2019-05-11 16:07:10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20932574",
+  "name": "Taiwo Awoniyi",
+  "file": "2018-02-22 Entrainement excel-29 Taiwo Awoniyi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2018-02-22_Entrainement_excel-29_Taiwo_Awoniyi.jpg",
+  "crop": {
+   "x": 0.3135,
+   "y": 0.0205,
+   "s": 0.4522
+  },
+  "face": {
+   "x": 0.441703200340271,
+   "y": 0.1104053407907486,
+   "w": 0.18168270587921143,
+   "h": 0.12113544344902039
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-02-22 12:53:04",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20994107",
+  "name": "Maxi Gómez",
+  "file": "Maxi Gomez 2020.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Maxi_Gomez_2020.png",
+  "crop": {
+   "x": 0.0301,
+   "y": 0,
+   "s": 0.9572
+  },
+  "face": {
+   "x": 0.3412684500217438,
+   "y": 0.17713478207588196,
+   "w": 0.4284610450267792,
+   "h": 0.4079304039478302
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2020-07-07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q23041943",
+  "name": "Matty Cash",
+  "file": "Matty Cash.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Matty_Cash.jpg",
+  "crop": {
+   "x": 0.1178,
+   "y": 0.0092,
+   "s": 0.782
+  },
+  "face": {
+   "x": 0.3532255291938782,
+   "y": 0.17492911219596863,
+   "w": 0.30013030767440796,
+   "h": 0.20121222734451294
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2016-08-08 17:53:14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q83639138",
+  "name": "Igor Thiago",
+  "file": "Igor Thiago Brazil V Morocco 13 June 2026-120.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Igor_Thiago_Brazil_V_Morocco_13_June_2026-120.jpg",
+  "crop": {
+   "x": 0.2091,
+   "y": 0.0677,
+   "s": 0.5077
+  },
+  "face": {
+   "x": 0.2690698504447937,
+   "y": 0.1422128677368164,
+   "w": 0.24371540546417236,
+   "h": 0.16247618198394775
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-13 18:38:19",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q87767569",
+  "name": "Willian Pacho",
+  "file": "Willian Pacho Ecuador v Germany 25 June 2026-228 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Willian_Pacho_Ecuador_v_Germany_25_June_2026-228_(cropped).jpg",
+  "crop": {
+   "x": 0.1818,
+   "y": 0,
+   "s": 0.7315
+  },
+  "face": {
+   "x": 0.3909182548522949,
+   "y": 0.11001577228307724,
+   "w": 0.3282632827758789,
+   "h": 0.26052212715148926
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-25 17:47:20",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q276428",
+  "name": "Ralf Fährmann",
+  "file": "Ralf Fährmann 2013-06-29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ralf_F%C3%A4hrmann_2013-06-29.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.1589,
+   "s": 1
+  },
+  "face": {
+   "x": 0.20809796452522278,
+   "y": 0.3523772358894348,
+   "w": 0.5082895755767822,
+   "h": 0.3402085304260254
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2013-06-29",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q351797",
+  "name": "Emiliano Insúa",
+  "file": "EmilianoInsua.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:EmilianoInsua.JPG",
+  "crop": {
+   "x": 0.3026,
+   "y": 0.0025,
+   "s": 0.5795
+  },
+  "face": {
+   "x": 0.4833986163139343,
+   "y": 0.07208710163831711,
+   "w": 0.23473644256591797,
+   "h": 0.09567413479089737
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2009-08-02",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q115859",
+  "name": "Zdravko Kuzmanović",
+  "file": "Zdravko Kuzmanovic.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zdravko_Kuzmanovic.jpg",
+  "crop": {
+   "x": 0.1271,
+   "y": 0,
+   "s": 0.666
+  },
+  "face": {
+   "x": 0.289054811000824,
+   "y": 0.2592664062976837,
+   "w": 0.3746439218521118,
+   "h": 0.5625162124633789
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2007-09-16",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q2057994",
+  "name": "Christian Kabasele",
+  "file": "Kristian kabasele.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kristian_kabasele.jpg",
+  "crop": {
+   "x": 0.196,
+   "y": 0.0056,
+   "s": 0.4917
+  },
+  "face": {
+   "x": 0.3955145478248596,
+   "y": 0.09277845919132233,
+   "w": 0.20733660459518433,
+   "h": 0.13206617534160614
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2012-03-24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q3718523",
+  "name": "Ricardo Pereira",
+  "file": "Ricardo Pereira 2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ricardo_Pereira_2018.jpg",
+  "crop": {
+   "x": 0.0712,
+   "y": 0,
+   "s": 0.6324
+  },
+  "face": {
+   "x": 0.17559802532196045,
+   "y": 0.07030083984136581,
+   "w": 0.3034929633140564,
+   "h": 0.15486764907836914
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-06-30",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q14623217",
+  "name": "Sergi Samper",
+  "file": "2012 2013 - Sergi Samper - Flickr - Castroquini-FCB (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2012_2013_-_Sergi_Samper_-_Flickr_-_Castroquini-FCB_(cropped).jpg",
+  "crop": {
+   "x": 0.2386,
+   "y": 0.0083,
+   "s": 0.6218
+  },
+  "face": {
+   "x": 0.4230038821697235,
+   "y": 0.15053366124629974,
+   "w": 0.23331168293952942,
+   "h": 0.16429953277111053
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2012-11-25 10:07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15943423",
+  "name": "Joachim Andersen",
+  "file": "Joachim Andersen 17102026 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joachim_Andersen_17102026_(1).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 0.8375
+  },
+  "face": {
+   "x": 0.2371596097946167,
+   "y": 0.21245373785495758,
+   "w": 0.333621621131897,
+   "h": 0.34614038467407227
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-10-17 14:44:13",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q27651401",
+  "name": "Florian Neuhaus",
+  "file": "Florian Neuhaus - 2022236201412 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4831 - B70I6841.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Florian_Neuhaus_-_2022236201412_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4831_-_B70I6841.jpg",
+  "crop": {
+   "x": 0.1627,
+   "y": 0,
+   "s": 0.666
+  },
+  "face": {
+   "x": 0.2642117440700531,
+   "y": 0.32467958331108093,
+   "w": 0.34595707058906555,
+   "h": 0.5194128751754761
+  },
+  "how": "commons search",
+  "names": true,
+  "look": null,
+  "date": "2022-08-24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q30330390",
+  "name": "Leo Østigård",
+  "file": "Leo Ostigard Morocco v Norway 7 June 2026-42.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leo_Ostigard_Morocco_v_Norway_7_June_2026-42.jpg",
+  "crop": {
+   "x": 0.0513,
+   "y": 0.03,
+   "s": 0.87
+  },
+  "face": {
+   "x": 0.3257759213447571,
+   "y": 0.16894879937171936,
+   "w": 0.4005841612815857,
+   "h": 0.2670527398586273
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-07 14:59:07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q53280628",
+  "name": "Ozan Kabak",
+  "file": "Ozan kabak.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ozan_kabak.jpg",
+  "crop": {
+   "x": 0.0971,
+   "y": 0.0178,
+   "s": 0.8581
+  },
+  "face": {
+   "x": 0.32936012744903564,
+   "y": 0.20301532745361328,
+   "w": 0.3698663115501404,
+   "h": 0.2968637943267822
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2019-01-20",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q56183407",
+  "name": "Loïs Openda",
+  "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2703 (Loïs Openda).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2703_(Lo%C3%AFs_Openda).jpg",
+  "crop": {
+   "x": 0.2064,
+   "y": 0.0158,
+   "s": 0.5293
+  },
+  "face": {
+   "x": 0.2849489748477936,
+   "y": 0.1415502429008484,
+   "w": 0.21857592463493347,
+   "h": 0.18095937371253967
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2023-10-04",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q80314837",
+  "name": "Maximilian Beier",
+  "file": "Maximilian Beier Ecuador v Germany 25 June 2026-221.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maximilian_Beier_Ecuador_v_Germany_25_June_2026-221.jpg",
+  "crop": {
+   "x": 0.4207,
+   "y": 0.0646,
+   "s": 0.3509
+  },
+  "face": {
+   "x": 0.5239442586898804,
+   "y": 0.13421255350112915,
+   "w": 0.1412510871887207,
+   "h": 0.09415793418884277
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-25 17:43:41",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q86835512",
+  "name": "Radu Drăgușin",
+  "file": "Radu Drăgușin 25072026 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Radu_Dr%C4%83gu%C8%99in_25072026_(2).jpg",
+  "crop": {
+   "x": 0.0501,
+   "y": 0,
+   "s": 0.776
+  },
+  "face": {
+   "x": 0.26521724462509155,
+   "y": 0.40282851457595825,
+   "w": 0.310114324092865,
+   "h": 0.3996248245239258
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-07-25 17:17:52",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q107985608",
+  "name": "James Trafford",
+  "file": "James Trafford England v Ghana 23 June 2026-027.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Trafford_England_v_Ghana_23_June_2026-027.jpg",
+  "crop": {
+   "x": 0.1856,
+   "y": 0.0342,
+   "s": 0.6277
+  },
+  "face": {
+   "x": 0.31759774684906006,
+   "y": 0.15886180102825165,
+   "w": 0.25230246782302856,
+   "h": 0.16821222007274628
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-23 15:18:37",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q2668870",
+  "name": "Christian Günter",
+  "file": "Christian Günter (2025 - 1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Christian_G%C3%BCnter_(2025_-_1).jpg",
+  "crop": {
+   "x": 0.0478,
+   "y": 0,
+   "s": 0.94
+  },
+  "face": {
+   "x": 0.31687724590301514,
+   "y": 0.37536588311195374,
+   "w": 0.40923070907592773,
+   "h": 0.4353111684322357
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2025-05-07 18:30:40",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19787021",
+  "name": "Haji Wright",
+  "file": "Haji Wright Australia v USA 19 June 2026-76.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Haji_Wright_Australia_v_USA_19_June_2026-76.jpg",
+  "crop": {
+   "x": 0.0218,
+   "y": 0,
+   "s": 0.9068
+  },
+  "face": {
+   "x": 0.29957759380340576,
+   "y": 0.14646315574645996,
+   "w": 0.3883541226387024,
+   "h": 0.25892335176467896
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-19 14:33:24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20093885",
+  "name": "Borna Sosa",
+  "file": "Borna sosa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Borna_sosa.jpg",
+  "crop": {
+   "x": 0.0591,
+   "y": 0,
+   "s": 0.9409
+  },
+  "face": {
+   "x": 0.4611460566520691,
+   "y": 0.18331418931484222,
+   "w": 0.40703916549682617,
+   "h": 0.32511287927627563
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2018-07-07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20745071",
+  "name": "Nordi Mukiele",
+  "file": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3873 by Stepro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3873_by_Stepro.jpg",
+  "crop": {
+   "x": 0.1702,
+   "y": 0.0731,
+   "s": 0.3489
+  },
+  "face": {
+   "x": 0.26033517718315125,
+   "y": 0.1557270884513855,
+   "w": 0.16157609224319458,
+   "h": 0.16163304448127747
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2020-03-10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q22001795",
+  "name": "Arnaut Danjuma",
+  "file": "Arnaut danjuma groeneveld-1589618839.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arnaut_danjuma_groeneveld-1589618839.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.1004,
+   "s": 1
+  },
+  "face": {
+   "x": 0.13733944296836853,
+   "y": 0.2756028175354004,
+   "w": 0.6045067310333252,
+   "h": 0.3915233612060547
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": null,
+  "dateFits": null,
+  "wholeHead": true
+ },
+ {
+  "id": "Q53394040",
+  "name": "Mert Müldür",
+  "file": "Mert Müldür 18 Fenerbahçe 20260805 (5).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Mert_M%C3%BCld%C3%BCr_18_Fenerbah%C3%A7e_20260805_(5).JPG",
+  "crop": {
+   "x": 0.0779,
+   "y": 0.1522,
+   "s": 0.8578
+  },
+  "face": {
+   "x": 0.3137645125389099,
+   "y": 0.33803272247314453,
+   "w": 0.3216681480407715,
+   "h": 0.21444237232208252
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-08-05 20:38:14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q53996595",
+  "name": "Quinten Timber",
+  "file": "Quinten Timber.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Quinten_Timber.jpg",
+  "crop": {
+   "x": 0.3739,
+   "y": 0.0034,
+   "s": 0.3685
+  },
+  "face": {
+   "x": 0.44084134697914124,
+   "y": 0.0949988067150116,
+   "w": 0.13811823725700378,
+   "h": 0.10563918948173523
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-04-25 21:26:08",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q105956269",
+  "name": "Iliman Ndiaye",
+  "file": "Iliman Ndiaye France v Senegal 16 June 2026-243.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg",
+  "crop": {
+   "x": 0.1076,
+   "y": 0.0402,
+   "s": 0.7567
+  },
+  "face": {
+   "x": 0.438453733921051,
+   "y": 0.1746867299079895,
+   "w": 0.3280103802680969,
+   "h": 0.21866178512573242
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-16 14:29:00",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q694852",
+  "name": "Mitchell Weiser",
+  "file": "2014-05-18 Mitchell Weiser.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2014-05-18_Mitchell_Weiser.jpg",
+  "crop": {
+   "x": 0.1024,
+   "y": 0.0351,
+   "s": 0.8976
+  },
+  "face": {
+   "x": 0.29130101203918457,
+   "y": 0.22478313744068146,
+   "w": 0.3673008680343628,
+   "h": 0.2669070363044739
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2014-05-18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q2245840",
+  "name": "Yaya Sanogo",
+  "file": "Yaya Sanogo 27-02-2016 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yaya_Sanogo_27-02-2016_1.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0066,
+   "s": 0.7336
+  },
+  "face": {
+   "x": 0.0634131133556366,
+   "y": 0.11183914542198181,
+   "w": 0.3440968096256256,
+   "h": 0.2137281894683838
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2016-02-27 15:48:14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q4025656",
+  "name": "Łukasz Teodorczyk",
+  "file": "Łukasz Teodorczyk.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Teodorczyk.jpg",
+  "crop": {
+   "x": 0.0765,
+   "y": 0,
+   "s": 0.8338
+  },
+  "face": {
+   "x": 0.31367331743240356,
+   "y": 0.14125889539718628,
+   "w": 0.3360813856124878,
+   "h": 0.22587203979492188
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2011-02-25 13:29:33",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q4459692",
+  "name": "Ryan Mason",
+  "file": "Ryan Mason 04102025 (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ryan_Mason_04102025_(3).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0143,
+   "s": 0.9556
+  },
+  "face": {
+   "x": 0.12607982754707336,
+   "y": 0.1750614047050476,
+   "w": 0.3722541332244873,
+   "h": 0.20163774490356445
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-10-04 17:43:48",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q10856523",
+  "name": "Antonio Sanabria",
+  "file": "Antonio Sanabria France v Paraguay 4 July 2026-021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antonio_Sanabria_France_v_Paraguay_4_July_2026-021.jpg",
+  "crop": {
+   "x": 0.0905,
+   "y": 0.0228,
+   "s": 0.8383
+  },
+  "face": {
+   "x": 0.23108944296836853,
+   "y": 0.1597936749458313,
+   "w": 0.3813342750072479,
+   "h": 0.2541896402835846
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-07-04 16:15:55",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18342471",
+  "name": "Marius Wolf",
+  "file": "PreMatchWolf (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PreMatchWolf_(cropped).jpg",
+  "crop": {
+   "x": 0.2239,
+   "y": 0.0332,
+   "s": 0.453
+  },
+  "face": {
+   "x": 0.2672687768936157,
+   "y": 0.15838150680065155,
+   "w": 0.2175440788269043,
+   "h": 0.27318334579467773
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-09-19 07:29:13",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q21584736",
+  "name": "Sadiq Umar",
+  "file": "SD Negreira - Real Sociedad, Copa do Rei 2025-26 06 - Umar Sadiq.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SD_Negreira_-_Real_Sociedad,_Copa_do_Rei_2025-26_06_-_Umar_Sadiq.jpg",
+  "crop": {
+   "x": 0.1053,
+   "y": 0,
+   "s": 0.8938
+  },
+  "face": {
+   "x": 0.3838725686073303,
+   "y": 0.22284869849681854,
+   "w": 0.3761022686958313,
+   "h": 0.3672715425491333
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-10-28 21:27:38",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q21620666",
+  "name": "Tosin Adarabioyo",
+  "file": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 58 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(_8._Februar_2017)_58_(cropped).jpg",
+  "crop": {
+   "x": 0.1044,
+   "y": 0,
+   "s": 0.7104
+  },
+  "face": {
+   "x": 0.2881211042404175,
+   "y": 0.11894690990447998,
+   "w": 0.2948170304298401,
+   "h": 0.18305832147598267
+  },
+  "how": "second look",
+  "names": false,
+  "look": "second look",
+  "date": "2017-02-08 19:48:18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q28056787",
+  "name": "Facundo Medina",
+  "file": "Facundo Medina Argentina v Spain 19 July 2026-212 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Facundo_Medina_Argentina_v_Spain_19_July_2026-212_(cropped).jpg",
+  "crop": {
+   "x": 0.0081,
+   "y": 0.0068,
+   "s": 0.9919
+  },
+  "face": {
+   "x": 0.4011472463607788,
+   "y": 0.1827031373977661,
+   "w": 0.4164959788322449,
+   "h": 0.2635852098464966
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-07-19 17:11:23",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q47658470",
+  "name": "Joe Rodon",
+  "file": "Joe Rodon 15032025 (5).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joe_Rodon_15032025_(5).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0735,
+   "s": 0.6931
+  },
+  "face": {
+   "x": 0.26595866680145264,
+   "y": 0.24600565433502197,
+   "w": 0.2599163055419922,
+   "h": 0.19900640845298767
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-03-15 15:23:56",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q64627435",
+  "name": "Caoimhín Kelleher",
+  "file": "Caoimhín Kelleher 02082025 (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Caoimh%C3%ADn_Kelleher_02082025_(4).jpg",
+  "crop": {
+   "x": 0.2087,
+   "y": 0.1011,
+   "s": 0.7913
+  },
+  "face": {
+   "x": 0.5003089904785156,
+   "y": 0.36460214853286743,
+   "w": 0.3067864179611206,
+   "h": 0.3270520567893982
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-08-02 17:35:30",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q24451748",
+  "name": "Reinildo Mandava",
+  "file": "Reinildo Mandava.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reinildo_Mandava.jpg",
+  "crop": {
+   "x": 0.1109,
+   "y": 0,
+   "s": 0.8891
+  },
+  "face": {
+   "x": 0.4442650377750397,
+   "y": 0.12251996248960495,
+   "w": 0.3911227881908417,
+   "h": 0.2846485674381256
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-09-05 16:32:32",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q121422889",
+  "name": "Víctor Muñoz",
+  "file": "Victor Munoz France v Spain 7.24.26-017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Victor_Munoz_France_v_Spain_7.24.26-017.jpg",
+  "crop": {
+   "x": 0.0812,
+   "y": 0,
+   "s": 0.821
+  },
+  "face": {
+   "x": 0.2667895555496216,
+   "y": 0.16195273399353027,
+   "w": 0.3236119747161865,
+   "h": 0.21576622128486633
+  },
+  "how": "commons search",
+  "names": true,
+  "look": null,
+  "date": "2026-07-14 14:55:02",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q380830",
+  "name": "Mattia Destro",
+  "file": "Mattia Destro (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mattia_Destro_(cropped).jpg",
+  "crop": {
+   "x": 0.3197,
+   "y": 0,
+   "s": 0.6618
+  },
+  "face": {
+   "x": 0.5816260576248169,
+   "y": 0.15266361832618713,
+   "w": 0.2872476577758789,
+   "h": 0.34864529967308044
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2012-09-07 21:38:06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q440277",
+  "name": "Carlos Zambrano",
+  "file": "Trainingseinheit auf Schalke – Carlos Zambrano.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trainingseinheit_auf_Schalke_%E2%80%93_Carlos_Zambrano.jpg",
+  "crop": {
+   "x": 0.3133,
+   "y": 0.0551,
+   "s": 0.4109
+  },
+  "face": {
+   "x": 0.43579423427581787,
+   "y": 0.2309381067752838,
+   "w": 0.16977578401565552,
+   "h": 0.25344473123550415
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2010-04-20 17:55:02",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q86312",
+  "name": "Rani Khedira",
+  "file": "Rani Khedira 2023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rani_Khedira_2023.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0432,
+   "s": 1
+  },
+  "face": {
+   "x": 0.22965195775032043,
+   "y": 0.19493204355239868,
+   "w": 0.4788242280483246,
+   "h": 0.28364771604537964
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2023-08-05 20:57:12",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q649788",
+  "name": "Juanmi Jiménez",
+  "file": "Juanmi (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Juanmi_(cropped).jpg",
+  "crop": {
+   "x": 0.2473,
+   "y": 0.0072,
+   "s": 0.5872
+  },
+  "face": {
+   "x": 0.38845235109329224,
+   "y": 0.09342813491821289,
+   "w": 0.22858285903930664,
+   "h": 0.10803857445716858
+  },
+  "how": "second look",
+  "names": false,
+  "look": "second look",
+  "date": "2012-07-06 21:40",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q720879",
+  "name": "Ibrahima Traoré",
+  "file": "Ibrahima traore1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ibrahima_traore1.jpg",
+  "crop": {
+   "x": 0.0009,
+   "y": 0,
+   "s": 0.9991
+  },
+  "face": {
+   "x": 0.4530841112136841,
+   "y": 0.1591576635837555,
+   "w": 0.43503034114837646,
+   "h": 0.3290873169898987
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": null,
+  "dateFits": null,
+  "wholeHead": true
+ },
+ {
+  "id": "Q3335491",
+  "name": "Nampalys Mendy",
+  "file": "Nampalys Mendy 03042026 (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nampalys_Mendy_03042026_(4).jpg",
+  "crop": {
+   "x": 0.0421,
+   "y": 0,
+   "s": 0.904
+  },
+  "face": {
+   "x": 0.26456838846206665,
+   "y": 0.3067477345466614,
+   "w": 0.3935721516609192,
+   "h": 0.43557512760162354
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-04-03 17:55:14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q6792066",
+  "name": "Matz Sels",
+  "file": "Matz Sels 22122025 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Matz_Sels_22122025_(2).jpg",
+  "crop": {
+   "x": 0.2253,
+   "y": 0.0403,
+   "s": 0.5492
+  },
+  "face": {
+   "x": 0.3099689185619354,
+   "y": 0.13939349353313446,
+   "w": 0.21436455845832825,
+   "h": 0.12490622699260712
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-12-22 19:23:23",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q16236700",
+  "name": "Ryan Christie",
+  "file": "Ryan Christie Scotland v Bolivia 6 June 2026-112.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ryan_Christie_Scotland_v_Bolivia_6_June_2026-112.jpg",
+  "crop": {
+   "x": 0.4484,
+   "y": 0.1065,
+   "s": 0.3021
+  },
+  "face": {
+   "x": 0.5507290363311768,
+   "y": 0.1703682392835617,
+   "w": 0.11567789316177368,
+   "h": 0.07714422047138214
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-06 16:36:07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q22910803",
+  "name": "Kōki Machida",
+  "file": "Koki Machida USG 2024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Koki_Machida_USG_2024.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.08,
+   "s": 1
+  },
+  "face": {
+   "x": 0.29050230979919434,
+   "y": 0.301752507686615,
+   "w": 0.5055670142173767,
+   "h": 0.4011515974998474
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-05-26",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q27974879",
+  "name": "Harvey Barnes",
+  "file": "Harvey Barnes 2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harvey_Barnes_2022.jpg",
+  "crop": {
+   "x": 0.171,
+   "y": 0.3793,
+   "s": 0.7318
+  },
+  "face": {
+   "x": 0.39238297939300537,
+   "y": 0.5317320227622986,
+   "w": 0.2948463559150696,
+   "h": 0.20675361156463623
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2022-04-23",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q36318897",
+  "name": "Justin Bijlow",
+  "file": "Go Ahead Eagles - Feyenoord - 53679350950 (Justin Bijlow).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Go_Ahead_Eagles_-_Feyenoord_-_53679350950_(Justin_Bijlow).jpg",
+  "crop": {
+   "x": 0.2679,
+   "y": 0.0264,
+   "s": 0.5613
+  },
+  "face": {
+   "x": 0.32824674248695374,
+   "y": 0.16962574422359467,
+   "w": 0.24169936776161194,
+   "h": 0.2288181334733963
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-04-25 21:32:13",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q47088780",
+  "name": "Jaka Bijol",
+  "file": "Jaka Bijol.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaka_Bijol.jpg",
+  "crop": {
+   "x": 0.1706,
+   "y": 0,
+   "s": 0.6322
+  },
+  "face": {
+   "x": 0.380838543176651,
+   "y": 0.09836766123771667,
+   "w": 0.23713597655296326,
+   "h": 0.13880909979343414
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-07-28 02:32:02",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q108910786",
+  "name": "Maghnes Akliouche",
+  "file": "Maghnes Akliouche France v Senegal 16 June 2026-404.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maghnes_Akliouche_France_v_Senegal_16_June_2026-404.jpg",
+  "crop": {
+   "x": 0.1458,
+   "y": 0.032,
+   "s": 0.7151
+  },
+  "face": {
+   "x": 0.30904245376586914,
+   "y": 0.18695363402366638,
+   "w": 0.2681158185005188,
+   "h": 0.17877578735351562
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-16 15:55:08",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q80236",
+  "name": "Robin Knoche",
+  "file": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-03-09_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2700_by_Stepro-2.jpg",
+  "crop": {
+   "x": 0.3633,
+   "y": 0.027,
+   "s": 0.3352
+  },
+  "face": {
+   "x": 0.47121912240982056,
+   "y": 0.09952221065759659,
+   "w": 0.12588191032409668,
+   "h": 0.0839076116681099
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2019-03-09",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18128628",
+  "name": "Matt Targett",
+  "file": "Matt Targett 20140923.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Matt_Targett_20140923.jpg",
+  "crop": {
+   "x": 0.1796,
+   "y": 0,
+   "s": 0.6995
+  },
+  "face": {
+   "x": 0.344137966632843,
+   "y": 0.14761145412921906,
+   "w": 0.2908649444580078,
+   "h": 0.22275473177433014
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2014-09-23 20:34",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19594166",
+  "name": "Saša Lukić",
+  "file": "Saša Lukić 20042025 (6).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sa%C5%A1a_Luki%C4%87_20042025_(6).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 0.9981
+  },
+  "face": {
+   "x": 0.16484884917736053,
+   "y": 0.23807154595851898,
+   "w": 0.3742492198944092,
+   "h": 0.30577921867370605
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-04-20 17:24:07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q23771427",
+  "name": "Dávid Hancko",
+  "file": "Dávid Hancko.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:D%C3%A1vid_Hancko.jpg",
+  "crop": {
+   "x": 0.2067,
+   "y": 0,
+   "s": 0.5835
+  },
+  "face": {
+   "x": 0.39369824528694153,
+   "y": 0.12647482752799988,
+   "w": 0.23376139998435974,
+   "h": 0.17975729703903198
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-04-25 21:03:02",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q27518278",
+  "name": "Joey Veerman",
+  "file": "Joey Veerman sc Heerenveen.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Joey_Veerman_sc_Heerenveen.png",
+  "crop": {
+   "x": 0.0329,
+   "y": 0,
+   "s": 0.9407
+  },
+  "face": {
+   "x": 0.34810853004455566,
+   "y": 0.21731019020080566,
+   "w": 0.36608386039733887,
+   "h": 0.3453459143638611
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2020-09-26",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q867245",
+  "name": "Saphir Taïder",
+  "file": "Saphir Taider Impact de Montréal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saphir_Taider_Impact_de_Montr%C3%A9al.jpg",
+  "crop": {
+   "x": 0.0123,
+   "y": 0.0408,
+   "s": 0.9877
+  },
+  "face": {
+   "x": 0.3955809473991394,
+   "y": 0.24067158997058868,
+   "w": 0.401611864566803,
+   "h": 0.2769876718521118
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-08-05",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q41800131",
+  "name": "Omar Alderete",
+  "file": "Omar Alderete 05092026 (5).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Omar_Alderete_05092026_(5).jpg",
+  "crop": {
+   "x": 0.0131,
+   "y": 0.1253,
+   "s": 0.9869
+  },
+  "face": {
+   "x": 0.37739652395248413,
+   "y": 0.27171796560287476,
+   "w": 0.43919968605041504,
+   "h": 0.2557096481323242
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-09-05 17:55:22",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q50825738",
+  "name": "Rayan Aït-Nouri",
+  "file": "Rayan Aït-Nouri playing for Algeria in 2024 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024_(cropped).jpg",
+  "crop": {
+   "x": 0.0847,
+   "y": 0.012,
+   "s": 0.8183
+  },
+  "face": {
+   "x": 0.34909749031066895,
+   "y": 0.22611628472805023,
+   "w": 0.3068399429321289,
+   "h": 0.24706368148326874
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-01-23 21:32:16",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q11931",
+  "name": "Tim Matavž",
+  "file": "Tim Matavs.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tim_Matavs.jpg",
+  "crop": {
+   "x": 0.1834,
+   "y": 0.0021,
+   "s": 0.6049
+  },
+  "face": {
+   "x": 0.36777621507644653,
+   "y": 0.07482636719942093,
+   "w": 0.22695660591125488,
+   "h": 0.08394897729158401
+  },
+  "how": "second look",
+  "names": false,
+  "look": "second look",
+  "date": null,
+  "dateFits": null,
+  "wholeHead": true
+ },
+ {
+  "id": "Q59065",
+  "name": "Adam Smith",
+  "file": "Adam Smith 27122025 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adam_Smith_27122025_(1).jpg",
+  "crop": {
+   "x": 0.314,
+   "y": 0.0548,
+   "s": 0.5643
+  },
+  "face": {
+   "x": 0.48355767130851746,
+   "y": 0.22051021456718445,
+   "w": 0.22103586792945862,
+   "h": 0.2105262577533722
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-12-27 17:31:08",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q107031318",
+  "name": "Conor Bradley",
+  "file": "Northern Ireland national football team in 2021 (Conor Bradley).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Northern_Ireland_national_football_team_in_2021_(Conor_Bradley).jpg",
+  "crop": {
+   "x": 0.1944,
+   "y": 0,
+   "s": 0.7916
+  },
+  "face": {
+   "x": 0.49491971731185913,
+   "y": 0.1393868774175644,
+   "w": 0.31493353843688965,
+   "h": 0.21308140456676483
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-10-12 21:46:07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q14637461",
+  "name": "Enes Ünal",
+  "file": "Enes Ünal 09052026 (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Enes_%C3%9Cnal_09052026_(3).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 0.8412
+  },
+  "face": {
+   "x": 0.23669247329235077,
+   "y": 0.17290401458740234,
+   "w": 0.3154309391975403,
+   "h": 0.2262853980064392
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-05-09 14:47:10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q115937989",
+  "name": "Rayan",
+  "file": "Rayan 2026.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Rayan_2026.png",
+  "crop": {
+   "x": 0.0535,
+   "y": 0,
+   "s": 0.8697
+  },
+  "face": {
+   "x": 0.2284427285194397,
+   "y": 0.14584533870220184,
+   "w": 0.4031795859336853,
+   "h": 0.3405117392539978
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-01-27",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q113488911",
+  "name": "Adam Wharton",
+  "file": "1 adam wharton 2026 (Adam Wharton).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1_adam_wharton_2026_(Adam_Wharton).jpg",
+  "crop": {
+   "x": 0.1739,
+   "y": 0.0359,
+   "s": 0.621
+  },
+  "face": {
+   "x": 0.28177571296691895,
+   "y": 0.14925949275493622,
+   "w": 0.2707751989364624,
+   "h": 0.18726851046085358
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-05-24 17:22:39",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q151518",
+  "name": "Alfred Duncan",
+  "file": "Alfred Duncan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfred_Duncan.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0208,
+   "s": 0.8564
+  },
+  "face": {
+   "x": 0.18025436997413635,
+   "y": 0.14871138334274292,
+   "w": 0.37571224570274353,
+   "h": 0.2146090865135193
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-04-04",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q16852194",
+  "name": "Morten Thorsby",
+  "file": "Morten Thorsby Morocco v Norway 7 June 2026-30.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Morten_Thorsby_Morocco_v_Norway_7_June_2026-30.jpg",
+  "crop": {
+   "x": 0.0089,
+   "y": 0.0096,
+   "s": 0.9764
+  },
+  "face": {
+   "x": 0.31437015533447266,
+   "y": 0.21402014791965485,
+   "w": 0.3769065737724304,
+   "h": 0.25119298696517944
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-06-07 14:57:03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q457302",
+  "name": "Nicola Sansone",
+  "file": "20150616 - Portugal - Italie - Genève - Nicola Sansone.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Nicola_Sansone.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.27536553144454956,
+   "y": 0.17693577706813812,
+   "w": 0.4226199984550476,
+   "h": 0.28178900480270386
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2015-06-16 19:21:10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q687140",
+  "name": "Leonardo Bittencourt",
+  "file": "LeonardoBittencourt (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LeonardoBittencourt_(cropped).jpg",
+  "crop": {
+   "x": 0.2006,
+   "y": 0,
+   "s": 0.5817
+  },
+  "face": {
+   "x": 0.37863704562187195,
+   "y": 0.11594779789447784,
+   "w": 0.21809807419776917,
+   "h": 0.15760324895381927
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2019-09-28 19:09:46",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q1101455",
+  "name": "Neal Maupay",
+  "file": "France - England U19, 20150331 12.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_12.JPG",
+  "crop": {
+   "x": 0.2601,
+   "y": 0.0629,
+   "s": 0.4992
+  },
+  "face": {
+   "x": 0.4153791666030884,
+   "y": 0.1730315089225769,
+   "w": 0.198807954788208,
+   "h": 0.14534443616867065
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2015-03-31 19:37:34",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q1194162",
+  "name": "Verónica Boquete",
+  "file": "4f3c0a4ec8960-Verónica Boquete, Praza Pública, 2012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:4f3c0a4ec8960-Ver%C3%B3nica_Boquete,_Praza_P%C3%BAblica,_2012.jpg",
+  "crop": {
+   "x": 0.248,
+   "y": 0.1211,
+   "s": 0.5135
+  },
+  "face": {
+   "x": 0.4008866548538208,
+   "y": 0.342125803232193,
+   "w": 0.212246835231781,
+   "h": 0.31866833567619324
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2012",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q45369082",
+  "name": "Chris Führich",
+  "file": "Chris Führich 1. FC Köln (48569396262).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chris_F%C3%BChrich_1._FC_K%C3%B6ln_(48569396262).jpg",
+  "crop": {
+   "x": 0.1053,
+   "y": 0.1788,
+   "s": 0.6629
+  },
+  "face": {
+   "x": 0.3165135383605957,
+   "y": 0.3224256932735443,
+   "w": 0.24859946966171265,
+   "h": 0.1657317578792572
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-07-29 14:54",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q2705713",
+  "name": "Allan Nyom",
+  "file": "Allan Nyom.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Allan_Nyom.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.24403780698776245,
+   "y": 0.1744524985551834,
+   "w": 0.4857216477394104,
+   "h": 0.3237694501876831
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "21 July 2012 (original upload date)",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q81741599",
+  "name": "Loïc Bade",
+  "file": "Loïc-Badé-2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lo%C3%AFc-Bad%C3%A9-2025.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0714,
+   "s": 1
+  },
+  "face": {
+   "x": 0.24518893659114838,
+   "y": 0.31082117557525635,
+   "w": 0.4029422402381897,
+   "h": 0.3019390106201172
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-09-03 12:14:00",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q2811689",
+  "name": "Marcos Lopes",
+  "file": "Marcos Lopes (LOSC Lille).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Marcos_Lopes_(LOSC_Lille).JPG",
+  "crop": {
+   "x": 0.2635,
+   "y": 0.008,
+   "s": 0.4143
+  },
+  "face": {
+   "x": 0.41709011793136597,
+   "y": 0.0767049491405487,
+   "w": 0.16544699668884277,
+   "h": 0.0911855697631836
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2014-09-18 22:31:38",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q3177357",
+  "name": "Jeremy Toljan",
+  "file": "Rusu21vsGeru21 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rusu21vsGeru21_(2).jpg",
+  "crop": {
+   "x": 0.4017,
+   "y": 0.0437,
+   "s": 0.5723
+  },
+  "face": {
+   "x": 0.6688364744186401,
+   "y": 0.16449172794818878,
+   "w": 0.2145906686782837,
+   "h": 0.1393551081418991
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2016-04-10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q110458872",
+  "name": "Cristhian Mosquera",
+  "file": "2 Cristhian Mosquera (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2_Cristhian_Mosquera_(cropped).jpg",
+  "crop": {
+   "x": 0.247,
+   "y": 0,
+   "s": 0.6139
+  },
+  "face": {
+   "x": 0.5125429034233093,
+   "y": 0.113043412566185,
+   "w": 0.27243268489837646,
+   "h": 0.23371393978595734
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-05-24 17:25:13",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q14551682",
+  "name": "Levin Öztunalı",
+  "file": "Levin-Oeztunali.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Levin-Oeztunali.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0348,
+   "s": 1
+  },
+  "face": {
+   "x": 0.37968122959136963,
+   "y": 0.2608378529548645,
+   "w": 0.44486647844314575,
+   "h": 0.3334920406341553
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2014-08-10 13:52:55",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q124745247",
+  "name": "Robin Risser",
+  "file": "Robin Risser France v Morocco 9 July 2026-058.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robin_Risser_France_v_Morocco_9_July_2026-058.jpg",
+  "crop": {
+   "x": 0.3758,
+   "y": 0.0282,
+   "s": 0.292
+  },
+  "face": {
+   "x": 0.45233190059661865,
+   "y": 0.1498207449913025,
+   "w": 0.12337416410446167,
+   "h": 0.18532207608222961
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-07-09 15:35:51",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q357285",
+  "name": "Frederik Sørensen",
+  "file": "Frederik Hillesborg Sørensen.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Frederik_Hillesborg_S%C3%B8rensen.JPG",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 0.8287
+  },
+  "face": {
+   "x": 0.06563542783260345,
+   "y": 0.14926891028881073,
+   "w": 0.3614897131919861,
+   "h": 0.25240659713745117
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2012-04-25",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18125392",
+  "name": "Oliver Burke",
+  "file": "Oliver Burke.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oliver_Burke.jpg",
+  "crop": {
+   "x": 0.1908,
+   "y": 0,
+   "s": 0.6553
+  },
+  "face": {
+   "x": 0.39422258734703064,
+   "y": 0.1417059600353241,
+   "w": 0.2513398230075836,
+   "h": 0.17481964826583862
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2016-08-08 17:54:21",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18921648",
+  "name": "Ismael Díaz",
+  "file": "Ismael Diaz England v Panama 27 June 26-176.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ismael_Diaz_England_v_Panama_27_June_26-176.jpg",
+  "crop": {
+   "x": 0.08,
+   "y": 0.0389,
+   "s": 0.8758
+  },
+  "face": {
+   "x": 0.24468833208084106,
+   "y": 0.21095724403858185,
+   "w": 0.3550523519515991,
+   "h": 0.23668013513088226
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-27 17:50:12",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q515938",
+  "name": "Alex Teixeira",
+  "file": "Alex Teixeira Santos2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alex_Teixeira_Santos2015.jpg",
+  "crop": {
+   "x": 0.2278,
+   "y": 0.0014,
+   "s": 0.5272
+  },
+  "face": {
+   "x": 0.3824869692325592,
+   "y": 0.1852625012397766,
+   "w": 0.20172283053398132,
+   "h": 0.22165179252624512
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2015-09-11",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q531433",
+  "name": "Samir Ujkani",
+  "file": "Samir Ujkani.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Samir_Ujkani.JPG",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.40406620502471924,
+   "y": 0.17530064284801483,
+   "w": 0.4501997232437134,
+   "h": 0.3280157446861267
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2011-07-18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q26251403",
+  "name": "James Justin",
+  "file": "James Justin 24082024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Justin_24082024.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.1626,
+   "s": 0.8649
+  },
+  "face": {
+   "x": 0.24599236249923706,
+   "y": 0.31041401624679565,
+   "w": 0.32426273822784424,
+   "h": 0.1705283224582672
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-08-24 13:38:54",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q27881421",
+  "name": "Riccardo Orsolini",
+  "file": "Riccardo Orsolini.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Riccardo_Orsolini.jpg",
+  "crop": {
+   "x": 0.2575,
+   "y": 0,
+   "s": 0.4732
+  },
+  "face": {
+   "x": 0.3373267948627472,
+   "y": 0.08569217473268509,
+   "w": 0.22276780009269714,
+   "h": 0.21422138810157776
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2025-05-25 16:28:49",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q66738004",
+  "name": "Fábio Silva",
+  "file": "Fabio Silva (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(cropped).jpg",
+  "crop": {
+   "x": 0.2528,
+   "y": 0.0347,
+   "s": 0.4641
+  },
+  "face": {
+   "x": 0.34565889835357666,
+   "y": 0.09635251760482788,
+   "w": 0.20134323835372925,
+   "h": 0.10048723220825195
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2021-08-07 12:34:40",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q3099240",
+  "name": "Gastón Silva",
+  "file": "20171114 AUT URU 4513.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4513.jpg",
+  "crop": {
+   "x": 0.238,
+   "y": 0,
+   "s": 0.5422
+  },
+  "face": {
+   "x": 0.3776565492153168,
+   "y": 0.20483413338661194,
+   "w": 0.23492547869682312,
+   "h": 0.3526870906352997
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2017-11-14 20:41:51",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q108000402",
+  "name": "Dango Ouattara",
+  "file": "Dango Ouattara 29122024 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29122024_(1).jpg",
+  "crop": {
+   "x": 0.0128,
+   "y": 0.071,
+   "s": 0.9872
+  },
+  "face": {
+   "x": 0.4822726249694824,
+   "y": 0.31152158975601196,
+   "w": 0.3702349066734314,
+   "h": 0.27751249074935913
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2024-12-29 13:39:13",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q317347",
+  "name": "Abdul Majeed Waris",
+  "file": "Abdul Majeed Waris 2013.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Abdul_Majeed_Waris_2013.jpg",
+  "crop": {
+   "x": 0.2778,
+   "y": 0.0508,
+   "s": 0.5365
+  },
+  "face": {
+   "x": 0.341886967420578,
+   "y": 0.20990774035453796,
+   "w": 0.24922171235084534,
+   "h": 0.3139055073261261
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2013-03-16",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q91531",
+  "name": "Odysseas Vlachodimos",
+  "file": "Odisseas vlachodimos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Odisseas_vlachodimos.jpg",
+  "crop": {
+   "x": 0.1567,
+   "y": 0.0367,
+   "s": 0.6954
+  },
+  "face": {
+   "x": 0.25576406717300415,
+   "y": 0.19523566961288452,
+   "w": 0.2949203848838806,
+   "h": 0.24381333589553833
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": null,
+  "dateFits": null,
+  "wholeHead": true
+ },
+ {
+  "id": "Q422012",
+  "name": "Andrea Petagna",
+  "file": "Andrea Petagna 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Andrea_Petagna_01.jpg",
+  "crop": {
+   "x": 0.3075,
+   "y": 0,
+   "s": 0.6746
+  },
+  "face": {
+   "x": 0.6207794547080994,
+   "y": 0.09182227402925491,
+   "w": 0.2530045509338379,
+   "h": 0.12280241400003433
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2016-10-30 15:25:58",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20641574",
+  "name": "Lucas Tousart",
+  "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0300.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0300.jpg",
+  "crop": {
+   "x": 0.3848,
+   "y": 0.0735,
+   "s": 0.2453
+  },
+  "face": {
+   "x": 0.4647773206233978,
+   "y": 0.1478605419397354,
+   "w": 0.09736177325248718,
+   "h": 0.09734351933002472
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2019-10-02",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q46694474",
+  "name": "Albert Sambi Lokonga",
+  "file": "Albert Sambi Lokonga Arsenal v Everton - 52222904853 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albert_Sambi_Lokonga_Arsenal_v_Everton_-_52222904853_(cropped).jpg",
+  "crop": {
+   "x": 0.1692,
+   "y": 0,
+   "s": 0.6515
+  },
+  "face": {
+   "x": 0.37987756729125977,
+   "y": 0.1483066827058792,
+   "w": 0.24709200859069824,
+   "h": 0.1852022260427475
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2022-07-16 19:07:05",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q47467341",
+  "name": "Lewis Ferguson",
+  "file": "Lewis Ferguson Scotland v Bolivia 6 June 2026-52.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lewis_Ferguson_Scotland_v_Bolivia_6_June_2026-52.jpg",
+  "crop": {
+   "x": 0.0556,
+   "y": 0,
+   "s": 0.9438
+  },
+  "face": {
+   "x": 0.22718486189842224,
+   "y": 0.15736062824726105,
+   "w": 0.41635748744010925,
+   "h": 0.27749669551849365
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-06 15:59:03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q63228677",
+  "name": "Jacob Ramsey",
+  "file": "Jacob Ramsey 24052026 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jacob_Ramsey_24052026_(2).jpg",
+  "crop": {
+   "x": 0.2658,
+   "y": 0,
+   "s": 0.6012
+  },
+  "face": {
+   "x": 0.44275039434432983,
+   "y": 0.09935300797224045,
+   "w": 0.22546058893203735,
+   "h": 0.13779893517494202
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-05-24 17:09:32",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q2269948",
+  "name": "Kiko Femenía",
+  "file": "Kiko Femenía.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kiko_Femen%C3%ADa.jpg",
+  "crop": {
+   "x": 0.2954,
+   "y": 0.0515,
+   "s": 0.4691
+  },
+  "face": {
+   "x": 0.36442410945892334,
+   "y": 0.14593568444252014,
+   "w": 0.21249234676361084,
+   "h": 0.17338234186172485
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2011-04-17",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q96182871",
+  "name": "Christos Tzolis",
+  "file": "Christos Tzolis 2020.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Christos_Tzolis_2020.png",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.3122907876968384,
+   "y": 0.2100377380847931,
+   "w": 0.4905432462692261,
+   "h": 0.43012288212776184
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2020-11-06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q98431212",
+  "name": "Đorđe Petrović",
+  "file": "Đorđe Petrović 27122025 (8).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%C4%90or%C4%91e_Petrovi%C4%87_27122025_(8).jpg",
+  "crop": {
+   "x": 0.0921,
+   "y": 0.0264,
+   "s": 0.723
+  },
+  "face": {
+   "x": 0.2807900011539459,
+   "y": 0.24501453340053558,
+   "w": 0.2766478955745697,
+   "h": 0.2633761167526245
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-12-27 17:40:06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q107094087",
+  "name": "Nathan Ngoy",
+  "file": "Nathan Ngoy Belgium v USA 6 July 2026-137.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nathan_Ngoy_Belgium_v_USA_6_July_2026-137.jpg",
+  "crop": {
+   "x": 0.3531,
+   "y": 0.0284,
+   "s": 0.2911
+  },
+  "face": {
+   "x": 0.40841999650001526,
+   "y": 0.1485883891582489,
+   "w": 0.12368109822273254,
+   "h": 0.18573307991027832
+  },
+  "how": "commons search",
+  "names": true,
+  "look": null,
+  "date": "2026-07-06 20:45:37",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q117041294",
+  "name": "Matias Fernandez-Pardo",
+  "file": "Matias Fernandez-Pardo Belgium v USA 6 July 2026-248.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Matias_Fernandez-Pardo_Belgium_v_USA_6_July_2026-248.jpg",
+  "crop": {
+   "x": 0.2238,
+   "y": 0.0735,
+   "s": 0.6582
+  },
+  "face": {
+   "x": 0.3236537575721741,
+   "y": 0.18140915036201477,
+   "w": 0.2987985610961914,
+   "h": 0.1991880238056183
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-07-06 22:04:51",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q326387",
+  "name": "Léo Baptistão",
+  "file": "Léo Baptistão - 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:L%C3%A9o_Baptist%C3%A3o_-_01.jpg",
+  "crop": {
+   "x": 0.2838,
+   "y": 0,
+   "s": 0.6106
+  },
+  "face": {
+   "x": 0.4431648254394531,
+   "y": 0.21786510944366455,
+   "w": 0.2552546262741089,
+   "h": 0.3832501173019409
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2013-09-14 14:57:18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q177595",
+  "name": "Timothée Kolodziejczak",
+  "file": "Timothée Kolodziejczak asse rcl 20 21.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Kolodziejczak_asse_rcl_20_21.jpg",
+  "crop": {
+   "x": 0.3677,
+   "y": 0.2272,
+   "s": 0.4423
+  },
+  "face": {
+   "x": 0.4643869996070862,
+   "y": 0.3747662901878357,
+   "w": 0.16590607166290283,
+   "h": 0.1703065037727356
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2021-04-05",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q16236289",
+  "name": "Tom Lawrence",
+  "file": "Lawrence at Yeovil 2014-05-04 17-44.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lawrence_at_Yeovil_2014-05-04_17-44.jpg",
+  "crop": {
+   "x": 0.0776,
+   "y": 0,
+   "s": 0.8615
+  },
+  "face": {
+   "x": 0.3542513847351074,
+   "y": 0.1580207496881485,
+   "w": 0.32379043102264404,
+   "h": 0.21217648684978485
+  },
+  "how": "second look",
+  "names": false,
+  "look": "second look",
+  "date": null,
+  "dateFits": null,
+  "wholeHead": true
+ },
+ {
+  "id": "Q512820",
+  "name": "Artem Kravets",
+  "file": "Матч «Черноморец» - «Динамо». 0-2. 04 апреля 2015 года — 542541.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC%D0%BE%D1%80%D0%B5%D1%86%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._0-2._04_%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_542541.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0015,
+   "s": 1
+  },
+  "face": {
+   "x": 0.270099937915802,
+   "y": 0.22742795944213867,
+   "w": 0.4155873656272888,
+   "h": 0.30244457721710205
+  },
+  "how": "second look",
+  "names": false,
+  "look": "second look",
+  "date": "2015-04-04",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q21084036",
+  "name": "Suat Serdar",
+  "file": "Suat Serdar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Suat_Serdar.jpg",
+  "crop": {
+   "x": 0.2654,
+   "y": 0.0066,
+   "s": 0.6224
+  },
+  "face": {
+   "x": 0.5202397108078003,
+   "y": 0.09601566195487976,
+   "w": 0.27612507343292236,
+   "h": 0.15451639890670776
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-10-01 19:56:10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q3496583",
+  "name": "Tomáš Koubek",
+  "file": "Zenit-SpartaPrag (6).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zenit-SpartaPrag_(6).jpg",
+  "crop": {
+   "x": 0.3462,
+   "y": 0.2393,
+   "s": 0.2274
+  },
+  "face": {
+   "x": 0.4143819510936737,
+   "y": 0.31669872999191284,
+   "w": 0.10698607563972473,
+   "h": 0.15873312950134277
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2017-02-03 21:04:36",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q43769705",
+  "name": "Yann Aurel Bisseck",
+  "file": "Yann Aurel Bisseck 1. FC Köln (33947266338) (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_(33947266338)_(cropped).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0544,
+   "s": 1
+  },
+  "face": {
+   "x": 0.2726265788078308,
+   "y": 0.2895529568195343,
+   "w": 0.48331254720687866,
+   "h": 0.3746708929538727
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-07-29 14:28",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q57242266",
+  "name": "Julián Araujo",
+  "file": "Julian Araujo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Julian_Araujo.jpg",
+  "crop": {
+   "x": 0.2875,
+   "y": 0.0239,
+   "s": 0.4088
+  },
+  "face": {
+   "x": 0.4188573956489563,
+   "y": 0.13000833988189697,
+   "w": 0.1655901074409485,
+   "h": 0.14576953649520874
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2019-06-22 21:32:48",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q83632882",
+  "name": "Kiernan Dewsbury-Hall",
+  "file": "Kiernan Dewsbury-Hall 20042025 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kiernan_Dewsbury-Hall_20042025_(2).jpg",
+  "crop": {
+   "x": 0.4123,
+   "y": 0.0785,
+   "s": 0.5877
+  },
+  "face": {
+   "x": 0.6946595907211304,
+   "y": 0.19002649188041687,
+   "w": 0.23334252834320068,
+   "h": 0.14618375897407532
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2025-04-20 12:33:49",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q108776426",
+  "name": "Filip Jörgensen",
+  "file": "Filip Jörgensen 20042025 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Filip_J%C3%B6rgensen_20042025_(1).jpg",
+  "crop": {
+   "x": 0.4403,
+   "y": 0.0931,
+   "s": 0.499
+  },
+  "face": {
+   "x": 0.6664865016937256,
+   "y": 0.1717756986618042,
+   "w": 0.2139509916305542,
+   "h": 0.12440279126167297
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2025-04-20 12:34:02",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q122789696",
+  "name": "Robin Roefs",
+  "file": "Robin Roefs 05092026 (12).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robin_Roefs_05092026_(12).jpg",
+  "crop": {
+   "x": 0.2367,
+   "y": 0.0809,
+   "s": 0.7229
+  },
+  "face": {
+   "x": 0.578089714050293,
+   "y": 0.2721427381038666,
+   "w": 0.3032572269439697,
+   "h": 0.2860868275165558
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-09-05 17:54:25",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q126436400",
+  "name": "Gessime Yassine",
+  "file": "Gessime Yassine France v Morocco 9 July 2026-081.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gessime_Yassine_France_v_Morocco_9_July_2026-081.jpg",
+  "crop": {
+   "x": 0.0743,
+   "y": 0,
+   "s": 0.8262
+  },
+  "face": {
+   "x": 0.35126519203186035,
+   "y": 0.1538442075252533,
+   "w": 0.3410261869430542,
+   "h": 0.22729811072349548
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-07-09 15:57:52",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q325075",
+  "name": "Simon Terodde",
+  "file": "Simon Terodde 1. FC Köln (33947800528).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Simon_Terodde_1._FC_K%C3%B6ln_(33947800528).jpg",
+  "crop": {
+   "x": 0.14,
+   "y": 0.1074,
+   "s": 0.6289
+  },
+  "face": {
+   "x": 0.36998510360717773,
+   "y": 0.23014822602272034,
+   "w": 0.25608015060424805,
+   "h": 0.17074060440063477
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-07-29 13:24",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q169005",
+  "name": "Daniel Schwaab",
+  "file": "Daniel schwaab.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Daniel_schwaab.jpg",
+  "crop": {
+   "x": 0.0729,
+   "y": 0,
+   "s": 0.7929
+  },
+  "face": {
+   "x": 0.2362387776374817,
+   "y": 0.17525242269039154,
+   "w": 0.32039618492126465,
+   "h": 0.26565808057785034
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": null,
+  "dateFits": null,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15054978",
+  "name": "Harrison Reed",
+  "file": "Harrison Reed 04012026 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harrison_Reed_04012026_(1).jpg",
+  "crop": {
+   "x": 0.0056,
+   "y": 0.0499,
+   "s": 0.7945
+  },
+  "face": {
+   "x": 0.30205050110816956,
+   "y": 0.19824106991291046,
+   "w": 0.3168122470378876,
+   "h": 0.19626127183437347
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-01-04 13:33:34",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19362872",
+  "name": "Jorge Carrascal",
+  "file": "Jorge Carrascal in 2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jorge_Carrascal_in_2022.jpg",
+  "crop": {
+   "x": 0.2081,
+   "y": 0,
+   "s": 0.6296
+  },
+  "face": {
+   "x": 0.4463329613208771,
+   "y": 0.12361353635787964,
+   "w": 0.23612603545188904,
+   "h": 0.15133970975875854
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2022-04-20",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q513874",
+  "name": "José Ángel Crespo",
+  "file": "José Ángel Crespo.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_%C3%81ngel_Crespo.JPG",
+  "crop": {
+   "x": 0,
+   "y": 0.0138,
+   "s": 1
+  },
+  "face": {
+   "x": 0.19792960584163666,
+   "y": 0.28622594475746155,
+   "w": 0.527368426322937,
+   "h": 0.5198853015899658
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2015-02-01 00:27:51",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q30118244",
+  "name": "Montassar Talbi",
+  "file": "Montassar Talbi 2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Montassar_Talbi_2021.jpg",
+  "crop": {
+   "x": 0.3792,
+   "y": 0.0105,
+   "s": 0.4822
+  },
+  "face": {
+   "x": 0.5793145298957825,
+   "y": 0.103835828602314,
+   "w": 0.19759434461593628,
+   "h": 0.13170170783996582
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-11-07 00:47:14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q98102459",
+  "name": "Lucas Chevalier",
+  "file": "Chevalier ASSE losc 2425 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chevalier_ASSE_losc_2425_(cropped).jpg",
+  "crop": {
+   "x": 0.1152,
+   "y": 0,
+   "s": 0.8848
+  },
+  "face": {
+   "x": 0.5369351506233215,
+   "y": 0.2145615816116333,
+   "w": 0.3438185453414917,
+   "h": 0.28952306509017944
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2024-09-14",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q114826394",
+  "name": "Archie Gray",
+  "file": "Rangers v Tottenham Hotspur - 54202663229 (Archie Gray).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rangers_v_Tottenham_Hotspur_-_54202663229_(Archie_Gray).jpg",
+  "crop": {
+   "x": 0.229,
+   "y": 0.0063,
+   "s": 0.3705
+  },
+  "face": {
+   "x": 0.3732239007949829,
+   "y": 0.06456563621759415,
+   "w": 0.15810590982437134,
+   "h": 0.09095028787851334
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2024-12-12 22:53:10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q6757719",
+  "name": "Marco Sportiello",
+  "file": "Marco Sportiello (cropped).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Marco_Sportiello_(cropped).JPG",
+  "crop": {
+   "x": 0.222,
+   "y": 0.0418,
+   "s": 0.5721
+  },
+  "face": {
+   "x": 0.3882489800453186,
+   "y": 0.19061560928821564,
+   "w": 0.2194521427154541,
+   "h": 0.18047098815441132
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2014-04-05 09:47:43",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q16239659",
+  "name": "Oli McBurnie",
+  "file": "Oli McBurnie 17102026 (6).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oli_McBurnie_17102026_(6).jpg",
+  "crop": {
+   "x": 0.1035,
+   "y": 0,
+   "s": 0.749
+  },
+  "face": {
+   "x": 0.3475610613822937,
+   "y": 0.14938251674175262,
+   "w": 0.3207756280899048,
+   "h": 0.2873452305793762
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-10-17 15:47:43",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15627096",
+  "name": "Tim Kleindienst",
+  "file": "Kleindienst, Tim Heidenheim 16-17 (3) WP (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kleindienst,_Tim_Heidenheim_16-17_(3)_WP_(cropped).jpg",
+  "crop": {
+   "x": 0.0197,
+   "y": 0,
+   "s": 0.9698
+  },
+  "face": {
+   "x": 0.3278754949569702,
+   "y": 0.19919903576374054,
+   "w": 0.36367231607437134,
+   "h": 0.25539422035217285
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2017-04-27 19:14:17",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20829745",
+  "name": "Ben Godfrey",
+  "file": "Ben Godfrey 15-08-2015 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ben_Godfrey_15-08-2015_1.jpg",
+  "crop": {
+   "x": 0.2445,
+   "y": 0.0134,
+   "s": 0.6261
+  },
+  "face": {
+   "x": 0.5087675452232361,
+   "y": 0.14007630944252014,
+   "w": 0.23670822381973267,
+   "h": 0.14866316318511963
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2015-08-15",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q56292818",
+  "name": "Frank Onyeka",
+  "file": "Frank Onyeka 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frank_Onyeka_2025.jpg",
+  "crop": {
+   "x": 0.3402,
+   "y": 0.0236,
+   "s": 0.608
+  },
+  "face": {
+   "x": 0.6083639860153198,
+   "y": 0.11334484070539474,
+   "w": 0.29195404052734375,
+   "h": 0.19586530327796936
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2025-11-29 13:30:51",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q108156269",
+  "name": "Zakaria El Ouahdi",
+  "file": "Zakaria El Ouahdi France v Morocco 9 July 2026-202.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zakaria_El_Ouahdi_France_v_Morocco_9_July_2026-202.jpg",
+  "crop": {
+   "x": 0.202,
+   "y": 0.0376,
+   "s": 0.4764
+  },
+  "face": {
+   "x": 0.4013187289237976,
+   "y": 0.13689939677715302,
+   "w": 0.18449175357818604,
+   "h": 0.12299008667469025
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-07-09 17:51:39",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q115399505",
+  "name": "Yankuba Minteh",
+  "file": "Yankuba Minteh 24012026 (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yankuba_Minteh_24012026_(3).jpg",
+  "crop": {
+   "x": 0.2583,
+   "y": 0.12,
+   "s": 0.5691
+  },
+  "face": {
+   "x": 0.5027855038642883,
+   "y": 0.259210467338562,
+   "w": 0.21856296062469482,
+   "h": 0.16915428638458252
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-01-24 14:23:33",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q27528",
+  "name": "Sambou Yatabaré",
+  "file": "Yatabare.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yatabare.jpg",
+  "crop": {
+   "x": 0.1642,
+   "y": 0.0016,
+   "s": 0.6373
+  },
+  "face": {
+   "x": 0.4079882502555847,
+   "y": 0.07711264491081238,
+   "w": 0.24286794662475586,
+   "h": 0.09019513428211212
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2011-03-03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q493184",
+  "name": "Ji So-Yun",
+  "file": "Chelsea Ladies 1 Notts County Ladies 0 (19588375493) (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chelsea_Ladies_1_Notts_County_Ladies_0_(19588375493)_(2).jpg",
+  "crop": {
+   "x": 0.391,
+   "y": 0.0148,
+   "s": 0.337
+  },
+  "face": {
+   "x": 0.5013226270675659,
+   "y": 0.07347945868968964,
+   "w": 0.14782297611236572,
+   "h": 0.09840863943099976
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2015-08-01 14:20",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q18589006",
+  "name": "Kevin Lasagna",
+  "file": "Kevin Lasagna Udinese.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Kevin_Lasagna_Udinese.JPG",
+  "crop": {
+   "x": 0.1778,
+   "y": 0,
+   "s": 0.8222
+  },
+  "face": {
+   "x": 0.5396651029586792,
+   "y": 0.14861702919006348,
+   "w": 0.3434997797012329,
+   "h": 0.25292283296585083
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2017-07-27",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19361375",
+  "name": "Almamy Touré",
+  "file": "AlmamyToure (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AlmamyToure_(cropped).jpg",
+  "crop": {
+   "x": 0.0428,
+   "y": 0.0503,
+   "s": 0.6629
+  },
+  "face": {
+   "x": 0.1957833617925644,
+   "y": 0.1767800748348236,
+   "w": 0.27887940406799316,
+   "h": 0.19054150581359863
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2019-10-06 18:55:57",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19831784",
+  "name": "Luca Waldschmidt",
+  "file": "Luca Waldschmidt.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luca_Waldschmidt.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.1005,
+   "s": 0.9913
+  },
+  "face": {
+   "x": 0.09084083139896393,
+   "y": 0.34800824522972107,
+   "w": 0.43131524324417114,
+   "h": 0.3913552463054657
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2019-01-04 15:33:06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q26212017",
+  "name": "Vitaly Janelt",
+  "file": "Vitaly Janelt 05092026 (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vitaly_Janelt_05092026_(4).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.012,
+   "s": 0.9292
+  },
+  "face": {
+   "x": 0.12406732141971588,
+   "y": 0.21631509065628052,
+   "w": 0.3485115170478821,
+   "h": 0.23575782775878906
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2026-09-05 18:30:06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q55865033",
+  "name": "Maxence Caqueret",
+  "file": "Maxence Caqueret (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maxence_Caqueret_(cropped).jpg",
+  "crop": {
+   "x": 0.2468,
+   "y": 0.006,
+   "s": 0.4859
+  },
+  "face": {
+   "x": 0.37021368741989136,
+   "y": 0.10173811763525009,
+   "w": 0.22122925519943237,
+   "h": 0.17810708284378052
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2021-09-16 21:39:26",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q67085348",
+  "name": "Rodrigo Riquelme",
+  "file": "Rodrigo Riquelme 2020.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Rodrigo_Riquelme_2020.png",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.192214697599411,
+   "y": 0.19085003435611725,
+   "w": 0.4281006157398224,
+   "h": 0.30926984548568726
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2020-10-01",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q121829403",
+  "name": "Luc de Fougerolles",
+  "file": "Luc de Fougerolles Canada v Qatar 18 June 2026-092.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luc_de_Fougerolles_Canada_v_Qatar_18_June_2026-092.jpg",
+  "crop": {
+   "x": 0.1074,
+   "y": 0.0295,
+   "s": 0.798
+  },
+  "face": {
+   "x": 0.23701900243759155,
+   "y": 0.17095226049423218,
+   "w": 0.34638965129852295,
+   "h": 0.23090362548828125
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2026-06-18 17:57:25",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20110",
+  "name": "Francesco Totti",
+  "file": "KL-2018 (7).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:KL-2018_(7).jpg",
+  "crop": {
+   "x": 0.0095,
+   "y": 0,
+   "s": 0.9905
+  },
+  "face": {
+   "x": 0.4593368172645569,
+   "y": 0.18671616911888123,
+   "w": 0.44194793701171875,
+   "h": 0.38498416543006897
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2018-02-04 10:32:45",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q80471",
+  "name": "Miroslav Klose",
+  "file": "Miroslav Klose Portrait.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Miroslav_Klose_Portrait.JPG",
+  "crop": {
+   "x": 0.0866,
+   "y": 0,
+   "s": 0.806
+  },
+  "face": {
+   "x": 0.40575602650642395,
+   "y": 0.35534602403640747,
+   "w": 0.383440226316452,
+   "h": 0.4758288264274597
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2006-05-16",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q266613",
+  "name": "Wayne Rooney",
+  "file": "Wayne Rooney (50121495731) (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wayne_Rooney_(50121495731)_(cropped).jpg",
+  "crop": {
+   "x": 0.1167,
+   "y": 0,
+   "s": 0.7174
+  },
+  "face": {
+   "x": 0.3866734206676483,
+   "y": 0.0960986390709877,
+   "w": 0.32224133610725403,
+   "h": 0.21167388558387756
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2018-08-19 19:29",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q43926",
+  "name": "Andrea Pirlo",
+  "file": "Andrea Pirlo Dubai 2012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Andrea_Pirlo_Dubai_2012.jpg",
+  "crop": {
+   "x": 0.0099,
+   "y": 0,
+   "s": 0.9901
+  },
+  "face": {
+   "x": 0.4116152226924896,
+   "y": 0.11709785461425781,
+   "w": 0.43592336773872375,
+   "h": 0.2898438572883606
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2012-01-03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q8338725",
+  "name": "Riyad Mahrez",
+  "file": "Algérie - Arménie - 20140531 - Riyad Mahrez (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Riyad_Mahrez_(cropped).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0235,
+   "s": 1
+  },
+  "face": {
+   "x": 0.24110762774944305,
+   "y": 0.2596966624259949,
+   "w": 0.4621368646621704,
+   "h": 0.35878992080688477
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2014-05-31 17:01:19",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q482955",
+  "name": "Edwin van der Sar",
+  "file": "Edwin van der Sar Web Summit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edwin_van_der_Sar_Web_Summit.jpg",
+  "crop": {
+   "x": 0.2895,
+   "y": 0,
+   "s": 0.3987
+  },
+  "face": {
+   "x": 0.4330099821090698,
+   "y": 0.15732723474502563,
+   "w": 0.15641051530838013,
+   "h": 0.2348558008670807
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2015-11-03 14:01",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q50600",
+  "name": "Carlos Tevez",
+  "file": "InddelVal-Boca (4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:InddelVal-Boca_(4).jpg",
+  "crop": {
+   "x": 0.0851,
+   "y": 0,
+   "s": 0.9139
+  },
+  "face": {
+   "x": 0.400814414024353,
+   "y": 0.13869650661945343,
+   "w": 0.36836397647857666,
+   "h": 0.2342802733182907
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "7 July 2016, 21:49:36",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q161069",
+  "name": "David Silva",
+  "file": "Photo of David Silva.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Photo_of_David_Silva.jpg",
+  "crop": {
+   "x": 0.2297,
+   "y": 0.1297,
+   "s": 0.4763
+  },
+  "face": {
+   "x": 0.3674408197402954,
+   "y": 0.35618504881858826,
+   "w": 0.18259888887405396,
+   "h": 0.27415934205055237
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2011-06-03 10:59:03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q80306",
+  "name": "Giorgio Chiellini",
+  "file": "Giorgio Chiellini (edited).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Giorgio_Chiellini_(edited).jpg",
+  "crop": {
+   "x": 0.0535,
+   "y": 0,
+   "s": 0.6173
+  },
+  "face": {
+   "x": 0.20319518446922302,
+   "y": 0.10110006481409073,
+   "w": 0.2840588688850403,
+   "h": 0.21676316857337952
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "Taken on 3 September 2015",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q459707",
+  "name": "Diego Costa",
+  "file": "DK-Chel15 (19).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DK-Chel15_(19).jpg",
+  "crop": {
+   "x": 0.1554,
+   "y": 0,
+   "s": 0.6441
+  },
+  "face": {
+   "x": 0.36551570892333984,
+   "y": 0.15546981990337372,
+   "w": 0.25450599193573,
+   "h": 0.2356814593076706
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2015-10-25 16:22:16",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q19518278",
+  "name": "Diogo Jota",
+  "file": "Diogo Jota 2018.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diogo_Jota_2018.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 0.797
+  },
+  "face": {
+   "x": 0.10122156143188477,
+   "y": 0.05950234457850456,
+   "w": 0.29882097244262695,
+   "h": 0.09293852746486664
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-12-05 20:07:52",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q1916",
+  "name": "Patrice Evra",
+  "file": "Patrice Evra 2008.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Patrice_Evra_2008.jpeg",
+  "crop": {
+   "x": 0.2614,
+   "y": 0.0701,
+   "s": 0.5671
+  },
+  "face": {
+   "x": 0.33398061990737915,
+   "y": 0.19953244924545288,
+   "w": 0.23575282096862793,
+   "h": 0.18912875652313232
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2008-02-16 19:06",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q13308",
+  "name": "Samuel Umtiti",
+  "file": "Samuel Umtiti.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Samuel_Umtiti.jpg",
+  "crop": {
+   "x": 0.2142,
+   "y": 0,
+   "s": 0.5961
+  },
+  "face": {
+   "x": 0.3737312853336334,
+   "y": 0.0898822769522667,
+   "w": 0.24804696440696716,
+   "h": 0.15734586119651794
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-03-26 16:02:10",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q294806",
+  "name": "César Azpilicueta",
+  "file": "CésarAzpilicuetaDecember2016.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9sarAzpilicuetaDecember2016.jpg",
+  "crop": {
+   "x": 0.3677,
+   "y": 0.0904,
+   "s": 0.3066
+  },
+  "face": {
+   "x": 0.46909821033477783,
+   "y": 0.16332152485847473,
+   "w": 0.11993646621704102,
+   "h": 0.09241592884063721
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2016-12-26 14:43:33",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q187238",
+  "name": "Tim Cahill",
+  "file": "Tim Cahill.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tim_Cahill.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0524,
+   "s": 1
+  },
+  "face": {
+   "x": 0.1750607192516327,
+   "y": 0.2170543521642685,
+   "w": 0.5934418439865112,
+   "h": 0.39511144161224365
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2017-06-22 19:18:43",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q174486",
+  "name": "Antonio Valencia",
+  "file": "AntonioValencia2022.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AntonioValencia2022.jpg",
+  "crop": {
+   "x": 0.0101,
+   "y": 0,
+   "s": 0.9899
+  },
+  "face": {
+   "x": 0.2673420011997223,
+   "y": 0.16548658907413483,
+   "w": 0.46480056643486023,
+   "h": 0.36425721645355225
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2022-06-05",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q17493",
+  "name": "Thiago Alcântara",
+  "file": "Thiago Training FC Bayern München-3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thiago_Training_FC_Bayern_M%C3%BCnchen-3.jpg",
+  "crop": {
+   "x": 0.3343,
+   "y": 0.0935,
+   "s": 0.2591
+  },
+  "face": {
+   "x": 0.4131543040275574,
+   "y": 0.1544691026210785,
+   "w": 0.10175490379333496,
+   "h": 0.07788597047328949
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2016-03-17",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q295797",
+  "name": "Kasper Schmeichel",
+  "file": "Kasper Schmeichel 2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kasper_Schmeichel_2021.jpg",
+  "crop": {
+   "x": 0.028,
+   "y": 0.2335,
+   "s": 0.578
+  },
+  "face": {
+   "x": 0.23357689380645752,
+   "y": 0.39451006054878235,
+   "w": 0.24042236804962158,
+   "h": 0.23569467663764954
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-10-20",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q76089",
+  "name": "Diego Milito",
+  "file": "Diego Milito - Inter Mailand (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diego_Milito_-_Inter_Mailand_(2).jpg",
+  "crop": {
+   "x": 0.1563,
+   "y": 0.0452,
+   "s": 0.6187
+  },
+  "face": {
+   "x": 0.44376498460769653,
+   "y": 0.2926318347454071,
+   "w": 0.2684222459793091,
+   "h": 0.4029372036457062
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2009-08-16",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15199",
+  "name": "Jack Wilshere",
+  "file": "Jack Wilshere 2021 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jack_Wilshere_2021_(cropped).jpg",
+  "crop": {
+   "x": 0.19,
+   "y": 0,
+   "s": 0.5882
+  },
+  "face": {
+   "x": 0.32724615931510925,
+   "y": 0.18370755016803741,
+   "w": 0.24960878491401672,
+   "h": 0.2843138575553894
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2021-01-18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q310598",
+  "name": "Marcus Tulio Tanaka",
+  "file": "Flickr - tpower1978 - World Cup Qualifiers (3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_tpower1978_-_World_Cup_Qualifiers_(3).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0469,
+   "s": 0.3879
+  },
+  "face": {
+   "x": 0.10017506778240204,
+   "y": 0.2045726776123047,
+   "w": 0.16655124723911285,
+   "h": 0.25003525614738464
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2008-11-20 02:58",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q184269",
+  "name": "Darijo Srna",
+  "file": "Darijo Srna 2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Darijo_Srna_2020.jpg",
+  "crop": {
+   "x": 0.3154,
+   "y": 0.0136,
+   "s": 0.5774
+  },
+  "face": {
+   "x": 0.4769587814807892,
+   "y": 0.13857115805149078,
+   "w": 0.27269771695137024,
+   "h": 0.25920629501342773
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2020-06-29",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q29162",
+  "name": "Tomáš Rosický",
+  "file": "Tomas Rosicky 2007.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tomas_Rosicky_2007.jpg",
+  "crop": {
+   "x": 0.1496,
+   "y": 0.0493,
+   "s": 0.5661
+  },
+  "face": {
+   "x": 0.4059183597564697,
+   "y": 0.2070588767528534,
+   "w": 0.2381870150566101,
+   "h": 0.23769953846931458
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2007-08-12 13:35:48",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q331957",
+  "name": "Yasuyuki Konno",
+  "file": "Yasuyuki Konno 2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yasuyuki_Konno_2017.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 0.7808
+  },
+  "face": {
+   "x": 0.10593661665916443,
+   "y": 0.16537882387638092,
+   "w": 0.29639914631843567,
+   "h": 0.19759581983089447
+  },
+  "how": "commons search",
+  "names": true,
+  "look": null,
+  "date": "2017-09-09 18:59",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q170452",
+  "name": "Adriano",
+  "file": "Adriano 2009.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adriano_2009.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0117,
+   "s": 0.9048
+  },
+  "face": {
+   "x": 0.06710129976272583,
+   "y": 0.14297321438789368,
+   "w": 0.43429529666900635,
+   "h": 0.2864711880683899
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2011-10-09",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q380692",
+  "name": "Ryoichi Maeda",
+  "file": "Ryoichi Maeda.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ryoichi_Maeda.jpg",
+  "crop": {
+   "x": 0.2064,
+   "y": 0,
+   "s": 0.5415
+  },
+  "face": {
+   "x": 0.4108993411064148,
+   "y": 0.06562098115682602,
+   "w": 0.2030467987060547,
+   "h": 0.07951206713914871
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2010-11-03 14:12",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q185208",
+  "name": "Glen Johnson",
+  "file": "Glen Johnson (goalkeeper).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glen_Johnson_(goalkeeper).jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0465,
+   "s": 1
+  },
+  "face": {
+   "x": 0.2492932826280594,
+   "y": 0.2591221332550049,
+   "w": 0.5124741196632385,
+   "h": 0.384168803691864
+  },
+  "how": "commons search",
+  "names": true,
+  "look": null,
+  "date": "2010-03-23 10:14:43",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q208638",
+  "name": "Simon Kjær",
+  "file": "Simon Kjær (LOSC Lille) (cropped).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Simon_Kj%C3%A6r_(LOSC_Lille)_(cropped).JPG",
+  "crop": {
+   "x": 0.2671,
+   "y": 0,
+   "s": 0.5019
+  },
+  "face": {
+   "x": 0.4077669382095337,
+   "y": 0.11558490246534348,
+   "w": 0.18825644254684448,
+   "h": 0.1344497799873352
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2014-05-10 20:24:19",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q516921",
+  "name": "André Ayew",
+  "file": "André Ayew.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Ayew.jpg",
+  "crop": {
+   "x": 0.4882,
+   "y": 0.046,
+   "s": 0.367
+  },
+  "face": {
+   "x": 0.623711347579956,
+   "y": 0.13537026941776276,
+   "w": 0.13762116432189941,
+   "h": 0.10315772891044617
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2010-04-30",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q192913",
+  "name": "Martin Škrtel",
+  "file": "Škrtel Slovakia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%C5%A0krtel_Slovakia.jpg",
+  "crop": {
+   "x": 0.0216,
+   "y": 0.0126,
+   "s": 0.9784
+  },
+  "face": {
+   "x": 0.5112732648849487,
+   "y": 0.19128552079200745,
+   "w": 0.3984792232513428,
+   "h": 0.2488175630569458
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2010-05-24 09:32:39",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q150921",
+  "name": "Marko Marin",
+  "file": "Marko Marin - SV Werder Bremen (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marko_Marin_-_SV_Werder_Bremen_(2).jpg",
+  "crop": {
+   "x": 0.1759,
+   "y": 0,
+   "s": 0.5748
+  },
+  "face": {
+   "x": 0.3938462734222412,
+   "y": 0.2706398069858551,
+   "w": 0.22073125839233398,
+   "h": 0.3313259780406952
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2009-07-15",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q467187",
+  "name": "Mike Havenaar",
+  "file": "Mike Havenaar - 2011 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mike_Havenaar_-_2011_(cropped).jpg",
+  "crop": {
+   "x": 0.3393,
+   "y": 0,
+   "s": 0.4651
+  },
+  "face": {
+   "x": 0.5287063121795654,
+   "y": 0.07362427562475204,
+   "w": 0.19988250732421875,
+   "h": 0.1299368143081665
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2011-02-05 13:05",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20730338",
+  "name": "Ola Aina",
+  "file": "Ola Aina 2016.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ola_Aina_2016.jpg",
+  "crop": {
+   "x": 0.2612,
+   "y": 0,
+   "s": 0.6186
+  },
+  "face": {
+   "x": 0.4504196345806122,
+   "y": 0.13510487973690033,
+   "w": 0.2394888699054718,
+   "h": 0.20790551602840424
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2016-10-26 20:00",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q314661",
+  "name": "Jaroslav Drobný",
+  "file": "Jaroslav Drobný (Fußballspieler) - Hertha BSC Berlin (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaroslav_Drobn%C3%BD_(Fu%C3%9Fballspieler)_-_Hertha_BSC_Berlin_(2).jpg",
+  "crop": {
+   "x": 0.1928,
+   "y": 0,
+   "s": 0.666
+  },
+  "face": {
+   "x": 0.39125698804855347,
+   "y": 0.3116759955883026,
+   "w": 0.34355807304382324,
+   "h": 0.51582932472229
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2009-07-11",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q327205",
+  "name": "Alexander Merkel",
+  "file": "Alexander Merkel Watford training 06.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Merkel_Watford_training_06.jpg",
+  "crop": {
+   "x": 0.3393,
+   "y": 0.076,
+   "s": 0.2289
+  },
+  "face": {
+   "x": 0.42079123854637146,
+   "y": 0.12131354212760925,
+   "w": 0.09885731339454651,
+   "h": 0.07289446890354156
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2014-04-15 13:45:40",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q563881",
+  "name": "Pajtim Kasami",
+  "file": "Pajtim Kasami 2016.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pajtim_Kasami_2016.jpg",
+  "crop": {
+   "x": 0.1548,
+   "y": 0,
+   "s": 0.6478
+  },
+  "face": {
+   "x": 0.33069735765457153,
+   "y": 0.10740164667367935,
+   "w": 0.293481707572937,
+   "h": 0.2142515778541565
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2016-08-08 17:55:18",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q20993942",
+  "name": "Dorian Babunski",
+  "file": "20180327 UEFA Euro 2019 Qualifiers AUT-MKD Dorian Babunski 850 5100.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20180327_UEFA_Euro_2019_Qualifiers_AUT-MKD_Dorian_Babunski_850_5100.jpg",
+  "crop": {
+   "x": 0.301,
+   "y": 0,
+   "s": 0.5219
+  },
+  "face": {
+   "x": 0.42912063002586365,
+   "y": 0.15134590864181519,
+   "w": 0.22040686011314392,
+   "h": 0.33082494139671326
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2018-03-27",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q45901",
+  "name": "Thierry Henry",
+  "file": "Thierry Henry (498018484).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(498018484).jpg",
+  "crop": {
+   "x": 0.1348,
+   "y": 0.1659,
+   "s": 0.611
+  },
+  "face": {
+   "x": 0.38422131538391113,
+   "y": 0.26600149273872375,
+   "w": 0.27757543325424194,
+   "h": 0.18506917357444763
+  },
+  "how": "subcategory",
+  "names": true,
+  "look": null,
+  "date": "2007-05-06 18:03",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q167828",
+  "name": "Lev Yashin",
+  "file": "LevYashin.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:LevYashin.JPG",
+  "crop": {
+   "x": 0,
+   "y": 0.076,
+   "s": 1
+  },
+  "face": {
+   "x": 0.14424903690814972,
+   "y": 0.25090014934539795,
+   "w": 0.5641465783119202,
+   "h": 0.4228695034980774
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "15 November 1965",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q171583",
+  "name": "Bobby Charlton",
+  "file": "LondonHouseAmsterdam1966 Bobby Charlton.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LondonHouseAmsterdam1966_Bobby_Charlton.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0.0248,
+   "s": 1
+  },
+  "face": {
+   "x": 0.2101314514875412,
+   "y": 0.20627811551094055,
+   "w": 0.46791404485702515,
+   "h": 0.3299753963947296
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "1966-10-25",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q126503",
+  "name": "Filippo Inzaghi",
+  "file": "Filippo Inzaghi.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Filippo_Inzaghi.jpg",
+  "crop": {
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  "face": {
+   "x": 0.20863336324691772,
+   "y": 0.1822534203529358,
+   "w": 0.42022353410720825,
+   "h": 0.3779149651527405
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "06/05/2007, cropped 19/02/2008",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q164676",
+  "name": "Makoto Hasebe",
+  "file": "MakotoHasebe (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MakotoHasebe_(cropped).jpg",
+  "crop": {
+   "x": 0.2158,
+   "y": 0,
+   "s": 0.6534
+  },
+  "face": {
+   "x": 0.317138671875,
+   "y": 0.10522588342428207,
+   "w": 0.28265058994293213,
+   "h": 0.17365598678588867
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2019-10-06 18:56:31",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q348857",
+  "name": "Gary Neville",
+  "file": "Gary Neville crop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gary_Neville_crop.jpg",
+  "crop": {
+   "x": 0.2029,
+   "y": 0,
+   "s": 0.6558
+  },
+  "face": {
+   "x": 0.4541367292404175,
+   "y": 0.14277857542037964,
+   "w": 0.25869160890579224,
+   "h": 0.21886733174324036
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2006-12-09",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q151853",
+  "name": "Mark van Bommel",
+  "file": "Mark van Bommel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_van_Bommel.jpg",
+  "crop": {
+   "x": 0.1647,
+   "y": 0.1143,
+   "s": 0.5679
+  },
+  "face": {
+   "x": 0.41039904952049255,
+   "y": 0.2480587214231491,
+   "w": 0.2628081738948822,
+   "h": 0.26062387228012085
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "2006-05-07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q331984",
+  "name": "Yuki Abe",
+  "file": "Yuki Abe 7.05.2011.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yuki_Abe_7.05.2011.jpg",
+  "crop": {
+   "x": 0.2504,
+   "y": 0.0402,
+   "s": 0.4359
+  },
+  "face": {
+   "x": 0.3223550021648407,
+   "y": 0.15719963610172272,
+   "w": 0.1877676546573639,
+   "h": 0.18696023523807526
+  },
+  "how": "P18",
+  "names": true,
+  "look": null,
+  "date": "2011-05-07",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q354529",
+  "name": "Massimiliano Allegri",
+  "file": "Massimiliano Allegri USA 2012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Massimiliano_Allegri_USA_2012.jpg",
+  "crop": {
+   "x": 0.1645,
+   "y": 0,
+   "s": 0.5996
+  },
+  "face": {
+   "x": 0.2854852080345154,
+   "y": 0.08257856220006943,
+   "w": 0.22492820024490356,
+   "h": 0.13497480750083923
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": null,
+  "dateFits": null,
+  "wholeHead": true
+ },
+ {
+  "id": "Q220700",
+  "name": "Omar Sívori",
+  "file": "Omar Sívori at barbershop (Turin, 1957).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Omar_S%C3%ADvori_at_barbershop_(Turin,_1957).jpg",
+  "crop": {
+   "x": 0.3345,
+   "y": 0.0093,
+   "s": 0.3365
+  },
+  "face": {
+   "x": 0.45470374822616577,
+   "y": 0.12556931376457214,
+   "w": 0.1316908597946167,
+   "h": 0.14728093147277832
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "1957-08",
+  "dateFits": true,
+  "wholeHead": true
+ },
+ {
+  "id": "Q15802",
+  "name": "Daniel Passarella",
+  "file": "Passarella joven river.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Passarella_joven_river.jpg",
+  "crop": {
+   "x": 0.2134,
+   "y": 0,
+   "s": 0.6645
+  },
+  "face": {
+   "x": 0.33237218856811523,
+   "y": 0.11178984493017197,
+   "w": 0.28149735927581787,
+   "h": 0.2002207338809967
+  },
+  "how": "category",
+  "names": true,
+  "look": null,
+  "date": "1974",
+  "dateFits": true,
+  "wholeHead": true
+ }
+]

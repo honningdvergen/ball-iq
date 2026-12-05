@@ -1,0 +1,415 @@
+{
+ "id": "Q687140",
+ "name": "Leonardo Bittencourt",
+ "era": "playing now",
+ "rank": 5277,
+ "category": "Leonardo Bittencourt",
+ "categoriesOnRecord": [
+  "Leonardo Bittencourt"
+ ],
+ "p18": [
+  "LeonardoBittencourt (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Leonardo Bittencourt"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "LeonardoBittencourt (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeonardoBittencourt_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/LeonardoBittencourt_%28cropped%29.jpg/500px-LeonardoBittencourt_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 596,
+    "h": 825,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/LeonardoBittencourt_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-09-28 19:09:46",
+   "object": "LeonardoBittencourt (cropped)",
+   "desc": "Der Fussballprofi Leonardo Bittencourt im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen Borussia Dortmund am 28.09.2019.",
+   "cats": [
+    "Leonardo Bittencourt"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Leonardo Bittencourt"
+    ]
+   ],
+   "photoKey": "leonardobittencourt",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "596 x 825: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.026,
+     "sharp": 697,
+     "quality": null,
+     "lum": 138,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.37881359457969666,
+     "y": 0.11594143509864807,
+     "w": 0.21783962845802307,
+     "h": 0.15741556882858276,
+     "conf": 0.7554164528846741
+    },
+    "crop": {
+     "x": 0.2319,
+     "y": 0,
+     "s": 0.5187,
+     "side": 309,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 50,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Bittencourt, Leonardo H96 13-14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bittencourt,_Leonardo_H96_13-14.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Bittencourt%2C_Leonardo_H96_13-14.JPG/500px-Bittencourt%2C_Leonardo_H96_13-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 2417,
+    "h": 3572,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Bittencourt%2C_Leonardo_H96_13-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2013-08-04",
+   "object": "Bittencourt, Leonardo H96 13-14",
+   "desc": "Leonardo Bittencourt as Player of Hannover 96",
+   "cats": [
+    "Leonardo Bittencourt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Bittencourt"
+    ]
+   ],
+   "photoKey": "bittencourtleonardoh961314",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Bittencourt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2417 x 3572: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -48,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.415,
+     "sharp": 156,
+     "quality": null,
+     "lum": 183,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.34713810682296753,
+     "y": 0.08232129365205765,
+     "w": 0.13115012645721436,
+     "h": 0.08874120563268661,
+     "conf": 0.7856296896934509
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "LeonardoBittencourt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeonardoBittencourt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/LeonardoBittencourt.jpg/500px-LeonardoBittencourt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 852,
+    "original": false
+   },
+   "original": {
+    "w": 1014,
+    "h": 1727,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/LeonardoBittencourt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-09-28 19:09:46",
+   "object": "LeonardoBittencourt",
+   "desc": "Der Fussballprofi Leonardo Bittencourt im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen Borussia Dortmund am 28.09.2019.",
+   "cats": [
+    "Leonardo Bittencourt"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Bittencourt"
+    ]
+   ],
+   "photoKey": "leonardobittencourt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Bittencourt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1014 x 1727: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.021,
+     "sharp": 295,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.4430325925350189,
+     "y": 0.1717315912246704,
+     "w": 0.12343636155128479,
+     "h": 0.07240523397922516,
+     "conf": 0.9078539609909058
+    },
+    "crop": {
+     "x": 0.3592,
+     "y": 0.1126,
+     "s": 0.2939,
+     "side": 298,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "LeonardoBittencourt2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LeonardoBittencourt2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/LeonardoBittencourt2.jpg/500px-LeonardoBittencourt2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 856,
+    "original": false
+   },
+   "original": {
+    "w": 1437,
+    "h": 2460,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/LeonardoBittencourt2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2021-10-24 13:30:37",
+   "object": "LeonardoBittencourt2",
+   "desc": "Der Fussballprofi Leonardo Bittencourt im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen den SV Sandhausen am 24.10.2021.",
+   "cats": [
+    "Leonardo Bittencourt",
+    "Men's association football players of Werder Bremen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leonardo Bittencourt"
+    ]
+   ],
+   "photoKey": "leonardobittencourt2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leonardo Bittencourt\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1437 x 2460: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 18,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.144,
+     "sharp": 222,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.48869144916534424,
+     "y": 0.1452431082725525,
+     "w": 0.12690573930740356,
+     "h": 0.0741301029920578,
+     "conf": 0.7892890572547913
+    },
+    "crop": {
+     "x": 0.3816,
+     "y": 0.0848,
+     "s": 0.3022,
+     "side": 434,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 17,
+    "rank": 3
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:55:34.760Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:38:20.970Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 3,
+  "clean": 0,
+  "best": "LeonardoBittencourt (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"leonardo bittencourt\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:25:08.298Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:16.347Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q687140 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T20:56:40.314Z"
+ }
+}

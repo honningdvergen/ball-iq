@@ -1,0 +1,92 @@
+{
+ "id": "Q180724",
+ "name": "João Paulo",
+ "era": "everyone else",
+ "rank": 1758,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 0,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:45:24.939Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:43:14.128Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q180724 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "no date, or a date outside his playing years": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:42:26.146Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joao paulo\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: a joining word": 22,
+   "file name: another player's last name": 66,
+   "art, by its name": 7,
+   "a scene, by its name": 2,
+   "outside his category: no date, or a date outside his playing years": 15,
+   "outside his category: his whole name not in its file name or title": 47,
+   "art, by its text or categories": 25,
+   "licence or author": 3,
+   "under 400 px, or very wide": 12,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:01:26.897Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 7,
+  "removed": {
+   "file name: another player's last name": 1,
+   "outside his category: no date, or a date outside his playing years": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:23.072Z"
+ }
+}

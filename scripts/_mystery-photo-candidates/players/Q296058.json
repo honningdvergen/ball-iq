@@ -1,0 +1,171 @@
+{
+ "id": "Q296058",
+ "name": "Edmílson",
+ "era": "everyone else",
+ "rank": 1535,
+ "category": "José Edmílson Gomes Moraes",
+ "categoriesOnRecord": [
+  "José Edmílson Gomes Moraes"
+ ],
+ "p18": [
+  "Edmílson - 001.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Edmílson Gomes Moraes"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Edmilson y Cristiano Ronaldo.JPG",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Edmílson - 001.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Edmílson - 002.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Barcabilbao.JPG",
+   "also in another person's category",
+   "also in a category of another player (\"Andoni Iraola\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:33:54.671Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:36:26.010Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q296058 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T22:28:01.080Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"edmilson\" filetype:bitmap filew:>499",
+   "\"jose edmilson gomes moraes\" filetype:bitmap filew:>499"
+  ],
+  "found": 186,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 32,
+   "file name: another player's last name": 30,
+   "file name: another player's whole name": 4,
+   "a scene, by its name": 3,
+   "outside his category: his whole name not in its file name or title": 96,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 9,
+   "art, by its text or categories": 2,
+   "a scene, by its text": 1,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:44:15.772Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "file name: another player's last name": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:18.723Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 4,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:09:09.930Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: soft or blurred face": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:29.166Z"
+ }
+}

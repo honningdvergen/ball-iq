@@ -1,0 +1,689 @@
+{
+ "id": "Q186330",
+ "name": "Rafael Márquez El piojo",
+ "era": "stopped in 2015 or later",
+ "rank": 415,
+ "category": "Rafael Márquez",
+ "categoriesOnRecord": [
+  "Rafael Márquez"
+ ],
+ "p18": [
+  "Rafael Márquez 2014.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 4,
+  "a scene, by its name": 1,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "not a picture": 1,
+  "his whole name is not in its name or description": 9,
+  "under 400 px, or very wide": 15,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rafael Márquez"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "After scoring goal, New York Red Bulls vs San Jose Earthquakes.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ali karimi - Mexico 2006.jpg",
+   "another player's whole name",
+   "ali karimi"
+  ],
+  [
+   "Ali karimi - world cup 2006.jpg",
+   "another player's whole name",
+   "ali karimi"
+  ],
+  [
+   "GGM 8234 GUSTAVO GRAF.jpg",
+   "another player's last name",
+   "gustavo"
+  ],
+  [
+   "On the day of the keeper Ochoa 02.jpg",
+   "another player's last name",
+   "ochoa"
+  ],
+  [
+   "On the day of the keeper Ochoa 04.jpg",
+   "another player's last name",
+   "ochoa"
+  ],
+  [
+   "Rafael Márquez Álvarez (2009).jpg",
+   "another player's last name",
+   "alvarez"
+  ],
+  [
+   "Red Bulls defend, New York Red Bulls vs San Jose Earthquakes.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2017 Confederation Cup - MEXNZL - Rafael Márquez (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_MEXNZL_-_Rafael_M%C3%A1rquez_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2017_Confederation_Cup_-_MEXNZL_-_Rafael_M%C3%A1rquez_%28cropped%29.jpg/500px-2017_Confederation_Cup_-_MEXNZL_-_Rafael_M%C3%A1rquez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 587,
+    "original": false
+   },
+   "original": {
+    "w": 815,
+    "h": 957,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/2017_Confederation_Cup_-_MEXNZL_-_Rafael_M%C3%A1rquez_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Oleg Bkhambri (Voltmetro)",
+   "date": "2017-06-21 22:54:53",
+   "object": "2017 Confederation Cup - MEXNZL - Rafael Márquez (cropped)",
+   "desc": "Рафаэль Маркес в матче против сборной Новой Зеландии",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 6, Mexico v New Zealand",
+    "Rafael Márquez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Márquez"
+    ]
+   ],
+   "photoKey": "2017confederationcupmexnzlrafaelmarquez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Márquez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "815 x 957: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.405,
+     "sharp": 168,
+     "quality": null,
+     "lum": 114,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.3593765199184418,
+     "y": 0.109493687748909,
+     "w": 0.19074711203575134,
+     "h": 0.16255484521389008,
+     "conf": 0.8835198879241943
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Rafael Márquez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_M%C3%A1rquez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Rafael_M%C3%A1rquez.jpg/500px-Rafael_M%C3%A1rquez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 972,
+    "h": 650,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Rafael_M%C3%A1rquez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Luis Antonio Rodríguez Ochoa",
+   "date": "2009-08-04 18:28:17",
+   "object": "Rafael Márquez",
+   "desc": "Rafael Márquez",
+   "cats": [
+    "Players of FC Barcelona 2009/2010",
+    "Rafael Márquez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Márquez"
+    ]
+   ],
+   "photoKey": "rafaelmarquez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Márquez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "972 x 650: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.398,
+     "sharp": 2242,
+     "quality": null,
+     "lum": 95,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.28379589319229126,
+     "y": 0.28635933995246887,
+     "w": 0.29057490825653076,
+     "h": 0.43492206931114197,
+     "conf": 0.8195730447769165
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Mex-Kor (51).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(51).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mex-Kor_%2851%29.jpg/500px-Mex-Kor_%2851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 508,
+    "original": false
+   },
+   "original": {
+    "w": 969,
+    "h": 985,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mex-Kor_%2851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-24 10:53:59",
+   "object": "Mex-Kor (51)",
+   "desc": "Rafael Márquez",
+   "cats": [
+    "2018 FIFA World Cup Match 28, Korea Republic v Mexico",
+    "Rafael Márquez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Márquez"
+    ]
+   ],
+   "photoKey": "mexkor51",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Márquez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "969 x 985: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.057,
+     "sharp": 381,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.39578482508659363,
+     "y": 0.13827307522296906,
+     "w": 0.09791147708892822,
+     "h": 0.09636366367340088,
+     "conf": 0.7864219546318054
+    },
+    "crop": {
+     "x": 0.3331,
+     "y": 0.0597,
+     "s": 0.2331,
+     "side": 226,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "2017 Confederation Cup - MEXNZL - Rafael Márquez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_MEXNZL_-_Rafael_M%C3%A1rquez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2017_Confederation_Cup_-_MEXNZL_-_Rafael_M%C3%A1rquez.jpg/500px-2017_Confederation_Cup_-_MEXNZL_-_Rafael_M%C3%A1rquez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 944,
+    "original": false
+   },
+   "original": {
+    "w": 1122,
+    "h": 2118,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/2017_Confederation_Cup_-_MEXNZL_-_Rafael_M%C3%A1rquez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-06-21 22:54:53",
+   "object": "2017 Confederation Cup - MEXNZL - Rafael Márquez",
+   "desc": "Рафаэль Маркес в матче против сборной Новой Зеландии",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 6, Mexico v New Zealand",
+    "Rafael Márquez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rafael Márquez"
+    ]
+   ],
+   "photoKey": "2017confederationcupmexnzlrafaelmarquez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rafael Márquez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1122 x 2118: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.401,
+     "sharp": 157,
+     "quality": null,
+     "lum": 134,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.39219221472740173,
+     "y": 0.07617099583148956,
+     "w": 0.1577099859714508,
+     "h": 0.08353820443153381,
+     "conf": 0.7614082098007202
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "ISN1617 (42568893361).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISN1617_(42568893361).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/ISN1617_%2842568893361%29.jpg/500px-ISN1617_%2842568893361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 649,
+    "original": false
+   },
+   "original": {
+    "w": 2434,
+    "h": 3160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/ISN1617_%2842568893361%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Presidencia de la República Mexicana",
+   "date": "2018-05-31 18:12",
+   "object": "ISN1617 (42568893361)",
+   "desc": "_ISN1617",
+   "cats": [
+    "Photographs by the Presidency of Mexico with bad file names",
+    "Rafael Márquez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "isn161742568893361",
+   "photoNumber": "42568893361",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2434 x 3160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 5
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "ISN1652 (42568893151).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISN1652_(42568893151).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/ISN1652_%2842568893151%29.jpg/500px-ISN1652_%2842568893151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 2439,
+    "h": 3259,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/ISN1652_%2842568893151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Presidencia de la República Mexicana",
+   "date": "2018-05-31 18:12",
+   "object": "ISN1652 (42568893151)",
+   "desc": "_ISN1652",
+   "cats": [
+    "Enrique Peña Nieto in 2018",
+    "Photographs by the Presidency of Mexico with bad file names",
+    "Rafael Márquez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "isn165242568893151",
+   "photoNumber": "42568893151",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2439 x 3259: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 5
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "AG 4331 (28695113928).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AG_4331_(28695113928).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/AG_4331_%2828695113928%29.jpg/500px-AG_4331_%2828695113928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 917,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/AG_4331_%2828695113928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Presidencia de la República Mexicana",
+   "date": "2018-06-04 17:11",
+   "object": "AG 4331 (28695113928)",
+   "desc": "_AG_4331",
+   "cats": [
+    "Enrique Peña Nieto in 2018",
+    "Photographs by the Presidency of Mexico with bad file names",
+    "Rafael Márquez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ag433128695113928",
+   "photoNumber": "28695113928",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "732 x 917: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "JCH 2890 (40760509490).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JCH_2890_(40760509490).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/JCH_2890_%2840760509490%29.jpg/500px-JCH_2890_%2840760509490%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 326,
+    "original": false
+   },
+   "original": {
+    "w": 4309,
+    "h": 2811,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/JCH_2890_%2840760509490%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Presidencia de la República Mexicana",
+   "date": "2018-06-01 00:04",
+   "object": "JCH 2890 (40760509490)",
+   "desc": "JCH_2890",
+   "cats": [
+    "Photographs by the Presidency of Mexico with bad file names",
+    "Rafael Márquez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "jch289040760509490",
+   "photoNumber": "40760509490",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4309 x 2811: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-02T20:34:59.204Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rafael marquez el piojo\" filetype:bitmap filew:>499",
+   "\"rafael marquez\" filetype:bitmap filew:>499"
+  ],
+  "found": 45,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 11,
+   "art, by its name": 5,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 13,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 13
+  },
+  "added": 0,
+  "at": "2026-12-02T22:58:03.729Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:01.293Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 40,
+  "removed": {
+   "already in his lists": 13,
+   "a scene, by its name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "not a picture": 1,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 13,
+   "its text names another player": 1,
+   "licence or author": 1,
+   "dated outside his playing years ±1": 1,
+   "face: more than one face": 3,
+   "face: wide": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:50:26.259Z",
+  "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q186330 filetype:bitmap filew:>499",
+  "found": 28,
+  "removed": {
+   "it depicts another player too": 11,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 9,
+   "under 400 px, or very wide": 3
+  },
+  "added": 4,
+  "at": "2026-12-04T21:23:17.460Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:12.852Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 1,
+  "clean": 0,
+  "best": "Mex-Kor (51).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

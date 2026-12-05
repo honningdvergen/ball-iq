@@ -1,0 +1,406 @@
+{
+ "id": "Q210054",
+ "name": "Masaaki Higashiguchi",
+ "era": "playing now",
+ "rank": 470,
+ "category": "Masaaki Higashiguchi",
+ "categoriesOnRecord": [
+  "Masaaki Higashiguchi"
+ ],
+ "p18": [
+  "Masaaki Higashiguchi 20180612 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Masaaki Higashiguchi"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Tomoaki Makino AFC Asian Cup 2019.jpg",
+   "another player's whole name",
+   "tomoaki makino"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Masaaki Higashiguchi 20180612.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masaaki_Higashiguchi_20180612.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Masaaki_Higashiguchi_20180612.jpg/500px-Masaaki_Higashiguchi_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Masaaki_Higashiguchi_20180612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "El Loko",
+   "date": "2018-06",
+   "object": "Masaaki Higashiguchi 20180612",
+   "desc": "Masaaki Higashiguchi at Japan vs Paraguay (June 2018)",
+   "cats": [
+    "Masaaki Higashiguchi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masaaki Higashiguchi"
+    ]
+   ],
+   "photoKey": "masaakihigashiguchi20180612",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masaaki Higashiguchi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 64,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.774,
+     "sharp": 126,
+     "quality": null,
+     "lum": 136,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4917166829109192,
+     "y": 0.170594722032547,
+     "w": 0.11455965042114258,
+     "h": 0.17193174362182617,
+     "conf": 0.7981887459754944
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Masaaki Higashiguchi Japan 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masaaki_Higashiguchi_Japan_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Masaaki_Higashiguchi_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 416,
+    "h": 693,
+    "original": true
+   },
+   "original": {
+    "w": 416,
+    "h": 693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Masaaki_Higashiguchi_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Endoyatto",
+   "date": "2018-06-08",
+   "object": "Masaaki Higashiguchi Japan 2018",
+   "desc": "Masaaki Higashiguchi at Switzerland vs Japan (June 2018)",
+   "cats": [
+    "Masaaki Higashiguchi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masaaki Higashiguchi"
+    ]
+   ],
+   "photoKey": "masaakihigashiguchijapan2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masaaki Higashiguchi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "416 x 693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Masaaki Higashiguchi 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masaaki_Higashiguchi_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Masaaki_Higashiguchi_2019.jpg/500px-Masaaki_Higashiguchi_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 745,
+    "h": 497,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Masaaki_Higashiguchi_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hadi Abyar",
+   "date": "2019-01-27",
+   "object": "Masaaki Higashiguchi 2019",
+   "desc": "Japan training at Hazza bin Zayed Stadium before Iran match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Masaaki Higashiguchi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Masaaki Higashiguchi"
+    ]
+   ],
+   "photoKey": "masaakihigashiguchi2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Masaaki Higashiguchi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "745 x 497: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.196,
+     "sharp": 80,
+     "quality": null,
+     "lum": 143,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 33
+    },
+    "face": {
+     "x": 0.40873533487319946,
+     "y": 0.11349427700042725,
+     "w": 0.06687295436859131,
+     "h": 0.1000913679599762,
+     "conf": 0.8694151639938354
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Japan training at Hazza bin Zayed Stadium 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_training_at_Hazza_bin_Zayed_Stadium_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Japan_training_at_Hazza_bin_Zayed_Stadium_2.jpg/500px-Japan_training_at_Hazza_bin_Zayed_Stadium_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Japan_training_at_Hazza_bin_Zayed_Stadium_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hadi Abyar",
+   "date": "2019-01-27",
+   "object": "Japan training at Hazza bin Zayed Stadium 2",
+   "desc": "Japan training at Hazza bin Zayed Stadium before Iran match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Masaaki Higashiguchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "japantrainingathazzabinzayedstadium2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T17:38:36.642Z",
+ "doubts": [
+  [
+   "Masaaki Higashiguchi 2026.jpg",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"masaaki higashiguchi\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 1,
+   "outside his category: no football word in its categories or text": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:06:29.731Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 5,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:17:55.226Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:23.790Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 8,
+  "removed": {
+   "already in his lists": 4,
+   "file name: another player's whole name": 1,
+   "playing now: not dated 2020 or later": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:50:41.100Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:55.549Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q210054 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:24:59.406Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:19.390Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

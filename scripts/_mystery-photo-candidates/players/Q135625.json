@@ -1,0 +1,105 @@
+{
+ "id": "Q135625",
+ "name": "Dejan Savićević",
+ "era": "everyone else",
+ "rank": 1549,
+ "category": "Dejan Savićević",
+ "categoriesOnRecord": [
+  "Dejan Savićević"
+ ],
+ "p18": [
+  "Dejan Savićević.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dejan Savićević"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Jerseys of Paolo Maldini & Dejan Savicevic.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:35:02.692Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:21:02.776Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q135625 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:29:09.043Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dejan savicevic\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:44:56.649Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "art, by its name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:21.245Z"
+ }
+}

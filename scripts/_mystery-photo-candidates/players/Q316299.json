@@ -1,0 +1,188 @@
+{
+ "id": "Q316299",
+ "name": "Piermario Morosini",
+ "era": "everyone else",
+ "rank": 1996,
+ "category": "Piermario Morosini",
+ "categoriesOnRecord": [
+  "Piermario Morosini"
+ ],
+ "p18": [
+  "Piermario Morosini playing for Livorno in 2012.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Piermario Morosini"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Piermario Morosini playing for Livorno in 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Piermario_Morosini_playing_for_Livorno_in_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Piermario_Morosini_playing_for_Livorno_in_2012.jpg/500px-Piermario_Morosini_playing_for_Livorno_in_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 619,
+    "original": false
+   },
+   "original": {
+    "w": 658,
+    "h": 814,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Piermario_Morosini_playing_for_Livorno_in_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Prof.Quatermass",
+   "date": "2012-04-23",
+   "object": "Piermario Morosini playing for Livorno in 2012",
+   "desc": "Piermario Morosini playing for LIVORNO",
+   "cats": [
+    "1986 births",
+    "2012 deaths",
+    "21st-century men of Italy",
+    "25-year-old deaths",
+    "Association football players who died while playing",
+    "Men's association football players from Italy",
+    "Men in 2012",
+    "Men of Bergamo",
+    "Men standing",
+    "Men wearing red shirts",
+    "Men wearing red shorts",
+    "Men wearing socks",
+    "Men with beards",
+    "Men with long hair",
+    "Number 25 on sportswear",
+    "People wearing red socks",
+    "Piermario Morosini",
+    "Players of Bologna FC",
+    "Players of L.R. Vicenza",
+    "Players of Reggina 1914",
+    "Players of US Livorno 1915",
+    "Players of Udinese Calcio",
+    "Red sports uniforms",
+    "Sportspeople in 2012"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Piermario Morosini"
+    ]
+   ],
+   "photoKey": "piermariomorosiniplayingforlivornoin2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "658 x 814: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.073,
+     "sharp": 81,
+     "quality": null,
+     "lum": 160,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.493846595287323,
+     "y": 0.07063085585832596,
+     "w": 0.10515964031219482,
+     "h": 0.08494337648153305,
+     "conf": 0.9342104196548462
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:05:13.683Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:04:15.907Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q316299 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:03:23.201Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"piermario morosini\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:24:41.100Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:36:00.001Z"
+ }
+}

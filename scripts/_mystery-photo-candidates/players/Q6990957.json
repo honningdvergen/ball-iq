@@ -1,0 +1,192 @@
+{
+ "id": "Q6990957",
+ "name": "Nemanja Radoja",
+ "era": "playing now",
+ "rank": 7698,
+ "category": "Nemanja Radoja",
+ "categoriesOnRecord": [
+  "Nemanja Radoja"
+ ],
+ "p18": [
+  "Nemanja Radoja.JPG"
+ ],
+ "removed": {
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nemanja Radoja"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "doubts": [
+  [
+   "Nemanja Radoja (cropped).jpg",
+   "its text names another player",
+   "\"cristiano ronaldo\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nemanja Radoja.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Nemanja_Radoja.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Nemanja_Radoja.JPG/500px-Nemanja_Radoja.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 590,
+    "original": false
+   },
+   "original": {
+    "w": 1104,
+    "h": 1303,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nemanja_Radoja.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Roi González Villa (Vivaelcelta)",
+   "date": "2015-02-01 00:48:27",
+   "object": "Nemanja Radoja",
+   "desc": "O futbolista Nemanja Radoja",
+   "cats": [
+    "Nemanja Radoja"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nemanja Radoja"
+    ]
+   ],
+   "photoKey": "nemanjaradoja",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1104 x 1303: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -17,
+     "eyes": 2,
+     "noseOffset": 0.282,
+     "sharp": 431,
+     "quality": null,
+     "lum": 110,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 323
+    },
+    "face": {
+     "x": 0.058491840958595276,
+     "y": 0.2953455150127411,
+     "w": 0.6462017297744751,
+     "h": 0.5476385354995728,
+     "conf": 0.8448636531829834
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:06:58.901Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:00:06.691Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nemanja radoja\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:39:55.430Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:28.244Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "already in his lists": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:31:51.174Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6990957 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:06:12.360Z"
+ }
+}

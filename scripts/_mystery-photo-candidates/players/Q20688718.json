@@ -1,0 +1,228 @@
+{
+ "id": "Q20688718",
+ "name": "Angeliño",
+ "era": "playing now",
+ "rank": 3032,
+ "category": "José Ángel Esmorís Tasende",
+ "categoriesOnRecord": [
+  "José Ángel Esmorís Tasende"
+ ],
+ "p18": [
+  "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3678 by Stepro.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 10,
+  "its text names another player": 6,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Ángel Esmorís Tasende"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "doubts": [
+  [
+   "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3678 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1151 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1156 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1175 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1226 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1267 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1514 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1517 by Stepro.jpg",
+   "its text names another player",
+   "\"thomas meunier\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1518 by Stepro.jpg",
+   "its text names another player",
+   "\"thomas meunier\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1584 by Stepro.jpg",
+   "its text names another player",
+   "\"thomas meunier\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1644 by Stepro.jpg",
+   "its text names another player",
+   "\"thomas meunier\""
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1656 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yussuf Poulsen\")"
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2841 by Stepro.jpg",
+   "its text names another player",
+   "\"mohamed simakan\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2100 by Stepro-2.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2100 by Stepro.jpg",
+   "its text names another player",
+   "\"trent alexander arnold\""
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2111 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2187 by Stepro.jpg",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T18:38:33.782Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:36:52.228Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"angelino\" filetype:bitmap filew:>499",
+   "\"jose angel esmoris tasende\" filetype:bitmap filew:>499"
+  ],
+  "found": 213,
+  "removed": {
+   "file name: a joining word": 14,
+   "file name: another player's last name": 30,
+   "already in his list, or already set aside there": 17,
+   "a scene, by its name": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 45,
+   "outside his category: his whole name not in its file name or title": 104,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T05:57:41.679Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:35:37.008Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "already in his lists": 17,
+   "a scene, by its name": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:47:01.540Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 17,
+  "removed": {
+   "his whole name is not in its file name": 17
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:26:31.594Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q20688718 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T20:22:28.601Z"
+ }
+}

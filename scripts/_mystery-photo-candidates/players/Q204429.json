@@ -1,0 +1,586 @@
+{
+ "id": "Q204429",
+ "name": "Harry Kewell",
+ "era": "everyone else",
+ "rank": 1643,
+ "category": "Harry Kewell",
+ "categoriesOnRecord": [
+  "Harry Kewell"
+ ],
+ "p18": [
+  "HarryKewell.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "a scene, by its name": 2,
+  "his whole name is not in its name or description": 2,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Harry Kewell"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "BeIN Sports sunucu ve eski futbolcular (Fenerbahçe-Galatasaray derbi maç öncesi - 2021-22 Süper Lig Sezonu).png",
+   "another player's last name",
+   "bein"
+  ]
+ ],
+ "doubts": [
+  [
+   "GalatasaraySKFootballTeam.JPG",
+   "its text names another player",
+   "\"morgan de sanctis\""
+  ],
+  [
+   "Match legends 2017 CC (6).jpg",
+   "its text names another player",
+   "\"marcel desailly\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Harry Kewell.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Kewell.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Harry_Kewell.jpg/500px-Harry_Kewell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 504,
+    "original": false
+   },
+   "original": {
+    "w": 793,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Harry_Kewell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2010-10-09",
+   "object": "Harry Kewell",
+   "desc": "Harry Kewell representing the Australian national football team against Paraguay at the Sydney Football Stadium.",
+   "cats": [
+    "Harry Kewell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Kewell"
+    ]
+   ],
+   "photoKey": "harrykewell",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Kewell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "793 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.19,
+     "sharp": 82,
+     "quality": null,
+     "lum": 98,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.5305522680282593,
+     "y": 0.08520341664552689,
+     "w": 0.08961349725723267,
+     "h": 0.08891455084085464,
+     "conf": 0.6950516104698181
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Harry Kewell.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Kewell.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Harry_Kewell.png/500px-Harry_Kewell.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 572,
+    "original": false
+   },
+   "original": {
+    "w": 587,
+    "h": 672,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Harry_Kewell.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Losttraveller",
+   "date": "2001-07-26",
+   "object": "Harry Kewell",
+   "desc": "Leeds United's footballer Harry Kewell writing autographs during a pre-season friendly game against Jönköping Södra, Sweden",
+   "cats": [
+    "2001 in association football",
+    "Harry Kewell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Kewell"
+    ]
+   ],
+   "photoKey": "harrykewell",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Kewell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2001, after he was 15",
+    "587 x 672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 112,
+     "quality": null,
+     "lum": 113,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 97
+    },
+    "face": {
+     "x": 0.4887460768222809,
+     "y": 0.2702285051345825,
+     "w": 0.1948491632938385,
+     "h": 0.1703513264656067,
+     "conf": 0.7972549200057983
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Galatasaray-Harry Kewell.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Galatasaray-Harry_Kewell.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Galatasaray-Harry_Kewell.JPG/500px-Galatasaray-Harry_Kewell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Galatasaray-Harry_Kewell.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Qwl",
+   "date": "2009-07-23",
+   "object": "Galatasaray-Harry Kewell",
+   "desc": "Galatasaray-Tobol European Cup 23.07.2009",
+   "cats": [
+    "Galatasaray-Tobol European Cup 23.07.2009",
+    "Harry Kewell",
+    "People of Australia in 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Kewell"
+    ]
+   ],
+   "photoKey": "galatasarayharrykewell",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Kewell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "800 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Match legends 2017 CC (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Match_legends_2017_CC_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Match_legends_2017_CC_%283%29.jpg/500px-Match_legends_2017_CC_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 644,
+    "original": false
+   },
+   "original": {
+    "w": 1243,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Match_legends_2017_CC_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-05-23",
+   "object": "Match legends 2017 CC (3)",
+   "desc": "Harry Kewell",
+   "cats": [
+    "Harry Kewell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Kewell"
+    ]
+   ],
+   "photoKey": "matchlegends2017cc3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Kewell\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1243 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Harry Kewell Melbounre Victory introduction.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Kewell_Melbounre_Victory_introduction.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Harry_Kewell_Melbounre_Victory_introduction.jpg/500px-Harry_Kewell_Melbounre_Victory_introduction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Harry_Kewell_Melbounre_Victory_introduction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Liam Getreu",
+   "date": "2011-09-12 13:10:25",
+   "object": "Harry Kewell Melbounre Victory introduction",
+   "desc": "Harry Kewell is introduced as a new signing for the Melbourne Victory.",
+   "cats": [
+    "2011 in association football",
+    "Harry Kewell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Kewell"
+    ]
+   ],
+   "photoKey": "harrykewellmelbounrevictoryintroduction",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Kewell\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.077,
+     "sharp": 82,
+     "quality": null,
+     "lum": 119,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.3875103294849396,
+     "y": 0.28299564123153687,
+     "w": 0.08077475428581238,
+     "h": 0.10768604278564453,
+     "conf": 0.8398211598396301
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Galatasaray kit-Kewell.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Galatasaray_kit-Kewell.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Galatasaray_kit-Kewell.png/500px-Galatasaray_kit-Kewell.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 340,
+    "original": false
+   },
+   "original": {
+    "w": 739,
+    "h": 503,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Galatasaray_kit-Kewell.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Dsmurat",
+   "date": "2008-07-05",
+   "object": "Galatasaray kit-Kewell",
+   "desc": "Harry Kewell'ın Galatasaray'da giyeceği formanın sırt numarası",
+   "cats": [
+    "Galatasaray Kits",
+    "Harry Kewell"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Kewell"
+    ]
+   ],
+   "photoKey": "galatasaraykitkewell",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Kewell\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "739 x 503: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Galatasaray-Harry Kewell2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Galatasaray-Harry_Kewell2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Galatasaray-Harry_Kewell2.JPG/500px-Galatasaray-Harry_Kewell2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Galatasaray-Harry_Kewell2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Qwl",
+   "date": "2009-07-23",
+   "object": "Galatasaray-Harry Kewell2",
+   "desc": "Galatasaray-Tobol European Cup 23.07.2009",
+   "cats": [
+    "Galatasaray-Tobol European Cup 23.07.2009",
+    "Harry Kewell",
+    "People of Australia in 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "galatasarayharrykewell2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "800 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:38:50.800Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q204429 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "a scene, by its name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:34:49.969Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:31:45.852Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"harry kewell\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "a scene, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:50:09.424Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:42.968Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 11,
+   "a scene, by its name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:11:47.069Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:37:37.121Z"
+ }
+}

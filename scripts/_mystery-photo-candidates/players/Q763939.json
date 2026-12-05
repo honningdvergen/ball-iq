@@ -1,0 +1,136 @@
+{
+ "id": "Q763939",
+ "name": "Daiki Niwa",
+ "era": "playing now",
+ "rank": 995,
+ "category": "Daiki Niwa",
+ "categoriesOnRecord": [
+  "Daiki Niwa"
+ ],
+ "p18": [
+  "Daiki Niwa 2014.png"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daiki Niwa"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daiki Niwa 2014.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Daiki_Niwa_2014.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Daiki_Niwa_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 476,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 476,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Daiki_Niwa_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2014-11-08",
+   "object": "Daiki Niwa 2014",
+   "desc": "丹羽大輝 （ ガンバ大阪 ）",
+   "cats": [
+    "Daiki Niwa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Daiki Niwa"
+    ]
+   ],
+   "photoKey": "daikiniwa2014",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "454 x 476: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:09:07.946Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:55:35.694Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q763939 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:54:16.839Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daiki niwa\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:11:20.336Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:24.682Z"
+ }
+}

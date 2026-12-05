@@ -1,0 +1,390 @@
+{
+ "id": "Q84077",
+ "name": "Andreas Cornelius",
+ "era": "playing now",
+ "rank": 2939,
+ "category": "Andreas Cornelius",
+ "categoriesOnRecord": [
+  "Andreas Cornelius"
+ ],
+ "p18": [
+  "Andreas Cornelius.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andreas Cornelius"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Tosaint Ricketts and Andreas Cornelius.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andreas Cornelius cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_Cornelius_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Andreas_Cornelius_cropped.jpg/500px-Andreas_Cornelius_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 918,
+    "original": false
+   },
+   "original": {
+    "w": 1621,
+    "h": 2977,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Andreas_Cornelius_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Andreas_Cornelius_Cardiff_City.jpg : Jon Candy from Cardiff, Wales derivative work: Dudek1337",
+   "date": "2013-08-25 20:05",
+   "object": "Andreas Cornelius cropped",
+   "desc": "Andreas Cornelius playing for Cardiff City in 2013.",
+   "cats": [
+    "Andreas Cornelius",
+    "Cardiff City v Manchester City, 25 August 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Cornelius"
+    ]
+   ],
+   "photoKey": "andreascornelius",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Cornelius\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1621 x 2977: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.411,
+     "sharp": 39,
+     "quality": null,
+     "lum": 110,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.32153061032295227,
+     "y": 0.08857990801334381,
+     "w": 0.1536131501197815,
+     "h": 0.08366063237190247,
+     "conf": 0.8277959227561951
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Andreas Cornelius Cardiff 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_Cornelius_Cardiff_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Andreas_Cornelius_Cardiff_2013.jpg/500px-Andreas_Cornelius_Cardiff_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Andreas_Cornelius_Cardiff_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2013-12-26 16:33:27",
+   "object": "Andreas Cornelius Cardiff 2013",
+   "desc": "Andreas Cornelius of Cardiff City",
+   "cats": [
+    "Andreas Cornelius",
+    "FA Premier League season 2013-2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Cornelius"
+    ]
+   ],
+   "photoKey": "andreascorneliuscardiff2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Cornelius\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4896 x 3672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Andreas Cornelius Cardiff City.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_Cornelius_Cardiff_City.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Andreas_Cornelius_Cardiff_City.jpg/500px-Andreas_Cornelius_Cardiff_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Andreas_Cornelius_Cardiff_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2013-08-25 16:51",
+   "object": "Andreas Cornelius Cardiff City",
+   "desc": "Andreas Cornelius playing for Cardiff City in 2013.",
+   "cats": [
+    "Andreas Cornelius",
+    "Cardiff City v Manchester City, 25 August 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Cornelius"
+    ]
+   ],
+   "photoKey": "andreascorneliuscardiffcity",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Cornelius\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4896 x 3672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.479,
+     "sharp": 10,
+     "quality": null,
+     "lum": 100,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.4650779664516449,
+     "y": 0.14125247299671173,
+     "w": 0.05729290843009949,
+     "h": 0.07639938592910767,
+     "conf": 0.8154395222663879
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Andreas Cornelius warming up for Cardiff City.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_Cornelius_warming_up_for_Cardiff_City.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Andreas_Cornelius_warming_up_for_Cardiff_City.jpg/500px-Andreas_Cornelius_warming_up_for_Cardiff_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Andreas_Cornelius_warming_up_for_Cardiff_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2013-08-25 14:40",
+   "object": "Andreas Cornelius warming up for Cardiff City",
+   "desc": "Andreas Cornelius warming up for Cardiff City before a match against Manchester City on 25 August 2013.",
+   "cats": [
+    "Andreas Cornelius",
+    "Cardiff City v Manchester City, 25 August 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Cornelius"
+    ]
+   ],
+   "photoKey": "andreascorneliuswarmingupforcardiffcity",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Cornelius\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4896 x 3672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.288,
+     "sharp": 43,
+     "quality": null,
+     "lum": 95,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.5491653084754944,
+     "y": 0.1961776167154312,
+     "w": 0.06164872646331787,
+     "h": 0.08218412101268768,
+     "conf": 0.761187732219696
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:38:03.685Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:19:08.025Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andreas cornelius\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 8
+  },
+  "added": 0,
+  "at": "2026-12-04T06:53:28.407Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:03.967Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 12,
+  "removed": {
+   "already in his lists": 6,
+   "also in another person's category": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:53:03.854Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q84077 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T23:08:45.240Z"
+ }
+}

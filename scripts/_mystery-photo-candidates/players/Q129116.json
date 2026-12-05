@@ -1,0 +1,386 @@
+{
+ "id": "Q129116",
+ "name": "Oliver Baumann",
+ "era": "playing now",
+ "rank": 2943,
+ "category": "Oliver Baumann",
+ "categoriesOnRecord": [
+  "Oliver Baumann"
+ ],
+ "p18": [
+  "Oliver Baumann Ecuador v Germany 25 June 2026-066.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oliver Baumann"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oliver Baumann Ecuador v Germany 25 June 2026-066.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg/500px-Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Oliver_Baumann_Ecuador_v_Germany_25_June_2026-066.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 15:56:35",
+   "object": "Oliver Baumann Ecuador v Germany 25 June 2026-066",
+   "desc": "Oliver Baumann during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Oliver Baumann",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oliver Baumann"
+    ]
+   ],
+   "photoKey": "oliverbaumannecuadorvgermany25june2026066",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Oliver Baumann.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Baumann.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Oliver_Baumann.jpg/500px-Oliver_Baumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 860,
+    "h": 1221,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Oliver_Baumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "James Steakley",
+   "date": "2013-07-27",
+   "object": "Oliver Baumann",
+   "desc": "Torwart Oliver Baumann kurz vorm Ende des Saisoneröffnungsspiels von SC Freiburg gegen Athletico Bilbao am 27. Juli 2013",
+   "cats": [
+    "Association football goalkeeper gloves",
+    "Oliver Baumann",
+    "Portrait photographs of men"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Baumann"
+    ]
+   ],
+   "photoKey": "oliverbaumann",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Baumann\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "860 x 1221: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.106,
+     "sharp": 97,
+     "quality": null,
+     "lum": 98,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.43073198199272156,
+     "y": 0.07678668200969696,
+     "w": 0.11713042855262756,
+     "h": 0.08250148594379425,
+     "conf": 0.825181782245636
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "OliverBaumann (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OliverBaumann_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/OliverBaumann_%28cropped%29.jpg/500px-OliverBaumann_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1118,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/OliverBaumann_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 14:55:58",
+   "object": "OliverBaumann (cropped)",
+   "desc": "Der Fussballprofi Oliver Baumann im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Oliver Baumann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Baumann"
+    ]
+   ],
+   "photoKey": "oliverbaumann",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Baumann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "800 x 1118: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.428,
+     "sharp": 165,
+     "quality": null,
+     "lum": 160,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 147
+    },
+    "face": {
+     "x": 0.44672274589538574,
+     "y": 0.14403334259986877,
+     "w": 0.2946566939353943,
+     "h": 0.21076369285583496,
+     "conf": 0.7598665952682495
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "OliverBaumann.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OliverBaumann.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/OliverBaumann.jpg/500px-OliverBaumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 736,
+    "original": false
+   },
+   "original": {
+    "w": 2146,
+    "h": 3161,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/OliverBaumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 14:55:58",
+   "object": "OliverBaumann",
+   "desc": "Der Fussballprofi Oliver Baumann im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Oliver Baumann"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Baumann"
+    ]
+   ],
+   "photoKey": "oliverbaumann",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Baumann\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2146 x 3161: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 47,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.384,
+     "sharp": 52,
+     "quality": null,
+     "lum": 118,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.4654701352119446,
+     "y": 0.06744548678398132,
+     "w": 0.11150836944580078,
+     "h": 0.07574358582496643,
+     "conf": 0.801402747631073
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T18:38:09.607Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:36:28.183Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"oliver baumann\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "art, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T05:56:42.266Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:26.787Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 4,
+   "art, by its name": 1,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:46:41.539Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q129116 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "art, by its name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:22:16.586Z"
+ }
+}

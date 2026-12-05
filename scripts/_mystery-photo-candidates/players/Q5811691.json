@@ -1,0 +1,216 @@
+{
+ "id": "Q5811691",
+ "name": "Mark Flekken",
+ "era": "playing now",
+ "rank": 4248,
+ "category": "Mark Flekken",
+ "categoriesOnRecord": [
+  "Mark Flekken"
+ ],
+ "p18": [
+  "Flekken, Mark Greuther Fürth 15-16 WP (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mark Flekken"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (06).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (07).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (09).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (16).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Bayer Leverkusen, 15 August 2026 (21).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Flekken, Mark Greuther Fürth 15-16 WP (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flekken,_Mark_Greuther_F%C3%BCrth_15-16_WP_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Flekken%2C_Mark_Greuther_F%C3%BCrth_15-16_WP_%28cropped%29.jpg/500px-Flekken%2C_Mark_Greuther_F%C3%BCrth_15-16_WP_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 1532,
+    "h": 2030,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Flekken%2C_Mark_Greuther_F%C3%BCrth_15-16_WP_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2015-11-13 14:32:48",
+   "object": "Flekken, Mark Greuther Fürth 15-16 WP (cropped)",
+   "desc": "Flekken, Mark Greuther Fü",
+   "cats": [
+    "Mark Flekken"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "flekkenmarkgreutherfurth1516wp",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1532 x 2030: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.122,
+     "sharp": 289,
+     "quality": null,
+     "lum": 93,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.5171399712562561,
+     "y": 0.1405167281627655,
+     "w": 0.19023168087005615,
+     "h": 0.143413245677948,
+     "conf": 0.8963971138000488
+    },
+    "crop": {
+     "x": 0.4107,
+     "y": 0.0234,
+     "s": 0.4529,
+     "side": 694,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:43:50.542Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mark flekken\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:12:32.909Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:22.894Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 5,
+   "the same photograph twice": 1,
+   "not sharp enough (under 600)": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:52:40.206Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q5811691 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "the same photograph twice": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:50:15.106Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:38:06.778Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Flekken, Mark Greuther Fürth 15-16 WP (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

@@ -1,0 +1,526 @@
+{
+ "id": "Q442492",
+ "name": "Steven Nzonzi",
+ "era": "stopped in 2015 or later",
+ "rank": 1977,
+ "category": "Steven N'Zonzi",
+ "categoriesOnRecord": [
+  "Steven N'Zonzi"
+ ],
+ "p18": [
+  "Steven Nzonzi 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 5,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Steven N'Zonzi"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Coutinho has a strike.jpg",
+   "another player's last name",
+   "coutinho"
+  ],
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ],
+  [
+   "Mesut Özil and Steven NZonzi (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mesut Özil and Steven NZonzi.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Steven N'Zondi & Per Mertesaker 1.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Steven N'Zonzi, Mikel Arteta and Rubén Rochina.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Steven N'Zonzi, Per Mertesacker & Glenn Whelan.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sevilla-SM (5).jpg",
+   "its text names another player",
+   "\"mario pasalic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Steven Nzonzi 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_Nzonzi_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Steven_Nzonzi_2018.jpg/500px-Steven_Nzonzi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 704,
+    "original": false
+   },
+   "original": {
+    "w": 710,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Steven_Nzonzi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-07-09",
+   "object": "Steven Nzonzi 2018",
+   "desc": "French footballer Steven Nzonzi on 9 July 2018.",
+   "cats": [
+    "2018 FIFA World Cup Match 61, France v Belgium",
+    "France at the 2018 FIFA World Cup",
+    "Steven N'Zonzi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Steven N'Zonzi"
+    ]
+   ],
+   "photoKey": "stevennzonzi2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "710 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.346,
+     "sharp": 538,
+     "quality": null,
+     "lum": 67,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 252
+    },
+    "face": {
+     "x": 0.14284749329090118,
+     "y": 0.15224139392375946,
+     "w": 0.5047497749328613,
+     "h": 0.35850775241851807,
+     "conf": 0.7348818778991699
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Steven N'Zonzi (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_N%27Zonzi_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Steven_N%27Zonzi_%28cropped%29.jpg/500px-Steven_N%27Zonzi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 791,
+    "original": false
+   },
+   "original": {
+    "w": 1740,
+    "h": 2753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Steven_N%27Zonzi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2013-02-02 15:40:49",
+   "object": "Steven N'Zonzi (cropped)",
+   "desc": "Arsenal vs Stoke, February 2013.",
+   "cats": [
+    "FA Premier League season 2012-2013",
+    "Steven N'Zonzi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steven N'Zonzi"
+    ]
+   ],
+   "photoKey": "stevennzonzi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steven N'Zonzi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1740 x 2753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Steven N'Zonzi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_N%27Zonzi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Steven_N%27Zonzi.jpg/500px-Steven_N%27Zonzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 780,
+    "original": false
+   },
+   "original": {
+    "w": 1437,
+    "h": 2242,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Steven_N%27Zonzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2011-09-18 00:01:10",
+   "object": "Steven N'Zonzi",
+   "desc": "",
+   "cats": [
+    "Steven N'Zonzi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steven N'Zonzi"
+    ]
+   ],
+   "photoKey": "stevennzonzi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steven N'Zonzi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1437 x 2242: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Steven N'Zonzi 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_N%27Zonzi_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Steven_N%27Zonzi_2018.jpg/500px-Steven_N%27Zonzi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 780,
+    "h": 888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Steven_N%27Zonzi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-11-07 16:53:46",
+   "object": "Steven N'Zonzi 2018",
+   "desc": "ЦСКА проиграл «Роме» в «Лужниках»",
+   "cats": [
+    "CSKA Moscow v AS Roma, 7 November 2018",
+    "Steven N'Zonzi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steven N'Zonzi"
+    ]
+   ],
+   "photoKey": "stevennzonzi2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steven N'Zonzi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "780 x 888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "NzonziSevilla.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NzonziSevilla.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/NzonziSevilla.jpg/500px-NzonziSevilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/NzonziSevilla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2016-05-06 02:35",
+   "object": "NzonziSevilla",
+   "desc": "UEFA Europa League 2015/16. Semi-finals. Return leg. May 5, 2016. Spain. Seville. Ramon Sanchez Pizjuan. 17 oC. Att: 41,269.",
+   "cats": [
+    "2016-05-05 Sevilla vs Shakhtar Donetsk",
+    "Steven N'Zonzi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "nzonzisevilla",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Southampton FC versus Sevilla (36346395806).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36346395806).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Southampton_FC_versus_Sevilla_%2836346395806%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836346395806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1642,
+    "h": 1095,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Southampton_FC_versus_Sevilla_%2836346395806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:17",
+   "object": "Southampton FC versus Sevilla (36346395806)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Southampton vs Sevilla, 5 August 2017",
+    "Steven N'Zonzi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36346395806",
+   "photoNumber": "36346395806",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1642 x 1095: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T17:04:21.749Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q442492 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 2,
+  "at": "2026-12-04T23:02:10.110Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:44:51.814Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"steven nzonzi\" filetype:bitmap filew:>499",
+   "\"steven n zonzi\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:22:23.849Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:35:46.436Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 15,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:26:13.261Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:42:11.156Z"
+ }
+}

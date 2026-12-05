@@ -1,0 +1,737 @@
+{
+ "id": "Q1083432",
+ "name": "Kieran Trippier",
+ "era": "playing now",
+ "rank": 703,
+ "category": "Kieran Trippier",
+ "categoriesOnRecord": [
+  "Kieran Trippier"
+ ],
+ "p18": [
+  "Kieran Trippier 2018-07-14 1.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 5,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 41
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kieran Trippier"
+   ],
+   "files": 63,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 63,
+ "someoneElse": [
+  [
+   "2022 FIFA World Cup England 0-0 USA - Matt Turner in action.jpg",
+   "another player's whole name",
+   "matt turner"
+  ],
+  [
+   "Harry Maguire and Kieran Tripper 2018.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Harvey Barnes, Yoane Wissa and Kieran Trippier 24052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kieran Trippier, Alex Murphy and Harvey Barnes 24052026 (24).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lokomotiv vs Atletico Madrid 2020-11-09.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Premier League Newcastle-Arsenal 2023-05-07 36 (Gabriel Martinelli, Fabian Schaar, Kieran Trippier, Gabriel Jesus and Bruno Guimarães)).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kieran Trippier 2020 Hotelscom.jpg",
+   "its text names another player",
+   "\"jan oblak\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kieran Trippier 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Trippier_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Kieran_Trippier_2020.jpg/500px-Kieran_Trippier_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 842,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Kieran_Trippier_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Anton Zaitsev",
+   "date": "2020-11-04",
+   "object": "Kieran Trippier 2020",
+   "desc": "FC Lokomotiv of Moscow vs Atletico Madrid, UEFA Champions League Matchday 4.",
+   "cats": [
+    "FC Lokomotiv Moscow vs. Atletico Madrid, 4 November 2020",
+    "Hotels.com",
+    "Kieran Trippier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Trippier"
+    ]
+   ],
+   "photoKey": "kierantrippier2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Trippier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "842 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.012,
+     "sharp": 267,
+     "quality": null,
+     "lum": 74,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.3723747730255127,
+     "y": 0.17253105342388153,
+     "w": 0.11271381378173828,
+     "h": 0.09503640234470367,
+     "conf": 0.8968268632888794
+    },
+    "crop": {
+     "x": 0.2945,
+     "y": 0.0951,
+     "s": 0.2684,
+     "side": 226,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kieran Trippier 2018-06-13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Trippier_2018-06-13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kieran_Trippier_2018-06-13.jpg/500px-Kieran_Trippier_2018-06-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Kieran_Trippier_2018-06-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-13",
+   "object": "Kieran Trippier 2018-06-13",
+   "desc": "Kieran Trippier during training with England at the 2018 FIFA World Cup",
+   "cats": [
+    "England at the 2018 FIFA World Cup",
+    "Kieran Trippier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Trippier"
+    ]
+   ],
+   "photoKey": "kierantrippier20180613",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Trippier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.313,
+     "sharp": 727,
+     "quality": null,
+     "lum": 84,
+     "pitch": -17,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.36544284224510193,
+     "y": 0.14682996273040771,
+     "w": 0.1453244388103485,
+     "h": 0.21822252869606018,
+     "conf": 0.8710852265357971
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "ENG-PAN (16).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ENG-PAN_(16).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/ENG-PAN_%2816%29.jpg/500px-ENG-PAN_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 385,
+    "original": false
+   },
+   "original": {
+    "w": 1298,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/ENG-PAN_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-29 22:36:16",
+   "object": "ENG-PAN (16)",
+   "desc": "Kieran Trippier",
+   "cats": [
+    "2018 FIFA World Cup Match 30, England v Panama",
+    "Kieran Trippier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Trippier"
+    ]
+   ],
+   "photoKey": "engpan16",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Trippier\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1298 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -58,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.605,
+     "sharp": 205,
+     "quality": null,
+     "lum": 104,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.4365006983280182,
+     "y": 0.24645739793777466,
+     "w": 0.12620535492897034,
+     "h": 0.1639190912246704,
+     "conf": 0.7852782607078552
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "ENG-PAN (18).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ENG-PAN_(18).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/ENG-PAN_%2818%29.jpg/500px-ENG-PAN_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 314,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 941,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/ENG-PAN_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-29 22:36:39",
+   "object": "ENG-PAN (18)",
+   "desc": "Kieran Trippier",
+   "cats": [
+    "2018 FIFA World Cup Match 30, England v Panama",
+    "Kieran Trippier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Trippier"
+    ]
+   ],
+   "photoKey": "engpan18",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Trippier\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 941: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Kieran Trippier 2018-07-14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Trippier_2018-07-14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kieran_Trippier_2018-07-14.jpg/500px-Kieran_Trippier_2018-07-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kieran_Trippier_2018-07-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-07-14",
+   "object": "Kieran Trippier 2018-07-14",
+   "desc": "Belgium v England at the 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 63, Belgium v England",
+    "Kieran Trippier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Trippier"
+    ]
+   ],
+   "photoKey": "kierantrippier20180714",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Trippier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.271,
+     "sharp": 591,
+     "quality": null,
+     "lum": 134,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 94
+    },
+    "face": {
+     "x": 0.29431506991386414,
+     "y": 0.18074223399162292,
+     "w": 0.1873246729373932,
+     "h": 0.28120267391204834,
+     "conf": 0.8838971257209778
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Kieran Trippier 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Trippier_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kieran_Trippier_24052026_%281%29.jpg/500px-Kieran_Trippier_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 372,
+    "original": false
+   },
+   "original": {
+    "w": 4328,
+    "h": 3222,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Kieran_Trippier_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 15:36:52",
+   "object": "Kieran Trippier 24052026 (1)",
+   "desc": "Kieran Trippier warming up prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026",
+    "Kieran Trippier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Trippier"
+    ]
+   ],
+   "photoKey": "kierantrippier240520261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Trippier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4328 x 3222: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 45,
+     "quality": null,
+     "lum": 121,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.5965239405632019,
+     "y": 0.1782088428735733,
+     "w": 0.10417592525482178,
+     "h": 0.1400422304868698,
+     "conf": 0.7145447134971619
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Kieran Trippier 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Trippier_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kieran_Trippier_2018.jpg/500px-Kieran_Trippier_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 524,
+    "h": 643,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Kieran_Trippier_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-11 02:29:53",
+   "object": "Kieran Trippier 2018",
+   "desc": "Сборная Хорватии оставила за бортом финала ЧМ-2018 команду Англии",
+   "cats": [
+    "2018 FIFA World Cup Match 62, Croatia v England",
+    "Kieran Trippier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Trippier"
+    ]
+   ],
+   "photoKey": "kierantrippier2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Trippier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "524 x 643: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.345,
+     "sharp": 622,
+     "quality": null,
+     "lum": 156,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 110
+    },
+    "face": {
+     "x": 0.2559441924095154,
+     "y": 0.12936532497406006,
+     "w": 0.22080647945404053,
+     "h": 0.17977946996688843,
+     "conf": 0.7771342396736145
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Kieran Trippier 2018-06-13 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kieran_Trippier_2018-06-13_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kieran_Trippier_2018-06-13_1.jpg/500px-Kieran_Trippier_2018-06-13_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 606,
+    "original": false
+   },
+   "original": {
+    "w": 523,
+    "h": 634,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kieran_Trippier_2018-06-13_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-13",
+   "object": "Kieran Trippier 2018-06-13 1",
+   "desc": "Kieran Trippier during training with England at the 2018 FIFA World Cup",
+   "cats": [
+    "England at the 2018 FIFA World Cup",
+    "Kieran Trippier"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kieran Trippier"
+    ]
+   ],
+   "photoKey": "kierantrippier201806131",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kieran Trippier\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "523 x 634: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": -19,
+     "eyes": 2,
+     "noseOffset": 0.316,
+     "sharp": 665,
+     "quality": null,
+     "lum": 105,
+     "pitch": -14,
+     "faces": 1,
+     "facePx": 202
+    },
+    "face": {
+     "x": 0.4170989394187927,
+     "y": 0.2544131577014923,
+     "w": 0.4030624032020569,
+     "h": 0.33251485228538513,
+     "conf": 0.7176654934883118
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-02T20:17:14.885Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:40:57.007Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 1,
+  "clean": 0,
+  "best": "Kieran Trippier 2020.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kieran trippier\" filetype:bitmap filew:>499"
+  ],
+  "found": 61,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "under 400 px, or very wide": 5,
+   "outside his category: his whole name not in its file name or title": 41
+  },
+  "added": 0,
+  "at": "2026-12-02T22:46:41.580Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:54.404Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 63,
+  "removed": {
+   "already in his lists": 15,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 34,
+   "its text names another player": 4,
+   "under 400 px, or very wide": 6,
+   "face: profile: not facing the camera": 3
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T11:46:42.974Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:36:00.394Z"
+ }
+}

@@ -1,0 +1,652 @@
+{
+ "id": "Q155911",
+ "name": "Thomas Häßler",
+ "era": "everyone else",
+ "rank": 1959,
+ "category": "Thomas Häßler",
+ "categoriesOnRecord": [
+  "Thomas Häßler"
+ ],
+ "p18": [
+  "Thomas Häßler (2) (cropped).JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "art, by its text or categories": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Thomas Häßler"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Frank Busemann, Lars Riedel, Thomas Häßler, Faris Al-Sultan, Uschi Disl, Britta Steffen, Heike Drechsler, Markus Beyer, Nicola Thost, Danny Ecker.JPG",
+   "another player's last name",
+   "steffen"
+  ],
+  [
+   "Frank Busemann, Lars Riedel, Thomas Häßler, Faris Al-Sultan, Uschi Disl, Heike Drechsler, Markus Beyer, Britta Steffen, Nicola Thost, Danny Ecker.JPG",
+   "another player's last name",
+   "steffen"
+  ],
+  [
+   "Frank Busemann, Lars Riedel, Thomas Häßler, Faris Al-Sultan, Uschi Disl, Heike Drechsler, Markus Beyer, Nicola Thost, Britta Steffen, Danny Ecker (2).JPG",
+   "another player's last name",
+   "steffen"
+  ],
+  [
+   "Frank Busemann, Lars Riedel, Thomas Häßler, Faris Al-Sultan, Uschi Disl, Heike Drechsler, Markus Beyer, Nicola Thost, Britta Steffen, Danny Ecker.JPG",
+   "another player's last name",
+   "steffen"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Thomas Häßler (2) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_H%C3%A4%C3%9Fler_(2)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Thomas_H%C3%A4%C3%9Fler_%282%29_%28cropped%29.JPG/500px-Thomas_H%C3%A4%C3%9Fler_%282%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1520,
+    "h": 2025,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Thomas_H%C3%A4%C3%9Fler_%282%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2015-12-02 16:23:53",
+   "object": "Thomas Häßler (2) (cropped)",
+   "desc": "Thomas Häßler beim VOX \"Ewige Helden\" Pressetermin, im Dezember 2015.",
+   "cats": [
+    "Ewige Helden - Pressetermin",
+    "Thomas Häßler",
+    "VOX (TV channel)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Thomas Häßler"
+    ]
+   ],
+   "photoKey": "thomashassler2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1520 x 2025: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 960,
+     "quality": null,
+     "lum": 127,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 323
+    },
+    "face": {
+     "x": 0.12808865308761597,
+     "y": 0.24066737294197083,
+     "w": 0.6456310153007507,
+     "h": 0.4849073588848114,
+     "conf": 0.9106409549713135
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Thomas Häßler (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_H%C3%A4%C3%9Fler_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Thomas_H%C3%A4%C3%9Fler_%28cropped%29.jpg/500px-Thomas_H%C3%A4%C3%9Fler_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 3338,
+    "h": 4406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Thomas_H%C3%A4%C3%9Fler_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2015-12-02 15:20:30",
+   "object": "Thomas Häßler (cropped)",
+   "desc": "Thomas Häßler beim VOX \"Ewige Helden\" Pressetermin, im Dezember 2015.",
+   "cats": [
+    "Ewige Helden - Pressetermin",
+    "Thomas Häßler",
+    "VOX (TV channel)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Häßler"
+    ]
+   ],
+   "photoKey": "thomashassler",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Häßler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3338 x 4406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -3,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.028,
+     "sharp": 704,
+     "quality": null,
+     "lum": 72,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.4298585057258606,
+     "y": 0.16179442405700684,
+     "w": 0.22742503881454468,
+     "h": 0.17226973176002502,
+     "conf": 0.8099958896636963
+    },
+    "crop": {
+     "x": 0.278,
+     "y": 0.0213,
+     "s": 0.5415,
+     "side": 1807,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 2
+   }
+  },
+  {
+   "order": 3,
+   "file": "Thomas Häßler.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_H%C3%A4%C3%9Fler.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Thomas_H%C3%A4%C3%9Fler.JPG/500px-Thomas_H%C3%A4%C3%9Fler.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 3632,
+    "h": 5456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Thomas_H%C3%A4%C3%9Fler.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2015-12-02 15:20:30",
+   "object": "Thomas Häßler",
+   "desc": "Thomas Häßler beim VOX \"Ewige Helden\" Pressetermin, im Dezember 2015.",
+   "cats": [
+    "Ewige Helden - Pressetermin",
+    "Thomas Häßler",
+    "VOX (TV channel)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Häßler"
+    ]
+   ],
+   "photoKey": "thomashassler",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Häßler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3632 x 5456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -2,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.026,
+     "sharp": 750,
+     "quality": null,
+     "lum": 79,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.4355049431324005,
+     "y": 0.3221348822116852,
+     "w": 0.21247002482414246,
+     "h": 0.14145058393478394,
+     "conf": 0.9265104532241821
+    },
+    "crop": {
+     "x": 0.2933,
+     "y": 0.2068,
+     "s": 0.5059,
+     "side": 1837,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Thomas Haessler.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Haessler.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Thomas_Haessler.JPG/500px-Thomas_Haessler.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 803,
+    "original": false
+   },
+   "original": {
+    "w": 1245,
+    "h": 1999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Thomas_Haessler.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Mr.CMBurns",
+   "date": "2008-06-30",
+   "object": "Thomas Haessler",
+   "desc": "Technik-Trainer Thomas Häßler aufgenommen beim öffentlichen Training des 1. FC Köln",
+   "cats": [
+    "Thomas Häßler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Häßler"
+    ]
+   ],
+   "photoKey": "thomashaessler",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Häßler\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1245 x 1999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.405,
+     "sharp": 112,
+     "quality": null,
+     "lum": 108,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.33175554871559143,
+     "y": 0.0811995342373848,
+     "w": 0.15787500143051147,
+     "h": 0.09827744215726852,
+     "conf": 0.7680138349533081
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Thomas Häßler lacht.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_H%C3%A4%C3%9Fler_lacht.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Thomas_H%C3%A4%C3%9Fler_lacht.JPG/500px-Thomas_H%C3%A4%C3%9Fler_lacht.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 3632,
+    "h": 5456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Thomas_H%C3%A4%C3%9Fler_lacht.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2015-12-02 15:20:13",
+   "object": "Thomas Häßler lacht",
+   "desc": "Thomas Häßler beim VOX \"Ewige Helden\" Pressetermin, im Dezember 2015.",
+   "cats": [
+    "Ewige Helden - Pressetermin",
+    "Thomas Häßler",
+    "VOX (TV channel)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Häßler"
+    ]
+   ],
+   "photoKey": "thomashasslerlacht",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Häßler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3632 x 5456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 13,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.121,
+     "sharp": 1048,
+     "quality": null,
+     "lum": 77,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 139
+    },
+    "face": {
+     "x": 0.41880473494529724,
+     "y": 0.3533307611942291,
+     "w": 0.27769818902015686,
+     "h": 0.1848752796649933,
+     "conf": 0.9362098574638367
+    },
+    "crop": {
+     "x": 0.1964,
+     "y": 0.2026,
+     "s": 0.6612,
+     "side": 2401,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 75,
+    "rank": 3
+   }
+  },
+  {
+   "order": 6,
+   "file": "Thomas Häßler (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_H%C3%A4%C3%9Fler_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Thomas_H%C3%A4%C3%9Fler_%282%29.JPG/500px-Thomas_H%C3%A4%C3%9Fler_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Thomas_H%C3%A4%C3%9Fler_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2015-12-02 16:23:53",
+   "object": "Thomas Häßler (2)",
+   "desc": "Thomas Häßler beim VOX \"Ewige Helden\" Pressetermin, im Dezember 2015.",
+   "cats": [
+    "Ewige Helden - Pressetermin",
+    "Thomas Häßler",
+    "VOX (TV channel)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Häßler"
+    ]
+   ],
+   "photoKey": "thomashassler2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Häßler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 1586,
+     "quality": null,
+     "lum": 131,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 126
+    },
+    "face": {
+     "x": 0.369710236787796,
+     "y": 0.44689518213272095,
+     "w": 0.25226733088493347,
+     "h": 0.33623504638671875,
+     "conf": 0.8706165552139282
+    },
+    "crop": {
+     "x": 0.2201,
+     "y": 0.1726,
+     "s": 0.6006,
+     "side": 2403,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 4
+   }
+  },
+  {
+   "order": 7,
+   "file": "ThomasHaessler.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ThomasHaessler.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/ThomasHaessler.jpg/500px-ThomasHaessler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/ThomasHaessler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Tomas Caspers",
+   "date": "2009-02-24",
+   "object": "ThomasHaessler",
+   "desc": "Soccer coach Thomas Häßler.",
+   "cats": [
+    "Thomas Häßler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thomas Häßler"
+    ]
+   ],
+   "photoKey": "thomashaessler",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thomas Häßler\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -49,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.553,
+     "sharp": 148,
+     "quality": null,
+     "lum": 113,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.21574091911315918,
+     "y": 0.0702282190322876,
+     "w": 0.14137578010559082,
+     "h": 0.0942695140838623,
+     "conf": 0.7997891902923584
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T17:02:59.677Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:01:08.263Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 4,
+  "clean": 3,
+  "best": "Thomas Häßler.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q155911 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T23:00:07.224Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:35:39.523Z"
+ }
+}

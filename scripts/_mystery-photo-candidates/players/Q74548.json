@@ -1,0 +1,642 @@
+{
+ "id": "Q74548",
+ "name": "Chris Wood",
+ "era": "playing now",
+ "rank": 1673,
+ "category": "Chris Wood (footballer, born 1991)",
+ "categoriesOnRecord": [
+  "Chris Wood (footballer, born 1991)"
+ ],
+ "p18": [
+  "Chris Wood (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Chris Wood (footballer, born 1991)"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "2025, Morgan Gibbs-White playing for Nottingham Forest.jpg",
+   "another player's whole name",
+   "morgan gibbs white"
+  ],
+  [
+   "Morgan Gibbs-White - Nottingham Forest - 2025.jpg",
+   "another player's whole name",
+   "morgan gibbs white"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chris Wood, Nottingham Forest, 2025.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Denis Zakaria\")"
+  ],
+  [
+   "Chris Wood Ordination (27719961200).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27386697344).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27897819492).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (28000136185).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27922173091).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27965226406).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27965123726).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27719889410).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27719698850).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27719725460).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27897758132).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27964960606).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27719654910).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27386550344).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27922131681).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27385829073).jpg",
+   "description: another player's last name",
+   "church"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Chris Wood (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Wood_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Chris_Wood_%28cropped%29.jpg/500px-Chris_Wood_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 796,
+    "original": false
+   },
+   "original": {
+    "w": 1604,
+    "h": 2552,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Chris_Wood_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sebalston",
+   "date": "2025-07-19 13:46:05",
+   "object": "Chris Wood (cropped)",
+   "desc": "Chris Wood in action for Nottingham Forest vs AS Monaco, 2025.",
+   "cats": [
+    "Chris Wood (footballer, born 1991)",
+    "Nottingham Forest v AS Monaco, 19 July 2025"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Chris Wood (footballer, born 1991)"
+    ]
+   ],
+   "photoKey": "chriswood",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1604 x 2552: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.02,
+     "sharp": 556,
+     "quality": null,
+     "lum": 119,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.3943555951118469,
+     "y": 0.17227567732334137,
+     "w": 0.19195735454559326,
+     "h": 0.12061725556850433,
+     "conf": 0.8788320422172546
+    },
+    "crop": {
+     "x": 0.257,
+     "y": 0.0739,
+     "s": 0.457,
+     "side": 733,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Chris Wood Training.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_Wood_Training.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Chris_Wood_Training.jpg/500px-Chris_Wood_Training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Chris_Wood_Training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Whassuo",
+   "date": "2013-07-12 19:54:45",
+   "object": "Chris Wood Training",
+   "desc": "Pre-Season vs Leamington Spa",
+   "cats": [
+    "Chris Wood (footballer, born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chris Wood (footballer, born 1991)"
+    ]
+   ],
+   "photoKey": "chriswoodtraining",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Chris Wood (footballer, born 1991)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2592 x 3872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Woodvscardiff2013.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Woodvscardiff2013.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Woodvscardiff2013.png/500px-Woodvscardiff2013.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 619,
+    "original": false
+   },
+   "original": {
+    "w": 1240,
+    "h": 1536,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Woodvscardiff2013.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2013-03-12 21:26",
+   "object": "Woodvscardiff2013",
+   "desc": "Chris Wood playing for Leicester City against Cardiff City",
+   "cats": [
+    "Ben Nugent",
+    "Chris Wood (footballer, born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chris Wood (footballer, born 1991)"
+    ]
+   ],
+   "photoKey": "woodvscardiff2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Chris Wood (footballer, born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1240 x 1536: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Chris wood Leeds 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_wood_Leeds_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Chris_wood_Leeds_2016.jpg/500px-Chris_wood_Leeds_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 443,
+    "original": false
+   },
+   "original": {
+    "w": 3778,
+    "h": 3349,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Chris_wood_Leeds_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jrppezza",
+   "date": "2016-08-06",
+   "object": "Chris wood Leeds 2016",
+   "desc": ".",
+   "cats": [
+    "Chris Wood (footballer, born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chris Wood (footballer, born 1991)"
+    ]
+   ],
+   "photoKey": "chriswoodleeds2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Chris Wood (footballer, born 1991)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3778 x 3349: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.206,
+     "sharp": 363,
+     "quality": null,
+     "lum": 130,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.6431288719177246,
+     "y": 0.23480668663978577,
+     "w": 0.20610320568084717,
+     "h": 0.23259249329566956,
+     "conf": 0.9063674211502075
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "2017 Confederation Cup - MEXNZL - Chris Wood.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_MEXNZL_-_Chris_Wood.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2017_Confederation_Cup_-_MEXNZL_-_Chris_Wood.jpg/500px-2017_Confederation_Cup_-_MEXNZL_-_Chris_Wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1447,
+    "original": false
+   },
+   "original": {
+    "w": 792,
+    "h": 2292,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/2017_Confederation_Cup_-_MEXNZL_-_Chris_Wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-06-21 22:54:43",
+   "object": "2017 Confederation Cup - MEXNZL - Chris Wood",
+   "desc": "Крис Вуд в матче против сборной Мексики",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 6, Mexico v New Zealand",
+    "Chris Wood (footballer, born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chris Wood (footballer, born 1991)"
+    ]
+   ],
+   "photoKey": "2017confederationcupmexnzlchriswood",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Chris Wood (footballer, born 1991)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "792 x 2292: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.409,
+     "sharp": 303,
+     "quality": null,
+     "lum": 109,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 123
+    },
+    "face": {
+     "x": 0.2736891508102417,
+     "y": 0.07393402606248856,
+     "w": 0.24697089195251465,
+     "h": 0.0853479877114296,
+     "conf": 0.720506489276886
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Russia-New Zealand (17).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-New_Zealand_(17).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Russia-New_Zealand_%2817%29.jpg/500px-Russia-New_Zealand_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 723,
+    "h": 984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Russia-New_Zealand_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-18 11:10:22",
+   "object": "Russia-New Zealand (17)",
+   "desc": "Chris Wood",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 1, Russia v New Zealand",
+    "Chris Wood (footballer, born 1991)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Chris Wood (footballer, born 1991)"
+    ]
+   ],
+   "photoKey": "russianewzealand17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Chris Wood (footballer, born 1991)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "723 x 984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -23,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.218,
+     "sharp": 586,
+     "quality": null,
+     "lum": 148,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 145
+    },
+    "face": {
+     "x": 0.3571731448173523,
+     "y": 0.17751099169254303,
+     "w": 0.29051488637924194,
+     "h": 0.2136138528585434,
+     "conf": 0.8719710111618042
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-03T17:53:31.401Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:00:04.367Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Chris Wood (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"chris wood\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: a joining word": 21,
+   "file name: another player's last name": 36,
+   "art, by its name": 6,
+   "art, by its text or categories": 19,
+   "outside his category: no football word in its categories or text": 11,
+   "under 400 px, or very wide": 28,
+   "outside his category: his whole name not in its file name or title": 52,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "description: another player's last name": 16,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:42:06.387Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:29:12.003Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 10,
+   "under 400 px, or very wide": 1,
+   "face: smallFace": 1,
+   "face: more than one face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:02:51.171Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 17,
+  "removed": {
+   "playing now, and not dated 2020 or later": 16,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:23:55.058Z"
+ }
+}

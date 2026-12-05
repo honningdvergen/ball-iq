@@ -1,0 +1,326 @@
+{
+ "id": "Q62657",
+ "name": "Neto",
+ "era": "playing now",
+ "rank": 815,
+ "category": "Norberto Murara Neto",
+ "categoriesOnRecord": [
+  "Norberto Murara Neto"
+ ],
+ "p18": [
+  "Norberto Murara Neto 2019.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Norberto Murara Neto"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "WWFC and Bournemouth AFC players lining up.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Norberto Murara Neto 2019.jpg",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Juventus Football Club 2016-17.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Andrea Barzagli\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Norberto Murara Neto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norberto_Murara_Neto.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Norberto_Murara_Neto.jpg/500px-Norberto_Murara_Neto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Norberto_Murara_Neto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "circa 2014 date QS:P,+2014-00-00T00:00:0",
+   "object": "Norberto Murara Neto",
+   "desc": "Il portiere di calcio brasiliano Norberto Murara Neto, noto più semplicemente come Neto (Araxá, 19 luglio 1989), in allenamento alla Fiorentina nel 2014.",
+   "cats": [
+    "History of ACF Fiorentina",
+    "Norberto Murara Neto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Norberto Murara Neto"
+    ]
+   ],
+   "photoKey": "norbertomuraraneto",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Norberto Murara Neto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "640 x 426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 63,
+     "quality": null,
+     "lum": 115,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.6201303005218506,
+     "y": 0.19629254937171936,
+     "w": 0.09638959169387817,
+     "h": 0.14470207691192627,
+     "conf": 0.7313817739486694
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 64.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_64.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_64.jpg/500px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 748,
+    "original": false
+   },
+   "original": {
+    "w": 2102,
+    "h": 3146,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-04 17:32:01",
+   "object": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 64",
+   "desc": "Testspiel gegen den spanischen Spitzenklub CF Barcelona",
+   "cats": [
+    "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021)",
+    "Norberto Murara Neto"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencfbarcelonatestspiel4august202164",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2102 x 3146: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:41:39.239Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"neto\" filetype:bitmap filew:>499",
+   "\"norberto murara neto\" filetype:bitmap filew:>499"
+  ],
+  "found": 209,
+  "removed": {
+   "file name: another player's whole name": 5,
+   "file name: another player's last name": 40,
+   "file name: a joining word": 27,
+   "shown for another player": 2,
+   "art, by its name": 1,
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 79,
+   "under 400 px, or very wide": 13,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 24,
+   "art, by its text or categories": 8,
+   "licence or author": 4,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:12:35.616Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1,
+   "no standard-width thumbnail": 1,
+   "not sharp enough (under 600)": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:21:51.485Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:45.423Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 10,
+  "removed": {
+   "already in his lists": 1,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 1,
+   "playing now: not dated 2020 or later": 3,
+   "under 400 px, or very wide": 1,
+   "the same photograph twice": 1,
+   "no standard-width thumbnail": 1,
+   "below the top level": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:54:31.008Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 16,
+  "removed": {
+   "file name: another player's whole name": 7,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 3,
+   "already in his list, or already set aside there": 1,
+   "art, by its name": 1,
+   "art, by its text or categories": 2,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:41:13.913Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q62657 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:39:41.490Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:55:50.381Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

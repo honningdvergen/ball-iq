@@ -1,0 +1,562 @@
+{
+ "id": "Q152984",
+ "name": "Christoph Metzelder",
+ "era": "everyone else",
+ "rank": 1551,
+ "category": "Christoph Metzelder",
+ "categoriesOnRecord": [
+  "Christoph Metzelder"
+ ],
+ "p18": [
+  "2016-02-01 1054 Christoph Metzelder (cropped).JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "licence or author": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christoph Metzelder"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Real Madrid Kaka.JPG",
+   "another player's last name",
+   "kaka"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2016-02-01 1054 Christoph Metzelder (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-02-01_1054_Christoph_Metzelder_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2016-02-01_1054_Christoph_Metzelder_%28cropped%29.JPG/500px-2016-02-01_1054_Christoph_Metzelder_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 656,
+    "original": false
+   },
+   "original": {
+    "w": 2231,
+    "h": 2927,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/2016-02-01_1054_Christoph_Metzelder_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2016-02-01 21:50:58",
+   "object": "2016-02-01 1054 Christoph Metzelder (cropped)",
+   "desc": "Christoph Metzelder bei der Lambertz Monday Night, im Februar 2016.",
+   "cats": [
+    "Christoph Metzelder",
+    "Lambertz Monday Night 2016"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Christoph Metzelder"
+    ]
+   ],
+   "photoKey": "201602011054christophmetzelder",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2231 x 2927: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -18,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.145,
+     "sharp": 1906,
+     "quality": null,
+     "lum": 127,
+     "faceShare": 0.502,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 251
+    },
+    "face": {
+     "x": 0.17061741650104523,
+     "y": 0.17810679972171783,
+     "w": 0.5024758577346802,
+     "h": 0.38297855854034424,
+     "conf": 0.7352421283721924
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2231,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Christoph Metzelder 2011-08-03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christoph_Metzelder_2011-08-03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Christoph_Metzelder_2011-08-03.jpg/500px-Christoph_Metzelder_2011-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 708,
+    "original": false
+   },
+   "original": {
+    "w": 1229,
+    "h": 1740,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Christoph_Metzelder_2011-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "DerHans04",
+   "date": "2011-08-03",
+   "object": "Christoph Metzelder 2011-08-03",
+   "desc": "Christoph Metzelder",
+   "cats": [
+    "Christoph Metzelder",
+    "Number 21 on sportswear"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Metzelder"
+    ]
+   ],
+   "photoKey": "christophmetzelder20110803",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Metzelder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1229 x 1740: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -46,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.489,
+     "sharp": 621,
+     "quality": null,
+     "lum": 65,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 198
+    },
+    "face": {
+     "x": 0.04985818266868591,
+     "y": 0.29270198941230774,
+     "w": 0.39666077494621277,
+     "h": 0.280142217874527,
+     "conf": 0.7761862277984619
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "2016-02-01 1054 Christoph Metzelder (cropped 2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-02-01_1054_Christoph_Metzelder_(cropped_2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2016-02-01_1054_Christoph_Metzelder_%28cropped_2%29.JPG/500px-2016-02-01_1054_Christoph_Metzelder_%28cropped_2%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/2016-02-01_1054_Christoph_Metzelder_%28cropped_2%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2016-02-01 21:50:58",
+   "object": "2016-02-01 1054 Christoph Metzelder (cropped 2)",
+   "desc": "Christoph Metzelder bei der Lambertz Monday Night, im Februar 2016.",
+   "cats": [
+    "Christoph Metzelder",
+    "Lambertz Monday Night 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Metzelder"
+    ]
+   ],
+   "photoKey": "201602011054christophmetzelder",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Metzelder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1800 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.135,
+     "sharp": 1769,
+     "quality": null,
+     "lum": 143,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 326
+    },
+    "face": {
+     "x": 0.12129975855350494,
+     "y": 0.22553956508636475,
+     "w": 0.6518215537071228,
+     "h": 0.4886258840560913,
+     "conf": 0.8218281865119934
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "2016-02-01 Christoph Metzelder.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-02-01_Christoph_Metzelder.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2016-02-01_Christoph_Metzelder.jpg/500px-2016-02-01_Christoph_Metzelder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 3632,
+    "h": 5456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/2016-02-01_Christoph_Metzelder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2016-02-01 20:46:29",
+   "object": "2016-02-01 Christoph Metzelder",
+   "desc": "Christoph Metzelder bei der Lambertz Monday Night, im Februar 2016.",
+   "cats": [
+    "Christoph Metzelder",
+    "Lambertz Monday Night 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Metzelder"
+    ]
+   ],
+   "photoKey": "20160201christophmetzelder",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Metzelder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3632 x 5456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.1,
+     "sharp": 1677,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.428,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.24781426787376404,
+     "y": 0.14175182580947876,
+     "w": 0.4282074272632599,
+     "h": 0.285110205411911,
+     "conf": 0.8029280304908752
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3632,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Metzelder.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metzelder.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Metzelder.jpg/500px-Metzelder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1095,
+    "original": false
+   },
+   "original": {
+    "w": 903,
+    "h": 1977,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Metzelder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Elemaki",
+   "date": null,
+   "object": "Metzelder",
+   "desc": "Christoph Metzelder en el partido que enfrentó al Real Madrid con el RCD Español en el Estadio de Cornellá-El Prat de la primera vuelta de La Liga 2009/10.",
+   "cats": [
+    "Bwin",
+    "Christoph Metzelder",
+    "Male people wearing black sports clothing",
+    "Number 21 on association football kits",
+    "Players of Real Madrid CF 2009/2010",
+    "Real Madrid CF team jerseys (adidas)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Metzelder"
+    ]
+   ],
+   "photoKey": "metzelder",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Metzelder\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "903 x 1977: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.2,
+     "sharp": 63,
+     "quality": null,
+     "lum": 104,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.43845224380493164,
+     "y": 0.08951494097709656,
+     "w": 0.1777033805847168,
+     "h": 0.08113217353820801,
+     "conf": 0.8916849493980408
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "2016-02-01 1054 Christoph Metzelder.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-02-01_1054_Christoph_Metzelder.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2016-02-01_1054_Christoph_Metzelder.JPG/500px-2016-02-01_1054_Christoph_Metzelder.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/2016-02-01_1054_Christoph_Metzelder.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "9EkieraM1",
+   "date": "2016-02-01 21:50:58",
+   "object": "2016-02-01 1054 Christoph Metzelder",
+   "desc": "Christoph Metzelder bei der Lambertz Monday Night, im Februar 2016.",
+   "cats": [
+    "Christoph Metzelder",
+    "Lambertz Monday Night 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Christoph Metzelder"
+    ]
+   ],
+   "photoKey": "201602011054christophmetzelder",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Christoph Metzelder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -18,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.141,
+     "sharp": 2566,
+     "quality": null,
+     "lum": 148,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 144
+    },
+    "face": {
+     "x": 0.21270713210105896,
+     "y": 0.19023661315441132,
+     "w": 0.2874644696712494,
+     "h": 0.38326549530029297,
+     "conf": 0.8703285455703735
+    },
+    "crop": {
+     "x": 0.0577,
+     "y": 0,
+     "s": 0.6844,
+     "side": 2738,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 70,
+    "rank": 3
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:35:10.746Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:22:03.753Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 3,
+  "clean": 1,
+  "best": "2016-02-01 1054 Christoph Metzelder (cropped).JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q152984 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:29:21.965Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:21.602Z"
+ }
+}

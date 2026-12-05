@@ -1,0 +1,167 @@
+{
+ "id": "Q369551",
+ "name": "Jonathan Biabiany",
+ "era": "stopped in 2015 or later",
+ "rank": 5973,
+ "category": "Jonathan Biabiany",
+ "categoriesOnRecord": [
+  "Jonathan Biabiany"
+ ],
+ "p18": [
+  "Jonathan Biabiany.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jonathan Biabiany"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jonathan Biabiany.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonathan_Biabiany.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Jonathan_Biabiany.jpg/500px-Jonathan_Biabiany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Jonathan_Biabiany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nehme1499",
+   "date": "2018-07-29",
+   "object": "Jonathan Biabiany",
+   "desc": "Photo of Jonathan Biabiany at Malaga Airport.",
+   "cats": [
+    "2018 at Málaga Airport",
+    "Association football players in 2018",
+    "Jonathan Biabiany",
+    "July 2018 in Spain",
+    "Sportspeople from France in 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jonathan Biabiany"
+    ]
+   ],
+   "photoKey": "jonathanbiabiany",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 734,
+     "quality": null,
+     "lum": 122,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 274
+    },
+    "face": {
+     "x": 0.3967253565788269,
+     "y": 0.11931052803993225,
+     "w": 0.5486982464790344,
+     "h": 0.36580023169517517,
+     "conf": 0.9324360489845276
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:34:18.463Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:31:23.572Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jonathan biabiany\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:22:02.356Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:46.697Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q369551 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:17:47.305Z"
+ }
+}

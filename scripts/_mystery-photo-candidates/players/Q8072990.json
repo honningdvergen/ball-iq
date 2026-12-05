@@ -1,0 +1,490 @@
+{
+ "id": "Q8072990",
+ "name": "Zlatko Dalić",
+ "era": "everyone else",
+ "rank": 1471,
+ "category": "Zlatko Dalić",
+ "categoriesOnRecord": [
+  "Zlatko Dalić"
+ ],
+ "p18": [
+  "Zlatko Dalić Croatia.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zlatko Dalić"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Esteghlal FC vs Al-Hilal FC, 9 April 2013 - 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zlatko Dalić and Dražen Ladić 2018.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zlatko Dalić Croatia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zlatko_Dali%C4%87_Croatia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Zlatko_Dali%C4%87_Croatia.jpg/500px-Zlatko_Dali%C4%87_Croatia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 749,
+    "h": 1124,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Zlatko_Dali%C4%87_Croatia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-07-07 02:04:17",
+   "object": "Zlatko Dalić Croatia",
+   "desc": "Сборная России заканчивает ЧМ-2018 с поднятой головой. Хорватия выходит в полуфинал",
+   "cats": [
+    "2018 FIFA World Cup Match 59, Russia v Croatia",
+    "Zlatko Dalić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Zlatko Dalić"
+    ]
+   ],
+   "photoKey": "zlatkodaliccroatia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "749 x 1124: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 1746,
+     "quality": null,
+     "lum": 95,
+     "faceShare": 0.43,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 215
+    },
+    "face": {
+     "x": 0.3294704556465149,
+     "y": 0.13924594223499298,
+     "w": 0.4300859570503235,
+     "h": 0.2867087125778198,
+     "conf": 0.9474769234657288
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 749,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Zlatko Dalić 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zlatko_Dali%C4%87_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Zlatko_Dali%C4%87_1.jpg/500px-Zlatko_Dali%C4%87_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 673,
+    "original": false
+   },
+   "original": {
+    "w": 711,
+    "h": 957,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Zlatko_Dali%C4%87_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-14",
+   "object": "Zlatko Dalić 1",
+   "desc": "Zlatko Dalić",
+   "cats": [
+    "Zlatko Dalić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zlatko Dalić"
+    ]
+   ],
+   "photoKey": "zlatkodalic1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zlatko Dalić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "711 x 957: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.216,
+     "sharp": 180,
+     "quality": null,
+     "lum": 91,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.48526594042778015,
+     "y": 0.06988556683063507,
+     "w": 0.11408737301826477,
+     "h": 0.08477868139743805,
+     "conf": 0.9343088865280151
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Zlatko Dalić 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zlatko_Dali%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Zlatko_Dali%C4%87_2018.jpg/500px-Zlatko_Dali%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 628,
+    "h": 942,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Zlatko_Dali%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-06-11 15:39:32",
+   "object": "Zlatko Dalić 2018",
+   "desc": "Сборная Хорватии провела первую тренировку в России",
+   "cats": [
+    "Croatia at the 2018 FIFA World Cup",
+    "Zlatko Dalić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zlatko Dalić"
+    ]
+   ],
+   "photoKey": "zlatkodalic2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zlatko Dalić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "628 x 942: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.221,
+     "sharp": 644,
+     "quality": null,
+     "lum": 122,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.5254218578338623,
+     "y": 0.0694306418299675,
+     "w": 0.14061427116394043,
+     "h": 0.09372458606958389,
+     "conf": 0.8669309616088867
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Zlatko Dalić Croatia (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zlatko_Dali%C4%87_Croatia_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Zlatko_Dali%C4%87_Croatia_%28cropped%29.jpg/500px-Zlatko_Dali%C4%87_Croatia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 582,
+    "h": 805,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Zlatko_Dali%C4%87_Croatia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-07-07 02:04:17",
+   "object": "Zlatko Dalić Croatia (cropped)",
+   "desc": "Сборная России заканчивает ЧМ-2018 с поднятой головой. Хорватия выходит в полуфинал",
+   "cats": [
+    "2018 FIFA World Cup Match 59, Russia v Croatia",
+    "Zlatko Dalić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zlatko Dalić"
+    ]
+   ],
+   "photoKey": "zlatkodaliccroatia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zlatko Dalić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "582 x 805: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.076,
+     "sharp": 1001,
+     "quality": null,
+     "lum": 151,
+     "faceShare": 0.569,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 285
+    },
+    "face": {
+     "x": 0.24867182970046997,
+     "y": 0.1845701038837433,
+     "w": 0.5691980719566345,
+     "h": 0.41125473380088806,
+     "conf": 0.8742998242378235
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 582,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
+  },
+  {
+   "order": 5,
+   "file": "Zlatko Dalić, Croatia national team head coach, ahead of the Russia-v-Croatia match, 7 July 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zlatko_Dali%C4%87,_Croatia_national_team_head_coach,_ahead_of_the_Russia-v-Croatia_match,_7_July_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Zlatko_Dali%C4%87%2C_Croatia_national_team_head_coach%2C_ahead_of_the_Russia-v-Croatia_match%2C_7_July_2018.jpg/500px-Zlatko_Dali%C4%87%2C_Croatia_national_team_head_coach%2C_ahead_of_the_Russia-v-Croatia_match%2C_7_July_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Zlatko_Dali%C4%87%2C_Croatia_national_team_head_coach%2C_ahead_of_the_Russia-v-Croatia_match%2C_7_July_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2018-07-07",
+   "object": "Zlatko Dalić, Croatia national team head coach, ahead of the Russia-v-Croatia match, 7 July 2018",
+   "desc": "Zlatko Dalić, Croatia national team head coach, ahead of the Russia-v-Croatia match, 7 July 2018.",
+   "cats": [
+    "Zlatko Dalić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zlatko Dalić"
+    ]
+   ],
+   "photoKey": "zlatkodaliccroatianationalteamheadcoachaheadoftherussiavcroatiamatch7july2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zlatko Dalić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.071,
+     "sharp": 986,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 87
+    },
+    "face": {
+     "x": 0.41562286019325256,
+     "y": 0.14414232969284058,
+     "w": 0.17306694388389587,
+     "h": 0.25986334681510925,
+     "conf": 0.9221327304840088
+    },
+    "crop": {
+     "x": 0.2813,
+     "y": 0,
+     "s": 0.4121,
+     "side": 742,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 3
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:29:54.559Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:31:20.219Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 3,
+  "clean": 1,
+  "best": "Zlatko Dalić Croatia (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q8072990 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:23:53.059Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:59.212Z"
+ }
+}

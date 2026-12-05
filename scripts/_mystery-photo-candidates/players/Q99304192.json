@@ -1,0 +1,160 @@
+{
+ "id": "Q99304192",
+ "name": "Yunus Musah",
+ "era": "playing now",
+ "rank": 5383,
+ "category": "Yunus Musah",
+ "categoriesOnRecord": [
+  "Yunus Musah"
+ ],
+ "p18": [
+  "2022 FIFA World Cup United States 1–1 Wales - (13) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yunus Musah"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "2022 FIFA World Cup England 0-0 USA - Bellingham falls.jpg",
+   "another player's last name",
+   "bellingham"
+  ],
+  [
+   "Jesús Valenzuela (World Cup 2022).jpg",
+   "another player's last name",
+   "jesus"
+  ],
+  [
+   "Secretary Blinken at the U.S.-Wales Men’s World Cup Match and Opening Ceremony in Doha, Qatar (52514936122) (USA).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Yunus Musah CC video screenshot.png",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:32:40.519Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:30:03.493Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yunus musah\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T07:04:16.664Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:41.026Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2022 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:38:56.170Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 4,
+   "not a picture": 1,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 1,
+   "face: smallFace": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:18:49.034Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q99304192 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:16:37.305Z"
+ }
+}

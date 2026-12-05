@@ -1,0 +1,415 @@
+{
+ "id": "Q240456",
+ "name": "Savo Milošević",
+ "era": "everyone else",
+ "rank": 1358,
+ "category": "Savo Milošević",
+ "categoriesOnRecord": [
+  "Savo Milošević"
+ ],
+ "p18": [
+  "Savo Milosevic (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Savo Milošević"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Boris Tadić u obilasku Fruške Gore i Sremskih Karlovaca (7135095085).jpg",
+   "another player's last name",
+   "tadic"
+  ]
+ ],
+ "doubts": [
+  [
+   "Aleksandar Šapić i Savo Milošević na sednici Glavnog odbora DS.jpg",
+   "description: another player's last name",
+   "stojanovic"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Savo Milosevic (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Savo_Milosevic_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Savo_Milosevic_%28cropped%29.jpg/500px-Savo_Milosevic_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 1793,
+    "h": 2472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Savo_Milosevic_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Medija centar Beograd",
+   "date": "2017-11-27 14:38:47",
+   "object": "Savo Milosevic (cropped)",
+   "desc": "Savo Milošević srpski sportista",
+   "cats": [
+    "Savo Milošević"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Savo Milošević"
+    ]
+   ],
+   "photoKey": "savomilosevic",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1793 x 2472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.212,
+     "sharp": 585,
+     "quality": null,
+     "lum": 135,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 321
+    },
+    "face": {
+     "x": 0.2966594398021698,
+     "y": 0.2387959510087967,
+     "w": 0.6421123743057251,
+     "h": 0.46599942445755005,
+     "conf": 0.885922908782959
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Savo-milosevic-2009-ds.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Savo-milosevic-2009-ds.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Savo-milosevic-2009-ds.jpg/500px-Savo-milosevic-2009-ds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 522,
+    "original": false
+   },
+   "original": {
+    "w": 1168,
+    "h": 1220,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Savo-milosevic-2009-ds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0 de",
+   "author": "DEMOKRATSKA STRANKA",
+   "date": "2009-09-12",
+   "object": "Savo-milosevic-2009-ds",
+   "desc": "Savo Milošević",
+   "cats": [
+    "Savo Milošević"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Savo Milošević"
+    ]
+   ],
+   "photoKey": "savomilosevic2009ds",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Savo Milošević\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1168 x 1220: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": 17,
+     "eyes": 2,
+     "noseOffset": 0.384,
+     "sharp": 831,
+     "quality": null,
+     "lum": 91,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 171
+    },
+    "face": {
+     "x": 0.37105968594551086,
+     "y": 0.19020290672779083,
+     "w": 0.34210214018821716,
+     "h": 0.3277896046638489,
+     "conf": 0.6069027781486511
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Savo Milosevic-mc.rs.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Savo_Milosevic-mc.rs.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Savo_Milosevic-mc.rs.jpg/500px-Savo_Milosevic-mc.rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 4004,
+    "h": 2768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Savo_Milosevic-mc.rs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Medija centar Beograd",
+   "date": "2017-11-27 14:38:47",
+   "object": "Savo Milosevic-mc.rs",
+   "desc": "Savo Milošević srpski sportista",
+   "cats": [
+    "Savo Milošević"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Savo Milošević"
+    ]
+   ],
+   "photoKey": "savomilosevicmcrs",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Savo Milošević\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4004 x 2768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.202,
+     "sharp": 968,
+     "quality": null,
+     "lum": 146,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 142
+    },
+    "face": {
+     "x": 0.4351502060890198,
+     "y": 0.2683643698692322,
+     "w": 0.2831953167915344,
+     "h": 0.4093121886253357,
+     "conf": 0.8960773348808289
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Savo Milošević u rodnom Johovcu - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Savo_Milo%C5%A1evi%C4%87_u_rodnom_Johovcu_-_panoramio.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Savo_Milo%C5%A1evi%C4%87_u_rodnom_Johovcu_-_panoramio.jpg/500px-Savo_Milo%C5%A1evi%C4%87_u_rodnom_Johovcu_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Savo_Milo%C5%A1evi%C4%87_u_rodnom_Johovcu_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Dragan Radić",
+   "date": "Taken on 2 August 2011",
+   "object": "Savo Milošević u rodnom Johovcu - panoramio",
+   "desc": "Savo Milošević u rodnom Johovcu",
+   "cats": [
+    "Savo Milošević",
+    "Sports in Bijeljina"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Savo Milošević"
+    ]
+   ],
+   "photoKey": "savomilosevicurodnomjohovcupanoramio",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Savo Milošević\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3008 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:27:00.454Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:26:28.164Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q240456 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:18:59.043Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"savo milosevic\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:33:59.356Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:31.929Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 7,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:05:31.894Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:33:35.255Z"
+ }
+}

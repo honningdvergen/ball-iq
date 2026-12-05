@@ -1,0 +1,415 @@
+{
+ "id": "Q75993",
+ "name": "Ermin Bičakčić",
+ "era": "playing now",
+ "rank": 4197,
+ "category": "Ermin Bičakčić",
+ "categoriesOnRecord": [
+  "Ermin Bičakčić"
+ ],
+ "p18": [
+  "20150331 2025 AUT BIH 2132.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 3,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ermin Bičakčić"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Snajperiinjo with Ermin Bicakcic.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "ErminBicakcic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ErminBicakcic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ErminBicakcic.jpg/500px-ErminBicakcic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 987,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 2368,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ErminBicakcic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-05-11 15:12:51",
+   "object": "ErminBicakcic",
+   "desc": "Der Fussballprofi Ermin Bičakčić im Trikot der TSG 1899 Hoffenheim beim Heimspiel gegen den SV Werder Bremen am 11.05.2019.",
+   "cats": [
+    "Ermin Bičakčić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ermin Bičakčić"
+    ]
+   ],
+   "photoKey": "erminbicakcic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ermin Bičakčić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1200 x 2368: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.205,
+     "sharp": 235,
+     "quality": null,
+     "lum": 97,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 84
+    },
+    "face": {
+     "x": 0.3871314823627472,
+     "y": 0.08432013541460037,
+     "w": 0.16775915026664734,
+     "h": 0.08498642593622208,
+     "conf": 0.9357039928436279
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Bičakčić, Ermin BS 12-13 WP (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bi%C4%8Dak%C4%8Di%C4%87,_Ermin_BS_12-13_WP_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP_%28cropped%29.JPG/500px-Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 742,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 913,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2013-05-12",
+   "object": "Bičakčić, Ermin BS 12-13 WP (cropped)",
+   "desc": "Ermin Bičakčić as Player from Eintracht Braunschweig",
+   "cats": [
+    "Ermin Bičakčić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ermin Bičakčić"
+    ]
+   ],
+   "photoKey": "bicakcicerminbs1213wp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ermin Bičakčić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "615 x 913: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.119,
+     "sharp": 195,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.27844563126564026,
+     "y": 0.168991819024086,
+     "w": 0.343218058347702,
+     "h": 0.23127444088459015,
+     "conf": 0.8911389112472534
+    },
+    "crop": {
+     "x": 0.0846,
+     "y": 0,
+     "s": 0.8172,
+     "side": 503,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Bičakčić, Ermin BS 12-13 WP.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bi%C4%8Dak%C4%8Di%C4%87,_Ermin_BS_12-13_WP.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP.JPG/500px-Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1691,
+    "h": 2537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Bi%C4%8Dak%C4%8Di%C4%87%2C_Ermin_BS_12-13_WP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2013-05-12",
+   "object": "Bičakčić, Ermin BS 12-13 WP",
+   "desc": "Ermin Bičakčić as Player from Eintracht Braunschweig",
+   "cats": [
+    "Ermin Bičakčić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ermin Bičakčić"
+    ]
+   ],
+   "photoKey": "bicakcicerminbs1213wp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ermin Bičakčić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1691 x 2537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.102,
+     "sharp": 60,
+     "quality": null,
+     "lum": 137,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.3926240801811218,
+     "y": 0.0891265794634819,
+     "w": 0.12339359521865845,
+     "h": 0.08227630704641342,
+     "conf": 0.9407886862754822
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:43:28.655Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:13:00.415Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Bičakčić, Ermin BS 12-13 WP (cropped).JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ermin bicakcic\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 4,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:12:02.925Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:21.855Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 8,
+  "removed": {
+   "already in his lists": 4,
+   "a scene, by its text": 1,
+   "face: more than one face": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 3,
+  "kept": 1,
+  "list": [
+   {
+    "order": 2,
+    "file": "20150331 2025 AUT BIH 2132.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:20150331_2025_AUT_BIH_2132.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/20150331_2025_AUT_BIH_2132.jpg/500px-20150331_2025_AUT_BIH_2132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 751,
+     "original": false
+    },
+    "original": {
+     "w": 627,
+     "h": 942,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/20150331_2025_AUT_BIH_2132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 3.0 at",
+    "author": "Ailura",
+    "date": "2015-03-31",
+    "object": "20150331 2025 AUT BIH 2132",
+    "desc": "International friendly Austria vs. Bosnia and Herzegovina, 2015-03-31, Vienna",
+    "cats": [
+     "Austria vs. Bosnia and Herzegovina 2015-03-31",
+     "Ermin Bičakčić"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ermin Bičakčić"
+     ]
+    ],
+    "photoKey": "201503312025autbih2132",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Ermin Bičakčić\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2015, after he was 15",
+     "627 x 942: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 9,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.07,
+      "sharp": 1370,
+      "quality": null,
+      "lum": 115,
+      "faceShare": 0.474,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 237
+     },
+     "face": {
+      "x": 0.26422372460365295,
+      "y": 0.24787473678588867,
+      "w": 0.4738963544368744,
+      "h": 0.31553149223327637,
+      "conf": 0.905555784702301
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0334,
+      "s": 1,
+      "side": 627,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 63,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T09:52:12.240Z",
+  "sharpFloor": 600
+ }
+}

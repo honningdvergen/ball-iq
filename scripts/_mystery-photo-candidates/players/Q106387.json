@@ -1,0 +1,533 @@
+{
+ "id": "Q106387",
+ "name": "Stefan Kießling",
+ "era": "stopped in 2015 or later",
+ "rank": 1811,
+ "category": "Stefan Kießling",
+ "categoriesOnRecord": [
+  "Stefan Kießling"
+ ],
+ "p18": [
+  "Stefan Kießling - 2019202181140 2019-07-21 Champions for Charity - 1772 - B70I1807.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan Kießling"
+   ],
+   "files": 15,
+   "skipped": [
+    [
+     "Stefan Kießling - Champions for Charity 2019",
+     "its title is about something else"
+    ],
+    [
+     "Stefan Kießling - Champions for Charity 2022",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Fortuna Köln vs. Bayer Leverkusen Kießling nach dem Spiel Close-Up.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Penalty kick, game 1.FC Nürnberg vs. Bayer 04 (26.09.2007).JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Stefan Kießling - 2019202181140 2019-07-21 Champions for Charity - 1772 - B70I1807.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Kie%C3%9Fling_-_2019202181140_2019-07-21_Champions_for_Charity_-_1772_-_B70I1807.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Stefan_Kie%C3%9Fling_-_2019202181140_2019-07-21_Champions_for_Charity_-_1772_-_B70I1807.jpg/500px-Stefan_Kie%C3%9Fling_-_2019202181140_2019-07-21_Champions_for_Charity_-_1772_-_B70I1807.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1061,
+    "h": 1591,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Stefan_Kie%C3%9Fling_-_2019202181140_2019-07-21_Champions_for_Charity_-_1772_-_B70I1807.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 18:11:40",
+   "object": "Stefan Kießling - 2019202181140 2019-07-21 Champions for Charity - 1772 - B70I1807",
+   "desc": "Stefan Kießling during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Stefan Kießling - Champions for Charity 2019"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "stefankiessling201920218114020190721championsforcharity1772b70i1807",
+   "photoNumber": "2019202181140",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1061 x 1591: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.086,
+     "sharp": 1154,
+     "quality": null,
+     "lum": 224,
+     "faceShare": 0.585,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 292
+    },
+    "face": {
+     "x": 0.13474750518798828,
+     "y": 0.29433339834213257,
+     "w": 0.5846418738365173,
+     "h": 0.3897685408592224,
+     "conf": 0.7841709852218628
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.1071,
+     "s": 1,
+     "side": 1061,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Stefan-Kiessling.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan-Kiessling.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Stefan-Kiessling.jpg/500px-Stefan-Kiessling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Stefan-Kiessling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2014-08-10 13:08:44",
+   "object": "Stefan-Kiessling",
+   "desc": "Stefan Kießling, deutscher Fußballspieler",
+   "cats": [
+    "Stefan Kießling"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefan Kießling"
+    ]
+   ],
+   "photoKey": "stefankiessling",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefan Kießling\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1800 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.07,
+     "sharp": 1071,
+     "quality": null,
+     "lum": 156,
+     "faceShare": 0.473,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 237
+    },
+    "face": {
+     "x": 0.28853684663772583,
+     "y": 0.16081909835338593,
+     "w": 0.47348862886428833,
+     "h": 0.35492509603500366,
+     "conf": 0.90940922498703
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1800,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Stefan Kießling, Bayer 04 Leverkusen.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Kie%C3%9Fling,_Bayer_04_Leverkusen.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Stefan_Kie%C3%9Fling%2C_Bayer_04_Leverkusen.JPG/500px-Stefan_Kie%C3%9Fling%2C_Bayer_04_Leverkusen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 757,
+    "original": false
+   },
+   "original": {
+    "w": 682,
+    "h": 1032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Stefan_Kie%C3%9Fling%2C_Bayer_04_Leverkusen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kape04",
+   "date": "2012-11-04",
+   "object": "Stefan Kießling, Bayer 04 Leverkusen",
+   "desc": "Stefan Kießling - german striker - playing for Bayer 04 Leverkusen in a Bundesliga home match against Fortuna Düsseldorf on the 4th of November, 2012.",
+   "cats": [
+    "Fußball-Bundesliga 2012/2013",
+    "Stefan Kießling"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefan Kießling"
+    ]
+   ],
+   "photoKey": "stefankiesslingbayer04leverkusen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefan Kießling\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "682 x 1032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 61,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.541,
+     "sharp": 66,
+     "quality": null,
+     "lum": 93,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 78
+    },
+    "face": {
+     "x": 0.42415520548820496,
+     "y": 0.118483766913414,
+     "w": 0.15689042210578918,
+     "h": 0.1036158949136734,
+     "conf": 0.8747053742408752
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Stefan Kießling 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Kie%C3%9Fling_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Stefan_Kie%C3%9Fling_2012.jpg/500px-Stefan_Kie%C3%9Fling_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Stefan_Kie%C3%9Fling_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Johann Schwarz",
+   "date": "2012-10-25 19:35:48",
+   "object": "Stefan Kießling 2012",
+   "desc": "Stefan Kießling playing for Bayer Leverkusen.",
+   "cats": [
+    "Mario Sonnleitner in 2012",
+    "SK Rapid - Bayer Leverkusen, 25 October 2012",
+    "Stefan Kießling"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefan Kießling"
+    ]
+   ],
+   "photoKey": "stefankiessling2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefan Kießling\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Bayer-04 - Zenit (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bayer-04_-_Zenit_(11).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bayer-04_-_Zenit_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 426,
+    "h": 438,
+    "original": true
+   },
+   "original": {
+    "w": 426,
+    "h": 438,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bayer-04_-_Zenit_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2014-10-24 00:24:29",
+   "object": "Bayer-04 - Zenit (11)",
+   "desc": "Stefan Kießling",
+   "cats": [
+    "Stefan Kießling"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefan Kießling"
+    ]
+   ],
+   "photoKey": "bayer04zenit11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefan Kießling\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "426 x 438: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "SK Rapid - Bayer Leverkusen, 25 October 2012 - 13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SK_Rapid_-_Bayer_Leverkusen,_25_October_2012_-_13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/SK_Rapid_-_Bayer_Leverkusen%2C_25_October_2012_-_13.jpg/500px-SK_Rapid_-_Bayer_Leverkusen%2C_25_October_2012_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/SK_Rapid_-_Bayer_Leverkusen%2C_25_October_2012_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Schwarz Johann",
+   "date": "2012-10-25 20:24:21",
+   "object": "SK Rapid - Bayer Leverkusen, 25 October 2012 - 13",
+   "desc": "SK Rapid - Bayer Leverkusen, 25 October 2012, Europa League, Group phase; 0-4",
+   "cats": [
+    "Mario Sonnleitner in 2012",
+    "SK Rapid - Bayer Leverkusen, 25 October 2012",
+    "Stefan Kießling"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "skrapidbayerleverkusen25october201213",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:49:28.934Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q106387 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:48:12.113Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:36:55.020Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 2,
+  "clean": 0,
+  "best": "Stefan-Kiessling.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stefan kiessling\" filetype:bitmap filew:>499"
+  ],
+  "found": 116,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's whole name": 17,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 4,
+   "outside his category: his whole name not in its file name or title": 75,
+   "under 400 px, or very wide": 2,
+   "outside his category: no football word in its categories or text": 10
+  },
+  "added": 0,
+  "at": "2026-12-05T02:07:54.921Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:52.106Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "already in his lists": 8,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:18:28.026Z",
+  "sharpFloor": 300
+ }
+}

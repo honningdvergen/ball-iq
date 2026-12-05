@@ -1,0 +1,288 @@
+{
+ "id": "Q311559",
+ "name": "Joshua Kennedy",
+ "era": "stopped in 2015 or later",
+ "rank": 1087,
+ "category": "Joshua Kennedy",
+ "categoriesOnRecord": [
+  "Joshua Kennedy"
+ ],
+ "p18": [
+  "Joshua Kennedy.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joshua Kennedy"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Penalty kick, game 1.FC Nürnberg vs. Bayer 04 (26.09.2007).JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Joshua Kennedy KSC.jpg",
+   "description: another player's last name",
+   "blake"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joshua Kennedy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joshua_Kennedy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Joshua_Kennedy.jpg/500px-Joshua_Kennedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 756,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Joshua_Kennedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2009-03-31",
+   "object": "Joshua Kennedy",
+   "desc": "Joshua Kennedy after a training session at ANZ Stadium the day before a World Cup Qualifying game against Uzbekistan.",
+   "cats": [
+    "Joshua Kennedy"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joshua Kennedy"
+    ]
+   ],
+   "photoKey": "joshuakennedy",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "756 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 4710,
+     "quality": null,
+     "lum": 161,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 200
+    },
+    "face": {
+     "x": 0.2838916778564453,
+     "y": 0.15247806906700134,
+     "w": 0.4004138112068176,
+     "h": 0.3028790354728699,
+     "conf": 0.8735767602920532
+    },
+    "crop": {
+     "x": 0.0088,
+     "y": 0,
+     "s": 0.9534,
+     "side": 721,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "5juni - Joshua Kennedy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:5juni_-_Joshua_Kennedy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/5juni_-_Joshua_Kennedy.jpg/500px-5juni_-_Joshua_Kennedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2112,
+    "h": 2816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/5juni_-_Joshua_Kennedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gruesome Gary",
+   "date": "2006-06-05",
+   "object": "5juni - Joshua Kennedy",
+   "desc": "Josh Kennedy at Rotterdam Airport before leaving for the World Cup Finals in Germany in June 2006.",
+   "cats": [
+    "2006 FIFA World Cup",
+    "Joshua Kennedy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joshua Kennedy"
+    ]
+   ],
+   "photoKey": "5junijoshuakennedy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joshua Kennedy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "2112 x 2816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 38,
+     "quality": null,
+     "lum": 121,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.4421786665916443,
+     "y": 0.3578619956970215,
+     "w": 0.0868377685546875,
+     "h": 0.06510394811630249,
+     "conf": 0.746005117893219
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:13:12.112Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:04:53.961Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Joshua Kennedy.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311559 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:00:26.890Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joshua kennedy\" filetype:bitmap filew:>499"
+  ],
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 1,
+   "licence or author": 6,
+   "outside his category: his whole name not in its file name or title": 6,
+   "outside his category: no date, or a date outside his playing years": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:47.103Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:56.153Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: lookingDown": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:31:53.334Z"
+ }
+}

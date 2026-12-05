@@ -1,0 +1,365 @@
+{
+ "id": "Q177686",
+ "name": "Maicon",
+ "era": "stopped in 2015 or later",
+ "rank": 457,
+ "category": "Maicon Douglas Sisenando",
+ "categoriesOnRecord": [
+  "Maicon Douglas Sisenando"
+ ],
+ "p18": [
+  "Maicon Douglas Sisenando - Inter Mailand (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 12,
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 4,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maicon Douglas Sisenando"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (16).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (19).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (22).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (23).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (26).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (41).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (9) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (9).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (56).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs Germany, in Belo Horizonte 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFA World Cup 2010 Brazil North Korea 2.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Guarín Colômbia (cropped).jpg",
+   "another player's last name",
+   "guarin"
+  ],
+  [
+   "Maicon Douglas Sisenando - Inter Mailand (1).jpg",
+   "another player's last name",
+   "douglas"
+  ],
+  [
+   "Maicon Douglas Sisenando - Inter Mailand (3).jpg",
+   "another player's last name",
+   "douglas"
+  ],
+  [
+   "Maicon Douglas Sisenando.jpg",
+   "another player's last name",
+   "douglas"
+  ],
+  [
+   "Maicon Sisenando Chelsea vs AS-Roma 10AUG2013.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Maicon061115.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maicon061115.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Maicon061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 640,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Maicon061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.hopp-schwiiz.ch",
+   "date": "2006-11-15",
+   "object": "Maicon061115",
+   "desc": "Maicon, St. Jakob Stadion, Basel (Switzerland), Switzerland - Brasil 1:2",
+   "cats": [
+    "Association football jerseys of Nike",
+    "CBF branded clothing (Nike)",
+    "Maicon Douglas Sisenando",
+    "Men with shaved heads",
+    "Switzerland - Brazil, 15 Nov 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maicon Douglas Sisenando"
+    ]
+   ],
+   "photoKey": "maicon061115",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maicon Douglas Sisenando\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "480 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Training Brazilian national team before the match against Croatia at the FIFA World Cup 2014-06-11 (16).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Training_Brazilian_national_team_before_the_match_against_Croatia_at_the_FIFA_World_Cup_2014-06-11_(16).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Training_Brazilian_national_team_before_the_match_against_Croatia_at_the_FIFA_World_Cup_2014-06-11_%2816%29.jpg/500px-Training_Brazilian_national_team_before_the_match_against_Croatia_at_the_FIFA_World_Cup_2014-06-11_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 523,
+    "original": false
+   },
+   "original": {
+    "w": 2500,
+    "h": 2613,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Training_Brazilian_national_team_before_the_match_against_Croatia_at_the_FIFA_World_Cup_2014-06-11_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Danilo Borges/ copa2014.gov.br Licença Creative Commons Atribuição 3.0 Brasil",
+   "date": "2014-06-11 17:18:06",
+   "object": "Training Brazilian national team before the match against Croatia at the FIFA World Cup 2014-06-11 (16)",
+   "desc": "Brazil national team training for 1 day before the start of the first game of the 2014 World Cup qualifier against Croatia 2014-06-11",
+   "cats": [
+    "Brazil at the 2014 FIFA World Cup",
+    "Maicon Douglas Sisenando",
+    "Men pointing left"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "trainingbraziliannationalteambeforethematchagainstcroatiaatthefifaworldcup2014061116",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2500 x 2613: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T20:36:06.712Z",
+ "doubts": [
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Maicon (cropped).jpg",
+   "description: another player's last name",
+   "herrera"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Maicon.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Steven Defour\")"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Maicon 1.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Alaixys Romao\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"maicon\" filetype:bitmap filew:>499",
+   "\"maicon douglas sisenando\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "file name: another player's last name": 27,
+   "file name: a joining word": 27,
+   "a scene, by its name": 1,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 83,
+   "under 400 px, or very wide": 15,
+   "description: another player's last name": 1,
+   "also in another person's category": 2,
+   "outside his category: no date, or a date outside his playing years": 8,
+   "art, by its text or categories": 15,
+   "outside his category: no football word in its categories or text": 2,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-02T22:58:54.155Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 8,
+  "removed": {
+   "file name: another player's whole name": 1,
+   "file name: another player's last name": 5,
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:02.687Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 25,
+  "removed": {
+   "already in his lists": 19,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 3,
+   "no standard-width thumbnail": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T10:50:42.282Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "a one-word name with another name beside it in its file name": 1,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:34:57.793Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q177686 filetype:bitmap filew:>499",
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "it depicts another player too": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:24:17.458Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:52:17.602Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

@@ -1,0 +1,438 @@
+{
+ "id": "Q110220404",
+ "name": "Marc Pubill",
+ "era": "playing now",
+ "rank": 4069,
+ "category": "Marc Pubill",
+ "categoriesOnRecord": [
+  "Marc Pubill"
+ ],
+ "p18": [
+  "Marc Pubill Argentina v Spain 19 July 2026-312.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "a scene, by its text": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marc Pubill"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "FIFAAH-306525 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306534 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FIFAAH-306559 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20260719DT-2387 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spanish pre-match preparations - Japan vs. Spain, 2024 Summer Olympic men's association football, 2024-08-02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Uzbekistan vs. Spain, 2024 Summer Olympic men's association football, 2024-07-24 (250) - Marc Pubill.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marc Pubill Argentina v Spain 19 July 2026-312.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Pubill_Argentina_v_Spain_19_July_2026-312.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Marc_Pubill_Argentina_v_Spain_19_July_2026-312.jpg/500px-Marc_Pubill_Argentina_v_Spain_19_July_2026-312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Marc_Pubill_Argentina_v_Spain_19_July_2026-312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 18:38:48",
+   "object": "Marc Pubill Argentina v Spain 19 July 2026-312",
+   "desc": "Marc Pubill during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Marc Pubill",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marc Pubill"
+    ]
+   ],
+   "photoKey": "marcpubillargentinavspain19july2026312",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -22,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 1001,
+     "quality": null,
+     "lum": 190,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 127
+    },
+    "face": {
+     "x": 0.3248463273048401,
+     "y": 0.16198882460594177,
+     "w": 0.25381606817245483,
+     "h": 0.1692337989807129,
+     "conf": 0.7936248779296875
+    },
+    "crop": {
+     "x": 0.1977,
+     "y": 0.024,
+     "s": 0.6043,
+     "side": 2014,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marc Pubill France v Spain 7.24.26-011 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Pubill_France_v_Spain_7.24.26-011_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Marc_Pubill_France_v_Spain_7.24.26-011_%28cropped%29.jpg/500px-Marc_Pubill_France_v_Spain_7.24.26-011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 769,
+    "original": false
+   },
+   "original": {
+    "w": 1819,
+    "h": 2797,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Marc_Pubill_France_v_Spain_7.24.26-011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 14:53:35",
+   "object": "Marc Pubill France v Spain 7.24.26-011 (cropped)",
+   "desc": "Marc Pubill during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "Marc Pubill",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Pubill"
+    ]
+   ],
+   "photoKey": "marcpubillfrancevspain72426011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Pubill\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1819 x 2797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -23,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.191,
+     "sharp": 931,
+     "quality": null,
+     "lum": 149,
+     "faceShare": 0.514,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 257
+    },
+    "face": {
+     "x": 0.14484897255897522,
+     "y": 0.23188182711601257,
+     "w": 0.5136364698410034,
+     "h": 0.3339686691761017,
+     "conf": 0.8683520555496216
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.032,
+     "s": 1,
+     "side": 1819,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 3
+   }
+  },
+  {
+   "order": 3,
+   "file": "Marc Pubill France v Spain 7.24.26-011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Pubill_France_v_Spain_7.24.26-011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Marc_Pubill_France_v_Spain_7.24.26-011.jpg/500px-Marc_Pubill_France_v_Spain_7.24.26-011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Marc_Pubill_France_v_Spain_7.24.26-011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-14 14:53:35",
+   "object": "Marc Pubill France v Spain 7.24.26-011",
+   "desc": "Marc Pubill during France v Spain at the 2026 FIFA World Cup",
+   "cats": [
+    "Marc Pubill",
+    "WikiPortraits at 2026 FIFA World Cup (France v Spain, 14 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Pubill"
+    ]
+   ],
+   "photoKey": "marcpubillfrancevspain72426011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Pubill\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -23,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.188,
+     "sharp": 1350,
+     "quality": null,
+     "lum": 162,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 134
+    },
+    "face": {
+     "x": 0.3271777033805847,
+     "y": 0.18603484332561493,
+     "w": 0.267211377620697,
+     "h": 0.1781734973192215,
+     "conf": 0.9028450846672058
+    },
+    "crop": {
+     "x": 0.1944,
+     "y": 0.0408,
+     "s": 0.6362,
+     "side": 2121,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 2
+   }
+  },
+  {
+   "order": 4,
+   "file": "Marc Pubill Argentina v Spain 19 July 2026-018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Pubill_Argentina_v_Spain_19_July_2026-018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Marc_Pubill_Argentina_v_Spain_19_July_2026-018.jpg/500px-Marc_Pubill_Argentina_v_Spain_19_July_2026-018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Marc_Pubill_Argentina_v_Spain_19_July_2026-018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-19 14:26:18",
+   "object": "Marc Pubill Argentina v Spain 19 July 2026-018",
+   "desc": "Marc Pubill during Argentina vs Spain at the 2026 FIFA World Cup Final",
+   "cats": [
+    "Marc Pubill",
+    "WikiPortraits at 2026 FIFA World Cup (Argentina v Spain, 19 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Pubill"
+    ]
+   ],
+   "photoKey": "marcpubillargentinavspain19july2026018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Pubill\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -29,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.189,
+     "sharp": 1021,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 198
+    },
+    "face": {
+     "x": 0.21564802527427673,
+     "y": 0.21596556901931763,
+     "w": 0.39651408791542053,
+     "h": 0.264329195022583,
+     "conf": 0.8486462831497192
+    },
+    "crop": {
+     "x": 0.0366,
+     "y": 0.0004,
+     "s": 0.9441,
+     "side": 3147,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 49,
+    "rank": 4
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T23:42:36.588Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:11:50.433Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 4,
+  "clean": 3,
+  "best": "Marc Pubill Argentina v Spain 19 July 2026-312.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:17.982Z"
+ }
+}

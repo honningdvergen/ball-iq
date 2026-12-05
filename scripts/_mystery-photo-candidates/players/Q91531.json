@@ -1,0 +1,265 @@
+{
+ "id": "Q91531",
+ "name": "Odysseas Vlachodimos",
+ "era": "playing now",
+ "rank": 5940,
+ "category": "Odisseas Vlachodimos",
+ "categoriesOnRecord": [
+  "Odisseas Vlachodimos"
+ ],
+ "p18": [
+  "Odisseas vlachodimos.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Odisseas Vlachodimos"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Vlachodimos and Rathgeb 2013-07-26.JPG",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Odisseas vlachodimos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Odisseas_vlachodimos.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Odisseas_vlachodimos.jpg/500px-Odisseas_vlachodimos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 605,
+    "original": false
+   },
+   "original": {
+    "w": 1731,
+    "h": 2096,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Odisseas_vlachodimos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Odisseas vlachodimos",
+   "desc": "Odisseas Vlachodimos beim Training der VfB- Profis. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Odisseas Vlachodimos"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Odisseas Vlachodimos"
+    ]
+   ],
+   "photoKey": "odisseasvlachodimos",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1731 x 2096: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.304,
+     "sharp": 300,
+     "quality": null,
+     "lum": 78,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 148
+    },
+    "face": {
+     "x": 0.255548894405365,
+     "y": 0.19513866305351257,
+     "w": 0.29558271169662476,
+     "h": 0.2443619966506958,
+     "conf": 0.9622173309326172
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Vlachodimos 2013-07-26.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vlachodimos_2013-07-26.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Vlachodimos_2013-07-26.jpg/500px-Vlachodimos_2013-07-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1092,
+    "h": 1456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Vlachodimos_2013-07-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Hobby-Fotograf2013",
+   "date": "26 July 2013 (according to Exif data)",
+   "object": "Vlachodimos 2013-07-26",
+   "desc": "Odisseas Vlachodimos during match of VfB Stuttgart II against SV Darmstadt 98",
+   "cats": [
+    "Odisseas Vlachodimos",
+    "VfB Stuttgart II - SV Darmstadt 98, 2013 July 26"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Odisseas Vlachodimos"
+    ]
+   ],
+   "photoKey": "vlachodimos20130726",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Odisseas Vlachodimos\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1092 x 1456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.326,
+     "sharp": 39,
+     "quality": null,
+     "lum": 126,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 42
+    },
+    "face": {
+     "x": 0.4878196716308594,
+     "y": 0.150236114859581,
+     "w": 0.0838702917098999,
+     "h": 0.06289078295230865,
+     "conf": 0.8525958061218262
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:59:08.827Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:43:00.187Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"odysseas vlachodimos\" filetype:bitmap filew:>499",
+   "\"odisseas vlachodimos\" filetype:bitmap filew:>499"
+  ],
+  "found": 192,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: a joining word": 185,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:29:48.977Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:37.759Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 3,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:55:00.480Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q91531 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:59:42.335Z"
+ }
+}

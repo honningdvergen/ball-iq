@@ -1,0 +1,345 @@
+{
+ "id": "Q23679804",
+ "name": "Mathías Olivera",
+ "era": "playing now",
+ "rank": 4041,
+ "category": "Mathías Olivera",
+ "categoriesOnRecord": [
+  "Mathías Olivera"
+ ],
+ "p18": [
+  "Mathías Olivera WC2022.jpg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2,
+  "its text names another player": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mathías Olivera"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (32296097660).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (32636765156).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (32675169285).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (José Luis Rodríguez Bebanz).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7037-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7083-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7133-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7138-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7163-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7167-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7171-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7172-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7205-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mathías Olivera 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Math%C3%ADas_Olivera_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Math%C3%ADas_Olivera_2017.jpg/500px-Math%C3%ADas_Olivera_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 2077,
+    "h": 2689,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Math%C3%ADas_Olivera_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Agencia de Noticias ANDES",
+   "date": "2017-01-30 20:57",
+   "object": "Mathías Olivera 2017",
+   "desc": "ARGENTINA URUGUAY 7 MAV",
+   "cats": [
+    "Argentina U20 v Uruguay U20, 30 January 2017",
+    "Mathías Olivera"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathías Olivera"
+    ]
+   ],
+   "photoKey": "mathiasolivera2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathías Olivera\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2077 x 2689: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 15,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.144,
+     "sharp": 169,
+     "quality": null,
+     "lum": 91,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.442721426486969,
+     "y": 0.1124361902475357,
+     "w": 0.09990590810775757,
+     "h": 0.07722283899784088,
+     "conf": 0.8990611433982849
+    },
+    "crop": {
+     "x": 0.3606,
+     "y": 0.0495,
+     "s": 0.2379,
+     "side": 494,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "ARGENTINA URUGUAY 7 MAV (32239859450).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ARGENTINA_URUGUAY_7_MAV_(32239859450).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/ARGENTINA_URUGUAY_7_MAV_%2832239859450%29.jpg/500px-ARGENTINA_URUGUAY_7_MAV_%2832239859450%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 323,
+    "original": false
+   },
+   "original": {
+    "w": 5208,
+    "h": 3360,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/ARGENTINA_URUGUAY_7_MAV_%2832239859450%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Agencia de Noticias ANDES",
+   "date": "2017-01-30 20:57",
+   "object": "ARGENTINA URUGUAY 7 MAV (32239859450)",
+   "desc": "ARGENTINA URUGUAY 7 MAV",
+   "cats": [
+    "Argentina U20 v Uruguay U20, 30 January 2017",
+    "Mathías Olivera"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "argentinauruguay7mav32239859450",
+   "photoNumber": "32239859450",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5208 x 3360: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:28:34.493Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mathias olivera\" filetype:bitmap filew:>499"
+  ],
+  "found": 56,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "file name: another player's whole name": 1,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 34,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T07:00:12.462Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:42:26.550Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 9,
+  "removed": {
+   "his whole name is not in its file name": 9
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:38:16.173Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 21,
+  "removed": {
+   "already in his lists": 14,
+   "not a picture": 2,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 3,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:14:04.587Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q23679804 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T23:13:34.177Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:49:42.112Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Mathías Olivera 2017.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

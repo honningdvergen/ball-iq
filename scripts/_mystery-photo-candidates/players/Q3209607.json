@@ -1,0 +1,1000 @@
+{
+ "id": "Q3209607",
+ "name": "Ante Rebić",
+ "era": "stopped in 2015 or later",
+ "rank": 1289,
+ "category": "Ante Rebić",
+ "categoriesOnRecord": [
+  "Ante Rebić"
+ ],
+ "p18": [
+  "Ante Rebic playing for Beşiktaş - 2 (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 6,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ante Rebić"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "doubts": [
+  [
+   "Ante Rebic.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Radamel Falcao\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ante Rebic playing for Beşiktaş - 2 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_2_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_2_%28cropped%29.jpg/500px-Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 630,
+    "original": false
+   },
+   "original": {
+    "w": 1493,
+    "h": 1881,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2023-11-12 16:28:06",
+   "object": "Ante Rebic playing for Beşiktaş - 2 (cropped)",
+   "desc": "Ante Rebić, Croatian professional footballer.",
+   "cats": [
+    "Ante Rebić",
+    "Beşiktaş JK vs İstanbul Başakşehir FK, 12 November 2023"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebicplayingforbesiktas2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1493 x 1881: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.01,
+     "sharp": 2271,
+     "quality": null,
+     "lum": 108,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 192
+    },
+    "face": {
+     "x": 0.27965450286865234,
+     "y": 0.2257709801197052,
+     "w": 0.3843907117843628,
+     "h": 0.30507907271385193,
+     "conf": 0.900618851184845
+    },
+    "crop": {
+     "x": 0.0081,
+     "y": 0,
+     "s": 0.9152,
+     "side": 1366,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 88,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ante Rebić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebi%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ante_Rebi%C4%87.jpg/500px-Ante_Rebi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 896,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ante_Rebi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-21 14:55:28",
+   "object": "Ante Rebić",
+   "desc": "Это фиаско. Боль сборной Аргентины в фотографиях",
+   "cats": [
+    "2018 FIFA World Cup Match 23, Argentina v Croatia",
+    "Ante Rebić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "644 x 896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ante Rebić in 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebi%C4%87_in_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ante_Rebi%C4%87_in_2023.jpg/500px-Ante_Rebi%C4%87_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 606,
+    "original": false
+   },
+   "original": {
+    "w": 2100,
+    "h": 2546,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ante_Rebi%C4%87_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2023-10-06 12:29:33",
+   "object": "Ante Rebić in 2023",
+   "desc": "Ante Rebić in 2023",
+   "cats": [
+    "2023–24 Beşiktaş JK season",
+    "Ante Rebić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebicin2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2100 x 2546: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 17,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.168,
+     "sharp": 214,
+     "quality": null,
+     "lum": 181,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 49
+    },
+    "face": {
+     "x": 0.46676456928253174,
+     "y": 0.09426660090684891,
+     "w": 0.09882330894470215,
+     "h": 0.08153470605611801,
+     "conf": 0.8383458852767944
+    },
+    "crop": {
+     "x": 0.3841,
+     "y": 0.0278,
+     "s": 0.2353,
+     "side": 494,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 4
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ante Rebic playing for Beşiktaş (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_%28cropped%29.jpg/500px-Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 737,
+    "original": false
+   },
+   "original": {
+    "w": 1774,
+    "h": 2616,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2023-08-14 21:48:24",
+   "object": "Ante Rebic playing for Beşiktaş (cropped)",
+   "desc": "Ante Rebic playing for Beşiktaş, 2023",
+   "cats": [
+    "2023–24 Beşiktaş JK season",
+    "Ante Rebić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebicplayingforbesiktas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1774 x 2616: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.09,
+     "sharp": 655,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.39398834109306335,
+     "y": 0.08413819968700409,
+     "w": 0.13621452450752258,
+     "h": 0.09240050613880157,
+     "conf": 0.9272908568382263
+    },
+    "crop": {
+     "x": 0.2875,
+     "y": 0.0088,
+     "s": 0.3243,
+     "side": 575,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 2
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ante Rebić - 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebi%C4%87_-_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ante_Rebi%C4%87_-_2023.jpg/500px-Ante_Rebi%C4%87_-_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 351,
+    "original": false
+   },
+   "original": {
+    "w": 3746,
+    "h": 2626,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ante_Rebi%C4%87_-_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2023-11-12 15:28:53",
+   "object": "Ante Rebić - 2023",
+   "desc": "Ante Rebić, Croatian professional footballer.",
+   "cats": [
+    "Ante Rebić",
+    "Beşiktaş JK vs İstanbul Başakşehir FK, 12 November 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebic2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3746 x 2626: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.136,
+     "sharp": 34,
+     "quality": null,
+     "lum": 136,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 25
+    },
+    "face": {
+     "x": 0.48208701610565186,
+     "y": 0.23427167534828186,
+     "w": 0.04934680461883545,
+     "h": 0.07024523615837097,
+     "conf": 0.6334993243217468
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Zen-Aintr (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Aintr_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Zen-Aintr_%281%29.jpg/500px-Zen-Aintr_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 674,
+    "h": 1012,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Zen-Aintr_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2017-01-14 16:15:07",
+   "object": "Zen-Aintr (1)",
+   "desc": "Ante Rebic",
+   "cats": [
+    "Ante Rebić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "zenaintr1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "674 x 1012: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 131,
+     "quality": null,
+     "lum": 119,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.541053056716919,
+     "y": 0.07599745690822601,
+     "w": 0.13565278053283691,
+     "h": 0.09031185507774353,
+     "conf": 0.8524590730667114
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Ante Rebic playing for Beşiktaş - 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_1.jpg/500px-Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 609,
+    "original": false
+   },
+   "original": {
+    "w": 2991,
+    "h": 3642,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2023-11-12 16:11:44",
+   "object": "Ante Rebic playing for Beşiktaş - 1",
+   "desc": "Ante Rebić, Croatian professional footballer.",
+   "cats": [
+    "Ante Rebić",
+    "Beşiktaş JK vs İstanbul Başakşehir FK, 12 November 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebicplayingforbesiktas1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2991 x 3642: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": -15,
+     "eyes": 2,
+     "noseOffset": 0.718,
+     "sharp": 420,
+     "quality": null,
+     "lum": 126,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.34237343072891235,
+     "y": 0.16263486444950104,
+     "w": 0.14263096451759338,
+     "h": 0.11709336936473846,
+     "conf": 0.6663526296615601
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Ante Rebic playing for Beşiktaş.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F.jpg/500px-Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 2329,
+    "h": 3043,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2023-08-14 21:48:24",
+   "object": "Ante Rebic playing for Beşiktaş",
+   "desc": "Ante Rebic playing for Beşiktaş, 2023",
+   "cats": [
+    "2023–24 Beşiktaş JK season",
+    "Ante Rebić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebicplayingforbesiktas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2329 x 3043: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.091,
+     "sharp": 396,
+     "quality": null,
+     "lum": 65,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.414991557598114,
+     "y": 0.17087410390377045,
+     "w": 0.10665124654769897,
+     "h": 0.08164574205875397,
+     "conf": 0.9453876614570618
+    },
+    "crop": {
+     "x": 0.3332,
+     "y": 0.1043,
+     "s": 0.2539,
+     "side": 591,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 6
+   }
+  },
+  {
+   "order": 9,
+   "file": "Ante Rebić playing for Beşiktaş.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebi%C4%87_playing_for_Be%C5%9Fikta%C5%9F.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ante_Rebi%C4%87_playing_for_Be%C5%9Fikta%C5%9F.jpg/500px-Ante_Rebi%C4%87_playing_for_Be%C5%9Fikta%C5%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 343,
+    "original": false
+   },
+   "original": {
+    "w": 3196,
+    "h": 2191,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ante_Rebi%C4%87_playing_for_Be%C5%9Fikta%C5%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2023-08-14 21:39:58",
+   "object": "Ante Rebić playing for Beşiktaş",
+   "desc": "Ante Rebić playing for Beşiktaş",
+   "cats": [
+    "2023–24 Beşiktaş JK season",
+    "Ante Rebić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebicplayingforbesiktas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3196 x 2191: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.013,
+     "sharp": 109,
+     "quality": null,
+     "lum": 74,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.3695763051509857,
+     "y": 0.14872710406780243,
+     "w": 0.06198740005493164,
+     "h": 0.09038993716239929,
+     "conf": 0.834269642829895
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Milan - Monza 2022 allenamento Rebic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milan_-_Monza_2022_allenamento_Rebic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Milan_-_Monza_2022_allenamento_Rebic.jpg/500px-Milan_-_Monza_2022_allenamento_Rebic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 432,
+    "original": false
+   },
+   "original": {
+    "w": 1517,
+    "h": 1310,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Milan_-_Monza_2022_allenamento_Rebic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2022-10-22 17:20:48",
+   "object": "Milan - Monza 2022 allenamento Rebic",
+   "desc": "Ante Rebic durante l'allenamento prima della partita tra AC Milan e AC Monza a San Siro nella stagione 2022-23.",
+   "cats": [
+    "Ante Rebić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "milanmonza2022allenamentorebic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1517 x 1310: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.186,
+     "sharp": 6,
+     "quality": null,
+     "lum": 104,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.4632002115249634,
+     "y": 0.20271596312522888,
+     "w": 0.05784952640533447,
+     "h": 0.06694093346595764,
+     "conf": 0.8159090280532837
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Ante Rebić 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebi%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ante_Rebi%C4%87_2018.jpg/500px-Ante_Rebi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 743,
+    "original": false
+   },
+   "original": {
+    "w": 521,
+    "h": 774,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Ante_Rebi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-15 18:29:08",
+   "object": "Ante Rebić 2018",
+   "desc": "Уилл Смит, Гризманн, Модрич и кубок мира - в Москве прошёл финал ЧМ-2018",
+   "cats": [
+    "Ante Rebić",
+    "Final of the 2018 FIFA World Cup",
+    "Sportspeople from Croatia in 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebic2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "521 x 774: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -20,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.186,
+     "sharp": 506,
+     "quality": null,
+     "lum": 153,
+     "faceShare": 0.468,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 234
+    },
+    "face": {
+     "x": 0.20685093104839325,
+     "y": 0.16643480956554413,
+     "w": 0.46758365631103516,
+     "h": 0.3146458864212036,
+     "conf": 0.8669916391372681
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 521,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 3
+   }
+  },
+  {
+   "order": 12,
+   "file": "Ante Rebic playing for Beşiktaş - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_2.jpg/500px-Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ante_Rebic_playing_for_Be%C5%9Fikta%C5%9F_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Beşiktaş JK",
+   "date": "2023-11-12 16:28:06",
+   "object": "Ante Rebic playing for Beşiktaş - 2",
+   "desc": "Ante Rebić, Croatian professional footballer.",
+   "cats": [
+    "Ante Rebić",
+    "Beşiktaş JK vs İstanbul Başakşehir FK, 12 November 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ante Rebić"
+    ]
+   ],
+   "photoKey": "anterebicplayingforbesiktas2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ante Rebić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "6000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.012,
+     "sharp": 207,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.4217340052127838,
+     "y": 0.22504746913909912,
+     "w": 0.09107282757759094,
+     "h": 0.13680526614189148,
+     "conf": 0.9096715450286865
+    },
+    "crop": {
+     "x": 0.3575,
+     "y": 0.1137,
+     "s": 0.2168,
+     "side": 1301,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 5
+   }
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-04T16:22:34.406Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:19:30.109Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 12,
+  "pass": 6,
+  "clean": 4,
+  "best": "Ante Rebic playing for Beşiktaş - 2 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3209607 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T22:14:25.021Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:32:03.206Z"
+ }
+}

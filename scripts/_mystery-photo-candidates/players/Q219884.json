@@ -1,0 +1,468 @@
+{
+ "id": "Q219884",
+ "name": "Stefan Savić",
+ "era": "playing now",
+ "rank": 1789,
+ "category": "Stefan Savić",
+ "categoriesOnRecord": [
+  "Stefan Savić"
+ ],
+ "p18": [
+  "Ros-che 25.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan Savić"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (36).jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ros-che 25.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ros-che_25.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ros-che_25.jpg/500px-Ros-che_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 506,
+    "original": false
+   },
+   "original": {
+    "w": 636,
+    "h": 643,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ros-che_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "Taken on 13 October 2015, 14:31:08",
+   "object": "Ros-che 25",
+   "desc": "Stefan Savić",
+   "cats": [
+    "Number 15 on association football kits",
+    "Sportspeople from Montenegro in 2015",
+    "Stefan Savić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stefan Savić"
+    ]
+   ],
+   "photoKey": "rosche25",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "636 x 643: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.156,
+     "sharp": 1939,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.4040152132511139,
+     "y": 0.10294953733682632,
+     "w": 0.18033382296562195,
+     "h": 0.1782095730304718,
+     "conf": 0.9062185883522034
+    },
+    "crop": {
+     "x": 0.3086,
+     "y": 0,
+     "s": 0.4294,
+     "side": 273,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Spieler von Red Bull Juniors8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spieler_von_Red_Bull_Juniors8.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Spieler_von_Red_Bull_Juniors8.jpg/500px-Spieler_von_Red_Bull_Juniors8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 531,
+    "original": false
+   },
+   "original": {
+    "w": 1688,
+    "h": 1792,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Spieler_von_Red_Bull_Juniors8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Werner100359",
+   "date": "2011-07-02",
+   "object": "Spieler von Red Bull Juniors8",
+   "desc": "Spieler von Red Bull Juniors",
+   "cats": [
+    "Domenik Schierl in 2011",
+    "FC Red Bull Salzburg Tag der offenen Tür 2011",
+    "Felix Adjei in 2011",
+    "Pascal Scheucher",
+    "Red Bull Juniors",
+    "Simon Handle",
+    "Stefan Savic in 2011"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "spielervonredbulljuniors8",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1688 x 1792: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Chelsea 1 Atletico Madrid 1 (37983492575).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Atletico_Madrid_1_(37983492575).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chelsea_1_Atletico_Madrid_1_%2837983492575%29.jpg/500px-Chelsea_1_Atletico_Madrid_1_%2837983492575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Chelsea_1_Atletico_Madrid_1_%2837983492575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "Taken on 5 December 2017, 21:42",
+   "object": "Chelsea 1 Atletico Madrid 1 (37983492575)",
+   "desc": "5.12.17",
+   "cats": [
+    "Chelsea v Atletico Madrid, 5 December 2017",
+    "Number 4 on association football kits",
+    "Number 9 on association football kits",
+    "Photographs by Chelsea Debs in December 2017",
+    "Stefan Savić"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1atleticomadrid137983492575",
+   "photoNumber": "37983492575",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1000 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Stefan Savic.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Savic.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Stefan_Savic.JPG/500px-Stefan_Savic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 882,
+    "original": false
+   },
+   "original": {
+    "w": 875,
+    "h": 1543,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Stefan_Savic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Werner100359",
+   "date": "2011-08-06",
+   "object": "Stefan Savic",
+   "desc": "Player of FC Red Bull Juniors",
+   "cats": [
+    "2011–12 Austrian Cup - FC Red Bull Salzburg vs. SC Brunn am Gebirge",
+    "Stefan Savic in 2011"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "stefansavic",
+   "photoNumber": null,
+   "query": "stefan savic",
+   "passed": [
+    "found by a search of all of Commons for \"stefan savic\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "875 x 1543: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.182,
+     "sharp": 628,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 115
+    },
+    "face": {
+     "x": 0.30444270372390747,
+     "y": 0.12883740663528442,
+     "w": 0.22947269678115845,
+     "h": 0.1301153004169464,
+     "conf": 0.9319770336151123
+    },
+    "crop": {
+     "x": 0.1978,
+     "y": 0.0227,
+     "s": 0.5464,
+     "side": 478,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 21,
+    "rank": 3
+   }
+  },
+  {
+   "order": 5,
+   "file": "Warta Poznań 2023 Stefan Savić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Warta_Pozna%C5%84_2023_Stefan_Savi%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Warta_Pozna%C5%84_2023_Stefan_Savi%C4%87.jpg/500px-Warta_Pozna%C5%84_2023_Stefan_Savi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 974,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Warta_Pozna%C5%84_2023_Stefan_Savi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Klapi",
+   "date": "2023-07-18 18:26:47",
+   "object": "Warta Poznań 2023 Stefan Savić",
+   "desc": "Prezentacja drużyny oraz nowych strojów drużyny piłkarskiej Warta Poznań, lipiec 2023",
+   "cats": [
+    "2023 Warta Poznań team presentation",
+    "Stefan Savic in 2023"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "wartapoznan2023stefansavic",
+   "photoNumber": null,
+   "query": "stefan savic",
+   "passed": [
+    "found by a search of all of Commons for \"stefan savic\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "974 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.033,
+     "sharp": 1694,
+     "quality": null,
+     "lum": 110,
+     "faceShare": 0.432,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 216
+    },
+    "face": {
+     "x": 0.28896066546440125,
+     "y": 0.22436149418354034,
+     "w": 0.43207278847694397,
+     "h": 0.28057461977005005,
+     "conf": 0.901511013507843
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0049,
+     "s": 1,
+     "side": 974,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 71,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:47:08.858Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q219884 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:44:52.053Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stefan savic\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 16,
+   "file name: a joining word": 7,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 138,
+   "under 400 px, or very wide": 32
+  },
+  "added": 2,
+  "at": "2026-12-05T02:04:46.933Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T02:27:50.045Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 3,
+  "clean": 1,
+  "best": "Warta Poznań 2023 Stefan Savić.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:40.567Z"
+ }
+}

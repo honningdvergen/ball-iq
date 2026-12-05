@@ -1,0 +1,221 @@
+{
+ "id": "Q576702",
+ "name": "Takahiro Futagawa",
+ "era": "stopped in 2015 or later",
+ "rank": 1106,
+ "category": "Takahiro Futagawa",
+ "categoriesOnRecord": [
+  "Takahiro Futagawa"
+ ],
+ "p18": [
+  "Takahiro Futagawa.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Takahiro Futagawa"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Takashi Usami - Takahiro Futagawa.jpg",
+   "another player's whole name",
+   "takashi usami"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Takahiro Futagawa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Takahiro_Futagawa.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Takahiro_Futagawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 419,
+    "h": 847,
+    "original": true
+   },
+   "original": {
+    "w": 419,
+    "h": 847,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Takahiro_Futagawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2010-09-25 20:05",
+   "object": "Takahiro Futagawa",
+   "desc": "Takahiro Futagawa, cropped from Kawasaki Frontale vs Gamba Osaka_278",
+   "cats": [
+    "Kawasaki Frontale vs Gamba Osaka 25092010",
+    "Takahiro Futagawa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Takahiro Futagawa"
+    ]
+   ],
+   "photoKey": "takahirofutagawa",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "419 x 847: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Takahiro Futagawa - 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Takahiro_Futagawa_-_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Takahiro_Futagawa_-_2011.jpg/500px-Takahiro_Futagawa_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 1216,
+    "h": 1279,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Takahiro_Futagawa_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2011-07-10 19:01",
+   "object": "Takahiro Futagawa - 2011",
+   "desc": "Takahiro Futagawa from 2011.07.10 Omiya Ardija 2-3 Gamba Osaka_103",
+   "cats": [
+    "Omiya Ardija vs Gamba Osaka 10th July 2011",
+    "Takahiro Futagawa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Takahiro Futagawa"
+    ]
+   ],
+   "photoKey": "takahirofutagawa2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Takahiro Futagawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1216 x 1279: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.155,
+     "sharp": 54,
+     "quality": null,
+     "lum": 102,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.6796445250511169,
+     "y": 0.1057112067937851,
+     "w": 0.09005475044250488,
+     "h": 0.08565753698348999,
+     "conf": 0.9181658029556274
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:14:22.114Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:07:03.755Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q576702 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:01:56.870Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takahiro futagawa\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:14.328Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:02.760Z"
+ }
+}

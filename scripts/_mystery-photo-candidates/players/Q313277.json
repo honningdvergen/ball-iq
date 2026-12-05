@@ -1,0 +1,618 @@
+{
+ "id": "Q313277",
+ "name": "César Luis Menotti",
+ "era": "everyone else",
+ "rank": 1089,
+ "category": "César Luis Menotti",
+ "categoriesOnRecord": [
+  "César Luis Menotti"
+ ],
+ "p18": [
+  "César Luis Menotti in Recoleta.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 4,
+  "file name: a joining word": 13,
+  "file name: another player's last name": 10,
+  "art, by its name": 1,
+  "subcategory file with no date to check": 3,
+  "under 400 px, or very wide": 1,
+  "licence or author": 25,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "César Luis Menotti"
+   ],
+   "files": 41,
+   "skipped": []
+  },
+  {
+   "path": [
+    "César Luis Menotti",
+    "César Luis Menotti on El Gráfico covers"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 65,
+ "someoneElse": [
+  [
+   "1963 Rosario Central 1-River Plate 0 -3.png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "1963 Rosario Central 1-River Plate 0.png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Abrazo menotti y pele.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "César Luis Menotti y Natalio Gorin.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Duchini maradona menotti.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Menotti abrazo olguin.jpg",
+   "another player's last name",
+   "olguin"
+  ],
+  [
+   "Menotti fillol reunidos.jpg",
+   "another player's last name",
+   "fillol"
+  ],
+  [
+   "Menotti y Hernández.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y jugadores huracan en vestuario 1973.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y Juárez.JPG",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y maradona sudamericano 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y pele 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y pele encuentro 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y serrat en espana.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y valencia.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Passarella maradona menotti.jpg",
+   "another player's last name",
+   "passarella"
+  ],
+  [
+   "Passarella y menotti mundialito 1980.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Pena menotti bilardo.jpg",
+   "another player's last name",
+   "pena"
+  ],
+  [
+   "Rinaldi menotti tapia.jpg",
+   "another player's last name",
+   "rinaldi"
+  ],
+  [
+   "Rosario Central 1962.png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Rosario Central 1963.png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "El grafico 3054 menotti alonso.jpg",
+   "another player's last name",
+   "alonso"
+  ],
+  [
+   "Elgrafico 3048 luque menotti passarella.jpg",
+   "another player's last name",
+   "luque"
+  ],
+  [
+   "Elgrafico 3408 menotti victor hugo.jpg",
+   "another player's last name",
+   "victor"
+  ],
+  [
+   "Elgrafico 3537 menotti maradona.jpg",
+   "another player's last name",
+   "maradona"
+  ],
+  [
+   "Lorenzo y Menotti - El Gráfico 3010.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Menotti y Fillol -Selección argentina- - El Gráfico 3027.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "César Luis Menotti (Boca) - El Gráfico 2434.jpg",
+   "subcategory file with no date to check",
+   "no date"
+  ],
+  [
+   "César Luis Menotti (Racing) - El Gráfico 2320.jpg",
+   "subcategory file with no date to check",
+   "no date"
+  ],
+  [
+   "César Luis Menotti (Rosario Central) - El Gráfico 2240.jpg",
+   "subcategory file with no date to check",
+   "no date"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "César Luis Menotti in Recoleta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9sar_Luis_Menotti_in_Recoleta.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/C%C3%A9sar_Luis_Menotti_in_Recoleta.jpg/500px-C%C3%A9sar_Luis_Menotti_in_Recoleta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 5232,
+    "h": 6952,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/C%C3%A9sar_Luis_Menotti_in_Recoleta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "\"Photos: RICARDO ALFIERI (son), ANTONIO CARRERA/TAO (Madrid) and \"EL GRAFICO\" ARCHIVE\"",
+   "date": "1987",
+   "object": "César Luis Menotti in Recoleta",
+   "desc": "Menotti at midday in Recoleta.",
+   "cats": [
+    "1987 in Buenos Aires",
+    "1987 portrait photographs of men",
+    "Association football in Argentina in 1987",
+    "Association football in El Gráfico in 1987",
+    "César Luis Menotti",
+    "Events in Recoleta, Buenos Aires"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "César Luis Menotti"
+    ]
+   ],
+   "photoKey": "cesarluismenottiinrecoleta",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1987, after he was 15",
+    "5232 x 6952: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 1283,
+     "quality": null,
+     "lum": 49,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.4117642343044281,
+     "y": 0.10310997068881989,
+     "w": 0.2825224697589874,
+     "h": 0.21267692744731903,
+     "conf": 0.8409749865531921
+    },
+    "crop": {
+     "x": 0.1893,
+     "y": 0,
+     "s": 0.6727,
+     "side": 3519,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "César Luis Menotti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9sar_Luis_Menotti.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/C%C3%A9sar_Luis_Menotti.jpg/500px-C%C3%A9sar_Luis_Menotti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 852,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/C%C3%A9sar_Luis_Menotti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1983-10-17",
+   "object": "César Luis Menotti",
+   "desc": "César Luis Menotti, coach of FC Barcelona",
+   "cats": [
+    "1983 in association football in Europe",
+    "1983 photographs by Rob Bogaerts",
+    "César Luis Menotti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "César Luis Menotti"
+    ]
+   ],
+   "photoKey": "cesarluismenotti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"César Luis Menotti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1983, after he was 15",
+    "852 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.01,
+     "sharp": 2321,
+     "quality": null,
+     "lum": 81,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 143
+    },
+    "face": {
+     "x": 0.4270717203617096,
+     "y": 0.3058316111564636,
+     "w": 0.28653034567832947,
+     "h": 0.19079601764678955,
+     "conf": 0.9103053212165833
+    },
+    "crop": {
+     "x": 0.2296,
+     "y": 0.1503,
+     "s": 0.6822,
+     "side": 581,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 67,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "César Luis Menotti 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A9sar_Luis_Menotti_2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/C%C3%A9sar_Luis_Menotti_2009.jpg/500px-C%C3%A9sar_Luis_Menotti_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 520,
+    "h": 707,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/C%C3%A9sar_Luis_Menotti_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2009",
+   "object": "César Luis Menotti 2009",
+   "desc": "The Argentine footballer César Luis Menotti.",
+   "cats": [
+    "César Luis Menotti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "César Luis Menotti"
+    ]
+   ],
+   "photoKey": "cesarluismenotti2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"César Luis Menotti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "520 x 707: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.001,
+     "sharp": 621,
+     "quality": null,
+     "lum": 116,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 351
+    },
+    "face": {
+     "x": 0.1528381109237671,
+     "y": 0.2174454629421234,
+     "w": 0.7018634676933289,
+     "h": 0.5161011219024658,
+     "conf": 0.893976628780365
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Menotti César.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Menotti_C%C3%A9sar.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Menotti_C%C3%A9sar.JPG/500px-Menotti_C%C3%A9sar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 572,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Menotti_C%C3%A9sar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Revista El Gráfico",
+   "date": "1963-01-11",
+   "object": "Menotti César",
+   "desc": "César Menotti",
+   "cats": [
+    "César Luis Menotti on El Gráfico covers",
+    "El Gráfico, 1963"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "menotticesar",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1963, after he was 15",
+    "572 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.037,
+     "sharp": 41,
+     "quality": null,
+     "lum": 112,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.30497264862060547,
+     "y": 0.12554198503494263,
+     "w": 0.11310893297195435,
+     "h": 0.08089983463287354,
+     "conf": 0.6298515200614929
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Menotti gol a river.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Menotti_gol_a_river.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Menotti_gol_a_river.jpg/500px-Menotti_gol_a_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 326,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 521,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Menotti_gol_a_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Antonio Legarreta (1914–2003) [ 1 ] (credited)",
+   "date": "1963-09-01",
+   "object": "Menotti gol a river",
+   "desc": "César Menotti about to kick the ball and score the goal for the Rosario Central win over River Plate 1-0.",
+   "cats": [
+    "Association football matches in Argentina in 1963",
+    "César Luis Menotti",
+    "El Gráfico, 1963",
+    "Matches of River Plate in Primera División"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "menottigolariver",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1963, after he was 15",
+    "800 x 521: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:13:22.480Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q313277 filetype:bitmap filew:>499",
+  "found": 31,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "it depicts another player too": 3,
+   "licence or author": 4,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T22:00:39.796Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:17:00.633Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 2,
+  "clean": 1,
+  "best": "César Luis Menotti.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:30:56.531Z"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "id": "Q68064",
+ "name": "Antonio Cabrini",
+ "era": "everyone else",
+ "rank": 1806,
+ "category": "Antonio Cabrini",
+ "categoriesOnRecord": [
+  "Antonio Cabrini"
+ ],
+ "p18": [
+  "Cabrini sez.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "licence or author": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Cabrini"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Borghi vs Italy.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Antonio Cabrini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Cabrini.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Antonio_Cabrini.jpg/500px-Antonio_Cabrini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Antonio_Cabrini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Elena Torre",
+   "date": "2008-07-26",
+   "object": "Antonio Cabrini",
+   "desc": "Italian football player Antonio Cabrini",
+   "cats": [
+    "Antonio Cabrini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Cabrini"
+    ]
+   ],
+   "photoKey": "antoniocabrini",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Cabrini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:49:18.853Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:47:48.010Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q68064 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:47:52.112Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"antonio cabrini\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "licence or author": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:07:24.669Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:48.380Z"
+ }
+}

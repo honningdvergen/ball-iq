@@ -1,0 +1,860 @@
+{
+ "id": "Q152968",
+ "name": "Kevin Kurányi",
+ "era": "stopped in 2015 or later",
+ "rank": 1211,
+ "category": "Kevin Kurányi",
+ "categoriesOnRecord": [
+  "Kevin Kurányi"
+ ],
+ "p18": [
+  "Kevin Kuranyi 2016.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 1,
+  "licence or author": 3,
+  "under 400 px, or very wide": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Kurányi"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Schweinsteiger, Ernst und Kuranyi.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Sebastian Deisler (Confed-Cup 2005).JPG",
+   "another player's whole name",
+   "sebastian deisler"
+  ],
+  [
+   "Snajperinjo with Kevin Kuranyi.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kevin Kuranyi 2018.jpg",
+   "description: another player's last name",
+   "dennis"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kevin Kuranyi 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Kuranyi_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Kevin_Kuranyi_2016.jpg/500px-Kevin_Kuranyi_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 398,
+    "original": false
+   },
+   "original": {
+    "w": 1337,
+    "h": 1064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Kevin_Kuranyi_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2016-11-19",
+   "object": "Kevin Kuranyi 2016",
+   "desc": "Kevin Kurányi attending a game in Khimki, Russia between FC Dynamo Moscow and FC Zenit-2 St. Petersburg.",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "kevinkuranyi2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1337 x 1064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room below the chin",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.062,
+     "sharp": 1045,
+     "quality": null,
+     "lum": 153,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 255
+    },
+    "face": {
+     "x": 0.24462148547172546,
+     "y": 0.26922816038131714,
+     "w": 0.5097463130950928,
+     "h": 0.6404626965522766,
+     "conf": 0.8612425327301025
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Dinamo-Omonia (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Omonia_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Dinamo-Omonia_%281%29.jpg/500px-Dinamo-Omonia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 644,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 665,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Dinamo-Omonia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-08-23 00:11:27",
+   "object": "Dinamo-Omonia (1)",
+   "desc": "Kevin Kurányi",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "dinamoomonia1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "516 x 665: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.007,
+     "sharp": 628,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.42,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 183
+    },
+    "face": {
+     "x": 0.3064987063407898,
+     "y": 0.13283780217170715,
+     "w": 0.3669496774673462,
+     "h": 0.28492724895477295,
+     "conf": 0.8463212251663208
+    },
+    "crop": {
+     "x": 0.054,
+     "y": 0,
+     "s": 0.8737,
+     "side": 451,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Dinamo-Hapoel (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Hapoel_(12).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dinamo-Hapoel_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 422,
+    "h": 739,
+    "original": true
+   },
+   "original": {
+    "w": 422,
+    "h": 739,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dinamo-Hapoel_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-08-02 12:28:20",
+   "object": "Dinamo-Hapoel (12)",
+   "desc": "Kevin Kurányi 2014",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "dinamohapoel12",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "422 x 739: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Din-Krasn (16).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Din-Krasn_(16).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Din-Krasn_%2816%29.jpg/500px-Din-Krasn_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 543,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 579,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Din-Krasn_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-05-30 22:50:55",
+   "object": "Din-Krasn (16)",
+   "desc": "Kevin Kurányi",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "dinkrasn16",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "533 x 579: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.343,
+     "sharp": 156,
+     "quality": null,
+     "lum": 124,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.4572860300540924,
+     "y": 0.11617084592580795,
+     "w": 0.20285668969154358,
+     "h": 0.186766117811203,
+     "conf": 0.7295952439308167
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Din-Krasn (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Din-Krasn_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Din-Krasn_%286%29.jpg/500px-Din-Krasn_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 499,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Din-Krasn_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-05-30 22:53:08",
+   "object": "Din-Krasn (6)",
+   "desc": "Kevin Kurányi",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "dinkrasn6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "534 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 363,
+     "quality": null,
+     "lum": 121,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 122
+    },
+    "face": {
+     "x": 0.24385884404182434,
+     "y": 0.11115632206201553,
+     "w": 0.24473008513450623,
+     "h": 0.24522337317466736,
+     "conf": 0.9177358150482178
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Tor-Din (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tor-Din_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tor-Din_%285%29.jpg/500px-Tor-Din_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 499,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Tor-Din_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-05-11 18:11:50",
+   "object": "Tor-Din (5)",
+   "desc": "Kevin Kurányi",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "tordin5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "534 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Dinamo-Terek (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Terek_(10).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dinamo-Terek_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 481,
+    "h": 524,
+    "original": true
+   },
+   "original": {
+    "w": 481,
+    "h": 524,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dinamo-Terek_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-25 21:35:00",
+   "object": "Dinamo-Terek (10)",
+   "desc": "Kevin Kurányi",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "dinamoterek10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "481 x 524: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 8,
+   "file": "Dinamo-Rostov (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Rostov_(3).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Dinamo-Rostov_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 445,
+    "h": 533,
+    "original": true
+   },
+   "original": {
+    "w": 445,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Dinamo-Rostov_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатарина Лаут",
+   "date": "2014-08-09 17:18:20",
+   "object": "Dinamo-Rostov (3)",
+   "desc": "Kevin Kurányi 08.2014",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "dinamorostov3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "445 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 9,
+   "file": "Tor-Din (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tor-Din_(9).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tor-Din_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 418,
+    "h": 533,
+    "original": true
+   },
+   "original": {
+    "w": 418,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tor-Din_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-05-11 18:10:41",
+   "object": "Tor-Din (9)",
+   "desc": "Kevin Kurányi",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "tordin9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "418 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 10,
+   "file": "Dinamo-cska (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-cska_(5).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Dinamo-cska_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 412,
+    "h": 533,
+    "original": true
+   },
+   "original": {
+    "w": 412,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Dinamo-cska_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-15 16:53:06",
+   "object": "Dinamo-cska (5)",
+   "desc": "Kevin Kurányi",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "dinamocska5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "412 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 11,
+   "file": "KL 2018 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KL_2018_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/KL_2018_%285%29.jpg/500px-KL_2018_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 392,
+    "original": false
+   },
+   "original": {
+    "w": 885,
+    "h": 694,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/KL_2018_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-02-04 11:19:47",
+   "object": "KL 2018 (5)",
+   "desc": "Kevin Kurányi, Andrei Karyaka",
+   "cats": [
+    "Andrei Karyaka",
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "kl20185",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "885 x 694: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Din-Krasn (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Din-Krasn_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Din-Krasn_%287%29.jpg/500px-Din-Krasn_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 478,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 510,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Din-Krasn_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-05-30 22:53:20",
+   "object": "Din-Krasn (7)",
+   "desc": "Kevin Kurányi",
+   "cats": [
+    "Kevin Kurányi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Kurányi"
+    ]
+   ],
+   "photoKey": "dinkrasn7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Kurányi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "534 x 510: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-04T16:20:42.312Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:15:57.972Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 1,
+  "clean": 0,
+  "best": "Dinamo-Omonia (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q152968 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "licence or author": 1,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:10:39.851Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kevin kuranyi\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "outside his category: his whole name not in its file name or title": 2,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:25:43.314Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:40.907Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 24,
+  "removed": {
+   "already in his lists": 16,
+   "under 400 px, or very wide": 4,
+   "licence or author": 3,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:01:49.931Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:35.092Z"
+ }
+}

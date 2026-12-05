@@ -1,0 +1,165 @@
+{
+ "id": "Q467219",
+ "name": "Koki Mizuno",
+ "era": "playing now",
+ "rank": 857,
+ "category": "Koki Mizuno",
+ "categoriesOnRecord": [
+  "Koki Mizuno"
+ ],
+ "p18": [
+  "Koki Mizuno.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Koki Mizuno"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Koki Mizuno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koki_Mizuno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Koki_Mizuno.jpg/500px-Koki_Mizuno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 562,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Koki_Mizuno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alfonso Jimenez",
+   "date": "2009-08-08 15:05:18",
+   "object": "Koki Mizuno",
+   "desc": "en:Koki Mizuno of en:Celtic F.C.",
+   "cats": [
+    "Koki Mizuno"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Koki Mizuno"
+    ]
+   ],
+   "photoKey": "kokimizuno",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "534 x 562: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.123,
+     "sharp": 33,
+     "quality": null,
+     "lum": 108,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.4762239158153534,
+     "y": 0.08004297316074371,
+     "w": 0.10038968920707703,
+     "h": 0.09542238712310791,
+     "conf": 0.8523686528205872
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:02:57.809Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:18:29.810Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q467219 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:45:10.791Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"koki mizuno\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:01:14.203Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:58.301Z"
+ }
+}

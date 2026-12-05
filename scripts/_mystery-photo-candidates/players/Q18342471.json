@@ -1,0 +1,438 @@
+{
+ "id": "Q18342471",
+ "name": "Marius Wolf",
+ "era": "playing now",
+ "rank": 4295,
+ "category": "Marius Wolf",
+ "categoriesOnRecord": [
+  "Marius Wolf"
+ ],
+ "p18": [
+  "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–065.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marius Wolf"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marius Wolf 2698.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marius_Wolf_2698.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Marius_Wolf_2698.jpg/500px-Marius_Wolf_2698.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 475,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1424,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Marius_Wolf_2698.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Harald Bischoff",
+   "date": "2015-10-05",
+   "object": "Marius Wolf 2698",
+   "desc": "Marius Wolf, 2015",
+   "cats": [
+    "Marius Wolf"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marius Wolf"
+    ]
+   ],
+   "photoKey": "mariuswolf2698",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marius Wolf\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1500 x 1424: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.628,
+     "sharp": 1223,
+     "quality": null,
+     "lum": 113,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.26417168974876404,
+     "y": 0.24490265548229218,
+     "w": 0.24292680621147156,
+     "h": 0.2556470036506653,
+     "conf": 0.8735355138778687
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marius Wolf 6824.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marius_Wolf_6824.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Marius_Wolf_6824.jpg/500px-Marius_Wolf_6824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 476,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1427,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Marius_Wolf_6824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Haraldbischoff",
+   "date": "2015-10-05",
+   "object": "Marius Wolf 6824",
+   "desc": "Marius Wolf, 2015",
+   "cats": [
+    "Marius Wolf"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marius Wolf"
+    ]
+   ],
+   "photoKey": "mariuswolf6824",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marius Wolf\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1500 x 1427: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.317,
+     "sharp": 103,
+     "quality": null,
+     "lum": 130,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.3840525150299072,
+     "y": 0.15424306690692902,
+     "w": 0.17092978954315186,
+     "h": 0.17950676381587982,
+     "conf": 0.8844673037528992
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "PreMatchWolf (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PreMatchWolf_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/PreMatchWolf_%28cropped%29.jpg/500px-PreMatchWolf_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 398,
+    "original": false
+   },
+   "original": {
+    "w": 3628,
+    "h": 2891,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/PreMatchWolf_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Lukas Mengeler",
+   "date": "2021-09-19 07:29:13",
+   "object": "PreMatchWolf (cropped)",
+   "desc": "Marius Wolf, player of Borussia Dortmund (BVB), smiling ahead of a Bundesliga Match",
+   "cats": [
+    "Marius Wolf"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marius Wolf"
+    ]
+   ],
+   "photoKey": "prematchwolf",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marius Wolf\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3628 x 2891: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.469,
+     "sharp": 1110,
+     "quality": null,
+     "lum": 121,
+     "pitch": -13,
+     "faces": 1,
+     "facePx": 108
+    },
+    "face": {
+     "x": 0.2677682340145111,
+     "y": 0.15888644754886627,
+     "w": 0.21658873558044434,
+     "h": 0.27198082208633423,
+     "conf": 0.875424861907959
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "PreMatchWolf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PreMatchWolf.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/PreMatchWolf.jpg/500px-PreMatchWolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4480,
+    "h": 6720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/PreMatchWolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Lukas Mengeler",
+   "date": "2021-09-19 07:29:13",
+   "object": "PreMatchWolf",
+   "desc": "Marius Wolf, player of Borussia Dortmund (BVB), smiling ahead of a Bundesliga Match",
+   "cats": [
+    "Marius Wolf"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marius Wolf"
+    ]
+   ],
+   "photoKey": "prematchwolf",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marius Wolf\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4480 x 6720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.454,
+     "sharp": 676,
+     "quality": null,
+     "lum": 103,
+     "pitch": -16,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.3881490230560303,
+     "y": 0.22723549604415894,
+     "w": 0.16931700706481934,
+     "h": 0.11284741759300232,
+     "conf": 0.7357905507087708
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "WarmUpWolf.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:WarmUpWolf.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/WarmUpWolf.jpg/500px-WarmUpWolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4480,
+    "h": 6720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/WarmUpWolf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Lukas Mengeler",
+   "date": "2021-09-19 17:03:02",
+   "object": "WarmUpWolf",
+   "desc": "Marius Wolf, player of Borussia Dortmund (BVB), warming up ahead of a Bundesliga Match",
+   "cats": [
+    "Marius Wolf"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marius Wolf"
+    ]
+   ],
+   "photoKey": "warmupwolf",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marius Wolf\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4480 x 6720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -47,
+     "roll": -22,
+     "eyes": 2,
+     "noseOffset": 0.381,
+     "sharp": 93,
+     "quality": null,
+     "lum": 77,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.3592662215232849,
+     "y": 0.3249833285808563,
+     "w": 0.09188687801361084,
+     "h": 0.0612407922744751,
+     "conf": 0.6804604530334473
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:44:12.578Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:14:00.497Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marius wolf\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "a scene, by its name": 3,
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T06:12:46.276Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:23.953Z"
+ }
+}

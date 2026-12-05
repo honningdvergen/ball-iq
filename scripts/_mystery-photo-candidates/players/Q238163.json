@@ -1,0 +1,373 @@
+{
+ "id": "Q238163",
+ "name": "Goran Pandev",
+ "era": "stopped in 2015 or later",
+ "rank": 1216,
+ "category": "Goran Pandev",
+ "categoriesOnRecord": [
+  "Goran Pandev"
+ ],
+ "p18": [
+  "Goran Pandev.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "not a picture": 1,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Goran Pandev"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Mauro Zarate and Goran Pandev.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Goran Pandev'14-15.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Goran_Pandev%2714-15.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Goran_Pandev%2714-15.JPG/500px-Goran_Pandev%2714-15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 1804,
+    "h": 2396,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Goran_Pandev%2714-15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-09-16 22:16:55",
+   "object": "Goran Pandev'14-15",
+   "desc": "Goran Pandev",
+   "cats": [
+    "Goran Pandev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Goran Pandev"
+    ]
+   ],
+   "photoKey": "goranpandev1415",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Goran Pandev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1804 x 2396: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Pandev Lazio allenamento.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Pandev_Lazio_allenamento.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Pandev_Lazio_allenamento.JPG/500px-Pandev_Lazio_allenamento.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 581,
+    "original": false
+   },
+   "original": {
+    "w": 881,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pandev_Lazio_allenamento.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "andrew",
+   "date": "2007-11-11",
+   "object": "Pandev Lazio allenamento",
+   "desc": "Goran Pandev fotografato dopo un allenamento.",
+   "cats": [
+    "Goran Pandev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Goran Pandev"
+    ]
+   ],
+   "photoKey": "pandevlazioallenamento",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Goran Pandev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "881 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": 36,
+     "eyes": 2,
+     "noseOffset": 0.152,
+     "sharp": 2457,
+     "quality": null,
+     "lum": 72,
+     "faceShare": 0.42,
+     "pitch": 36,
+     "faces": 1,
+     "facePx": 126
+    },
+    "face": {
+     "x": 0.621399998664856,
+     "y": 0.2981534004211426,
+     "w": 0.2522655725479126,
+     "h": 0.21709871292114258,
+     "conf": 0.8968848586082458
+    },
+    "crop": {
+     "x": 0.3961,
+     "y": 0.1212,
+     "s": 0.6006,
+     "side": 529,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 33,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Goran Pandev - Eskişehirspor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goran_Pandev_-_Eski%C5%9Fehirspor.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Goran_Pandev_-_Eski%C5%9Fehirspor.jpg/500px-Goran_Pandev_-_Eski%C5%9Fehirspor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 528,
+    "h": 725,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Goran_Pandev_-_Eski%C5%9Fehirspor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Esesahmet",
+   "date": "2014-09-13 21:50:19",
+   "object": "Goran Pandev - Eskişehirspor",
+   "desc": "Pandev, Eskişehirspor maçının son anlarında Galatasaray formasını giydi.",
+   "cats": [
+    "Goran Pandev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Goran Pandev"
+    ]
+   ],
+   "photoKey": "goranpandeveskisehirspor",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Goran Pandev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "528 x 725: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Sportskiot centar na Goran Pandev (10.02.2019).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sportskiot_centar_na_Goran_Pandev_(10.02.2019).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sportskiot_centar_na_Goran_Pandev_%2810.02.2019%29.jpg/500px-Sportskiot_centar_na_Goran_Pandev_%2810.02.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 4496,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sportskiot_centar_na_Goran_Pandev_%2810.02.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Идеологист",
+   "date": "2019-02-10",
+   "object": "Sportskiot centar na Goran Pandev (10.02.2019)",
+   "desc": "Поглед од фудбалскиот терен кон фасадата на Спортскиот центар кој го гради струмичкиот калчолигаш Горан Пандев. Фотографијата е направена на контролен натпревар на ФК Академија Пандев со најтрофејниот македонски клуб Вардар, на кој домаќините славеа со 6:1. Натпреварот се одигра во две полувремиња од по 60 минути. За време на натпреварот центарот сè уште не беше довршен, но на публиката, која броеше околу 300 души, ѝ беше овозможено да ја следи играта од единствената трибина.",
+   "cats": [
+    "Association football venues in North Macedonia",
+    "Sports venues in Strumica"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "sportskiotcentarnagoranpandev10022019",
+   "photoNumber": null,
+   "query": "goran pandev",
+   "passed": [
+    "found by a search of all of Commons for \"goran pandev\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4496 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:21:04.268Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q238163 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "shown for another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:11:05.008Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"goran pandev\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 1,
+  "at": "2026-12-05T01:25:51.317Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T02:27:31.073Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Pandev Lazio allenamento.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:41.922Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 10,
+  "removed": {
+   "already in his lists": 5,
+   "not a picture": 1,
+   "shown for another player": 1,
+   "under 400 px, or very wide": 1,
+   "face: profile: not facing the camera": 1,
+   "face: more than one face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:02:06.185Z",
+  "sharpFloor": 300
+ }
+}

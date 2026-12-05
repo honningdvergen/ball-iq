@@ -1,0 +1,208 @@
+{
+ "id": "Q294718",
+ "name": "Roberto Donadoni",
+ "era": "everyone else",
+ "rank": 1561,
+ "category": "Roberto Donadoni",
+ "categoriesOnRecord": [
+  "Roberto Donadoni"
+ ],
+ "p18": [
+  "Roberto Donadoni - SSC Neapel (2) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 11,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roberto Donadoni"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Donadoni e Napolitano.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Roberto Donadoni, Mario Bortolazzi - SSC Neapel (2).jpg",
+   "another player's last name",
+   "mario"
+  ],
+  [
+   "Roberto Donadoni, Mario Bortolazzi - SSC Neapel.jpg",
+   "another player's last name",
+   "mario"
+  ]
+ ],
+ "doubts": [
+  [
+   "Roberto Donadoni - SSC Neapel (1).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (10).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (2) (cropped).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (2).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (3).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (4).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (5).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (6).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (7).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (8).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (9).jpg",
+   "description: another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:35:50.819Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:23:11.216Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q294718 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 11
+  },
+  "added": 0,
+  "at": "2026-12-04T22:30:07.134Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"roberto donadoni\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:45:29.464Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 12
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:26.421Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 14,
+   "dated outside his playing years ±1": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:09:53.950Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 11,
+  "removed": {
+   "dated outside his playing years ±1": 11
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:35:51.114Z"
+ }
+}

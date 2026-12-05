@@ -1,0 +1,396 @@
+{
+ "id": "Q18637343",
+ "name": "Emiliano Buendía",
+ "era": "playing now",
+ "rank": 3755,
+ "category": "Emiliano Buendía",
+ "categoriesOnRecord": [
+  "Emiliano Buendía"
+ ],
+ "p18": [
+  "Emilano Buendia April 2026 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emiliano Buendía"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "-2019-10-05 Carrow Road, Norwich city V Aston Villa (3).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Kenny Tete 2023.jpg",
+   "another player's whole name",
+   "kenny tete"
+  ],
+  [
+   "Manchester United v Aston Villa, 25 September 2021 (37).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 05 (Emiliano Buendía).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 05.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tom Cairney 2023.jpg",
+   "another player's whole name",
+   "tom cairney"
+  ]
+ ],
+ "doubts": [
+  [
+   "Emiliano Buendía 2022.jpg",
+   "description: another player's last name",
+   "mario"
+  ],
+  [
+   "Argentina - Colombia 2022 (90).jpg",
+   "depicts: description: another player's last name",
+   "mario"
+  ],
+  [
+   "Argentina - Colombia 2022 (92) (cropped).jpg",
+   "depicts: description: another player's last name",
+   "mario"
+  ],
+  [
+   "Argentina - Colombia 2022 (91).jpg",
+   "depicts: description: another player's last name",
+   "mario"
+  ],
+  [
+   "Argentina - Colombia 2022 (92).jpg",
+   "depicts: description: another player's last name",
+   "mario"
+  ],
+  [
+   "Argentina - Colombia 2022 (89).jpg",
+   "depicts: also in a category of another player (\"Lucas Martínez Quarta\")",
+   ""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emilano Buendia April 2026 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emilano_Buendia_April_2026_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Emilano_Buendia_April_2026_%28cropped%29.jpg/500px-Emilano_Buendia_April_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 718,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 765,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Emilano_Buendia_April_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "MintyGel",
+   "date": "2026-04-16 20:28:40",
+   "object": "Emilano Buendia April 2026 (cropped)",
+   "desc": "Emiliano Buendia celebrating scoring a goal for Aston Villa in April 2026",
+   "cats": [
+    "Aston Villa v Bologna, 16 April 2026",
+    "Emiliano Buendía"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emiliano Buendía"
+    ]
+   ],
+   "photoKey": "emilanobuendiaapril2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "533 x 765: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Emiliano Buendia 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emiliano_Buendia_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Emiliano_Buendia_2023.jpg/500px-Emiliano_Buendia_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 875,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 2100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Emiliano_Buendia_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kenny Rowland",
+   "date": "2023-07-26 21:37:29",
+   "object": "Emiliano Buendia 2023",
+   "desc": "Emiliano Buendia (Aston Villa FC) during the Premier League Summer Series match in Orlando, Florida on July 26, 2023",
+   "cats": [
+    "Emiliano Buendía",
+    "Fulham v Aston Villa, 26 July 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Buendía"
+    ]
+   ],
+   "photoKey": "emilianobuendia2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emiliano Buendía\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1200 x 2100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Emilano Buendia April 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emilano_Buendia_April_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Emilano_Buendia_April_2026.jpg/500px-Emilano_Buendia_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1326,
+    "h": 1768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Emilano_Buendia_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "MintyGel",
+   "date": "2026-04-16 20:28:40",
+   "object": "Emilano Buendia April 2026",
+   "desc": "Emiliano Buendia celebrating scoring a goal for Aston Villa in April 2026",
+   "cats": [
+    "Aston Villa v Bologna, 16 April 2026",
+    "Emiliano Buendía"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Buendía"
+    ]
+   ],
+   "photoKey": "emilanobuendiaapril2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emiliano Buendía\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1326 x 1768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -35,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.346,
+     "sharp": 220,
+     "quality": null,
+     "lum": 110,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.5974355340003967,
+     "y": 0.1880856305360794,
+     "w": 0.09474116563796997,
+     "h": 0.07103978097438812,
+     "conf": 0.8401916027069092
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:37:21.735Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:59:16.559Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"emiliano buendia\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T06:06:34.914Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:36:03.430Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 12,
+   "also in another person's category": 2,
+   "description: another player's last name": 4,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:37:17.906Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: crop: no room above the hair": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:27:33.609Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18637343 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "description: another player's last name": 4,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:28:23.650Z"
+ }
+}

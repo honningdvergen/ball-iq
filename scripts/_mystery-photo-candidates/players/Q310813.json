@@ -1,0 +1,455 @@
+{
+ "id": "Q310813",
+ "name": "Luciano Spalletti",
+ "era": "everyone else",
+ "rank": 1085,
+ "category": "Luciano Spalletti",
+ "categoriesOnRecord": [
+  "Luciano Spalletti"
+ ],
+ "p18": [
+  "Luciano Spalletti 2024.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 5,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luciano Spalletti"
+   ],
+   "files": 11,
+   "skipped": [
+    [
+     "Luciano Spalletti with people",
+     "other people (\"people\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Luciano Spalletti 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luciano_Spalletti_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Luciano_Spalletti_2024.jpg/500px-Luciano_Spalletti_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 1170,
+    "h": 1376,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Luciano_Spalletti_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Quirinale",
+   "date": "2024-05-14",
+   "object": "Luciano Spalletti 2024",
+   "desc": "Luciano Spalletti durante l’incontro tra il presidente Mattarella e le finaliste di Coppa Italia 2023-2024",
+   "cats": [
+    "Luciano Spalletti",
+    "Meeting between Mattarella and the finalist teams of the Italian football Cup Frecciarossa Atalanta - Juventus",
+    "Men with finger rings",
+    "Men with hands clasped"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Luciano Spalletti"
+    ]
+   ],
+   "photoKey": "lucianospalletti2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1170 x 1376: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.282,
+     "sharp": 1855,
+     "quality": null,
+     "lum": 104,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 196
+    },
+    "face": {
+     "x": 0.18413665890693665,
+     "y": 0.17946133017539978,
+     "w": 0.391882985830307,
+     "h": 0.33321627974510193,
+     "conf": 0.7818482518196106
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Luciano Spalletti 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luciano_Spalletti_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Luciano_Spalletti_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 470,
+    "h": 444,
+    "original": true
+   },
+   "original": {
+    "w": 470,
+    "h": 444,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Luciano_Spalletti_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Голубович Дмитрий",
+   "date": "2012-09-29",
+   "object": "Luciano Spalletti 2012",
+   "desc": "Luciano Spalletti coaching FC Zenit St. Petersburg.",
+   "cats": [
+    "Luciano Spalletti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luciano Spalletti"
+    ]
+   ],
+   "photoKey": "lucianospalletti2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luciano Spalletti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "470 x 444: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Luciano Spalletti Inter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luciano_Spalletti_Inter.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Luciano_Spalletti_Inter.jpg/500px-Luciano_Spalletti_Inter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 620,
+    "original": false
+   },
+   "original": {
+    "w": 539,
+    "h": 668,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Luciano_Spalletti_Inter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2018-07-21 19:54:50",
+   "object": "Luciano Spalletti Inter",
+   "desc": "21.07.2018. Италия, Пиза. Третий «Газпром» — тренировочный сбор: товарищеский матч «Интер» — «Зенит».",
+   "cats": [
+    "Luciano Spalletti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luciano Spalletti"
+    ]
+   ],
+   "photoKey": "lucianospallettiinter",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luciano Spalletti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "539 x 668: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.11,
+     "sharp": 1327,
+     "quality": null,
+     "lum": 119,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 193
+    },
+    "face": {
+     "x": 0.19437548518180847,
+     "y": 0.12488269060850143,
+     "w": 0.386737197637558,
+     "h": 0.31188690662384033,
+     "conf": 0.8722017407417297
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9208,
+     "side": 496,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 60,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Norway Italy - June 2025 A 44 (Luciano Spalletti).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_44_(Luciano_Spalletti).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Norway_Italy_-_June_2025_A_44_%28Luciano_Spalletti%29.jpg/500px-Norway_Italy_-_June_2025_A_44_%28Luciano_Spalletti%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 608,
+    "original": false
+   },
+   "original": {
+    "w": 1190,
+    "h": 1448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Norway_Italy_-_June_2025_A_44_%28Luciano_Spalletti%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-06-06 19:42:58",
+   "object": "Norway Italy - June 2025 A 44 (Luciano Spalletti)",
+   "desc": "Norway 3 - Italy 0. World Cup 2026 Qualifications",
+   "cats": [
+    "Association football dugouts",
+    "Luciano Spalletti",
+    "National anthems ceremonies",
+    "Norway vs Italy, 6 June 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luciano Spalletti"
+    ]
+   ],
+   "photoKey": "norwayitalyjune2025a44lucianospalletti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luciano Spalletti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1190 x 1448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room above the hair",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 950,
+     "quality": null,
+     "lum": 79,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 239
+    },
+    "face": {
+     "x": 0.3022676706314087,
+     "y": 0.14125566184520721,
+     "w": 0.47864240407943726,
+     "h": 0.3935251832008362,
+     "conf": 0.6625732779502869
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Luciano Spalletti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luciano_Spalletti.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Luciano_Spalletti.jpg/500px-Luciano_Spalletti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Luciano_Spalletti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Валерий Дудуш",
+   "date": "2011-10-20",
+   "object": "Luciano Spalletti",
+   "desc": "Coach Luciano spaletti of fc Zenit",
+   "cats": [
+    "2011-10-19 Shakhtar Donetsk vs Zenit Saint Petersburg",
+    "Luciano Spalletti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luciano Spalletti"
+    ]
+   ],
+   "photoKey": "lucianospalletti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luciano Spalletti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "700 x 465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -48,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.525,
+     "sharp": 292,
+     "quality": null,
+     "lum": 64,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.31393054127693176,
+     "y": 0.0982271134853363,
+     "w": 0.21064016222953796,
+     "h": 0.3171173334121704,
+     "conf": 0.8384643793106079
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:13:04.097Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:04:43.869Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Luciano Spalletti Inter.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q310813 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "licence or author": 1,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:00:17.754Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luciano spalletti\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 9,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:37.073Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:55.774Z"
+ }
+}

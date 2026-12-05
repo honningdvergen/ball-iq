@@ -1,0 +1,196 @@
+{
+ "id": "Q331991",
+ "name": "Takeshi Okada",
+ "era": "everyone else",
+ "rank": 463,
+ "category": "Takeshi Okada",
+ "categoriesOnRecord": [
+  "Takeshi Okada"
+ ],
+ "p18": [
+  "Takeshi Okada 20100525.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Takeshi Okada"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Toshiaki Endo and Takeshi Okada 20150811.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Flickr - tpower1978 - World Cup Qualifiers (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_tpower1978_-_World_Cup_Qualifiers_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Flickr_-_tpower1978_-_World_Cup_Qualifiers_%281%29.jpg/500px-Flickr_-_tpower1978_-_World_Cup_Qualifiers_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Flickr_-_tpower1978_-_World_Cup_Qualifiers_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tsutomu Takasu",
+   "date": "2009-06-07 01:24",
+   "object": "Flickr - tpower1978 - World Cup Qualifiers (1)",
+   "desc": "JUNE 6, 2009 - Football : Japan players celebrate qualifying for the 2010 FIFA World Cup in South Africa with head coach Takeshi Okada after winning the 2010 FIFA World Cup Asian Qualifiers Final round Group 1 match between Uzbekistan 0-1 Japan at Pakhtakor Stadium in Tashkent, Uzbekistan. (Photo by Tsutomu Takasu)",
+   "cats": [
+    "Japan national association football team",
+    "Takeshi Okada"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Takeshi Okada"
+    ]
+   ],
+   "photoKey": "flickrtpower1978worldcupqualifiers1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Takeshi Okada\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T17:38:28.660Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:53:17.053Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takeshi okada\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: a joining word": 1,
+   "not a picture": 1,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 4,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T19:06:23.691Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 9,
+  "removed": {
+   "not a picture": 1,
+   "already in his lists": 2,
+   "dated outside his playing years ±1": 6
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:17:48.892Z",
+  "sharpFloor": 300
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 0,
+  "listed": 0,
+  "removed": {},
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:50:33.105Z",
+  "none": "no reference photo of his face to match (none by name, or two that disagree with no Wikidata image to settle it)"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:55.153Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q331991 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "it depicts another player too": 1,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:24:45.416Z"
+ }
+}

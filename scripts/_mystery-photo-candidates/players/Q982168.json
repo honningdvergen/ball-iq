@@ -1,0 +1,334 @@
+{
+ "id": "Q982168",
+ "name": "Yuhei Tokunaga",
+ "era": "stopped in 2015 or later",
+ "rank": 702,
+ "category": "Yuhei Tokunaga",
+ "categoriesOnRecord": [
+  "Yuhei Tokunaga"
+ ],
+ "p18": [
+  "Yuhei Tokunaga.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuhei Tokunaga"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yuhei Tokunaga.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuhei_Tokunaga.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Yuhei_Tokunaga.jpg/500px-Yuhei_Tokunaga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1099,
+    "original": false
+   },
+   "original": {
+    "w": 569,
+    "h": 1251,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Yuhei_Tokunaga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-03-20 19:29",
+   "object": "Yuhei Tokunaga",
+   "desc": "Yuhei Tokunaga cropped from 0-0",
+   "cats": [
+    "2010 in J.League",
+    "Yuhei Tokunaga"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yuhei Tokunaga"
+    ]
+   ],
+   "photoKey": "yuheitokunaga",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "569 x 1251: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.278,
+     "sharp": 55,
+     "quality": null,
+     "lum": 101,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.537158191204071,
+     "y": 0.0680854544043541,
+     "w": 0.1855379343032837,
+     "h": 0.0843740776181221,
+     "conf": 0.9113941192626953
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Yuhei Tokunaga - running.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yuhei_Tokunaga_-_running.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Yuhei_Tokunaga_-_running.jpg/500px-Yuhei_Tokunaga_-_running.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 760,
+    "h": 893,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Yuhei_Tokunaga_-_running.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-03-20 19:41",
+   "object": "Yuhei Tokunaga - running",
+   "desc": "0-0",
+   "cats": [
+    "Yuhei Tokunaga"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yuhei Tokunaga"
+    ]
+   ],
+   "photoKey": "yuheitokunagarunning",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yuhei Tokunaga\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "760 x 893: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.359,
+     "sharp": 73,
+     "quality": null,
+     "lum": 115,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.5322861075401306,
+     "y": 0.08101826161146164,
+     "w": 0.11821895837783813,
+     "h": 0.10069187730550766,
+     "conf": 0.9309108257293701
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Japan U-23 players at Wembley, 2012 Summer Olympics semi-final.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_U-23_players_at_Wembley,_2012_Summer_Olympics_semi-final.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Japan_U-23_players_at_Wembley%2C_2012_Summer_Olympics_semi-final.jpg/500px-Japan_U-23_players_at_Wembley%2C_2012_Summer_Olympics_semi-final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Japan_U-23_players_at_Wembley%2C_2012_Summer_Olympics_semi-final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Steve Fair",
+   "date": "2012-08-07 18:01:25",
+   "object": "Japan U-23 players at Wembley, 2012 Summer Olympics semi-final",
+   "desc": "Olympics 2012 Football Semi-Final. Mexico vs. Japan at Wembley",
+   "cats": [
+    "2012 Summer Olympics sportspeople from Japan",
+    "Association football matches at Wembley Stadium",
+    "Men's association football matches at the 2012 Summer Olympics",
+    "Players of Japan national association football team",
+    "Yuhei Tokunaga"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "japanu23playersatwembley2012summerolympicssemifinal",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T17:40:49.152Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yuhei tokunaga\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T19:10:51.284Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 2,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:20:23.415Z",
+  "sharpFloor": 300
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 2,
+  "listed": 5,
+  "removed": {
+   "already in his lists": 2,
+   "under 400 px, or very wide": 1,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:53:07.966Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:41:11.440Z"
+ },
+ "doubts": [
+  [
+   "Dogeza (6042539500).jpg",
+   "depicts: also in a category of another player (\"Masato Morishige\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q982168 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:32:07.460Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:53:05.470Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

@@ -1,0 +1,445 @@
+{
+ "id": "Q312183",
+ "name": "Mamadou Sakho",
+ "era": "stopped in 2015 or later",
+ "rank": 1540,
+ "category": "Mamadou Sakho",
+ "categoriesOnRecord": [
+  "Mamadou Sakho"
+ ],
+ "p18": [
+  "Mamadou Sakho 2014.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mamadou Sakho"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "A Cissokho, K Jones, M Sakho 2014.jpg",
+   "another player's last name",
+   "cissokho"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mamadou Sakho 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mamadou_Sakho_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Mamadou_Sakho_2014.jpg/500px-Mamadou_Sakho_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 863,
+    "original": false
+   },
+   "original": {
+    "w": 1511,
+    "h": 2609,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Mamadou_Sakho_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2014-03-22 16:50",
+   "object": "Mamadou Sakho 2014",
+   "desc": "Mamadou Sakho playing for Liverpool against Cardiff City in 2014.",
+   "cats": [
+    "Cardiff City v Liverpool, 22 March 2014",
+    "Mamadou Sakho"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mamadou Sakho"
+    ]
+   ],
+   "photoKey": "mamadousakho2014",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1511 x 2609: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.189,
+     "sharp": 89,
+     "quality": null,
+     "lum": 87,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.348905473947525,
+     "y": 0.10977791249752045,
+     "w": 0.12816369533538818,
+     "h": 0.07427066564559937,
+     "conf": 0.7913645505905151
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Mamadou Sakho.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mamadou_Sakho.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Mamadou_Sakho.jpg/500px-Mamadou_Sakho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2832,
+    "h": 4256,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mamadou_Sakho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nicolas Richoffer",
+   "date": "2009-10-21 19:59:31",
+   "object": "Mamadou Sakho",
+   "desc": "Mamadou Sakho, le 21 octobre 2009 à Paris.",
+   "cats": [
+    "Mamadou Sakho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mamadou Sakho"
+    ]
+   ],
+   "photoKey": "mamadousakho",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mamadou Sakho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2832 x 4256: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -9,
+     "roll": -18,
+     "eyes": 2,
+     "noseOffset": 0.091,
+     "sharp": 1390,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.519,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 259
+    },
+    "face": {
+     "x": 0.13856908679008484,
+     "y": 0.18991218507289886,
+     "w": 0.5188623666763306,
+     "h": 0.34549468755722046,
+     "conf": 0.8303880095481873
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2832,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 84,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Mamadou Sakho, PSG.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mamadou_Sakho,_PSG.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mamadou_Sakho%2C_PSG.JPG/500px-Mamadou_Sakho%2C_PSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 723,
+    "original": false
+   },
+   "original": {
+    "w": 1993,
+    "h": 2880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mamadou_Sakho%2C_PSG.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Liondartois",
+   "date": "2013-01-07 00:02:04",
+   "object": "Mamadou Sakho, PSG",
+   "desc": "Mamadou Sakho, PSG",
+   "cats": [
+    "Association football players giving autographs",
+    "Mamadou Sakho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mamadou Sakho"
+    ]
+   ],
+   "photoKey": "mamadousakhopsg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mamadou Sakho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1993 x 2880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.256,
+     "sharp": 1102,
+     "quality": null,
+     "lum": 96,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 113
+    },
+    "face": {
+     "x": 0.5876396298408508,
+     "y": 0.16507522761821747,
+     "w": 0.22670745849609375,
+     "h": 0.15678484737873077,
+     "conf": 0.8045285940170288
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "MamadouSakho.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MamadouSakho.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/MamadouSakho.jpg/500px-MamadouSakho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/MamadouSakho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "psgmag.net",
+   "date": "2009-01-02",
+   "object": "MamadouSakho",
+   "desc": "Football player Mamadou Sakho.",
+   "cats": [
+    "Camp des Loges (Training ground)",
+    "Mamadou Sakho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mamadou Sakho"
+    ]
+   ],
+   "photoKey": "mamadousakho",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mamadou Sakho\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Sakho.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sakho.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Sakho.JPG/500px-Sakho.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 561,
+    "original": false
+   },
+   "original": {
+    "w": 808,
+    "h": 906,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Sakho.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Shory",
+   "date": "2013-03-22",
+   "object": "Sakho",
+   "desc": "Sakho avec la France face à la Georgie, le 22 mars 2013",
+   "cats": [
+    "Mamadou Sakho"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sakho",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "808 x 906: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 10,
+     "quality": null,
+     "lum": 113,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.4844083786010742,
+     "y": 0.15408170223236084,
+     "w": 0.08201217651367188,
+     "h": 0.0731012374162674,
+     "conf": 0.6795127391815186
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:34:14.742Z",
+ "doubts": [
+  [
+   "Manchester United v Crystal Palace, 30 September 2017 (23).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q312183 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 3,
+   "description: another player's last name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:28:31.998Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:28:58.201Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 1,
+  "best": "Mamadou Sakho.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:19.636Z"
+ }
+}

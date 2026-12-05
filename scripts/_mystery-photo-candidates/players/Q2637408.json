@@ -1,0 +1,253 @@
+{
+ "id": "Q2637408",
+ "name": "Bartosz Salamon",
+ "era": "playing now",
+ "rank": 4565,
+ "category": "Bartosz Salamon",
+ "categoriesOnRecord": [
+  "Bartosz Salamon"
+ ],
+ "p18": [
+  "Bartosz Salamon01.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bartosz Salamon"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Felipe Dal Bello, Bartosz Salamon e Filippo Costa.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Bartosz Salamon01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bartosz_Salamon01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Bartosz_Salamon01.jpg/500px-Bartosz_Salamon01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 705,
+    "h": 969,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bartosz_Salamon01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-10-28 12:40:23",
+   "object": "Bartosz Salamon01",
+   "desc": "Bartosz Salamon giocatore della Spal",
+   "cats": [
+    "Bartosz Salamon"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Bartosz Salamon"
+    ]
+   ],
+   "photoKey": "bartoszsalamon01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "705 x 969: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.031,
+     "sharp": 1213,
+     "quality": null,
+     "lum": 95,
+     "faceShare": 0.598,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 299
+    },
+    "face": {
+     "x": 0.27838942408561707,
+     "y": 0.18776437640190125,
+     "w": 0.5982860326766968,
+     "h": 0.43548837304115295,
+     "conf": 0.7133826613426208
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 705,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 81,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Bartosz Salamon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bartosz_Salamon.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bartosz_Salamon.jpg/500px-Bartosz_Salamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bartosz_Salamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-09-06 09:53:22",
+   "object": "Bartosz Salamon",
+   "desc": "Bartosz Salamon, giocatore della Spal",
+   "cats": [
+    "Bartosz Salamon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bartosz Salamon"
+    ]
+   ],
+   "photoKey": "bartoszsalamon",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bartosz Salamon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.1,
+     "sharp": 46,
+     "quality": null,
+     "lum": 111,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.5378456115722656,
+     "y": 0.39543652534484863,
+     "w": 0.10227668285369873,
+     "h": 0.13637453317642212,
+     "conf": 0.7718198299407959
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:29:56.427Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:26:47.462Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Bartosz Salamon01.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"bartosz salamon\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:01:29.622Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:42:31.821Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2637408 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T23:14:21.302Z"
+ }
+}

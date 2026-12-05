@@ -1,0 +1,380 @@
+{
+ "id": "Q63180",
+ "name": "Kamil Glik",
+ "era": "playing now",
+ "rank": 1063,
+ "category": "Kamil Glik",
+ "categoriesOnRecord": [
+  "Kamil Glik"
+ ],
+ "p18": [
+  "Kamil Glik 2018.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kamil Glik"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Poland vs Colombia 2018 World Cup 22 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tosun's Back in match situation (2017).jpg",
+   "another player's last name",
+   "tosun"
+  ],
+  [
+   "Украина - Польша 0-1. 21 июня 2016 года — 692374 (Arkadiusz Milik).jpg",
+   "another player's whole name",
+   "arkadiusz milik"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kamil Glik 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kamil_Glik_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kamil_Glik_2018.jpg/500px-Kamil_Glik_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 761,
+    "original": false
+   },
+   "original": {
+    "w": 560,
+    "h": 852,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kamil_Glik_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-28",
+   "object": "Kamil Glik 2018",
+   "desc": "Polish footballer Kamil Glik on 28 June 2018, during the 2018 FIFA World Cup group stage match between Poland and Japan.",
+   "cats": [
+    "2018 FIFA World Cup Match 47, Japan v Poland",
+    "Kamil Glik"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kamil Glik"
+    ]
+   ],
+   "photoKey": "kamilglik2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "560 x 852: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 37,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.401,
+     "sharp": 178,
+     "quality": null,
+     "lum": 135,
+     "pitch": -20,
+     "faces": 1,
+     "facePx": 104
+    },
+    "face": {
+     "x": 0.5618283748626709,
+     "y": 0.10154927521944046,
+     "w": 0.2089632749557495,
+     "h": 0.13727521896362305,
+     "conf": 0.8431424498558044
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Torino-Zenit (17).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Torino-Zenit_(17).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Torino-Zenit_%2817%29.jpg/500px-Torino-Zenit_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 601,
+    "original": false
+   },
+   "original": {
+    "w": 779,
+    "h": 936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Torino-Zenit_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-03-20 00:47:52",
+   "object": "Torino-Zenit (17)",
+   "desc": "20.03.15. Италия, Турин, «Стадио Олимпико». Лига Европы УЕФА, 1/8 финала, «Торино» — «Зенит». Kamil Glik",
+   "cats": [
+    "Kamil Glik"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kamil Glik"
+    ]
+   ],
+   "photoKey": "torinozenit17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kamil Glik\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "779 x 936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Zenit-Torino (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Torino_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Zenit-Torino_%289%29.jpg/500px-Zenit-Torino_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1007,
+    "original": false
+   },
+   "original": {
+    "w": 503,
+    "h": 1013,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Zenit-Torino_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-03-12 20:04:05",
+   "object": "Zenit-Torino (9)",
+   "desc": "Kamil Glik",
+   "cats": [
+    "Kamil Glik"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kamil Glik"
+    ]
+   ],
+   "photoKey": "zenittorino9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kamil Glik\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "503 x 1013: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -44,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.4,
+     "sharp": 202,
+     "quality": null,
+     "lum": 92,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.02536565065383911,
+     "y": 0.05411041900515556,
+     "w": 0.20450276136398315,
+     "h": 0.10152833163738251,
+     "conf": 0.8523961901664734
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "CSKA-Monaco (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Monaco_(3).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/CSKA-Monaco_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 440,
+    "h": 686,
+    "original": true
+   },
+   "original": {
+    "w": 440,
+    "h": 686,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/CSKA-Monaco_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-10-19 19:33:39",
+   "object": "CSKA-Monaco (3)",
+   "desc": "Kamil Glik",
+   "cats": [
+    "Kamil Glik"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kamil Glik"
+    ]
+   ],
+   "photoKey": "cskamonaco3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kamil Glik\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "440 x 686: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:11:54.090Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:02:01.792Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q63180 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:58:26.911Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kamil glik\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:14:31.065Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:30:47.401Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "not a picture": 1,
+   "already in his lists": 8,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 8
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:55:55.857Z",
+  "sharpFloor": 600
+ }
+}

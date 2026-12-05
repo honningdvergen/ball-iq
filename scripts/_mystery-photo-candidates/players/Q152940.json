@@ -1,0 +1,317 @@
+{
+ "id": "Q152940",
+ "name": "Marcell Jansen",
+ "era": "stopped in 2015 or later",
+ "rank": 1210,
+ "category": "Marcell Jansen",
+ "categoriesOnRecord": [
+  "Marcell Jansen"
+ ],
+ "p18": [
+  "Jansen.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "a relative": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcell Jansen"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Lahm Kroos Schweinsteiger Jansen 2010.jpg",
+   "another player's last name",
+   "lahm"
+  ],
+  [
+   "Messi Podolski Boateng bench 2010.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Schweinsteiger Jansen 2010.jpg",
+   "another player's last name",
+   "schweinsteiger"
+  ]
+ ],
+ "doubts": [
+  [
+   "Iriskater1.jpg",
+   "a relative",
+   "\"kinder\""
+  ],
+  [
+   "Team Hamburg - Tag der Legenden 2016 03.jpg",
+   "its text names another player",
+   "\"mladen petric\""
+  ],
+  [
+   "Team Hamburg - Tag der Legenden 2016 04.jpg",
+   "its text names another player",
+   "\"mladen petric\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jansen.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Jansen.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Jansen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 493,
+    "h": 724,
+    "original": true
+   },
+   "original": {
+    "w": 493,
+    "h": 724,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Jansen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "The original uploader was Gk4ewa at German Wikipedia . Later versions were uploaded by Nyks at de.wikipedia .",
+   "date": "26 September 2005 (original upload date)",
+   "object": "Jansen",
+   "desc": "Marcell Jansen",
+   "cats": [
+    "Marcell Jansen"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcell Jansen"
+    ]
+   ],
+   "photoKey": "jansen",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "493 x 724: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Marcell Jansen 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcell_Jansen_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Marcell_Jansen_2016.jpg/500px-Marcell_Jansen_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 802,
+    "original": false
+   },
+   "original": {
+    "w": 736,
+    "h": 1180,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Marcell_Jansen_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Frank Schwichtenberg",
+   "date": "2016-09-04 14:27:39",
+   "object": "Marcell Jansen 2016",
+   "desc": "Marcell Jansen als Spieler vom Team Hamburg beim Tag der Legenden 2016",
+   "cats": [
+    "Marcell Jansen",
+    "Tag der Legenden 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcell Jansen"
+    ]
+   ],
+   "photoKey": "marcelljansen2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcell Jansen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "736 x 1180: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.096,
+     "sharp": 483,
+     "quality": null,
+     "lum": 153,
+     "faceShare": 0.443,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 221
+    },
+    "face": {
+     "x": 0.3543568551540375,
+     "y": 0.17008757591247559,
+     "w": 0.44277194142341614,
+     "h": 0.2760486900806427,
+     "conf": 0.9076443314552307
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 736,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Marcell Jansen 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcell_Jansen_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Marcell_Jansen_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 455,
+    "h": 701,
+    "original": true
+   },
+   "original": {
+    "w": 455,
+    "h": 701,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Marcell_Jansen_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat (flickr: kaddyyy)",
+   "date": "2013-07-25 11:37:20",
+   "object": "Marcell Jansen 2013",
+   "desc": "Marcell Jansen beim HSV-Training am 25. Juli 2013.",
+   "cats": [
+    "Association football players in 2013",
+    "July 2013 in Hamburg",
+    "Marcell Jansen",
+    "Sportspeople from Germany in 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcell Jansen"
+    ]
+   ],
+   "photoKey": "marcelljansen2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcell Jansen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "455 x 701: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:20:38.270Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:15:43.852Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Marcell Jansen 2016.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q152940 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:10:32.973Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:35.762Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:33.405Z"
+ }
+}

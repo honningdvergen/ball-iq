@@ -1,0 +1,483 @@
+{
+ "id": "Q214124",
+ "name": "Kim Källström",
+ "era": "stopped in 2015 or later",
+ "rank": 1650,
+ "category": "Kim Källström",
+ "categoriesOnRecord": [
+  "Kim Källström"
+ ],
+ "p18": [
+  "Kim Källström 2012.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 9,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kim Källström"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "FIFA World Cup-qualification 2014 - Austria vs Sweden 2013-06-07 (003).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Goteborg Gamla Ullevi SWE-ICE 21 Zlatan Ibrahimovic Kim Kallstrom.jpg",
+   "another player's whole name",
+   "zlatan ibrahimovic"
+  ],
+  [
+   "Kallstrom vs Cristiano.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kim Källström and Philippe Mexès Sweden-France Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kim Kallstrom 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Kallstrom_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Kim_Kallstrom_2010.jpg/500px-Kim_Kallstrom_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1027,
+    "original": false
+   },
+   "original": {
+    "w": 1440,
+    "h": 2957,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Kim_Kallstrom_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2010-07-31 15:28:09",
+   "object": "Kim Kallstrom 2010",
+   "desc": "Swedish football player Kim Källström, while playing for Olympique lyonnais",
+   "cats": [
+    "Kim Källström"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kim Källström"
+    ]
+   ],
+   "photoKey": "kimkallstrom2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kim Källström\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1440 x 2957: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.11,
+     "sharp": 101,
+     "quality": null,
+     "lum": 140,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 83
+    },
+    "face": {
+     "x": 0.39749330282211304,
+     "y": 0.09288093447685242,
+     "w": 0.16678345203399658,
+     "h": 0.08119089901447296,
+     "conf": 0.8653905391693115
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Kim Källström 2016-08-15 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_K%C3%A4llstr%C3%B6m_2016-08-15_001.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kim_K%C3%A4llstr%C3%B6m_2016-08-15_001.jpg/500px-Kim_K%C3%A4llstr%C3%B6m_2016-08-15_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 1400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Kim_K%C3%A4llstr%C3%B6m_2016-08-15_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Louise Wiker",
+   "date": "2016-08-15 09:31:57",
+   "object": "Kim Källström 2016-08-15 001",
+   "desc": "Swedish football player Kim Källström.",
+   "cats": [
+    "Kim Källström"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kim Källström"
+    ]
+   ],
+   "photoKey": "kimkallstrom20160815001",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kim Källström\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1000 x 1400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.037,
+     "sharp": 2063,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.40335017442703247,
+     "y": 0.1487017720937729,
+     "w": 0.21408021450042725,
+     "h": 0.1528853327035904,
+     "conf": 0.8836303949356079
+    },
+    "crop": {
+     "x": 0.2459,
+     "y": 0.024,
+     "s": 0.5097,
+     "side": 510,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kim Källström 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_K%C3%A4llstr%C3%B6m_2010.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kim_K%C3%A4llstr%C3%B6m_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 436,
+    "h": 772,
+    "original": true
+   },
+   "original": {
+    "w": 436,
+    "h": 772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kim_K%C3%A4llstr%C3%B6m_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kullez",
+   "date": "2010-09-07",
+   "object": "Kim Källström 2010",
+   "desc": "Kim Källström (Sweden) before the UEFA Euro 2012 qualifying match against San Marino on September 7, 2010",
+   "cats": [
+    "Kim Källström"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kim Källström"
+    ]
+   ],
+   "photoKey": "kimkallstrom2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kim Källström\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "436 x 772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ким Чельстрем (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%BC_%D0%A7%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D1%80%D0%B5%D0%BC_(3).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%D0%9A%D0%B8%D0%BC_%D0%A7%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D1%80%D0%B5%D0%BC_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 401,
+    "h": 509,
+    "original": true
+   },
+   "original": {
+    "w": 401,
+    "h": 509,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%D0%9A%D0%B8%D0%BC_%D0%A7%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D1%80%D0%B5%D0%BC_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2012-10-04 00:09:53",
+   "object": "Ким Чельстрем (3)",
+   "desc": "Kim Källström",
+   "cats": [
+    "Kim Källström"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kim Källström"
+    ]
+   ],
+   "photoKey": "3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kim Källström\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "401 x 509: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 5,
+   "file": "FCSM-Zenit (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FCSM-Zenit_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/FCSM-Zenit_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 470,
+    "h": 543,
+    "original": true
+   },
+   "original": {
+    "w": 470,
+    "h": 543,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/FCSM-Zenit_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2015-05-04 00:37:02",
+   "object": "FCSM-Zenit (1)",
+   "desc": "Kim Källström",
+   "cats": [
+    "Kim Källström"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kim Källström"
+    ]
+   ],
+   "photoKey": "fcsmzenit1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kim Källström\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "470 x 543: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Loco-Spartak (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Spartak_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Loco-Spartak_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 409,
+    "h": 478,
+    "original": true
+   },
+   "original": {
+    "w": 409,
+    "h": 478,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Loco-Spartak_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2014-12-03 23:41:23",
+   "object": "Loco-Spartak (1)",
+   "desc": "Kim Källström",
+   "cats": [
+    "Kim Källström"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kim Källström"
+    ]
+   ],
+   "photoKey": "locospartak1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kim Källström\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "409 x 478: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:39:19.092Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:31:40.730Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Kim Källström 2016-08-15 001.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q214124 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 3,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:35:23.981Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kim kallstrom\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's whole name": 3,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:50:53.472Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:33:45.276Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 23,
+  "removed": {
+   "already in his lists": 10,
+   "under 400 px, or very wide": 9,
+   "also in another person's category": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:12:09.990Z",
+  "sharpFloor": 300
+ }
+}

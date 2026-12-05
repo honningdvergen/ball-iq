@@ -1,0 +1,249 @@
+{
+ "id": "Q460346",
+ "name": "Lê Công Vinh",
+ "era": "playing now",
+ "rank": 1570,
+ "category": "Lê Công Vinh",
+ "categoriesOnRecord": [
+  "Lê Công Vinh"
+ ],
+ "p18": [
+  "Cong Vinh.png"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lê Công Vinh"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Le Cong Vinh, V-League 2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Cong_Vinh,_V-League_2009.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Le_Cong_Vinh%2C_V-League_2009.JPG/500px-Le_Cong_Vinh%2C_V-League_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 990,
+    "h": 1385,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Le_Cong_Vinh%2C_V-League_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vinhtantran",
+   "date": "2009-08-09",
+   "object": "Le Cong Vinh, V-League 2009",
+   "desc": "Le Cong Vinh in T T Hà Nội in V-League 2009.",
+   "cats": [
+    "Lê Công Vinh"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lê Công Vinh"
+    ]
+   ],
+   "photoKey": "lecongvinhvleague2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lê Công Vinh\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "990 x 1385: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 38,
+     "quality": null,
+     "lum": 118,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 48
+    },
+    "face": {
+     "x": 0.3669692873954773,
+     "y": 0.17614604532718658,
+     "w": 0.09668540954589844,
+     "h": 0.06920045614242554,
+     "conf": 0.6033473610877991
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Cong Vinh.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Cong_Vinh.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Cong_Vinh.png/500px-Cong_Vinh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 662,
+    "original": false
+   },
+   "original": {
+    "w": 575,
+    "h": 761,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cong_Vinh.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Galaxy Studio",
+   "date": "23 tháng 3 năm 2016 (23 Mar 2016)",
+   "object": "Cong Vinh",
+   "desc": "Công Vinh xuất hiện bất ngờ tại họp báo Công Vinh, ảnh chụp màn hình từ video của Galaxy Studio (screen capture from video of Galaxy Studio)",
+   "cats": [
+    "Lê Công Vinh"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "congvinh",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "575 x 761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -55,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.714,
+     "sharp": 104,
+     "quality": null,
+     "lum": 131,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 149
+    },
+    "face": {
+     "x": 0.2151123285293579,
+     "y": 0.16233810782432556,
+     "w": 0.2982267737388611,
+     "h": 0.22526395320892334,
+     "conf": 0.9284197688102722
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:36:26.730Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q460346 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:30:49.978Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:29:10.708Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"le cong vinh\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:46:23.416Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:33:30.118Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "already in his lists": 2,
+   "under 400 px, or very wide": 2,
+   "face: no face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:10:24.217Z",
+  "sharpFloor": 600
+ }
+}

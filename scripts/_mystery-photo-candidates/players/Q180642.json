@@ -1,0 +1,488 @@
+{
+ "id": "Q180642",
+ "name": "Garrincha",
+ "era": "everyone else",
+ "rank": 115,
+ "category": "Garrincha",
+ "categoriesOnRecord": [
+  "Garrincha"
+ ],
+ "p18": [
+  "Manoel Francisco dos Santos-Garrincha.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "art, by its name": 1,
+  "file name: another player's last name": 6,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "a scene, by its name": 1,
+  "licence or author": 8,
+  "under 400 px, or very wide": 4,
+  "description: another player's last name": 4,
+  "art, by its text or categories": 1,
+  "its date and its subcategory's year disagree": 1,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Garrincha"
+   ],
+   "files": 8,
+   "skipped": [
+    [
+     "Garrincha in art",
+     "art or objects (\"art\")"
+    ],
+    [
+     "Estádio Mané Garrincha",
+     "its title is about something else"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1958"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1959"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1960"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1962"
+   ],
+   "files": 16,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1964"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1965"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1966"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1969"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1971"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1972"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Garrincha",
+    "Garrincha by year",
+    "Garrincha in 1975"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "Garrincha e suas fãs, anos 60.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha, Válter Marciano, Evaristo, Didi y Escurinho, Estadio, 1955-09-24 (645).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Brazilian players Vavá, Gilmar, Garrincha and Moseir.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Garrincha and Vavà 1958 World Cup final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Quarentinha - Seleção Carioca.jpg",
+   "another player's last name",
+   "carioca"
+  ],
+  [
+   "Garrincha e crianças.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha e fãs nas ruas.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha e Jango (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha e Jango.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Garrincha e o povo.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 1 (cropped).jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 1.jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 2.jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Garrincha in Botafogo 2-0 Barcelona, 1964, Monumental de Núñez.jpg",
+   "another player's last name",
+   "nunez"
+  ],
+  [
+   "Benbella-pele-garrincha.jpg",
+   "another player's last name",
+   "pele"
+  ],
+  [
+   "Castelo Branco, João Havelange e Garrincha (1966).tif",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Garrincha (Brasil) - El Gráfico 2233.jpg",
+   "description: another player's last name",
+   "julio"
+  ],
+  [
+   "MFdSantos-Garrincha.jpg",
+   "description: another player's last name",
+   "manoel"
+  ],
+  [
+   "Garrincha no Atletico de Alagoinhas.jpg",
+   "its date and its subcategory's year disagree",
+   "2023 in \"Garrincha in 1972\""
+  ],
+  [
+   "Brasil national football team before unofficial match against Malmö FF in 1960.jpg",
+   "its text names another player",
+   "\"djalma santos\""
+  ],
+  [
+   "CORRUÍRA ( Troglodytes musculus ).jpg",
+   "description: another player's last name",
+   "north"
+  ],
+  [
+   "Brasil - 1958.jpg",
+   "its text names another player",
+   "\"vicente feola\""
+  ],
+  [
+   "Brasil v suecia equipo 1958.jpg",
+   "its text names another player",
+   "\"djalma santos\""
+  ],
+  [
+   "Winning brazilian National team 1958.jpg",
+   "description: another player's last name",
+   "gilmar"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Garrinchabotafogo.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Garrinchabotafogo.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Garrinchabotafogo.JPG/500px-Garrinchabotafogo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 648,
+    "original": false
+   },
+   "original": {
+    "w": 656,
+    "h": 850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Garrinchabotafogo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Hector Maffuche",
+   "date": "1975",
+   "object": "Garrinchabotafogo",
+   "desc": "Garrincha jugando por Botafogo.",
+   "cats": [
+    "Garrincha in 1975"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Garrincha",
+     "Garrincha by year",
+     "Garrincha in 1975"
+    ]
+   ],
+   "photoKey": "garrinchabotafogo",
+   "photoNumber": null,
+   "passed": [
+    "in \"Garrincha > Garrincha by year > Garrincha in 1975\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1975, after he was 15, agreeing with its subcategory's year",
+    "656 x 850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.088,
+     "sharp": 1218,
+     "quality": null,
+     "lum": 118,
+     "faceShare": 0.419,
+     "pitch": 32,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.5437594652175903,
+     "y": 0.08034877479076385,
+     "w": 0.1335265040397644,
+     "h": 0.10295277833938599,
+     "conf": 0.7521563768386841
+    },
+    "crop": {
+     "x": 0.4199,
+     "y": 0,
+     "s": 0.3179,
+     "side": 209,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 23,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-02T21:12:12.969Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T22:29:43.417Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Garrinchabotafogo.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"garrincha\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: another player's last name": 113,
+   "art, by its name": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 63,
+   "licence or author": 7,
+   "a scene, by its text": 4,
+   "under 400 px, or very wide": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-02T23:05:56.760Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 19,
+  "removed": {
+   "file name: a joining word": 1,
+   "file name: another player's last name": 18
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:34.437Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 42,
+  "removed": {
+   "already in his lists": 25,
+   "art, by its name": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "a scene, by its name": 1,
+   "licence or author": 8,
+   "dated outside his playing years ±1": 2,
+   "under 400 px, or very wide": 3,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:10:43.089Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 7,
+  "removed": {
+   "a one-word name with another name beside it in its file name": 2,
+   "his whole name is not in its file name": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:32:58.532Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q180642 filetype:bitmap filew:>499",
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "it depicts another player too": 14,
+   "file name: another player's last name": 1,
+   "art, by its name": 1,
+   "licence or author": 3,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:14:17.344Z"
+ }
+}

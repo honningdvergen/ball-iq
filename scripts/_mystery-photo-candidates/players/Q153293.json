@@ -1,0 +1,864 @@
+{
+ "id": "Q153293",
+ "name": "Felix Magath",
+ "era": "everyone else",
+ "rank": 1213,
+ "category": "Felix Magath",
+ "categoriesOnRecord": [
+  "Felix Magath"
+ ],
+ "p18": [
+  "Felix Magath - Kicken mit Herz 2024 01.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 1,
+  "art, by its text or categories": 1,
+  "description: another player's last name": 2,
+  "a scene, by its text": 2,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Felix Magath"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Caruana-Məmmədyarov, Magath und Deventer - Kandidatenturnier Berlin 2018 Runde 10.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Felix Magath - Kicken mit Herz 2024 01.jpg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Felix Magath - Kicken mit Herz 2024 02.jpg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Felix Magath - Kicken mit Herz 2024 03.jpg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Magath Farfan.jpg",
+   "another player's last name",
+   "farfan"
+  ]
+ ],
+ "doubts": [
+  [
+   "2026-08 Tour der Hoffnung (22).jpg",
+   "description: another player's last name",
+   "fischer"
+  ],
+  [
+   "Magath keeve kribben 20081119 olympiade dresden.jpg",
+   "description: another player's last name",
+   "martin"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Magath 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Magath_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Magath_2010.jpg/500px-Magath_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 922,
+    "original": false
+   },
+   "original": {
+    "w": 953,
+    "h": 1757,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Magath_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Memorino",
+   "date": "2010-08-16",
+   "object": "Magath 2010",
+   "desc": "Felix Magath während des Trainings, 2010",
+   "cats": [
+    "Felix Magath"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "magath2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "953 x 1757: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.393,
+     "sharp": 864,
+     "quality": null,
+     "lum": 103,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.27534452080726624,
+     "y": 0.059574831277132034,
+     "w": 0.19259607791900635,
+     "h": 0.10444571077823639,
+     "conf": 0.8086524605751038
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Felix Magath 2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Magath_2008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Felix_Magath_2008.jpg/500px-Felix_Magath_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 672,
+    "original": false
+   },
+   "original": {
+    "w": 531,
+    "h": 714,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Felix_Magath_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2008",
+   "object": "Felix Magath 2008",
+   "desc": "The German footballer Felix Magath in 2008.",
+   "cats": [
+    "Felix Magath"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "felixmagath2008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "531 x 714: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -5,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.062,
+     "sharp": 855,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.62,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 310
+    },
+    "face": {
+     "x": 0.14216957986354828,
+     "y": 0.23337745666503906,
+     "w": 0.6198357343673706,
+     "h": 0.4610111713409424,
+     "conf": 0.898276686668396
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0344,
+     "s": 1,
+     "side": 531,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Kasparov Magath 1985 Hamburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasparov_Magath_1985_Hamburg.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kasparov_Magath_1985_Hamburg.jpg/500px-Kasparov_Magath_1985_Hamburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Kasparov_Magath_1985_Hamburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "GFHund",
+   "date": "1985-06-05",
+   "object": "Kasparov Magath 1985 Hamburg",
+   "desc": "Garry Kasparov spielt simultan gegen Felix Magath und andere Prominente, eine Veranstaltung der Zeitschrift Spiegel im Juni 1985 in Hamburg. Rechts die vier Schwestern Susanne, Barbara, Isabel und Dorothee Hund.",
+   "cats": [
+    "1985 in Hamburg",
+    "Felix Magath",
+    "Garry Kasparov in 1985",
+    "Susanne van Kempen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "kasparovmagath1985hamburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1985, after he was 15",
+    "800 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 5
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Magath felix 20081119 olympiade dresden2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Magath_felix_20081119_olympiade_dresden2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Magath_felix_20081119_olympiade_dresden2.jpg/500px-Magath_felix_20081119_olympiade_dresden2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 636,
+    "original": false
+   },
+   "original": {
+    "w": 672,
+    "h": 855,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Magath_felix_20081119_olympiade_dresden2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Frank Hoppe",
+   "date": "2008-11-19",
+   "object": "Magath felix 20081119 olympiade dresden2",
+   "desc": "Felix Magath bei der 38. Schacholympiade in Dresden 2008",
+   "cats": [
+    "Chess Olympiad 2008",
+    "Felix Magath",
+    "Photographs by Frank Hoppe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "magathfelix20081119olympiadedresden2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "672 x 855: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": -13,
+     "eyes": 2,
+     "noseOffset": 0.124,
+     "sharp": 929,
+     "quality": null,
+     "lum": 79,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.3287041187286377,
+     "y": 0.11910714954137802,
+     "w": 0.3436504602432251,
+     "h": 0.2700824439525604,
+     "conf": 0.8509678840637207
+    },
+    "crop": {
+     "x": 0.0518,
+     "y": 0,
+     "s": 0.8182,
+     "side": 550,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 3
+   }
+  },
+  {
+   "order": 5,
+   "file": "Felix Magath 2012 Wolfsburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Magath_2012_Wolfsburg.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Felix_Magath_2012_Wolfsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 486,
+    "h": 743,
+    "original": true
+   },
+   "original": {
+    "w": 486,
+    "h": 743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Felix_Magath_2012_Wolfsburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franconia",
+   "date": "2012-03-17",
+   "object": "Felix Magath 2012 Wolfsburg",
+   "desc": "Felix Magath, football coach with German side VfL Wolfsburg, 2011/12 season",
+   "cats": [
+    "Felix Magath"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "felixmagath2012wolfsburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "486 x 743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 6,
+   "file": "Hund,Isabel Magath,Felix 1985 Hamburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hund,Isabel_Magath,Felix_1985_Hamburg.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Hund%2CIsabel_Magath%2CFelix_1985_Hamburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 440,
+    "h": 550,
+    "original": true
+   },
+   "original": {
+    "w": 440,
+    "h": 550,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Hund%2CIsabel_Magath%2CFelix_1985_Hamburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "GFHund",
+   "date": "1985-06-05",
+   "object": "Hund,Isabel Magath,Felix 1985 Hamburg",
+   "desc": "Isabel Hund und Felix Magath 1985 in Hamburg anläßlich einer Veranstaltung des Nachrichtenmagazins Der Spiegel",
+   "cats": [
+    "1985 in Hamburg",
+    "Felix Magath",
+    "Isabel Hund"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "hundisabelmagathfelix1985hamburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1985, after he was 15",
+    "440 x 550: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 7,
+   "file": "Kasparov Magath 1985 Hamburg-2.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasparov_Magath_1985_Hamburg-2.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Kasparov_Magath_1985_Hamburg-2.png/500px-Kasparov_Magath_1985_Hamburg-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 600,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Kasparov_Magath_1985_Hamburg-2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Kasparov_Magath_1985_Hamburg.jpg : GFHund derivative work: Hardy Linke ( talk )",
+   "date": "2011-03-19 07:03",
+   "object": "Kasparov Magath 1985 Hamburg-2",
+   "desc": "Garry Kasparov spielt simultan gegen Felix Magath und andere Prominente, eine Veranstaltung der Zeitschrift Spiegel im Juni 1985 in Hamburg. Rechts die vier Schwestern Susanne, Barbara, Isabel und Dorothee Hund.",
+   "cats": [
+    "1985 in Hamburg",
+    "Felix Magath",
+    "Garry Kasparov in 1985",
+    "Susanne van Kempen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "kasparovmagath1985hamburg2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "800 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 4
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Felix Magath bei einer Pressekonferenz des VfL Wolfsburg (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Magath_bei_einer_Pressekonferenz_des_VfL_Wolfsburg_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Felix_Magath_bei_einer_Pressekonferenz_des_VfL_Wolfsburg_%28cropped%29.JPG/500px-Felix_Magath_bei_einer_Pressekonferenz_des_VfL_Wolfsburg_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 510,
+    "original": false
+   },
+   "original": {
+    "w": 3391,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Felix_Magath_bei_einer_Pressekonferenz_des_VfL_Wolfsburg_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Robsen86",
+   "date": "2011-11-24",
+   "object": "Felix Magath bei einer Pressekonferenz des VfL Wolfsburg (cropped)",
+   "desc": "Felix Magath doing a press conference for the VfL Wolfsburg",
+   "cats": [
+    "Felix Magath"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "felixmagathbeieinerpressekonferenzdesvflwolfsburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3391 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.207,
+     "sharp": 1522,
+     "quality": null,
+     "lum": 114,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 182
+    },
+    "face": {
+     "x": 0.17434251308441162,
+     "y": 0.2748362720012665,
+     "w": 0.3649778366088867,
+     "h": 0.3578133285045624,
+     "conf": 0.8016210794448853
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Magath kribben 20081119 olympiade dresden.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Magath_kribben_20081119_olympiade_dresden.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Magath_kribben_20081119_olympiade_dresden.jpg/500px-Magath_kribben_20081119_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1632,
+    "h": 1224,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Magath_kribben_20081119_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Frank Hoppe",
+   "date": "2008-11-19",
+   "object": "Magath kribben 20081119 olympiade dresden",
+   "desc": "Fussball-Bundesligatrainer Felix Magath (links) und der Vizepräsident des Deutschen Schachbundes, Dr. Matthias Kribben, bei der 38. Schacholympiade in Dresden 2008",
+   "cats": [
+    "Chess Olympiad 2008",
+    "Felix Magath",
+    "Matthias Kribben",
+    "Photographs by Frank Hoppe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "magathkribben20081119olympiadedresden",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1632 x 1224: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Felix Magath auf dem Trainingsplatz des VfL Wolfsburg.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Magath_auf_dem_Trainingsplatz_des_VfL_Wolfsburg.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Felix_Magath_auf_dem_Trainingsplatz_des_VfL_Wolfsburg.JPG/500px-Felix_Magath_auf_dem_Trainingsplatz_des_VfL_Wolfsburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4272,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Felix_Magath_auf_dem_Trainingsplatz_des_VfL_Wolfsburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Robsen86",
+   "date": "2012-08-15",
+   "object": "Felix Magath auf dem Trainingsplatz des VfL Wolfsburg",
+   "desc": "Felix Magath auf dem Trainingsplatz des VfL Wolfsburg",
+   "cats": [
+    "Felix Magath"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "felixmagathaufdemtrainingsplatzdesvflwolfsburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4272 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Felix Magath bei einer Pressekonferenz des VfL Wolfsburg.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Felix_Magath_bei_einer_Pressekonferenz_des_VfL_Wolfsburg.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Felix_Magath_bei_einer_Pressekonferenz_des_VfL_Wolfsburg.JPG/500px-Felix_Magath_bei_einer_Pressekonferenz_des_VfL_Wolfsburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Felix_Magath_bei_einer_Pressekonferenz_des_VfL_Wolfsburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Robsen86",
+   "date": "2011-11-24",
+   "object": "Felix Magath bei einer Pressekonferenz des VfL Wolfsburg",
+   "desc": "Felix Magath doing a press conference for the VfL Wolfsburg",
+   "cats": [
+    "Felix Magath"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Felix Magath"
+    ]
+   ],
+   "photoKey": "felixmagathbeieinerpressekonferenzdesvflwolfsburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Felix Magath\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.183,
+     "sharp": 1703,
+     "quality": null,
+     "lum": 118,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 123
+    },
+    "face": {
+     "x": 0.41517266631126404,
+     "y": 0.2724168002605438,
+     "w": 0.24576225876808167,
+     "h": 0.369020015001297,
+     "conf": 0.8453444242477417
+    },
+    "crop": {
+     "x": 0.2983,
+     "y": 0,
+     "s": 0.5851,
+     "side": 3033,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 2
+   }
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-04T16:20:52.308Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:17:08.089Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 3,
+  "clean": 1,
+  "best": "Felix Magath 2008.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q153293 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:10:51.848Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:41.343Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:39.413Z"
+ }
+}

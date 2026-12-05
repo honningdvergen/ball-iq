@@ -1,0 +1,544 @@
+{
+ "id": "Q60691",
+ "name": "Helmut Rahn",
+ "era": "everyone else",
+ "rank": 1748,
+ "category": "Helmut Rahn",
+ "categoriesOnRecord": [
+  "Helmut Rahn"
+ ],
+ "p18": [
+  "Helmut Rahn.jpg",
+  "SC Enschede tegen DOS 3-2 Helmuth Rahn (rechts) in duel met Okhuisen (DOS), Bestanddeelnr 911-5201.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "art, by its name": 1,
+  "licence or author": 2,
+  "his whole name is not in its name or description": 6,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Helmut Rahn"
+   ],
+   "files": 17,
+   "skipped": [
+    [
+     "Grave of Helmut Rahn",
+     "art or objects (\"grave\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Freiburg im Breisgau- Prominentenfußballspiel SC Freiburg gegen Freiburger FC mit OB Böhme, Helmut Rahn u. a. (mit Adolf Seeger) - LABW - Staatsarchiv Freiburg W 140 Nr. 00183.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Freiburg im Breisgau- Prominentenfußballspiel SC Freiburg gegen Freiburger FC mit OB Böhme, Helmut Rahn u. a. - LABW - Staatsarchiv Freiburg W 140 Nr. 00182.jpeg",
+   "a joining word",
+   "mit"
+  ],
+  [
+   "Freiburg im Breisgau- Prominentenfußballspiel SC Freiburg gegen Freiburger FC mit OB Böhme, Helmut Rahn u. a. - LABW - Staatsarchiv Freiburg W 140 Nr. 00185.jpeg",
+   "a joining word",
+   "mit"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Helmut Rahn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Helmut_Rahn.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Helmut_Rahn.jpg/500px-Helmut_Rahn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 737,
+    "h": 994,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Helmut_Rahn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jack de Nijs for Anefo",
+   "date": "1962-03-24",
+   "object": "Helmut Rahn",
+   "desc": "Helmut Rahn",
+   "cats": [
+    "1962 photographs by Jack de Nijs",
+    "Helmut Rahn",
+    "Holding thumbs",
+    "People of Germany in 1962"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Helmut Rahn"
+    ]
+   ],
+   "photoKey": "helmutrahn",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15",
+    "737 x 994: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -16,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.086,
+     "sharp": 1866,
+     "quality": null,
+     "lum": 81,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 129
+    },
+    "face": {
+     "x": 0.3038821220397949,
+     "y": 0.11470822244882584,
+     "w": 0.258286714553833,
+     "h": 0.1915803849697113,
+     "conf": 0.7704613208770752
+    },
+    "crop": {
+     "x": 0.1608,
+     "y": 0,
+     "s": 0.615,
+     "side": 453,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 48,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Helmut Rahn aio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Helmut_Rahn_aio.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Helmut_Rahn_aio.jpg/500px-Helmut_Rahn_aio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 656,
+    "original": false
+   },
+   "original": {
+    "w": 532,
+    "h": 698,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Helmut_Rahn_aio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jack de Nijs for Anefo",
+   "date": "1962-03-24",
+   "object": "Helmut Rahn aio",
+   "desc": "Helmut Rahn",
+   "cats": [
+    "1962 photographs by Jack de Nijs",
+    "Helmut Rahn"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Helmut Rahn"
+    ]
+   ],
+   "photoKey": "helmutrahnaio",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Helmut Rahn\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15",
+    "532 x 698: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -17,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.119,
+     "sharp": 1720,
+     "quality": null,
+     "lum": 145,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 359
+    },
+    "face": {
+     "x": 0.037094056606292725,
+     "y": 0.33270263671875,
+     "w": 0.7181198000907898,
+     "h": 0.5475588440895081,
+     "conf": 0.8057122826576233
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Voetbal Volewijckers tegen Enschede Helmut Rahn (opdracht Tijd), Bestanddeelnr 913-6861.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Voetbal_Volewijckers_tegen_Enschede_Helmut_Rahn_(opdracht_Tijd),_Bestanddeelnr_913-6861.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Voetbal_Volewijckers_tegen_Enschede_Helmut_Rahn_%28opdracht_Tijd%29%2C_Bestanddeelnr_913-6861.jpg/500px-Voetbal_Volewijckers_tegen_Enschede_Helmut_Rahn_%28opdracht_Tijd%29%2C_Bestanddeelnr_913-6861.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 506,
+    "original": false
+   },
+   "original": {
+    "w": 2591,
+    "h": 2624,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Voetbal_Volewijckers_tegen_Enschede_Helmut_Rahn_%28opdracht_Tijd%29%2C_Bestanddeelnr_913-6861.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jack de Nijs for Anefo",
+   "date": "1962-03-24",
+   "object": "Voetbal Volewijckers tegen Enschede Helmut Rahn (opdracht Tijd), Bestanddeelnr 913-6861",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Voetbal Volewijckers tegen Enschede Helmut Rahn (opdracht Tijd) Datum : 24 maart 1962 Locatie : Enschede Trefwoorden : sport, voetbal Instellingsnaam : Volewijckers Fotograaf : Nijs, Jac. de / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.03 Bestanddeelnummer : 913-6861",
+   "cats": [
+    "1962 in Enschede",
+    "Football photography by Jack de Nijs",
+    "Helmut Rahn"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Helmut Rahn"
+    ]
+   ],
+   "photoKey": "voetbalvolewijckerstegenenschedehelmutrahnopdrachttijdbestanddeelnr9136861",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Helmut Rahn\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15",
+    "2591 x 2624: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Sportclub Enschede tegen Ajax. Helmut Rahn verlaat het veld onder toejuichingen, Bestanddeelnr 913-4232.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sportclub_Enschede_tegen_Ajax._Helmut_Rahn_verlaat_het_veld_onder_toejuichingen,_Bestanddeelnr_913-4232.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Sportclub_Enschede_tegen_Ajax._Helmut_Rahn_verlaat_het_veld_onder_toejuichingen%2C_Bestanddeelnr_913-4232.jpg/500px-Sportclub_Enschede_tegen_Ajax._Helmut_Rahn_verlaat_het_veld_onder_toejuichingen%2C_Bestanddeelnr_913-4232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 396,
+    "original": false
+   },
+   "original": {
+    "w": 4174,
+    "h": 3304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Sportclub_Enschede_tegen_Ajax._Helmut_Rahn_verlaat_het_veld_onder_toejuichingen%2C_Bestanddeelnr_913-4232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Wim van Rossem for Anefo",
+   "date": "1962-01-21",
+   "object": "Sportclub Enschede tegen Ajax. Helmut Rahn verlaat het veld onder toejuichingen, Bestanddeelnr 913-4232",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Sportclub Enschede tegen Ajax. Helmut Rahn verlaat het veld onder toejuichingen Datum : 21 januari 1962 Locatie : Enschede Trefwoorden : sport, voetbal Instellingsnaam : SC Enschede Fotograaf : Rossem, Wim van / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.04 Bestanddeelnummer : 913-4232",
+   "cats": [
+    "1962 in Enschede",
+    "1962 photographs by Wim van Rossem",
+    "Helmut Rahn"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Helmut Rahn"
+    ]
+   ],
+   "photoKey": "sportclubenschedetegenajaxhelmutrahnverlaathetveldondertoejuichingenbestanddeelnr9134232",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Helmut Rahn\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1962, after he was 15",
+    "4174 x 3304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "SC Enschede tegen DOS 3-2 Rahn wordt na een botsing opgelapt, Bestanddeelnr 911-5202.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SC_Enschede_tegen_DOS_3-2_Rahn_wordt_na_een_botsing_opgelapt,_Bestanddeelnr_911-5202.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/SC_Enschede_tegen_DOS_3-2_Rahn_wordt_na_een_botsing_opgelapt%2C_Bestanddeelnr_911-5202.jpg/500px-SC_Enschede_tegen_DOS_3-2_Rahn_wordt_na_een_botsing_opgelapt%2C_Bestanddeelnr_911-5202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 321,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2340,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/SC_Enschede_tegen_DOS_3-2_Rahn_wordt_na_een_botsing_opgelapt%2C_Bestanddeelnr_911-5202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Wim van Rossem for Anefo",
+   "date": "1960-08-21",
+   "object": "SC Enschede tegen DOS 3-2 Rahn wordt na een botsing opgelapt, Bestanddeelnr 911-5202",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : SC Enschede tegen DOS 3-2. Rahn wordt na een \"botsing\" opgelapt Datum : 21 augustus 1960 Locatie : Enschede Trefwoorden : sport, voetbal Persoonsnaam : Rahn, Helmuth Instellingsnaam : DOS, SC Enschede Fotograaf : Rossem, Wim van / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 911-5202",
+   "cats": [
+    "1960 in association football",
+    "1960 in the Netherlands",
+    "Black and white photographs of people",
+    "Helmut Rahn",
+    "Matches of Sportclub Enschede",
+    "Sports photography by Wim van Rossem",
+    "VV DOS"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "scenschedetegendos32rahnwordtnaeenbotsingopgelaptbestanddeelnr9115202",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "3648 x 2340: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "SC Enschede tegen DOS 3-2 de spelers van DOS vormen een muurtje voor het schot , Bestanddeelnr 911-5203.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SC_Enschede_tegen_DOS_3-2_de_spelers_van_DOS_vormen_een_muurtje_voor_het_schot_,_Bestanddeelnr_911-5203.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/SC_Enschede_tegen_DOS_3-2_de_spelers_van_DOS_vormen_een_muurtje_voor_het_schot_%2C_Bestanddeelnr_911-5203.jpg/500px-SC_Enschede_tegen_DOS_3-2_de_spelers_van_DOS_vormen_een_muurtje_voor_het_schot_%2C_Bestanddeelnr_911-5203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 327,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2385,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/SC_Enschede_tegen_DOS_3-2_de_spelers_van_DOS_vormen_een_muurtje_voor_het_schot_%2C_Bestanddeelnr_911-5203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Wim van Rossem for Anefo",
+   "date": "1960-08-21",
+   "object": "SC Enschede tegen DOS 3-2 de spelers van DOS vormen een muurtje voor het schot , Bestanddeelnr 911-5203",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : SC Enschede tegen DOS 3-2. de spelers van DOS vormen een muurtje voor het schot van Helmuth Rahn Datum : 21 augustus 1960 Locatie : Enschede Trefwoorden : sport, voetbal Persoonsnaam : Rahn, Helmuth Instellingsnaam : DOS, SC Enschede Fotograaf : Rossem, Wim van / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 911-5203",
+   "cats": [
+    "1960 in association football",
+    "1960 in the Netherlands",
+    "Black and white photographs of people",
+    "Football photography by Wim van Rossem",
+    "Free kick",
+    "Helmut Rahn",
+    "Matches of Sportclub Enschede",
+    "VV DOS"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "scenschedetegendos32despelersvandosvormeneenmuurtjevoorhetschotbestanddeelnr9115203",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1960, after he was 15",
+    "3648 x 2385: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:45:20.878Z",
+ "doubts": [
+  [
+   "SC Enschede tegen DOS 3-2 Helmuth Rahn (rechts) in duel met Okhuisen (DOS), Bestanddeelnr 911-5201.jpg",
+   "depicts: description: another player's last name",
+   "martin"
+  ],
+  [
+   "Feyenoord tegen Enschede 4-0, Helmuth Rahn rechtshalf van Enschede, Bestanddeelnr 911-6598.jpg",
+   "depicts: description: another player's last name",
+   "herbert"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q60691 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "description: another player's last name": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T22:42:12.055Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:35:41.064Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 1,
+  "clean": 0,
+  "best": "Helmut Rahn.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"helmut rahn\" filetype:bitmap filew:>499"
+  ],
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: a joining word": 1,
+   "art, by its text or categories": 2,
+   "licence or author": 4,
+   "outside his category: his whole name not in its file name or title": 3,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:00:50.646Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:34:21.450Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 11,
+   "art, by its name": 1,
+   "licence or author": 2,
+   "art, by its text or categories": 1,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:15:44.617Z",
+  "sharpFloor": 300
+ }
+}

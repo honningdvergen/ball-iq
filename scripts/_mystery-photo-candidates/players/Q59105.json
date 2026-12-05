@@ -1,0 +1,1153 @@
+{
+ "id": "Q59105",
+ "name": "Gylfi Sigurðsson",
+ "era": "playing now",
+ "rank": 812,
+ "category": "Gylfi Sigurðsson",
+ "categoriesOnRecord": [
+  "Gylfi Sigurðsson"
+ ],
+ "p18": [
+  "ISL-HRV (21) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 3,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 28
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gylfi Sigurðsson"
+   ],
+   "files": 41,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 41,
+ "someoneElse": [
+  [
+   "1 Zoltán Stieber.jpg",
+   "another player's whole name",
+   "zoltan stieber"
+  ],
+  [
+   "Gylfi Sigurdsson vs. Liverpool in Baltimore.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Iceland vs Denmark 4.6.2011 (5800485330).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Iceland vs Denmark 4.6.2011 (5800536928).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "1 Gylfi Sigurðsson 2017.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jóhann Berg Guðmundsson\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "ISL-HRV (21) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(21)_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/ISL-HRV_%2821%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 487,
+    "h": 665,
+    "original": true
+   },
+   "original": {
+    "w": 487,
+    "h": 665,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/ISL-HRV_%2821%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:49:31",
+   "object": "ISL-HRV (21) (cropped)",
+   "desc": "Gylfi Sigurðsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson",
+    "Number 10 on association football kits"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "islhrv21",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "487 x 665: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gylfi Sigurdsson 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gylfi_Sigurdsson_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Gylfi_Sigurdsson_2015.jpg/500px-Gylfi_Sigurdsson_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 924,
+    "original": false
+   },
+   "original": {
+    "w": 1290,
+    "h": 2384,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Gylfi_Sigurdsson_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-17 16:01",
+   "object": "Gylfi Sigurdsson 2015",
+   "desc": "Sigurdsson",
+   "cats": [
+    "Gylfi Sigurðsson",
+    "Photographs by Chelsea Debs in January 2015",
+    "Swansea City v Chelsea, 17 January 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "gylfisigurdsson2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1290 x 2384: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 749,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.43030524253845215,
+     "y": 0.08576498925685883,
+     "w": 0.14982140064239502,
+     "h": 0.08104157447814941,
+     "conf": 0.9188507199287415
+    },
+    "crop": {
+     "x": 0.3235,
+     "y": 0.0196,
+     "s": 0.3567,
+     "side": 460,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 1
+   }
+  },
+  {
+   "order": 3,
+   "file": "Gylfi Sigurðsson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gylfi_Sigur%C3%B0sson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Gylfi_Sigur%C3%B0sson.jpg/500px-Gylfi_Sigur%C3%B0sson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 784,
+    "h": 1068,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Gylfi_Sigur%C3%B0sson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-26 20:02:30",
+   "object": "Gylfi Sigurðsson",
+   "desc": "Сборная Исландии уступает Хорватии и покидает ЧМ-2018",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "gylfisigurdsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "784 x 1068: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Gylfi Sigurdsson v Cardiff 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gylfi_Sigurdsson_v_Cardiff_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gylfi_Sigurdsson_v_Cardiff_2014.jpg/500px-Gylfi_Sigurdsson_v_Cardiff_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 1224,
+    "h": 1532,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Gylfi_Sigurdsson_v_Cardiff_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2013-09-22 16:07:02",
+   "object": "Gylfi Sigurdsson v Cardiff 2014",
+   "desc": "Icelandic football player of Tottenham Hotspur Gylfi Sigurðsson.",
+   "cats": [
+    "Cardiff City v Tottenham Hotspur, 22 September 2013",
+    "Gylfi Sigurðsson",
+    "People of Iceland in 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "gylfisigurdssonvcardiff2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1224 x 1532: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "ISL-HRV (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/ISL-HRV_%2811%29.jpg/500px-ISL-HRV_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 480,
+    "original": false
+   },
+   "original": {
+    "w": 1249,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/ISL-HRV_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:48:33",
+   "object": "ISL-HRV (11)",
+   "desc": "Gylfi Sigurðsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "islhrv11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1249 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 35,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.232,
+     "sharp": 544,
+     "quality": null,
+     "lum": 121,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.4033879041671753,
+     "y": 0.15092597901821136,
+     "w": 0.13471364974975586,
+     "h": 0.14034061133861542,
+     "conf": 0.7342429757118225
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "ISL-HRV (18).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(18).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/ISL-HRV_%2818%29.jpg/500px-ISL-HRV_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 549,
+    "original": false
+   },
+   "original": {
+    "w": 1092,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/ISL-HRV_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:48:54",
+   "object": "ISL-HRV (18)",
+   "desc": "Gylfi Sigurðsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "islhrv18",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1092 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Goteborg Gamla Ullevi SWE-ICE 26 Gylfi Sigurdsson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goteborg_Gamla_Ullevi_SWE-ICE_26_Gylfi_Sigurdsson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Goteborg_Gamla_Ullevi_SWE-ICE_26_Gylfi_Sigurdsson.jpg/500px-Goteborg_Gamla_Ullevi_SWE-ICE_26_Gylfi_Sigurdsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 985,
+    "original": false
+   },
+   "original": {
+    "w": 925,
+    "h": 1822,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Goteborg_Gamla_Ullevi_SWE-ICE_26_Gylfi_Sigurdsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrzej Otrębski",
+   "date": "Taken on 30 May 2012",
+   "object": "Goteborg Gamla Ullevi SWE-ICE 26 Gylfi Sigurdsson",
+   "desc": "Gothenburg - Gamla Ullevi - Sweden-Iceland - Gylfi Sigurðsson",
+   "cats": [
+    "Association football players in 2012",
+    "Gylfi Sigurðsson",
+    "Number 10 on association football kits",
+    "Sweden–Iceland, 2012-05-30"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "goteborggamlaullevisweice26gylfisigurdsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "925 x 1822: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 320,
+     "quality": null,
+     "lum": 106,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.3230307102203369,
+     "y": 0.10249193012714386,
+     "w": 0.1910070776939392,
+     "h": 0.09697766602039337,
+     "conf": 0.8102385401725769
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "ISL-HRV (21).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(21).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/ISL-HRV_%2821%29.jpg/500px-ISL-HRV_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 680,
+    "original": false
+   },
+   "original": {
+    "w": 883,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/ISL-HRV_%2821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:49:31",
+   "object": "ISL-HRV (21)",
+   "desc": "Gylfi Sigurðsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Gylfi Sigurðsson",
+    "Number 10 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gylfi Sigurðsson"
+    ]
+   ],
+   "photoKey": "islhrv21",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gylfi Sigurðsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "883 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 48,
+     "roll": -23,
+     "eyes": 2,
+     "noseOffset": 0.399,
+     "sharp": 391,
+     "quality": null,
+     "lum": 125,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.3138269782066345,
+     "y": 0.09326247870922089,
+     "w": 0.11768823862075806,
+     "h": 0.0865805447101593,
+     "conf": 0.8704585433006287
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_02.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 02",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto02",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_11.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 11",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto11",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_12.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 12",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto12",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_13.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 13",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto13",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_14.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 14",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto14",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_22.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 22",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Gylfi Sigurðsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto22",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 36.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_36.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_36.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 36",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Gylfi Sigurðsson",
+    "Matthew Conger"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto36",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 16,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 40.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_40.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_40.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 40",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Gylfi Sigurðsson",
+    "Throw-in"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto40",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 41.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_41.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_41.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 41",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Gylfi Sigurðsson",
+    "Throw-in"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto41",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T15:57:53.312Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q59105 filetype:bitmap filew:>499",
+  "found": 40,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "it depicts another player too": 19
+  },
+  "added": 9,
+  "at": "2026-12-04T21:39:21.524Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:55:44.444Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 16,
+  "pass": 1,
+  "clean": 1,
+  "best": "Gylfi Sigurdsson 2015.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gylfi sigurdsson\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 21,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 19
+  },
+  "added": 0,
+  "at": "2026-12-05T00:57:12.995Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:33.594Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 41,
+  "removed": {
+   "already in his lists": 22,
+   "also in another person's category": 19
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:41:03.595Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:28:59.059Z"
+ }
+}

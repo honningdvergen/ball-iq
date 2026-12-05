@@ -1,0 +1,432 @@
+{
+ "id": "Q1032597",
+ "name": "Luis Muriel",
+ "era": "playing now",
+ "rank": 1263,
+ "category": "Luis Muriel",
+ "categoriesOnRecord": [
+  "Luis Muriel"
+ ],
+ "p18": [
+  "FWC 2018 - Round of 16 - COL v ENG - Luis Muriel.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 41,
+  "also in another person's category": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luis Muriel"
+   ],
+   "files": 52,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 52,
+ "someoneElse": [
+  [
+   "Óscar Pareja.jpg",
+   "another player's last name",
+   "oscar"
+  ]
+ ],
+ "doubts": [
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 109.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Harry Maguire in 2018\")"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 110.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Danny Rose\")"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 112.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jordan Pickford\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Luis Muriel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Luis_Muriel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Luis_Muriel.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Luis_Muriel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 1631,
+    "h": 2444,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Luis_Muriel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 23:59:04",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Luis Muriel",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Luis Muriel before his penalty kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Luis Muriel",
+    "Valued images by User:Voltmetro"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Luis Muriel"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengluismuriel",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1631 x 2444: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.251,
+     "sharp": 406,
+     "quality": null,
+     "lum": 180,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 161
+    },
+    "face": {
+     "x": 0.15912193059921265,
+     "y": 0.1131763830780983,
+     "w": 0.3218027949333191,
+     "h": 0.21483582258224487,
+     "conf": 0.8854103684425354
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Luis Muriel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luis_Muriel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Luis_Muriel.jpg/500px-Luis_Muriel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Luis_Muriel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Keiteay",
+   "date": "2025-08-02 19:55:12",
+   "object": "Luis Muriel",
+   "desc": "Luis Muriel during the Orlando City-Atlas match on August 2, 2025",
+   "cats": [
+    "Luis Muriel",
+    "Orlando City SC v Club Atlas, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Muriel"
+    ]
+   ],
+   "photoKey": "luismuriel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Muriel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": -25,
+     "eyes": 2,
+     "noseOffset": 0.346,
+     "sharp": 24,
+     "quality": null,
+     "lum": 87,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.5503638982772827,
+     "y": 0.19407640397548676,
+     "w": 0.09403377771377563,
+     "h": 0.07049770653247833,
+     "conf": 0.7501916289329529
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 111.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_111.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_111.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 23:59:04",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 111",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Luis Muriel before his penalty kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Luis Muriel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Muriel"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto111",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Muriel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.247,
+     "sharp": 50,
+     "quality": null,
+     "lum": 108,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 51
+    },
+    "face": {
+     "x": 0.6020015478134155,
+     "y": 0.21636120975017548,
+     "w": 0.10243070125579834,
+     "h": 0.13654126226902008,
+     "conf": 0.9115062952041626
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Inter Miami CF 0-3 Orlando City SC (18 May 2025) 111.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_0-3_Orlando_City_SC_(18_May_2025)_111.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg/500px-Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-05-18 19:57:40",
+   "object": "Inter Miami CF 0-3 Orlando City SC (18 May 2025) 111",
+   "desc": "Inter Miami CF 0-3 Orlando City SC (18 May 2025)",
+   "cats": [
+    "Inter Miami CF v Orlando City SC, 18 May 2025",
+    "Luis Muriel"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf03orlandocitysc18may2025111",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:22:12.399Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1032597 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:13:15.876Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:24:58.201Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luis muriel\" filetype:bitmap filew:>499"
+  ],
+  "found": 57,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 42,
+   "art, by its text or categories": 2,
+   "outside his category: no football word in its categories or text": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:28:23.480Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:58.502Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 52,
+  "removed": {
+   "already in his lists": 8,
+   "also in another person's category": 35,
+   "under 400 px, or very wide": 4,
+   "face: no face": 4,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:02:34.073Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "his whole name is not in its file name": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:39.416Z"
+ }
+}

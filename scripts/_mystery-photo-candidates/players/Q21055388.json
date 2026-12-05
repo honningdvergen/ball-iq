@@ -1,0 +1,238 @@
+{
+ "id": "Q21055388",
+ "name": "Stefano Sensi",
+ "era": "playing now",
+ "rank": 3231,
+ "category": "Stefano Sensi",
+ "categoriesOnRecord": [
+  "Stefano Sensi"
+ ],
+ "p18": [
+  "Stefano Sensi.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefano Sensi"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "St. Sensi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Sensi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/St._Sensi.jpg/500px-St._Sensi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 695,
+    "original": false
+   },
+   "original": {
+    "w": 2124,
+    "h": 2953,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/St._Sensi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Biso",
+   "date": "2026-07-09 22:35:07",
+   "object": "St. Sensi",
+   "desc": "Stefano Sensi (Italian pronunciation: [ˈsteːfano ˈsɛnsi]; born 5 August 1995) is an Italian professional footballer who plays as a midfielder for Bulgarian First League club CSKA Sofia.",
+   "cats": [
+    "Players of CSKA Sofia",
+    "Stefano Sensi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stefano Sensi"
+    ]
+   ],
+   "photoKey": "stsensi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stefano Sensi\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2124 x 2953: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.353,
+     "sharp": 628,
+     "quality": null,
+     "lum": 138,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.5163080096244812,
+     "y": 0.12640380859375,
+     "w": 0.16954094171524048,
+     "h": 0.12198656797409058,
+     "conf": 0.8015328049659729
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09) 88.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Inter_Mailand_(Testspiel_2023-08-09)_88.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_88.jpg/500px-FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 1439,
+    "h": 1736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/FC_Salzburg_gegen_Inter_Mailand_%28Testspiel_2023-08-09%29_88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2023-08-09 18:04:31",
+   "object": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09) 88",
+   "desc": "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09)",
+   "cats": [
+    "FC Salzburg gegen Inter Mailand (Testspiel 2023-08-09)",
+    "Stefano Sensi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenintermailandtestspiel2023080988",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1439 x 1736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T18:41:26.538Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stefano sensi\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T05:59:38.688Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:35:45.738Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 1,
+   "description: another player's last name": 1,
+   "under 400 px, or very wide": 1,
+   "no standard-width thumbnail": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:51:13.805Z",
+  "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q21055388 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:23:35.453Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:32:24.098Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

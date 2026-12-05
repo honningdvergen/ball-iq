@@ -1,0 +1,694 @@
+{
+ "id": "Q190142",
+ "name": "Gilberto Silva",
+ "era": "everyone else",
+ "rank": 731,
+ "category": "Gilberto Silva",
+ "categoriesOnRecord": [
+  "Gilberto Silva"
+ ],
+ "p18": [
+  "2021 - Press conferences SM7 0168 (51649502936) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 7,
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 8,
+  "under 400 px, or very wide": 4,
+  "licence or author": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gilberto Silva"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "2021 - Press conferences SM7 0168 (51649502936) (cropped).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "2021 - Press conferences SM7 0168 (51649502936).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "2021 - Press conferences SM7 0200 (51649730538).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Gilberto against Villa.jpg",
+   "another player's last name",
+   "villa"
+  ],
+  [
+   "Gilberto Silva green.jpg",
+   "another player's last name",
+   "green"
+  ],
+  [
+   "Gilberto Silva in North London.jpg",
+   "another player's last name",
+   "north"
+  ],
+  [
+   "Gilberto Silva Nani.jpg",
+   "another player's last name",
+   "nani"
+  ],
+  [
+   "Spurs vs Arsenal, Avril 2007.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gilberto Silva (53332028456).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Gilberto Silva (53332282968).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Gilberto Silva (53554578587).jpg",
+   "description: another player's last name",
+   "mccarthy"
+  ],
+  [
+   "Gilberto Silva (53555599053).jpg",
+   "description: another player's last name",
+   "mccarthy"
+  ],
+  [
+   "Gilberto Silva (53555728134).jpg",
+   "description: another player's last name",
+   "mccarthy"
+  ],
+  [
+   "Gilberto Silva (53555737354).jpg",
+   "description: another player's last name",
+   "mccarthy"
+  ],
+  [
+   "Gilberto Silva (53555806930).jpg",
+   "description: another player's last name",
+   "mccarthy"
+  ],
+  [
+   "LS3 0468 (53332055891).jpg",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 gilberto silva 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_gilberto_silva_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1_gilberto_silva_2017.jpg/500px-1_gilberto_silva_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 711,
+    "original": false
+   },
+   "original": {
+    "w": 3494,
+    "h": 4965,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/1_gilberto_silva_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2017-11-11 18:23:40",
+   "object": "1 gilberto silva 2017",
+   "desc": "gilberto silva arsenal masters singapore national stadium 2017",
+   "cats": [
+    "Gilberto Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gilberto Silva"
+    ]
+   ],
+   "photoKey": "1gilbertosilva2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gilberto Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3494 x 4965: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.215,
+     "sharp": 163,
+     "quality": null,
+     "lum": 112,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 44
+    },
+    "face": {
+     "x": 0.46876800060272217,
+     "y": 0.25714507699012756,
+     "w": 0.08882731199264526,
+     "h": 0.06246316432952881,
+     "conf": 0.7576687335968018
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Gilberto School Visit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilberto_School_Visit.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gilberto_School_Visit.jpg/500px-Gilberto_School_Visit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 1520,
+    "h": 1117,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gilberto_School_Visit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "GilbertoSilvaFan",
+   "date": "2006-10-30",
+   "object": "Gilberto School Visit",
+   "desc": "Gilberto Silva at a London primary school visit for South America Week on October 30 2006 .",
+   "cats": [
+    "Gilberto Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gilberto Silva"
+    ]
+   ],
+   "photoKey": "gilbertoschoolvisit",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gilberto Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1520 x 1117: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 9
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Gilberto Silva (53572106932).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilberto_Silva_(53572106932).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Gilberto_Silva_%2853572106932%29.jpg/500px-Gilberto_Silva_%2853572106932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4792,
+    "h": 3195,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Gilberto_Silva_%2853572106932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Web Summit Qatar",
+   "date": "2024-02-27 23:51",
+   "object": "Gilberto Silva (53572106932)",
+   "desc": "SAM30701",
+   "cats": [
+    "Gilberto Silva",
+    "Web Summit Qatar (2024)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gilberto Silva"
+    ]
+   ],
+   "photoKey": "gilbertosilva53572106932",
+   "photoNumber": "53572106932",
+   "passed": [
+    "in his own category \"Gilberto Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4792 x 3195: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.226,
+     "sharp": 1111,
+     "quality": null,
+     "lum": 116,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.32836371660232544,
+     "y": 0.3896155059337616,
+     "w": 0.13868042826652527,
+     "h": 0.20822551846504211,
+     "conf": 0.8878485560417175
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Silva-Paschalidis-Die.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Silva-Paschalidis-Die.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Silva-Paschalidis-Die.JPG/500px-Silva-Paschalidis-Die.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2437,
+    "h": 1827,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Silva-Paschalidis-Die.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Η εικόνα είναι έχει τραβηχτεί από ΕΜΕΝΑ / Paschalidis at Greek Wikipedia",
+   "date": "16 December 2008 (original upload date)",
+   "object": "Silva-Paschalidis-Die",
+   "desc": "Christos Pascalidis with Serge Dié (right) and Gilberto Silva (left)",
+   "cats": [
+    "Gilberto Silva",
+    "Men wearing neckties",
+    "Serge Dié"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gilberto Silva"
+    ]
+   ],
+   "photoKey": "silvapaschalidisdie",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gilberto Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "2437 x 1827: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Gilberto playing mandolin.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilberto_playing_mandolin.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Gilberto_playing_mandolin.png/500px-Gilberto_playing_mandolin.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 833,
+    "h": 576,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Gilberto_playing_mandolin.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "GilbertoSilvaFan",
+   "date": "2006",
+   "object": "Gilberto playing mandolin",
+   "desc": "Gilberto Silva playing the Mandolin.",
+   "cats": [
+    "Gilberto Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gilberto Silva"
+    ]
+   ],
+   "photoKey": "gilbertoplayingmandolin",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gilberto Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "833 x 576: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.265,
+     "sharp": 125,
+     "quality": null,
+     "lum": 127,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.44196000695228577,
+     "y": 0.13490436971187592,
+     "w": 0.19248154759407043,
+     "h": 0.27813810110092163,
+     "conf": 0.8306936025619507
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Gilberto Silva (53572107212).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilberto_Silva_(53572107212).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Gilberto_Silva_%2853572107212%29.jpg/500px-Gilberto_Silva_%2853572107212%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4555,
+    "h": 3037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Gilberto_Silva_%2853572107212%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Web Summit Qatar",
+   "date": "2024-02-27 23:53",
+   "object": "Gilberto Silva (53572107212)",
+   "desc": "SAM30729",
+   "cats": [
+    "Gilberto Silva",
+    "Web Summit Qatar (2024)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gilberto Silva"
+    ]
+   ],
+   "photoKey": "gilbertosilva53572107212",
+   "photoNumber": "53572107212",
+   "passed": [
+    "in his own category \"Gilberto Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4555 x 3037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.026,
+     "sharp": 1259,
+     "quality": null,
+     "lum": 35,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 65
+    },
+    "face": {
+     "x": 0.2837580442428589,
+     "y": 0.21905916929244995,
+     "w": 0.1305483877658844,
+     "h": 0.19599124789237976,
+     "conf": 0.8845049738883972
+    },
+    "crop": {
+     "x": 0.1958,
+     "y": 0.0595,
+     "s": 0.3108,
+     "side": 1416,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
+  },
+  {
+   "order": 7,
+   "file": "Gilberto Interview.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilberto_Interview.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Gilberto_Interview.jpg/500px-Gilberto_Interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Gilberto_Interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "GilbertoSilvaFan",
+   "date": "2006-10-30",
+   "object": "Gilberto Interview",
+   "desc": "Gilberto talking during an interview for Arsenal TV on October 30 2006 .",
+   "cats": [
+    "Gilberto Silva",
+    "Interviews in sport"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gilbertointerview",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T15:52:35.155Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q190142 filetype:bitmap filew:>499",
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "it depicts another player too": 1,
+   "under 400 px, or very wide": 1,
+   "licence or author": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:32:59.492Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:53:26.240Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 1,
+  "clean": 0,
+  "best": "Gilberto Silva (53572107212).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gilberto silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 87,
+  "removed": {
+   "already in his list, or already set aside there": 21,
+   "file name: another player's last name": 5,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 42,
+   "under 400 px, or very wide": 4,
+   "a scene, by its text": 10,
+   "outside his category: no date, or a date outside his playing years": 3,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:51:01.069Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:28:01.658Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 31,
+  "removed": {
+   "already in his lists": 23,
+   "not a picture": 1,
+   "dated outside his playing years ±1": 2,
+   "licence or author": 2,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:36:39.560Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 8,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "dated outside his playing years ±1": 7
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:28:25.162Z"
+ }
+}

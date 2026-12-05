@@ -1,0 +1,1874 @@
+{
+ "id": "Q2336888",
+ "name": "Stefan Lainer",
+ "era": "playing now",
+ "rank": 4958,
+ "category": "Stefan Lainer",
+ "categoriesOnRecord": [
+  "Stefan Lainer"
+ ],
+ "p18": [
+  "FC Liefering SC-ESV Parndorf 23.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 143,
+  "file name: another player's last name": 56,
+  "file name: another player's whole name": 4,
+  "file name: its name is about a club or a place, not him": 3,
+  "his whole name is not in its name or description": 626,
+  "under 400 px, or very wide": 216,
+  "also in another person's category": 1,
+  "a scene, by its text": 9,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan Lainer"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2013"
+   ],
+   "files": 26,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2014"
+   ],
+   "files": 41,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2015"
+   ],
+   "files": 114,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2016"
+   ],
+   "files": 111,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2017"
+   ],
+   "files": 233,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2018"
+   ],
+   "files": 285,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2019"
+   ],
+   "files": 94,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2021"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2022"
+   ],
+   "files": 32,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2025"
+   ],
+   "files": 92,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Stefan Lainer",
+    "Stefan Lainer in 2026"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1062,
+ "someoneElse": [
+  [
+   "FC Liefering vs SV Austria Salzburg.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Liefering vs SV Austria Salzburg1.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fc liefering vs sv austria salzburg5.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 26.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 29.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 30.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 31.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 36.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 37.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 41.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg gegen West Bromwich Albions 42.JPG",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "FC Red Bull Salzburg vs West Bromwich Albions 05.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs. Malmö FF 20.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Malmö FF 21.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Malmö FF 28.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Malmö FF 29.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Malmö FF 30.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Malmö FF 31.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FCS vs. SK Rapid Wien 12.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Sturm Graz (22. November 2015) 14.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Sturm Graz (22. November 2015) 16.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Sturm Graz (22. November 2015) 21.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Sturm Graz (22. November 2015) 23.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Sturm Graz (22. November 2015) 24.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RBS vs. SV Grödig 02.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RBS vs. SV Grödig 03.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RBS vs. SV Grödig 04.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Salzburg vs. SV Ried (Oktober 2015) 19.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Salzburg vs. SV Ried (Oktober 2015) 29.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SV Grödig vs. RB Salzburg 09.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Takumi Minamino Stefan Lainer.JPG",
+   "another player's whole name",
+   "takumi minamino"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 24.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 25.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 26.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 37.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 46.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 50.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 12.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 19.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 20.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 21.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 35.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 43.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 44.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 47.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig (Feb. 2016) 01.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Grödig (Feb. 2016) 16.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg (Cup) 2017-04-26 (099).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg (Cup) 2017-04-26 (100).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg (Cup) 2017-04-26 (101).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 09.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 20.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 22.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 24.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs. RSC Anderlecht (Testspiel 7. Juli 2017) 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 06.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 09.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 10.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 12.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 14.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 17.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 19.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SK Rapid Wien (13. Mai 2017) 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Ried (29. April 2017) 26.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. SV Ried (29. April 2017) 34.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 02.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 09.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 19.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 22.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg gegen Vitória Guimarães (UEFA Euroleague 23. November 2017) 37.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 37.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 41.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg versus Vitória Guimarães (UEFA Euroleague 23. November 2017) 42.jpg",
+   "another player's last name",
+   "vitoria"
+  ],
+  [
+   "FC Salzburg vs. FC Viitorul Constanța (24. August 2017) 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. FC Viitorul Constanța (24. August 2017) 06.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Meet and Kick (26. Oktober 2017) 12.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 43.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "RB Salzburg vs. Kapfenberger SV (Cup-Viertelfinale) 5.4.2017 48.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Lainer Sané 850 0881.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Siebenhandl Hector Lainer 850 1010.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil 850 0197.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Lainer Miranda 850 0054.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Lainer Miranda 850 0056.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Stefan Lainer 850 1670.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (051).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (068).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (069).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Admira Wacker Mödling vs. FC Red Bull Salzburg 2018-04-15 (082).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 03.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 06.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 15.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 38.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC RB Salzburg vs. FK Austria Wien (18. März 2018) 50.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (6. Mai 2018) 06.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SK Sturm Graz (6. Mai 2018) 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SV Mattersburg (20. Mai 2018) 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs SV Mattersburg (20. Mai 2018) 09.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 14.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 15.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 18.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 27.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs. LASK 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 04.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 16.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 28.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 34.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 45.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 20.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs. Celtic FC (4. Oktober 2018 Gruppe B, 18. Spieltag).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Celtic FC (4. Oktober 2018 Gruppe B, 24. Spieltag).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Celtic FC (4. Oktober 2918 Gruppe B, 16. Spieltag).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Celtic FC (4. Oktober 2918 Gruppe B, 17. Spieltag).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 02.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 05.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. S.S. Lazio Rom Euroleague-Viertelfinale (12. April 2018) 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 14.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 15.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 45.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 09.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 10.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 25.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 28.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 30.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 31.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 33.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 35.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 36.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 37.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 39.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 40.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 48.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg vs SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 09.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 14.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 15.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 21.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 22.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 32.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 33.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 39.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 40.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Piotr Zieliński (2) Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 28 (cropped).jpg",
+   "another player's whole name",
+   "piotr zielinski"
+  ],
+  [
+   "2022128153130 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0671 - B70I6782 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153130 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0671 - B70I6782.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153130 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0673 - B70I6784.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153130 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0674 - B70I6785.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153335 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0090 - AK8I6825.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153335 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0094 - AK8I6829.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153710 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0842 - B70I6953.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153713 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0851 - B70I6962.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153713 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0852 - B70I6963.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153713 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0853 - B70I6964.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153713 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0856 - B70I6967.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153814 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0870 - B70I6981.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153814 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0872 - B70I6983.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128153815 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0874 - B70I6985.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154655 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0116 - AK8I6851.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154655 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0119 - AK8I6854.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154655 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0120 - AK8I6855.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154655 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0122 - AK8I6857.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128154739 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0153 - AK8I6888.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128155159 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1165 - B70I7276.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128155159 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1168 - B70I7279.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128160858 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1443 - B70I7554.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128160858 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1444 - B70I7555.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128160858 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1445 - B70I7556.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128160858 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1446 - B70I7557.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128160858 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1447 - B70I7558.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128161228 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1503 - B70I7614.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128161228 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 1504 - B70I7615.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128171436 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2110 - B70I8221.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128171445 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2117 - B70I8228.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2022128172112 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2171 - B70I8282.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Evan Ndicka - Eintracht Frankfurt (2022).jpg",
+   "another player's whole name",
+   "evan ndicka"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 22.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 41.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 43.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 44.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 46.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 50.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 55.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 56.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 64.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg gegen SK Brann Bergen (2025-07-30 Championsleague Qualifikation Zweite Runde Rückspiel) 66.jpg",
+   "another player's last name",
+   "bergen"
+  ],
+  [
+   "FC Salzburg vs. Ferencváros Budapest (2025-10-23 UEFA Euroleague) 42.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Ferencváros Budapest (2025-10-23 UEFA Euroleague) 46.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Ferencváros Budapest (2025-10-23 UEFA Euroleague) 49.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Ferencváros Budapest (2025-10-23 UEFA Euroleague) 55.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Ferencváros Budapest (2025-10-23 UEFA Euroleague) 60.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Ferencváros Budapest (2025-10-23 UEFA Euroleague) 62.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Ferencváros Budapest (2025-10-23 UEFA Euroleague) 63.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg gegen Blau Weiß Linz (2026-10-06 Testspiel) 13.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Red Bull Salzburg gegen Blau Weiß Linz (2026-10-06 Testspiel) 34.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "FC Red Bull Salzburg gegen Blau Weiß Linz (2026-10-06 Testspiel) 45.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Modou Kéba Cissé.jpg",
+   "another player's whole name",
+   "modou keba cisse"
+  ]
+ ],
+ "doubts": [
+  [
+   "20160507 RBS STU 6338.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Bernardo Fernandes da Silva Junior in 2016\")"
+  ],
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 7991.jpg",
+   "its text names another player",
+   "\"kevin kampl\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20160519 ADM RBS 6931.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20160519_ADM_RBS_6931.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/20160519_ADM_RBS_6931.jpg/500px-20160519_ADM_RBS_6931.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1826,
+    "h": 1826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/20160519_ADM_RBS_6931.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2016-05-19 19:47:43",
+   "object": "20160519 ADM RBS 6931",
+   "desc": "ÖFB Samsung Cup-Finale - FC Admira Wacker Mödling vs FC Red Bull Salzburg am 19. Mai 2016 in Klagenfurt. Bild zeigt Srdan Spiridonovic (ADM) und Stefan Lainer (RBS).",
+   "cats": [
+    "FC Admira Wacker Mödling vs FC Red Bull Salzburg, 2016-05-19",
+    "Srdan Spiridonovic",
+    "Stefan Lainer in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Lainer",
+     "Stefan Lainer in 2016"
+    ]
+   ],
+   "photoKey": "20160519admrbs6931",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Lainer > Stefan Lainer in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1826 x 1826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 27,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.245,
+     "sharp": 150,
+     "quality": null,
+     "lum": 97,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 41
+    },
+    "face": {
+     "x": 0.4423489570617676,
+     "y": 0.0668916255235672,
+     "w": 0.08202606439590454,
+     "h": 0.0819825828075409,
+     "conf": 0.9065660834312439
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "20160507 RBS STU 6282.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20160507_RBS_STU_6282.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/20160507_RBS_STU_6282.jpg/500px-20160507_RBS_STU_6282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1105,
+    "h": 1105,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/20160507_RBS_STU_6282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2016-05-07 17:54:33",
+   "object": "20160507 RBS STU 6282",
+   "desc": "Tipico Fussball Bundesliga - FC Red Bull Salzburg vs SK Puntigamer Sturm Graz am 7. Mai 2016 in Salzburg. Bild zeigt Stefan Lainer (RBS).",
+   "cats": [
+    "Daniel Offenbacher in 2016",
+    "Donis Avdijaj",
+    "FC Red Bull Salzburg gegen SK Sturm Graz (7. Mai 2016)",
+    "Stefan Lainer in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Lainer",
+     "Stefan Lainer in 2016"
+    ]
+   ],
+   "photoKey": "20160507rbsstu6282",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Lainer > Stefan Lainer in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1105 x 1105: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "20160519 ADM RBS 7090.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20160519_ADM_RBS_7090.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/20160519_ADM_RBS_7090.jpg/500px-20160519_ADM_RBS_7090.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1715,
+    "h": 1286,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/20160519_ADM_RBS_7090.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2016-05-19 20:12:57",
+   "object": "20160519 ADM RBS 7090",
+   "desc": "ÖFB Samsung Cup-Finale - FC Admira Wacker Mödling vs FC Red Bull Salzburg am 19. Mai 2016 in Klagenfurt. Bild zeigt Stefan Lainer (RBS).",
+   "cats": [
+    "Eldis Bajrami",
+    "FC Admira Wacker Mödling vs FC Red Bull Salzburg, 2016-05-19",
+    "Paulo Miranda in 2016",
+    "Stefan Lainer in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Stefan Lainer",
+     "Stefan Lainer in 2016"
+    ]
+   ],
+   "photoKey": "20160519admrbs7090",
+   "photoNumber": null,
+   "passed": [
+    "in \"Stefan Lainer > Stefan Lainer in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1715 x 1286: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 16,
+     "quality": null,
+     "lum": 87,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.7871235609054565,
+     "y": 0.18882645666599274,
+     "w": 0.05324876308441162,
+     "h": 0.07104150950908661,
+     "conf": 0.87462317943573
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:54:01.686Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:29:12.144Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stefan lainer\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 44,
+   "outside his category: his whole name not in its file name or title": 116,
+   "under 400 px, or very wide": 37,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:22:29.286Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:36:54.906Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 1062,
+  "removed": {
+   "already in his lists": 211,
+   "also in another person's category": 270,
+   "under 400 px, or very wide": 216,
+   "description: another player's last name": 4,
+   "a scene, by its text": 9,
+   "its text names another player": 6,
+   "face: profile: not facing the camera": 138,
+   "face: no face": 64,
+   "face: wide, lookingDown": 1,
+   "face: a scene, not a portrait (\"Supporters\")": 2,
+   "face: soft or blurred face": 36,
+   "face: offCentre, lookingDown": 1,
+   "face: more than one face": 65,
+   "face: lookingDown": 12,
+   "face: low face confidence": 14,
+   "not sharp enough (under 600)": 7,
+   "face: offCentre": 1
+  },
+  "measured": 346,
+  "kept": 5,
+  "list": [
+   {
+    "order": 344,
+    "file": "FC Red Bull Salzburg gegen Grazer AK (2025-08-09 Bundesliga Zweite Runde) 84.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Grazer_AK_(2025-08-09_Bundesliga_Zweite_Runde)_84.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_84.jpg/500px-FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 436,
+     "original": false
+    },
+    "original": {
+     "w": 4113,
+     "h": 3586,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "Werner100359",
+    "date": "2025-08-09 20:03:52",
+    "object": "FC Red Bull Salzburg gegen Grazer AK (2025-08-09 Bundesliga Zweite Runde) 84",
+    "desc": "Österreichische Bundesliga 2. Runde 50",
+    "cats": [
+     "FC Red Bull Salzburg gegen Grazer AK (2025-08-09)",
+     "Stefan Lainer in 2025"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2025"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegengrazerak20250809bundesligazweiterunde84",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2025\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2025, after he was 15",
+     "4113 x 3586: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 5,
+      "roll": -5,
+      "eyes": 2,
+      "noseOffset": 0.05,
+      "sharp": 880,
+      "quality": null,
+      "lum": 136,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 155
+     },
+     "face": {
+      "x": 0.2210245579481125,
+      "y": 0.2222856730222702,
+      "w": 0.3091633915901184,
+      "h": 0.3545362949371338,
+      "conf": 0.8563892245292664
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 0.7361,
+      "side": 3028,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 85,
+     "rank": 1
+    }
+   },
+   {
+    "order": 154,
+    "file": "SK Vorwärts Steyr gegen FC Red Bull Salzburg (Cup Erste Runde) 02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SK_Vorw%C3%A4rts_Steyr_gegen_FC_Red_Bull_Salzburg_(Cup_Erste_Runde)_02.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/SK_Vorw%C3%A4rts_Steyr_gegen_FC_Red_Bull_Salzburg_%28Cup_Erste_Runde%29_02.jpg/500px-SK_Vorw%C3%A4rts_Steyr_gegen_FC_Red_Bull_Salzburg_%28Cup_Erste_Runde%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 458,
+     "original": false
+    },
+    "original": {
+     "w": 2715,
+     "h": 2485,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/SK_Vorw%C3%A4rts_Steyr_gegen_FC_Red_Bull_Salzburg_%28Cup_Erste_Runde%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2016-07-15 20:10:32",
+    "object": "SK Vorwärts Steyr gegen FC Red Bull Salzburg (Cup Erste Runde) 02",
+    "desc": "Austrian Cup 1st round",
+    "cats": [
+     "SK Vorwärts Steyr gegen FC Red Bull Salzburg (ÖFB-Cup)",
+     "Stefan Lainer in 2016"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2016"
+     ]
+    ],
+    "photoKey": "skvorwartssteyrgegenfcredbullsalzburgcupersterunde02",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2016\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2016, after he was 15",
+     "2715 x 2485: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 7,
+      "roll": 4,
+      "eyes": 2,
+      "noseOffset": 0.072,
+      "sharp": 1260,
+      "quality": null,
+      "lum": 110,
+      "faceShare": 0.42,
+      "pitch": 14,
+      "faces": 1,
+      "facePx": 134
+     },
+     "face": {
+      "x": 0.3804910182952881,
+      "y": 0.1963639259338379,
+      "w": 0.2675783634185791,
+      "h": 0.2921370267868042,
+      "conf": 0.8313305974006653
+     },
+     "crop": {
+      "x": 0.1785,
+      "y": 0,
+      "s": 0.6371,
+      "side": 1730,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 77,
+     "rank": 2
+    }
+   },
+   {
+    "order": 78,
+    "file": "FC Red Bull Salzburg gegen Grazer AK (2025-08-09 Bundesliga Zweite Runde) 11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Grazer_AK_(2025-08-09_Bundesliga_Zweite_Runde)_11.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_11.jpg/500px-FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 480,
+     "original": false
+    },
+    "original": {
+     "w": 3222,
+     "h": 3090,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "Werner100359",
+    "date": "2025-08-09 20:03:52",
+    "object": "FC Red Bull Salzburg gegen Grazer AK (2025-08-09 Bundesliga Zweite Runde) 11",
+    "desc": "Österreichische Bundesliga 2. Runde 50",
+    "cats": [
+     "FC Red Bull Salzburg gegen Grazer AK (2025-08-09)",
+     "Stefan Lainer in 2025"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2025"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegengrazerak20250809bundesligazweiterunde11",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2025\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2025, after he was 15",
+     "3222 x 3090: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -19,
+      "roll": -8,
+      "eyes": 2,
+      "noseOffset": 0.174,
+      "sharp": 668,
+      "quality": null,
+      "lum": 129,
+      "faceShare": 0.42,
+      "pitch": 0,
+      "faces": 1,
+      "facePx": 181
+     },
+     "face": {
+      "x": 0.2389621138572693,
+      "y": 0.22833217680454254,
+      "w": 0.361721396446228,
+      "h": 0.37666386365890503,
+      "conf": 0.882807195186615
+     },
+     "crop": {
+      "x": 0.0471,
+      "y": 0,
+      "s": 0.8612,
+      "side": 2775,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 63,
+     "rank": 3
+    }
+   },
+   {
+    "order": 179,
+    "file": "FC Red Bull Salzburg gegen SV Ried (29. April 2017) 06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(29._April_2017)_06.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/FC_Red_Bull_Salzburg_gegen_SV_Ried_%2829._April_2017%29_06.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%2829._April_2017%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1008,
+     "original": false
+    },
+    "original": {
+     "w": 996,
+     "h": 2008,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/FC_Red_Bull_Salzburg_gegen_SV_Ried_%2829._April_2017%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2017-04-29 18:29:04",
+    "object": "FC Red Bull Salzburg gegen SV Ried (29. April 2017) 06",
+    "desc": "league match Austrian Bundesliga",
+    "cats": [
+     "FC Red Bull Salzburg gegen SV Ried (29. April 2017)",
+     "Stefan Lainer in 2017"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2017"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegensvried29april201706",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2017\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2017, after he was 15",
+     "996 x 2008: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 20,
+      "roll": -11,
+      "eyes": 2,
+      "noseOffset": 0.154,
+      "sharp": 688,
+      "quality": null,
+      "lum": 123,
+      "faceShare": 0.42,
+      "pitch": -5,
+      "faces": 1,
+      "facePx": 111
+     },
+     "face": {
+      "x": 0.21970629692077637,
+      "y": 0.09714764356613159,
+      "w": 0.22141492366790771,
+      "h": 0.10988277196884155,
+      "conf": 0.6799592971801758
+     },
+     "crop": {
+      "x": 0.0294,
+      "y": 0.0076,
+      "s": 0.5272,
+      "side": 525,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 46,
+     "rank": 4
+    }
+   },
+   {
+    "order": 316,
+    "file": "FC Red Bull Salzburg versus SK Sturm Graz (10. März 2019) 15.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_versus_SK_Sturm_Graz_(10._M%C3%A4rz_2019)_15.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/FC_Red_Bull_Salzburg_versus_SK_Sturm_Graz_%2810._M%C3%A4rz_2019%29_15.jpg/500px-FC_Red_Bull_Salzburg_versus_SK_Sturm_Graz_%2810._M%C3%A4rz_2019%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1213,
+     "original": false
+    },
+    "original": {
+     "w": 976,
+     "h": 2367,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/FC_Red_Bull_Salzburg_versus_SK_Sturm_Graz_%2810._M%C3%A4rz_2019%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2019-03-10 18:37:44",
+    "object": "FC Red Bull Salzburg versus SK Sturm Graz (10. März 2019) 15",
+    "desc": "League match Austrian Bundesliga 21st round",
+    "cats": [
+     "FC Red Bull Salzburg gegen SK Sturm Graz (10. März 2019)",
+     "Stefan Lainer in 2019"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2019"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburgversussksturmgraz10marz201915",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2019\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2019, after he was 15",
+     "976 x 2367: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 11,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.108,
+      "sharp": 637,
+      "quality": null,
+      "lum": 131,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 112
+     },
+     "face": {
+      "x": 0.5295448303222656,
+      "y": 0.06519044935703278,
+      "w": 0.2241833209991455,
+      "h": 0.09238830208778381,
+      "conf": 0.8701053857803345
+     },
+     "crop": {
+      "x": 0.3525,
+      "y": 0,
+      "s": 0.5338,
+      "side": 521,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 46,
+     "rank": 5
+    }
+   }
+  ],
+  "at": "2026-12-04T10:48:16.496Z",
+  "sharpFloor": 600
+ }
+}

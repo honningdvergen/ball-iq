@@ -1,0 +1,1186 @@
+{
+ "id": "Q52876",
+ "name": "Javier Zanetti",
+ "era": "everyone else",
+ "rank": 185,
+ "category": "Javier Zanetti",
+ "categoriesOnRecord": [
+  "Javier Zanetti"
+ ],
+ "p18": [
+  "Metalist-Inter (2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 17,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 9,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Javier Zanetti"
+   ],
+   "files": 46,
+   "skipped": [
+    [
+     "Javier Zanetti shirts",
+     "shirts or signatures (\"shirts\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 46,
+ "someoneElse": [
+  [
+   "17 aprile al meazza (9689231) (cropped).jpg",
+   "another player's last name",
+   "meazza"
+  ],
+  [
+   "17 aprile al meazza (9689231).jpg",
+   "another player's last name",
+   "meazza"
+  ],
+  [
+   "Javier Zanetti (L), Cristiano Ronaldo (R) – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Javier Zanetti (L), Cristiano Ronaldo (R) – Portugal vs. Argentina, 9th February 2011 (2).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Javier Zanetti et Cristiano Ronaldo.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Javier Zanetti – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Roberto Ayala y Javier Zanetti - 07FEB2007 - Francia - presidencia-govar.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2010 - 1.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2010 - 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2010 - 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2010 - 4.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2011 - 1.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2011 - 2.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2011 - 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2011 - 4 (cropped).png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs CSKA Mosca 2011 - 4.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs cska moscow 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs Russia 2009 - 1.png",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zanetti vs Russia 2009 - 2.png",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Javier Zanetti selección Argentina.jpg",
+   "its text names another player",
+   "\"cristiano ronaldo\""
+  ],
+  [
+   "SavinovsZanetti.jpg",
+   "description: another player's last name",
+   "alberto"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zanetti 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zanetti_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Zanetti_2012.jpg/500px-Zanetti_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2112,
+    "h": 2816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Zanetti_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Roberta Accettulli",
+   "date": "2012-07-15",
+   "object": "Zanetti 2012",
+   "desc": "Javier Zanetti durante Inter-Koper 2-0. Foto scattata da Roberta Accettulli",
+   "cats": [
+    "Javier Zanetti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "zanetti2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2112 x 2816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -49,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.502,
+     "sharp": 131,
+     "quality": null,
+     "lum": 114,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.4343886971473694,
+     "y": 0.19844156503677368,
+     "w": 0.09298431873321533,
+     "h": 0.06973862648010254,
+     "conf": 0.9113697409629822
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Javier Zanetti - 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_-_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Javier_Zanetti_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 441,
+    "h": 507,
+    "original": true
+   },
+   "original": {
+    "w": 441,
+    "h": 507,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Javier_Zanetti_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2011-02-09 21:59:14",
+   "object": "Javier Zanetti - 2011",
+   "desc": "Javier Zanetti",
+   "cats": [
+    "Javier Zanetti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "javierzanetti2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "441 x 507: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 3,
+   "file": "Javier Zanetti - Inter Mailand (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_-_Inter_Mailand_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Javier_Zanetti_-_Inter_Mailand_%281%29.jpg/500px-Javier_Zanetti_-_Inter_Mailand_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Javier_Zanetti_-_Inter_Mailand_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 19:52, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Javier Zanetti - Inter Mailand (1)",
+   "desc": "Javier Zanetti - F.C. Internazionale Milano",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Inter Milan in training",
+    "Javier Zanetti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "javierzanettiintermailand1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.469,
+     "sharp": 413,
+     "quality": null,
+     "lum": 108,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 139
+    },
+    "face": {
+     "x": 0.4235075116157532,
+     "y": 0.16831271350383759,
+     "w": 0.2771849036216736,
+     "h": 0.18476475775241852,
+     "conf": 0.8960744142532349
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Javier Zanetti - Inter Mailand (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_-_Inter_Mailand_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Javier_Zanetti_-_Inter_Mailand_%284%29.jpg/500px-Javier_Zanetti_-_Inter_Mailand_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2400,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Javier_Zanetti_-_Inter_Mailand_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 19:52, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Javier Zanetti - Inter Mailand (4)",
+   "desc": "Javier Zanetti - F.C. Internazionale Milano",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Javier Zanetti",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "javierzanettiintermailand4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2400 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.086,
+     "sharp": 61,
+     "quality": null,
+     "lum": 139,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 44
+    },
+    "face": {
+     "x": 0.4098782539367676,
+     "y": 0.11460281908512115,
+     "w": 0.0880918800830841,
+     "h": 0.08807151019573212,
+     "conf": 0.7934841513633728
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Javier Zanetti - Inter Mailand (4) - cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_-_Inter_Mailand_(4)_-_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Javier_Zanetti_-_Inter_Mailand_%284%29_-_cropped.jpg/500px-Javier_Zanetti_-_Inter_Mailand_%284%29_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 514,
+    "h": 716,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Javier_Zanetti_-_Inter_Mailand_%284%29_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 19:52, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Javier Zanetti - Inter Mailand (4) - cropped",
+   "desc": "Javier Zanetti - F.C. Internazionale Milano",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Javier Zanetti",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "javierzanettiintermailand4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "514 x 716: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -14,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.1,
+     "sharp": 178,
+     "quality": null,
+     "lum": 161,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.39324548840522766,
+     "y": 0.079008087515831,
+     "w": 0.14479228854179382,
+     "h": 0.1040382832288742,
+     "conf": 0.9159978032112122
+    },
+    "crop": {
+     "x": 0.311,
+     "y": 0,
+     "s": 0.3447,
+     "side": 177,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 21,
+    "rank": 1
+   }
+  },
+  {
+   "order": 6,
+   "file": "Javier Zanetti FC Internazionale 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_FC_Internazionale_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Javier_Zanetti_FC_Internazionale_2.jpg/500px-Javier_Zanetti_FC_Internazionale_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 574,
+    "original": false
+   },
+   "original": {
+    "w": 656,
+    "h": 753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Javier_Zanetti_FC_Internazionale_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Майоров Владимир",
+   "date": "2011-10-26",
+   "object": "Javier Zanetti FC Internazionale 2",
+   "desc": "Javier Zanetti.",
+   "cats": [
+    "Javier Zanetti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "javierzanettifcinternazionale2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "656 x 753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Club América v Inter Milan - 2009 - Javier Zanetti (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Club_Am%C3%A9rica_v_Inter_Milan_-_2009_-_Javier_Zanetti_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Club_Am%C3%A9rica_v_Inter_Milan_-_2009_-_Javier_Zanetti_%28cropped%29.jpg/500px-Club_Am%C3%A9rica_v_Inter_Milan_-_2009_-_Javier_Zanetti_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 1095,
+    "h": 1475,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Club_Am%C3%A9rica_v_Inter_Milan_-_2009_-_Javier_Zanetti_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Original: Sona Hovasapyan / Derivative work: Danyele",
+   "date": "Taken on 20 July 2009",
+   "object": "Club América v Inter Milan - 2009 - Javier Zanetti (cropped)",
+   "desc": "Palo Alto (California, USA), July 20, 2009. Club América – Inter Milan 1-1 (5-4 penalties), 2009 World Football Challenge: Inter's defender and captain Javier Zanetti.",
+   "cats": [
+    "Club América v Internazionale (21 July 2009) Friendly Match",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Javier Zanetti",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "clubamericavintermilan2009javierzanetti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1095 x 1475: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.07,
+     "sharp": 147,
+     "quality": null,
+     "lum": 81,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 77
+    },
+    "face": {
+     "x": 0.38326919078826904,
+     "y": 0.13795441389083862,
+     "w": 0.1547970175743103,
+     "h": 0.11482110619544983,
+     "conf": 0.8870192170143127
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Javier Zanetti FC Internazionale.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_FC_Internazionale.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Javier_Zanetti_FC_Internazionale.jpg/500px-Javier_Zanetti_FC_Internazionale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Javier_Zanetti_FC_Internazionale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Майоров Владимир",
+   "date": "2011-10-26",
+   "object": "Javier Zanetti FC Internazionale",
+   "desc": "Javier Zanetti.",
+   "cats": [
+    "Javier Zanetti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "javierzanettifcinternazionale",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "533 x 753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -41,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.463,
+     "sharp": 729,
+     "quality": null,
+     "lum": 183,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 180
+    },
+    "face": {
+     "x": 0.2473834902048111,
+     "y": 0.0992216095328331,
+     "w": 0.3590260148048401,
+     "h": 0.25428736209869385,
+     "conf": 0.8309831023216248
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Javier Zanetti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Javier_Zanetti.jpg/500px-Javier_Zanetti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Javier_Zanetti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Javier Zanetti",
+   "desc": "Javier Zanetti",
+   "cats": [
+    "Javier Zanetti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "javierzanetti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: no room below the chin",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 6,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.044,
+     "sharp": 734,
+     "quality": null,
+     "lum": 118,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 238
+    },
+    "face": {
+     "x": 0.10324867069721222,
+     "y": 0.3284013271331787,
+     "w": 0.47608131170272827,
+     "h": 0.6350559592247009,
+     "conf": 0.8799900412559509
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Club América v Inter Milan - 2009 - Javier Zanetti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Club_Am%C3%A9rica_v_Inter_Milan_-_2009_-_Javier_Zanetti.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Club_Am%C3%A9rica_v_Inter_Milan_-_2009_-_Javier_Zanetti.jpg/500px-Club_Am%C3%A9rica_v_Inter_Milan_-_2009_-_Javier_Zanetti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3200,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Club_Am%C3%A9rica_v_Inter_Milan_-_2009_-_Javier_Zanetti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Sona Hovasapyan",
+   "date": "2009-07-21 13:24",
+   "object": "Club América v Inter Milan - 2009 - Javier Zanetti",
+   "desc": "Club América v Inter, 21 July 2009, Nerazzurri's captain Javier Zanetti (right).",
+   "cats": [
+    "Club América v Internazionale (21 July 2009) Friendly Match",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Javier Zanetti",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "clubamericavintermilan2009javierzanetti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3200 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Javier Zanetti - Inter Mailand (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_-_Inter_Mailand_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Javier_Zanetti_-_Inter_Mailand_%282%29.jpg/500px-Javier_Zanetti_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Javier_Zanetti_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 19:52, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Javier Zanetti - Inter Mailand (2)",
+   "desc": "Javier Zanetti - F.C. Internazionale Milano",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Inter Milan in training",
+    "Javier Zanetti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "javierzanettiintermailand2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Javier Zanetti FC Internazionale 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_FC_Internazionale_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Javier_Zanetti_FC_Internazionale_3.jpg/500px-Javier_Zanetti_FC_Internazionale_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 524,
+    "h": 753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Javier_Zanetti_FC_Internazionale_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Майоров Владимир",
+   "date": "2011-10-26",
+   "object": "Javier Zanetti FC Internazionale 3",
+   "desc": "Javier Zanetti.",
+   "cats": [
+    "Javier Zanetti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Zanetti"
+    ]
+   ],
+   "photoKey": "javierzanettifcinternazionale3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Zanetti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "524 x 753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.064,
+     "sharp": 607,
+     "quality": null,
+     "lum": 143,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 338
+    },
+    "face": {
+     "x": 0.10787215828895569,
+     "y": 0.2045569270849228,
+     "w": 0.675660252571106,
+     "h": 0.4700406789779663,
+     "conf": 0.6925381422042847
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Javier Zanetti 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Zanetti_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Javier_Zanetti_2014.jpg/500px-Javier_Zanetti_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 2448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Javier_Zanetti_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Aky il grande",
+   "date": "2015-06-21 13:54:39",
+   "object": "Javier Zanetti 2014",
+   "desc": "Ultima maglia indossata da Javier Zanetti, quella della stagione 2013-2014",
+   "cats": [
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Javier Zanetti shirts"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "javierzanetti2014",
+   "photoNumber": null,
+   "passed": [
+    "found by a search of all of Commons for \"javier zanetti\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3264 x 2448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Capitan Zanetti - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Capitan_Zanetti_-_panoramio.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Capitan_Zanetti_-_panoramio.jpg/500px-Capitan_Zanetti_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Capitan_Zanetti_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Itto Ogami",
+   "date": "Taken on 12 July 2012",
+   "object": "Capitan Zanetti - panoramio",
+   "desc": "Capitan Zanetti",
+   "cats": [
+    "Javier Zanetti"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "capitanzanettipanoramio",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 6,
+     "quality": null,
+     "lum": 137,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.3816904127597809,
+     "y": 0.24919851124286652,
+     "w": 0.05372673273086548,
+     "h": 0.07162158191204071,
+     "conf": 0.6956451535224915
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-02T21:12:24.958Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"javier zanetti\" filetype:bitmap filew:>499"
+  ],
+  "found": 38,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "already in his list, or already set aside there": 23,
+   "file name: a joining word": 3,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 8
+  },
+  "added": 1,
+  "at": "2026-12-02T23:06:18.311Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:29:35.032Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 46,
+  "removed": {
+   "already in his lists": 33,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 3,
+   "dated outside his playing years ±1": 4,
+   "under 400 px, or very wide": 2,
+   "no standard-width thumbnail": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T12:10:55.267Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:33:42.740Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q52876 filetype:bitmap filew:>499",
+  "found": 32,
+  "removed": {
+   "it depicts another player too": 4,
+   "already in his list, or already set aside there": 24,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:15:35.378Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:47:39.453Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 13,
+  "pass": 1,
+  "clean": 0,
+  "best": "Javier Zanetti - Inter Mailand (4) - cropped.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
+}

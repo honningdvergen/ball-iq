@@ -1,0 +1,1148 @@
+{
+ "id": "Q66586702",
+ "name": "Amine Adli",
+ "era": "playing now",
+ "rank": 5317,
+ "category": "Amine Adli",
+ "categoriesOnRecord": [
+  "Amine Adli"
+ ],
+ "p18": [
+  "Amine Adli 09052026 (1).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 3,
+  "its text names another player": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Amine Adli"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Amine Adli and Tyler Adams 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Amine Adli and Tyler Adams 09052026 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Bafodé Diakité and Amine Adli 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Oscar Bobb and Amine Adli 09052026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "AFC Bournemouth Players 27122025 (3).jpg",
+   "its text names another player",
+   "\"enes unal\""
+  ],
+  [
+   "AFC Bournemouth Players 27122025 (4).jpg",
+   "its text names another player",
+   "\"enes unal\""
+  ],
+  [
+   "AmineAdli.jpg",
+   "description: another player's last name",
+   "lens"
+  ],
+  [
+   "Amine Adli 2.jpg",
+   "depicts: description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Amine Adli 09052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_09052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Amine_Adli_09052026_%281%29.jpg/500px-Amine_Adli_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 587,
+    "original": false
+   },
+   "original": {
+    "w": 3310,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Amine_Adli_09052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 13:31:31",
+   "object": "Amine Adli 09052026 (1)",
+   "desc": "Amine Adli arriving at Craven Cottage prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Amine Adli",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli090520261",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3310 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 8,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.055,
+     "sharp": 269,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 127
+    },
+    "face": {
+     "x": 0.44183290004730225,
+     "y": 0.1762956976890564,
+     "w": 0.2531549334526062,
+     "h": 0.21566250920295715,
+     "conf": 0.7871114611625671
+    },
+    "crop": {
+     "x": 0.2486,
+     "y": 0.0006,
+     "s": 0.6027,
+     "side": 1995,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 2
+   }
+  },
+  {
+   "order": 2,
+   "file": "Amine Adli (2020-09-14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_(2020-09-14).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Amine_Adli_%282020-09-14%29.jpg/500px-Amine_Adli_%282020-09-14%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Amine_Adli_%282020-09-14%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gaillac",
+   "date": "2020-09-14 19:27:28",
+   "object": "Amine Adli (2020-09-14)",
+   "desc": "Amine Adli warming up on September 14, 2020 at the Toulouse Stadium. 3th day of the season 2020-2022 of Ligue 2, Toulouse FC - FC Sochaux Montbéliard.",
+   "cats": [
+    "Amine Adli",
+    "Players of Toulouse Football Club"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli20200914",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2592 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.145,
+     "sharp": 44,
+     "quality": null,
+     "lum": 94,
+     "pitch": -21,
+     "faces": 1,
+     "facePx": 42
+    },
+    "face": {
+     "x": 0.18128043413162231,
+     "y": 0.13680969178676605,
+     "w": 0.08405232429504395,
+     "h": 0.056061893701553345,
+     "conf": 0.7849511504173279
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Amine Adli 00-01-04.88.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_00-01-04.88.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Amine_Adli_00-01-04.88.png/500px-Amine_Adli_00-01-04.88.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 665,
+    "h": 831,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Amine_Adli_00-01-04.88.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2026/01/25",
+   "object": "Amine Adli 00-01-04.88",
+   "desc": "Amine Adli after scoring in AFC Bournemouth 3–2 Liverpool on December 15, 2025",
+   "cats": [
+    "Amine Adli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli00010488",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "665 x 831: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Amine Adli, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Amine_Adli%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg/500px-Amine_Adli%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 775,
+    "original": false
+   },
+   "original": {
+    "w": 2520,
+    "h": 3904,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Amine_Adli%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pyaet",
+   "date": "2022-07-31 13:30:09",
+   "object": "Amine Adli, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1)",
+   "desc": "Amine Adli auf der Saisoneröffnung 2022/23 von Bayer 04 Leverkusen",
+   "cats": [
+    "Amine Adli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli20220731saisoneroffnungbayer04leverkusen1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2520 x 3904: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 51,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.587,
+     "sharp": 221,
+     "quality": null,
+     "lum": 169,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.4404207170009613,
+     "y": 0.0934642106294632,
+     "w": 0.22774794697761536,
+     "h": 0.14690490067005157,
+     "conf": 0.8118399381637573
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Amine Adli 09052026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_09052026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Amine_Adli_09052026_%282%29.jpg/500px-Amine_Adli_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 923,
+    "original": false
+   },
+   "original": {
+    "w": 2107,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Amine_Adli_09052026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 14:29:18",
+   "object": "Amine Adli 09052026 (2)",
+   "desc": "Amine Adli warming up prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Amine Adli",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli090520262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2107 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.283,
+     "sharp": 115,
+     "quality": null,
+     "lum": 100,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 115
+    },
+    "face": {
+     "x": 0.4419614374637604,
+     "y": 0.18200354278087616,
+     "w": 0.22908207774162292,
+     "h": 0.12407974898815155,
+     "conf": 0.8497880697250366
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Amine Adli 09052026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_09052026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Amine_Adli_09052026_%283%29.jpg/500px-Amine_Adli_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 766,
+    "original": false
+   },
+   "original": {
+    "w": 2345,
+    "h": 3592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Amine_Adli_09052026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 14:34:38",
+   "object": "Amine Adli 09052026 (3)",
+   "desc": "Amine Adli warming up prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Amine Adli",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli090520263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2345 x 3592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.358,
+     "sharp": 269,
+     "quality": null,
+     "lum": 112,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 154
+    },
+    "face": {
+     "x": 0.14363032579421997,
+     "y": 0.23831023275852203,
+     "w": 0.3075310289859772,
+     "h": 0.20070607960224152,
+     "conf": 0.852677583694458
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Amine Adli 09052026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_09052026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Amine_Adli_09052026_%284%29.jpg/500px-Amine_Adli_09052026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 3416,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Amine_Adli_09052026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 14:52:43",
+   "object": "Amine Adli 09052026 (4)",
+   "desc": "Amine Adli leaving the pitch prior to the match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Amine Adli",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli090520264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3416 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -62,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.822,
+     "sharp": 149,
+     "quality": null,
+     "lum": 104,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 108
+    },
+    "face": {
+     "x": 0.19205644726753235,
+     "y": 0.09373173862695694,
+     "w": 0.21598294377326965,
+     "h": 0.18983188271522522,
+     "conf": 0.7327320575714111
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Amine Adli 09052026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_09052026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Amine_Adli_09052026_%285%29.jpg/500px-Amine_Adli_09052026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 781,
+    "original": false
+   },
+   "original": {
+    "w": 2488,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Amine_Adli_09052026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 16:02:15",
+   "object": "Amine Adli 09052026 (5)",
+   "desc": "Amine Adli warming up, as the match between Fulham and AFC Bournemouth about to start in the second-half",
+   "cats": [
+    "Amine Adli",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli090520265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2488 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Amine Adli 09052026 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_09052026_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Amine_Adli_09052026_%286%29.jpg/500px-Amine_Adli_09052026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 760,
+    "original": false
+   },
+   "original": {
+    "w": 2309,
+    "h": 3508,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Amine_Adli_09052026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-09 16:46:09",
+   "object": "Amine Adli 09052026 (6)",
+   "desc": "Amine Adli during the ongoing match between Fulham and AFC Bournemouth.",
+   "cats": [
+    "Amine Adli",
+    "Fulham v AFC Bournemouth, 9 May 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli090520266",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2309 x 3508: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.382,
+     "sharp": 174,
+     "quality": null,
+     "lum": 108,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 87
+    },
+    "face": {
+     "x": 0.2581046521663666,
+     "y": 0.16292743384838104,
+     "w": 0.17490309476852417,
+     "h": 0.11510531604290009,
+     "conf": 0.6679196953773499
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Amine Adli 27122025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_27122025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Amine_Adli_27122025_%283%29.jpg/500px-Amine_Adli_27122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 787,
+    "original": false
+   },
+   "original": {
+    "w": 1916,
+    "h": 3016,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Amine_Adli_27122025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:48:12",
+   "object": "Amine Adli 27122025 (3)",
+   "desc": "Amine Adli pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Amine Adli",
+    "Brentford v AFC Bournemouth, 27 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli271220253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1916 x 3016: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 5,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.038,
+     "sharp": 736,
+     "quality": null,
+     "lum": 118,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.4544500708580017,
+     "y": 0.20270593464374542,
+     "w": 0.2285834550857544,
+     "h": 0.1452261060476303,
+     "conf": 0.9451018571853638
+    },
+    "crop": {
+     "x": 0.2867,
+     "y": 0.0843,
+     "s": 0.5442,
+     "side": 1043,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 1
+   }
+  },
+  {
+   "order": 11,
+   "file": "Amine Adli 27122025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_27122025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Amine_Adli_27122025_%284%29.jpg/500px-Amine_Adli_27122025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 967,
+    "original": false
+   },
+   "original": {
+    "w": 1236,
+    "h": 2390,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Amine_Adli_27122025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 17:51:29",
+   "object": "Amine Adli 27122025 (4)",
+   "desc": "Amine Adli pictured after the match between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Amine Adli",
+    "Brentford v AFC Bournemouth, 27 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli271220254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1236 x 2390: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -26,
+     "eyes": 2,
+     "noseOffset": 0.334,
+     "sharp": 442,
+     "quality": null,
+     "lum": 80,
+     "pitch": -17,
+     "faces": 1,
+     "facePx": 388
+    },
+    "face": {
+     "x": 0,
+     "y": 0.18661676347255707,
+     "w": 0.7759702205657959,
+     "h": 0.40122443437576294,
+     "conf": 0.7348129153251648
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Amine Adli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Amine_Adli.jpg/500px-Amine_Adli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 1214,
+    "h": 1495,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Amine_Adli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nebuno",
+   "date": "2020-02-13 12:42:26",
+   "object": "Amine Adli",
+   "desc": "Amine Adli signant un autographe après une séance d'entraînement avec le Toulouse FC le 13 février 2020.",
+   "cats": [
+    "Amine Adli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1214 x 1495: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.024,
+     "sharp": 855,
+     "quality": null,
+     "lum": 138,
+     "faceShare": 0.42,
+     "pitch": 44,
+     "faces": 1,
+     "facePx": 112
+    },
+    "face": {
+     "x": 0.47241365909576416,
+     "y": 0.2485799491405487,
+     "w": 0.22467929124832153,
+     "h": 0.18238979578018188,
+     "conf": 0.8863687515258789
+    },
+    "crop": {
+     "x": 0.2998,
+     "y": 0.0998,
+     "s": 0.535,
+     "side": 649,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 3
+   }
+  },
+  {
+   "order": 13,
+   "file": "Amine Adli 27122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_27122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Amine_Adli_27122025_%281%29.jpg/500px-Amine_Adli_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 366,
+    "original": false
+   },
+   "original": {
+    "w": 3830,
+    "h": 2803,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Amine_Adli_27122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 15:56:44",
+   "object": "Amine Adli 27122025 (1)",
+   "desc": "Amine Adli warming up at half-time between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Amine Adli",
+    "Brentford v AFC Bournemouth, 27 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli271220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3830 x 2803: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -54,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.717,
+     "sharp": 18,
+     "quality": null,
+     "lum": 136,
+     "pitch": -10,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.4371476471424103,
+     "y": 0.2600688338279724,
+     "w": 0.1111469566822052,
+     "h": 0.1518227458000183,
+     "conf": 0.8255501389503479
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Amine Adli 27122025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amine_Adli_27122025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Amine_Adli_27122025_%282%29.jpg/500px-Amine_Adli_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Amine_Adli_27122025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-27 16:01:53",
+   "object": "Amine Adli 27122025 (2)",
+   "desc": "Amine Adli warming up at half-time between Brentford and AFC Bournemouth.",
+   "cats": [
+    "Amine Adli",
+    "Brentford v AFC Bournemouth, 27 December 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Amine Adli"
+    ]
+   ],
+   "photoKey": "amineadli271220252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Amine Adli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": -19,
+     "eyes": 2,
+     "noseOffset": 0.137,
+     "sharp": 58,
+     "quality": null,
+     "lum": 98,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 74
+    },
+    "face": {
+     "x": 0.4335314631462097,
+     "y": 0.2649227976799011,
+     "w": 0.14784479141235352,
+     "h": 0.19718283414840698,
+     "conf": 0.9238501191139221
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 14,
+ "at": "2026-12-03T23:55:42.898Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:38:56.260Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 14,
+  "pass": 3,
+  "clean": 2,
+  "best": "Amine Adli 27122025 (3).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:16.755Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "his whole name is not in its file name": 2,
+   "already in his lists": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:30:17.338Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q66586702 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:56:47.184Z"
+ }
+}

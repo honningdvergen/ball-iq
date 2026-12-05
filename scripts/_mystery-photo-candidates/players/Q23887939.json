@@ -1,0 +1,341 @@
+{
+ "id": "Q23887939",
+ "name": "Nikola Milenković",
+ "era": "playing now",
+ "rank": 2667,
+ "category": "Nikola Milenković",
+ "categoriesOnRecord": [
+  "Nikola Milenković"
+ ],
+ "p18": [
+  "Nikola Milenković 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "under 400 px, or very wide": 3,
+  "also in another person's category": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 8,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nikola Milenković"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Brazil vs Serbia WC2022 Serbian players struggling.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Serbia WC2022 Vinicius Jr and serbian players.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Callum Hudson-Odoi, Omari Hutchinson and Nikola Milenković 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Callum Hudson-Odoi, Omari Hutchinson and Nikola Milenković 22122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 023.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 100.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Morgan Gibbs-White and Nikola Milenković 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Morgan Gibbs-White and Nikola Milenković 22122025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nikola Milenkovic and Joe Barone.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nikola Milenković and Raúl Jiménez 22122025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nikola Milenković.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Branislav Ivanović\")"
+  ],
+  [
+   "Rinnovo Nikola Milenkovic.jpg",
+   "description: another player's last name",
+   "barone"
+  ],
+  [
+   "Utakmica između Crne Gore i Srbije 37.jpg",
+   "its text names another player",
+   "\"nemanja gudelj\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nikola Milenković 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Milenkovi%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nikola_Milenkovi%C4%87_2018.jpg/500px-Nikola_Milenkovi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nikola_Milenkovi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-27 20:39:03",
+   "object": "Nikola Milenković 2018",
+   "desc": "Сборная Бразилии оставляет Сербию за бортом ЧМ-2018 и выходит в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Nikola Milenković"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nikola Milenković"
+    ]
+   ],
+   "photoKey": "nikolamilenkovic2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -24,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.227,
+     "sharp": 1092,
+     "quality": null,
+     "lum": 119,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 134
+    },
+    "face": {
+     "x": 0.22169868648052216,
+     "y": 0.09646005183458328,
+     "w": 0.2674322724342346,
+     "h": 0.20048433542251587,
+     "conf": 0.8674529790878296
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Nikola Milenković 22122025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nikola_Milenkovi%C4%87_22122025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nikola_Milenkovi%C4%87_22122025_%281%29.jpg/500px-Nikola_Milenkovi%C4%87_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 580,
+    "original": false
+   },
+   "original": {
+    "w": 2308,
+    "h": 2675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Nikola_Milenkovi%C4%87_22122025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-12-22 19:43:59",
+   "object": "Nikola Milenković 22122025 (1)",
+   "desc": "Nikola Milenković warming up prior to the match between Fulham and Nottingham Forest",
+   "cats": [
+    "Fulham v Nottingham Forest, 22 December 2025",
+    "Nikola Milenković"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nikola Milenković"
+    ]
+   ],
+   "photoKey": "nikolamilenkovic221220251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nikola Milenković\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2308 x 2675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.22,
+     "sharp": 173,
+     "quality": null,
+     "lum": 135,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 151
+    },
+    "face": {
+     "x": 0.26832014322280884,
+     "y": 0.145066037774086,
+     "w": 0.3026176691055298,
+     "h": 0.2609226107597351,
+     "conf": 0.7161745429039001
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T18:24:09.066Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:31:31.664Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nikola milenkovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "outside his category: his whole name not in its file name or title": 8,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T05:53:40.255Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:35:10.584Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 26,
+  "removed": {
+   "already in his lists": 16,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 8
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:37:40.145Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "playing now, and not dated 2020 or later": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:25:57.405Z"
+ }
+}

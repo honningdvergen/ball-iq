@@ -1,0 +1,207 @@
+{
+ "id": "Q68650133",
+ "name": "Evan Ferguson",
+ "era": "stopped in 2015 or later",
+ "rank": 5742,
+ "category": "Evan Ferguson",
+ "categoriesOnRecord": [
+  "Evan Ferguson"
+ ],
+ "p18": [
+  "Evan Ferguson YantsImages - Asatur Yesayants 626 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 10,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Evan Ferguson"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Evan Ferguson (cropped) WWFC vs Brighton & Hove Albion 4.3.2022 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lallana, Tosin, Hooper, Lukic 02032024.jpg",
+   "another player's last name",
+   "lallana"
+  ],
+  [
+   "Ugochukwu Iwu, Evan Ferguson YantsImages - Asatur Yesayants 656.jpg",
+   "another player's last name",
+   "ugochukwu"
+  ],
+  [
+   "WWFC vs Brighton & Hove Albion 4.3.2022 (1).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Erik Piloyan, Evan Ferguson YantsImages - Asatur Yesayants 675.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Erik Piloyan, Evan Ferguson YantsImages - Asatur Yesayants 676.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson YantsImages - Asatur Yesayants 626 (cropped).jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson, Henri Avagyan YantsImages - Asatur Yesayants 678.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson, Henri Avagyan YantsImages - Asatur Yesayants 679.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson, Henri Avagyan YantsImages - Asatur Yesayants 680.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson, Henri Avagyan YantsImages - Asatur Yesayants 681.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Henri Avagyan, Sergei Muradian, Evan Ferguson YantsImages - Asatur Yesayants 658.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Tigran Barseghyan, Evan Ferguson YantsImages - Asatur Yesayants 626.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Tigran Barseghyan, Evan Ferguson YantsImages - Asatur Yesayants 627.jpg",
+   "description: another player's last name",
+   "dublin"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:58:06.839Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:41:28.086Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"evan ferguson\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:28:56.959Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:37:30.861Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "already in his lists": 14,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:54:12.197Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 10,
+  "removed": {
+   "dated outside his playing years ±1": 10
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:30:51.172Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q68650133 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:58:56.323Z"
+ }
+}

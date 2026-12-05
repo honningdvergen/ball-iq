@@ -1,0 +1,451 @@
+{
+ "id": "Q380692",
+ "name": "Ryoichi Maeda",
+ "era": "stopped in 2015 or later",
+ "rank": 568,
+ "category": "Ryoichi Maeda",
+ "categoriesOnRecord": [
+  "Ryoichi Maeda"
+ ],
+ "p18": [
+  "Ryoichi Maeda - big.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryoichi Maeda"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "doubts": [
+  [
+   "Ryoichi Maeda - big.jpg",
+   "description: another player's last name",
+   "yamazaki"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ryoichi Maeda (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryoichi_Maeda_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ryoichi_Maeda_%28cropped%29.jpg/500px-Ryoichi_Maeda_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 597,
+    "original": false
+   },
+   "original": {
+    "w": 619,
+    "h": 739,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ryoichi_Maeda_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 14:12",
+   "object": "Ryoichi Maeda (cropped)",
+   "desc": "Ryoichi Maeda, cropped from DSC_7680",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Ryoichi Maeda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryoichi Maeda"
+    ]
+   ],
+   "photoKey": "ryoichimaeda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryoichi Maeda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "619 x 739: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.218,
+     "sharp": 833,
+     "quality": null,
+     "lum": 71,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 130
+    },
+    "face": {
+     "x": 0.4089050889015198,
+     "y": 0.1228102594614029,
+     "w": 0.26070845127105713,
+     "h": 0.21836377680301666,
+     "conf": 0.8030282258987427
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ryoichi Maeda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryoichi_Maeda.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ryoichi_Maeda.jpg/500px-Ryoichi_Maeda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1277,
+    "original": false
+   },
+   "original": {
+    "w": 654,
+    "h": 1670,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ryoichi_Maeda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 14:12",
+   "object": "Ryoichi Maeda",
+   "desc": "Ryoichi Maeda, cropped from DSC_7680",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Ryoichi Maeda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryoichi Maeda"
+    ]
+   ],
+   "photoKey": "ryoichimaeda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryoichi Maeda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "654 x 1670: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.207,
+     "sharp": 460,
+     "quality": null,
+     "lum": 105,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 101
+    },
+    "face": {
+     "x": 0.4118192791938782,
+     "y": 0.06591151654720306,
+     "w": 0.20184361934661865,
+     "h": 0.07903927564620972,
+     "conf": 0.6344016790390015
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ryoichi Maeda - 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryoichi_Maeda_-_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ryoichi_Maeda_-_3.jpg/500px-Ryoichi_Maeda_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1045,
+    "original": false
+   },
+   "original": {
+    "w": 701,
+    "h": 1465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ryoichi_Maeda_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-11-03 14:26",
+   "object": "Ryoichi Maeda - 3",
+   "desc": "DSC_7694",
+   "cats": [
+    "Júbilo Iwata vs Sanfrecce Hiroshima 3 November 2010 - J League Cup Final",
+    "Ryoichi Maeda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryoichi Maeda"
+    ]
+   ],
+   "photoKey": "ryoichimaeda3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryoichi Maeda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "701 x 1465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -11,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.096,
+     "sharp": 231,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.20002484321594238,
+     "y": 0.07985269278287888,
+     "w": 0.20671695470809937,
+     "h": 0.09888581186532974,
+     "conf": 0.9090576171875
+    },
+    "crop": {
+     "x": 0.0774,
+     "y": 0,
+     "s": 0.4922,
+     "side": 345,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 1
+   }
+  },
+  {
+   "order": 4,
+   "file": "Maeda Ryoichi FCT.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maeda_Ryoichi_FCT.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Maeda_Ryoichi_FCT.jpg/500px-Maeda_Ryoichi_FCT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 989,
+    "original": false
+   },
+   "original": {
+    "w": 569,
+    "h": 1126,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Maeda_Ryoichi_FCT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Whispered11",
+   "date": "2016-04-16 17:08:16",
+   "object": "Maeda Ryoichi FCT",
+   "desc": "Ryoichi Maeda after the Tamagawa Clasico - the match between FC Tokyo and Kawasaki Frontale - played at Ajinomoto Stadium 16th April 2016.",
+   "cats": [
+    "FC Tokyo vs Kawasaki Frontale, 16 April 2016",
+    "Ryoichi Maeda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ryoichi Maeda"
+    ]
+   ],
+   "photoKey": "maedaryoichifct",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ryoichi Maeda\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "569 x 1126: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 49,
+     "roll": -17,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 22,
+     "quality": null,
+     "lum": 120,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.4396798014640808,
+     "y": 0.11554484069347382,
+     "w": 0.1452639102935791,
+     "h": 0.07343551516532898,
+     "conf": 0.7171285152435303
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-03T17:39:24.664Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-03T18:53:59.199Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Ryoichi Maeda - 3.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ryoichi maeda\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-03T19:07:21.667Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:18:58.864Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 18,
+   "pitch": 10,
+   "sharp": 1000,
+   "faceOrigPx": 600,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: lookingDown": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-03T19:25:29.687Z"
+ },
+ "faceLook": {
+  "version": 4,
+  "rule": "anywhere in his own category tree; every rule but \"his whole name in its name or description\", which his face replaces (within 0.45 of his references, 0.15 closer than anyone else's); one face, at the top level",
+  "references": 3,
+  "listed": 7,
+  "removed": {
+   "already in his lists": 4,
+   "passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)": 1,
+   "under 400 px, or very wide": 1,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "single": false,
+  "at": "2026-12-03T20:51:35.569Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T07:38:58.010Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q380692 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T21:27:50.588Z"
+ }
+}

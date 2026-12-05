@@ -1,0 +1,1458 @@
+{
+ "id": "Q87715532",
+ "name": "Moisés Caicedo",
+ "era": "playing now",
+ "rank": 1752,
+ "category": "Moisés Caicedo",
+ "categoriesOnRecord": [
+  "Moisés Caicedo"
+ ],
+ "p18": [
+  "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 14,
+  "file name: a joining word": 6,
+  "file name: another player's last name": 1,
+  "not a picture": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 30,
+  "under 400 px, or very wide": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Moisés Caicedo"
+   ],
+   "files": 77,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 78,
+ "someoneElse": [
+  [
+   "Alan Franco Cote D'Ivoire v Ecuador 14 June 2026-106.jpg",
+   "another player's whole name",
+   "alan franco"
+  ],
+  [
+   "Chelsea and Wolves teams line up 20 January 2025.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Enciso 2022 2.jpg",
+   "another player's last name",
+   "enciso"
+  ],
+  [
+   "Enner Valencia Emmanuel Agbadou Cote D'Ivoire v Ecuador 14 June 2026-101.jpg",
+   "another player's whole name",
+   "enner valencia"
+  ],
+  [
+   "Florian Wirtz 17, Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "florian wirtz"
+  ],
+  [
+   "John Yeboah Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-178.jpg",
+   "another player's whole name",
+   "john yeboah"
+  ],
+  [
+   "Manuel Neuer 1, Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "manuel neuer"
+  ],
+  [
+   "Manuel Neuer 1, Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "manuel neuer"
+  ],
+  [
+   "Moises Caicedo 23, Florian Wirtz 17 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "florian wirtz"
+  ],
+  [
+   "Moises Caicedo 23, Florian Wirtz 17 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "florian wirtz"
+  ],
+  [
+   "Moises Caicedo 23, Kai Havertz 7˜ Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "kai havertz"
+  ],
+  [
+   "Moises Caicedo 23, Pedro Vite 15, Florian Wirtz 17 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "florian wirtz"
+  ],
+  [
+   "P20250713DT-1151 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1173 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1176 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1236 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Pedro Vite Bazoumana Toure Cote D'Ivoire v Ecuador 14 June 2026-149.jpg",
+   "another player's whole name",
+   "bazoumana toure"
+  ],
+  [
+   "Piero Hincapie 3, Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "another player's whole name",
+   "piero hincapie"
+  ],
+  [
+   "Piero Hincapie 3, Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 02.jpg",
+   "another player's whole name",
+   "piero hincapie"
+  ],
+  [
+   "Willian Pacho Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-167.jpg",
+   "another player's whole name",
+   "willian pacho"
+  ],
+  [
+   "WWFC vs Brighton & Hove Albion 4.3.2022.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01 (cropped).jpg",
+   "its text names another player",
+   "\"florian wirtz\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Ecuador_v_Germany_25_June_2026-051_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Moises_Caicedo_Ecuador_v_Germany_25_June_2026-051_%28cropped%29.jpg/500px-Moises_Caicedo_Ecuador_v_Germany_25_June_2026-051_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2753,
+    "h": 4129,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Moises_Caicedo_Ecuador_v_Germany_25_June_2026-051_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 15:52:27",
+   "object": "Moises Caicedo Ecuador v Germany 25 June 2026-051 (cropped)",
+   "desc": "Moises Caicedo during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "moisescaicedoecuadorvgermany25june2026051",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2753 x 4129: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 715,
+     "quality": null,
+     "lum": 158,
+     "faceShare": 0.421,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 210
+    },
+    "face": {
+     "x": 0.32834553718566895,
+     "y": 0.1264551430940628,
+     "w": 0.42065346240997314,
+     "h": 0.28043174743652344,
+     "conf": 0.8645901083946228
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2753,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 3
+   }
+  },
+  {
+   "order": 2,
+   "file": "Moises Caicedo 2022 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_2022_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Moises_Caicedo_2022_%28cropped%29.jpg/500px-Moises_Caicedo_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 742,
+    "original": false
+   },
+   "original": {
+    "w": 735,
+    "h": 1091,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Moises_Caicedo_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 14:32:14",
+   "object": "Moises Caicedo 2022 (cropped)",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Moisés Caicedo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedo2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "735 x 1091: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 38,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.334,
+     "sharp": 1187,
+     "quality": null,
+     "lum": 91,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 176
+    },
+    "face": {
+     "x": 0.38776299357414246,
+     "y": 0.18687374889850616,
+     "w": 0.3513322174549103,
+     "h": 0.23675213754177094,
+     "conf": 0.7525519132614136
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Moises Caicedo 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Moises_Caicedo_2022.jpg/500px-Moises_Caicedo_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 618,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 2783,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Moises_Caicedo_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 14:32:14",
+   "object": "Moises Caicedo 2022",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Moisés Caicedo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedo2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2250 x 2783: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": 15,
+     "eyes": 2,
+     "noseOffset": 0.354,
+     "sharp": 151,
+     "quality": null,
+     "lum": 114,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.3029351830482483,
+     "y": 0.09464965760707855,
+     "w": 0.11042007803916931,
+     "h": 0.08934392035007477,
+     "conf": 0.7765451669692993
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Moisés Caicedo 20042025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mois%C3%A9s_Caicedo_20042025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mois%C3%A9s_Caicedo_20042025_%281%29.jpg/500px-Mois%C3%A9s_Caicedo_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 974,
+    "h": 1461,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Mois%C3%A9s_Caicedo_20042025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-04-20 12:34:10",
+   "object": "Moisés Caicedo 20042025 (1)",
+   "desc": "Moisés Caicedo arriving at Craven Cottage prior to the Premier League match between Fulham and Chelsea on 20 April 2025.",
+   "cats": [
+    "Fulham v Chelsea, 20 April 2025",
+    "Moisés Caicedo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedo200420251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "974 x 1461: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 52,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.534,
+     "sharp": 118,
+     "quality": null,
+     "lum": 72,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.5489633679389954,
+     "y": 0.13054199516773224,
+     "w": 0.2035338282585144,
+     "h": 0.13567878305912018,
+     "conf": 0.7044640779495239
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-43 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-43_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-43_%28cropped%29.jpg/500px-Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-43_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2667,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-43_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:35:12",
+   "object": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-43 (cropped)",
+   "desc": "Moises Caicedo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Moisés Caicedo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedocotedivoirevecuador14june202643",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2667 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.209,
+     "sharp": 1693,
+     "quality": null,
+     "lum": 87,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 171
+    },
+    "face": {
+     "x": 0.2973991632461548,
+     "y": 0.11817864328622818,
+     "w": 0.3425973653793335,
+     "h": 0.22838985919952393,
+     "conf": 0.8445111513137817
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_04.jpg/500px-Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3669,
+    "h": 5504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 16:44:26",
+   "object": "Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 04",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Moises Caicedo #23 of Ecuador during the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Moisés Caicedo",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedo23ecuadorvgermanyat2026fifaworldcupbyyantsimages04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3669 x 5504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.3,
+     "sharp": 170,
+     "quality": null,
+     "lum": 127,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 44
+    },
+    "face": {
+     "x": 0.33228832483291626,
+     "y": 0.18600256741046906,
+     "w": 0.08786189556121826,
+     "h": 0.05855371057987213,
+     "conf": 0.7274178862571716
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-214.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-214.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-214.jpg/500px-Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 20:45:12",
+   "object": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-214",
+   "desc": "Moises Caicedo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Moisés Caicedo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedocotedivoirevecuador14june2026214",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.278,
+     "sharp": 244,
+     "quality": null,
+     "lum": 100,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.45569396018981934,
+     "y": 0.1882498562335968,
+     "w": 0.09924489259719849,
+     "h": 0.0661613941192627,
+     "conf": 0.6960311532020569
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-244.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-244.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-244.jpg/500px-Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 20:59:28",
+   "object": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-244",
+   "desc": "Moises Caicedo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Moisés Caicedo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedocotedivoirevecuador14june2026244",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.174,
+     "sharp": 440,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.4739390015602112,
+     "y": 0.17065991461277008,
+     "w": 0.11829882860183716,
+     "h": 0.07888349890708923,
+     "conf": 0.7991135120391846
+    },
+    "crop": {
+     "x": 0.3733,
+     "y": 0.1064,
+     "s": 0.2817,
+     "side": 939,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 2
+   }
+  },
+  {
+   "order": 9,
+   "file": "Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg/500px-Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5853,
+    "h": 3902,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 16:11:37",
+   "object": "Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 01",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Moises Caicedo #23 reacts during the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Moisés Caicedo",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedo23ecuadorvgermanyat2026fifaworldcupbyyantsimages01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5853 x 3902: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 4,
+     "quality": null,
+     "lum": 90,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.4540833532810211,
+     "y": 0.3097468912601471,
+     "w": 0.04739698767662048,
+     "h": 0.07117772102355957,
+     "conf": 0.6719939708709717
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-39.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-39.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-39.jpg/500px-Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:34:05",
+   "object": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-39",
+   "desc": "Moises Caicedo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Moisés Caicedo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedocotedivoirevecuador14june202639",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.455,
+     "sharp": 201,
+     "quality": null,
+     "lum": 106,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.41288262605667114,
+     "y": 0.10474571585655212,
+     "w": 0.12427687644958496,
+     "h": 0.08281788229942322,
+     "conf": 0.862368643283844
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg/500px-Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5709,
+    "h": 3806,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 16:11:38",
+   "object": "Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 03",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Moises Caicedo #23 reacts during the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Moisés Caicedo",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedo23ecuadorvgermanyat2026fifaworldcupbyyantsimages03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5709 x 3806: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-43.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-43.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-43.jpg/500px-Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:35:12",
+   "object": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-43",
+   "desc": "Moises Caicedo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Moisés Caicedo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedocotedivoirevecuador14june202643",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.229,
+     "sharp": 1834,
+     "quality": null,
+     "lum": 98,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 138
+    },
+    "face": {
+     "x": 0.30678611993789673,
+     "y": 0.12121269851922989,
+     "w": 0.27621644735336304,
+     "h": 0.18409651517868042,
+     "conf": 0.8636547923088074
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05.jpg/500px-Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 7101,
+    "h": 4734,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Moises_Caicedo_23_Ecuador_v_Germany_at_2026_Fifa_World_Cup_by_YantsImages_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "YantsImages",
+   "date": "2026-06-25 18:11:46",
+   "object": "Moises Caicedo 23 Ecuador v Germany at 2026 Fifa World Cup by YantsImages 05",
+   "desc": "EAST RUTHERFORD, UNITED STATES - June 25: Moises Caicedo #23 of Ecuador celebrate after winning the FIFA World Cup 2026 Group E match between Ecuador and Germany on June 25, 2026 MetLife Stadium, East Rutherford, New Jersey",
+   "cats": [
+    "Moisés Caicedo",
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedo23ecuadorvgermanyat2026fifaworldcupbyyantsimages05",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "7101 x 4734: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.728,
+     "sharp": 541,
+     "quality": null,
+     "lum": 149,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.4689323604106903,
+     "y": 0.18411961197853088,
+     "w": 0.1524759829044342,
+     "h": 0.22893309593200684,
+     "conf": 0.7473300695419312
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-9.jpg/500px-Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Moises_Caicedo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:11:50",
+   "object": "Moises Caicedo Cote D'Ivoire v Ecuador 14 June 2026-9",
+   "desc": "Moises Caicedo during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Moisés Caicedo",
+    "Nilson Angulo",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moisés Caicedo"
+    ]
+   ],
+   "photoKey": "moisescaicedocotedivoirevecuador14june20269",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moisés Caicedo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Moises Caicedo Ecuador v Germany 25 June 2026-089.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Ecuador_v_Germany_25_June_2026-089.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Moises_Caicedo_Ecuador_v_Germany_25_June_2026-089.jpg/500px-Moises_Caicedo_Ecuador_v_Germany_25_June_2026-089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Moises_Caicedo_Ecuador_v_Germany_25_June_2026-089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 16:07:50",
+   "object": "Moises Caicedo Ecuador v Germany 25 June 2026-089",
+   "desc": "Moises Caicedo during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "moisescaicedoecuadorvgermany25june2026089",
+   "photoNumber": null,
+   "query": "moises caicedo",
+   "passed": [
+    "found by a search of all of Commons for \"moises caicedo\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.056,
+     "sharp": 383,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.460605263710022,
+     "y": 0.13157719373703003,
+     "w": 0.13103479146957397,
+     "h": 0.08735476434230804,
+     "conf": 0.8786777257919312
+    },
+    "crop": {
+     "x": 0.3769,
+     "y": 0.0603,
+     "s": 0.312,
+     "side": 1040,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 1
+   }
+  },
+  {
+   "order": 16,
+   "file": "Moises Caicedo Ecuador v Germany 25 June 2026-132.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Ecuador_v_Germany_25_June_2026-132.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Moises_Caicedo_Ecuador_v_Germany_25_June_2026-132.jpg/500px-Moises_Caicedo_Ecuador_v_Germany_25_June_2026-132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Moises_Caicedo_Ecuador_v_Germany_25_June_2026-132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 16:26:17",
+   "object": "Moises Caicedo Ecuador v Germany 25 June 2026-132",
+   "desc": "Moises Caicedo during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "moisescaicedoecuadorvgermany25june2026132",
+   "photoNumber": null,
+   "query": "moises caicedo",
+   "passed": [
+    "found by a search of all of Commons for \"moises caicedo\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 134,
+     "quality": null,
+     "lum": 99,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4627563953399658,
+     "y": 0.1536708027124405,
+     "w": 0.1143997311592102,
+     "h": 0.07626029849052429,
+     "conf": 0.8333306312561035
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 17,
+   "file": "Moises Caicedo Ecuador v Germany 25 June 2026-241.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moises_Caicedo_Ecuador_v_Germany_25_June_2026-241.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Moises_Caicedo_Ecuador_v_Germany_25_June_2026-241.jpg/500px-Moises_Caicedo_Ecuador_v_Germany_25_June_2026-241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Moises_Caicedo_Ecuador_v_Germany_25_June_2026-241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-25 17:49:27",
+   "object": "Moises Caicedo Ecuador v Germany 25 June 2026-241",
+   "desc": "Moises Caicedo during Ecuador v Germany on 25 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (Ecuador v Germany, 25 June 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "moisescaicedoecuadorvgermany25june2026241",
+   "photoNumber": null,
+   "query": "moises caicedo",
+   "passed": [
+    "found by a search of all of Commons for \"moises caicedo\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 895,
+     "quality": null,
+     "lum": 153,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.4797289967536926,
+     "y": 0.16775566339492798,
+     "w": 0.19010066986083984,
+     "h": 0.1267644166946411,
+     "conf": 0.6488215923309326
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 14,
+ "at": "2026-12-03T17:55:14.393Z",
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"moises caicedo\" filetype:bitmap filew:>499"
+  ],
+  "found": 81,
+  "removed": {
+   "already in his list, or already set aside there": 36,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 30,
+   "under 400 px, or very wide": 11
+  },
+  "added": 3,
+  "at": "2026-12-04T05:43:59.944Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:47:59.544Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 17,
+  "pass": 3,
+  "clean": 2,
+  "best": "Moises Caicedo Ecuador v Germany 25 June 2026-089.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 14
+  },
+  "added": 0,
+  "at": "2026-12-04T07:29:14.580Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 77,
+  "removed": {
+   "already in his lists": 35,
+   "not a picture": 1,
+   "also in another person's category": 29,
+   "under 400 px, or very wide": 11,
+   "face: lookingDown": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:15:53.070Z",
+  "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "already in his lists": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:24:11.035Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q87715532 filetype:bitmap filew:>499",
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 22
+  },
+  "added": 0,
+  "at": "2026-12-04T20:15:44.611Z"
+ }
+}

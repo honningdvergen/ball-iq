@@ -1,0 +1,1054 @@
+{
+ "id": "Q161054",
+ "name": "Ivan Perišić",
+ "era": "playing now",
+ "rank": 177,
+ "category": "Ivan Perišić",
+ "categoriesOnRecord": [
+  "Ivan Perišić"
+ ],
+ "p18": [
+  "Ivan Perisic Croatia v Portugal 2 July 2026-033.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "not a picture": 6,
+  "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "6d53ecaa8fda",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ivan Perišić"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (09).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (17).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (33).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nelson Semedo Ivan Perisic Croatia v Portugal 2 July 2026-250.jpg",
+   "another player's whole name",
+   "nelson semedo"
+  ],
+  [
+   "Perišić (Croatia) vs Cedric (Portugal) - 2016.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-013.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:23:28",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-013",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.355,
+     "sharp": 1197,
+     "quality": null,
+     "lum": 123,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 147
+    },
+    "face": {
+     "x": 0.29301917552948,
+     "y": 0.1648419201374054,
+     "w": 0.2933471202850342,
+     "h": 0.19556710124015808,
+     "conf": 0.8006063103675842
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-147.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-147.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-147.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:39:03",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-147",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026147",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 33,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.227,
+     "sharp": 1021,
+     "quality": null,
+     "lum": 107,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 171
+    },
+    "face": {
+     "x": 0.3994410037994385,
+     "y": 0.17596721649169922,
+     "w": 0.341607928276062,
+     "h": 0.22766706347465515,
+     "conf": 0.668510377407074
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Ivan Perišić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Peri%C5%A1i%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ivan_Peri%C5%A1i%C4%87.jpg/500px-Ivan_Peri%C5%A1i%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 824,
+    "original": false
+   },
+   "original": {
+    "w": 573,
+    "h": 944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ivan_Peri%C5%A1i%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-21 14:52:53",
+   "object": "Ivan Perišić",
+   "desc": "Это фиаско. Боль сборной Аргентины в фотографиях",
+   "cats": [
+    "2018 FIFA World Cup Match 23, Argentina v Croatia",
+    "Ivan Perišić",
+    "Sportspeople from Croatia in 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "573 x 944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.036,
+     "sharp": 454,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.37478572130203247,
+     "y": 0.07748425751924515,
+     "w": 0.16424405574798584,
+     "h": 0.09964672476053238,
+     "conf": 0.9085252285003662
+    },
+    "crop": {
+     "x": 0.2535,
+     "y": 0,
+     "s": 0.3911,
+     "side": 224,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 31,
+    "rank": 3
+   }
+  },
+  {
+   "order": 4,
+   "file": "Ivan Perisic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Ivan_Perisic.jpg/500px-Ivan_Perisic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2736,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ivan_Perisic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Kroelleboelle",
+   "date": null,
+   "object": "Ivan Perisic",
+   "desc": "Ivan Perisic",
+   "cats": [
+    "Ivan Perišić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "2736 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.267,
+     "sharp": 177,
+     "quality": null,
+     "lum": 136,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 229
+    },
+    "face": {
+     "x": 0.14078284800052643,
+     "y": 0.36993473768234253,
+     "w": 0.45739471912384033,
+     "h": 0.34285420179367065,
+     "conf": 0.9347071647644043
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Ivan Perišić - 2018 FIFA World Cup - full.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Peri%C5%A1i%C4%87_-_2018_FIFA_World_Cup_-_full.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ivan_Peri%C5%A1i%C4%87_-_2018_FIFA_World_Cup_-_full.jpg/500px-Ivan_Peri%C5%A1i%C4%87_-_2018_FIFA_World_Cup_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ivan_Peri%C5%A1i%C4%87_-_2018_FIFA_World_Cup_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-21",
+   "object": "Ivan Perišić - 2018 FIFA World Cup - full",
+   "desc": "Croatia and Perišić beat Argentia 3-0 in Group D of the 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 23, Argentina v Croatia",
+    "Ivan Perišić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisic2018fifaworldcupfull",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 94,
+     "quality": null,
+     "lum": 106,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.5551245212554932,
+     "y": 0.10829174518585205,
+     "w": 0.06003844738006592,
+     "h": 0.0900946855545044,
+     "conf": 0.6766090989112854
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-203.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-203.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-203.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:12:41",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-203",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026203",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -40,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.277,
+     "sharp": 299,
+     "quality": null,
+     "lum": 118,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.40923821926116943,
+     "y": 0.14251451194286346,
+     "w": 0.13645237684249878,
+     "h": 0.09095090627670288,
+     "conf": 0.7643997073173523
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 7,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-208.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-208.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-208.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:12:46",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-208",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026208",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -49,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.566,
+     "sharp": 613,
+     "quality": null,
+     "lum": 143,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.35057222843170166,
+     "y": 0.13749690353870392,
+     "w": 0.18510013818740845,
+     "h": 0.12339530885219574,
+     "conf": 0.7714405059814453
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-231.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-231.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-231.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-231.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-231.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:34:20",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-231",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026231",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.009,
+     "sharp": 343,
+     "quality": null,
+     "lum": 130,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.43771880865097046,
+     "y": 0.1941780000925064,
+     "w": 0.11781328916549683,
+     "h": 0.07855106890201569,
+     "conf": 0.9216272830963135
+    },
+    "crop": {
+     "x": 0.3578,
+     "y": 0.1301,
+     "s": 0.2805,
+     "side": 935,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 2
+   }
+  },
+  {
+   "order": 9,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-243.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-243.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-243.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:38:10",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-243",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026243",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.231,
+     "sharp": 403,
+     "quality": null,
+     "lum": 121,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.38076716661453247,
+     "y": 0.1298399120569229,
+     "w": 0.1271275281906128,
+     "h": 0.08470070362091064,
+     "conf": 0.9224059581756592
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 10,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-266.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-266.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-266.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-266.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-266.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:58:53",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-266",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026266",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -18,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.163,
+     "sharp": 1482,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.3828868269920349,
+     "y": 0.12519510090351105,
+     "w": 0.22116464376449585,
+     "h": 0.14743857085704803,
+     "conf": 0.730430543422699
+    },
+    "crop": {
+     "x": 0.265,
+     "y": 0.005,
+     "s": 0.5266,
+     "side": 1755,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
+  },
+  {
+   "order": 11,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-157.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-157.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-157.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 19:40:04",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-157",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026157",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 12,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-201.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-201.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-201.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:12:40",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-201",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026201",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": -21,
+     "eyes": 2,
+     "noseOffset": 0.023,
+     "sharp": 78,
+     "quality": null,
+     "lum": 131,
+     "pitch": 33,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.407528281211853,
+     "y": 0.16490685939788818,
+     "w": 0.0691121518611908,
+     "h": 0.10376420617103577,
+     "conf": 0.6521947383880615
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 13,
+   "file": "Ivan Perisic Croatia v Portugal 2 July 2026-205.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ivan_Perisic_Croatia_v_Portugal_2_July_2026-205.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-205.jpg/500px-Ivan_Perisic_Croatia_v_Portugal_2_July_2026-205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ivan_Perisic_Croatia_v_Portugal_2_July_2026-205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 20:12:42",
+   "object": "Ivan Perisic Croatia v Portugal 2 July 2026-205",
+   "desc": "Ivan Perisic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Ivan Perišić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ivan Perišić"
+    ]
+   ],
+   "photoKey": "ivanperisiccroatiavportugal2july2026205",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ivan Perišić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.201,
+     "sharp": 116,
+     "quality": null,
+     "lum": 120,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.6636205315589905,
+     "y": 0.16336238384246826,
+     "w": 0.07784342765808105,
+     "h": 0.1168992817401886,
+     "conf": 0.8270159363746643
+    },
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-02T20:08:00.861Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-02T21:30:24.051Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 13,
+  "pass": 3,
+  "clean": 1,
+  "best": "Ivan Perisic Croatia v Portugal 2 July 2026-266.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-03T10:26:04.542Z"
+ }
+}

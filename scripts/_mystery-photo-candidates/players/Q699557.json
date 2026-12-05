@@ -1,0 +1,1208 @@
+{
+ "id": "Q699557",
+ "name": "Stanislav Cherchesov",
+ "era": "everyone else",
+ "rank": 1842,
+ "category": "Stanislav Cherchesov",
+ "categoriesOnRecord": [
+  "Stanislav Cherchesov"
+ ],
+ "p18": [
+  "Stanislav Cherchesov in 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "shown for another player": 2,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stanislav Cherchesov"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Direct Line with Vladimir Putin (2019-06-20) 22.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "2017 RUS v BEL exhibition - Stanislav Cherchesov.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Stanislav Cherchesov in 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Cherchesov_in_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Stanislav_Cherchesov_in_2018.jpg/500px-Stanislav_Cherchesov_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 766,
+    "h": 1149,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Stanislav_Cherchesov_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Артем Гусев",
+   "date": "2018-09-11 20:12:09",
+   "object": "Stanislav Cherchesov in 2018",
+   "desc": "Сборная России в Ростове не оставила и следа от команды Чехии",
+   "cats": [
+    "Russia vs. Czech Republic, 10 September 2018",
+    "Stanislav Cherchesov"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesovin2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "766 x 1149: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.243,
+     "sharp": 1202,
+     "quality": null,
+     "lum": 124,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 366
+    },
+    "face": {
+     "x": 0.2626521587371826,
+     "y": 0.1537432223558426,
+     "w": 0.7313778400421143,
+     "h": 0.48779821395874023,
+     "conf": 0.6698555946350098
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 2,
+   "file": "Stanislav Cherchesov 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Cherchesov_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Stanislav_Cherchesov_2017.jpg/500px-Stanislav_Cherchesov_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 1172,
+    "h": 1549,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Stanislav_Cherchesov_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-01-19",
+   "object": "Stanislav Cherchesov 2017",
+   "desc": "Stanislav Cherchesov at the presentation of the UEFA Euro 2020 logo in Saint Petersburg, Russia.",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesov2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1172 x 1549: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.1,
+     "sharp": 497,
+     "quality": null,
+     "lum": 52,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 155
+    },
+    "face": {
+     "x": 0.30941668152809143,
+     "y": 0.10342925786972046,
+     "w": 0.3095485270023346,
+     "h": 0.2341131865978241,
+     "conf": 0.7841050028800964
+    },
+    "crop": {
+     "x": 0.1139,
+     "y": 0,
+     "s": 0.737,
+     "side": 864,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 4
+   }
+  },
+  {
+   "order": 3,
+   "file": "Stanislav Cherchesov 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Cherchesov_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Stanislav_Cherchesov_2018.jpg/500px-Stanislav_Cherchesov_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 868,
+    "h": 904,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Stanislav_Cherchesov_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-03-27 20:26:48",
+   "object": "Stanislav Cherchesov 2018",
+   "desc": "Сборная России проиграла французам",
+   "cats": [
+    "Russia vs. France, 27 March 2018",
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesov2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "868 x 904: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Stanislav Cherchesov Russia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Cherchesov_Russia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Stanislav_Cherchesov_Russia.jpg/500px-Stanislav_Cherchesov_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 854,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Stanislav_Cherchesov_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Dimka Pukalik",
+   "date": "2017-03-23 22:54:40",
+   "object": "Stanislav Cherchesov Russia",
+   "desc": "Тренировка сборной России перед игрой с Кот-д'Ивуаром",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesovrussia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "854 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 42,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.269,
+     "sharp": 778,
+     "quality": null,
+     "lum": 133,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 227
+    },
+    "face": {
+     "x": 0.35917097330093384,
+     "y": 0.30267685651779175,
+     "w": 0.4538169503211975,
+     "h": 0.36305129528045654,
+     "conf": 0.8119880557060242
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Stanislav Cherchesov in 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Cherchesov_in_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Stanislav_Cherchesov_in_2025.jpg/500px-Stanislav_Cherchesov_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 733,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 1026,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Stanislav_Cherchesov_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2025-08-09",
+   "object": "Stanislav Cherchesov in 2025",
+   "desc": "09.08.2025.Россия, Грозный, «Ахмат Арена». Мир Российская Премьер-Лига 2025/26, 4-й тур, «Ахмат» — «Зенит».",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesovin2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "700 x 1026: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.411,
+     "sharp": 2256,
+     "quality": null,
+     "lum": 58,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 98
+    },
+    "face": {
+     "x": 0.4390592873096466,
+     "y": 0.11119220405817032,
+     "w": 0.19653651118278503,
+     "h": 0.13405397534370422,
+     "conf": 0.7756912708282471
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 6,
+   "file": "Rus-SK2017 (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-SK2017_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Rus-SK2017_%2813%29.jpg/500px-Rus-SK2017_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 464,
+    "original": false
+   },
+   "original": {
+    "w": 1078,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Rus-SK2017_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-10-08 10:54:46",
+   "object": "Rus-SK2017 (13)",
+   "desc": "Stanislav Cherchesov",
+   "cats": [
+    "Russia - Korea Republic, 7 october 2017",
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "russk201713",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1078 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.167,
+     "sharp": 1635,
+     "quality": null,
+     "lum": 88,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 169
+    },
+    "face": {
+     "x": 0.44897738099098206,
+     "y": 0.16546587646007538,
+     "w": 0.3382040560245514,
+     "h": 0.36452001333236694,
+     "conf": 0.8111896514892578
+    },
+    "crop": {
+     "x": 0.151,
+     "y": 0,
+     "s": 0.8052,
+     "side": 868,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 3
+   }
+  },
+  {
+   "order": 7,
+   "file": "Stanislav Cherchesov in Akhmat Grozny.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Cherchesov_in_Akhmat_Grozny.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Stanislav_Cherchesov_in_Akhmat_Grozny.jpg/500px-Stanislav_Cherchesov_in_Akhmat_Grozny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 641,
+    "h": 962,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Stanislav_Cherchesov_in_Akhmat_Grozny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Мейер",
+   "date": "2025-09-17",
+   "object": "Stanislav Cherchesov in Akhmat Grozny",
+   "desc": "17.09.2025.Россия, Санкт-Петербург. FONBET Кубок России 2025/2026, «Зенит» — «Ахмат».",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesovinakhmatgrozny",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "641 x 962: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.442,
+     "sharp": 2310,
+     "quality": null,
+     "lum": 92,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.40436428785324097,
+     "y": 0.11374720185995102,
+     "w": 0.24191701412200928,
+     "h": 0.16129425168037415,
+     "conf": 0.8169666528701782
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 8,
+   "file": "Stanislav Cherchesov Spartak Moscow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Cherchesov_Spartak_Moscow.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Stanislav_Cherchesov_Spartak_Moscow.jpg/500px-Stanislav_Cherchesov_Spartak_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Stanislav_Cherchesov_Spartak_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Якушкин Иван",
+   "date": "2007-09-29",
+   "object": "Stanislav Cherchesov Spartak Moscow",
+   "desc": "Станислав Черчесов",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesovspartakmoscow",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "533 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.273,
+     "sharp": 376,
+     "quality": null,
+     "lum": 91,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 285
+    },
+    "face": {
+     "x": 0.22746756672859192,
+     "y": 0.18125350773334503,
+     "w": 0.5706913471221924,
+     "h": 0.3804433345794678,
+     "conf": 0.8508266806602478
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 9,
+   "file": "Spartak-Dinamo (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-Dinamo_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Spartak-Dinamo_%286%29.jpg/500px-Spartak-Dinamo_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 611,
+    "original": false
+   },
+   "original": {
+    "w": 586,
+    "h": 716,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Spartak-Dinamo_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2015-03-19 21:50:13",
+   "object": "Spartak-Dinamo (6)",
+   "desc": "Stanislav Cherchesov",
+   "cats": [
+    "FC Spartak Moscow vs. FC Dinamo Moscow, 15 March 2015",
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "spartakdinamo6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "586 x 716: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.026,
+     "sharp": 1116,
+     "quality": null,
+     "lum": 68,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 173
+    },
+    "face": {
+     "x": 0.3186301589012146,
+     "y": 0.2639313340187073,
+     "w": 0.3467034101486206,
+     "h": 0.2837265729904175,
+     "conf": 0.8391493558883667
+    },
+    "crop": {
+     "x": 0.0629,
+     "y": 0.0325,
+     "s": 0.8255,
+     "side": 484,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 2
+   }
+  },
+  {
+   "order": 10,
+   "file": "Spartak-Dinamo (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-Dinamo_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Spartak-Dinamo_%285%29.jpg/500px-Spartak-Dinamo_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 704,
+    "original": false
+   },
+   "original": {
+    "w": 529,
+    "h": 745,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Spartak-Dinamo_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2015-03-19 21:52:07",
+   "object": "Spartak-Dinamo (5)",
+   "desc": "Stanislav Cherchesov",
+   "cats": [
+    "FC Spartak Moscow vs. FC Dinamo Moscow, 15 March 2015",
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "spartakdinamo5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "529 x 745: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 52,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.452,
+     "sharp": 83,
+     "quality": null,
+     "lum": 71,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.39392948150634766,
+     "y": 0.07809639722108841,
+     "w": 0.12608689069747925,
+     "h": 0.08953394740819931,
+     "conf": 0.683603823184967
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 11,
+   "file": "Dinamo-Terek (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Terek_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Dinamo-Terek_%281%29.jpg/500px-Dinamo-Terek_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 490,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 523,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Dinamo-Terek_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-11-25 21:32:12",
+   "object": "Dinamo-Terek (1)",
+   "desc": "Stanislav Cherchesov",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "dinamoterek1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 523: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark",
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 552,
+     "quality": null,
+     "lum": 37,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.3599233627319336,
+     "y": 0.17787772417068481,
+     "w": 0.3260573148727417,
+     "h": 0.3326929807662964,
+     "conf": 0.9005193710327148
+    },
+    "crop": {
+     "x": 0.1276,
+     "y": 0,
+     "s": 0.7763,
+     "side": 415,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 19,
+    "rank": 5
+   }
+  },
+  {
+   "order": 12,
+   "file": "Dinamo-Spartak (20).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Spartak_(20).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Dinamo-Spartak_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 452,
+    "h": 531,
+    "original": true
+   },
+   "original": {
+    "w": 452,
+    "h": 531,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Dinamo-Spartak_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-08-12 22:04:03",
+   "object": "Dinamo-Spartak (20)",
+   "desc": "Stanislav Cherchesov 1",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "dinamospartak20",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "452 x 531: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 13,
+   "file": "Stanislav cherchesov.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_cherchesov.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Stanislav_cherchesov.JPG/500px-Stanislav_cherchesov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4272,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Stanislav_cherchesov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Djvigrid",
+   "date": "2011-01-19",
+   "object": "Stanislav cherchesov",
+   "desc": "Stanislav Cherchesov",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "4272 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 31,
+     "quality": null,
+     "lum": 105,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 26
+    },
+    "face": {
+     "x": 0.4396740198135376,
+     "y": 0.2759934365749359,
+     "w": 0.05191981792449951,
+     "h": 0.07790201902389526,
+     "conf": 0.7693458199501038
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 14,
+   "file": "Stanislav Cherchesov 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Cherchesov_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Stanislav_Cherchesov_2025.jpg/500px-Stanislav_Cherchesov_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 756,
+    "original": false
+   },
+   "original": {
+    "w": 589,
+    "h": 891,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Stanislav_Cherchesov_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2025-08-09",
+   "object": "Stanislav Cherchesov 2025",
+   "desc": "Stanislav Cherchesov coaching FC Akhmat Grozny in a game against FC Zenit Saint Petersburg.",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesov2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "589 x 891: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.394,
+     "sharp": 3628,
+     "quality": null,
+     "lum": 63,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.43754956126213074,
+     "y": 0.09780680388212204,
+     "w": 0.24110856652259827,
+     "h": 0.15944010019302368,
+     "conf": 0.7683515548706055
+    },
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 15,
+   "file": "Stanislav Cherchesov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stanislav_Cherchesov.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Stanislav_Cherchesov.jpg/500px-Stanislav_Cherchesov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 623,
+    "original": false
+   },
+   "original": {
+    "w": 577,
+    "h": 719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Stanislav_Cherchesov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sain.alizada at English Wikipedia",
+   "date": "11 August 2006 (original upload date)",
+   "object": "Stanislav Cherchesov",
+   "desc": "The picture was taken by myself during FC Wacker Tirol training camp in Manavgat, Turkey in early February of 2006.",
+   "cats": [
+    "Stanislav Cherchesov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stanislav Cherchesov"
+    ]
+   ],
+   "photoKey": "stanislavcherchesov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stanislav Cherchesov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "577 x 719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -5,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.058,
+     "sharp": 984,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 194
+    },
+    "face": {
+     "x": 0.2827034592628479,
+     "y": 0.1818128079175949,
+     "w": 0.3878247141838074,
+     "h": 0.3112300634384155,
+     "conf": 0.9093241691589355
+    },
+    "crop": {
+     "x": 0.0314,
+     "y": 0,
+     "s": 0.9234,
+     "side": 533,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
+  }
+ ],
+ "measuredOnMac": 15,
+ "at": "2026-12-04T16:51:17.127Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:51:00.161Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 14,
+  "pass": 5,
+  "clean": 1,
+  "best": "Stanislav Cherchesov.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q699557 filetype:bitmap filew:>499",
+  "found": 26,
+  "removed": {
+   "shown for another player": 1,
+   "already in his list, or already set aside there": 15,
+   "no date, or a date outside his playing years": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T22:51:00.129Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:34:59.311Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:40:47.145Z"
+ }
+}

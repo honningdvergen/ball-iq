@@ -1,0 +1,229 @@
+{
+ "id": "Q203451",
+ "name": "Juninho Pernambucano",
+ "era": "everyone else",
+ "rank": 1190,
+ "category": "Juninho Pernambucano",
+ "categoriesOnRecord": [
+  "Juninho Pernambucano"
+ ],
+ "p18": [
+  "Juninho Pernambucano.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "art, by its text or categories": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juninho Pernambucano"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Rivaldo e Juninho Pernambucano.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Juninho Pernambucano.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Juninho_Pernambucano.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Juninho_Pernambucano.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 454,
+    "h": 555,
+    "original": true
+   },
+   "original": {
+    "w": 454,
+    "h": 555,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Juninho_Pernambucano.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "TV Brasil",
+   "date": "2016-05-06",
+   "object": "Juninho Pernambucano",
+   "desc": "O ex-futebolista brasileiro Juninho Pernambucano .",
+   "cats": [
+    "Juninho Pernambucano"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Juninho Pernambucano"
+    ]
+   ],
+   "photoKey": "juninhopernambucano",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "454 x 555: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
+  },
+  {
+   "order": 2,
+   "file": "Chaussures de Juninho Pernambucano avec les prénoms de ses filles inscrits dessus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chaussures_de_Juninho_Pernambucano_avec_les_pr%C3%A9noms_de_ses_filles_inscrits_dessus.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Chaussures_de_Juninho_Pernambucano_avec_les_pr%C3%A9noms_de_ses_filles_inscrits_dessus.jpg/500px-Chaussures_de_Juninho_Pernambucano_avec_les_pr%C3%A9noms_de_ses_filles_inscrits_dessus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Chaussures_de_Juninho_Pernambucano_avec_les_pr%C3%A9noms_de_ses_filles_inscrits_dessus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Benoît Prieur",
+   "date": "2018-08-05 11:24:20",
+   "object": "Chaussures de Juninho Pernambucano avec les prénoms de ses filles inscrits dessus",
+   "desc": "OL Le Musée au Parc OL.",
+   "cats": [
+    "2018 in Décines-Charpieu",
+    "August 2018 in Rhône",
+    "Collections of OL Le musée",
+    "Juninho Pernambucano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juninho Pernambucano"
+    ]
+   ],
+   "photoKey": "chaussuresdejuninhopernambucanoaveclesprenomsdesesfillesinscritsdessus",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juninho Pernambucano\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:18:46.199Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:13:31.896Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q203451 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:07:41.804Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"juninho pernambucano\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:22:43.319Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:27.933Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 3,
+   "art, by its text or categories": 1,
+   "under 400 px, or very wide": 1,
+   "its text names another player": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:00:09.875Z",
+  "sharpFloor": 300
+ }
+}

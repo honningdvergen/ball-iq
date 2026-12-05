@@ -1,0 +1,452 @@
+{
+ "id": "Q84272",
+ "name": "Niko Kranjčar",
+ "era": "stopped in 2015 or later",
+ "rank": 1203,
+ "category": "Niko Kranjčar",
+ "categoriesOnRecord": [
+  "Niko Kranjčar"
+ ],
+ "p18": [
+  "Niko Kranjčar.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "a scene, by its text": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Niko Kranjčar"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Clint Dempsey free kick vs Tottenham December 2009.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tottenham Hotspur and Alex Smith.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Niko Kranjcar autographs 1.jpg",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Niko Kranjčar 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niko_Kranj%C4%8Dar_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Niko_Kranj%C4%8Dar_2012.jpg/500px-Niko_Kranj%C4%8Dar_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Niko_Kranj%C4%8Dar_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2012-07-20",
+   "object": "Niko Kranjčar 2012",
+   "desc": "Niko Kranjčar in 2012",
+   "cats": [
+    "Niko Kranjčar",
+    "Sportspeople from Croatia in 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niko Kranjčar"
+    ]
+   ],
+   "photoKey": "nikokranjcar2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niko Kranjčar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "700 x 465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 1464,
+     "quality": null,
+     "lum": 180,
+     "faceShare": 0.459,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 152
+    },
+    "face": {
+     "x": 0.36497434973716736,
+     "y": 0.316606730222702,
+     "w": 0.3049454987049103,
+     "h": 0.4593231976032257,
+     "conf": 0.9127455353736877
+    },
+    "crop": {
+     "x": 0.182,
+     "y": 0,
+     "s": 0.6643,
+     "side": 465,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 71,
+    "rank": 1
+   }
+  },
+  {
+   "order": 2,
+   "file": "Матч «Динамо» - «Десна» 4-1. 5 сентября 2015 года — 629892.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%B5%D1%81%D0%BD%D0%B0%C2%BB_4-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_629892.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%B5%D1%81%D0%BD%D0%B0%C2%BB_4-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_629892.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%B5%D1%81%D0%BD%D0%B0%C2%BB_4-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_629892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%94%D0%B5%D1%81%D0%BD%D0%B0%C2%BB_4-1._5_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_629892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-09-05",
+   "object": "Матч «Динамо» - «Десна» 4-1. 5 сентября 2015 года — 629892",
+   "desc": "Матч «Динамо» - «Десна» 4-1. 5 сентября 2015 года",
+   "cats": [
+    "2015-09-05 Dynamo Kyiv vs Desna Chernihiv",
+    "Niko Kranjčar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "4152015629892",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 3,
+   "file": "Презентация новичков «Динамо» Велозу, Рубена, Кранчара и Богданова. 20 июля 2012 года — 258134.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%BE%D0%B2_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83,_%D0%A0%D1%83%D0%B1%D0%B5%D0%BD%D0%B0,_%D0%9A%D1%80%D0%B0%D0%BD%D1%87%D0%B0%D1%80%D0%B0_%D0%B8_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0._20_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_258134.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%BE%D0%B2_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83%2C_%D0%A0%D1%83%D0%B1%D0%B5%D0%BD%D0%B0%2C_%D0%9A%D1%80%D0%B0%D0%BD%D1%87%D0%B0%D1%80%D0%B0_%D0%B8_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0._20_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_258134.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%BE%D0%B2_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83%2C_%D0%A0%D1%83%D0%B1%D0%B5%D0%BD%D0%B0%2C_%D0%9A%D1%80%D0%B0%D0%BD%D1%87%D0%B0%D1%80%D0%B0_%D0%B8_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0._20_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_258134.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2012-07-20",
+   "object": "Презентация новичков «Динамо» Велозу, Рубена, Кранчара и Богданова. 20 июля 2012 года — 258134",
+   "desc": "Презентация новичков «Динамо» Велозу, Рубена, Кранчара и Богданова. 20 июля 2012 года",
+   "cats": [
+    "Association football in Ukraine in 2012",
+    "Niko Kranjčar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "202012258134",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 4,
+   "file": "Презентация новичков «Динамо» Велозу, Рубена, Кранчара и Богданова. 20 июля 2012 года — 258278.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%BE%D0%B2_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83,_%D0%A0%D1%83%D0%B1%D0%B5%D0%BD%D0%B0,_%D0%9A%D1%80%D0%B0%D0%BD%D1%87%D0%B0%D1%80%D0%B0_%D0%B8_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0._20_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_258278.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%BE%D0%B2_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83%2C_%D0%A0%D1%83%D0%B1%D0%B5%D0%BD%D0%B0%2C_%D0%9A%D1%80%D0%B0%D0%BD%D1%87%D0%B0%D1%80%D0%B0_%D0%B8_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0._20_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_258278.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%BE%D0%B2_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83%2C_%D0%A0%D1%83%D0%B1%D0%B5%D0%BD%D0%B0%2C_%D0%9A%D1%80%D0%B0%D0%BD%D1%87%D0%B0%D1%80%D0%B0_%D0%B8_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0._20_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_258278.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2012-07-20",
+   "object": "Презентация новичков «Динамо» Велозу, Рубена, Кранчара и Богданова. 20 июля 2012 года — 258278",
+   "desc": "Презентация новичков «Динамо» Велозу, Рубена, Кранчара и Богданова. 20 июля 2012 года",
+   "cats": [
+    "Association football in Ukraine in 2012",
+    "Niko Kranjčar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "202012258278",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  },
+  {
+   "order": 5,
+   "file": "Презентация новичков «Динамо» Велозу, Рубена, Кранчара и Богданова. 20 июля 2012 года — 258286.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%BE%D0%B2_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83,_%D0%A0%D1%83%D0%B1%D0%B5%D0%BD%D0%B0,_%D0%9A%D1%80%D0%B0%D0%BD%D1%87%D0%B0%D1%80%D0%B0_%D0%B8_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0._20_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_258286.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%BE%D0%B2_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83%2C_%D0%A0%D1%83%D0%B1%D0%B5%D0%BD%D0%B0%2C_%D0%9A%D1%80%D0%B0%D0%BD%D1%87%D0%B0%D1%80%D0%B0_%D0%B8_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0._20_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_258286.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%BE%D0%B2_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83%2C_%D0%A0%D1%83%D0%B1%D0%B5%D0%BD%D0%B0%2C_%D0%9A%D1%80%D0%B0%D0%BD%D1%87%D0%B0%D1%80%D0%B0_%D0%B8_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0._20_%D0%B8%D1%8E%D0%BB%D1%8F_2012_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_258286.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2012-07-20",
+   "object": "Презентация новичков «Динамо» Велозу, Рубена, Кранчара и Богданова. 20 июля 2012 года — 258286",
+   "desc": "Презентация новичков «Динамо» Велозу, Рубена, Кранчара и Богданова. 20 июля 2012 года",
+   "cats": [
+    "Association football in Ukraine in 2012",
+    "Niko Kranjčar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "202012258286",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:20:04.302Z",
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q84272 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "it depicts another player too": 3,
+   "already in his list, or already set aside there": 4,
+   "under 400 px, or very wide": 1,
+   "a scene, by its text": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T22:09:57.867Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:24:19.786Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Niko Kranjčar 2012.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"niko kranjcar\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "outside his category: his whole name not in its file name or title": 3,
+   "under 400 px, or very wide": 1,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:25:03.322Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:31:34.501Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "already in his lists": 8,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 3,
+   "no standard-width thumbnail": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:01:35.921Z",
+  "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:32:33.402Z"
+ }
+}
