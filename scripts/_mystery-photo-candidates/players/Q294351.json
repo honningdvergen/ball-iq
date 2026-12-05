@@ -215,5 +215,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:52:52.819Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sinisa mihajlovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:09:46.296Z"
  }
 }

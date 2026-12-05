@@ -299,5 +299,26 @@
   },
   "added": 0,
   "at": "2026-12-04T21:51:41.707Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jo\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: a joining word": 9,
+   "file name: another player's last name": 20,
+   "file name: another player's whole name": 19,
+   "not a picture": 4,
+   "a scene, by its name": 10,
+   "outside his category: his whole name not in its file name or title": 65,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 27,
+   "outside his category: no football word in its categories or text": 1,
+   "under 400 px, or very wide": 32,
+   "a scene, by its text": 13
+  },
+  "added": 0,
+  "at": "2026-12-05T01:08:45.298Z"
  }
 }

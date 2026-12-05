@@ -141,5 +141,30 @@
   },
   "added": 0,
   "at": "2026-12-04T21:53:12.836Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"muller\" filetype:bitmap filew:>499",
+   "\"luis antonio correa da costa\" filetype:bitmap filew:>499"
+  ],
+  "found": 202,
+  "removed": {
+   "file name: a joining word": 29,
+   "file name: another player's last name": 52,
+   "art, by its name": 7,
+   "file name: another player's whole name": 8,
+   "not a picture": 1,
+   "already in his list, or already set aside there": 2,
+   "art, by its text or categories": 11,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 28,
+   "licence or author": 9,
+   "outside his category: his whole name not in its file name or title": 45,
+   "under 400 px, or very wide": 8,
+   "a scene, by its text": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:10:33.231Z"
  }
 }

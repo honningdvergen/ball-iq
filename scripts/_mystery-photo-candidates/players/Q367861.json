@@ -1750,5 +1750,21 @@
   },
   "added": 0,
   "at": "2026-12-04T21:53:09.148Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jordan ayew\" filetype:bitmap filew:>499"
+  ],
+  "found": 91,
+  "removed": {
+   "already in his list, or already set aside there": 64,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 21,
+   "a scene, by its text": 1,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:10:01.088Z"
  }
 }
