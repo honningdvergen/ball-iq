@@ -788,5 +788,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:56:24.037Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"damien duff\" filetype:bitmap filew:>499"
+  ],
+  "found": 78,
+  "removed": {
+   "already in his list, or already set aside there": 74,
+   "file name: a joining word": 2,
+   "under 400 px, or very wide": 1,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:14:12.682Z"
  }
 }

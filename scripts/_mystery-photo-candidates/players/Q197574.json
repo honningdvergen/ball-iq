@@ -38,5 +38,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:56:31.149Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"robert da silva almeida\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:14:18.661Z"
  }
 }
