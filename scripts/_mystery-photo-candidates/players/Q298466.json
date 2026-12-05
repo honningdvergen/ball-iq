@@ -457,5 +457,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:36:19.153Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kwadwo asamoah\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:56.589Z"
  }
 }

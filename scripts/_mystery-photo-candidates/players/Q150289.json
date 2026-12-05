@@ -202,5 +202,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:37:35.122Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"winston reid\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "file name: a joining word": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:53:33.844Z"
  }
 }

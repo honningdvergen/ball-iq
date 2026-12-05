@@ -159,5 +159,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:37:55.133Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aya miyama\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T01:53:50.588Z"
  }
 }

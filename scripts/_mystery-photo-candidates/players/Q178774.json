@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:36:29.102Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"bismarck barreto faria\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:51:57.786Z"
  }
 }

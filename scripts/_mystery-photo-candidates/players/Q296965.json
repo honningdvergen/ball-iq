@@ -160,5 +160,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:36:15.102Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ariel ortega\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: a joining word": 1,
+   "art, by its text or categories": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:52.563Z"
  }
 }

@@ -207,5 +207,24 @@
   },
   "added": 0,
   "at": "2026-12-04T22:36:54.002Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose nasazzi\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "a scene, by its name": 1,
+   "licence or author": 20,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:52:26.652Z"
  }
 }
