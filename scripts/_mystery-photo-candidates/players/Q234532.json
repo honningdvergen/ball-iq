@@ -546,5 +546,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:18:55.030Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"francesco toldo\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "outside his category: his whole name not in its file name or title": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:33:55.387Z"
  }
 }

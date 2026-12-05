@@ -630,5 +630,26 @@
   },
   "added": 0,
   "at": "2026-12-04T22:18:45.954Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"josef masopust\" filetype:bitmap filew:>499"
+  ],
+  "found": 109,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "art, by its name": 2,
+   "file name: another player's whole name": 9,
+   "file name: another player's last name": 6,
+   "a scene, by its name": 2,
+   "art, by its text or categories": 23,
+   "under 400 px, or very wide": 3,
+   "licence or author": 1,
+   "a scene, by its text": 3,
+   "outside his category: his whole name not in its file name or title": 44
+  },
+  "added": 0,
+  "at": "2026-12-05T01:33:47.512Z"
  }
 }
