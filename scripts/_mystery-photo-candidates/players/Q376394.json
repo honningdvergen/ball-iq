@@ -248,20 +248,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "Rodrigo 2018 World Cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodrigo_2018_World_Cup.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Rodrigo_2018_World_Cup.jpg/500px-Rodrigo_2018_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1499,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Rodrigo_2018_World_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-01",
+   "object": "Rodrigo 2018 World Cup",
+   "desc": "Rodrigo at the 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 51, Spain v Russia"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "rodrigo2018worldcup",
+   "photoNumber": null,
+   "uploader": "Samtheman9934",
+   "passed": [
+    "found among the uploads of Commons user \"Samtheman9934\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1499 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-04T16:42:32.824Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T19:35:44.471Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "depicts": {
   "version": 1,
   "query": "haswbstatement:P180=Q376394 filetype:bitmap filew:>499",
@@ -294,5 +324,41 @@
   },
   "added": 0,
   "at": "2026-12-05T01:57:04.836Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 56,
+  "removed": {
+   "file name: another player's last name": 10,
+   "file name: another player's whole name": 23,
+   "already in his list, or already set aside there": 1,
+   "file name: a joining word": 2,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 11,
+   "under 400 px, or very wide": 7,
+   "art, by its text or categories": 1
+  },
+  "added": 1,
+  "at": "2026-12-05T02:34:01.542Z"
  }
 }

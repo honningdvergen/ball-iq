@@ -47,6 +47,11 @@
    "Emerson 2005.jpg",
    "description: another player's last name",
    "ferreira"
+  ],
+  [
+   "Emerson 2012 FIFA Club World Cup (cropped).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Emerson Sheik\")"
   ]
  ],
  "candidates": [
@@ -152,5 +157,40 @@
   },
   "added": 0,
   "at": "2026-12-05T01:22:37.554Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 19,
+  "removed": {
+   "file name: another player's last name": 2,
+   "file name: a joining word": 4,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 10,
+   "also in another person's category": 1,
+   "outside his category: no football word in its categories or text": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:31:25.597Z"
  }
 }
