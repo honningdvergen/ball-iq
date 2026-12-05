@@ -293,5 +293,29 @@
   "clean": 1,
   "best": "JM Guti.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"guti\" filetype:bitmap filew:>499",
+   "\"jose maria gutierrez\" filetype:bitmap filew:>499"
+  ],
+  "found": 215,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: another player's last name": 28,
+   "file name: a joining word": 16,
+   "shown for another player": 3,
+   "not a picture": 1,
+   "art, by its name": 7,
+   "outside his category: his whole name not in its file name or title": 105,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1,
+   "under 400 px, or very wide": 20,
+   "art, by its text or categories": 18,
+   "a scene, by its text": 1,
+   "licence or author": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:05:51.371Z"
  }
 }

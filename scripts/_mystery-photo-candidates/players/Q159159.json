@@ -1095,5 +1095,20 @@
   },
   "added": 0,
   "at": "2026-12-04T21:50:39.031Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andy carroll\" filetype:bitmap filew:>499"
+  ],
+  "found": 47,
+  "removed": {
+   "already in his list, or already set aside there": 39,
+   "a scene, by its name": 3,
+   "outside his category: his whole name not in its file name or title": 4,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:06:23.034Z"
  }
 }

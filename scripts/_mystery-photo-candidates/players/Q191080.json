@@ -85,5 +85,20 @@
   },
   "added": 0,
   "at": "2026-12-04T21:49:31.686Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"seydou keita\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:04:55.045Z"
  }
 }

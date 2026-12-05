@@ -668,5 +668,20 @@
   "clean": 1,
   "best": "Gary Medel Cardiff City.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"gary medel\" filetype:bitmap filew:>499"
+  ],
+  "found": 66,
+  "removed": {
+   "already in his list, or already set aside there": 50,
+   "file name: a joining word": 3,
+   "under 400 px, or very wide": 4,
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:06:19.058Z"
  }
 }

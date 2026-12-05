@@ -209,5 +209,18 @@
   },
   "added": 0,
   "at": "2026-12-04T21:49:25.694Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mauro camoranesi\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:04:41.023Z"
  }
 }

@@ -854,5 +854,20 @@
   },
   "added": 0,
   "at": "2026-12-04T21:50:03.728Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sergei ignashevich\" filetype:bitmap filew:>499"
+  ],
+  "found": 40,
+  "removed": {
+   "already in his list, or already set aside there": 34,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 4,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:05:59.050Z"
  }
 }
