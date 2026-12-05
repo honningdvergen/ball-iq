@@ -290,5 +290,105 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Nikola Kalinić 33 - FB Dogus 20171219.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (5).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180126 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (3).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 Fenerbahçe Men's Basketball 20180209.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 33 Fenerbahçe Men's Basketball 20171219 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić 33 Fenerbahçe men's basketball Euroleague 20161201 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180126 (3).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180209.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180209 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (4).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (2).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 12 KK Crvena zvezda EuroLeague 20241015 (1).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić 33 Fenerbahçe men's basketball Euroleague 20161201.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinic (basketball) 33 Fenerbahçe Men's Basketball 20180126.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ],
+  [
+   "Nikola Kalinić (basketball) 33 Fenerbahçe Men's Basketball 20171219.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Nikola Kalinić (basketball)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nikola kalinic\" filetype:bitmap filew:>499"
+  ],
+  "found": 59,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: a joining word": 14,
+   "file name: another player's last name": 1,
+   "outside his category: no football word in its categories or text": 12,
+   "also in another person's category": 16,
+   "outside his category: his whole name not in its file name or title": 8,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:07:19.246Z"
  }
 }
