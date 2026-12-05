@@ -332,7 +332,7 @@
      }
     },
     "score": 34,
-    "rank": 2
+    "rank": 3
    }
   },
   {
@@ -414,7 +414,7 @@
      }
     },
     "score": 61,
-    "rank": 1
+    "rank": 2
    }
   },
   {
@@ -795,7 +795,45 @@
     "692 x 1184: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 4,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.035,
+     "sharp": 2350,
+     "quality": null,
+     "lum": 175,
+     "faceShare": 0.42,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 154
+    },
+    "face": {
+     "x": 0.3495943546295166,
+     "y": 0.12031664699316025,
+     "w": 0.3084704875946045,
+     "h": 0.18036875128746033,
+     "conf": 0.9009350538253784
+    },
+    "crop": {
+     "x": 0.1266,
+     "y": 0,
+     "s": 0.7345,
+     "side": 508,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 73,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 10,
@@ -812,5 +850,15 @@
   },
   "added": 1,
   "at": "2026-12-04T23:02:48.131Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:45:01.734Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 11,
+  "pass": 3,
+  "clean": 2,
+  "best": "Sigurðsson Rostov.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
