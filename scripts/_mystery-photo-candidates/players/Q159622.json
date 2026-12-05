@@ -2844,5 +2844,22 @@
   },
   "added": 0,
   "at": "2026-12-05T02:29:57.228Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 247,
+  "removed": {
+   "already in his lists": 93,
+   "not a picture": 6,
+   "a scene, by its name": 1,
+   "dated outside his playing years ±1": 46,
+   "under 400 px, or very wide": 101
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:52:39.992Z",
+  "sharpFloor": 300
  }
 }
