@@ -518,5 +518,105 @@
   },
   "added": 0,
   "at": "2026-12-05T02:31:10.368Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 27,
+  "removed": {
+   "already in his lists": 16,
+   "licence or author": 2,
+   "also in another person's category": 5,
+   "art, by its text or categories": 1,
+   "dated outside his playing years ±1": 2
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Real Madrid tegen Partizan 2-1 te Brussel, aanvoerder Gento met de beker, Bestanddeelnr 919-1274.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Real_Madrid_tegen_Partizan_2-1_te_Brussel,_aanvoerder_Gento_met_de_beker,_Bestanddeelnr_919-1274.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Real_Madrid_tegen_Partizan_2-1_te_Brussel%2C_aanvoerder_Gento_met_de_beker%2C_Bestanddeelnr_919-1274.jpg/500px-Real_Madrid_tegen_Partizan_2-1_te_Brussel%2C_aanvoerder_Gento_met_de_beker%2C_Bestanddeelnr_919-1274.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 743,
+     "original": false
+    },
+    "original": {
+     "w": 2458,
+     "h": 3655,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Real_Madrid_tegen_Partizan_2-1_te_Brussel%2C_aanvoerder_Gento_met_de_beker%2C_Bestanddeelnr_919-1274.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC0",
+    "author": "Ron Kroon / Anefo",
+    "date": "1966-05-11",
+    "object": "Real Madrid tegen Partizan 2-1 te Brussel, aanvoerder Gento met de beker, Bestanddeelnr 919-1274",
+    "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Real Madrid tegen Partizan 2-1 te Brussel, aanvoerder Gento met de beker Datum : 11 mei 1966 Locatie : Brussel Trefwoorden : bekers, sport, voetbal Persoonsnaam : Gento Instellingsnaam : Partizan Belgrado, Real Madrid Fotograaf : Kroon, Ron / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 919-1274",
+    "cats": [
+     "European Cup Final 1966",
+     "Football photography by Ron Kroon",
+     "Francisco Gento"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Francisco Gento"
+     ]
+    ],
+    "photoKey": "realmadridtegenpartizan21tebrusselaanvoerdergentometdebekerbestanddeelnr9191274",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Francisco Gento\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 1966, after he was 15",
+     "2458 x 3655: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -8,
+      "roll": -7,
+      "eyes": 2,
+      "noseOffset": 0.073,
+      "sharp": 393,
+      "quality": null,
+      "lum": 96,
+      "faceShare": 0.42,
+      "pitch": -9,
+      "faces": 1,
+      "facePx": 57
+     },
+     "face": {
+      "x": 0.34693658351898193,
+      "y": 0.40222492814064026,
+      "w": 0.1143871545791626,
+      "h": 0.07696831226348877,
+      "conf": 0.7020502090454102
+     },
+     "crop": {
+      "x": 0.2758,
+      "y": 0.3395,
+      "s": 0.2724,
+      "side": 669,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 53,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-05T02:57:36.028Z",
+  "sharpFloor": 300
  }
 }
