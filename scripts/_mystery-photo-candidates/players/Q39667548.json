@@ -214,5 +214,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:15:29.898Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"arthur melo\" filetype:bitmap filew:>499"
+  ],
+  "found": 62,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 26,
+   "outside his category: his whole name not in its file name or title": 27
+  },
+  "added": 0,
+  "at": "2026-12-05T01:31:03.731Z"
  }
 }

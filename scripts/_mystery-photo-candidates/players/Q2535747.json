@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:15:22.984Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hiroshi ochiai\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:30:47.293Z"
  }
 }

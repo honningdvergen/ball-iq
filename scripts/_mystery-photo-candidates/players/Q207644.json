@@ -430,5 +430,21 @@
   },
   "added": 0,
   "at": "2026-12-04T22:16:15.070Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"cuauhtemoc blanco\" filetype:bitmap filew:>499"
+  ],
+  "found": 85,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 72,
+   "under 400 px, or very wide": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:31:45.489Z"
  }
 }

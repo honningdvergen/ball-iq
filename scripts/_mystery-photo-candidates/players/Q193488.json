@@ -356,5 +356,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:15:48.997Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"steven pienaar\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:31:15.336Z"
  }
 }
