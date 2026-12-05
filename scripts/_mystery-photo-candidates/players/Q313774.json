@@ -174,5 +174,21 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:47:29.199Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jorge burruchaga\" filetype:bitmap filew:>499"
+  ],
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: another player's last name": 4,
+   "file name: a joining word": 2,
+   "licence or author": 11,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:06:42.662Z"
  }
 }

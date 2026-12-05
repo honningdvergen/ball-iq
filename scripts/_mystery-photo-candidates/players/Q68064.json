@@ -116,5 +116,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:47:52.112Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"antonio cabrini\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "licence or author": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:07:24.669Z"
  }
 }

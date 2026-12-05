@@ -538,5 +538,27 @@
   },
   "added": 0,
   "at": "2026-12-04T22:47:19.254Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ian wright\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: its name is about a club or a place, not him": 13,
+   "file name: another player's whole name": 1,
+   "art, by its name": 12,
+   "file name: another player's last name": 22,
+   "file name: a joining word": 25,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 107,
+   "under 400 px, or very wide": 3,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "art, by its text or categories": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T02:06:36.854Z"
  }
 }
