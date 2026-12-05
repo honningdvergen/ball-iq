@@ -243,5 +243,19 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:28:23.885Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 3,
+   "dated outside his playing years ±1": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:38:55.575Z",
+  "sharpFloor": 300
  }
 }
