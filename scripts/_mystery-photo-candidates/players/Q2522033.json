@@ -34,5 +34,18 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:23:13.048Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"satoshi yamaguchi\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "outside his category: no date, or a date outside his playing years": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:39:39.410Z"
  }
 }

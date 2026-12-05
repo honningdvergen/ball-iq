@@ -105,5 +105,19 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:23:55.040Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ryota nagaki\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:40:21.423Z"
  }
 }

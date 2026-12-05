@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:22:49.020Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nobuo matsunaga\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:39:16.659Z"
  }
 }

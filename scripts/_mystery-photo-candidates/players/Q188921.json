@@ -788,5 +788,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:25:05.132Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"igor denisov\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "outside his category: his whole name not in its file name or title": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:40:59.401Z"
  }
 }

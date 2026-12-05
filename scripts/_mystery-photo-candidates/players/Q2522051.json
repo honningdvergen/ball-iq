@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:23:15.031Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yasuyuki moriyama\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:39:40.595Z"
  }
 }

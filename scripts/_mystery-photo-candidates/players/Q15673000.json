@@ -388,5 +388,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:24:29.276Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sergej milinkovic savic\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:40:33.425Z"
  }
 }

@@ -1691,5 +1691,18 @@
   "clean": 0,
   "best": "Dusan Tadic v Sevilla 2017.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dusan tadic\" filetype:bitmap filew:>499"
+  ],
+  "found": 46,
+  "removed": {
+   "already in his list, or already set aside there": 37,
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:38:59.428Z"
  }
 }
