@@ -237,5 +237,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:52:15.223Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"frode johnsen\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:11:11.873Z"
  }
 }

@@ -196,5 +196,23 @@
   },
   "added": 0,
   "at": "2026-12-04T22:51:23.238Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"enzo nicolas perez\" filetype:bitmap filew:>499",
+   "\"enzo perez\" filetype:bitmap filew:>499"
+  ],
+  "found": 46,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 28,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:10:36.706Z"
  }
 }

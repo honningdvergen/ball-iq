@@ -339,5 +339,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:51:31.274Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"john van loen\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T02:10:37.884Z"
  }
 }

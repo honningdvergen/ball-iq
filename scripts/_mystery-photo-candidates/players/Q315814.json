@@ -59,5 +59,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:51:49.239Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose leandro andrade\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "file name: a joining word": 1,
+   "licence or author": 11
+  },
+  "added": 0,
+  "at": "2026-12-05T02:10:54.696Z"
  }
 }

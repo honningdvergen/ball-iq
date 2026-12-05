@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:51:41.228Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"brian steen nielsen\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:10:45.851Z"
  }
 }

@@ -92,5 +92,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:52:05.273Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hugo campagnaro\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's last name": 1,
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:11:05.907Z"
  }
 }
