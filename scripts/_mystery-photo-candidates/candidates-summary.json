@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:36:09.086Z",
+ "generated": "2026-12-05T02:36:17.177Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -4871,8 +4871,8 @@
   }
  ],
  "requests": {
-  "lines": 46320,
-  "ok": 46004,
+  "lines": 46321,
+  "ok": 46005,
   "s429": 11,
   "s503": 37,
   "noAnswer": 1
@@ -4905,7 +4905,7 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 2461,
+  "measuredPlayers": 2462,
   "withCleanFrame": 667,
   "withPassingFrame": 1039,
   "noPassingFrame": [
@@ -10333,6 +10333,11 @@
     "id": "Q368345",
     "name": "Lassad Nouioui",
     "candidates": 1
+   },
+   {
+    "id": "Q376394",
+    "name": "Rodrigo",
+    "candidates": 3
    },
    {
     "id": "Q444378",
@@ -34879,7 +34884,9 @@
    "category": "Rodrigo Moreno Machado",
    "listed": 27,
    "candidates": 3,
-   "measuredOnMac": 2
+   "measuredOnMac": 2,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q444378",
