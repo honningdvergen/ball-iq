@@ -319,5 +319,22 @@
   },
   "added": 0,
   "at": "2026-12-04T22:25:21.615Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"olof mellberg\" filetype:bitmap filew:>499"
+  ],
+  "found": 157,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: a joining word": 9,
+   "file name: its name is about a club or a place, not him": 22,
+   "file name: another player's last name": 8,
+   "outside his category: his whole name not in its file name or title": 88,
+   "under 400 px, or very wide": 23
+  },
+  "added": 0,
+  "at": "2026-12-05T01:41:41.623Z"
  }
 }

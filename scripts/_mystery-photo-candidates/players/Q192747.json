@@ -164,5 +164,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:25:25.247Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"shaun wright phillips\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:41:45.418Z"
  }
 }
