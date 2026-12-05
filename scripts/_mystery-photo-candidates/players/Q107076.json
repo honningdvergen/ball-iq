@@ -100,7 +100,7 @@
      "noseOffset": 0.137,
      "sharp": 952,
      "quality": null,
-     "lum": 180,
+     "lum": 90,
      "faceShare": 0.496,
      "pitch": 1,
      "faces": 1,
@@ -733,7 +733,45 @@
     "970 x 1957: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 750,
+     "quality": null,
+     "lum": 149,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 116
+    },
+    "face": {
+     "x": 0.43762123584747314,
+     "y": 0.08949941396713257,
+     "w": 0.23133152723312378,
+     "h": 0.11464270949363708,
+     "conf": 0.9270482063293457
+    },
+    "crop": {
+     "x": 0.2754,
+     "y": 0,
+     "s": 0.5508,
+     "side": 534,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 10,
@@ -749,5 +787,15 @@
   },
   "added": 1,
   "at": "2026-12-04T22:10:03.878Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:24:24.900Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 10,
+  "pass": 2,
+  "clean": 2,
+  "best": "Torsten Frings – Tag der Legenden 2016 04.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

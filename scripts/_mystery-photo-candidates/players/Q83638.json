@@ -990,7 +990,34 @@
     "1121 x 1773: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.2,
+     "sharp": 140,
+     "quality": null,
+     "lum": 117,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 75
+    },
+    "face": {
+     "x": 0.28091520071029663,
+     "y": 0.0719137042760849,
+     "w": 0.1499575972557068,
+     "h": 0.09476789832115173,
+     "conf": 0.8564988374710083
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 11,
@@ -1031,7 +1058,19 @@
     "2048 x 1536: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 12,
@@ -1071,7 +1110,19 @@
     "5184 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 13,
@@ -1112,7 +1163,19 @@
     "5184 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 9,
@@ -1132,5 +1195,15 @@
   },
   "added": 4,
   "at": "2026-12-04T22:09:51.864Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:24:11.752Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 13,
+  "pass": 1,
+  "clean": 0,
+  "best": "Goteborg Gamla Ullevi SWE-ICE 16 Sebastian Larsson.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
