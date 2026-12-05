@@ -231,5 +231,22 @@
   },
   "added": 0,
   "at": "2026-12-05T02:35:47.813Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "already in his lists": 2,
+   "dated outside his playing years ±1": 1,
+   "art, by its text or categories": 6,
+   "licence or author": 1,
+   "also in another person's category": 5
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:26:19.271Z",
+  "sharpFloor": 300
  }
 }

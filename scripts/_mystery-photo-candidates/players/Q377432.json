@@ -688,5 +688,20 @@
   },
   "added": 0,
   "at": "2026-12-05T02:35:46.236Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 50,
+  "removed": {
+   "already in his lists": 45,
+   "under 400 px, or very wide": 4,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:26:09.926Z",
+  "sharpFloor": 600
  }
 }

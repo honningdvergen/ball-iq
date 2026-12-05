@@ -1977,5 +1977,24 @@
   },
   "added": 0,
   "at": "2026-12-05T02:35:44.517Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 187,
+  "removed": {
+   "already in his lists": 37,
+   "shown for another player": 3,
+   "under 400 px, or very wide": 17,
+   "dated outside his playing years ±1": 102,
+   "also in another person's category": 14,
+   "no standard-width thumbnail": 13,
+   "face: more than one face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:25:55.479Z",
+  "sharpFloor": 300
  }
 }
