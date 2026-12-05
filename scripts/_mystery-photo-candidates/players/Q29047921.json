@@ -80,6 +80,11 @@
    "Manchester United v Atalanta BC, 20 October 2021 (12).jpg",
    "depicts: also in a category of another player (\"Teun Koopmeiners\")",
    ""
+  ],
+  [
+   "Merih Demiral 2026.jpg",
+   "description: another player's last name",
+   "march"
   ]
  ],
  "depicts": {
@@ -94,5 +99,21 @@
   },
   "added": 0,
   "at": "2026-12-04T23:05:44.108Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"merih demiral\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "under 400 px, or very wide": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:26:25.885Z"
  }
 }
