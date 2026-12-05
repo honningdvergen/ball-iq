@@ -922,5 +922,21 @@
   "clean": 1,
   "best": "Saúl Ñíguez 2012 (cropped).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"saul niguez\" filetype:bitmap filew:>499"
+  ],
+  "found": 45,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "file name: another player's last name": 1,
+   "file name: a joining word": 3,
+   "outside his category: his whole name not in its file name or title": 20,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:39.154Z"
  }
 }

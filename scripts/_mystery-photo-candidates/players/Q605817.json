@@ -217,5 +217,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:02:08.916Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jay jay okocha\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "outside his category: no football word in its categories or text": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:23.096Z"
  }
 }

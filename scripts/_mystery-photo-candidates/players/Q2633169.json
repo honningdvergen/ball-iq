@@ -82,5 +82,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:03:58.945Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kozo tashima\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: a joining word": 5,
+   "shown for another player": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:18:54.410Z"
  }
 }

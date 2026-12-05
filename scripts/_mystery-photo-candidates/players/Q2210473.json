@@ -476,5 +476,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:02:52.893Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"wout weghorst\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 0,
+  "at": "2026-12-05T01:18:04.328Z"
  }
 }

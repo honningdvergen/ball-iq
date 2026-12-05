@@ -205,5 +205,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:02:30.907Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kazumichi takagi\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:44.362Z"
  }
 }

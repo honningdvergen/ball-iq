@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:02:38.891Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"masahiro ando\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "file name: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:52.502Z"
  }
 }

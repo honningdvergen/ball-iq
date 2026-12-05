@@ -337,20 +337,50 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 5,
+   "file": "Real Madrid in Oisterwijk Hugo Sanchez , kop, Bestanddeelnr 934-2327.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Madrid_in_Oisterwijk_Hugo_Sanchez_,_kop,_Bestanddeelnr_934-2327.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Real_Madrid_in_Oisterwijk_Hugo_Sanchez_%2C_kop%2C_Bestanddeelnr_934-2327.jpg/500px-Real_Madrid_in_Oisterwijk_Hugo_Sanchez_%2C_kop%2C_Bestanddeelnr_934-2327.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 754,
+    "original": false
+   },
+   "original": {
+    "w": 2481,
+    "h": 3739,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Real_Madrid_in_Oisterwijk_Hugo_Sanchez_%2C_kop%2C_Bestanddeelnr_934-2327.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1988-04-19",
+   "object": "Real Madrid in Oisterwijk Hugo Sanchez , kop, Bestanddeelnr 934-2327",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Real Madrid in Oisterwijk; Hugo Sanchez , kop Datum : 19 april 1988 Locatie : Oisterwijk Trefwoorden : sport, voetbal Instellingsnaam : Real Madrid Fotograaf : Bogaerts, Rob / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 934-2327",
+   "cats": [
+    "Football photography by Rob Bogaerts"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "realmadridinoisterwijkhugosanchezkopbestanddeelnr9342327",
+   "photoNumber": null,
+   "query": "hugo sanchez",
+   "passed": [
+    "found by a search of all of Commons for \"hugo sanchez\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1988, after he was 15",
+    "2481 x 3739: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-04T16:15:12.156Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T18:08:07.822Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 2,
-  "clean": 0,
-  "best": "Hugo Sánchez 1988.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "depicts": {
   "version": 1,
   "query": "haswbstatement:P180=Q487155 filetype:bitmap filew:>499",
@@ -361,5 +391,23 @@
   },
   "added": 0,
   "at": "2026-12-04T22:03:05.778Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hugo sanchez\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: a joining word": 8,
+   "file name: another player's last name": 3,
+   "a scene, by its text": 2,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 3,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 1,
+  "at": "2026-12-05T01:18:13.193Z"
  }
 }

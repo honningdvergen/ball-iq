@@ -123,5 +123,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:03:33.794Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"satoshi yamaguchi\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:18:31.078Z"
  }
 }
