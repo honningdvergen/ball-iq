@@ -1054,5 +1054,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:50:35.427Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jese rodriguez\" filetype:bitmap filew:>499"
+  ],
+  "found": 70,
+  "removed": {
+   "already in his list, or already set aside there": 69,
+   "file name: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:10:01.951Z"
  }
 }
