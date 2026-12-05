@@ -64,5 +64,30 @@
   },
   "added": 0,
   "at": "2026-12-04T22:01:28.890Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"edmundo\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 67,
+   "file name: a joining word": 19,
+   "file name: another player's whole name": 30,
+   "a scene, by its name": 2,
+   "shown for another player": 1,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 56,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 5,
+   "art, by its text or categories": 8,
+   "licence or author": 5,
+   "a scene, by its text": 1,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:01.450Z"
  }
 }

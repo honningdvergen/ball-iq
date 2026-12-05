@@ -437,5 +437,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:01:39.796Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vahid halilhodzic\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 6,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:17:07.079Z"
  }
 }
