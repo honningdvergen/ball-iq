@@ -487,5 +487,23 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:30:47.026Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 43,
+  "removed": {
+   "already in his lists": 5,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 21,
+   "its text names another player": 2,
+   "description: another player's last name": 3,
+   "dated outside his playing years ±1": 9
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:55:45.907Z",
+  "sharpFloor": 300
  }
 }

@@ -604,5 +604,24 @@
   },
   "added": 0,
   "at": "2026-12-05T02:30:47.215Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "a scene, by its name": 1,
+   "already in his lists": 12,
+   "description: another player's last name": 1,
+   "a scene, by its text": 2,
+   "under 400 px, or very wide": 1,
+   "licence or author": 1,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:55:49.884Z",
+  "sharpFloor": 300
  }
 }
