@@ -45,5 +45,23 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:42:33.154Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alexandre lopes\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 2,
+   "a scene, by its text": 1,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:01:38.685Z"
  }
 }

@@ -34,5 +34,18 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:42:27.192Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joao carlos dos santos\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:01:30.594Z"
  }
 }

@@ -906,5 +906,20 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"diniyar bilyaletdinov\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "shown for another player": 1,
+   "already in his list, or already set aside there": 13,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:01:48.619Z"
  }
 }

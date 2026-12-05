@@ -36,5 +36,26 @@
   },
   "added": 0,
   "at": "2026-12-04T22:42:26.146Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joao paulo\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: a joining word": 22,
+   "file name: another player's last name": 66,
+   "art, by its name": 7,
+   "a scene, by its name": 2,
+   "outside his category: no date, or a date outside his playing years": 15,
+   "outside his category: his whole name not in its file name or title": 47,
+   "art, by its text or categories": 25,
+   "licence or author": 3,
+   "under 400 px, or very wide": 12,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:01:26.897Z"
  }
 }
