@@ -86,5 +86,23 @@
   },
   "added": 0,
   "at": "2026-12-04T22:07:09.806Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"geoff hurst\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "art, by its name": 1,
+   "file name: another player's whole name": 1,
+   "art, by its text or categories": 2,
+   "outside his category: his whole name not in its file name or title": 2,
+   "under 400 px, or very wide": 1,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:21:51.118Z"
  }
 }

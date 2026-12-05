@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:07:02.919Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andres escobar\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:21:47.110Z"
  }
 }

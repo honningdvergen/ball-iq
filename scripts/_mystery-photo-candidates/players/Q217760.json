@@ -48,5 +48,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:07:42.919Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sylvain wiltord\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:22:44.517Z"
  }
 }
