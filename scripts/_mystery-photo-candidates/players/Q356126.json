@@ -1542,5 +1542,20 @@
   },
   "added": 0,
   "at": "2026-12-05T02:33:55.872Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "already in his lists": 37,
+   "its text names another player": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:14:14.275Z",
+  "sharpFloor": 600
  }
 }

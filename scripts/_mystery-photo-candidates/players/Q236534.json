@@ -202,5 +202,20 @@
   },
   "added": 0,
   "at": "2026-12-05T02:33:53.333Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 5,
+   "face: a scene, not a portrait (\"Award\")": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:13:46.256Z",
+  "sharpFloor": 600
  }
 }
