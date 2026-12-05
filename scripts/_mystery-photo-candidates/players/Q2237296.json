@@ -36,5 +36,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:21:35.909Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"akihiro nishimura\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "file name: a joining word": 10,
+   "outside his category: no date, or a date outside his playing years": 5,
+   "outside his category: his whole name not in its file name or title": 10
+  },
+  "added": 0,
+  "at": "2026-12-05T01:38:17.480Z"
  }
 }

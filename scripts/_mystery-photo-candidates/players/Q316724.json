@@ -367,5 +367,22 @@
   },
   "added": 0,
   "at": "2026-12-04T22:22:01.063Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"seamus coleman\" filetype:bitmap filew:>499"
+  ],
+  "found": 62,
+  "removed": {
+   "already in his list, or already set aside there": 38,
+   "file name: another player's whole name": 3,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 17,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:38:47.459Z"
  }
 }

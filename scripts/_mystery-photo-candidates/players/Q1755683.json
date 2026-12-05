@@ -1312,5 +1312,22 @@
   },
   "added": 0,
   "at": "2026-12-04T22:20:43.943Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nathan ake\" filetype:bitmap filew:>499"
+  ],
+  "found": 107,
+  "removed": {
+   "already in his list, or already set aside there": 50,
+   "file name: another player's whole name": 24,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 4,
+   "outside his category: his whole name not in its file name or title": 26,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:37:23.442Z"
  }
 }

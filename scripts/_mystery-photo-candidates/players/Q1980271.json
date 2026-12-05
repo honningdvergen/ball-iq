@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:20:55.014Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yoshiro moriyama\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:37:37.373Z"
  }
 }

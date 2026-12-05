@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:20:15.015Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"shinji murai\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "outside his category: no date, or a date outside his playing years": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:36:53.453Z"
  }
 }

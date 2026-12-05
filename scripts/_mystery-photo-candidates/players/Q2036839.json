@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:21:09.031Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"satoshi miyauchi\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "file name: a joining word": 8
+  },
+  "added": 0,
+  "at": "2026-12-05T01:37:50.852Z"
  }
 }

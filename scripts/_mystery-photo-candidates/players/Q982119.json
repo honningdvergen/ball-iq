@@ -36,5 +36,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:20:31.897Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"taro kagawa\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "licence or author": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:37:07.379Z"
  }
 }
