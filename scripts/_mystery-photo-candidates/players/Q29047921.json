@@ -158,5 +158,102 @@
   "list": [],
   "at": "2026-12-05T03:28:17.306Z",
   "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 1,
+  "removed": {},
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Merih Demiral 2026.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Merih_Demiral_2026.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Merih_Demiral_2026.jpg/500px-Merih_Demiral_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 622,
+     "original": false
+    },
+    "original": {
+     "w": 1059,
+     "h": 1317,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Merih_Demiral_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "OmarZi64",
+    "date": "2026-05-17",
+    "object": "Merih Demiral 2026",
+    "desc": "Merih Demiral (born 5 March 1998) is a Turkish professional footballer who plays as a centre-back for Saudi Pro League club Al-Ahli and Turkey national team.",
+    "cats": [],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "merihdemiral2026",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (march); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "1059 x 1317: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -19,
+      "roll": -5,
+      "eyes": 2,
+      "noseOffset": 0.19,
+      "sharp": 1063,
+      "quality": null,
+      "lum": 96,
+      "faceShare": 0.42,
+      "pitch": -3,
+      "faces": 1,
+      "facePx": 92
+     },
+     "face": {
+      "x": 0.36927708983421326,
+      "y": 0.09674520045518875,
+      "w": 0.18470707535743713,
+      "h": 0.14847171306610107,
+      "conf": 0.9238030314445496
+     },
+     "crop": {
+      "x": 0.2722,
+      "y": 0,
+      "s": 0.4398,
+      "side": 466,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 54,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (march)"
+   }
+  ],
+  "at": "2026-12-05T03:42:31.369Z"
  }
 }
