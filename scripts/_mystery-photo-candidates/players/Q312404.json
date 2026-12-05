@@ -248,5 +248,21 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:35:26.475Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 29,
+  "removed": {
+   "already in his lists": 16,
+   "licence or author": 11,
+   "also in another person's category": 1,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:24:05.256Z",
+  "sharpFloor": 300
  }
 }

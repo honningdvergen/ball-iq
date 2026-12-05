@@ -314,5 +314,24 @@
   },
   "added": 0,
   "at": "2026-12-05T02:35:17.984Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 49,
+  "removed": {
+   "already in his lists": 10,
+   "not a picture": 26,
+   "also in another person's category": 7,
+   "under 400 px, or very wide": 3,
+   "its text names another player": 1,
+   "no standard-width thumbnail": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:23:33.419Z",
+  "sharpFloor": 600
  }
 }
