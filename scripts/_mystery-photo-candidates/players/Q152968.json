@@ -776,5 +776,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:10:39.851Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kevin kuranyi\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "outside his category: his whole name not in its file name or title": 2,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:25:43.314Z"
  }
 }

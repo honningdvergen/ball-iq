@@ -232,20 +232,51 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Sportskiot centar na Goran Pandev (10.02.2019).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sportskiot_centar_na_Goran_Pandev_(10.02.2019).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sportskiot_centar_na_Goran_Pandev_%2810.02.2019%29.jpg/500px-Sportskiot_centar_na_Goran_Pandev_%2810.02.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 4496,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sportskiot_centar_na_Goran_Pandev_%2810.02.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Идеологист",
+   "date": "2019-02-10",
+   "object": "Sportskiot centar na Goran Pandev (10.02.2019)",
+   "desc": "Поглед од фудбалскиот терен кон фасадата на Спортскиот центар кој го гради струмичкиот калчолигаш Горан Пандев. Фотографијата е направена на контролен натпревар на ФК Академија Пандев со најтрофејниот македонски клуб Вардар, на кој домаќините славеа со 6:1. Натпреварот се одигра во две полувремиња од по 60 минути. За време на натпреварот центарот сè уште не беше довршен, но на публиката, која броеше околу 300 души, ѝ беше овозможено да ја следи играта од единствената трибина.",
+   "cats": [
+    "Association football venues in North Macedonia",
+    "Sports venues in Strumica"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "sportskiotcentarnagoranpandev10022019",
+   "photoNumber": null,
+   "query": "goran pandev",
+   "passed": [
+    "found by a search of all of Commons for \"goran pandev\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4496 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T16:21:04.268Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T18:17:45.875Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 1,
-  "clean": 0,
-  "best": "Pandev Lazio allenamento.JPG",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "depicts": {
   "version": 1,
   "query": "haswbstatement:P180=Q238163 filetype:bitmap filew:>499",
@@ -256,5 +287,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:11:05.008Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"goran pandev\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 1,
+  "at": "2026-12-05T01:25:51.317Z"
  }
 }

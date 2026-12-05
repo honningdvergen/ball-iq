@@ -70,5 +70,30 @@
   },
   "added": 0,
   "at": "2026-12-04T22:09:35.861Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vava\" filetype:bitmap filew:>499"
+  ],
+  "found": 166,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 15,
+   "file name: a joining word": 15,
+   "a scene, by its name": 1,
+   "shown for another player": 1,
+   "art, by its name": 2,
+   "not a picture": 1,
+   "under 400 px, or very wide": 19,
+   "licence or author": 9,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 28,
+   "art, by its text or categories": 12,
+   "outside his category: his whole name not in its file name or title": 56,
+   "outside his category: no date, or a date outside his playing years": 4,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:24:13.526Z"
  }
 }
