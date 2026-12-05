@@ -292,7 +292,48 @@
     "667 x 478: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.071,
+     "sharp": 818,
+     "quality": null,
+     "lum": 178,
+     "faceShare": 0.467,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.3718586266040802,
+     "y": 0.1999717503786087,
+     "w": 0.3348449170589447,
+     "h": 0.4676530957221985,
+     "conf": 0.8320332765579224
+    },
+    "crop": {
+     "x": 0.1592,
+     "y": 0,
+     "s": 0.7166,
+     "side": 478,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
   },
   {
    "order": 5,
@@ -332,7 +373,19 @@
     "4257 x 2814: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
@@ -346,5 +399,15 @@
   },
   "added": 2,
   "at": "2026-12-04T22:00:23.764Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:16:56.200Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Piter Odemwingie.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
