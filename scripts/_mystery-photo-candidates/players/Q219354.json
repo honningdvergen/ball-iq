@@ -504,5 +504,19 @@
   },
   "added": 0,
   "at": "2026-12-04T21:41:16.712Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ian rush\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "art, by its name": 2,
+   "file name: another player's last name": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T00:59:12.197Z"
  }
 }

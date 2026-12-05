@@ -487,6 +487,46 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 7,
+   "file": "Mauro Rafael da Silva.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mauro_Rafael_da_Silva.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Mauro_Rafael_da_Silva.JPG/500px-Mauro_Rafael_da_Silva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 4320,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Mauro_Rafael_da_Silva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Dltl2010",
+   "date": "2012-12-08 15:07:33",
+   "object": "Mauro Rafael da Silva",
+   "desc": "Mauro Rafael da Silva (08 Dec 2012, Friendly Match, South China vs Benfica Macau, Mong Kok Stadium)",
+   "cats": [
+    "Mauro Rafael da Silva"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "maurorafaeldasilva",
+   "photoNumber": null,
+   "query": "rafael da silva",
+   "passed": [
+    "found by a search of all of Commons for \"rafael da silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3240 x 4320: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
@@ -501,14 +541,24 @@
   "added": 1,
   "at": "2026-12-04T21:40:05.500Z"
  },
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T23:55:57.864Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 2,
-  "clean": 0,
-  "best": "Zenit-Lion15 (2).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"rafael pereira da silva\" filetype:bitmap filew:>499",
+   "\"rafael da silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 87,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "file name: another player's last name": 17,
+   "art, by its name": 9,
+   "file name: a joining word": 1,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 42,
+   "art, by its text or categories": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-05T00:57:51.126Z"
  }
 }

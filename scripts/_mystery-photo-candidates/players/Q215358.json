@@ -158,5 +158,18 @@
   },
   "added": 0,
   "at": "2026-12-04T21:41:01.498Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lucas neill\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:58:22.955Z"
  }
 }

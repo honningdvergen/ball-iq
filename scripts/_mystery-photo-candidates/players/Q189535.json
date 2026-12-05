@@ -97,5 +97,21 @@
   },
   "added": 0,
   "at": "2026-12-04T21:40:19.564Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"roberto ayala\" filetype:bitmap filew:>499"
+  ],
+  "found": 40,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "not a picture": 1,
+   "outside his category: his whole name not in its file name or title": 35,
+   "art, by its text or categories": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:58:03.035Z"
  }
 }

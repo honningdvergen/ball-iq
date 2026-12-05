@@ -602,5 +602,20 @@
   "clean": 1,
   "best": "Jonny Evans, CZE-NIR 2019-10-14 (3).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jonny evans\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "a scene, by its name": 1,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T00:56:55.032Z"
  }
 }

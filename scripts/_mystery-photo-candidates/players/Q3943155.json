@@ -98,5 +98,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:38:08.621Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ryota oshima\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 12
+  },
+  "added": 0,
+  "at": "2026-12-05T00:56:26.974Z"
  }
 }

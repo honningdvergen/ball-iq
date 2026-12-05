@@ -388,5 +388,21 @@
   },
   "added": 0,
   "at": "2026-12-04T21:40:35.514Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jonas gutierrez\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "art, by its name": 1,
+   "file name: a joining word": 1,
+   "a scene, by its text": 2,
+   "art, by its text or categories": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T00:58:10.971Z"
  }
 }

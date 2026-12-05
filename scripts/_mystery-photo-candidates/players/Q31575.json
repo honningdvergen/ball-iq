@@ -477,5 +477,23 @@
   },
   "added": 0,
   "at": "2026-12-04T21:39:07.499Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marcelo bielsa\" filetype:bitmap filew:>499"
+  ],
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 3,
+   "outside his category: his whole name not in its file name or title": 3,
+   "licence or author": 6,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:57:01.004Z"
  }
 }

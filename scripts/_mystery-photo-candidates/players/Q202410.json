@@ -287,5 +287,27 @@
   },
   "added": 0,
   "at": "2026-12-04T21:41:08.623Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yakubu\" filetype:bitmap filew:>499",
+   "\"yakubu aiyegbeni\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: a joining word": 10,
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 36,
+   "art, by its name": 3,
+   "a scene, by its text": 11,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 10,
+   "outside his category: his whole name not in its file name or title": 105,
+   "under 400 px, or very wide": 20,
+   "licence or author": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:59:07.346Z"
  }
 }

@@ -801,5 +801,20 @@
   },
   "added": 0,
   "at": "2026-12-04T21:38:44.662Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"presnel kimpembe\" filetype:bitmap filew:>499"
+  ],
+  "found": 102,
+  "removed": {
+   "already in his list, or already set aside there": 60,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 40
+  },
+  "added": 0,
+  "at": "2026-12-05T00:56:47.010Z"
  }
 }
