@@ -126,7 +126,7 @@
      "noseOffset": null,
      "sharp": 78,
      "quality": null,
-     "lum": 111,
+     "lum": 109,
      "pitch": null,
      "faces": 1,
      "facePx": 61
@@ -636,7 +636,19 @@
     "3320 x 2236: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 9,
@@ -675,7 +687,19 @@
     "4400 x 3064: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 10,
@@ -714,7 +738,34 @@
     "595 x 478: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.098,
+     "sharp": 3,
+     "quality": null,
+     "lum": 115,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 29
+    },
+    "face": {
+     "x": 0.31745651364326477,
+     "y": 0.1855778694152832,
+     "w": 0.05854782462120056,
+     "h": 0.07278245687484741,
+     "conf": 0.7761030793190002
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 7,
@@ -729,5 +780,15 @@
   },
   "added": 3,
   "at": "2026-12-04T22:05:13.836Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:19:03.711Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 10,
+  "pass": 4,
+  "clean": 2,
+  "best": "André-Pierre Gignac 2008-10-05.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
