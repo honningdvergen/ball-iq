@@ -413,5 +413,110 @@
   "list": [],
   "at": "2026-12-05T03:18:56.011Z",
   "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 9,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "the same photograph twice": 2,
+   "no standard-width thumbnail": 1,
+   "face: more than one face": 3,
+   "face: wide": 1
+  },
+  "measured": 5,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "SEBASTIAN ABREU (16846564431) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SEBASTIAN_ABREU_(16846564431)_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/SEBASTIAN_ABREU_%2816846564431%29_%28cropped%29.jpg/500px-SEBASTIAN_ABREU_%2816846564431%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 552,
+     "original": false
+    },
+    "original": {
+     "w": 1190,
+     "h": 1313,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/SEBASTIAN_ABREU_%2816846564431%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 2.0",
+    "author": "Agencia de Noticias ANDES",
+    "date": "2015-03-17 13:40",
+    "object": "SEBASTIAN ABREU (16846564431) (cropped)",
+    "desc": "Quito, 17 mar (ANDES).- El delantero uruguayo Sebastián Abreu es la nueva contratación del Club Sociedad Deportiva Aucas. Foto: Micaela Ayala V./ANDES",
+    "cats": [
+     "Sebastián Abreu"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "sebastianabreu16846564431",
+    "photoNumber": "16846564431",
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (ayala); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2015, after he was 15",
+     "1190 x 1313: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 18,
+      "roll": 6,
+      "eyes": 2,
+      "noseOffset": 0.176,
+      "sharp": 2199,
+      "quality": null,
+      "lum": 146,
+      "faceShare": 0.42,
+      "pitch": -7,
+      "faces": 1,
+      "facePx": 160
+     },
+     "face": {
+      "x": 0.4129517674446106,
+      "y": 0.17191465198993683,
+      "w": 0.3193303346633911,
+      "h": 0.289225697517395,
+      "conf": 0.8890023231506348
+     },
+     "crop": {
+      "x": 0.1423,
+      "y": 0,
+      "s": 0.7603,
+      "side": 905,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 61,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (ayala)"
+   }
+  ],
+  "at": "2026-12-05T03:40:19.294Z"
  }
 }

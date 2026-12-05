@@ -2409,5 +2409,26 @@
   },
   "added": 0,
   "at": "2026-12-05T02:34:53.728Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 7,
+  "removed": {
+   "face: profile: not facing the camera": 1,
+   "face: more than one face": 5,
+   "face: low face confidence": 1
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:40:35.831Z"
  }
 }

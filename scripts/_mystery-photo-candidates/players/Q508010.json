@@ -136,5 +136,109 @@
   },
   "added": 0,
   "at": "2026-12-05T02:35:02.371Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 6,
+  "removed": {
+   "his whole name is not in its file name": 1,
+   "face: profile: not facing the camera": 3,
+   "face: wide, lookingDown": 1
+  },
+  "measured": 5,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Hugo Campagnaro - SSC Neapel (1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hugo_Campagnaro_-_SSC_Neapel_(1).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hugo_Campagnaro_-_SSC_Neapel_%281%29.jpg/500px-Hugo_Campagnaro_-_SSC_Neapel_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 750,
+     "original": false
+    },
+    "original": {
+     "w": 2000,
+     "h": 3000,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hugo_Campagnaro_-_SSC_Neapel_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 3.0",
+    "author": "Steindy ( talk ) 23:41, 25 July 2009 (UTC)",
+    "date": "2009-07-21",
+    "object": "Hugo Campagnaro - SSC Neapel (1)",
+    "desc": "de:Hugo Campagnaro - de:SSC Neapel (1) it:Hugo Campagnaro - it:Società Sportiva Calcio Napoli",
+    "cats": [
+     "Hugo Campagnaro",
+     "S.S.C. Napoli team jerseys (Macron)"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "hugocampagnarosscneapel1",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (napoli); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2009, after he was 15",
+     "2000 x 3000: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 5,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.02,
+      "sharp": 957,
+      "quality": null,
+      "lum": 107,
+      "faceShare": 0.512,
+      "pitch": 6,
+      "faces": 1,
+      "facePx": 256
+     },
+     "face": {
+      "x": 0.28342604637145996,
+      "y": 0.25942978262901306,
+      "w": 0.5124716758728027,
+      "h": 0.3416462242603302,
+      "conf": 0.8396435379981995
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0542,
+      "s": 1,
+      "side": 2000,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 87,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (napoli)"
+   }
+  ],
+  "at": "2026-12-05T03:41:05.375Z"
  }
 }
