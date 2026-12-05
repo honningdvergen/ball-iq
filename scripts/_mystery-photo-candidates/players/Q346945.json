@@ -74,5 +74,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:44:19.162Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alessandro altobelli\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:03:13.889Z"
  }
 }

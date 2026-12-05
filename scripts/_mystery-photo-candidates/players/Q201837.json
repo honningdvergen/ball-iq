@@ -263,5 +263,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:44:37.162Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"matthew upson\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: another player's whole name": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:03:53.865Z"
  }
 }

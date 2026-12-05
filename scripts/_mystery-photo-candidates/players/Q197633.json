@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:43:05.137Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"anto drobnjak\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:02:01.825Z"
  }
 }

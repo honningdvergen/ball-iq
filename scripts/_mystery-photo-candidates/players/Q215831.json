@@ -373,5 +373,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:44:12.042Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fabricio coloccini\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 27,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:03:08.623Z"
  }
 }

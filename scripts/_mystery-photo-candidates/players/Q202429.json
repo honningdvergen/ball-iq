@@ -75,5 +75,28 @@
   },
   "added": 0,
   "at": "2026-12-04T22:44:30.050Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"juan\" filetype:bitmap filew:>499",
+   "\"juan silveira dos santos\" filetype:bitmap filew:>499"
+  ],
+  "found": 202,
+  "removed": {
+   "file name: another player's last name": 85,
+   "file name: a joining word": 15,
+   "art, by its name": 5,
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 23,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 32,
+   "under 400 px, or very wide": 22,
+   "outside his category: no date, or a date outside his playing years": 7,
+   "outside his category: no football word in its categories or text": 2,
+   "licence or author": 3,
+   "art, by its text or categories": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T02:03:48.826Z"
  }
 }

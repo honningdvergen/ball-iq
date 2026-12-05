@@ -135,5 +135,21 @@
   },
   "added": 0,
   "at": "2026-12-04T22:47:00.133Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"teofilo cubillas\" filetype:bitmap filew:>499"
+  ],
+  "found": 32,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "art, by its name": 2,
+   "not a picture": 1,
+   "licence or author": 15,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:05:08.671Z"
  }
 }

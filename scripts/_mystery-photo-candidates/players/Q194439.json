@@ -207,5 +207,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:42:57.144Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marcos senna\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:01:58.593Z"
  }
 }

@@ -122,5 +122,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:47:12.115Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"igor belanov\" filetype:bitmap filew:>499",
+   "\"ihor belanov\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "a scene, by its name": 7,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:05:42.654Z"
  }
 }

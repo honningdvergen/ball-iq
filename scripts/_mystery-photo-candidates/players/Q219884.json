@@ -234,6 +234,88 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Stefan Savic.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_Savic.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Stefan_Savic.JPG/500px-Stefan_Savic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 882,
+    "original": false
+   },
+   "original": {
+    "w": 875,
+    "h": 1543,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Stefan_Savic.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Werner100359",
+   "date": "2011-08-06",
+   "object": "Stefan Savic",
+   "desc": "Player of FC Red Bull Juniors",
+   "cats": [
+    "2011–12 Austrian Cup - FC Red Bull Salzburg vs. SC Brunn am Gebirge",
+    "Stefan Savic in 2011"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "stefansavic",
+   "photoNumber": null,
+   "query": "stefan savic",
+   "passed": [
+    "found by a search of all of Commons for \"stefan savic\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "875 x 1543: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Warta Poznań 2023 Stefan Savić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Warta_Pozna%C5%84_2023_Stefan_Savi%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Warta_Pozna%C5%84_2023_Stefan_Savi%C4%87.jpg/500px-Warta_Pozna%C5%84_2023_Stefan_Savi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 974,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Warta_Pozna%C5%84_2023_Stefan_Savi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Klapi",
+   "date": "2023-07-18 18:26:47",
+   "object": "Warta Poznań 2023 Stefan Savić",
+   "desc": "Prezentacja drużyny oraz nowych strojów drużyny piłkarskiej Warta Poznań, lipiec 2023",
+   "cats": [
+    "2023 Warta Poznań team presentation",
+    "Stefan Savic in 2023"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "wartapoznan2023stefansavic",
+   "photoNumber": null,
+   "query": "stefan savic",
+   "passed": [
+    "found by a search of all of Commons for \"stefan savic\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "974 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
@@ -248,14 +330,21 @@
   "added": 2,
   "at": "2026-12-04T22:44:52.053Z"
  },
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-05T00:36:30.121Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 1,
-  "clean": 0,
-  "best": "Ros-che 25.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"stefan savic\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 16,
+   "file name: a joining word": 7,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 138,
+   "under 400 px, or very wide": 32
+  },
+  "added": 2,
+  "at": "2026-12-05T02:04:46.933Z"
  }
 }

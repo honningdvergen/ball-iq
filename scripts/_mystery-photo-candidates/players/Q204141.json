@@ -152,5 +152,21 @@
   },
   "added": 0,
   "at": "2026-12-04T22:43:12.023Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"christian poulsen\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "file name: another player's last name": 2,
+   "already in his list, or already set aside there": 5,
+   "outside his category: no football word in its categories or text": 1,
+   "outside his category: his whole name not in its file name or title": 11,
+   "under 400 px, or very wide": 8
+  },
+  "added": 0,
+  "at": "2026-12-05T02:02:10.661Z"
  }
 }

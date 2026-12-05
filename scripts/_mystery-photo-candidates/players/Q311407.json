@@ -145,5 +145,25 @@
   },
   "added": 0,
   "at": "2026-12-04T22:47:06.085Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tostao\" filetype:bitmap filew:>499"
+  ],
+  "found": 142,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: a joining word": 8,
+   "file name: another player's last name": 38,
+   "art, by its name": 2,
+   "art, by its text or categories": 14,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 10,
+   "outside his category: his whole name not in its file name or title": 51,
+   "under 400 px, or very wide": 12,
+   "licence or author": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T02:05:36.905Z"
  }
 }
