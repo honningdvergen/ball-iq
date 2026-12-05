@@ -1066,5 +1066,21 @@
   },
   "added": 0,
   "at": "2026-12-05T02:35:00.034Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 30,
+  "removed": {
+   "already in his lists": 18,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 10,
+   "face: soft or blurred face": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:19:52.627Z",
+  "sharpFloor": 600
  }
 }

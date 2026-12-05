@@ -381,5 +381,21 @@
   },
   "added": 0,
   "at": "2026-12-05T02:34:55.417Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "not a picture": 2,
+   "already in his lists": 6,
+   "dated outside his playing years ±1": 4,
+   "under 400 px, or very wide": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:19:14.019Z",
+  "sharpFloor": 300
  }
 }
