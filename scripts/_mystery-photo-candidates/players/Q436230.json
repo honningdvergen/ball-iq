@@ -237,5 +237,22 @@
   },
   "added": 0,
   "at": "2026-12-04T21:53:29.717Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lucas biglia\" filetype:bitmap filew:>499"
+  ],
+  "found": 42,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "file name: another player's whole name": 3,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 3,
+   "outside his category: his whole name not in its file name or title": 11
+  },
+  "added": 0,
+  "at": "2026-12-05T01:10:45.070Z"
  }
 }
