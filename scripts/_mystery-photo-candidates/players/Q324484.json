@@ -82,5 +82,25 @@
   },
   "added": 0,
   "at": "2026-12-04T22:27:23.943Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"valeriy lobanovskyi\" filetype:bitmap filew:>499"
+  ],
+  "found": 186,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "art, by its name": 3,
+   "file name: a joining word": 7,
+   "a scene, by its name": 7,
+   "shown for another player": 19,
+   "outside his category: his whole name not in its file name or title": 50,
+   "art, by its text or categories": 36,
+   "under 400 px, or very wide": 6,
+   "outside his category: no date, or a date outside his playing years": 57
+  },
+  "added": 0,
+  "at": "2026-12-05T01:43:23.705Z"
  }
 }

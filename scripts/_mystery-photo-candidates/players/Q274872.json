@@ -133,5 +133,22 @@
   },
   "added": 0,
   "at": "2026-12-04T22:29:57.956Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"emerson leao\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 1,
+   "art, by its text or categories": 1,
+   "licence or author": 2,
+   "outside his category: his whole name not in its file name or title": 3,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:45:21.467Z"
  }
 }

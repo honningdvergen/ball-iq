@@ -78,5 +78,28 @@
   },
   "added": 0,
   "at": "2026-12-04T22:28:01.080Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"edmilson\" filetype:bitmap filew:>499",
+   "\"jose edmilson gomes moraes\" filetype:bitmap filew:>499"
+  ],
+  "found": 186,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 32,
+   "file name: another player's last name": 30,
+   "file name: another player's whole name": 4,
+   "a scene, by its name": 3,
+   "outside his category: his whole name not in its file name or title": 96,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 9,
+   "art, by its text or categories": 2,
+   "a scene, by its text": 1,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:44:15.772Z"
  }
 }

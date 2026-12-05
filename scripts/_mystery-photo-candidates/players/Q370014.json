@@ -130,5 +130,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:30:23.091Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"thiago neves\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:45:47.461Z"
  }
 }

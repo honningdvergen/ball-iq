@@ -130,5 +130,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:29:47.070Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mark viduka\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:45:13.453Z"
  }
 }

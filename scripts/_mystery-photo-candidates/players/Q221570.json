@@ -233,5 +233,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:29:35.058Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"michael krohn dehli\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:45:03.410Z"
  }
 }

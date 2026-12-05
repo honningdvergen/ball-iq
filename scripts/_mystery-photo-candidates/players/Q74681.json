@@ -415,5 +415,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:28:49.132Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"carlos bacca\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T01:44:45.472Z"
  }
 }
