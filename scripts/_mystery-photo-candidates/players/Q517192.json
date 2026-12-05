@@ -543,5 +543,101 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:28:58.681Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 14,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Radja Naingollan bij Patro Eisden 17-01-2026 20-31-23.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Radja_Naingollan_bij_Patro_Eisden_17-01-2026_20-31-23.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Radja_Naingollan_bij_Patro_Eisden_17-01-2026_20-31-23.jpg/500px-Radja_Naingollan_bij_Patro_Eisden_17-01-2026_20-31-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 665,
+     "original": false
+    },
+    "original": {
+     "w": 978,
+     "h": 1301,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Radja_Naingollan_bij_Patro_Eisden_17-01-2026_20-31-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Paul Hermans",
+    "date": "2026-01-17 20:31:23",
+    "object": "Radja Naingollan bij Patro Eisden 17-01-2026 20-31-23",
+    "desc": "Radja Naingollan bij Patro Eisden 17-01-2026",
+    "cats": [
+     "Players of K. Patro Eisden Maasmechelen",
+     "Radja Nainggolan"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Radja Nainggolan"
+     ]
+    ],
+    "photoKey": "radjanaingollanbijpatroeisden17012026203123",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Radja Nainggolan\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "978 x 1301: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 23,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.161,
+      "sharp": 1705,
+      "quality": null,
+      "lum": 70,
+      "faceShare": 0.474,
+      "pitch": 13,
+      "faces": 1,
+      "facePx": 237
+     },
+     "face": {
+      "x": 0.2953786253929138,
+      "y": 0.1997257024049759,
+      "w": 0.47396719455718994,
+      "h": 0.35635584592819214,
+      "conf": 0.8638345003128052
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 978,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 54,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-05T02:49:52.149Z",
+  "sharpFloor": 600
  }
 }
