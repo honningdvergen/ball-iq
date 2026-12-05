@@ -121,5 +121,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:30:53.049Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"goce sedloski\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:46:27.422Z"
  }
 }

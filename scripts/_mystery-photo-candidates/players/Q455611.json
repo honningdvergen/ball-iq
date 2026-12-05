@@ -100,6 +100,131 @@
    "Brasil conquista primeiro ouro olímpico nos penaltis 1039259-20082016- mg 4209 (cropped).jpg",
    "depicts: description: another player's last name",
    "fernando"
+  ],
+  [
+   "Rafinha Training FC Bayern München-7.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training FC Bayern München-6.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training FC Bayern München-3.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training FC Bayern München-2.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2016-11 FC Bayern Muenchen-2.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2016-11 FC Bayern Muenchen-1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training FC Bayern München-9.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2018-05-08 FC Bayern Muenchen-1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2016-11 FC Bayern Muenchen-8.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2018-01-28 FC Bayern Muenchen-1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training FC Bayern München-4.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2016-11 FC Bayern Muenchen-6.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2019-04-10 FC Bayern Muenchen-1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2016-11 FC Bayern Muenchen-3.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training FC Bayern München-1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2018-05-08 FC Bayern Muenchen-2.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2016-11 FC Bayern Muenchen-9.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2017-03 FC Bayern Muenchen-1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2016-11 FC Bayern Muenchen-5.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2016-11 FC Bayern Muenchen-7.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha.2020.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training 2016-11 FC Bayern Muenchen-4.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha 2016.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training FC Bayern München-5.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
+  ],
+  [
+   "Rafinha Training FC Bayern München-8.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Rafinha (footballer, born 1985)\")"
   ]
  ],
  "candidates": [
@@ -179,5 +304,25 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rafinha\" filetype:bitmap filew:>499",
+   "\"rafa alcantara\" filetype:bitmap filew:>499"
+  ],
+  "found": 124,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: a joining word": 7,
+   "file name: another player's last name": 16,
+   "file name: another player's whole name": 4,
+   "outside his category: his whole name not in its file name or title": 46,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 7,
+   "also in another person's category": 25,
+   "under 400 px, or very wide": 7
+  },
+  "added": 0,
+  "at": "2026-12-05T01:46:17.578Z"
  }
 }
