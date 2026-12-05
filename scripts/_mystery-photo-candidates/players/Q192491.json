@@ -364,5 +364,22 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:33:08.009Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 29,
+  "removed": {
+   "already in his lists": 10,
+   "under 400 px, or very wide": 11,
+   "dated before he was 15": 1,
+   "also in another person's category": 6,
+   "its text names another player": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:07:51.933Z",
+  "sharpFloor": 300
  }
 }
