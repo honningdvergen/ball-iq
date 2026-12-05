@@ -295,5 +295,22 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:34:21.642Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 40,
+  "removed": {
+   "already in his lists": 23,
+   "licence or author": 14,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1,
+   "dated outside his playing years ±1": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:15:52.030Z",
+  "sharpFloor": 300
  }
 }
