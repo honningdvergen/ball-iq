@@ -195,7 +195,7 @@
      "noseOffset": 0.073,
      "sharp": 370,
      "quality": null,
-     "lum": 71,
+     "lum": 127,
      "faceShare": 0.42,
      "pitch": -3,
      "faces": 1,
@@ -826,7 +826,19 @@
     "1998 x 1332: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 11,
@@ -867,7 +879,19 @@
     "803 x 2252: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 9,
@@ -883,5 +907,15 @@
   },
   "added": 2,
   "at": "2026-12-04T22:26:39.950Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:28:33.782Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 10,
+  "pass": 3,
+  "clean": 2,
+  "best": "Lucas Leiva US Tour 2012 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

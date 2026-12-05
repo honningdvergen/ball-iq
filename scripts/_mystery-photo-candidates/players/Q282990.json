@@ -110,7 +110,7 @@
      "noseOffset": 0.123,
      "sharp": 66,
      "quality": null,
-     "lum": 78,
+     "lum": 109,
      "pitch": 6,
      "faces": 1,
      "facePx": 73
@@ -410,7 +410,19 @@
     "1000 x 657: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 7,
@@ -450,7 +462,19 @@
     "1000 x 674: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 5,
@@ -464,5 +488,15 @@
   },
   "added": 2,
   "at": "2026-12-04T22:19:11.905Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:25:59.728Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 1,
+  "best": "Esteban Granero - Real Sociedad 2016-17.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

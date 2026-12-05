@@ -146,7 +146,7 @@
      }
     },
     "score": 30,
-    "rank": 3
+    "rank": 4
    }
   },
   {
@@ -230,7 +230,7 @@
      }
     },
     "score": 32,
-    "rank": 2
+    "rank": 3
    }
   },
   {
@@ -572,7 +572,47 @@
     "680 x 960: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 3883,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.36549997329711914,
+     "y": 0.11508061736822128,
+     "w": 0.24165403842926025,
+     "h": 0.1710967719554901,
+     "conf": 0.9052202105522156
+    },
+    "crop": {
+     "x": 0.1959,
+     "y": 0,
+     "s": 0.5754,
+     "side": 391,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 2
+   }
   },
   {
    "order": 9,
@@ -613,7 +653,19 @@
     "916 x 1000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 10,
@@ -654,7 +706,19 @@
     "900 x 599: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 11,
@@ -695,7 +759,19 @@
     "1588 x 1257: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 7,
@@ -723,5 +799,15 @@
   },
   "added": 4,
   "at": "2026-12-04T22:22:31.939Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:27:05.349Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 4,
+  "clean": 1,
+  "best": "Loco-Spar18 (5).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
