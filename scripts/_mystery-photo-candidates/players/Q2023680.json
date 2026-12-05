@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:36:42.624Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takaji mori\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:54:28.936Z"
  }
 }

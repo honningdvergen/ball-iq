@@ -142,5 +142,17 @@
   },
   "added": 0,
   "at": "2026-12-04T21:36:06.651Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"satoru yamagishi\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T00:53:52.336Z"
  }
 }

@@ -222,5 +222,19 @@
   },
   "added": 0,
   "at": "2026-12-04T21:36:22.621Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alessandro florenzi\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T00:54:08.964Z"
  }
 }

@@ -210,5 +210,19 @@
   },
   "added": 0,
   "at": "2026-12-04T21:32:52.604Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joan capdevila\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "outside his category: no football word in its categories or text": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:50:43.010Z"
  }
 }

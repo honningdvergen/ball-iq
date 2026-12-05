@@ -50,5 +50,17 @@
   },
   "added": 0,
   "at": "2026-12-04T21:35:59.497Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"keisuke tsuboi\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T00:53:50.958Z"
  }
 }

@@ -73,5 +73,18 @@
   },
   "added": 0,
   "at": "2026-12-04T21:34:07.465Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"guido buchwald\" filetype:bitmap filew:>499"
+  ],
+  "found": 76,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 73
+  },
+  "added": 0,
+  "at": "2026-12-05T00:52:19.060Z"
  }
 }

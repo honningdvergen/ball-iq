@@ -209,5 +209,20 @@
   },
   "added": 0,
   "at": "2026-12-04T21:32:49.465Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"eidur gudjohnsen\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "under 400 px, or very wide": 3,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T00:50:38.930Z"
  }
 }

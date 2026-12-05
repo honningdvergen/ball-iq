@@ -52,5 +52,19 @@
   },
   "added": 0,
   "at": "2026-12-04T21:35:30.604Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"paulo futre\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "a scene, by its name": 1,
+   "file name: a joining word": 1,
+   "a scene, by its text": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T00:53:18.959Z"
  }
 }

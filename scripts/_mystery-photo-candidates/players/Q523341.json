@@ -48,5 +48,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:35:46.623Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tatsuya tanaka\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:53:40.954Z"
  }
 }

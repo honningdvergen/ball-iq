@@ -181,5 +181,20 @@
   },
   "added": 0,
   "at": "2026-12-04T21:34:01.471Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ilhan mansiz\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "a scene, by its name": 7,
+   "already in his list, or already set aside there": 2,
+   "art, by its name": 1,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:51:56.939Z"
  }
 }
