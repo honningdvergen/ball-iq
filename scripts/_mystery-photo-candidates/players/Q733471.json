@@ -50,5 +50,17 @@
   },
   "added": 0,
   "at": "2026-12-04T21:47:16.790Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"masahiro fukuda\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "shown for another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:03:34.386Z"
  }
 }
