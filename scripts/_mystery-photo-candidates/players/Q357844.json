@@ -411,5 +411,22 @@
   },
   "added": 0,
   "at": "2026-12-04T22:19:23.923Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"renato augusto\" filetype:bitmap filew:>499"
+  ],
+  "found": 126,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 5,
+   "outside his category: his whole name not in its file name or title": 94,
+   "under 400 px, or very wide": 6,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:34:39.712Z"
  }
 }
