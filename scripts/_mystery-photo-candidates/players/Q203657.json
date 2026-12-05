@@ -91,5 +91,19 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:33:47.850Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 5,
+  "removed": {
+   "dated outside his playing years ±1": 3,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:12:44.021Z",
+  "sharpFloor": 300
  }
 }
