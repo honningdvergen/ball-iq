@@ -38,5 +38,21 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:19:42.998Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"edilson\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: another player's last name": 12,
+   "file name: a joining word": 83,
+   "outside his category: his whole name not in its file name or title": 102,
+   "a scene, by its text": 1,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:35:31.585Z"
  }
 }

@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:20:01.022Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kazuki ganaha\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:35:54.554Z"
  }
 }

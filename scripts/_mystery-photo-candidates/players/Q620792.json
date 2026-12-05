@@ -226,5 +226,21 @@
   },
   "added": 0,
   "at": "2026-12-04T22:19:49.016Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aleix vidal\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 25,
+   "outside his category: no football word in its categories or text": 6,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:35:44.020Z"
  }
 }
