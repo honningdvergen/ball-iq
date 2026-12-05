@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T23:02:33.194Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"igor cvitanovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:23:21.090Z"
  }
 }

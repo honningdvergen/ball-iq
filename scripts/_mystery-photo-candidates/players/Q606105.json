@@ -67,5 +67,24 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T23:02:39.250Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"antonio de la cruz\" filetype:bitmap filew:>499"
+  ],
+  "found": 54,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 37,
+   "art, by its name": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 6,
+   "under 400 px, or very wide": 1,
+   "a scene, by its text": 1,
+   "art, by its text or categories": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:23:29.855Z"
  }
 }
