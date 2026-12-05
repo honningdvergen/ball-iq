@@ -682,5 +682,25 @@
   },
   "added": 0,
   "at": "2026-12-05T02:32:31.317Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "already in his lists": 17,
+   "a scene, by its name": 2,
+   "dated outside his playing years ±1": 6,
+   "art, by its text or categories": 9,
+   "licence or author": 1,
+   "a scene, by its text": 1,
+   "description: another player's last name": 1,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:05:20.606Z",
+  "sharpFloor": 300
  }
 }
