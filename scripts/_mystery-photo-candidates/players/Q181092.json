@@ -38,5 +38,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:56:07.129Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marcio miranda freitas rocha da silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:14:00.702Z"
  }
 }

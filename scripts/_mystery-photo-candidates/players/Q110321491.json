@@ -43,5 +43,24 @@
   },
   "added": 0,
   "at": "2026-12-04T22:56:00.022Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jesus castillo\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: another player's last name": 4,
+   "file name: a joining word": 1,
+   "outside his category: no football word in its categories or text": 1,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 3,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:13:50.683Z"
  }
 }

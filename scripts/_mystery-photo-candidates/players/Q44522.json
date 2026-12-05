@@ -44,5 +44,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:54:25.249Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stefan effenberg\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T02:13:37.900Z"
  }
 }
