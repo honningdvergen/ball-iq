@@ -50,5 +50,25 @@
   },
   "added": 0,
   "at": "2026-12-04T22:41:23.142Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniel schmidt\" filetype:bitmap filew:>499"
+  ],
+  "found": 75,
+  "removed": {
+   "shown for another player": 1,
+   "file name: another player's last name": 9,
+   "file name: a joining word": 5,
+   "art, by its name": 1,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 50,
+   "art, by its text or categories": 5,
+   "under 400 px, or very wide": 2,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:00:20.733Z"
  }
 }

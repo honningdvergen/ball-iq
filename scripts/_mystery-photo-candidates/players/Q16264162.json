@@ -283,6 +283,46 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "Yosuke Ideguchi 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yosuke_Ideguchi_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Yosuke_Ideguchi_2016.jpg/500px-Yosuke_Ideguchi_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 699,
+    "h": 1049,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Yosuke_Ideguchi_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2016-10-15 16:07",
+   "object": "Yosuke Ideguchi 2016",
+   "desc": "2016JリーグYBCルヴァンカップ決勝-63.jpg",
+   "cats": [
+    "2016 J.League Cup"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "yosukeideguchi2016",
+   "photoNumber": null,
+   "query": "yosuke ideguchi",
+   "passed": [
+    "found by a search of all of Commons for \"yosuke ideguchi\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "699 x 1049: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
@@ -302,6 +342,11 @@
    "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-29 (36661288694).jpg",
    "depicts: also in a category of another player (\"Lukas Podolski in 2017\")",
    ""
+  ],
+  [
+   "Yosuke Ideguchi 2026.jpg",
+   "description: another player's last name",
+   "west"
   ]
  ],
  "depicts": {
@@ -316,14 +361,19 @@
   "added": 3,
   "at": "2026-12-04T22:41:20.052Z"
  },
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-05T00:34:52.057Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 1,
-  "clean": 1,
-  "best": "Yosuke Ideguchi (37340172202) (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"yosuke ideguchi\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 7,
+   "description: another player's last name": 1
+  },
+  "added": 1,
+  "at": "2026-12-05T02:00:02.624Z"
  }
 }
