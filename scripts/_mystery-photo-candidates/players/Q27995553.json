@@ -3102,5 +3102,30 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:30:38.727Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 119,
+  "removed": {
+   "not a picture": 1,
+   "already in his lists": 68,
+   "a scene, by its name": 14,
+   "also in another person's category": 22,
+   "its text names another player": 2,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 1,
+   "licence or author": 1,
+   "face: no face": 4,
+   "face: profile: not facing the camera": 1,
+   "face: a scene, not a portrait (\"trophy\")": 1,
+   "face: low face confidence": 1,
+   "face: more than one face": 1
+  },
+  "measured": 8,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T02:54:52.086Z",
+  "sharpFloor": 600
  }
 }
