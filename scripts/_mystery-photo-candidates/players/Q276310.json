@@ -87,5 +87,24 @@
   },
   "added": 0,
   "at": "2026-12-04T22:49:42.128Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"duncan edwards\" filetype:bitmap filew:>499"
+  ],
+  "found": 83,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 4,
+   "art, by its name": 19,
+   "file name: a joining word": 2,
+   "art, by its text or categories": 16,
+   "outside his category: his whole name not in its file name or title": 13,
+   "under 400 px, or very wide": 4,
+   "outside his category: no date, or a date outside his playing years": 22
+  },
+  "added": 0,
+  "at": "2026-12-05T02:09:09.020Z"
  }
 }

@@ -189,5 +189,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:48:51.212Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jimmy floyd hasselbaink\" filetype:bitmap filew:>499"
+  ],
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T02:08:29.893Z"
  }
 }
