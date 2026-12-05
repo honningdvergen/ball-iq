@@ -218,5 +218,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:50:05.205Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alex brosque\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:09:19.891Z"
  }
 }
