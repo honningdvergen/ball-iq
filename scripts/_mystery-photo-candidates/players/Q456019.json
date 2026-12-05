@@ -430,5 +430,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:38:58.011Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jay bothroyd\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:57:36.602Z"
  }
 }
