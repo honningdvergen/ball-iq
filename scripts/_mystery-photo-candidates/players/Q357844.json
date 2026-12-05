@@ -475,5 +475,109 @@
   "list": [],
   "at": "2026-12-05T03:05:46.032Z",
   "sharpFloor": 300
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 4,
+  "removed": {
+   "face: profile: not facing the camera": 1,
+   "face: no face": 1,
+   "below the top level (turn, tilt, sharpness or face size)": 1
+  },
+  "measured": 4,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Renato Augusto - Rio 2016.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Renato_Augusto_-_Rio_2016.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Renato_Augusto_-_Rio_2016.jpg/500px-Renato_Augusto_-_Rio_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 627,
+     "original": false
+    },
+    "original": {
+     "w": 1917,
+     "h": 2405,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Renato_Augusto_-_Rio_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 3.0 br",
+    "author": "Fernando Frazão/Agência Brasil",
+    "date": "2016-08-20 20:56:14",
+    "object": "Renato Augusto - Rio 2016",
+    "desc": "Rio de Janeiro - Brasil vence Alemanha e conquista primeiro ouro olímpico do futebol (Fernando Frazão/Agência Brasil)",
+    "cats": [
+     "2016 Summer Olympics, Brazil v Germany, 20 August 2016",
+     "Renato Augusto"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "renatoaugustorio2016",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (fernando); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2016, after he was 15",
+     "1917 x 2405: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -5,
+      "roll": -10,
+      "eyes": 2,
+      "noseOffset": 0.032,
+      "sharp": 2059,
+      "quality": null,
+      "lum": 84,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 123
+     },
+     "face": {
+      "x": 0.3065301179885864,
+      "y": 0.13911454379558563,
+      "w": 0.2467043399810791,
+      "h": 0.19672615826129913,
+      "conf": 0.9066559076309204
+     },
+     "crop": {
+      "x": 0.1467,
+      "y": 0,
+      "s": 0.5874,
+      "side": 1126,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 75,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (fernando)"
+   }
+  ],
+  "at": "2026-12-05T03:33:45.310Z"
  }
 }
