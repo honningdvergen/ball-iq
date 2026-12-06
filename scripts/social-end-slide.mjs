@@ -67,7 +67,11 @@ const lockup = `<div class="lockup"><img src="${icon}" alt=""><div><b>Ball IQ: F
 // a past list, played once as a daily and never scheduled again. Three ranks
 // are shown found, in the app's found style, the rest stay hidden. The counts
 // and the three names are the Chief marketer's, by Alex's choice of ranks.
-const CLUES = [474, 311, 251, 238, 234, 228, 227, 221, 217, 212];
+// Fact-checked 6 Dec 2026 (social-fact-checker: Wikipedia list as of 2 Dec
+// 2026, StatMuse, RSSSF). Rank 9 is 219, not the list file's 217: Wikipedia,
+// RSSSF and the club split (166 + 53) give 219, only StatMuse gives 217.
+// Rank 3 (251; StatMuse 252) and rank 10 (212; RSSSF 211) follow the majority.
+const CLUES = [474, 311, 251, 238, 234, 228, 227, 221, 219, 212];
 const FOUND = { 3: 'Telmo Zarra', 5: 'Hugo Sánchez', 8: 'César' };
 const UNIT = 'goals';
 const AS_OF = 'La Liga only, to the end of 2025-26';
