@@ -118,13 +118,12 @@ const headCss = (s, size) => `
   .only,.rest{position:relative;z-index:1;font-size:${84 * s.k}px;font-weight:800;letter-spacing:-.035em;line-height:1}
   .big{position:relative;z-index:1;margin:${10 * s.k}px 0 ${2 * s.k}px;font-size:${size * s.k}px;font-weight:900;letter-spacing:-.07em;line-height:.86;padding-right:.04em}
   .be{margin-top:auto;padding-top:${44 * s.k}px;font-size:${62 * s.k}px;font-weight:800;letter-spacing:-.03em;line-height:1}
-  .be u{text-decoration:none;box-shadow:inset 0 -${11 * s.k}px 0 ${GREEN}}
   .lockup{margin-top:${34 * s.k}px}
   /* Positioned, so the card's shadow (a positioned box) paints under them, not over. */
   .be,.lockup{position:relative}
 `;
 const headHtml = `<div class="head"><div class="only">Only</div><div class="big">${PCT}%</div><div class="rest">got all ten.</div></div>`;
-const tail = `<div class="be">Be in the <u>${PCT}%</u>.</div>
+const tail = `<div class="be">Be in the ${PCT}%.</div>
   ${lockup}`;
 
 // E. UNDER THE LIGHTS. Night match: a black sky, two floodlight banks, soft
