@@ -189,3 +189,16 @@ describe('return spells are labelled, not silently repeated', () => {
     expect(returnIndexes(flamini.clubs)).not.toContain(1);
   });
 });
+
+describe('Marcelo, whose guess-list name is not his display name (Trail #93, 3 Nov 2026)', () => {
+  const marcelo = TRAIL_PLAYERS.find((p) => p.key === 'MARCELO');
+  const patrick = TRAIL_PLAYERS.find((p) => p.key === 'VIEIRA');
+  it('accepts the name the guess list offers, and plain Marcelo', () => {
+    expect(guessMatchesPlayer('Marcelo Vieira', marcelo)).toBe(true);
+    expect(guessMatchesPlayer('Marcelo', marcelo)).toBe(true);
+  });
+  it('does not let a bare Vieira count for Marcelo, or Marcelo Vieira for Patrick', () => {
+    expect(guessMatchesPlayer('Vieira', marcelo)).toBe(false);
+    if (patrick) expect(guessMatchesPlayer('Marcelo Vieira', patrick)).toBe(false);
+  });
+});

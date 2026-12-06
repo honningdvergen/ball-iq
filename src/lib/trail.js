@@ -1218,6 +1218,10 @@ export const TRAIL_ALIASES = {
   VAN_PERSIE:     ["Persie"],
   RONALDO_C:      ["Cristiano", "CR7"],
   GILBERTO_SILVA: ["Gilberto", "Gilberto Silva"],
+  // The guess list (mysteryPool) offers only "Marcelo Vieira", so picking him
+  // there was marked wrong on Trail #93 (3 Nov 2026: 11% won). Full name only:
+  // a bare "Vieira" stays Patrick Vieira's answer.
+  MARCELO:        ["Marcelo Vieira"],
   GOTZE:          ["Goetze"],   // common German transliteration of ö
   OZIL:           ["Oezil"],
 
