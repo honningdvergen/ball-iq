@@ -11,6 +11,10 @@
           {
             "/": "/c/*",
             "comment": "Daily 7 challenge links open in the Ball IQ app"
+          },
+          {
+            "/": "/open/*",
+            "comment": "Store event cards (App Store In-App Events, Play promotional content) open a game in the Ball IQ app"
           }
         ]
       }

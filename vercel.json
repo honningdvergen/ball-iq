@@ -122,6 +122,11 @@
       "permanent": true
     },
     {
+      "source": "/open/trail",
+      "destination": "/transfer-trail/?utm_source=store_event",
+      "permanent": false
+    },
+    {
       "source": "/trail",
       "destination": "/transfer-trail/",
       "permanent": true

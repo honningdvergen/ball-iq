@@ -3585,6 +3585,16 @@ function AppInner() {
           }
           return;
         }
+        // A store event card's link (6 Dec 2026): balliq.app/open/trail, or
+        // app.balliq://balliq.app/open/trail, opens today's Transfer Trail.
+        // The Apple In-App Event and Google Play promotional content for the
+        // January 2027 Deadline Day Countdown point here. On the web, vercel.json
+        // sends /open/trail to /transfer-trail/.
+        if (/^\/open\/trail\/?$/.test(u.pathname)) {
+          setArchiveDate(null);
+          setScreen("trail");
+          return;
+        }
         // 1.1: async challenge deep link — balliq.app/c/SCORE.YYYYMMDD[.Name]
         const cm = u.pathname.match(/^\/c\/([^/?#]+)/);
         if (cm) {
