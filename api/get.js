@@ -13,13 +13,16 @@
 // "downloads went up".
 //  - Android: the src rides the Play Install Referrer (`referrer=utm_source=…`),
 //    which Play Console reports per-source under Store performance → UTM.
-//  - iOS: the App Store URL cannot carry free-form UTM without an Apple
-//    Campaign `pt=` provider token we do not have configured, so iOS
-//    attribution is CLICK-side only for now (the log line below). Do not
-//    invent a `ct=` — without `pt=` Apple ignores it.
-//  - Every hit logs one structured line visible in Vercel's function logs:
-//    src, platform, country. Coarse, zero-infrastructure, good enough to rank
-//    posts against each other during the push window.
+//  - iOS: Apple's campaign link form, `pt=<provider token>&ct=<src>`, which
+//    App Store Connect reports under App Analytics > Campaigns. The provider
+//    token comes from App Store Connect (App Analytics, Campaigns, "Generate a
+//    campaign link"); it is not secret (it is in every campaign link), so it
+//    lives in APPLE_PT below. While APPLE_PT is empty the App Store URL stays
+//    as it was: never a bare `ct=`, which Apple ignores without `pt=`.
+//  - Every hit logs one structured line in Vercel's function logs AND, from
+//    6 Dec 2026, one funnel_events row (event 'get-click', meta src, platform,
+//    country, bot), the same way api/c.js writes 'loop-hit'. Vercel's Hobby
+//    logs are short-lived, and promo posts are read per post 48 hours later.
 //
 // ⚠️ The src is user-controlled input that ends up in a URL parameter — it is
 // allow-listed to [a-z0-9-] and capped, never passed through raw.
@@ -51,12 +54,15 @@ const appStoreFor = (country) => {
   // exactly the old behaviour, so this can only improve on what was there.
   return `https://apps.apple.com/${APPLE_STOREFRONTS.has(cc) ? cc : 'us'}/app/id${APP_STORE_ID}`;
 };
+// Apple's campaign provider token (App Store Connect > App Analytics >
+// Campaigns). Empty = no campaign parameters on the App Store URL.
+const APPLE_PT = '';
 const PLAY_STORE = 'https://play.google.com/store/apps/details?id=app.balliq';
 const WEB_APP = 'https://balliq.app/play';
 
 export const config = { runtime: 'edge' };
 
-export default function handler(req) {
+export default async function handler(req) {
   const ua = req.headers.get('user-agent') || '';
   const url = new URL(req.url);
 
@@ -73,7 +79,10 @@ export default function handler(req) {
 
   const country = req.headers.get('x-vercel-ip-country') || null;
   let target = isIOS ? appStoreFor(country) : isAndroid ? PLAY_STORE : WEB_APP;
-  if (src && isAndroid) {
+  if (src && isIOS && APPLE_PT) {
+    // Apple campaign link: pt = our provider token, ct = the post's tag.
+    target += `?pt=${encodeURIComponent(APPLE_PT)}&ct=${src}&mt=8`;
+  } else if (src && isAndroid) {
     // Play Install Referrer: survives through install and shows up in Play
     // Console's acquisition reports, keyed by utm_source.
     target += '&referrer=' + encodeURIComponent(`utm_source=${src}&utm_medium=social`);
@@ -82,9 +91,7 @@ export default function handler(req) {
     target += `?src=${src}`;
   }
 
-  // One line per hit, structured, greppable in Vercel logs during the push.
-  console.log(JSON.stringify({
-    t: 'get-click',
+  const hit = {
     src: src || null,
     platform: isIOS ? 'ios' : isAndroid ? 'android' : 'web',
     country,
@@ -92,7 +99,31 @@ export default function handler(req) {
     // landing on their own storefront?" is answerable from the logs rather
     // than by re-reading this file.
     storefront: isIOS ? (target.split('/')[3] || null) : null,
-  }));
+    // A link unfurl (a chat app reading the link) is not a person tapping it.
+    bot: /bot|crawler|spider|preview|facebookexternalhit|whatsapp|telegram|slack|discord|skype/i.test(ua),
+  };
+  // One line per hit, structured, greppable in Vercel logs during the push.
+  console.log(JSON.stringify({ t: 'get-click', ...hit }));
+  // And one row in funnel_events, read per post after a promo deck. The same
+  // guards as api/c.js: never from a local run, an e2e or a preview deploy;
+  // awaited (a waitUntil write was lost one time in four there), but capped
+  // at 500ms so a slow database never holds up the store page.
+  const host = (url.hostname || '').toLowerCase();
+  const synthetic = host === 'localhost' || host === '127.0.0.1' || host.endsWith('.local')
+    || host.endsWith('.vercel.app');
+  try {
+    const base = process.env.VITE_SUPABASE_URL || 'https://blcisypmngimqkwxrrdm.supabase.co', key = process.env.VITE_SUPABASE_KEY;
+    if (!synthetic && base && key) {
+      await Promise.race([
+        fetch(`${base}/rest/v1/rpc/record_funnel_event`, { // get-click: its own birthday line
+          method: 'POST',
+          headers: { 'content-type': 'application/json', apikey: key, authorization: `Bearer ${key}` },
+          body: JSON.stringify({ p_event: 'get-click', p_meta: hit, p_visitor: null }),
+        }).catch(() => {}),
+        new Promise((resolve) => setTimeout(resolve, 500)),
+      ]);
+    }
+  } catch {}
 
   return new Response(null, {
     status: 302,
