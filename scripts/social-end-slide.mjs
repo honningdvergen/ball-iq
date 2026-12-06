@@ -87,15 +87,13 @@ const boardCss = (s, card) => `
   .board{display:grid;grid-template-rows:repeat(5,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:${12 * s.k}px ${12 * s.k}px}
   .t{display:flex;align-items:center;gap:${18 * s.k}px;height:${74 * s.k}px;padding:0 ${16 * s.k}px;border-radius:${22 * s.k}px;background:#13151C}
   .t span{flex:none;display:grid;place-items:center;width:${50 * s.k}px;height:${50 * s.k}px;border-radius:${15 * s.k}px;background:#1B1E27;color:#81858F;font-size:${25 * s.k}px;font-weight:700;font-variant-numeric:tabular-nums}
-  /* Every row has the same two lines (Alex likes rows of one height): the
-     answer, then its count. An open rank's answer is an empty dashed slot, so
-     it reads as a question, and its count stays quiet so the % is the one
-     loud thing. */
+  /* An open rank, as in round 3 (Alex, 6 Dec: the dashed "?" box "made it
+     look worse"): the chip, then the count, big, on its own. */
+  .t b{font-size:${38 * s.k}px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .t em{margin-left:${10 * s.k}px;font-style:normal;font-size:${27 * s.k}px;font-weight:600;color:#9BA0B8}
+  /* A found rank: its name over its count. */
   .t>div{min-width:0;flex:1;line-height:1.1;text-align:left}
-  .t .slot{display:grid;place-items:center;width:72%;height:${34 * s.k}px;border-radius:${10 * s.k}px;border:${Math.max(2, 2.4 * s.k)}px dashed rgba(255,255,255,.5);background:rgba(255,255,255,.05);font-style:normal;font-size:${22 * s.k}px;font-weight:800;color:rgba(255,255,255,.45)}
-  /* Rank 1 keeps the hook: its count a step brighter, the same size. */
-  .t.is-top p{color:rgba(255,255,255,.9)}
-  .t p{margin-top:${5 * s.k}px;font-size:${25 * s.k}px;font-weight:700;color:rgba(200,204,218,.78);font-variant-numeric:tabular-nums}
+  .t p{margin-top:${5 * s.k}px;font-size:${25 * s.k}px;font-weight:700;font-variant-numeric:tabular-nums}
   .card-h small{display:flex;align-items:center;gap:${14 * s.k}px}
   .card-h i{font-style:normal;padding:${5 * s.k}px ${14 * s.k}px;border-radius:999px;background:rgba(255,155,122,.16);color:${T10};font-size:${22 * s.k}px;font-weight:800;font-variant-numeric:tabular-nums}
   /* A found rank, as in the app: one step lighter, the chip in the mode's
@@ -110,7 +108,7 @@ const boardHtml = `<div class="card">
     <div class="card-h">Top 10 · ${LIST}<small>Name all ten<i>${Object.keys(FOUND).length}/10</i></small></div>
     <div class="board">${CLUES.map((c, i) => FOUND[i + 1]
       ? `<div class="t is-found"><span>${i + 1}</span><div><strong>${FOUND[i + 1]}</strong><p>${c} ${UNIT}</p></div></div>`
-      : `<div class="t${i === 0 ? ' is-top' : ''}"><span>${i + 1}</span><div><i class="slot">?</i><p>${c} ${UNIT}</p></div></div>`).join('')}</div>
+      : `<div class="t"><span>${i + 1}</span><b>${c}</b><em>${UNIT}</em></div>`).join('')}</div>
     <div class="foot">${AS_OF}</div>
   </div>`;
 
@@ -133,7 +131,7 @@ const tail = `<div class="be">Be in the <u>${PCT}%</u>.</div>
 // beams through the haze, flashes in the stands, the pitch with its centre
 // circle running away under them, the % lit like a scoreboard and the board
 // held up in front. Round 4 polish: real lamp banks with bloom, blurred
-// beams, film grain, crowd flashes, pitch markings, quieter repeated units.
+// beams, film grain, crowd flashes, pitch markings.
 // { badges: true } swaps the search line for the two official store badges
 // (public/badges, the art the site uses), for Alex to compare.
 const lampBank = (side) => `<div class="bloom ${side}"></div><div class="fl ${side}">${'<i></i>'.repeat(10)}</div>`;
@@ -181,7 +179,6 @@ const night = (s, { badges = false } = {}) => base(s, BG, `
     filter:drop-shadow(0 0 ${30 * s.k}px rgba(88,204,2,.55)) drop-shadow(0 0 ${90 * s.k}px rgba(88,204,2,.35))}
   .only,.rest{color:#fff;text-shadow:0 ${4 * s.k}px ${24 * s.k}px rgba(0,0,0,.6)}
   .card{margin-top:${48 * s.k}px;border:1px solid rgba(255,255,255,.07)}
-  .t em{color:#6B6F7B;font-size:${24 * s.k}px}
   .lockup,.be{text-shadow:0 2px ${16 * s.k}px rgba(0,0,0,.6)}
   .head{margin-top:${16 * s.k}px}
   .badges{display:flex;gap:${14 * s.k}px;margin-top:${12 * s.k}px}
