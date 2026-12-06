@@ -2618,7 +2618,7 @@ ${/* 26 Oct 2026: the second app band and the Football Grid are gone from club
      "More quizzes" fold that hid 180 links on every club page is a dozen
      related quizzes plus the directory. A byline with a real date answers
      Google's who / how / when. */''}
-<p class="byline" data-nosnippet>Questions researched against sources and verified by Alex, who makes Ball IQ in Oslo &middot; ${all.length} questions &middot; Updated ${niceDate(changed)} &middot; <a href="${SITE.base}/about/">How they are checked</a></p>
+<p class="byline" data-nosnippet>Questions researched against sources and verified by Alex, who makes Ball IQ in Oslo &middot; Updated ${niceDate(changed)} &middot; <a href="${SITE.base}/about/">How they are checked</a></p>
 <section class="sec">
 <h2>More quizzes to try</h2>
 ${renderTiles(related.slice(0, 12))}
