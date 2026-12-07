@@ -99,3 +99,38 @@ describe('browser noise', () => {
     expect(hit('TypeError: Cannot read properties of undefined')).toBe(false);
   });
 });
+
+describe('device token saved once at a time (BALL-IQ-34)', () => {
+  it('the same token handed over twice in one instant is saved once', async () => {
+    vi.resetModules();
+    vi.useRealTimers();
+    const rpc = vi.fn(async () => { await new Promise((r) => setTimeout(r, 5)); return { error: null }; });
+    vi.doMock('../../src/supabase.js', () => ({ supabase: { rpc } }));
+    vi.doMock('../../src/lib/notifications.js', () => ({ resyncReminderHour: vi.fn() }));
+    const push = await import('../../src/lib/push.js');
+    await push.registerPush('user-9', { requestPermission: false });
+    listeners.registration({ value: 'tok-123456789' });
+    listeners.registration({ value: 'tok-123456789' });
+    await new Promise((r) => setTimeout(r, 30));
+    expect(rpc).toHaveBeenCalledTimes(1);
+    vi.doUnmock('../../src/supabase.js');
+  });
+
+  it('a clash with a save from elsewhere is tried again, not reported', async () => {
+    vi.resetModules();
+    vi.useFakeTimers();
+    captureException.mockClear();
+    const rpc = vi.fn()
+      .mockResolvedValueOnce({ error: { code: '23505', message: 'duplicate key value violates unique constraint "device_tokens_token_key"' } })
+      .mockResolvedValueOnce({ error: null });
+    vi.doMock('../../src/supabase.js', () => ({ supabase: { rpc } }));
+    vi.doMock('../../src/lib/notifications.js', () => ({ resyncReminderHour: vi.fn() }));
+    const push = await import('../../src/lib/push.js');
+    await push.registerPush('user-9', { requestPermission: false });
+    listeners.registration({ value: 'tok-abcdefghi' });
+    await vi.advanceTimersByTimeAsync(2000);
+    expect(rpc).toHaveBeenCalledTimes(2);
+    expect(captureException).not.toHaveBeenCalled();
+    vi.doUnmock('../../src/supabase.js');
+  });
+});

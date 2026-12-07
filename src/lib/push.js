@@ -85,48 +85,79 @@ export function onPushRegistrationError(err, { schedule = setTimeout } = {}) {
 // Persist this device's APNs token for the signed-in user so the edge function
 // can target it. Goes through the SECURITY DEFINER register_device_token RPC,
 // which clears any prior owner of the token (device re-homed) before inserting.
+// ⚠️ supabase.rpc() RESOLVES with {data, error} on a Postgres error — it does
+// NOT throw — so the previous try/catch here discarded failures without even
+// logging them. If this RPC ever starts failing (a grant change, an RLS
+// tweak, a new constraint) the token silently never lands and the user gets
+// no push notifications FOREVER, with zero signal to us.
+//
+// Checked prod 2026-07-30 before changing anything: 20 tokens / 19 users, so
+// this is hardening, not a live outage. But the same swallow-the-error shape
+// had already cost us two real failures that day — sendPlayInvite telling
+// users an opponent was invited when the RPC raised, and report_question
+// thanking users while question_reports stayed empty for the app's whole life.
+// ⚠️ MINUTES EAST OF UTC — getTimezoneOffset() returns the OPPOSITE sign,
+// so it must be negated. Same convention as webpush.js:65, and the two must
+// agree because v1_11's reminder query reads them from a single union.
+//
+// Why it is sent at all: the daily-reminder cron used to select only from
+// web_push_subscriptions — one row — while 42 native users sat in
+// device_tokens invisible to it, and six reminders had ever been sent in
+// the product's life. The cron now reads both, but it needs a local hour
+// to fire at. Until a device re-registers, v1_11 falls back to the hour
+// that user actually plays in; this is what replaces the guess with a fact.
+// The row was just replaced. Say again which hour this device reminds
+// itself at, or the server may push it a second banner (see the note on
+      // resyncReminderHour in lib/notifications.js).
+// ⚠️ ONE SAVE AT A TIME (8 Dec 2026, BALL-IQ-34, four real players). The OS
+// can hand the same token over twice in one instant (the passive and the
+// explicit sign-up both call register()). Two register_device_token calls
+// then both delete nothing and both insert, and the second fails on
+// device_tokens_token_key. The token was saved by the first, so nobody lost
+// a reminder, but every such launch filed an error. A save of the same token
+// for the same player now joins the one in flight (or the one that already
+// worked this session), and a clash with a save from elsewhere is tried
+// once more after a moment instead of being reported.
+let _saving = null;   // { key, promise, ok }
 async function saveToken(token) {
   if (!_uid || !token) return;
   _token = token;   // remembered so unregisterPush can target this device alone
-  try {
-    // ⚠️ supabase.rpc() RESOLVES with {data, error} on a Postgres error — it does
-    // NOT throw — so the previous try/catch here discarded failures without even
-    // logging them. If this RPC ever starts failing (a grant change, an RLS
-    // tweak, a new constraint) the token silently never lands and the user gets
-    // no push notifications FOREVER, with zero signal to us.
-    //
-    // Checked prod 2026-07-30 before changing anything: 20 tokens / 19 users, so
-    // this is hardening, not a live outage. But the same swallow-the-error shape
-    // had already cost us two real failures that day — sendPlayInvite telling
-    // users an opponent was invited when the RPC raised, and report_question
-    // thanking users while question_reports stayed empty for the app's whole life.
-    // ⚠️ MINUTES EAST OF UTC — getTimezoneOffset() returns the OPPOSITE sign,
-    // so it must be negated. Same convention as webpush.js:65, and the two must
-    // agree because v1_11's reminder query reads them from a single union.
-    //
-    // Why it is sent at all: the daily-reminder cron used to select only from
-    // web_push_subscriptions — one row — while 42 native users sat in
-    // device_tokens invisible to it, and six reminders had ever been sent in
-    // the product's life. The cron now reads both, but it needs a local hour
-    // to fire at. Until a device re-registers, v1_11 falls back to the hour
-    // that user actually plays in; this is what replaces the guess with a fact.
-    const { error } = await supabase.rpc('register_device_token', {
-      p_token: token,
-      p_platform: Capacitor.getPlatform(),
-      p_tz_offset: -new Date().getTimezoneOffset(),
-    });
-    if (error) {
-      console.warn('[push] register_device_token', error.message);
-      Sentry.captureException(error, { tags: { area: 'push-token' } });
-    } else {
-      // The row was just replaced. Say again which hour this device reminds
-      // itself at, or the server may push it a second banner (see the note on
-      // resyncReminderHour in lib/notifications.js).
-      import('./notifications.js').then((m) => m.resyncReminderHour?.()).catch(() => {});
+  const key = `${_uid}|${token}`;
+  if (_saving && _saving.key === key && _saving.ok !== false) return _saving.promise;
+  const entry = { key, ok: undefined, promise: null };
+  entry.promise = (async () => {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const { error } = await supabase.rpc('register_device_token', {
+          p_token: token,
+          p_platform: Capacitor.getPlatform(),
+          p_tz_offset: -new Date().getTimezoneOffset(),
+        });
+        if (!error) {
+          entry.ok = true;
+          import('./notifications.js').then((m) => m.resyncReminderHour?.()).catch(() => {});
+          return;
+        }
+        if (error.code === '23505' && attempt === 0) {
+          await new Promise((r) => setTimeout(r, 1500));
+          continue;
+        }
+        // ⚠️ supabase.rpc() RESOLVES with {data, error} on a Postgres error;
+        // it does not throw. A failure here means this device never gets a
+        // push, so it is reported, never swallowed.
+        console.warn('[push] register_device_token', error.message);
+        Sentry.captureException(error, { tags: { area: 'push-token' } });
+        entry.ok = false;
+        return;
+      } catch (e) {
+        console.warn('[push] register_device_token threw', e?.message || e);
+        entry.ok = false;
+        return;
+      }
     }
-  } catch (e) {
-    console.warn('[push] register_device_token threw', e?.message || e);
-  }
+  })();
+  _saving = entry;
+  return entry.promise;
 }
 
 // Set the tap router. Receives the push's `data` payload (e.g. { type, code }).
@@ -239,6 +270,7 @@ export async function registerPush(userId, { requestPermission = true } = {}) {
 export async function unregisterPush(userId) {
   if (!pushSupported()) return;
   _uid = null;
+  _saving = null;
   try { clearTimeout(_retryTimer); } catch { /* noop */ }
   _retryTimer = null;
   _retry = 0;
