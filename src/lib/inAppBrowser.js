@@ -54,6 +54,31 @@ export function inAppSource({ ua, search } = {}) {
 }
 
 /**
+ * The app a landing came from when the link carried no utm_source, read from
+ * the in-app browser it opened in, or null.
+ *
+ * WHY (7 Dec 2026). Alex points every bio at the bare balliq.app, so the
+ * per-source read ('utm-landing' in funnel_events) saw Instagram, TikTok and
+ * Facebook taps as nothing at all. Their in-app browsers name themselves in
+ * the user agent, so the tap is still countable, as utm-landing with
+ * via: 'inapp'. A tagged link (utm_source) always wins over this.
+ *
+ * Once per tab session: a visitor who opens / and then /play is ONE landing.
+ */
+export function untaggedInAppLanding({ ua, search, session } = {}) {
+  try {
+    if (new URLSearchParams(search || '').get('utm_source')) return null;
+    const app = inAppFromUA(ua);
+    if (!app) return null;
+    if (session) {
+      if (session.getItem('biq_inapp_landed')) return null;
+      session.setItem('biq_inapp_landed', '1');
+    }
+    return app;
+  } catch { return null; }
+}
+
+/**
  * True inside the Capacitor app, on both platforms. Three signals, because
  * each one alone has a gap: iOS serves from capacitor://, Android from
  * https://localhost (so the protocol test misses it), and the native-app class

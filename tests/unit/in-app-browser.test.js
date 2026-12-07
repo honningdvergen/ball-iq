@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { inAppFromUA, socialFromUtm, inAppSource } from '../../src/lib/inAppBrowser.js';
+import { inAppFromUA, socialFromUtm, inAppSource, untaggedInAppLanding } from '../../src/lib/inAppBrowser.js';
 
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../${p}`, import.meta.url)), 'utf8');
 
@@ -94,5 +94,21 @@ describe('store taps in Clarity', () => {
     const tap = s.indexOf("window.clarity('event', 'store_tap')");
     expect(guard).toBeGreaterThan(-1);
     expect(tap).toBeGreaterThan(guard);
+  });
+});
+
+describe('untaggedInAppLanding: a bare balliq.app tap still names its app (7 Dec 2026)', () => {
+  const IG = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Instagram 350.0.0';
+  const mem = () => { const m = new Map(); return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, v) }; };
+  it('names the app once per tab session', () => {
+    const session = mem();
+    expect(untaggedInAppLanding({ ua: IG, search: '', session })).toBe('instagram');
+    expect(untaggedInAppLanding({ ua: IG, search: '', session })).toBe(null);
+  });
+  it('leaves tagged links to the utm_source path', () => {
+    expect(untaggedInAppLanding({ ua: IG, search: '?utm_source=instagram', session: mem() })).toBe(null);
+  });
+  it('is null in an ordinary browser', () => {
+    expect(untaggedInAppLanding({ ua: 'Mozilla/5.0 (Macintosh) Safari/605.1.15', search: '', session: mem() })).toBe(null);
   });
 });

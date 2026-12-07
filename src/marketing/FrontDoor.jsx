@@ -42,6 +42,7 @@ import { MODE_ACCENT } from '../lib/accents.js';
 import { FP_NUMBER } from './footlePractice.js';
 import { keyForDate, dateToYMD, msToNextLocalMidnight, formatCountdown } from '../lib/date.js';
 import { marketingEvent } from '../lib/marketingEvent.js';
+import { untaggedInAppLanding } from '../lib/inAppBrowser.js';
 import FootleBand from './FootleBand.jsx';
 import { StoreBadge, detectStore } from '../components/StoreBadge.jsx';
 // "Jonas played your Footle": the reply to a challenge this browser sent
@@ -226,7 +227,14 @@ export default function FrontDoor() {
   const countdown = useCountdown();
   const [allClubs, setAllClubs] = useState(false);
 
-  useEffect(() => { marketingEvent('fd-view'); }, []);
+  useEffect(() => {
+    marketingEvent('fd-view');
+    // A bare balliq.app tap from a bio: count it under the app it came from.
+    try {
+      const app = untaggedInAppLanding({ ua: navigator.userAgent, search: location.search, session: sessionStorage });
+      if (app) marketingEvent('utm-landing', { utm_source: app, via: 'inapp', path: '/' });
+    } catch { /* measurement never breaks the page */ }
+  }, []);
 
   const dailies = [
     { k: 'footle', n: 'Footle', no: getFootleNumber(today), line: 'Guess the surname in six', st: state.footle, done: state.footle === 'done', doneText: state.footleWon ? 'Solved' : 'Missed it', lost: state.footle === 'done' && !state.footleWon, href: '/football-wordle/' },

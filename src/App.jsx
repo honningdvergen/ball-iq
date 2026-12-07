@@ -238,6 +238,7 @@ import { perfMark } from './lib/perf.js';
 import { IS_NATIVE } from './lib/platform.js';
 import { playSound, haptic } from './lib/feedback.js';
 import { loopEvent, isSyntheticTraffic } from './lib/funnel.js';
+import { untaggedInAppLanding } from './lib/inAppBrowser.js';
 import { Confetti } from './components/Confetti.jsx';
 import BackArrow from "./components/BackArrow.jsx";
 perfMark('module-load: App.jsx parsed');
@@ -5551,6 +5552,11 @@ function AppInner() {
         if (medium) meta.utm_medium = medium;
         if (campaign) meta.utm_campaign = campaign;
         loopEvent("utm-landing", meta);
+      } else {
+        // No tag: a bare balliq.app link in a bio. The in-app browser still
+        // names the app (lib/inAppBrowser.js, untaggedInAppLanding).
+        const app = untaggedInAppLanding({ ua: navigator.userAgent, search: window.location.search, session: window.sessionStorage });
+        if (app) loopEvent("utm-landing", { utm_source: app, via: "inapp", path: (window.location.pathname || "").toLowerCase().slice(0, 40) });
       }
     } catch {}
     try {
