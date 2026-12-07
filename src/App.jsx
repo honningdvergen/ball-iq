@@ -3137,7 +3137,13 @@ const OfflineBanner = React.memo(function OfflineBannerImpl({ tabBar = false }) 
             const ctl = under && under.closest('button, a[href], input, select, textarea, [role="button"]');
             if (!ctl || (pill && pill.contains(ctl))) continue;
             const top = ctl.getBoundingClientRect().top;
-            if (top > h / 2) lift = Math.max(lift, Math.round(h - top));
+            // ⚠️ ONLY A CONTROL THAT STARTS IN THE PILL'S OWN SPOT (WebKit check of
+            // 7 Dec 2026). It lifted over any control in the lower half, so on a
+            // 320 phone with a long question the last answer (D) just touching the
+            // spot sent the pill above it, onto answer C (48 of 50 px covered).
+            // Next and Start sit in the spot itself; an answer that only reaches
+            // into its top edge keeps the pill where it was, a few px over D.
+            if (top > h / 2 && top >= bottom - ph - 16) lift = Math.max(lift, Math.round(h - top));
           }
         }
       } catch { /* measuring must never break the banner */ }

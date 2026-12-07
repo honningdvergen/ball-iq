@@ -30,4 +30,11 @@ describe('offline pill keeps clear of the control under it', () => {
     expect(css).not.toMatch(/html\.biq-offbar \.notice-pill/);
     expect(css).toContain('html.biq-bar .toast:not(.over-tabs),html.biq-bar .streak-toast:not(.over-tabs),html.biq-bar .notice-pill:not(.over-tabs){bottom:calc(var(--biq-bar-h, 0px) + 10px);}');
   });
+  // WebKit check of 7 Dec 2026, 320x568, long question: the pill lifted above
+  // answer D and landed on answer C. It only lifts for a control that starts
+  // in its own spot (Next, Start), not one that reaches into its top edge.
+  it('lifts only for a control that starts in the pill\'s own spot', () => {
+    const banner = app.slice(app.indexOf('const OfflineBanner = React.memo'), app.indexOf('function parseChallengeStr'));
+    expect(banner).toMatch(/if \(top > h \/ 2 && top >= bottom - ph - 16\) lift = Math\.max\(lift, Math\.round\(h - top\)\);/);
+  });
 });
