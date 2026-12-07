@@ -304,6 +304,8 @@ export default {
   'trail.sub': '¿Qué jugador es?',
   'trail.solved': 'Resuelto',
   'trail.notThisTime': 'Esta vez no',
+  // A store event's line (lib/trailEvents.js): "Deadline Day Countdown · Day 3 of 9".
+  'trail.eventDay': 'Día {day} de {of}',
   'trail.mastSub': 'adivina el jugador por su carrera',
   'trail.return': '↩ vuelve',
   'trail.loan': 'cedido',

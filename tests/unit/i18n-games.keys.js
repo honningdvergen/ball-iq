@@ -149,6 +149,7 @@ export const STEP3_EN = {
   'trail.sub': "Whose career is this?",
   'trail.solved': "Solved",
   'trail.notThisTime': "Not this time",
+  'trail.eventDay': "Day {day} of {of}",
   'trail.mastSub': "name the player from their career",
   'trail.return': "↩ return",
   'trail.loan': "loan",

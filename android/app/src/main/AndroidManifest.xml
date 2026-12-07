@@ -40,6 +40,8 @@
                 <data android:scheme="https" android:host="balliq.app" android:pathPrefix="/c/" />
                 <!-- Mates' league invites (/l/*), from the first build after 29 Oct 2026. -->
                 <data android:scheme="https" android:host="balliq.app" android:pathPrefix="/l/" />
+                <!-- Store event cards (Play promotional content): /open/trail, from the build after 6 Dec 2026. -->
+                <data android:scheme="https" android:host="balliq.app" android:pathPrefix="/open/" />
             </intent-filter>
         </activity>
 

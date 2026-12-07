@@ -324,6 +324,8 @@ export default registerEnglish({
   'trail.sub': 'Whose career is this?',
   'trail.solved': 'Solved',
   'trail.notThisTime': 'Not this time',
+  // A store event's line (lib/trailEvents.js): "Deadline Day Countdown · Day 3 of 9".
+  'trail.eventDay': 'Day {day} of {of}',
   'trail.mastSub': 'name the player from their career',
   'trail.return': '↩ return',
   'trail.loan': 'loan',

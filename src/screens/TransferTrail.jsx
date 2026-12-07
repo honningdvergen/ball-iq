@@ -67,6 +67,7 @@ import { t as tNow, useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { trailDetail } from "../lib/shareDetail.js";
 import BackArrow from "../components/BackArrow.jsx";
+import { trailEventOn } from "../lib/trailEvents.js";
 
 function loadDay(ymd) {
   try {
@@ -105,6 +106,8 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
   // A Stitch-up plays the career its sender chose, never the day's log.
   const player = useMemo(() => (stitch ? bundledPlayer : trailPlayerForDate(date, bundledPlayer)), [ymd, bundledPlayer, stitch]);
   const number = daily ? getTrailNumber(date) : 0;
+  // A named run of days (a store event) this day belongs to, or null.
+  const trailEvent = daily ? trailEventOn(ymd) : null;
   // A Stitch-up opens on what its sender chose; the daily on two clubs, or
   // three for the careers in TRAIL_OPEN_THREE (trail.js).
   const opening = stitch?.opening ?? openingFor(player);
@@ -486,6 +489,25 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
       )}
 
       {stitch?.Banner && !done && <stitch.Banner />}
+
+      {/* A STORE EVENT'S LINE (6 Dec 2026, lib/trailEvents.js): while a named
+          run of days lasts, the screen says so, before and after the result.
+          Apple and Google both require that a player who opens the app from
+          the event's card can find the event at once. Quiet: one line, the
+          event's name and how far into it today is. */}
+      {trailEvent && (
+        <div className="trail-event" style={{ padding: "0 2px 6px" }}>
+          <span style={{
+            display: "inline-flex", alignItems: "baseline", gap: 6, maxWidth: "100%",
+            fontSize: 12.5, lineHeight: 1.3, color: "var(--t2)",
+            background: "var(--s1)", border: "1px solid var(--border)", borderRadius: 999, padding: "5px 11px",
+          }}>
+            <b style={{ color: "var(--t1)", fontWeight: 800 }}>{trailEvent.name}</b>
+            <span aria-hidden="true">·</span>
+            <span style={{ fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>{t("trail.eventDay", { day: trailEvent.day, of: trailEvent.of })}</span>
+          </span>
+        </div>
+      )}
 
       {/* ONCE THE RESULT IS UP THE LADDER IS NOT DRAWN (25 Nov 2026): its clubs
           are on the result card below (trailCard.picture), so the result is on

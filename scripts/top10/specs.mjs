@@ -557,7 +557,9 @@ export const TOP10_SPECS = [
     ] },
   // BDFutbol's numbers, which Atlético de Madrid's own site prints for the
   // same ten in the same order. Zarra is 251 (La Liga's site agrees; 254 is
-  // Transfermarkt alone), Quini 217 (219 elsewhere), Pahiño 212 (213, 214).
+  // Transfermarkt alone), Quini 219 (BDFutbol 217: shown as 219, the figure
+  // LaLiga-based tables and nearly every outlet give, Alex 6 Dec 2026), Pahiño
+  // 212 (213, 214).
   // No variant changes the order or the cut. English Wikipedia's table mixes
   // sets, so it is not the source. Griezmann left for Orlando City in July
   // 2026 on 205; the nearest man still in the league is Iago Aspas on 171.
@@ -575,7 +577,7 @@ export const TOP10_SPECS = [
       { name: 'Raúl', clue: '228 goals' },
       { name: 'Alfredo Di Stéfano', clue: '227 goals' },
       { name: 'César Rodríguez', clue: '221 goals' },
-      { name: 'Quini', clue: '217 goals' },
+      { name: 'Quini', clue: '219 goals' },
       { name: 'Pahiño', clue: '212 goals' },
     ],
     near: [
