@@ -10,8 +10,8 @@
 //   story     1080x1920  Instagram Story: the top 250 px and bottom 340 px
 //                        free of text, and an empty band of 260 px under the
 //                        puzzle for the link sticker the poster adds
-// plus a Daily 7 Story pair (A: the question at the top, the middle left for
-// Instagram's quiz sticker; B: "7 like this every day" with the link band).
+// plus a Daily 7 Story frame (the question, a gap for Instagram's quiz
+// sticker, then the link band).
 // The approved Daily 7 and La Liga files are frozen and not made here.
 //
 // Every fact and name is the Chief marketer's, spoiler-checked by them. No
@@ -39,7 +39,7 @@ const GREEN = '#58CC02', GOLD = '#FFC107';
 
 // safe: left, top, width, height of the area that holds everything.
 const SIZES = {
-  tiktok: { w: 1080, h: 1920, safe: [0, 270, 920, 1430], px: 64, py: 40, k: 1 },
+  tiktok: { w: 1080, h: 1920, safe: [0, 270, 920, 1430], px: 64, py: 40, pb: 126, k: 1 },
   carousel: { w: 1080, h: 1350, safe: [0, 0, 1080, 1350], px: 96, py: 70, k: 0.9 },
   story: { w: 1080, h: 1920, safe: [0, 250, 1080, 1330], px: 96, py: 0, k: 0.92, band: 260 },
 };
@@ -57,8 +57,13 @@ const flashes = (s) => {
 };
 const GRAIN = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>`)}")`;
 
-// The small mark: the icon, the mode's line, "Search Ball IQ".
-const mark = (line) => `<div class="mark"><img src="${icon}" alt=""><div><b>${line}</b><span>Search <strong>Ball IQ</strong> · iPhone and Android</span></div></div>`;
+// The footer, one for every file (round 3, house rule): the frozen A's
+// lockup, the app icon, the full name "Ball IQ: Football Quiz" and the two
+// store badges, with the mode's line small under the name. Stories leave the
+// badges out: the link sticker does that job.
+const badge = (f) => `data:${f.endsWith('svg') ? 'image/svg+xml' : 'image/png'};base64,${b64(`public/badges/${f}`)}`;
+const BADGES = `<div class="badges"><img src="${badge('app-store.svg')}" alt="Download on the App Store"><img src="${badge('google-play.png')}" alt="Get it on Google Play"></div>`;
+const mark = (line, s) => `<div class="mark"><img src="${icon}" alt=""><div><b>Ball IQ: Football Quiz</b><span>${line}</span>${s.band ? '' : BADGES}</div></div>`;
 
 const page = (s, m) => {
   const short = s.h < 1500;
@@ -93,22 +98,23 @@ const page = (s, m) => {
   .pitch .hl{position:absolute;left:0;right:0;top:${short ? 96 : 62}%;height:${7 * s.k}px;margin-top:-${3.5 * s.k}px;background:rgba(255,255,255,.30)}
   .grain{position:absolute;inset:0;background:${GRAIN};opacity:.07;mix-blend-mode:overlay}
 
-  .safe{position:absolute;left:${s.safe[0]}px;top:${s.safe[1]}px;width:${s.safe[2]}px;height:${s.safe[3]}px;padding:${s.py}px ${s.px}px;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .safe{position:absolute;left:${s.safe[0]}px;top:${s.safe[1]}px;width:${s.safe[2]}px;height:${s.safe[3]}px;padding:${s.py}px ${s.px}px ${s.pb ?? s.py}px;display:flex;flex-direction:column;align-items:center;text-align:center}
   /* The challenge, two lines: the set-up in white, the dare in the mode's colour. */
   .hd{position:relative;margin-top:auto;font-size:${(m.hd || 100) * s.k}px;font-weight:900;letter-spacing:-.04em;line-height:1.02;text-shadow:0 ${4 * s.k}px ${24 * s.k}px rgba(0,0,0,.6)}
   .hd em{display:block;font-style:normal;color:${m.accent};text-shadow:0 0 ${36 * s.k}px rgba(${m.rgb},.55),0 ${4 * s.k}px ${24 * s.k}px rgba(0,0,0,.5)}
-  .card{position:relative;flex:none;width:100%;margin-top:${40 * s.k}px;padding:${24 * s.k}px ${24 * s.k}px ${24 * s.k}px;border-radius:${34 * s.k}px;text-align:left;
+  .card{position:relative;flex:none;width:100%;margin-top:${32 * s.k}px;padding:${24 * s.k}px ${24 * s.k}px ${24 * s.k}px;border-radius:${34 * s.k}px;text-align:left;
     background:linear-gradient(180deg,#1A1D26,#0E1016);border:1px solid rgba(255,255,255,.08);
     box-shadow:0 0 ${120 * s.k}px rgba(${m.rgb},.14),0 ${40 * s.k}px ${90 * s.k}px rgba(0,0,0,.55),0 ${8 * s.k}px ${20 * s.k}px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.09)}
   .card-h{display:flex;align-items:center;justify-content:space-between;gap:${16 * s.k}px;margin:0 ${6 * s.k}px ${20 * s.k}px;white-space:nowrap;
     font-size:${23 * s.k}px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:${m.accent}}
   .card-h small{font-size:${23 * s.k}px;font-weight:700;letter-spacing:0;text-transform:none;color:#9BA0B8}
   .band{flex:none;width:100%;height:${s.band || 0}px}
-  .mark{position:relative;flex:none;margin-top:auto;display:flex;align-items:center;gap:${20 * s.k}px;text-align:left;text-shadow:0 2px ${14 * s.k}px rgba(0,0,0,.7)}
-  .mark img{width:${76 * s.k}px;height:${76 * s.k}px;border-radius:${17 * s.k}px;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
-  .mark b{display:block;font-size:${30 * s.k}px;font-weight:800;letter-spacing:-.015em;line-height:1.15}
-  .mark span{display:block;margin-top:${4 * s.k}px;font-size:${25 * s.k}px;font-weight:600;color:rgba(255,255,255,.72)}
-  .mark strong{font-weight:800;color:#fff}
+  .mark{position:relative;flex:none;margin-top:auto;display:flex;align-items:center;gap:${26 * s.k}px;text-align:left;text-shadow:0 2px ${16 * s.k}px rgba(0,0,0,.6)}
+  .mark>img{width:${112 * s.k}px;height:${112 * s.k}px;border-radius:${25 * s.k}px;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
+  .mark b{display:block;font-size:${44 * s.k}px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+  .mark span{display:block;margin-top:${4 * s.k}px;font-size:${27 * s.k}px;font-weight:600;color:rgba(255,255,255,.78);letter-spacing:-.005em}
+  .badges{display:flex;gap:${14 * s.k}px;margin-top:${12 * s.k}px}
+  .badges img{display:block;height:${58 * s.k}px;width:auto}
   ${m.css(s)}
 </style></head><body>
   <div class="crowd">${flashes(s)}</div>${lampBank('l')}${lampBank('r')}
@@ -122,17 +128,11 @@ const puzzle = (m) => (s) => `
     <div class="hd">${m.head[0]}<em>${m.head[1]}</em></div>
     ${m.card(s)}
     ${s.band ? '<div class="band"></div>' : ''}
-    ${mark(m.line)}`;
+    ${mark(m.line, s)}`;
 
 const svg = (d, s, px, c) => `<svg width="${px * s.k}" height="${px * s.k}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
 const BULB = '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>';
 const LOCK = '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>';
-// A head and shoulders with a question mark: nobody in particular.
-const BUST = '<svg viewBox="0 0 100 100"><circle cx="50" cy="40" r="21" fill="rgba(255,255,255,.17)"/><path d="M13 104C15 78 31 67 50 67s35 11 37 37z" fill="rgba(255,255,255,.17)"/><text x="50" y="49.5" text-anchor="middle" font-family="Inter" font-size="26" font-weight="900" fill="rgba(255,255,255,.88)">?</text></svg>';
-const faceCss = (s, px, rgb) => `
-    .face{flex:none;position:relative;width:${px * s.k}px;height:${px * s.k}px;border-radius:50%;overflow:hidden;
-      background:radial-gradient(circle at 50% 35%, rgba(${rgb},.24), rgba(0,0,0,.30) 70%);box-shadow:inset 0 0 0 ${2 * s.k}px rgba(255,255,255,.16),0 0 0 ${5 * s.k}px rgba(255,255,255,.06)}
-    .face svg{position:absolute;inset:0;width:100%;height:100%}`;
 const hatch = (s) => `repeating-linear-gradient(90deg,#252935 0 ${16 * s.k}px,#1E222C ${16 * s.k}px ${32 * s.k}px)`;
 
 // ── 1. FOOTLE: a demo board in the Footle format, three guesses in ─────────
@@ -152,9 +152,9 @@ const footle = {
   name: 'footle', accent: '#8AE042', rgb: '88,204,2', hd: 92,
   head: ['Three goes gone.', 'Got him?'], line: 'Footle. A new one every day.',
   css: (s) => {
-    const t = (s.band ? 78 : 84) * s.k;
+    const t = (s.band ? 76 : 74) * s.k;
     return `
-    .grid{display:grid;grid-template-columns:repeat(${FT_COLS},${t}px);grid-auto-rows:${t}px;gap:${9 * s.k}px;justify-content:center}
+    .grid{display:grid;grid-template-columns:repeat(${FT_COLS},${t}px);grid-auto-rows:${t}px;gap:${8 * s.k}px;justify-content:center}
     .tl{display:grid;place-items:center;border-radius:${10 * s.k}px;background:#1B1E27;border:${3 * s.k}px solid #2A2E3A;
       font-size:${t * 0.5}px;font-style:normal;font-weight:800;letter-spacing:-.01em;color:#fff}
     .tl.g{background:${GREEN};border-color:${GREEN};color:${BG}}
@@ -163,9 +163,9 @@ const footle = {
     .tl.on{border-color:#4A4F5E}
     .tl.next{border-color:rgba(88,204,2,.8);box-shadow:inset 0 0 0 ${2 * s.k}px rgba(88,204,2,.2)}
     .tl.later{opacity:.45}
-    .kb{display:${s.band ? 'none' : 'flex'};flex-direction:column;align-items:center;gap:${8 * s.k}px;margin-top:${22 * s.k}px}
+    .kb{display:${s.band ? 'none' : 'flex'};flex-direction:column;align-items:center;gap:${8 * s.k}px;margin-top:${18 * s.k}px}
     .kr{display:flex;gap:${7 * s.k}px}
-    .k{display:grid;place-items:center;width:${62 * s.k}px;height:${64 * s.k}px;border-radius:${9 * s.k}px;background:#2A2E3A;color:#fff;font-style:normal;font-size:${25 * s.k}px;font-weight:700}
+    .k{display:grid;place-items:center;width:${62 * s.k}px;height:${58 * s.k}px;border-radius:${9 * s.k}px;background:#2A2E3A;color:#fff;font-style:normal;font-size:${25 * s.k}px;font-weight:700}
     .k.w{width:${100 * s.k}px;font-size:${17 * s.k}px;letter-spacing:.08em;background:#1B1E27;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
     .k.g{background:${GREEN};color:${BG}}.k.y{background:${GOLD};color:${BG}}.k.n{background:#181A22;color:rgba(255,255,255,.45)}`;
   },
@@ -179,7 +179,7 @@ const footle = {
     const key = (c) => `<i class="k ${keyState[c] ? cls[keyState[c]] : ''}">${c}</i>`;
     const kb = KEYS.map((r, i) => `<div class="kr">${i === 2 ? '<i class="k w">ENTER</i>' : ''}${[...r].map(key).join('')}${i === 2 ? '<i class="k w">DEL</i>' : ''}</div>`).join('');
     return `<div class="card">
-      <div class="card-h">Footle<small>Surname of a footballer</small></div>
+      <div class="card-h">Footle<small>Surname of a footballer · West Ham, 1995</small></div>
       <div class="grid">${rows}</div>
       <div class="kb">${kb}</div>
     </div>`;
@@ -187,104 +187,90 @@ const footle = {
 };
 
 // ── 2. TRANSFER TRAIL: the game's opening state ────────────────────────────
-// Two clubs showing, then the three rungs still locked (five in all). Each
-// shown rung tinted in its club's colour as TransferTrail.jsx paints it
-// (lift(), then 30% to 5% across the rung, the edge at 45%). No crests.
+// Two clubs showing, then the three rungs still locked (five in all: the
+// numbered rungs say so). Each shown rung tinted in its club's colour as
+// TransferTrail.jsx paints it (lift(), then 30% to 5% across the rung, the
+// edge at 45%). No crests. Round 3: the label and the "Who is he?" block cut,
+// the two real rungs made bigger.
 const TR_SHOWN = [['Bordeaux', '51,83,178'], ['Arsenal', '219,0,7']];
 const TR_LOCKED = 3;
 const trail = {
   name: 'trail', accent: '#7CC3F0', rgb: '78,168,222',
   head: ['Two clubs.', 'Name him.'], line: 'Transfer Trail. A new career every day.',
-  css: (s) => `${faceCss(s, 120, '78,168,222')}
+  css: (s) => `
     .tr{display:flex;flex-direction:column;gap:${16 * s.k}px}
-    .rg{position:relative;display:flex;align-items:center;gap:${22 * s.k}px;height:${108 * s.k}px;padding:0 ${28 * s.k}px;border-radius:${24 * s.k}px;background:#13151C;border:1px solid rgba(255,255,255,.06)}
-    .rg + .rg::before,.end::before{content:"";position:absolute;left:${(28 + 15 - 2) * s.k}px;top:-${17 * s.k}px;width:${4 * s.k}px;height:${16 * s.k}px;border-radius:2px;background:#2A2E3A}
+    .rg{position:relative;display:flex;align-items:center;gap:${24 * s.k}px;height:${96 * s.k}px;padding:0 ${30 * s.k}px;border-radius:${24 * s.k}px;background:#13151C;border:1px solid rgba(255,255,255,.06)}
+    .rg.on{height:${140 * s.k}px;border-radius:${28 * s.k}px;border-width:${2 * s.k}px}
+    .rg + .rg::before{content:"";position:absolute;left:${(30 + 16 - 2) * s.k}px;top:-${17 * s.k}px;width:${4 * s.k}px;height:${16 * s.k}px;border-radius:2px;background:#2A2E3A}
     .rg.on + .rg.on::before{background:linear-gradient(rgb(51,83,178),rgb(219,0,7))}
-    .rg .n{width:${30 * s.k}px;font-size:${27 * s.k}px;font-weight:700;color:#6B6F7B;font-variant-numeric:tabular-nums}
-    .rg b{font-size:${46 * s.k}px;font-weight:800;letter-spacing:-.02em}
-    .rg i{flex:1;max-width:${300 * s.k}px;height:${24 * s.k}px;border-radius:999px;background:${hatch(s)}}
-    .rg svg{margin-left:auto}
-    .end{position:relative;display:flex;align-items:center;gap:${24 * s.k}px;margin-top:${2 * s.k}px;padding-left:0}
-    .end::before{left:${(28 + 15 - 2) * s.k}px}
-    .end .face{margin-left:-${(60 - 28 - 15) * s.k}px}
-    .end h3{font-size:${50 * s.k}px;font-weight:800;letter-spacing:-.025em;line-height:1.05}
-    .end p{margin-top:${6 * s.k}px;font-size:${27 * s.k}px;font-weight:600;color:#9BA0B8}`,
+    .rg .n{width:${32 * s.k}px;font-size:${28 * s.k}px;font-weight:700;color:#6B6F7B;font-variant-numeric:tabular-nums}
+    .rg.on .n{font-size:${34 * s.k}px;color:rgba(255,255,255,.55)}
+    .rg b{font-size:${64 * s.k}px;font-weight:800;letter-spacing:-.025em}
+    .rg i{flex:1;max-width:${320 * s.k}px;height:${26 * s.k}px;border-radius:999px;background:${hatch(s)}}
+    .rg svg{margin-left:auto}`,
   card: (s) => `<div class="card">
-      <div class="card-h">Transfer Trail<small>Name the player</small></div>
-      <div class="tr">${TR_SHOWN.map(([c, rgb], i) => `<div class="rg on" style="background:linear-gradient(90deg,rgba(${rgb},.3),rgba(${rgb},.05));border-color:rgba(${rgb},.45)"><span class="n">${i + 1}</span><b>${c}</b></div>`).join('')}${Array.from({ length: TR_LOCKED }, (_, i) => `<div class="rg"><span class="n">${TR_SHOWN.length + i + 1}</span><i></i>${svg(LOCK, s, 28, '#6B6F7B')}</div>`).join('')}
-        <div class="end"><div class="face">${BUST}</div><div><h3>Who is he?</h3><p>Five clubs. Two showing.</p></div></div>
+      <div class="card-h">Transfer Trail</div>
+      <div class="tr">${TR_SHOWN.map(([c, rgb], i) => `<div class="rg on" style="background:linear-gradient(90deg,rgba(${rgb},.3),rgba(${rgb},.05));border-color:rgba(${rgb},.45)"><span class="n">${i + 1}</span><b>${c}</b></div>`).join('')}${Array.from({ length: TR_LOCKED }, (_, i) => `<div class="rg"><span class="n">${TR_SHOWN.length + i + 1}</span><i></i>${svg(LOCK, s, 30, '#6B6F7B')}</div>`).join('')}</div>
+    </div>`,
+};
+
+// ── 3. MYSTERY PLAYER: four clues, the main club locked ────────────────────
+// Round 3 (critic: "reads like a settings form"): the four clues straight
+// under the headline as big clue cards, the bulb and label small, the clue
+// itself large; the main club locked under them. No avatar, no name.
+const MQ_SHOWN = [['Nation', '<i class="se"></i>Sweden'], ['Born', '1977'], ['First club', 'Halmstads BK'], ['Career', '1994-2014']];
+const MQ_LOCKED = 'Main club';
+const mystery = {
+  name: 'mystery', accent: '#B9A5FF', rgb: '139,108,240',
+  head: ['Four clues.', 'One player.'], line: 'Mystery Player. A new one every day.',
+  css: (s) => `
+    .clues{display:grid;grid-template-columns:1fr 1fr;gap:${14 * s.k}px}
+    .cl{display:flex;flex-direction:column;justify-content:center;gap:${14 * s.k}px;height:${178 * s.k}px;padding:0 ${24 * s.k}px;border-radius:${26 * s.k}px;
+      background:linear-gradient(180deg,rgba(139,108,240,.20),rgba(139,108,240,.07));border:${2 * s.k}px solid rgba(185,165,255,.30)}
+    .cl span{display:flex;align-items:center;gap:${10 * s.k}px;font-size:${28 * s.k}px;font-weight:700;color:#C9BEF5;white-space:nowrap}
+    .cl b{display:flex;align-items:center;gap:${14 * s.k}px;font-size:${48 * s.k}px;font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+    .lockd{grid-column:1/-1;display:flex;align-items:center;gap:${16 * s.k}px;height:${96 * s.k}px;padding:0 ${26 * s.k}px;border-radius:${24 * s.k}px;background:#13151C;border:1px solid rgba(255,255,255,.06);
+      font-size:${28 * s.k}px;font-weight:700;color:#6B6F7B}
+    .lockd i{margin-left:auto;width:${260 * s.k}px;height:${26 * s.k}px;border-radius:999px;background:${hatch(s)}}
+    .se{display:inline-block;flex:none;width:${54 * s.k}px;height:${36 * s.k}px;border-radius:${5 * s.k}px;
+      background:linear-gradient(90deg,transparent 31%,#FECC02 31% 44%,transparent 44%),linear-gradient(180deg,transparent 40%,#FECC02 40% 60%,transparent 60%),#006AA7}`,
+  card: (s) => `<div class="card">
+      <div class="card-h">Mystery Player</div>
+      <div class="clues">${MQ_SHOWN.map(([l, v]) => `<div class="cl"><span>${svg(BULB, s, 26, GOLD)}${l}</span><b>${v}</b></div>`).join('')}
+        <div class="lockd">${svg(LOCK, s, 28, '#6B6F7B')}${MQ_LOCKED}<i></i></div>
       </div>
     </div>`,
 };
 
-// ── 3. MYSTERY PLAYER: four clues showing, the main club locked ────────────
-// The clue strip as the game draws it (mystery.css .mq-strip, .mq-lk).
-const MQ_SHOWN = [['Nation', '<i class="se"></i>Sweden'], ['Born', '1977'], ['First club', 'Halmstads BK'], ['Career', '1994-2014']];
-const MQ_LOCKED = ['Main club'];
-const mystery = {
-  name: 'mystery', accent: '#B9A5FF', rgb: '139,108,240',
-  head: ['Four clues.', 'One player.'], line: 'Mystery Player. A new one every day.',
-  css: (s) => `${faceCss(s, 136, '139,108,240')}
-    .who{display:flex;align-items:center;gap:${26 * s.k}px;margin:0 ${6 * s.k}px ${22 * s.k}px}
-    .who h3{font-size:${56 * s.k}px;font-weight:800;letter-spacing:-.025em;line-height:1.05}
-    .who p{margin-top:${8 * s.k}px;font-size:${28 * s.k}px;font-weight:600;color:#9BA0B8}
-    .strip{padding:0 ${26 * s.k}px;border-radius:${24 * s.k}px;background:rgba(0,0,0,.30);box-shadow:inset 0 0 0 1px rgba(255,255,255,.05)}
-    .lk{display:flex;align-items:center;justify-content:space-between;gap:${16 * s.k}px;height:${102 * s.k}px}
-    .lk + .lk{border-top:1px solid rgba(255,255,255,.07)}
-    .lk-l{display:flex;align-items:center;gap:${14 * s.k}px;font-size:${31 * s.k}px;font-weight:600;color:#9BA0B8;white-space:nowrap}
-    .lk-v{display:flex;align-items:center;gap:${12 * s.k}px;font-size:${41 * s.k}px;font-weight:800;letter-spacing:-.015em;color:#fff;white-space:nowrap}
-    .lk.is-locked .lk-l{color:#6B6F7B}
-    .lk.is-locked .lk-v{width:${220 * s.k}px;height:${26 * s.k}px;border-radius:999px;background:${hatch(s)}}
-    .se{display:inline-block;width:${42 * s.k}px;height:${28 * s.k}px;border-radius:${4 * s.k}px;
-      background:linear-gradient(90deg,transparent 31%,#FECC02 31% 44%,transparent 44%),linear-gradient(180deg,transparent 40%,#FECC02 40% 60%,transparent 60%),#006AA7}`,
-  card: (s) => `<div class="card">
-      <div class="card-h">Mystery Player<small>Guess the player</small></div>
-      <div class="who"><div class="face">${BUST}</div><div><h3>Who is he?</h3><p>Four clues showing, one locked</p></div></div>
-      <div class="strip">${MQ_SHOWN.map(([l, v]) => `<div class="lk"><span class="lk-l">${svg(BULB, s, 28, GOLD)}${l}</span><b class="lk-v">${v}</b></div>`).join('')}${MQ_LOCKED.map((l) => `<div class="lk is-locked"><span class="lk-l">${svg(LOCK, s, 26, '#6B6F7B')}${l}</span><i class="lk-v"></i></div>`).join('')}</div>
-    </div>`,
-};
-
-// ── 4. DAILY 7 Story pair ──────────────────────────────────────────────────
-// A: the approved question at the top; the middle left empty for the quiz
-// sticker the poster adds (with the four options typed in the app).
-// B: "7 like this every day", the link band under it.
-const D7 = { accent: '#FFC107', rgb: '255,170,0' };
+// ── 4. DAILY 7 Story ───────────────────────────────────────────────────────
+// Round 3: "Only 2% got 7 out of 7." over the approved question (2.0% of
+// 2,652, the Chief marketer's figure), the card lower, then a gap for the quiz
+// sticker the poster adds (the four options typed in the app), then the link
+// band, then the footer. The frame carries both stickers. (Frame B dropped.)
 const D7_Q = 'Jürgen Klinsmann marked his goals for Spurs in 1994 with which cheeky trademark celebration?';
 const d7a = {
-  ...D7, name: 'daily7-a',
+  name: 'daily7-a', accent: '#FFC107', rgb: '255,170,0', hd: 80,
   css: (s) => `
-    .qc{flex:none;width:100%;margin-top:${10 * s.k}px;padding:${30 * s.k}px ${34 * s.k}px ${34 * s.k}px;border-radius:${34 * s.k}px;text-align:left;
+    .hd{margin-top:0}
+    .qc{flex:none;width:100%;margin-top:${34 * s.k}px;padding:${28 * s.k}px ${32 * s.k}px ${32 * s.k}px;border-radius:${34 * s.k}px;text-align:left;
       background:linear-gradient(180deg,#1A1D26,#0E1016);border:1px solid rgba(255,255,255,.08);
       box-shadow:0 0 ${120 * s.k}px rgba(255,170,0,.14),0 ${40 * s.k}px ${90 * s.k}px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.09)}
-    .qc .card-h{margin:0 0 ${18 * s.k}px}
-    .qc p{font-size:${52 * s.k}px;font-weight:800;line-height:1.22;letter-spacing:-.02em}
-    .sticker{flex:1;width:100%}`,
+    .qc .card-h{margin:0 0 ${16 * s.k}px}
+    .qc p{font-size:${46 * s.k}px;font-weight:800;line-height:1.22;letter-spacing:-.02em}
+    .sticker{flex:1;width:100%}
+    .mark{margin-top:0}`,
   body: (s) => `
-    <div class="qc"><div class="card-h">A Ball IQ question<small>Your answer?</small></div><p>${D7_Q}</p></div>
+    <div class="hd">Only 2% got<em>7 out of 7.</em></div>
+    <div class="qc"><div class="card-h">A Ball IQ question</div><p>${D7_Q}</p></div>
     <div class="sticker"></div>
-    ${mark('Daily 7. Seven new questions every day.')}`,
-};
-const d7b = {
-  ...D7, name: 'daily7-b', hd: 120,
-  css: (s) => `
-    .hd{margin-top:${110 * s.k}px}
-    .dots{display:flex;gap:${14 * s.k}px;margin-top:${54 * s.k}px}
-    .dots i{display:grid;place-items:center;width:${92 * s.k}px;height:${92 * s.k}px;border-radius:${24 * s.k}px;font-style:normal;
-      font-size:${38 * s.k}px;font-weight:800;color:#2A1C00;background:${GOLD};box-shadow:0 0 ${30 * s.k}px rgba(255,170,0,.35),inset 0 -${5 * s.k}px 0 rgba(0,0,0,.16)}
-    .dots i:nth-child(n+2){opacity:.92}
-    .sub{margin-top:${36 * s.k}px;font-size:${36 * s.k}px;font-weight:700;color:rgba(255,255,255,.8);letter-spacing:-.01em}`,
-  body: (s) => `
-    <div class="hd">7 like this<em>every day.</em></div>
-    <div class="dots">${[1, 2, 3, 4, 5, 6, 7].map((n) => `<i>${n}</i>`).join('')}</div>
-    <div class="sub">How many can you get?</div>
     <div class="band"></div>
-    ${mark('Daily 7. Seven new questions every day.')}`,
+    ${mark('Daily 7. Seven new questions every day.', s)}`,
 };
 
 const MODES = [footle, trail, mystery];
 const JOBS = [
   ...MODES.flatMap((m) => Object.keys(SIZES).map((size) => ({ m: { ...m, body: puzzle(m) }, size }))),
-  { m: d7a, size: 'story' }, { m: d7b, size: 'story' },
+  { m: d7a, size: 'story' },
 ];
 
 const browser = await chromium.launch();
@@ -305,23 +291,26 @@ for (const { m, size } of JOBS) {
       const b = box(el);
       return b.width && (b.left < safe.left - 0.5 || b.right > safe.right + 0.5 || b.top < safe.top - 0.5 || b.bottom > safe.bottom + 0.5);
     }).map((el) => el.className || el.tagName);
-    const gap = document.querySelector('.band, .sticker');
-    const g = gap && box(gap);
-    const inGap = g ? [...document.querySelectorAll('.safe *')].filter((el) => {
-      if (el === gap) return false;
-      const b = box(el);
-      return b.width && b.bottom > g.top + 0.5 && b.top < g.bottom - 0.5;
-    }).map((el) => el.className || el.tagName) : [];
+    const gaps = [...document.querySelectorAll('.band, .sticker')];
+    const inGap = gaps.flatMap((gap) => {
+      const g = box(gap);
+      return [...document.querySelectorAll('.safe *')].filter((el) => {
+        if (gaps.includes(el)) return false;
+        const b = box(el);
+        return b.width && b.bottom > g.top + 0.5 && b.top < g.bottom - 0.5;
+      }).map((el) => el.className || el.tagName);
+    });
+    const g = gaps.length ? { height: gaps.map((x) => Math.round(box(x).height)).join('+') } : null;
     const hd = document.querySelector('.hd');
     const lh = hd && parseFloat(getComputedStyle(hd).lineHeight);
-    return { over, inGap, gapH: g ? Math.round(g.height) : null, hdLines: hd ? Math.round(box(hd).height / lh) : null,
-      markGap: Math.round(box(document.querySelector('.mark')).top - box(document.querySelector('.card, .band, .sticker, .sub')).bottom) };
+    return { over, inGap, gapH: g ? g.height : null, hdLines: hd ? Math.round(box(hd).height / lh) : null,
+      markGap: Math.round(box(document.querySelector('.mark')).top - box(document.querySelector('.card, .qc')).bottom), markBottom: Math.round(box(document.querySelector('.mark')).bottom) };
   });
   const file = `${m.name}-${size}-${s.w}x${s.h}.png`;
   await tab.screenshot({ path: join(OUT, file) });
   const flags = [r.over.length && `OUTSIDE SAFE AREA: ${r.over.join(', ')}`, r.inGap.length && `IN THE STICKER GAP: ${r.inGap.join(', ')}`, r.hdLines > 2 && `HEADLINE WRAPS (${r.hdLines} lines)`].filter(Boolean);
   if (flags.length) bad++;
-  console.log(`${file}  ${r.gapH != null ? `gap ${r.gapH}px  ` : ''}space above mark ${r.markGap}px${flags.length ? `  ${flags.join('  ')}` : ''}`);
+  console.log(`${file}  ${r.gapH != null ? `gap ${r.gapH}px  ` : ''}card to footer ${r.markGap}px  footer ends y ${r.markBottom}${flags.length ? `  ${flags.join('  ')}` : ''}`);
 }
 await browser.close();
 if (bad) process.exitCode = 1;

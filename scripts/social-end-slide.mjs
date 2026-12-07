@@ -209,14 +209,13 @@ const storyCss = (s) => `
   .big{font-size:${230 * s.k}px}
   .card{margin-top:${36 * s.k}px}
   .band{flex:none;width:100%;height:260px}
-  .mark{position:relative;flex:none;margin-top:auto;display:flex;align-items:center;gap:${20 * s.k}px;text-align:left;text-shadow:0 2px ${14 * s.k}px rgba(0,0,0,.7)}
-  .mark img{width:${76 * s.k}px;height:${76 * s.k}px;border-radius:${17 * s.k}px;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
-  .mark b{display:block;font-size:${30 * s.k}px;font-weight:800;letter-spacing:-.015em;line-height:1.15}
-  .mark span{display:block;margin-top:${4 * s.k}px;font-size:${25 * s.k}px;font-weight:600;color:rgba(255,255,255,.72)}
-  .mark strong{font-weight:800;color:#fff}
+  .lockup{margin-top:auto}
+  .lockup span{font-size:${27 * s.k}px;color:rgba(255,255,255,.78)}
 `;
+// Round 3: the same footer as every other file, the full name with the
+// mode's line under it; no badges on a Story (the link sticker does that).
 const storyTail = `<div class="band"></div>
-  <div class="mark"><img src="${icon}" alt=""><div><b>Top 10. A new list every day.</b><span>Search <strong>Ball IQ</strong> · iPhone and Android</span></div></div>`;
+  ${lockup.replace(/<span>.*<\/span>/, '<span>Top 10. A new list every day.</span>')}`;
 const EXTRA = [['top10-laliga', STORY, (s) => night(s, { story: true })]];
 
 const browser = await chromium.launch();

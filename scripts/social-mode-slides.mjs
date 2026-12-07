@@ -253,7 +253,9 @@ const trail = {
     </div>`,
 };
 
-const DIRECTIONS = { daily7, 'daily7-c': daily7c, mystery, footle, trail };
+// Mystery, Footle and Trail (round 1, blank tiles) were dropped on 7 Dec;
+// their replacements are in social-puzzle-slides.mjs.
+const DIRECTIONS = { daily7, 'daily7-c': daily7c };
 
 const browser = await chromium.launch();
 const page = await browser.newPage();
