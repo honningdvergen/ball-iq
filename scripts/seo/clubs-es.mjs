@@ -1320,7 +1320,7 @@ export const CLUBS_ES = [
           "Fisioterapeuta"
         ],
         "a": 0,
-        "hint": "El 'Cholo' fue un mediocentro tenaz en el equipo de finales de los noventa antes de volver como el entrenador que marcaría a una generación.",
+        "hint": "El 'Cholo' fue un mediocentro tenaz en el equipo del Doblete de 1996 antes de volver como el entrenador que marcaría a una generación.",
         "en": "A combative midfielder who played for them"
       },
       {
@@ -1674,7 +1674,7 @@ export const CLUBS_ES = [
           "El Betis es el orgullo de España"
         ],
         "a": 1,
-        "hint": "'Manque pierda' es andaluz por 'aunque pierda': un lema que celebra la lealtad incondicional.",
+        "hint": "'Manque' es una forma arcaica de 'aunque', así que el cántico significa 'aunque pierda': un lema que celebra la lealtad incondicional.",
         "en": "Long live Betis even when they lose"
       },
       {
@@ -1811,16 +1811,16 @@ export const CLUBS_ES = [
       },
       {
         "id": "q_39acdb",
-        "q": "Al Real Betis se le asocia tradicionalmente con las raíces obreras de ¿qué barrio de Sevilla?",
+        "q": "¿Quién es el máximo goleador histórico del Real Betis?",
         "o": [
-          "Santa Cruz",
-          "El Arenal",
-          "Triana",
-          "Nervión"
+          "Poli Rincón",
+          "Alfonso Pérez",
+          "Jorge Molina",
+          "Rubén Castro"
         ],
-        "a": 2,
-        "hint": "El Betis tiene apoyo histórico en zonas obreras de Sevilla como Triana.",
-        "en": "Triana"
+        "a": 3,
+        "hint": "Rubén Castro llegó al Betis en 2010 y se marchó en 2018 como máximo goleador de la historia del club, con casi 150 goles, tras ayudar al equipo a ascender dos veces a Primera División.",
+        "en": "Rubén Castro"
       },
       {
         "id": "q_c706d3",
@@ -2699,7 +2699,7 @@ export const CLUBS_ES = [
           "Newcastle United"
         ],
         "a": 1,
-        "hint": "Aldridge pasó del Liverpool a la Real Sociedad el 14 de septiembre de 1989 por unos 1,25 millones de libras, y se convirtió en el primer jugador no vasco fichado por el club en más de cuatro décadas. Había llegado al Liverpool desde el Oxford United en enero de 1987, y por eso el Oxford es una respuesta errónea tan tentadora.",
+        "hint": "Aldridge pasó del Liverpool a la Real Sociedad en septiembre de 1989 por cerca de un millón de libras, y se convirtió en el primer jugador no vasco fichado por el club en varias décadas. Había llegado al Liverpool desde el Oxford United en enero de 1987, y por eso el Oxford es una respuesta errónea tan tentadora.",
         "en": "Liverpool"
       },
       {
@@ -2712,7 +2712,7 @@ export const CLUBS_ES = [
           "Sevilla"
         ],
         "a": 1,
-        "hint": "La Real Sociedad ganó 1-0 al Athletic Club en la primera final de Copa del Rey entre dos equipos vascos desde 1927, disputada a puerta cerrada por la pandemia.",
+        "hint": "La Real Sociedad ganó 1-0 al Athletic Club con un penalti de Mikel Oyarzabal, en el primer derbi vasco en una final de Copa del Rey, disputada a puerta cerrada por la pandemia.",
         "en": "Athletic Club"
       },
       {
@@ -2927,7 +2927,7 @@ export const CLUBS_ES = [
       },
       {
         "id": "q_55cdb2",
-        "q": "La Copa del Rey levantada en La Cartuja fue el primer título importante de la Real Sociedad desde... ¿qué año?",
+        "q": "La Copa del Rey levantada en La Cartuja en abril de 2021 fue el primer título importante de la Real Sociedad desde... ¿qué año?",
         "o": [
           "1987",
           "1982",
