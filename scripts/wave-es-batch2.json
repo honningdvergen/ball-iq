@@ -699,7 +699,7 @@
    },
    {
     "id": "q_fcbcab",
-    "q": "El Doblete de 1995-96 del Atlético se cerró con un 1-0 en la prórroga ante el Barcelona en la final de la Copa del Rey. ¿Quién cabeceó el gol en el minuto 102?",
+    "q": "El Atlético ganó la final de la Copa del Rey de 1996 por 1-0 en la prórroga ante el Barcelona, parte de su Doblete. ¿Quién cabeceó el gol en el minuto 102?",
     "o": [
      "Milinko Pantić",
      "Lyuboslav Penev",
@@ -707,7 +707,7 @@
      "José Luis Caminero"
     ],
     "a": 0,
-    "hint": "Un organizador serbio fichado con 29 años, era la chispa creativa de aquel equipo, y se elevó para cabecear el gol de la final."
+    "hint": "Un organizador serbio fichado al Panionios en 1995, era la chispa creativa de aquel equipo, y se elevó para cabecear el gol de la final."
    },
    {
     "id": "q_35f0bf",
@@ -755,7 +755,7 @@
      "Fisioterapeuta"
     ],
     "a": 0,
-    "hint": "El 'Cholo' fue un mediocentro tenaz en el equipo de finales de los noventa antes de volver como el entrenador que marcaría a una generación."
+    "hint": "El 'Cholo' fue un mediocentro tenaz en el equipo del Doblete de 1996 antes de volver como el entrenador que marcaría a una generación."
    },
    {
     "id": "q_e2adde",
@@ -1151,7 +1151,7 @@
      "Gelson Martins"
     ],
     "a": 0,
-    "hint": "Los aproximadamente 70 millones de euros de Lemar solo quedaban por detrás de João Félix entre sus fichajes récord."
+    "hint": "Los aproximadamente 70 millones de euros de Lemar solo quedaban por detrás de João Félix entre sus fichajes récord hasta la llegada de Álvarez."
    },
    {
     "id": "q_0bb88e",
@@ -1313,7 +1313,7 @@
      "El Betis es el orgullo de España"
     ],
     "a": 1,
-    "hint": "'Manque pierda' es andaluz por 'aunque pierda': un lema que celebra la lealtad incondicional."
+    "hint": "'Manque' es una forma arcaica de 'aunque', así que el cántico significa 'aunque pierda': un lema que celebra la lealtad incondicional."
    },
    {
     "id": "q_289209",
@@ -1353,15 +1353,15 @@
    },
    {
     "id": "q_39acdb",
-    "q": "Al Real Betis se le asocia tradicionalmente con las raíces obreras de ¿qué barrio de Sevilla?",
+    "q": "¿Quién es el máximo goleador histórico del Real Betis?",
     "o": [
-     "Santa Cruz",
-     "El Arenal",
-     "Triana",
-     "Nervión"
+     "Poli Rincón",
+     "Alfonso Pérez",
+     "Jorge Molina",
+     "Rubén Castro"
     ],
-    "a": 2,
-    "hint": "El Betis tiene apoyo histórico en zonas obreras de Sevilla como Triana."
+    "a": 3,
+    "hint": "Rubén Castro llegó al Betis en 2010 y se marchó en 2018 como máximo goleador de la historia del club, con casi 150 goles, tras ayudar al equipo a ascender dos veces a Primera División."
    },
    {
     "id": "q_222eff",
@@ -1505,7 +1505,7 @@
      "Finidi George"
     ],
     "a": 2,
-    "hint": "Joaquín, canterano del Betis, debutó en 2000 y terminó con 521 partidos con el club, levantando la Copa del Rey de 2022 como capitán."
+    "hint": "Joaquín debutó en 2000, volvió en 2015 y jugó más de 500 partidos con el Betis en dos etapas, ganando la Copa del Rey de 2022 con el club."
    },
    {
     "id": "q_e4c9f5",
@@ -2800,7 +2800,7 @@
      "Newcastle United"
     ],
     "a": 1,
-    "hint": "Aldridge pasó del Liverpool a la Real Sociedad el 14 de septiembre de 1989 por unos 1,25 millones de libras, y se convirtió en el primer jugador no vasco fichado por el club en más de cuatro décadas. Había llegado al Liverpool desde el Oxford United en enero de 1987, y por eso el Oxford es una respuesta errónea tan tentadora."
+    "hint": "Aldridge pasó del Liverpool a la Real Sociedad en septiembre de 1989 por cerca de un millón de libras, y se convirtió en el primer jugador no vasco fichado por el club en varias décadas. Había llegado al Liverpool desde el Oxford United en enero de 1987, y por eso el Oxford es una respuesta errónea tan tentadora."
    },
    {
     "id": "q_1aa6db",
@@ -2944,7 +2944,7 @@
      "Sevilla"
     ],
     "a": 1,
-    "hint": "La Real Sociedad ganó 1-0 al Athletic Club en la primera final de Copa del Rey entre dos equipos vascos desde 1927, disputada a puerta cerrada por la pandemia."
+    "hint": "La Real Sociedad ganó 1-0 al Athletic Club con un penalti de Mikel Oyarzabal, en el primer derbi vasco en una final de Copa del Rey, disputada a puerta cerrada por la pandemia."
    },
    {
     "id": "q_394a3e",
@@ -3056,7 +3056,7 @@
    },
    {
     "id": "q_55cdb2",
-    "q": "La Copa del Rey levantada en La Cartuja fue el primer título importante de la Real Sociedad desde... ¿qué año?",
+    "q": "La Copa del Rey levantada en La Cartuja en abril de 2021 fue el primer título importante de la Real Sociedad desde... ¿qué año?",
     "o": [
      "1987",
      "1982",

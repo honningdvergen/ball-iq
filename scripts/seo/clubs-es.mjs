@@ -114,7 +114,7 @@ export const CLUBS_ES = [
       // the answer-key guard in gen-seo-pages.mjs. It is the tripwire that
       // fires if the English answer is ever reworded.
       { id: 'q_b84bda', en: 'Blue with a yellow band', q: '¿Cuáles son los colores tradicionales de Boca Juniors?', o: ['Azul con banda amarilla', 'Rojo y blanco a rayas', 'Blanco y negro a rayas', 'Todo blanco'], a: 0, hint: 'La banda horizontal sobre una camiseta oscura es una de las más reconocibles del fútbol, y el club usa alguna versión de ella desde principios del siglo XX.' },
-      { id: 'q_1b9a6a', q: '¿Qué número 10 se convirtió en el ídolo moderno de Boca, ganando la Libertadores en 2000, 2001 y 2007?', o: ['Pablo Aimar', 'Juan Román Riquelme', 'Ariel Ortega', "Andrés D'Alessandro"], a: 1, hint: 'Entre sus dos etapas en Boca pasó cinco años en España, y fue elegido Futbolista Sudamericano del Año en 2001.' },
+      { id: 'q_1b9a6a', q: '¿Qué número 10 se convirtió en el ídolo moderno de Boca, ganando la Libertadores en 2000, 2001 y 2007?', o: ['Pablo Aimar', 'Juan Román Riquelme', 'Ariel Ortega', "Andrés D'Alessandro"], a: 1, hint: 'Entre sus dos etapas en Boca pasó casi cinco años en España, y fue elegido Futbolista Sudamericano del Año en 2001.' },
       { id: 'q_40804a', q: '¿Qué leyenda argentina volvió a Boca Juniors en 1995 y terminó ahí su carrera como jugador?', o: ['Diego Maradona', 'Gabriel Batistuta', 'Ariel Ortega', 'Hernán Crespo'], a: 0, hint: 'Tras un paso por Newell’s Old Boys y una suspensión de 15 meses por doping, siguió jugando en La Bombonera hasta 1997 — una segunda etapa después de la primera, en 1981-82.' },
       { id: 'q_7826d7', q: 'Boca le ganó 2-1 en Tokio a un gigante europeo para quedarse con la Intercontinental de 2000. ¿A cuál?', o: ['Bayern Múnich', 'Manchester United', 'Juventus', 'Real Madrid'], a: 3, hint: 'Roberto Carlos descontó para el campeón de Europa, pero Boca ya había marcado dos veces en los primeros seis minutos.' },
       { id: 'q_2b7c8d', q: '¿Qué delantero surgió en Boca a principios de los 2000 antes de jugar en West Ham, Manchester United y Manchester City?', o: ['Sergio Agüero', 'Javier Saviola', 'Carlos Tevez', 'Ángel Di María'], a: 2, hint: 'Fue Futbolista Sudamericano del Año tres años seguidos desde 2003, y volvió a Boca dos veces más, en 2015 y 2018.' },
@@ -134,7 +134,7 @@ export const CLUBS_ES = [
       { id: 'q_5a1003', q: '¿Qué arquero colombiano ganó la Libertadores con Boca en 2000 y 2001?', o: ['Óscar Córdoba', 'René Higuita', 'Faryd Mondragón', 'Miguel Calero'], a: 0, hint: 'Estuvo en el club entre 1997 y 2001, jugó 118 partidos y fue elegido en el equipo ideal de América en 2000 y 2001.' },
       { id: 'q_b737ed', q: 'La revancha de la final de la Libertadores 2018, entre dos equipos argentinos, se mudó al exterior. ¿A qué estadio?', o: ['Camp Nou', 'Wembley', 'Stade de France', 'Santiago Bernabéu'], a: 3, hint: 'La CONMEBOL llevó el partido a Madrid en diciembre de 2018, después del ataque al micro de Boca en la fecha original.' },
       { id: 'q_f1501d', q: '¿Qué club colombiano le ganó a Boca por penales en la final de la Libertadores 2004?', o: ['Atlético Nacional', 'Once Caldas', 'Deportivo Cali', 'Millonarios'], a: 1, hint: 'El equipo de Manizales ganó la definición tras un 0-0 en la ida y un 1-1 en Colombia, y le negó a Boca el bicampeonato.' },
-      { id: 'q_125693', q: '¿Qué arquero, apodado “El Pato”, ganó tres Libertadores con Boca entre 2000 y 2003?', o: ['Óscar Córdoba', 'Agustín Orion', 'Esteban Andrada', 'Roberto Abbondanzieri'], a: 3, hint: 'Estuvo en el club de 1996 a 2006 antes de pasar al Getafe, donde ganó el Trofeo Zamora como mejor arquero de La Liga.' },
+      { id: 'q_125693', q: '¿Qué arquero, apodado “El Pato”, ganó tres Libertadores con Boca entre 2000 y 2003?', o: ['Óscar Córdoba', 'Agustín Orion', 'Esteban Andrada', 'Roberto Abbondanzieri'], a: 3, hint: 'Dejó Boca en 2006 para pasar al Getafe, donde ganó el Trofeo Zamora como mejor arquero de La Liga.' },
       { id: 'q_441a0b', q: 'Entre 1998 y 1999 Boca marcó un récord argentino de partidos locales invicto consecutivos. ¿Cuántos?', o: ['28', '40', '33', '51'], a: 1, hint: 'La racha fue del Clausura 1998 al Clausura 1999 y rompió la marca de 39 que Racing Club tenía desde los años 60.' },
     ],
     // Spanish strings for the shared page furniture. Kept here rather than in
@@ -200,7 +200,7 @@ export const CLUBS_ES = [
       { id: 'q_2e604b', q: 'El estadio de River Plate fue sede de la final de qué Mundial?', o: ['1962', '1970', '1978', '1986'], a: 2, hint: 'Argentina ganó ese torneo en casa, con la final decidida en el alargue en Núñez.' },
       { id: 'q_cf8ae3', q: '¿Quién era el técnico de River Plate cuando ganaron la Libertadores de 2018?', o: ['Ramón Díaz', 'Marcelo Gallardo', 'Daniel Passarella', 'Matías Almeyda'], a: 1, hint: 'Ex jugador del club, dirigió a River entre 2014 y 2021 y ganó dos Libertadores en ese ciclo.' },
       { id: 'q_9d64f5', q: '¿A qué selección representó Enzo Francescoli, el gran enganche de River Plate?', o: ['Chile', 'Paraguay', 'Colombia', 'Uruguay'], a: 3, hint: 'El Príncipe ganó dos Copas América con su país y tuvo dos etapas en River, separadas por años en Francia e Italia.' },
-      { id: 'q_6d06ff', q: 'River Plate toma su nombre del nombre en inglés de qué estuario sudamericano?', o: ['Paraná', 'Orinoco', 'Magdalena', 'Río de la Plata'], a: 3, hint: 'El club se fundó en 1901 cerca del puerto de Buenos Aires, y el nombre quedó en inglés desde entonces.' },
+      { id: 'q_6d06ff', q: '¿Quién era el técnico de River Plate cuando ganó la Copa Libertadores de 1996?', o: ['Ramón Díaz', 'Daniel Passarella', 'Américo Gallego', 'Matías Almeyda'], a: 0, hint: 'Exdelantero de River, asumió en 1995 y también ganó la Supercopa Sudamericana de 1997.' },
       { id: 'q_95f56c', q: '¿A qué enganche de River Plate le decían “El Burrito”?', o: ['Pablo Aimar', "Andrés D'Alessandro", 'Ariel Ortega', 'Ignacio Fernández'], a: 2, hint: 'Jugó cuatro etapas distintas en el club y fue parte del equipo que ganó la Libertadores de 1996.' },
       { id: 'q_9bf97c', q: '¿A qué club mexicano le ganó River Plate para quedarse con la Libertadores de 2015?', o: ['Cruz Azul', 'Club América', 'Monterrey', 'Tigres UANL'], a: 3, hint: 'La ida en México terminó 0-0 y River definió la serie en el Monumental.' },
     ],
@@ -1320,7 +1320,7 @@ export const CLUBS_ES = [
           "Fisioterapeuta"
         ],
         "a": 0,
-        "hint": "El 'Cholo' fue un mediocentro tenaz en el equipo de finales de los noventa antes de volver como el entrenador que marcaría a una generación.",
+        "hint": "El 'Cholo' fue un mediocentro tenaz en el equipo del Doblete de 1996 antes de volver como el entrenador que marcaría a una generación.",
         "en": "A combative midfielder who played for them"
       },
       {
@@ -1674,7 +1674,7 @@ export const CLUBS_ES = [
           "El Betis es el orgullo de España"
         ],
         "a": 1,
-        "hint": "'Manque pierda' es andaluz por 'aunque pierda': un lema que celebra la lealtad incondicional.",
+        "hint": "'Manque' es una forma arcaica de 'aunque', así que el cántico significa 'aunque pierda': un lema que celebra la lealtad incondicional.",
         "en": "Long live Betis even when they lose"
       },
       {
@@ -1811,16 +1811,16 @@ export const CLUBS_ES = [
       },
       {
         "id": "q_39acdb",
-        "q": "Al Real Betis se le asocia tradicionalmente con las raíces obreras de ¿qué barrio de Sevilla?",
+        "q": "¿Quién es el máximo goleador histórico del Real Betis?",
         "o": [
-          "Santa Cruz",
-          "El Arenal",
-          "Triana",
-          "Nervión"
+          "Poli Rincón",
+          "Alfonso Pérez",
+          "Jorge Molina",
+          "Rubén Castro"
         ],
-        "a": 2,
-        "hint": "El Betis tiene apoyo histórico en zonas obreras de Sevilla como Triana.",
-        "en": "Triana"
+        "a": 3,
+        "hint": "Rubén Castro llegó al Betis en 2010 y se marchó en 2018 como máximo goleador de la historia del club, con casi 150 goles, tras ayudar al equipo a ascender dos veces a Primera División.",
+        "en": "Rubén Castro"
       },
       {
         "id": "q_c706d3",
@@ -2699,7 +2699,7 @@ export const CLUBS_ES = [
           "Newcastle United"
         ],
         "a": 1,
-        "hint": "Aldridge pasó del Liverpool a la Real Sociedad el 14 de septiembre de 1989 por unos 1,25 millones de libras, y se convirtió en el primer jugador no vasco fichado por el club en más de cuatro décadas. Había llegado al Liverpool desde el Oxford United en enero de 1987, y por eso el Oxford es una respuesta errónea tan tentadora.",
+        "hint": "Aldridge pasó del Liverpool a la Real Sociedad en septiembre de 1989 por cerca de un millón de libras, y se convirtió en el primer jugador no vasco fichado por el club en varias décadas. Había llegado al Liverpool desde el Oxford United en enero de 1987, y por eso el Oxford es una respuesta errónea tan tentadora.",
         "en": "Liverpool"
       },
       {
@@ -2712,7 +2712,7 @@ export const CLUBS_ES = [
           "Sevilla"
         ],
         "a": 1,
-        "hint": "La Real Sociedad ganó 1-0 al Athletic Club en la primera final de Copa del Rey entre dos equipos vascos desde 1927, disputada a puerta cerrada por la pandemia.",
+        "hint": "La Real Sociedad ganó 1-0 al Athletic Club con un penalti de Mikel Oyarzabal, en el primer derbi vasco en una final de Copa del Rey, disputada a puerta cerrada por la pandemia.",
         "en": "Athletic Club"
       },
       {
@@ -2927,7 +2927,7 @@ export const CLUBS_ES = [
       },
       {
         "id": "q_55cdb2",
-        "q": "La Copa del Rey levantada en La Cartuja fue el primer título importante de la Real Sociedad desde... ¿qué año?",
+        "q": "La Copa del Rey levantada en La Cartuja en abril de 2021 fue el primer título importante de la Real Sociedad desde... ¿qué año?",
         "o": [
           "1987",
           "1982",
