@@ -63,7 +63,7 @@ const GRAIN = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://
 // badges out: the link sticker does that job.
 const badge = (f) => `data:${f.endsWith('svg') ? 'image/svg+xml' : 'image/png'};base64,${b64(`public/badges/${f}`)}`;
 const BADGES = `<div class="badges"><img src="${badge('app-store.svg')}" alt="Download on the App Store"><img src="${badge('google-play.png')}" alt="Get it on Google Play"></div>`;
-const mark = (line, s) => `<div class="mark"><img src="${icon}" alt=""><div><b>Ball IQ: Football Quiz</b><span>${line}</span>${s.band ? '' : BADGES}</div></div>`;
+const mark = (line, s) => `<div class="mark"><img src="${icon}" alt=""><div><b>Ball IQ: Football Quiz</b><span>${line}</span><small class="srch">Search <strong>Ball IQ</strong></small>${s.band ? '' : BADGES}</div></div>`;
 
 const page = (s, m) => {
   const short = s.h < 1500;
@@ -113,6 +113,8 @@ const page = (s, m) => {
   .mark>img{width:${112 * s.k}px;height:${112 * s.k}px;border-radius:${25 * s.k}px;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
   .mark b{display:block;font-size:${44 * s.k}px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
   .mark span{display:block;margin-top:${4 * s.k}px;font-size:${27 * s.k}px;font-weight:600;color:rgba(255,255,255,.78);letter-spacing:-.005em}
+  .mark .srch{display:block;margin-top:${3 * s.k}px;font-size:${23 * s.k}px;font-weight:600;color:rgba(255,255,255,.6);letter-spacing:-.005em}
+  .mark .srch strong{font-weight:800;color:rgba(255,255,255,.9)}
   .badges{display:flex;gap:${14 * s.k}px;margin-top:${12 * s.k}px}
   .badges img{display:block;height:${58 * s.k}px;width:auto}
   ${m.css(s)}
@@ -162,7 +164,7 @@ const footle = {
     .hint{margin-top:${18 * s.k}px;padding:${10 * s.k}px ${26 * s.k}px;border-radius:999px;font-size:${32 * s.k}px;font-weight:800;letter-spacing:-.01em;
       color:#8AE042;background:rgba(88,204,2,.14);box-shadow:inset 0 0 0 ${2 * s.k}px rgba(138,224,66,.45);text-shadow:0 0 ${18 * s.k}px rgba(88,204,2,.4)}
     .hint + .card{margin-top:${26 * s.k}px}
-    ${tt ? '.safe{padding-top:12px}.mark{margin-top:64px}' /* round 5: TikTok, lift the top block so the board clears the footer */ : ''}
+    ${tt ? '.safe{padding-top:8px}.mark{margin-top:60px}.hint{margin-top:10px}.hint + .card{margin-top:16px}' /* rounds 5-6: TikTok, lift the top block so the board clears the footer (search line included) */ : ''}
     .grid{display:grid;grid-template-columns:repeat(${FT_COLS},${t}px);grid-auto-rows:${t}px;gap:${8 * s.k}px;justify-content:center}
     .tl{display:grid;place-items:center;border-radius:${10 * s.k}px;background:#1B1E27;border:${3 * s.k}px solid #2A2E3A;
       font-size:${t * 0.5}px;font-style:normal;font-weight:800;letter-spacing:-.01em;color:#fff}
@@ -206,7 +208,7 @@ const TR_LOCKED = 3;
 const TR_LOAN = 3; // round 4: rung 3 is a loan; the tag only, the rung stays blank
 const trail = {
   name: 'trail', accent: '#7CC3F0', rgb: '78,168,222',
-  head: ['Two clubs.', 'Name him.'], line: 'Transfer Trail. A new career every day.',
+  head: ['Two clubs.', 'Name him.'], line: 'Transfer Trail. A different career every day.',
   css: (s) => `
     .tr{display:flex;flex-direction:column;gap:${16 * s.k}px}
     .rg{position:relative;display:flex;align-items:center;gap:${24 * s.k}px;height:${96 * s.k}px;padding:0 ${30 * s.k}px;border-radius:${24 * s.k}px;background:#13151C;border:1px solid rgba(255,255,255,.06)}
@@ -280,7 +282,7 @@ const d7a = {
     <div class="qc"><div class="card-h">A Ball IQ question</div><p>${D7_Q}</p></div>
     <div class="sticker"></div>
     <div class="band"></div>
-    ${mark('Daily 7. Seven new questions every day.', s)}`,
+    ${mark('Daily 7. Seven questions every day.', s)}`,
 };
 
 const MODES = [footle, trail, mystery];

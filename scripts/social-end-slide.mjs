@@ -211,11 +211,15 @@ const storyCss = (s) => `
   .band{flex:none;width:100%;height:260px}
   .lockup{margin-top:auto}
   .lockup span{font-size:${27 * s.k}px;color:rgba(255,255,255,.78)}
+  .lockup .srch{display:block;margin-top:${3 * s.k}px;font-size:${23 * s.k}px;font-weight:600;color:rgba(255,255,255,.6);letter-spacing:-.005em}
+  .lockup .srch strong{font-weight:800;color:rgba(255,255,255,.9)}
 `;
 // Round 3: the same footer as every other file, the full name with the
 // mode's line under it; no badges on a Story (the link sticker does that).
 const storyTail = `<div class="band"></div>
-  ${lockup.replace(/<span>.*<\/span>/, '<span>Top 10. A new list every day.</span>')}`;
+  ${lockup.replace(/<span>.*<\/span>/, '<span>Top 10. Name all ten.</span><small class="srch">Search <strong>Ball IQ</strong></small>')}`;
+// Round 6: the line says what the mode is, not "a new list every day" (the
+// Top 10 log ends 31 Jan), and the search line is back as the real path in.
 const EXTRA = [['top10-laliga', STORY, (s) => night(s, { story: true })]];
 
 const browser = await chromium.launch();
