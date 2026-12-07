@@ -1296,4 +1296,6 @@ export const STEP7_EN = {
   'se.callback': 'Couldn’t finish signing in. Try again in a moment.',
   'se.photo': 'Couldn’t use that photo. Try another one.',
   'se.offline': 'Couldn’t reach Ball IQ. Check your connection and try again.',
+  // The reminder ask from a streak of 2 (7 Dec 2026), on the finish panel's quiet line.
+  'dd.remindDay': 'Day {n}. A nudge at {h}?',
 };

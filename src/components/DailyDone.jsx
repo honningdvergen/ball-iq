@@ -143,18 +143,38 @@ export function noteOfferDay(seen, storage, today = localDay()) {
 export function asksInWords(seen, today = localDay()) {
   return seen.n < REMIND_ASK_DAYS || (seen.n === REMIND_ASK_DAYS && seen.day === today);
 }
+// THE ASK WAITS FOR DAY TWO (7 Dec 2026, Alex: "the reminder second day let
+// us do it"). In words it was offered from a player's very first finished
+// daily: 951 offers in the fortnight to 6 Dec, 15 taps, 10 phones said yes.
+// Now the first result stays clean, and the ask comes on the day the streak
+// reaches 2, as one sentence about the streak just made ("Day 2. A nudge at
+// 19:00?"). The five offer days still count from the first offer, which is
+// now that day. A player below 2 inside those five days is not asked at all,
+// in words or with the bell; once the five are spent the bell line is back
+// for everyone with the reminder off, whatever the streak (as before).
+export const REMIND_FROM_STREAK = 2;
+// Which ask the finish panel draws: 'words' (the sentence and its pill),
+// 'bell' (the quiet line with the bell, after the five days) or 'none'. Both
+// layouts read it, so the desktop panel keeps the same day-one silence.
+export function remindAsk({ remind, isArchive = false, streak = 0, seen, today = localDay() }) {
+  if (!remind || remind.state !== "off" || isArchive) return "none";
+  if (asksInWords(seen, today)) return streak >= REMIND_FROM_STREAK ? "words" : "none";
+  return "bell";
+}
 // The labelled button was shown: count the day, and say so once per result.
 // Keyed like dd-shown (game and edition), so an app left open overnight still
 // counts tomorrow's offer.
-export function noteOfferShown({ seen, game, edition, track, storage, today = localDay() }) {
+export function noteOfferShown({ seen, game, edition, track, streak, storage, today = localDay() }) {
   noteOfferDay(seen, storage, today);
   const claim = `${game}:${edition}`;
   if (offerClaims.has(claim)) return false;
   offerClaims.add(claim);
-  // Counted by name, with nothing attached: phones send the event name only,
-  // so "offered in words" has to be its own event to be readable against
-  // dd-remind (the tap).
-  track?.("dd-remind-offer");
+  // Counted by name: phones send the event name only (lib/funnel.js), so
+  // "offered in words" has to be its own event to be readable against
+  // dd-remind (the tap). The streak it was offered on rides along for the web
+  // rows (7 Dec 2026); a phone drops it, and there every offer from this build
+  // on is a streak of 2 or more by construction.
+  track?.("dd-remind-offer", Number.isInteger(streak) ? { streak } : undefined);
   return true;
 }
 // "Make it a league?" was seen: once per result, the same double-mount guard.
@@ -244,12 +264,15 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
   // finishes it is a labelled button under the streak it protects. After that
   // it steps back to the bell: someone who has seen the offer on five different
   // days and passed has answered, and the panel goes quiet for them again.
+  // Since 7 Dec 2026 the words wait for a streak of 2 (remindAsk, above).
   const [offerDays] = useState(() => readOfferDays());
-  const canRemind = !!remind && remind.state === "off" && !isArchive;
-  const askInWords = canRemind && asksInWords(offerDays);
+  const streakCount = streak?.count || 0;
+  const ask = remindAsk({ remind, isArchive, streak: streakCount, seen: offerDays });
+  const askInWords = ask === "words";
+  const askBell = ask === "bell";
   useEffect(() => {
-    if (askInWords) noteOfferShown({ seen: offerDays, game, edition, track });
-  }, [askInWords, offerDays, game, edition, track]);
+    if (askInWords) noteOfferShown({ seen: offerDays, game, edition, track, streak: streakCount });
+  }, [askInWords, offerDays, game, edition, track, streakCount]);
 
   // CAREFUL — 30s, NOT 1s. `now` feeds exactly one thing — `ko`, via formatCountdown,
   // which has MINUTE granularity ("2h 46m") and never prints seconds. At 1s
@@ -681,13 +704,15 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
               says what the tap does. Still a labelled control, which is what
               the words were brought back for (the unlabelled bell was tapped
               once in 1,263 finishes); the same handler, the same two events. */}
+          {/* Day two and on (7 Dec 2026): the sentence names the streak the
+              header's chip shows ("Day 2"), and the pill is the same tap. */}
           {askInWords && (
             <div className="dd-line is-ask">
-              <span>{t("dd.remindBtn", { h: reminderHourLabel() })}</span>
+              <span>{rich(t("dd.remindDay"), { n: <span className="dd-num">{streakCount}</span>, h: <span className="dd-num">{reminderHourLabel()}</span> })}</span>
               <button type="button" className="dd-pill" disabled={busy} onClick={doRemind} aria-label={t("dd.remindAria", { h: reminderHourLabel() })} title={t("dd.remindTitle")}>{t("dd.remindOn")}</button>
             </div>
           )}
-          {canRemind && !askInWords && (
+          {askBell && (
             <div className="dd-line">
               <span>{t("dd.remindBtn", { h: reminderHourLabel() })}</span>
               <button type="button" className="dd-bell" disabled={busy} onClick={doRemind} aria-label={t("dd.remindAria", { h: reminderHourLabel() })} title={t("dd.remindTitle")}>
@@ -758,7 +783,7 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
             was a third line under the streak ("Remind me at 19:00"), which made
             the block three lines tall on every finish. The bell keeps it on the
             streak it protects; once set it becomes the hour pill below. */}
-        {canRemind && !askInWords && (
+        {askBell && (
           <button type="button" className="dd-bell" disabled={busy} onClick={doRemind} aria-label={t("dd.remindAria", { h: reminderHourLabel() })} title={t("dd.remindTitle")}>
             <Bell size={17} strokeWidth={2.2} aria-hidden="true" />
           </button>

@@ -5,7 +5,7 @@
 // project_quiz_sites_field_study). The three things that separated a website
 // from an app screen in that study, and the blocks that carry them here:
 //   1. It says what day it is            → the date line, edition numbers, a
-//                                          countdown, "N of 4 played today".
+//                                          countdown, "N of 5 played today" (4 on a day with no Top 10).
 //   2. Everything is on the page, linked → today's four as cards, every mode
 //                                          as a card, every club and league
 //                                          and list as a link, a sitemap footer.
@@ -42,6 +42,7 @@ import { MODE_ACCENT } from '../lib/accents.js';
 import { FP_NUMBER } from './footlePractice.js';
 import { keyForDate, dateToYMD, msToNextLocalMidnight, formatCountdown } from '../lib/date.js';
 import { marketingEvent } from '../lib/marketingEvent.js';
+import { untaggedInAppLanding } from '../lib/inAppBrowser.js';
 import FootleBand from './FootleBand.jsx';
 import { StoreBadge, detectStore } from '../components/StoreBadge.jsx';
 // "Jonas played your Footle": the reply to a challenge this browser sent
@@ -89,8 +90,7 @@ const TOP10_HREF = '/top10';
 // Every mode as a card. `line` is one line, never a sentence about us.
 // Mystery Player is a daily every day, as it is in the app (five dailies since
 // 1 Dec 2026), so it keeps the Daily tag even on a Top 10 day. The Today strip
-// below still shows four cards (Top 10 on a day it has a list); a fifth card
-// there is a layout change for Alex to see first.
+// below shows it every day too: five cards on a day Top 10 has a list.
 // ⚠️ EVERY card's line is 24 characters at most ("Guess the surname in six" is
 // the measure), the Games grid included. A longer one wraps on a phone and at
 // tablet widths, and the card that wraps is the odd one out: "Seven questions,
@@ -227,7 +227,14 @@ export default function FrontDoor() {
   const countdown = useCountdown();
   const [allClubs, setAllClubs] = useState(false);
 
-  useEffect(() => { marketingEvent('fd-view'); }, []);
+  useEffect(() => {
+    marketingEvent('fd-view');
+    // A bare balliq.app tap from a bio: count it under the app it came from.
+    try {
+      const app = untaggedInAppLanding({ ua: navigator.userAgent, search: location.search, session: sessionStorage });
+      if (app) marketingEvent('utm-landing', { utm_source: app, via: 'inapp', path: '/' });
+    } catch { /* measurement never breaks the page */ }
+  }, []);
 
   const dailies = [
     { k: 'footle', n: 'Footle', no: getFootleNumber(today), line: 'Guess the surname in six', st: state.footle, done: state.footle === 'done', doneText: state.footleWon ? 'Solved' : 'Missed it', lost: state.footle === 'done' && !state.footleWon, href: '/football-wordle/' },
@@ -235,7 +242,11 @@ export default function FrontDoor() {
     { k: 'trail', n: 'Transfer Trail', no: getTrailNumber(today), line: 'Whose career is this?', st: state.trail, done: state.trail === 'done', doneText: state.trailWon ? 'Solved' : 'Missed it', lost: state.trail === 'done' && !state.trailWon, href: '/transfer-trail/' },
     ...(top10Live
       ? [{ k: 'top10', n: 'Top 10', no: getTop10Number(today), line: 'Name all ten on the list', st: state.top10, done: state.top10 === 'done', doneText: state.top10Score != null ? `${state.top10Score} of 10` : 'Played', lost: state.top10Score === 0, href: TOP10_HREF }]
-      : MYSTERY_ENABLED ? [{ k: 'mystery', n: 'Mystery Player', no: mysteryNumber(today), line: 'Guess who from the clues', st: state.mystery, done: state.mystery === 'done', doneText: 'Solved', href: '/mystery-player/' }] : []),
+      : []),
+    // Mystery Player is a daily every day, as in the app, so it is a card every
+    // day too: five on a Top 10 day (Alex, 7 Dec 2026, from his phone: "I was
+    // expecting to see at least 5"), four on a day with no list.
+    ...(MYSTERY_ENABLED ? [{ k: 'mystery', n: 'Mystery Player', no: mysteryNumber(today), line: 'Guess who from the clues', st: state.mystery, done: state.mystery === 'done', doneText: 'Solved', href: '/mystery-player/' }] : []),
   ];
   const playedCount = dailies.filter((d) => d.done).length;
   const heroStore = detectStore(); // 'ios' | 'android' | null (a computer)

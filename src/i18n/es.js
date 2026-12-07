@@ -2465,4 +2465,6 @@ export default {
   'se.callback': 'No se ha podido terminar de iniciar sesión. Vuelve a probar en un momento.',
   'se.photo': 'No se ha podido usar esa foto. Prueba con otra.',
   'se.offline': 'No se ha podido conectar con Ball IQ. Revisa tu conexión y vuelve a intentarlo.',
+  // La frase del recordatorio desde una racha de 2 (7 Dec 2026), antes de la píldora "Activar". Not yet read by a native reviewer.
+  'dd.remindDay': 'Día {n}. ¿Aviso a las {h}?',
 };

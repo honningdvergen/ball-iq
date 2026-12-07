@@ -262,8 +262,11 @@ describe('the finish panel in the "one" layout', () => {
     // 25 Nov 2026: the ask in words is a quiet line, the save line's twin (the words at the left, a
     // small filled pill at the right), not the wide yellow bar it was for four days. It is still a
     // labelled control with the same handler: the pill says what the tap does.
-    const first = render(await load(), { remind: { state: 'off', onRemind() {} } });
-    expect(first).toMatch(/<\/div><\/div><div class="dd-g"[^>]*><div class="dd-line is-ask"><span>Remind me each day at [^<]+<\/span><button type="button" class="dd-pill" aria-label="Turn on a daily reminder at [^"]+" title="One nudge a day, only if you haven&#x27;t played\. Off any time\.">Turn on<\/button><\/div>/);
+    // 7 Dec 2026: the words wait for a streak of 2, and are one sentence about it ("Day 2. A nudge at
+    // 19:00?", the numbers in tabular figures). A first result (streak 1) has no reminder line at all.
+    expect(render(await load(), { remind: { state: 'off', onRemind() {} } })).not.toMatch(/dd-bell|dd-remind|is-ask|dd-pill/);
+    const first = render(await load(), { remind: { state: 'off', onRemind() {} }, streak: { count: 2, label: 'daily streak', keepsOnLoss: true } });
+    expect(first).toMatch(/<\/div><\/div><div class="dd-g"[^>]*><div class="dd-line is-ask"><span>Day <span class="dd-num">2<\/span>\. A nudge at <span class="dd-num">\d{1,2}:\d{2}<\/span>\?<\/span><button type="button" class="dd-pill" aria-label="Turn on a daily reminder at [^"]+" title="One nudge a day, only if you haven&#x27;t played\. Off any time\.">Turn on<\/button><\/div>/);
     expect(first).not.toContain('class="dd-bell"');
     expect(first).not.toContain('class="dd-remind"');
     {
@@ -276,7 +279,7 @@ describe('the finish panel in the "one" layout', () => {
       const src = read('src/components/DailyDone.jsx');
       expect(src).toContain('<button type="button" className="dd-pill" disabled={busy} onClick={doRemind} aria-label={t("dd.remindAria", { h: reminderHourLabel() })} title={t("dd.remindTitle")}>{t("dd.remindOn")}</button>');
       expect(src).toContain('setBusy(true); track?.("dd-remind", { game });');
-      expect(src).toContain('if (askInWords) noteOfferShown({ seen: offerDays, game, edition, track });');
+      expect(src).toContain('if (askInWords) noteOfferShown({ seen: offerDays, game, edition, track, streak: streakCount });');
       expect(en['dd.remindOn']).toBe('Turn on');
       expect(es['dd.remindOn']).toBe('Activar');
     }
