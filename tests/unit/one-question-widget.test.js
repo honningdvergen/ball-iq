@@ -29,7 +29,8 @@ describe('one question widget on the static site', () => {
     expect(GEN).toContain('renderQuizSet(taster, { name: cfg.h1');
   });
   it('the English pages that had the taster now render the .bq widget', () => {
-    expect(GEN).toContain("renderQuizSet(tasterRows, { name: 'this list'");
-    expect(GEN).toContain("renderQuizSet(tasterRows, { name: 'football'");
+    // INTENDED CHANGE (4 Dec 2026): named 'football', not 'this list', which
+    // printed "Your this list IQ" on the result card (r14-quiz-sample-name).
+    expect(GEN.split("renderQuizSet(tasterRows, { name: 'football'").length - 1).toBe(2);
   });
 });
