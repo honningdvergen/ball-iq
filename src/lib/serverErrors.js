@@ -62,6 +62,8 @@ export function serverErrorKey(place, err) {
   if (place === 'password') {
     // gotrue: the new password is the one already set.
     if (code === 'same_password' || /should be different from the old/i.test(raw)) return 'se.samePw';
+    // On the leaked-password list: "try again in a moment" could never work.
+    if (code === 'weak_password' || /password is known to be weak|weak password/i.test(raw)) return 'au.err.weakPw';
   }
   if (isNetworkError(err)) return 'se.offline';
   return FALLBACK[place] || 'se.join';

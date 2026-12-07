@@ -1298,4 +1298,6 @@ export const STEP7_EN = {
   'se.offline': 'Couldn’t reach Ball IQ. Check your connection and try again.',
   // The reminder ask from a streak of 2 (7 Dec 2026), on the finish panel's quiet line.
   'dd.remindDay': 'Day {n}. A nudge at {h}?',
+  // A password on the leaked-password list (8 Dec 2026).
+  'au.err.weakPw': 'That password is too easy to guess. Pick a longer one that isn’t a common password.',
 };

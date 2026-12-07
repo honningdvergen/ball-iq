@@ -16,6 +16,7 @@ export const ERROR_FIELD = Object.freeze({
   'au.userBad': 'username',
   'au.userTaken': 'username',
   'au.pwShort': 'password',
+  'au.err.weakPw': 'password',
   'au.err.creds': 'password',
   'au.ageReq': 'age',
   'au.emailFirst': 'email',
@@ -38,6 +39,11 @@ export function authErrorKey(error) {
   if (code === 'email_not_confirmed' || /email not confirmed/i.test(raw)) return 'au.err.confirm';
   if (code === 'over_email_send_rate_limit' || code === 'over_request_rate_limit' || /rate limit/i.test(raw)) return 'au.err.rate';
   if (code === 'user_not_found' || /user not found/i.test(raw)) return 'au.err.noUser';
+  // A password on the leaked-password list (8 Dec 2026). gotrue answers 422
+  // weak_password; this had no case, so the player read "Couldn't create your
+  // account. Check your details", changed their username three times and left
+  // (Supabase logs, 7 Dec). Fable's bug hunt found it.
+  if (code === 'weak_password' || /password is known to be weak|weak password/i.test(raw)) return 'au.err.weakPw';
   if (code === 'email_address_invalid' || /unable to validate email|email address .*is invalid/i.test(raw)) return 'au.err.email';
   return null;
 }

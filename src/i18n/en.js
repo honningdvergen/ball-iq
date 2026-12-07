@@ -2601,4 +2601,7 @@ export default registerEnglish({
   // It has to fit one line beside the pill at 320 wide (about 176px): measured to fit up to a 2-digit streak.
   // Printed by DailyDone.jsx.
   'dd.remindDay': 'Day {n}. A nudge at {h}?',
+  // A password on Supabase's leaked-password list (8 Dec 2026): under the password field at sign-up, and
+  // in the reset-password overlay. Printed by Login.jsx and App.jsx through signinErrors/serverErrors.
+  'au.err.weakPw': 'That password is too easy to guess. Pick a longer one that isn’t a common password.',
 });

@@ -1665,6 +1665,7 @@ export default {
   'au.err.creds': 'Ese correo y esa contraseña no coinciden. Revisa la contraseña o toca «¿La has olvidado?» para restablecerla.', // Reworded 3 Dec 2026, not yet read by a native reviewer.
   'au.err.confirm': 'Ya casi está: primero confirma tu correo. Mira en tu bandeja de entrada (y en spam) el enlace que te hemos enviado.',
   'au.err.rate': 'Demasiados intentos ahora mismo. Espera un minuto y vuelve a probar.', // Reworded 3 Dec 2026, not yet read by a native reviewer.
+  'au.err.weakPw': 'Esa contraseña es demasiado fácil de adivinar. Elige una más larga que no sea una contraseña común.', // 8 Dec 2026, not yet read by a native reviewer.
   'au.err.noUser': 'No encontramos ninguna cuenta con ese correo. ¿Te registras?',
   'au.p.online': 'Regístrate para jugar online',
   'au.p.online.s': 'Crea una cuenta gratis para retar a tus colegas en 1 contra 1 en directo, y conserva tus estadísticas y tu racha.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)

@@ -630,6 +630,7 @@ export default {
   'se.lobby': 'Something went wrong at our end. Try again in a moment.',
   'se.password': 'Couldn’t update the password. Try again in a moment.',
   'se.samePw': 'That’s already your password. Pick a new one.',
+  'au.err.weakPw': 'That password is too easy to guess. Pick a longer one that isn’t a common password.',
   'se.signin': 'Couldn’t open the sign-in page. Try again in a moment.',
   'se.callback': 'Couldn’t finish signing in. Try again in a moment.',
   'se.photo': 'Couldn’t use that photo. Try another one.',

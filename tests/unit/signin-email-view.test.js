@@ -14,7 +14,7 @@ describe('which field an error is about', () => {
   it('names the fields the brief names, and only those', () => {
     expect(ERROR_FIELD).toEqual({
       'au.userShort': 'username', 'au.userBad': 'username', 'au.userTaken': 'username',
-      'au.pwShort': 'password', 'au.err.creds': 'password',
+      'au.pwShort': 'password', 'au.err.creds': 'password', 'au.err.weakPw': 'password',
       'au.ageReq': 'age',
       'au.emailFirst': 'email', 'au.err.email': 'email',
     });
@@ -38,6 +38,9 @@ describe('what gotrue says, as a key', () => {
   it('maps the known codes and messages', () => {
     expect(authErrorKey({ code: 'invalid_credentials', message: 'Invalid login credentials' })).toBe('au.err.creds');
     expect(authErrorKey({ message: 'Invalid login credentials' })).toBe('au.err.creds');
+    // 8 Dec 2026: a leaked password read as "check your details" and the player left.
+    expect(authErrorKey({ code: 'weak_password', message: 'Password is known to be weak and easy to guess, please choose a different one.' })).toBe('au.err.weakPw');
+    expect(authErrorKey({ message: 'Password is known to be weak and easy to guess, please choose a different one.' })).toBe('au.err.weakPw');
     expect(authErrorKey({ code: 'email_not_confirmed' })).toBe('au.err.confirm');
     expect(authErrorKey({ code: 'over_email_send_rate_limit', message: 'email rate limit exceeded' })).toBe('au.err.rate');
     expect(authErrorKey({ code: 'over_request_rate_limit' })).toBe('au.err.rate');
