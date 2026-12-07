@@ -164,6 +164,15 @@ export async function flushScoreOutbox(userId) {
     }
   }
   const untouched = fresh.slice(i);   // never attempted; try again next flush
-  writeOutbox([...kept, ...untouched]);
+  // ⚠️ READ AGAIN BEFORE WRITING (review of 7 Dec 2026). saveScore queues a row
+  // BEFORE it sends, so a game that ends while this flush waits on a slow
+  // insert adds its row to the outbox behind our back. Writing back only the
+  // copy read at the start would erase that row, and if its own send then
+  // fails the score is gone. So anything queued since the first read stays.
+  // A row saveScore has meanwhile sent and dropped may come back through
+  // `kept` or `untouched`; the next send gets 23505 and drops it.
+  const seen = new Set(all.map((r) => r && r.id));
+  const since = readOutbox().filter((r) => r && !seen.has(r.id));
+  writeOutbox([...kept, ...untouched, ...since]);
   return { sent, dropped: stale.length, kept: kept.length + untouched.length };
 }

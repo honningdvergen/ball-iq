@@ -52,3 +52,25 @@ describe('a score is in the outbox while its upload is out', () => {
     expect(readOutbox()).toHaveLength(1);
   });
 });
+
+describe('a game that ends while a flush waits keeps its score (review, 7 Dec)', () => {
+  it('the row queued mid-flush survives the flush writing back, and a failed send leaves it queued', async () => {
+    // Old row A is already queued from an earlier game.
+    insertMock.mockRejectedValueOnce(new Error('offline'));
+    await saveScore(USER, { id: 'row-a', mode: 'classic', score: 1 });
+    expect(readOutbox().map((r) => r.id)).toEqual(['row-a']);
+    // The flush starts and hangs on A.
+    let landA;
+    insertMock.mockReturnValueOnce(new Promise((r) => { landA = r; }));
+    const flushing = flushScoreOutbox(USER);
+    await Promise.resolve();
+    // Game B ends meanwhile; its own send fails.
+    insertMock.mockRejectedValueOnce(new Error('offline'));
+    const b = await saveScore(USER, { id: 'row-b', mode: 'classic', score: 2 });
+    expect(b.queued).toBe(true);
+    // A lands; the flush writes the outbox back.
+    landA({ error: null });
+    await flushing;
+    expect(readOutbox().map((r) => r.id)).toEqual(['row-b']);
+  });
+});
