@@ -147,7 +147,7 @@ const flashes = (s) => {
 };
 const GRAIN = `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>`)}")`;
 const badge = (f) => `data:${f.endsWith('svg') ? 'image/svg+xml' : 'image/png'};base64,${readFileSync(join(ROOT, 'public/badges', f)).toString('base64')}`;
-const night = (s, { badges = false } = {}) => base(s, BG, `
+const night = (s, { badges = false, story = false } = {}) => base(s, BG, `
   body{background:
     radial-gradient(55% 30% at 50% 30%, rgba(88,204,2,.16), transparent 70%),
     linear-gradient(180deg, #05060A 0%, #0B0C10 46%, #08130B 100%)}
@@ -171,7 +171,7 @@ const night = (s, { badges = false } = {}) => base(s, BG, `
       repeating-linear-gradient(90deg, rgba(255,255,255,.055) 0 ${90 * s.k}px, transparent ${90 * s.k}px ${180 * s.k}px),
       radial-gradient(60% 80% at 50% 30%, rgba(255,255,230,.10), transparent 70%),
       linear-gradient(180deg, ${PITCH_DARK}, ${PITCH})}
-  .pitch .cc{position:absolute;left:${s.h < 1500 ? 50 : ((460 + 0.3 * 1080) / (1.6 * 1080)) * 100}%;top:${s.h < 1500 ? 96 : 62}%;width:${640 * s.k}px;height:${640 * s.k}px;margin:-${320 * s.k}px 0 0 -${320 * s.k}px;border-radius:50%;border:${7 * s.k}px solid rgba(255,255,255,.30)}
+  .pitch .cc{position:absolute;left:${s.h < 1500 || story ? 50 : ((460 + 0.3 * 1080) / (1.6 * 1080)) * 100}%;top:${s.h < 1500 ? 96 : 62}%;width:${640 * s.k}px;height:${640 * s.k}px;margin:-${320 * s.k}px 0 0 -${320 * s.k}px;border-radius:50%;border:${7 * s.k}px solid rgba(255,255,255,.30)}
   .pitch .hl{position:absolute;left:0;right:0;top:${s.h < 1500 ? 96 : 62}%;height:${7 * s.k}px;margin-top:-${3.5 * s.k}px;background:rgba(255,255,255,.30)}
   .grain{position:absolute;inset:0;background:${GRAIN};opacity:.07;mix-blend-mode:overlay}
   .big{background:linear-gradient(180deg,#fff 30%, #DFFFC4);-webkit-background-clip:text;background-clip:text;color:transparent;
@@ -185,22 +185,46 @@ const night = (s, { badges = false } = {}) => base(s, BG, `
   ${headCss(s, 280)}${boardCss(s, 'linear-gradient(180deg,#191C25,#0E1016)')}
   /* Instagram: no dead band above the call, and the grass drops below the name. */
   ${s.h < 1500 ? `.be{margin-top:${25 * s.k}px}.pitch{bottom:-${170 * s.k}px}` : ''}
+  ${story ? storyCss(s) : ''}
 `) + `<div class="crowd">${flashes(s)}</div>${lampBank('l')}${lampBank('r')}
   <div class="bw"><div class="beam l"></div><div class="beam r"></div></div>
   <div class="pitch"><div class="hl"></div><div class="cc"></div></div><div class="grain"></div>
   <div class="safe">
   ${headHtml}
   ${boardHtml}
-  ${badges ? tail.replace(lockup, lockupBadges) : tail}
+  ${story ? storyTail : badges ? tail.replace(lockup, lockupBadges) : tail}
 </div></body></html>`;
 const lockupBadges = `<div class="lockup"><img src="${icon}" alt=""><div><b>Ball IQ: Football Quiz</b><div class="badges"><img src="${badge('app-store.svg')}" alt="Download on the App Store"><img src="${badge('google-play.png')}" alt="Get it on Google Play"></div></div></div>`;
 
 const DIRECTIONS = { 'e-night': night, 'e-night-badges': (s) => night(s, { badges: true }) };
 
+// Instagram Story of the frozen A (Chief marketer, 7 Dec 2026): the same
+// head and board, then an empty band of 260 px for the link sticker the
+// poster adds, then the small mark. The top 250 px and bottom 340 px carry
+// no text. No "Be in the" line, no URL. Rendered only at this one size.
+const STORY = { w: 1080, h: 1920, safe: [0, 250, 1080, 1330], pad: 0, k: 0.92 };
+const storyCss = (s) => `
+  .safe{padding:0 ${90}px}
+  .head{margin-top:auto}
+  .big{font-size:${230 * s.k}px}
+  .card{margin-top:${36 * s.k}px}
+  .band{flex:none;width:100%;height:260px}
+  .mark{position:relative;flex:none;margin-top:auto;display:flex;align-items:center;gap:${20 * s.k}px;text-align:left;text-shadow:0 2px ${14 * s.k}px rgba(0,0,0,.7)}
+  .mark img{width:${76 * s.k}px;height:${76 * s.k}px;border-radius:${17 * s.k}px;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
+  .mark b{display:block;font-size:${30 * s.k}px;font-weight:800;letter-spacing:-.015em;line-height:1.15}
+  .mark span{display:block;margin-top:${4 * s.k}px;font-size:${25 * s.k}px;font-weight:600;color:rgba(255,255,255,.72)}
+  .mark strong{font-weight:800;color:#fff}
+`;
+const storyTail = `<div class="band"></div>
+  <div class="mark"><img src="${icon}" alt=""><div><b>Top 10. A new list every day.</b><span>Search <strong>Ball IQ</strong> · iPhone and Android</span></div></div>`;
+const EXTRA = [['top10-laliga', STORY, (s) => night(s, { story: true })]];
+
 const browser = await chromium.launch();
 const page = await browser.newPage();
-for (const [name, make] of Object.entries(DIRECTIONS)) {
-  for (const [size, s] of Object.entries(SIZES)) {
+const RUNS = [...Object.entries(DIRECTIONS).flatMap(([name, make]) => Object.entries(SIZES).map(([size, s]) => [name, size, s, make])),
+  ...EXTRA.map(([name, s, make]) => [name, `story-${s.w}x${s.h}`, s, make])];
+for (const [name, size, s, make] of RUNS) {
+  {
     await page.setViewportSize({ width: s.w, height: s.h });
     await page.setContent(make(s), { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
