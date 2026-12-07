@@ -324,7 +324,7 @@ export const FUN_FACTS = [
    },
    {
     "id": "q_606b66",
-    "text": "Javi Martínez joined Bayern Munich in a then club-record sale and won the Champions League there in 2013.",
+    "text": "Javi Martínez joined Bayern Munich for a then Bundesliga-record €40m and won the Champions League there in 2013.",
     "cat": "Transfers",
     "club": "Athletic Bilbao"
    },

@@ -1483,7 +1483,7 @@ export const CLUBS_ES = [
       },
       {
         "id": "q_825f86",
-        "q": "En 2000, bajo la polémica presidencia de Jesús Gil, el Atlético sufrió una humillación. ¿Cuál?",
+        "q": "En 2000, en la era de Jesús Gil, el Atlético sufrió una humillación. ¿Cuál?",
         "o": [
           "El descenso a Segunda División",
           "La expulsión de las competiciones europeas",
@@ -1491,7 +1491,7 @@ export const CLUBS_ES = [
           "El cierre del estadio por incidentes de la afición"
         ],
         "a": 0,
-        "hint": "Gil restó importancia al descenso y bautizó lo que vino después como una 'Temporada en el Infierno', pero hicieron falta dos años en la categoría de plata para volver a subir.",
+        "hint": "La propia publicidad del club lo llamó 'un añito en el infierno', pero hicieron falta dos temporadas en la categoría de plata para volver a subir.",
         "en": "Relegation to the Segunda División"
       },
       {
@@ -1718,29 +1718,29 @@ export const CLUBS_ES = [
       },
       {
         "id": "q_5d4580",
-        "q": "El Real Betis Balompié compite en la primera división del fútbol de ¿qué país?",
+        "q": "El Real Betis disputó en 2025 la primera gran final europea de su historia. ¿Qué club le ganó?",
         "o": [
-          "Portugal",
-          "España",
-          "Italia",
-          "México"
+          "Chelsea",
+          "Fiorentina",
+          "Djurgården",
+          "Legia de Varsovia"
         ],
-        "a": 1,
-        "hint": "El Betis es uno de los clubes históricos del fútbol español, con sede en Sevilla.",
-        "en": "Spain"
+        "a": 0,
+        "hint": "El Betis ganaba al descanso en Breslavia, pero el Chelsea marcó cuatro en la segunda parte y ganó la final de la Conference League por 4-1.",
+        "en": "Chelsea"
       },
       {
         "id": "q_50f994",
-        "q": "'Balompié', en el nombre Real Betis Balompié, es una palabra española que designa ¿qué deporte?",
+        "q": "El ídolo bético Joaquín dejó el club en 2006 para fichar por ¿qué equipo español, antes de volver a casa en 2015?",
         "o": [
-          "Baloncesto",
-          "Balonmano",
-          "Fútbol",
-          "Fútbol sala"
+          "Atlético de Madrid",
+          "Villarreal",
+          "Valencia",
+          "Real Madrid"
         ],
         "a": 2,
-        "hint": "'Balompié' (literalmente 'balón-pie') es un término antiguo en español para el fútbol.",
-        "en": "Football"
+        "hint": "Fichó por el Valencia por unos 25 millones de euros en agosto de 2006, después jugó en el Málaga y la Fiorentina, y volvió al Betis en 2015.",
+        "en": "Valencia"
       },
       {
         "id": "q_391de4",
@@ -2870,7 +2870,7 @@ export const CLUBS_ES = [
           "Luis Fernández"
         ],
         "a": 0,
-        "hint": "La falta de Michel Platini se deslizó por debajo del portero de la Real Sociedad y Francia acabó ganando por 2-0. En España el gol se sigue conociendo simplemente como 'el Arconada'.",
+        "hint": "La falta de Michel Platini se deslizó por debajo del portero de la Real Sociedad y Francia acabó ganando por 2-0. Sigue siendo el momento por el que más se recuerda a Arconada.",
         "en": "Michel Platini"
       },
       {
