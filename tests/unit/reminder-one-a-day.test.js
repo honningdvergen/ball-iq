@@ -52,7 +52,11 @@ describe('the phone says its hour again once the token has landed', () => {
   const NOTIF = read('src/lib/notifications.js');
 
   it('push.js resyncs after a successful register, and only then', () => {
-    expect(PUSH).toMatch(/\} else \{[\s\S]{0,400}import\('\.\/notifications\.js'\)\.then\(\(m\) => m\.resyncReminderHour\?\.\(\)\)/);
+    // Inside the branch where the save came back without an error (since
+    // 8 Dec 2026 that branch is `if (!error) {`, before the retry and the
+    // report, so it is the only place the resync can run).
+    expect(PUSH).toMatch(/if \(!error\) \{[\s\S]{0,200}import\('\.\/notifications\.js'\)\.then\(\(m\) => m\.resyncReminderHour\?\.\(\)\)/);
+    expect(PUSH.match(/resyncReminderHour\?\.\(\)/g)).toHaveLength(1);
   });
 
   it('a phone that schedules nothing itself never claims to', () => {
