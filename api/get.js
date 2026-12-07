@@ -88,8 +88,12 @@ export default async function handler(req) {
     // Console's acquisition reports, keyed by utm_source.
     target += '&referrer=' + encodeURIComponent(`utm_source=${src}&utm_medium=social`);
   } else if (src && !isIOS && !isAndroid) {
-    // Web fallback keeps the tag so Clarity sessions can be segmented by it.
-    target += `?src=${src}`;
+    // Web fallback keeps the tag so Clarity sessions can be segmented by it,
+    // and repeats it as utm_source because the web app's first-touch record
+    // (src/lib/firstTouch.js) reads utm_* only. Without it, a desktop tap on a
+    // tagged bio link (balliq.app/get?src=ig-bio) dropped out of the web
+    // channel read (growth sprint, 7 Dec 2026).
+    target += `?src=${src}&utm_source=${src}&utm_medium=social`;
   }
 
   const hit = {
