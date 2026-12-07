@@ -15,17 +15,20 @@ describe('the sign-in path after design batch 4', () => {
     expect(login).toMatch(/let isDupUsername = \/profiles_username_key\|duplicate key\|already \(\?:registered\|taken\)\/i\.test\(raw\)/);
     expect(login).not.toMatch(/already \(\?:registered\|taken\)\|database error saving new user\/i/);
     expect(login).toMatch(/if \(!isDupUsername && \/database error saving new user\/i\.test\(raw\)\)/);
-    expect(login).toMatch(/supabase\.from\('profiles'\)\.select\('id'\)\.eq\('username', username\.trim\(\)\)\.maybeSingle\(\)/);
+    // 8 Dec 2026: asked through username_taken; anon cannot read profiles, so the old direct read
+    // always came back empty for a signed-out visitor.
+    expect(login).toMatch(/isDupUsername = \(await nameTaken\(\)\) === true/);
+    expect(login).not.toMatch(/from\('profiles'\)\.select\('id'\)\.eq\('username'/);
   });
   it('the terms line is 12, the floor', () => {
     expect(login).not.toMatch(/fontSize: 11\.5, lineHeight: 1\.5, color: C\.legal/);
     expect(login).toMatch(/fontSize: 12, lineHeight: 1\.5, color: C\.legal/);
   });
   it('the name is checked BEFORE sign-up (a 500 from gotrue reaches the app as an empty message)', () => {
-    const i = login.indexOf("const { data: taken } = await supabase.from('profiles').select('id').eq('username', username.trim()).maybeSingle()");
+    const i = login.indexOf("if (await nameTaken()) { fail('au.userTaken'); setLoading(false); return }");
     const j = login.indexOf('const { data, error } = await signUp(email, password, username.trim())');
     expect(i).toBeGreaterThan(0); expect(j).toBeGreaterThan(i);
-    expect(login).toContain("if (taken) { fail('au.userTaken'); setLoading(false); return }");
+    expect(login).toContain("supabase.rpc('username_taken', { p_username: username.trim() })");
   });
   it('a field error from a submit focuses that field, caret at the end, every field reachable', async () => {
     const { ERROR_FIELD } = await import('../../src/lib/signinErrors.js');

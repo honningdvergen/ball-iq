@@ -292,12 +292,18 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
         }
         // ASK FIRST (3 Dec 2026). A taken name fails the signup trigger, and gotrue answers that with a
         // 500 that auth-js turns into an empty message, so the error alone cannot say "taken" (the
-        // sign-in builder's finding). Profiles are readable by anyone: a name already there is
-        // "taken" before anything is sent. If the lookup itself fails, sign up and let the server decide.
-        try {
-          const { data: taken } = await supabase.from('profiles').select('id').eq('username', username.trim()).maybeSingle()
-          if (taken) { fail('au.userTaken'); setLoading(false); return }
-        } catch { /* unknown: carry on */ }
+        // sign-in builder's finding). A name already there is "taken" before anything is sent. If the
+        // lookup itself fails, sign up and let the server decide.
+        // ⚠️ THROUGH username_taken, NOT profiles (8 Dec 2026). This used to read profiles directly,
+        // "readable by anyone", but anon holds no grant there: every lookup by a signed-out visitor
+        // came back 401 with `data` null, so a taken name was never caught (Fable's bug hunt).
+        const nameTaken = async () => {
+          try {
+            const { data, error } = await supabase.rpc('username_taken', { p_username: username.trim() })
+            return error ? null : data === true
+          } catch { return null }
+        }
+        if (await nameTaken()) { fail('au.userTaken'); setLoading(false); return }
         const { data, error } = await signUp(email, password, username.trim())
         if (error) {
           // handle_new_user trigger fails signup when username collides with the
@@ -306,12 +312,9 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
           let isDupUsername = /profiles_username_key|duplicate key|already (?:registered|taken)/i.test(raw)
           // gotrue says "Database error saving new user" for ANY failure in the signup trigger, an
           // outage included, so it alone told people their name was taken (3 Dec 2026, design batch
-          // 4). Then ask whether the name really is taken (profiles are readable by anyone).
+          // 4). Then ask whether the name really is taken.
           if (!isDupUsername && /database error saving new user/i.test(raw)) {
-            try {
-              const { data: hit } = await supabase.from('profiles').select('id').eq('username', username.trim()).maybeSingle()
-              isDupUsername = !!hit
-            } catch { /* unknown: the general message below */ }
+            isDupUsername = (await nameTaken()) === true
           }
           if (isDupUsername) fail('au.userTaken')
           else fail(authErrorKey(error) || 'au.createFail')
