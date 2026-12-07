@@ -55,8 +55,9 @@ const appStoreFor = (country) => {
   return `https://apps.apple.com/${APPLE_STOREFRONTS.has(cc) ? cc : 'us'}/app/id${APP_STORE_ID}`;
 };
 // Apple's campaign provider token (App Store Connect > App Analytics >
-// Campaigns). Empty = no campaign parameters on the App Store URL.
-const APPLE_PT = '';
+// Campaigns). Read from a generated campaign link, 7 Dec 2026. Empty = no
+// campaign parameters on the App Store URL.
+const APPLE_PT = '128975980';
 const PLAY_STORE = 'https://play.google.com/store/apps/details?id=app.balliq';
 const WEB_APP = 'https://balliq.app/play';
 
