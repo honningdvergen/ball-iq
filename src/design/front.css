@@ -310,6 +310,13 @@ button.fd-signin{border:0;background:none;font-family:inherit;cursor:pointer;-we
   .fd-date{padding-top:14px}
   .fd-today,.fd-games,.fd-lists,.fd-faq{grid-template-columns:1fr}
   .fd-clubs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  /* Two columns leave a name 109px at 320, so "Manchester United" and four
+     more of the 16 were cut with an ellipsis (4 Dec 2026). A name may now take
+     two lines, broken between words, and every row takes the tallest row's
+     height so the grid stays even: 61 when every name fits, one size taller
+     when any wraps. */
+  .fd-clubs{grid-auto-rows:1fr}
+  .fd-club-n{white-space:normal;line-height:1.2;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;text-overflow:clip;-webkit-hyphens:auto;hyphens:auto}
   .fd-daily{grid-template-columns:auto 1fr auto;grid-template-rows:auto auto;row-gap:4px}
   .fd-daily .fd-card-ic{grid-column:1;grid-row:1}
   .fd-daily .fd-card-body{grid-column:2;grid-row:1}

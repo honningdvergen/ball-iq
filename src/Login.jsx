@@ -294,12 +294,19 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
         // 500 that auth-js turns into an empty message, so the error alone cannot say "taken" (the
         // sign-in builder's finding). Profiles are readable by anyone: a name already there is
         // "taken" before anything is sent. If the lookup itself fails, sign up and let the server decide.
+        // Round 13: a taken name no longer stops here. Someone signing up again with their own email
+        // and their own name must reach "You already have an account" (gotrue answers an existing
+        // email before the trigger runs), so the sign-up is still sent and the lookup only decides
+        // what an error means.
+        let nameTaken = false
         try {
           const { data: taken } = await supabase.from('profiles').select('id').eq('username', username.trim()).maybeSingle()
-          if (taken) { fail('au.userTaken'); setLoading(false); return }
+          nameTaken = !!taken
         } catch { /* unknown: carry on */ }
         const { data, error } = await signUp(email, password, username.trim())
-        if (error) {
+        if (error && nameTaken) {
+          fail('au.userTaken')
+        } else if (error) {
           // handle_new_user trigger fails signup when username collides with the
           // profiles.username UNIQUE constraint; map both Postgres + gotrue forms.
           const raw = error.message || ''
@@ -339,7 +346,9 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
   const socialSignIn = (fn, label) => async () => {
     clearErr(); setMessage(''); setLoading(true)
     const { error } = await fn()
-    if (error) { const k = authErrorKey(error); fail(k || 'au.socialFail', k ? undefined : { label }) }
+    // useAuth names its own words for a sign-in page that would not open (error.key: offline, or
+    // "Couldn't open the sign-in page"); they say more than the general line, so they win.
+    if (error) { const k = authErrorKey(error) || (error.code === 'signin_browser' && error.key) || null; fail(k || 'au.socialFail', k ? undefined : { label }) }
     setLoading(false)
   }
 
