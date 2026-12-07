@@ -100,6 +100,7 @@
 2026-08-20	source	loopEvent(sampleAnswered !== null ? "onboard-done-answered" : "onboard-d
 2026-10-04	source	loopEvent(visitorRemindEvent(after), { engine, reason: lastVisitorPushRe
 2026-09-03	source	marketingEvent('fd-view'
+2026-12-07	source	marketingEvent('utm-landing'
 2026-08-23	source	qev('list-answered'
 2026-08-26	source	qev('list-finished'
 2026-09-02	source	qev('list-jump'
