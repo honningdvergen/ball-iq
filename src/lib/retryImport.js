@@ -21,7 +21,7 @@
 // import.meta.url, which that name is relative to. If the text names no file
 // (a test transform, an unexpected build shape), every call is the plain
 // import, exactly as before.
-const state = new Map(); // url -> { n: failures so far, good: an address that worked }
+const state = new Map(); // url -> { n: failures so far, good: an address that worked (true = the plain one) }
 const SPEC = /import\(\s*(["'`])([^"'`]+)\1\s*\)/;
 const importUrl = (url) => import(/* @vite-ignore */ url);
 
@@ -35,10 +35,15 @@ const urlOf = (load, base) => {
 export function retryImport(load, base, importer = importUrl) {
   const url = urlOf(load, base);
   const s = (url && state.get(url)) || { n: 0, good: null };
-  const addr = s.good || (s.n ? `${url}${url.includes('?') ? '&' : '?'}r=${s.n}` : null);
+  const addr = s.good === true ? null : (s.good || (s.n ? `${url}${url.includes('?') ? '&' : '?'}r=${s.n}` : null));
   const attempt = addr ? importer(addr) : load();
   return attempt.then((mod) => {
-    if (url) { if (addr) state.set(url, { n: s.n, good: addr }); else state.delete(url); }
+    // ⚠️ THE PLAIN ADDRESS IS REMEMBERED AS GOOD TOO (review of 7 Dec 2026).
+    // It used to be forgotten, so abandonImport (Try again on a slow start)
+    // then marked a file the page already held as failed, and the next start
+    // asked for <file>.js?r=1: an address the offline cache does not hold, so
+    // the Daily 7 failed offline after any Try again. `good: true` = plain.
+    if (url) state.set(url, { n: s.n, good: addr || true });
     return mod;
   }, (err) => {
     if (url) state.set(url, { n: s.n + 1, good: null });

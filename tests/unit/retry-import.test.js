@@ -95,3 +95,27 @@ describe('retryImport', () => {
     expect(abandonImport(async () => ({}), BASE)).toBe(false);
   });
 });
+
+describe('Try again after a load that worked (review, 7 Dec 2026)', () => {
+  it('a file already loaded at the plain address is never abandoned, so the next start stays on the address the offline cache holds', async () => {
+    const impl = vi.fn(async () => ({ pickDailyQuestions: 1 }));
+    const importer = vi.fn(async () => { throw new TypeError('offline: ?r=1 is not in the cache'); });
+    const load = built('dailyDraw-D7.js', impl);
+    await expect(retryImport(load, BASE, importer)).resolves.toEqual({ pickDailyQuestions: 1 });
+    // Try again on some later slow start runs abandonImport on every loader.
+    expect(abandonImport(load, BASE)).toBe(false);
+    await expect(retryImport(load, BASE, importer)).resolves.toEqual({ pickDailyQuestions: 1 });
+    expect(importer).not.toHaveBeenCalled();
+    expect(impl).toHaveBeenCalledTimes(2);
+  });
+
+  it('a plain load that hangs is still abandoned, and the next call is a real request at a new address', async () => {
+    const impl = vi.fn(() => new Promise(() => {}));
+    const importer = vi.fn(async () => ({ ok: 2 }));
+    const load = built('hangs-H1.js', impl);
+    retryImport(load, BASE, importer);
+    expect(abandonImport(load, BASE)).toBe(true);
+    await expect(retryImport(load, BASE, importer)).resolves.toEqual({ ok: 2 });
+    expect(importer).toHaveBeenLastCalledWith('https://balliq.test/assets/hangs-H1.js?r=1');
+  });
+});
