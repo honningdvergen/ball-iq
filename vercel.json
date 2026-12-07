@@ -77,6 +77,11 @@
       "permanent": false
     },
     {
+      "source": "/fb",
+      "destination": "/footle?utm_source=facebook",
+      "permanent": false
+    },
+    {
       "source": "/igs",
       "destination": "/footle?utm_source=instagram_story",
       "permanent": false
