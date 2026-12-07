@@ -33,6 +33,54 @@ let _tapCb = null;         // app-provided router for notification taps
 let _pendingTap = null;    // a tap that arrived before the router was set
 let _tapWired = false;     // tap listener attached (independent of sign-in)
 let _token = null;         // THIS device's token, so sign-out can scope its delete
+let _retry = 0;            // sign-up retries used since the last success
+let _retryTimer = null;
+
+// WHEN THE PHONE SAYS NO (8 Dec 2026). Google's push service answers a sign-up
+// with an error word. Three players hit SERVICE_NOT_AVAILABLE in late November
+// (BALL-IQ-2J) and Play's test robot hit TOO_MANY_REGISTRATIONS on build 80
+// (BALL-IQ-42). The player sees nothing either way: they just get no
+// reminders until the next launch signs up again. A passing hiccup is now
+// tried again in the same session (30 s, 2 min, 10 min) and reported only if
+// all three fail. A phone that has used up its sign-ups (a limit on the phone,
+// shared by every app on it) is not ours to fix: it is kept as a warning, one
+// issue per error word, so it is counted without reading as a bug.
+const PUSH_RETRY_MS = [30_000, 120_000, 600_000];
+const PUSH_TRANSIENT = /SERVICE_NOT_AVAILABLE|TIMEOUT|INTERNAL_SERVER_ERROR|PHONE_REGISTRATION_ERROR/;
+const PUSH_PHONE_SIDE = /TOO_MANY_REGISTRATIONS|SERVICE_NOT_AVAILABLE|TIMEOUT|INTERNAL_SERVER_ERROR|PHONE_REGISTRATION_ERROR/;
+
+export function pushErrorCode(msg) {
+  const m = String(msg || '').match(/\b([A-Z][A-Z_]{5,})\b/);
+  return m ? m[1] : 'other';
+}
+
+// Returns true when a retry was scheduled (and nothing should be reported yet).
+export function onPushRegistrationError(err, { schedule = setTimeout } = {}) {
+  const msg = err?.error || 'unknown';
+  if (PUSH_TRANSIENT.test(msg) && _uid && _retry < PUSH_RETRY_MS.length) {
+    const wait = PUSH_RETRY_MS[_retry++];
+    try { clearTimeout(_retryTimer); } catch { /* noop */ }
+    _retryTimer = schedule(() => {
+      _retryTimer = null;
+      if (!_uid) return;
+      try { Promise.resolve(PushNotifications.register()).catch(() => {}); } catch { /* noop */ }
+    }, wait);
+    try { Sentry.addBreadcrumb({ category: 'push', message: `sign-up retry ${_retry} in ${wait / 1000}s: ${pushErrorCode(msg)}` }); } catch { /* noop */ }
+    return true;
+  }
+  try {
+    const code = pushErrorCode(msg);
+    Sentry.captureException(
+      new Error(`push registration failed: ${msg}`),
+      {
+        level: PUSH_PHONE_SIDE.test(msg) ? 'warning' : 'error',
+        tags: { platform: Capacitor.getPlatform(), area: 'push', push_error: code },
+        fingerprint: ['push-registration', code],
+      },
+    );
+  } catch { /* reporting must never throw */ }
+  return false;
+}
 
 // Persist this device's APNs token for the signed-in user so the edge function
 // can target it. Goes through the SECURITY DEFINER register_device_token RPC,
@@ -139,7 +187,7 @@ export async function registerPush(userId, { requestPermission = true } = {}) {
     if (!_wired) {
       _wired = true;
       // Token issued / rotated by APNs → persist it.
-      PushNotifications.addListener('registration', (t) => { saveToken(t.value); });
+      PushNotifications.addListener('registration', (t) => { _retry = 0; saveToken(t.value); });
       // ⚠️ This used to swallow the error entirely, on the one code path with a
       // history of hard-crashing Android (#1650, "Default FirebaseApp is not
       // initialized"). Combined with native builds shipping no Sentry client at
@@ -147,14 +195,9 @@ export async function registerPush(userId, { requestPermission = true } = {}) {
       // over: nothing thrown to the user, nothing reported to us, and a device
       // that simply never appears in device_tokens. Still non-fatal — a failed
       // registration must never break the app — but no longer silent.
-      PushNotifications.addListener('registrationError', (err) => {
-        try {
-          Sentry.captureException(
-            new Error(`push registration failed: ${err?.error || 'unknown'}`),
-            { tags: { platform: Capacitor.getPlatform(), area: 'push' } },
-          );
-        } catch { /* reporting must never throw */ }
-      });
+      // A passing failure is tried again before it is reported: see
+      // onPushRegistrationError above.
+      PushNotifications.addListener('registrationError', (err) => { onPushRegistrationError(err); });
     }
     // Belt and braces: the tap listener is normally attached at boot by
     // initPushTapRouting(). Calling it again here is a no-op if it already
@@ -196,6 +239,9 @@ export async function registerPush(userId, { requestPermission = true } = {}) {
 export async function unregisterPush(userId) {
   if (!pushSupported()) return;
   _uid = null;
+  try { clearTimeout(_retryTimer); } catch { /* noop */ }
+  _retryTimer = null;
+  _retry = 0;
   const token = _token;
   _token = null;
   if (!userId || !token) return;

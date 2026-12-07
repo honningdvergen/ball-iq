@@ -23,7 +23,7 @@ import { initAds } from './lib/ads.js'
 // would equally hide a misconfigured prod deploy, so the boundary must live
 // HERE, above the lazy roots, in the statically-imported entry chunk.
 import { ErrorBoundary, SplashSlow } from './components/ErrorBoundary.jsx'
-import { normalizeSupabaseError } from './lib/sentryNormalize.js'
+import { normalizeSupabaseError, BROWSER_NOISE } from './lib/sentryNormalize.js'
 import { scrubBreadcrumb, scrubEvent } from './lib/sentryScrub.js'
 import { isTestDevice, watchTestDeviceLink } from './lib/testDevice.js'
 
@@ -63,6 +63,9 @@ if (import.meta.env.VITE_SENTRY_DSN && !_isLocalPreview) {
     // Home's eager JS. Crash reporting stays eager.
     integrations: [],
     tracesSampleRate: isNative ? 0 : 0.1,
+    // A browser's own warning that changes nothing for the player (see
+    // BROWSER_NOISE in lib/sentryNormalize.js).
+    ignoreErrors: BROWSER_NOISE,
     // SDK 10 turns Sentry's log stream on by default (8 had none). Nothing here
     // calls Sentry.logger, and nothing should start sending without a decision.
     enableLogs: false,

@@ -31,3 +31,15 @@ export function normalizeSupabaseError(event, hint) {
   event.fingerprint = ['supabase-error', String(event.tags?.area || '{{ default }}'), String(oe.code || oe.message)]
   return event
 }
+
+// HARMLESS BROWSER NOISE (8 Dec 2026). "ResizeObserver loop limit exceeded"
+// (old Chrome and Android WebViews; newer ones say "loop completed with
+// undelivered notifications") means a size watcher changed a size and the
+// browser passed the rest to the next frame. Nothing breaks and nothing shows:
+// the spec defines it as a deferral, not a failure. Our watchers (text that
+// shrinks to fit, the bottom bar) fit in the same frame on purpose, so
+// deferring them would trade this silent report for a visible flicker.
+// Seen only from Play's test robot (BALL-IQ-40, WebView 90).
+export const BROWSER_NOISE = [
+  /ResizeObserver loop (limit exceeded|completed with undelivered notifications)/,
+]
