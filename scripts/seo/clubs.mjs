@@ -2822,7 +2822,7 @@ export const CLUBS = [
       { "q": "Why are Portsmouth called Pompey?", "a": "Pompey is long-standing naval slang for the city of Portsmouth itself, home of the Royal Navy's principal base. The club took the name from the city, and it carries through to the ground, the fans and the famous Pompey Chimes chant." },
       { "q": "When did Portsmouth win the FA Cup?", "a": "In 2008, beating Cardiff City 1-0 at Wembley with a Nwankwo Kanu goal, under Harry Redknapp. It was the club's first major trophy since the league titles of 1949 and 1950." },
       { "q": "What happened to Portsmouth after the 2008 FA Cup win?", "a": "The club collapsed financially. In 2010 Portsmouth became the first Premier League club to enter administration, took a nine-point deduction and were relegated, then fell to the fourth tier by 2013 before supporters bought the club." },
-      { "q": "Who holds Portsmouth's appearance record?", "a": "Jimmy Dickinson, with 764 appearances. He spent his entire playing career at Fratton Park and later managed the club. Goalkeeper Alan Knight made over 680 appearances, a record for a goalkeeper at a single English club." }
+      { "q": "Who holds Portsmouth's appearance record?", "a": "Jimmy Dickinson, with 764 league appearances. He spent his entire playing career at Fratton Park and later managed the club. Goalkeeper Alan Knight made over 680 appearances, a record for a goalkeeper at a single English club." }
     ]
   },
   {
