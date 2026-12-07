@@ -7294,6 +7294,17 @@ function AppInner() {
     } catch {}
     return () => { try { document.body.classList.remove("in-focused-play"); } catch {} };
   }, [inGame, screen, playing]);
+  // ⚠️ A ROUND THAT IS NOT "playing" (review of 7 Dec 2026). main.jsx will not
+  // reload the page to heal a failed background chunk while a round runs, and
+  // it read in-focused-play for that. An online match and its lobby, Ballpark
+  // and Stitch-up are not in `playing` (which also drives the abandon and
+  // first-game events, so it stays as it is), and a reload there threw the
+  // player out of a live match. This flag is only for that guard.
+  useEffect(() => {
+    const live = ["online-stage1", "online-stage1-lobby", "ballpark", "stitch"].includes(screen);
+    try { document.body.classList.toggle("biq-round-live", live); } catch {}
+    return () => { try { document.body.classList.remove("biq-round-live"); } catch {} };
+  }, [screen]);
 
   // Belt-and-braces: strip any chaos-tagged item before the TrueFalseEngine
   // sees the questions list. The upstream selection path (getTrueFalseQs)

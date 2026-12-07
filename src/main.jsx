@@ -239,7 +239,8 @@ try {
       // a 404 on Footle's file reloads and recovers, both builds).
       try {
         const b = document.body
-        if (b && b.classList.contains('in-focused-play') && !document.querySelector('.state-area')) return
+        // biq-round-live: an online match, its lobby, Ballpark, Stitch-up (App.jsx).
+        if (b && (b.classList.contains('in-focused-play') || b.classList.contains('biq-round-live')) && !document.querySelector('.state-area')) return
       } catch { /* heal as before */ }
       // One auto-reload per ten minutes. It was one per session, for ever: a
       // tab kept open across two deploys healed the first and dead-ended on
