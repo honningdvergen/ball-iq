@@ -639,7 +639,16 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // row's spoken name was "Sun Oct 18 — Footle solved..." and is now "Sun Oct 18. Footle solved...".
 // The rule, exact: in the six history entries, an aria-label that opens with a day name and a
 // date has its " — " after the date replaced by ". ". 36 labels; nothing else moved.
-const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
+// INTENDED CHANGE, 7 Dec 2026 (the reminder ask waits for day two; Alex: "the reminder second day
+// let us do it"). From a streak of 2 the quiet ask line says one sentence about the streak. Two
+// entries moved, "results: daily 7 on 5, the panel" and "results: daily 7 on 7" (the two whose
+// phone layout shows the ask; their streak is 5), and only those. The rule, exact:
+// '<div class="dd-line is-ask"><span>Remind me each day at 19:00</span>' becomes
+// '<div class="dd-line is-ask"><span>Day <span class="dd-num">5</span>. A nudge at <span class="dd-num">19:00</span>?</span>'.
+// The old golden rewritten by it equals the new render byte for byte; the other 94 are byte-identical.
+// The classic panel's "Remind me each day at 19:00" button ("dd: footle won in 3, everything on,
+// loading", streak 5) keeps its words.
+const GOLDEN =JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
 function firstDiff(was, now) {

@@ -150,9 +150,11 @@ describe('what the drawing does not show, and still has a place', () => {
     expect(html).not.toContain('+0 XP');
   });
   it('the reminder: in words under the list on a player\'s first days, then words with the bell, then the hour it is set for', async () => {
-    const first = await render(5, { dailyDone: { ...SERVICES, remind: { state: 'off', onRemind() {} } } });
+    // 7 Dec 2026: a first result (streak 1) has no reminder line; from a streak of 2 it is one sentence.
+    expect(await render(5, { dailyDone: { ...SERVICES, remind: { state: 'off', onRemind() {} } } })).not.toMatch(/dd-bell|dd-remind|is-ask|dd-pill/);
+    const first = await render(5, { dailyDone: { ...SERVICES, streak: { count: 2, label: 'daily streak', keepsOnLoss: true }, remind: { state: 'off', onRemind() {} } } });
     // 25 Nov 2026: a quiet line with a small filled pill, not a wide yellow bar (footle-finish.test.js pins the style).
-    expect(first).toMatch(/<div class="dd-line is-ask"><span>Remind me each day at [^<]+<\/span><button type="button" class="dd-pill" aria-label="Turn on a daily reminder at [^"]+" title="[^"]+">Turn on<\/button><\/div>/);
+    expect(first).toMatch(/<div class="dd-line is-ask"><span>Day <span class="dd-num">2<\/span>\. A nudge at <span class="dd-num">[^<]+<\/span>\?<\/span><button type="button" class="dd-pill" aria-label="Turn on a daily reminder at [^"]+" title="[^"]+">Turn on<\/button><\/div>/);
     expect(first).not.toContain('class="dd-remind"');
     const later = await render(5, { dailyDone: { ...SERVICES, remind: { state: 'off', onRemind() {} } } }, { biq_remind_offer: '9:1' });
     expect(later).toMatch(/<div class="dd-line"><span>Remind me each day at [^<]+<\/span><button type="button" class="dd-bell"/);

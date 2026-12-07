@@ -2596,4 +2596,9 @@ export default registerEnglish({
   'se.callback': 'Couldn’t finish signing in. Try again in a moment.',
   'se.photo': 'Couldn’t use that photo. Try another one.',
   'se.offline': 'Couldn’t reach Ball IQ. Check your connection and try again.',
+  // The reminder ask from a streak of 2 (7 Dec 2026): one sentence on the finish panel's quiet line, before
+  // the "Turn on" pill. {n} is the streak the header chip shows ("Day 2 streak"), {h} the reminder hour.
+  // It has to fit one line beside the pill at 320 wide (about 176px): measured to fit up to a 2-digit streak.
+  // Printed by DailyDone.jsx.
+  'dd.remindDay': 'Day {n}. A nudge at {h}?',
 });
