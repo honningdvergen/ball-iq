@@ -34,6 +34,7 @@ import { QB } from '../src/questions.js';
 import { drawDailySchedule, warmUpFirst } from '../src/lib/dailyDraw.js';
 import { seededShuffle, DAILY_SEED_MULTIPLIER, isModernEra } from '../src/lib/quiz.js';
 import { dayIndexForDate } from '../src/lib/date.js';
+import { conflictsWith } from '../src/questionConflicts.js';
 
 // Arguments: an optional day count (how far past today to log; default 400),
 // and the flags below. The count is the first bare number, wherever it sits:
@@ -42,7 +43,16 @@ const argv = process.argv.slice(2);
 const flagValue = (name) => { const i = argv.indexOf(name); return i >= 0 ? argv[i + 1] : null; };
 const REGEN_FROM = flagValue('--regen-from');
 const DRY_RUN = argv.includes('--dry-run');
-const DAYS_ARG = argv.find((a, i) => /^\d+$/.test(a) && argv[i - 1] !== '--regen-from');
+// --pool-ids FILE: deal new days only from the question ids listed in FILE (a
+// JSON array). ⚠️ WHY (7 Dec 2026): an installed app fetches the log's IDS from
+// the site but reads each question from the bank it was BUILT with. A question
+// added after that build is unknown to it (the slot is topped up from its own
+// shuffle, so phone and website differ), and a question edited after it shows
+// the phone the old text. When rebuilding days that will be played before the
+// next build is in players' hands, pass the ids that are present and
+// unchanged in the live store builds (compare q, o, a and hint).
+const POOL_IDS = flagValue('--pool-ids');
+const DAYS_ARG = argv.find((a, i) => /^\d+$/.test(a) && argv[i - 1] !== '--regen-from' && argv[i - 1] !== '--pool-ids');
 const DAYS = DAYS_ARG != null ? Number(DAYS_ARG) : 400;
 const OUT = resolve('src/data/dailyLog.js');
 // The same log, served by the site to installed apps (src/lib/dailyRemote.js).
@@ -170,7 +180,13 @@ let dealtFrom = existing?.dealtFrom ?? null;
   if (want > 0) {
     dealtFrom = Math.min(dealtFrom ?? Infinity, days.length);
     const used = new Set(days.flat());
-    const fresh = drawDailySchedule(QB, logAnchor + days.length, want, used);
+    let pool = QB;
+    if (POOL_IDS) {
+      const allow = new Set(JSON.parse(readFileSync(resolve(POOL_IDS), 'utf8')));
+      pool = QB.filter((q) => allow.has(q.id));
+      console.log(`[daily-log] --pool-ids: dealing from ${pool.length} of ${QB.length} questions`);
+    }
+    const fresh = drawDailySchedule(pool, logAnchor + days.length, want, used, conflictsWith);
     for (const picked of fresh) {
       if (picked.length !== 7) {
         console.error(`[daily-log] day ${logAnchor + days.length} produced ${picked.length} questions — aborting rather than logging a short day`);
@@ -211,9 +227,10 @@ if (DRY_RUN) {
   const byId = new Map(QB.map((q) => [q.id, q]));
   const bare = (log) => log.slice(from).flat().filter((id) => { const q = byId.get(id); return !q || !(typeof q.hint === 'string' && q.hint.trim()); }).length;
   const used = new Set(days.slice(0, from).flat());
+  const poolAllow = POOL_IDS ? new Set(JSON.parse(readFileSync(resolve(POOL_IDS), 'utf8'))) : null;
   const pool = { easy: 0, medium: 0, hard: 0 };
   for (const q of QB) {
-    if (q.type === 'mcq' && q.cat !== 'Legends' && isModernEra(q) && typeof q.hint === 'string' && q.hint.trim() && !used.has(q.id) && pool[q.diff] != null) pool[q.diff]++;
+    if (q.type === 'mcq' && q.cat !== 'Legends' && !q.flag && (!poolAllow || poolAllow.has(q.id)) && isModernEra(q) && typeof q.hint === 'string' && q.hint.trim() && !used.has(q.id) && pool[q.diff] != null) pool[q.diff]++;
   }
   const runway = Math.min(Math.floor(pool.easy / 2), Math.floor(pool.medium / 4), pool.hard);
   console.log(`[daily-log] DRY RUN, nothing written. Compared from ${date(from)} to ${date(days.length - 1)}:`);

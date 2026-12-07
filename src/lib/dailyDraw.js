@@ -152,8 +152,19 @@ export const hasHint = (q) => typeof q?.hint === "string" && q.hint.trim().lengt
 // Deterministic: the same bank, the same first day and the same `used` give
 // the same days. It decides only what the GENERATOR writes; a logged day is
 // read from the log and never drawn again (pickDailyFromLog).
-export function drawDailySchedule(QB, firstDayIndex, count, used = new Set()) {
-  const eligible = QB.filter((q) => q.type === "mcq" && q.cat !== "Legends" && isModernEra(q) && hasHint(q));
+//
+// ⚠️ FLAGGED QUESTIONS ARE NEVER DEALT (7 Dec 2026). `flag: true` marks a
+// question under doubt or a duplicate withheld from the random draws; the
+// daily is the one mode everybody plays on the same day, so it must not
+// reach them either. A flag cleared later makes the question eligible for
+// the next rebuild; days already logged keep what they hold.
+//
+// `conflictsWith` (optional, id -> ids): questions whose answers give each
+// other away (src/questionConflicts.js) are never dealt into the same day.
+// Passed in by the generator rather than imported, so the app bundle does
+// not carry the conflict table for a function only the generator calls.
+export function drawDailySchedule(QB, firstDayIndex, count, used = new Set(), conflictsWith = null) {
+  const eligible = QB.filter((q) => q.type === "mcq" && q.cat !== "Legends" && !q.flag && isModernEra(q) && hasHint(q));
   const decks = DAILY_MIX.map(([diff, n], k) => {
     const pool = eligible.filter((q) => q.diff === diff);
     const seed = firstDayIndex * DAILY_SEED_MULTIPLIER + k * 7919;
@@ -177,6 +188,10 @@ export function drawDailySchedule(QB, firstDayIndex, count, used = new Set()) {
         }
         const q = deck.queue.shift();
         if (taken.has(q.id)) { skipped.push(q); continue; }   // only at a round's seam
+        // A give-away pair is skipped while the deck can still fill the day
+        // some other way; a pool where it cannot (never the real bank) deals on
+        // rather than spinning forever.
+        if (conflictsWith && skipped.length < deck.pool.length && (conflictsWith(q.id) || []).some((id) => taken.has(id))) { skipped.push(q); continue; }
         picked.push(q); taken.add(q.id); got++;
       }
       deck.queue.unshift(...skipped);

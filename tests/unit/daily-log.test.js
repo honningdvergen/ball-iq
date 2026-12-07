@@ -184,6 +184,14 @@ describe("Daily 7 log: unchanged until the fetch door is in players' hands", () 
     expect(logHash(DAILY_LOG.days.slice(0, 82).map((d) => d.join(",")))).toBe("04adcf05");
   });
 
+  // The rebuild of 7 Dec 2026 (--regen-from 2026-12-09) kept days 0 to 111
+  // (through 8 Dec) byte for byte; from day 112 every day is dealt without
+  // replacement. A later rebuild may move days after 111, never these.
+  it("days 0 to 111 (through 8 Dec 2026) never move", () => {
+    expect(logHash(DAILY_LOG.days.slice(0, 112).map((d) => d.join(",")))).toBe("92fd2f51");
+    expect(DAILY_LOG.dealtFrom).toBeLessThanOrEqual(112);
+  });
+
   it("from the first day dealt without replacement: no repeat, and every question explained", () => {
     const from = DAILY_LOG.dealtFrom;
     if (from == null) return;                   // not rebuilt yet (see above)
@@ -287,6 +295,32 @@ describe("drawDailySchedule", () => {
     expect(new Set(easyIn(0, 3)).size).toBe(5);       // the whole pool before the third day ends
     const hardIn = days.slice(0, 3).flat().filter((q) => q.diff === "hard").map((q) => q.id);
     expect(new Set(hardIn).size).toBe(3);
+  });
+
+  it("never deals a flagged question", () => {
+    const days = drawDailySchedule(QB, D, 60);
+    expect(days.flat().filter((q) => q.flag)).toEqual([]);
+  });
+
+  it("never puts two questions that give each other away in one day", () => {
+    const mk = (diff, n) => Array.from({ length: n }, (_, i) => ({ id: `t_${diff}_${i}`, q: "t", o: ["a", "b", "c", "d"], a: 0, type: "mcq", cat: "PL", diff, hint: "why" }));
+    const tiny = [...mk("easy", 6), ...mk("medium", 12), ...mk("hard", 3)];
+    // Mediums come in give-away pairs: 0 with 1, 2 with 3, and so on.
+    const conflicts = (id) => { const m = /^t_medium_(\d+)$/.exec(id); return m ? [`t_medium_${+m[1] ^ 1}`] : []; };
+    const days = drawDailySchedule(tiny, D, 3, new Set(), conflicts);
+    expect(days.flat()).toHaveLength(21);
+    for (const day of days) {
+      const set = new Set(day.map((q) => q.id));
+      for (const q of day) expect(conflicts(q.id).filter((id) => set.has(id))).toEqual([]);
+    }
+  });
+
+  it("still fills every day when the pairs leave no other way", () => {
+    const mk = (diff, n) => Array.from({ length: n }, (_, i) => ({ id: `t_${diff}_${i}`, q: "t", o: ["a", "b", "c", "d"], a: 0, type: "mcq", cat: "PL", diff, hint: "why" }));
+    const tiny = [...mk("easy", 2), ...mk("medium", 4), ...mk("hard", 1)];
+    const all = (id) => tiny.filter((q) => q.id !== id).map((q) => q.id);
+    const days = drawDailySchedule(tiny, D, 2, new Set(), all);
+    for (const day of days) expect(new Set(day.map((q) => q.id)).size).toBe(7);
   });
 
   it("a bank too thin for the mix falls back to the live draw, never a short day", () => {
