@@ -156,10 +156,13 @@ const footle = {
   hint: 'West Ham, 1995',
   css: (s) => {
     const t = (s.band ? 76 : 74) * s.k;
+    const tt = s.h === 1920 && !s.band; // TikTok
+    const kk = tt ? 0.92 : 1; // round 5: TikTok keys 8% smaller
     return `
     .hint{margin-top:${18 * s.k}px;padding:${10 * s.k}px ${26 * s.k}px;border-radius:999px;font-size:${32 * s.k}px;font-weight:800;letter-spacing:-.01em;
       color:#8AE042;background:rgba(88,204,2,.14);box-shadow:inset 0 0 0 ${2 * s.k}px rgba(138,224,66,.45);text-shadow:0 0 ${18 * s.k}px rgba(88,204,2,.4)}
     .hint + .card{margin-top:${26 * s.k}px}
+    ${tt ? '.safe{padding-top:12px}.mark{margin-top:64px}' /* round 5: TikTok, lift the top block so the board clears the footer */ : ''}
     .grid{display:grid;grid-template-columns:repeat(${FT_COLS},${t}px);grid-auto-rows:${t}px;gap:${8 * s.k}px;justify-content:center}
     .tl{display:grid;place-items:center;border-radius:${10 * s.k}px;background:#1B1E27;border:${3 * s.k}px solid #2A2E3A;
       font-size:${t * 0.5}px;font-style:normal;font-weight:800;letter-spacing:-.01em;color:#fff}
@@ -171,8 +174,8 @@ const footle = {
     .tl.later{opacity:.45}
     .kb{display:${s.band ? 'none' : 'flex'};flex-direction:column;align-items:center;gap:${8 * s.k}px;margin-top:${18 * s.k}px}
     .kr{display:flex;gap:${7 * s.k}px}
-    .k{display:grid;place-items:center;width:${62 * s.k}px;height:${58 * s.k}px;border-radius:${9 * s.k}px;background:#2A2E3A;color:#fff;font-style:normal;font-size:${25 * s.k}px;font-weight:700}
-    .k.w{width:${100 * s.k}px;font-size:${17 * s.k}px;letter-spacing:.08em;background:#1B1E27;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+    .k{display:grid;place-items:center;width:${62 * s.k * kk}px;height:${58 * s.k * kk}px;border-radius:${9 * s.k}px;background:#2A2E3A;color:#fff;font-style:normal;font-size:${25 * s.k}px;font-weight:700}
+    .k.w{width:${100 * s.k * kk}px;font-size:${17 * s.k}px;letter-spacing:.08em;background:#1B1E27;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
     .k.g{background:${GREEN};color:${BG}}.k.y{background:${GOLD};color:${BG}}.k.n{background:#181A22;color:rgba(255,255,255,.45)}`;
   },
   card: () => {
@@ -265,7 +268,7 @@ const d7a = {
     .big{position:relative;z-index:1;margin:${4 * s.k}px 0 0;font-size:280px;font-weight:900;letter-spacing:-.07em;line-height:.8;padding-right:.04em;
       background:linear-gradient(180deg,#fff 30%, #FFE7A3);-webkit-background-clip:text;background-clip:text;color:transparent;
       filter:drop-shadow(0 0 ${30 * s.k}px rgba(255,170,0,.55)) drop-shadow(0 0 ${90 * s.k}px rgba(255,170,0,.35))}
-    .qc{flex:none;width:100%;margin-top:${24 * s.k}px;padding:${24 * s.k}px ${32 * s.k}px ${28 * s.k}px;border-radius:${34 * s.k}px;text-align:left;
+    .qc{flex:none;width:100%;margin-top:${24 * s.k + 34}px;padding:${24 * s.k}px ${32 * s.k}px ${28 * s.k}px;border-radius:${34 * s.k}px;text-align:left;
       background:linear-gradient(180deg,#1A1D26,#0E1016);border:1px solid rgba(255,255,255,.08);
       box-shadow:0 0 ${120 * s.k}px rgba(255,170,0,.14),0 ${40 * s.k}px ${90 * s.k}px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.09)}
     .qc .card-h{margin:0 0 ${12 * s.k}px}
