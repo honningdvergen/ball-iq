@@ -2434,8 +2434,10 @@ html.biq-offline .toast,html.biq-offline body.biq-web .toast,html.biq-offline .s
 html.biq-offline .streak-toast{animation:fadeIn 0.18s ease;}
 /* A button or link under the offline pill's spot (quiz Next, Quiz and pass-and-play Start):
    the pill and any toast stand 10 above that control's top, never on it (4 Dec 2026;
-   OfflineBanner in App.jsx keeps html.biq-offbar and --biq-offbar-h). */
-html.biq-offbar .notice-pill:not(.over-tabs),html.biq-offbar .toast:not(.over-tabs),html.biq-offbar .streak-toast:not(.over-tabs){bottom:calc(var(--biq-offbar-h, 0px) + 10px);}
+   OfflineBanner in App.jsx keeps html.biq-offbar and --biq-offbar-h). Not on a screen with its
+   own bottom bar (html.biq-bar, Footle's keyboard): there the measure finds a key in the bar's
+   bottom row and set the pill on the keyboard; the biq-bar rule above already clears the bar. */
+html.biq-offbar:not(.biq-bar) .notice-pill:not(.over-tabs),html.biq-offbar:not(.biq-bar) .toast:not(.over-tabs),html.biq-offbar:not(.biq-bar) .streak-toast:not(.over-tabs){bottom:calc(var(--biq-offbar-h, 0px) + 10px);}
 /* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
 html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-notice-h, 44px) + 10px);}
 /* The large well (round 7, 3 Dec 2026): 64 with a 30 icon, where the mark opens a whole screen
