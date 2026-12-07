@@ -80,6 +80,7 @@ describe('push sign-up errors', () => {
   it('an unknown failure is still a real error', () => {
     listeners.registrationError({ error: 'no valid “aps-environment” entitlement string found for application' });
     expect(captureException.mock.calls[0][1].level).toBe('error');
+    expect(captureException.mock.calls[0][1].fingerprint).toBeUndefined();
   });
 
   it('signing out stops a pending retry', async () => {

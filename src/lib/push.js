@@ -75,7 +75,9 @@ export function onPushRegistrationError(err, { schedule = setTimeout } = {}) {
       {
         level: PUSH_PHONE_SIDE.test(msg) ? 'warning' : 'error',
         tags: { platform: Capacitor.getPlatform(), area: 'push', push_error: code },
-        fingerprint: ['push-registration', code],
+        // A known error word gets its own issue. An unknown one keeps Sentry's
+        // own grouping, so a new kind of failure still opens a new issue.
+        ...(code !== 'other' ? { fingerprint: ['push-registration', code] } : {}),
       },
     );
   } catch { /* reporting must never throw */ }
