@@ -38,27 +38,27 @@
     },
     {
       "source": "/t",
-      "destination": "/footle?utm_source=threads",
+      "destination": "/?utm_source=threads",
       "permanent": false
     },
     {
       "source": "/ig",
-      "destination": "/footle?utm_source=instagram",
+      "destination": "/?utm_source=instagram",
       "permanent": false
     },
     {
       "source": "/tt",
-      "destination": "/footle?utm_source=tiktok",
+      "destination": "/?utm_source=tiktok",
       "permanent": false
     },
     {
       "source": "/x",
-      "destination": "/footle?utm_source=x",
+      "destination": "/?utm_source=x",
       "permanent": false
     },
     {
       "source": "/bs",
-      "destination": "/footle?utm_source=bluesky",
+      "destination": "/?utm_source=bluesky",
       "permanent": false
     },
     {
@@ -73,17 +73,17 @@
     },
     {
       "source": "/yt",
-      "destination": "/footle?utm_source=youtube",
+      "destination": "/?utm_source=youtube",
       "permanent": false
     },
     {
       "source": "/fb",
-      "destination": "/footle?utm_source=facebook",
+      "destination": "/?utm_source=facebook",
       "permanent": false
     },
     {
       "source": "/igs",
-      "destination": "/footle?utm_source=instagram_story",
+      "destination": "/?utm_source=instagram_story",
       "permanent": false
     },
     {

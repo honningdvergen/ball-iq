@@ -229,10 +229,14 @@ export default function FrontDoor() {
 
   useEffect(() => {
     marketingEvent('fd-view');
-    // A bare balliq.app tap from a bio: count it under the app it came from.
+    // Who sent this visitor: a short link's tag (/fb, /ig, /t … land here with
+    // utm_source since 7 Dec 2026, so people meet every daily, not Footle
+    // alone), or, for a bare balliq.app tap from a bio, the in-app browser.
     try {
-      const app = untaggedInAppLanding({ ua: navigator.userAgent, search: location.search, session: sessionStorage });
-      if (app) marketingEvent('utm-landing', { utm_source: app, via: 'inapp', path: '/' });
+      const tag = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase().replace(/[^a-z0-9_.-]/g, '').slice(0, 40);
+      const app = tag ? null : untaggedInAppLanding({ ua: navigator.userAgent, search: location.search, session: sessionStorage });
+      const src = tag || app;
+      if (src) marketingEvent('utm-landing', { utm_source: src, path: '/', ...(app ? { via: 'inapp' } : {}) });
     } catch { /* measurement never breaks the page */ }
   }, []);
 
