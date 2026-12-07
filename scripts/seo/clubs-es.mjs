@@ -1314,14 +1314,14 @@ export const CLUBS_ES = [
         "id": "q_49439e",
         "q": "Diego Simeone se hizo cargo del Atlético en diciembre de 2011. ¿Qué había sido antes en el club?",
         "o": [
-          "Un centrocampista combativo que jugó en el equipo",
+          "Un centrocampista del equipo",
           "Entrenador de las categorías inferiores",
           "Director general del club",
           "Fisioterapeuta"
         ],
         "a": 0,
         "hint": "El 'Cholo' fue un mediocentro tenaz en el equipo del Doblete de 1996 antes de volver como el entrenador que marcaría a una generación.",
-        "en": "A combative midfielder who played for them"
+        "en": "A player in their midfield"
       },
       {
         "id": "q_9f36f3",
