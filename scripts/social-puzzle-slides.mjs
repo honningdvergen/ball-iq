@@ -126,6 +126,7 @@ const page = (s, m) => {
 // A plain puzzle slide: the challenge, the puzzle, (Story: the band), the mark.
 const puzzle = (m) => (s) => `
     <div class="hd">${m.head[0]}<em>${m.head[1]}</em></div>
+    ${m.hint ? `<div class="hint">${m.hint}</div>` : ''}
     ${m.card(s)}
     ${s.band ? '<div class="band"></div>' : ''}
     ${mark(m.line, s)}`;
@@ -151,9 +152,14 @@ const cls = { G: 'g', Y: 'y', '.': 'n' };
 const footle = {
   name: 'footle', accent: '#8AE042', rgb: '88,204,2', hd: 92,
   head: ['Three goes gone.', 'Got him?'], line: 'Footle. A new one every day.',
+  // Round 4: the hint is the hook for a West Ham fan, so it gets its own line.
+  hint: 'West Ham, 1995',
   css: (s) => {
     const t = (s.band ? 76 : 74) * s.k;
     return `
+    .hint{margin-top:${18 * s.k}px;padding:${10 * s.k}px ${26 * s.k}px;border-radius:999px;font-size:${32 * s.k}px;font-weight:800;letter-spacing:-.01em;
+      color:#8AE042;background:rgba(88,204,2,.14);box-shadow:inset 0 0 0 ${2 * s.k}px rgba(138,224,66,.45);text-shadow:0 0 ${18 * s.k}px rgba(88,204,2,.4)}
+    .hint + .card{margin-top:${26 * s.k}px}
     .grid{display:grid;grid-template-columns:repeat(${FT_COLS},${t}px);grid-auto-rows:${t}px;gap:${8 * s.k}px;justify-content:center}
     .tl{display:grid;place-items:center;border-radius:${10 * s.k}px;background:#1B1E27;border:${3 * s.k}px solid #2A2E3A;
       font-size:${t * 0.5}px;font-style:normal;font-weight:800;letter-spacing:-.01em;color:#fff}
@@ -179,7 +185,7 @@ const footle = {
     const key = (c) => `<i class="k ${keyState[c] ? cls[keyState[c]] : ''}">${c}</i>`;
     const kb = KEYS.map((r, i) => `<div class="kr">${i === 2 ? '<i class="k w">ENTER</i>' : ''}${[...r].map(key).join('')}${i === 2 ? '<i class="k w">DEL</i>' : ''}</div>`).join('');
     return `<div class="card">
-      <div class="card-h">Footle<small>Surname of a footballer · West Ham, 1995</small></div>
+      <div class="card-h">Footle<small>Surname of a footballer</small></div>
       <div class="grid">${rows}</div>
       <div class="kb">${kb}</div>
     </div>`;
@@ -194,6 +200,7 @@ const footle = {
 // the two real rungs made bigger.
 const TR_SHOWN = [['Bordeaux', '51,83,178'], ['Arsenal', '219,0,7']];
 const TR_LOCKED = 3;
+const TR_LOAN = 3; // round 4: rung 3 is a loan; the tag only, the rung stays blank
 const trail = {
   name: 'trail', accent: '#7CC3F0', rgb: '78,168,222',
   head: ['Two clubs.', 'Name him.'], line: 'Transfer Trail. A new career every day.',
@@ -207,10 +214,12 @@ const trail = {
     .rg.on .n{font-size:${34 * s.k}px;color:rgba(255,255,255,.55)}
     .rg b{font-size:${64 * s.k}px;font-weight:800;letter-spacing:-.025em}
     .rg i{flex:1;max-width:${320 * s.k}px;height:${26 * s.k}px;border-radius:999px;background:${hatch(s)}}
-    .rg svg{margin-left:auto}`,
+    .rg svg{margin-left:auto}
+    .rg .loan{margin-left:auto;padding:${6 * s.k}px ${16 * s.k}px;border-radius:999px;font-style:normal;font-size:${24 * s.k}px;font-weight:800;color:${GOLD};background:rgba(255,193,7,.13);box-shadow:inset 0 0 0 ${2 * s.k}px rgba(255,193,7,.35)}
+    .rg .loan + svg{margin-left:${18 * s.k}px}`,
   card: (s) => `<div class="card">
       <div class="card-h">Transfer Trail</div>
-      <div class="tr">${TR_SHOWN.map(([c, rgb], i) => `<div class="rg on" style="background:linear-gradient(90deg,rgba(${rgb},.3),rgba(${rgb},.05));border-color:rgba(${rgb},.45)"><span class="n">${i + 1}</span><b>${c}</b></div>`).join('')}${Array.from({ length: TR_LOCKED }, (_, i) => `<div class="rg"><span class="n">${TR_SHOWN.length + i + 1}</span><i></i>${svg(LOCK, s, 30, '#6B6F7B')}</div>`).join('')}</div>
+      <div class="tr">${TR_SHOWN.map(([c, rgb], i) => `<div class="rg on" style="background:linear-gradient(90deg,rgba(${rgb},.3),rgba(${rgb},.05));border-color:rgba(${rgb},.45)"><span class="n">${i + 1}</span><b>${c}</b></div>`).join('')}${Array.from({ length: TR_LOCKED }, (_, i) => `<div class="rg"><span class="n">${TR_SHOWN.length + i + 1}</span><i></i>${TR_SHOWN.length + i + 1 === TR_LOAN ? '<em class="loan">loan</em>' : ''}${svg(LOCK, s, 30, '#6B6F7B')}</div>`).join('')}</div>
     </div>`,
 };
 
@@ -222,7 +231,7 @@ const MQ_SHOWN = [['Nation', '<i class="se"></i>Sweden'], ['Born', '1977'], ['Fi
 const MQ_LOCKED = 'Main club';
 const mystery = {
   name: 'mystery', accent: '#B9A5FF', rgb: '139,108,240',
-  head: ['Four clues.', 'One player.'], line: 'Mystery Player. A new one every day.',
+  head: ['Four clues.', 'The big one’s locked.'], hd: 78, line: 'Mystery Player. A new one every day.',
   css: (s) => `
     .clues{display:grid;grid-template-columns:1fr 1fr;gap:${14 * s.k}px}
     .cl{display:flex;flex-direction:column;justify-content:center;gap:${14 * s.k}px;height:${178 * s.k}px;padding:0 ${24 * s.k}px;border-radius:${26 * s.k}px;
@@ -251,16 +260,20 @@ const D7_Q = 'Jürgen Klinsmann marked his goals for Spurs in 1994 with which ch
 const d7a = {
   name: 'daily7-a', accent: '#FFC107', rgb: '255,170,0', hd: 80,
   css: (s) => `
-    .hd{margin-top:0}
-    .qc{flex:none;width:100%;margin-top:${34 * s.k}px;padding:${28 * s.k}px ${32 * s.k}px ${32 * s.k}px;border-radius:${34 * s.k}px;text-align:left;
+    .head{position:relative;display:flex;flex-direction:column;align-items:center}
+    .only,.rest{position:relative;z-index:1;font-size:${62 * s.k}px;font-weight:800;letter-spacing:-.035em;line-height:.95;color:#fff;text-shadow:0 ${4 * s.k}px ${24 * s.k}px rgba(0,0,0,.6)}
+    .big{position:relative;z-index:1;margin:${4 * s.k}px 0 0;font-size:280px;font-weight:900;letter-spacing:-.07em;line-height:.8;padding-right:.04em;
+      background:linear-gradient(180deg,#fff 30%, #FFE7A3);-webkit-background-clip:text;background-clip:text;color:transparent;
+      filter:drop-shadow(0 0 ${30 * s.k}px rgba(255,170,0,.55)) drop-shadow(0 0 ${90 * s.k}px rgba(255,170,0,.35))}
+    .qc{flex:none;width:100%;margin-top:${24 * s.k}px;padding:${24 * s.k}px ${32 * s.k}px ${28 * s.k}px;border-radius:${34 * s.k}px;text-align:left;
       background:linear-gradient(180deg,#1A1D26,#0E1016);border:1px solid rgba(255,255,255,.08);
       box-shadow:0 0 ${120 * s.k}px rgba(255,170,0,.14),0 ${40 * s.k}px ${90 * s.k}px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.09)}
-    .qc .card-h{margin:0 0 ${16 * s.k}px}
-    .qc p{font-size:${46 * s.k}px;font-weight:800;line-height:1.22;letter-spacing:-.02em}
+    .qc .card-h{margin:0 0 ${12 * s.k}px}
+    .qc p{font-size:${42 * s.k}px;font-weight:800;line-height:1.22;letter-spacing:-.02em}
     .sticker{flex:1;width:100%}
     .mark{margin-top:0}`,
   body: (s) => `
-    <div class="hd">Only 2% got<em>7 out of 7.</em></div>
+    <div class="head"><div class="only">Only</div><div class="big">2%</div><div class="rest">got 7 out of 7.</div></div>
     <div class="qc"><div class="card-h">A Ball IQ question</div><p>${D7_Q}</p></div>
     <div class="sticker"></div>
     <div class="band"></div>
