@@ -30,6 +30,8 @@ import { fileURLToPath } from 'node:url';
  *      wrong, just wrong in a new place — and the totals would look fixed.
  */
 
+const captureMessage = vi.fn();
+vi.mock('@sentry/react', () => ({ captureMessage: (...a) => captureMessage(...a), captureException: vi.fn() }));
 const insertMock = vi.fn();
 vi.mock('../../src/supabase.js', () => ({
   supabase: { from: () => ({ insert: (row) => insertMock(row) }) },
@@ -135,5 +137,29 @@ describe('no finished game is lost', () => {
     expect(sent).toBe(0);
     expect(readOutbox()).toHaveLength(1);
     expect(insertMock).not.toHaveBeenCalled();
+  });
+});
+
+describe('a game thrown away is reported (8 Dec 2026)', () => {
+  it('rows older than 7 days are dropped AND reported, fresh ones are sent quietly', async () => {
+    captureMessage.mockClear();
+    const old = Date.now() - 8 * 24 * 60 * 60 * 1000;
+    store.set('biq_score_outbox', JSON.stringify([
+      { id: 'a', game_mode: 'daily', score: 5, queued_at: old },
+      { id: 'b', game_mode: 'footle', score: 3, queued_at: Date.now() },
+    ]));
+    const r = await flushScoreOutbox(USER);
+    await new Promise((res) => setTimeout(res, 0));
+    expect(r.dropped).toBe(1);
+    expect(r.sent).toBe(1);
+    expect(captureMessage).toHaveBeenCalledTimes(1);
+    expect(captureMessage.mock.calls[0][0]).toMatch(/dropped 1 game/);
+  });
+  it('nothing dropped, nothing reported', async () => {
+    captureMessage.mockClear();
+    store.set('biq_score_outbox', JSON.stringify([{ id: 'c', game_mode: 'daily', score: 1, queued_at: Date.now() }]));
+    await flushScoreOutbox(USER);
+    await new Promise((res) => setTimeout(res, 0));
+    expect(captureMessage).not.toHaveBeenCalled();
   });
 });

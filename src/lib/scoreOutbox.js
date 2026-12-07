@@ -174,5 +174,15 @@ export async function flushScoreOutbox(userId) {
   const seen = new Set(all.map((r) => r && r.id));
   const since = readOutbox().filter((r) => r && !seen.has(r.id));
   writeOutbox([...kept, ...untouched, ...since]);
+  // ⚠️ A DROPPED GAME IS A LOST GAME, SO SAY SO (8 Dec 2026, Fable's bug
+  // hunt). A row the server kept refusing for a week is thrown away above,
+  // and the caller only logs when something was sent, so a player whose games
+  // never landed (a lapsed sign-in, a grant change) lost them with no trace.
+  // The SDK is imported on demand: this file is on Home's path.
+  if (stale.length) {
+    import('@sentry/react').then((S) => S.captureMessage(`score outbox dropped ${stale.length} game(s) older than 7 days`, {
+      level: 'error', tags: { area: 'score-outbox' }, extra: { dropped: stale.length, modes: stale.map((r) => r && r.game_mode).slice(0, 10) },
+    })).catch(() => { /* reporting must not throw */ });
+  }
   return { sent, dropped: stale.length, kept: kept.length + untouched.length };
 }
