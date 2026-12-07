@@ -1,5 +1,5 @@
 {
-  "captured": "2026-11-30",
+  "captured": "2026-11-30; username_taken added 2026-12-08 (v4_1), read from prod",
   "project": "blcisypmngimqkwxrrdm",
   "source": "has_function_privilege(role, oid, EXECUTE) over pg_proc in schema public (prokind f), read-only via the Supabase MCP connector",
   "refresh": "Re-run the query in tests/unit/rpc-grants.test.js header and replace this file; the test then tells you what changed.",
@@ -533,6 +533,13 @@
       "args": "p_ymd text, p_state jsonb",
       "security_definer": true,
       "anon": false,
+      "authenticated": true
+    },
+    {
+      "name": "username_taken",
+      "args": "p_username text",
+      "security_definer": true,
+      "anon": true,
       "authenticated": true
     }
   ]

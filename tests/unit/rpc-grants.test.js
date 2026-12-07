@@ -73,6 +73,10 @@ for (const dir of DIRS) {
 // The functions anon may execute, by decision. Widening this is a security
 // decision taken in a migration and then here, never one that slips in.
 const ANON_CALLABLE = [
+  // 8 Dec 2026 (v4_1_username_taken): the sign-up screen asks whether one
+  // name is taken before the account is made. A yes or no on a name that is
+  // public on every leaderboard already; profiles stay closed to anon.
+  'username_taken',
   // 20 Nov 2026 (v3_5_ballpark_guesses): a signed-out web player's guess is
   // kept and compared with everyone else's. Counts only come back; the rows
   // themselves are closed to every client role.
