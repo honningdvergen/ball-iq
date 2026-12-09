@@ -35,6 +35,11 @@ let liveUntil = 0
 let liveUserId = null
 let heldBack = 0
 let signOutUnheard = false
+// The player who was on screen until a moment ago (9 Dec 2026). Reads for
+// them that were waiting inside auth-js when the session went leave with the
+// anon key after the sign-out; a guest never asks for that id, so they are
+// held back too, until someone else is shown.
+let goneUserId = null
 
 /** A request held back because no live token was there to send it with. */
 export class NoLiveSessionError extends TypeError {
@@ -55,7 +60,10 @@ export function isHeldBack(err) {
 
 /** useAuth says who is on screen as signed in (null for a guest). */
 export function setShownUser(userId) {
-  shownUserId = userId || null
+  const next = userId || null
+  if (!next && shownUserId) goneUserId = shownUserId
+  if (next) goneUserId = null
+  shownUserId = next
   if (!shownUserId) heldBack = 0
 }
 export function shownUser() { return shownUserId }
@@ -99,12 +107,14 @@ export function takeSignOut() {
 const DATA_PATH = /^\/(rest|functions|storage)\/v1\//
 
 /** Pure: should this request be held back? */
-export function shouldHoldBack({ url, authorization, key, shownUserId: shown }) {
-  if (!shown) return false
-  let p = ''
-  try { p = new URL(url).pathname } catch { return false }
-  if (!DATA_PATH.test(p)) return false
-  return !authorization || authorization === `Bearer ${key}`
+export function shouldHoldBack({ url, authorization, key, shownUserId: shown, goneUserId: gone = null }) {
+  let u
+  try { u = new URL(url) } catch { return false }
+  if (!DATA_PATH.test(u.pathname)) return false
+  if (!(!authorization || authorization === `Bearer ${key}`)) return false
+  if (shown) return true
+  // Signed out a moment ago: a read still naming that player is theirs, not a guest's.
+  return !!gone && decodeURIComponent(u.search).includes(gone)
 }
 
 function headerOf(input, init, name) {
@@ -124,7 +134,7 @@ function headerOf(input, init, name) {
 export function guardFetch(key, baseFetch = (...a) => fetch(...a)) {
   return (input, init) => {
     const url = typeof input === 'string' ? input : (input?.url || String(input))
-    if (shouldHoldBack({ url, authorization: headerOf(input, init, 'Authorization'), key, shownUserId })) {
+    if (shouldHoldBack({ url, authorization: headerOf(input, init, 'Authorization'), key, shownUserId, goneUserId })) {
       heldBack += 1
       let p = ''
       try { p = new URL(url).pathname } catch { /* kept empty */ }
@@ -135,5 +145,5 @@ export function guardFetch(key, baseFetch = (...a) => fetch(...a)) {
 }
 
 /** Tests only. */
-export function _resetLiveSession() { shownUserId = null; liveUntil = 0; liveUserId = null; heldBack = 0; signOutUnheard = false }
+export function _resetLiveSession() { shownUserId = null; liveUntil = 0; liveUserId = null; heldBack = 0; signOutUnheard = false; goneUserId = null }
 export function _heldBackCount() { return heldBack }

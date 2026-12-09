@@ -27,6 +27,7 @@
 //   back      ...then the network returns (token endpoint answers): within
 //             the cooldown, and after it
 //   midway    token expires while the app is open, refresh failing
+//   signout   lapsed, the player taps Sign out, then the network returns
 //   dead      expired session, the server refuses the refresh token
 //
 // "anonDataRequests" counts data requests (rest/functions/storage) sent with
@@ -116,7 +117,7 @@ async function run(name, browser, base, opts) {
   const page = await ctx.newPage()
   page.on('console', (m) => {
     const t = m.text()
-    if (/42501/.test(t)) log.console42501++
+    if (/42501/.test(t)) { log.console42501++; if (process.env.SHOW42501) console.error('[42501]', t.slice(0, 400)) }
     if (/NoLiveSessionError|held back/i.test(t)) log.consoleHeldBack++
   })
   page.on('pageerror', (e) => { log.pageErrors = (log.pageErrors || 0) + 1; log.lastPageError = String(e).slice(0, 200) })
@@ -137,6 +138,7 @@ async function run(name, browser, base, opts) {
     const h = req.headers()
     const anon = !h.authorization || h.authorization === `Bearer ${h.apikey}`
     log.data.push({ at: Date.now(), path: url.pathname, method: req.method(), anon })
+    if (anon && process.env.SHOW42501) console.error('[anon]', req.method(), url.pathname + url.search.slice(0, 120))
     if (anon) {
       const table = url.pathname.split('/').pop()
       return route.fulfill({ status: 401, contentType: 'application/json', body: JSON.stringify({ code: '42501', details: null, hint: null, message: `permission denied for table ${table}` }) })
@@ -215,6 +217,29 @@ async function run(name, browser, base, opts) {
     await page.waitForTimeout(5000)
     out.afterExpiry = await snap('token expired while open, refresh failing')
     await shot('after-expiry')
+  } else if (name === 'signout') {
+    // Sign out while lapsed (the 1.9.3 review, 9 Dec 2026): the server cannot
+    // take it, so the phone must forget the session itself, send nothing as
+    // anon, and stay signed out when the network returns.
+    out.before = await snap('lapsed, before sign-out')
+    const mark = log.data.length
+    await page.getByRole('button', { name: /settings/i }).first().click()
+    await page.waitForTimeout(1500)
+    await page.locator('.settings-row.danger', { hasText: 'Sign out' }).first().click()
+    await page.waitForTimeout(800)
+    await page.getByRole('dialog').getByRole('button', { name: 'Sign out' }).click()
+    await page.waitForTimeout(5000)
+    out.afterTap = await snap('5 s after tapping Sign out, network still down')
+    out.afterTap.anonSinceTap = log.data.slice(mark).filter((d) => d.anon).length
+    await shot('after-signout')
+    tokenMode = 'ok'
+    await page.waitForTimeout(70000)
+    await nudge()
+    await page.waitForTimeout(6000)
+    out.networkBack = await snap('network back, 76 s after the tap')
+    out.networkBack.anonSinceTap = log.data.slice(mark).filter((d) => d.anon).length
+    out.networkBack.userDataSinceTap = log.data.slice(mark).filter((d) => !d.anon).length
+    await shot('signout-network-back')
   } else if (name === 'dead') {
     out.after = await snap('refresh refused')
     await shot('signed-out')
@@ -230,6 +255,7 @@ const SCEN = {
   back: { expiresIn: -3600, tokenMode: 'network', settle: 40000 },
   midway: { expiresIn: 100, tokenMode: 'network', settle: 6000 },
   dead: { expiresIn: -3600, tokenMode: 'dead' },
+  signout: { expiresIn: -3600, tokenMode: 'network', settle: 40000 },
 }
 
 const srv = await serve(distDir)

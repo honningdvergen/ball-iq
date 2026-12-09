@@ -1618,13 +1618,21 @@ export function AuthProvider({ children }) {
     // a shared device from receiving pushes for the account that just signed
     // out. Best-effort, native-only (no-ops on web). (medical auth-session.)
     try { await unregisterPush(signedOutUid) } catch {}
-    setShownUser(null)
     let signOutError = null
     try { ({ error: signOutError } = await supabase.auth.signOut()) } catch (e) { signOutError = e }
     // The server could not take it (lapsed token, no network): forget the
     // session on this phone anyway, or the player is signed in again the
     // moment the network returns (lib/supabase.js, forgetStoredSession).
-    if (signOutError) await forgetStoredSession()
+    // The intent flag is stamped again first: a failing signOut can outlast
+    // its 5 s window, and the SIGNED_OUT this sends must not read as expiry.
+    if (signOutError) {
+      try { localStorage.setItem('biq_signout_intentional_at', String(Date.now())) } catch {}
+      await forgetStoredSession()
+    }
+    // Only now is the guard turned off (9 Dec 2026): turned off before the
+    // session was gone, three reads still in flight for the signed-in player
+    // left with the anon key and were refused (seen in WebKit).
+    setShownUser(null)
     guestFlag.clear()
     setIsGuest(false)
   }

@@ -166,3 +166,25 @@ describe('takeSignOut: a refused session at start-up is not a silent guest', () 
     expect(takeSignOut()).toBe(false);
   });
 });
+
+describe('reads for a player who just signed out (9 Dec 2026)', () => {
+  it('are held back with the anon key; a guest read is not', async () => {
+    const m = await import('../../src/lib/liveSession.js');
+    m._resetLiveSession();
+    const KEY = 'anon-key';
+    const base = 'https://blcisypmngimqkwxrrdm.supabase.co/rest/v1/';
+    m.setShownUser('u-gone');
+    m.setShownUser(null);
+    let sent = 0;
+    const f = m.guardFetch(KEY, async () => { sent++; return new Response('[]'); });
+    const anon = { headers: { Authorization: `Bearer ${KEY}` } };
+    await expect(f(base + 'profiles?select=*&id=eq.u-gone', anon)).rejects.toThrow(/held back/);
+    await f(base + 'top10_results?select=*&day=eq.59', anon);
+    expect(sent).toBe(1);
+    m.setShownUser('u-next');
+    m.setShownUser(null);
+    await f(base + 'profiles?select=*&id=eq.u-gone', anon);
+    expect(sent).toBe(2);
+    m._resetLiveSession();
+  });
+});
