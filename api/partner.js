@@ -119,6 +119,7 @@ export function renderPartnerPage(s) {
   <p>Android installs are counted by the Ball IQ app itself. The first time it opens, Google Play tells it which link it was installed from, and that counts as one install for you.</p>
   <p>Apple only reports a number once at least 5 people have installed from your link, and only counts installs made within a day of the tap, so its number can be lower than the real one.</p>
   <p>Google's own count arrives a few days late and is here to check against. Nothing is ever taken off any of these numbers.</p>
+  <p>For each store we pay on whichever count is higher.</p>
   <p>Questions: hello@balliq.app</p>
 </section>`;
   return page(`${s?.name || 'Partner'} · Ball IQ`, body);

@@ -73,6 +73,7 @@ describe('partner page', () => {
     expect(html).not.toContain('268');
     expect(html.match(/class="big"/g)).toHaveLength(1);
     expect(html).toContain('Nothing is ever taken off any of these numbers.');
+    expect(html).toContain('For each store we pay on whichever count is higher.');
   });
 
   it('prints no dash as punctuation', () => {
