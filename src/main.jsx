@@ -47,7 +47,8 @@ const LEAVING_NOISE = /Unable to preload CSS|Failed to fetch dynamically importe
 // Capacitor origin is https://localhost.
 const _isLocalPreview = typeof window !== 'undefined' &&
   !window.Capacitor?.isNativePlatform?.() &&
-  /^(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])$/.test(window.location.hostname)
+  // ...and a machine's own names for itself: http://balliq.test sent 92 events as production (BALL-IQ-3R, Nov 2026).
+  /^(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\]|.+\.(test|localhost))$/.test(window.location.hostname)
 if (import.meta.env.VITE_SENTRY_DSN && !_isLocalPreview) {
   // Native-gate performance tracing: the privacy policy states the *app* runs
   // no analytics, but browserTracingIntegration sampling records navigation/
