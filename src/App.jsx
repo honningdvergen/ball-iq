@@ -3777,6 +3777,16 @@ function AppInner() {
   // day before it was one of this phone's daily games. Here, as the app
   // starts, because someone may not open History for weeks.
   useEffect(() => { mysteryPhoneDay(); }, []);
+  // Which creator link brought this install (lib/installReferrer.js, 1.9.3):
+  // Android only, read once per install, a little after launch so it never
+  // competes with Home's first load. The module is fetched only here.
+  useEffect(() => {
+    if (!IS_NATIVE || Capacitor.getPlatform?.() !== "android") return undefined;
+    const t = setTimeout(() => {
+      import("./lib/installReferrer.js").then((m) => m.reportInstallReferrer()).catch(() => {});
+    }, 2000);
+    return () => clearTimeout(t);
+  }, []);
   useEffect(() => {
     // Only a tab's own scroll is noted. A full screen over the tabs (a game,
     // Settings) scrolls too, and noting that against the tab under it lost

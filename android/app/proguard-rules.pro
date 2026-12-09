@@ -53,6 +53,12 @@
 # ── This app ────────────────────────────────────────────────────────────────
 -keep class app.balliq.** { *; }
 
+# ── Play Install Referrer (1.9.3, InstallReferrerPlugin) ────────────────────
+# It binds to the Play Store's service over AIDL. Kept whole rather than
+# trusting its consumer rules: a stripped stub fails only on a device.
+-keep class com.android.installreferrer.** { *; }
+-dontwarn com.android.installreferrer.**
+
 # ── Firebase / Play services, referenced by push even where unused ──────────
 -dontwarn com.google.android.gms.**
 -dontwarn com.google.firebase.**
