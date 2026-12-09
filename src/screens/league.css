@@ -157,8 +157,9 @@
    the server sends the first 10 and your rows, each with its true rank. The place column is 44 so "=298" fits
    (names at 88, not 76), on a trimmed table only: a league of up to 50 is drawn exactly as before. Between the
    10th row and yours, "288 more" in a 32 row between two dashed hairlines, in place of the solid one. */
-.lg-pg .lg-tb.is-big .lg-lab,.lg-pg .lg-tb.is-big .lg-r{grid-template-columns:44px minmax(0,1fr) 40px 44px;}
-.lg-pg .lg-tb.is-big.no-today .lg-lab,.lg-pg .lg-tb.is-big.no-today .lg-r{grid-template-columns:44px minmax(0,1fr) 44px;}
+/* --lg-plw (LeagueScreen fitTable): the width of the widest place, set only when a name would wrap at 44. */
+.lg-pg .lg-tb.is-big .lg-lab,.lg-pg .lg-tb.is-big .lg-r{grid-template-columns:var(--lg-plw,44px) minmax(0,1fr) 40px 44px;}
+.lg-pg .lg-tb.is-big.no-today .lg-lab,.lg-pg .lg-tb.is-big.no-today .lg-r{grid-template-columns:var(--lg-plw,44px) minmax(0,1fr) 44px;}
 .lg-pg .lg-gap{display:flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:32px;padding:0 16px;border-top:1px dashed rgba(255,255,255,0.14);border-bottom:1px dashed rgba(255,255,255,0.14);font-size:12px;line-height:15px;font-weight:600;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
 .lg-pg .lg-lab{height:32px;align-items:center;font-size:12px;line-height:15px;font-weight:700;letter-spacing:0.02em;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .lg-pg .lg-lab span{justify-self:end;white-space:nowrap;}

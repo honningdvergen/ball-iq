@@ -188,7 +188,27 @@ describe('the "N more" row', () => {
     const order = [...html.matchAll(/class="lg-(?:r(?: is-me)?|gap)" role="row"><span(?: class="lg-pl")? role="cell">([^<]*)</g)].map((m) => m[1]);
     expect(order).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '288 more', '=298', '=298', '301']);
     expect(html).toContain('Joint 298th of 600');
-    expect(read('../../src/screens/league.css')).toMatch(/\.lg-pg \.lg-tb\.is-big \.lg-lab,\.lg-pg \.lg-tb\.is-big \.lg-r\{grid-template-columns:44px /);
+    // 44 as drawn, unless fitTable hands over the width of the widest place (--lg-plw, below).
+    expect(read('../../src/screens/league.css')).toMatch(/\.lg-pg \.lg-tb\.is-big \.lg-lab,\.lg-pg \.lg-tb\.is-big \.lg-r\{grid-template-columns:var\(--lg-plw,44px\) /);
+  });
+  // 9 Dec 2026, the 1.9.3 polish. Measured in WebKit on a table of 1,000 (bug-hunt-1.9.3-shots, table-*):
+  // the app's own English guest names look the same before and after at 393, 360 and 320; a typed name of
+  // 22 characters in three words took three lines at 320 and made every row 60 high (table 844), now 44
+  // (636); the Spanish guest names keep the 16 step at 393 instead of dropping to 13.5.
+  it('a big table\'s place column is tightened only when that lowers the rows or lets the names keep their line', () => {
+    const screen = read('../../src/screens/LeagueScreen.jsx');
+    const fit = screen.slice(screen.indexOf('function fitTable(root) {'), screen.indexOf('// Before the first paint, after every render'));
+    // Cleared first on every fit, so a table that no longer needs it goes back to the drawn 44.
+    expect(fit.indexOf('tb.style.removeProperty("--lg-plw")')).toBeGreaterThan(0);
+    expect(fit.indexOf('tb.style.removeProperty("--lg-plw")')).toBeLessThan(fit.indexOf('let now = settle()'));
+    // Only a trimmed table, and only when a name had to step down.
+    expect(fit).toMatch(/if \(tb\.classList\.contains\("is-big"\) && now\.stepped\) \{/);
+    // Never under a small league's 28, never wider than the drawn 44.
+    expect(fit).toMatch(/Math\.ceil\(widest\) < 44/);
+    expect(fit).toMatch(/`\$\{Math\.max\(28, Math\.ceil\(widest\)\)\}px`/);
+    // Kept only if better; otherwise put back and fitted again as drawn.
+    expect(fit).toMatch(/const better = tight\.top < now\.top - 0\.5 \|\| /);
+    expect(fit).toMatch(/else \{ tb\.style\.removeProperty\("--lg-plw"\); now = settle\(\); \}/);
   });
 });
 

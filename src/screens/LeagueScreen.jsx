@@ -475,8 +475,8 @@ function fitTable(root) {
   if (!tb) return;
   delete tb.dataset.tall;
   tb.style.removeProperty("--lg-rh");
+  tb.style.removeProperty("--lg-plw");
   const rows = [...tb.querySelectorAll(".lg-r")];
-  rows.forEach((r) => delete r.dataset.fit);
   // One size for the whole table: if any name runs past one line, every name takes the 13.5 step.
   // A name "runs past one line" when its text's lines start more than half a line apart: the smaller
   // "You" tag beside a name sits a few pixels lower on the same line and is not a second line.
@@ -489,12 +489,42 @@ function fitTable(root) {
     const half = (parseFloat(getComputedStyle(el).lineHeight) || 20) / 2;
     return tops.length > 1 && Math.max(...tops) - Math.min(...tops) > half * (el.getBoundingClientRect().height / (el.offsetHeight || 1) || 1);
   };
-  if (rows.some(wraps)) {
-    rows.forEach((r) => { r.dataset.fit = "s"; });
-    rows.forEach((r) => { if (wraps(r)) r.dataset.fit = "w"; });
+  // The steps, and what came of them: the tallest row, how many names are on two lines, whether any stepped down.
+  const settle = () => {
+    rows.forEach((r) => delete r.dataset.fit);
+    if (rows.some(wraps)) {
+      rows.forEach((r) => { r.dataset.fit = "s"; });
+      rows.forEach((r) => { if (wraps(r)) r.dataset.fit = "w"; });
+    }
+    const hs = rows.map((r) => r.getBoundingClientRect().height);
+    return { hs, top: Math.max(0, ...hs), two: rows.filter((r) => r.dataset.fit === "w").length, stepped: rows.some((r) => r.dataset.fit) };
+  };
+  let now = settle();
+  // A BIG TABLE GIVES ITS NAMES THE ROOM ITS PLACES DO NOT USE, WHEN THAT HELPS (9 Dec 2026). Its place
+  // column is drawn 44 wide so "=298" has air (league.css .lg-tb.is-big), which leaves a name 84 on a
+  // 320 phone. A long name of three words ("Maximilian Hartmann 22", the 22 a name may have) then ran to
+  // three lines, and one such row makes every row 60 high. So the column is tried at the width of its
+  // widest place (never under a small league's 28), and kept ONLY if the rows come out lower, or every
+  // name keeps one line that did not before. The app's own guest names gain nothing from it at any
+  // width, so for them the table stays exactly as drawn.
+  if (tb.classList.contains("is-big") && now.stepped) {
+    const z = tb.getBoundingClientRect().width / (tb.offsetWidth || 1) || 1;
+    const widest = Math.max(0, ...rows.map((r) => {
+      const el = r.querySelector(".lg-pl");
+      if (!el) return 0;
+      const g = document.createRange();
+      g.selectNodeContents(el);
+      return g.getBoundingClientRect().width / z;
+    }));
+    if (widest > 0 && Math.ceil(widest) < 44) {
+      tb.style.setProperty("--lg-plw", `${Math.max(28, Math.ceil(widest))}px`);
+      const tight = settle();
+      const better = tight.top < now.top - 0.5 || (Math.abs(tight.top - now.top) <= 0.5 && tight.two === 0 && now.two > 0) || (!tight.stepped && now.stepped);
+      if (better) now = tight;
+      else { tb.style.removeProperty("--lg-plw"); now = settle(); }
+    }
   }
-  const hs = rows.map((r) => r.getBoundingClientRect().height);
-  const top = Math.max(0, ...hs);
+  const { hs, top } = now;
   if (hs.some((h) => top - h > 0.5)) {
     const z = tb.getBoundingClientRect().width / (tb.offsetWidth || 1) || 1;
     tb.style.setProperty("--lg-rh", `${top / z}px`);
