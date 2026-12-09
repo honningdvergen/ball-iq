@@ -1466,7 +1466,7 @@ export default {
   'oh.codePh': 'Escríbelo aquí',
   'oh.codeAria': 'Código de sala, código de liga o palabra de liga', // Not yet read by a native reviewer (9 Dec 2026)
   'oh.join': 'Entrar',
-  'oh.codeHint': 'Salas: un código de 6 caracteres. Ligas: un código o una palabra.', // Not yet read by a native reviewer (9 Dec 2026)
+  'oh.codeHint': 'Sala: 6 caracteres. Liga: código o palabra.', // Not yet read by a native reviewer (9 Dec 2026)
   'oh.recent': 'Rivales recientes',
   'oh.won': 'Ganada {line}',
   'oh.lost': 'Perdida {line}',

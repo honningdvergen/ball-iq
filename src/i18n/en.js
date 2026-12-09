@@ -1477,7 +1477,7 @@ export default registerEnglish({
   'oh.codePh': 'Type it here',
   'oh.codeAria': 'Room code, league code or league word',
   'oh.join': 'Join',
-  'oh.codeHint': 'Rooms: a 6-character code. Leagues: a code or word.',
+  'oh.codeHint': 'Room: 6 characters. League: code or word.',
   'oh.recent': 'Recent opponents',
   'oh.won': 'Won {line}',
   'oh.lost': 'Lost {line}',

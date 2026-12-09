@@ -135,7 +135,7 @@ describe('the join sheet opened from a word', () => {
 
 describe('the words', () => {
   it('English and Spanish', () => {
-    expect(en['oh.codeHint']).toBe('Rooms: a 6-character code. Leagues: a code or word.');
+    expect(en['oh.codeHint']).toBe('Room: 6 characters. League: code or word.');
     expect(en['oh.codeAria']).toBe('Room code, league code or league word');
     expect(en['lg.err.no_word']).toBe('Nothing has that code or word. Check it and try again.');
     expect(lg.ERROR_COPY.no_word).toBe(en['lg.err.no_word']);

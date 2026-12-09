@@ -237,7 +237,7 @@ export const STEP7_EN = {
   // 9 Dec 2026 (build 1.9.3): the box takes a league's 8-character code too, so its name and hint say so.
   'oh.codeAria': 'Room code, league code or league word',
   'oh.join': 'Join',
-  'oh.codeHint': 'Rooms: a 6-character code. Leagues: a code or word.',
+  'oh.codeHint': 'Room: 6 characters. League: code or word.',
   'oh.recent': 'Recent opponents',
   'oh.won': 'Won {line}',
   'oh.lost': 'Lost {line}',
