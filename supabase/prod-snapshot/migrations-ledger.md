@@ -318,7 +318,7 @@ advisor: nothing new beyond the two partner tables (RLS, no policy, by design) a
 Not yet done: league-sql.test.js 'create, join, the table and a claim' fails under PGlite on main before v4_3 too
 (expected 7, got 16 for the claimer's points); a test-fixture question, not a v4_3 change.
 
-## v4_4_partner_installs_live — WRITTEN 9 Dec 2026, NOT APPLIED (HQ applies it) (brief ball-iq-audit/2026-12-09/outreach/BRIEF-1.9.3-install-counting.md)
+## v4_4_partner_installs_live — APPLIED 9 Dec 2026 about 16:50 Oslo on Alex's yes ("Yes, obviously you can"); read back: one partner_stats(p_token text), security definer, anon + authenticated execute, app_installs in the body, null token answers null (brief ball-iq-audit/2026-12-09/outreach/BRIEF-1.9.3-install-counting.md)
 partner_stats(text) gains app_installs { android, days, since }: 'install-referrer' rows (written by the 1.9.3 Android
 app, src/lib/installReferrer.js, meta { src, platform }, anonymous) with the partner's src, platform android, since
 starts_at; since is the London day of the first such row from any partner, null until one exists. Same signature,
