@@ -4467,7 +4467,20 @@ function AppInner() {
     };
     window.addEventListener('online', back);
     document.addEventListener('visibilitychange', back);
-    return () => { window.removeEventListener('online', back); document.removeEventListener('visibilitychange', back); };
+    // THE TOKEN IS BACK (9 Dec 2026, lib/liveSession.js): writes held back for
+    // want of a live token are sent now, and the push token saved (its save
+    // also re-sends the reminder hour). useAuth reads the profile again.
+    const sessionBack = (e) => {
+      if (e?.detail?.userId !== user.id) return;
+      last = 0;
+      back();
+      registerPush(user.id, { requestPermission: false });
+    };
+    window.addEventListener('biq:session-back', sessionBack);
+    return () => {
+      window.removeEventListener('online', back); document.removeEventListener('visibilitychange', back);
+      window.removeEventListener('biq:session-back', sessionBack);
+    };
   }, [user?.id]);
 
 

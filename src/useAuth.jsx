@@ -17,6 +17,7 @@ import { unregisterPush } from './lib/push.js'
 import { syncOwed, clearSyncOwed, markSyncOwed } from './lib/syncOwed.js'
 import { serverErrorKey, logServerError } from './lib/serverErrors.js'
 import { t } from './i18n/index.js'
+import { setShownUser, isHeldBack, takeSignOut, tokenLive } from './lib/liveSession.js'
 
 // PostHog identity (web only). public/ph.js is consent-gated and never loads
 // in the native app, so window.posthog only exists where it may be used. The
@@ -200,6 +201,7 @@ export function AuthProvider({ children }) {
 
     const applySession = (session) => {
       activeUserIdRef.current = session?.user?.id ?? null
+      setShownUser(activeUserIdRef.current)
       setUser(session?.user ?? null)
       // Sprint #61 DD3: tag initial-session user. onAuthStateChange handles
       // subsequent sign-ins / sign-outs.
@@ -287,6 +289,10 @@ export function AuthProvider({ children }) {
           applySession({ user: stored.user })
         } else {
           applySession(null)
+          // The server refused the stored session while the client started up
+          // (lib/liveSession.js takeSignOut): the player was signed in a moment
+          // ago, so they get the same calm word as a sign-out mid-session.
+          if (takeSignOut()) promptExpired()
         }
       }).catch(() => applySession(null))
     }
@@ -328,6 +334,7 @@ export function AuthProvider({ children }) {
           return
         }
         activeUserIdRef.current = session?.user?.id ?? null
+        setShownUser(activeUserIdRef.current)
         setUser(session?.user ?? null)
         if (event === 'PASSWORD_RECOVERY') setPasswordRecovery(true)
         if (session?.user) {
@@ -450,17 +457,21 @@ export function AuthProvider({ children }) {
         // we open the auth overlay with an "expired" reason so the user can
         // re-authenticate without losing their place (they're now a guest).
         if (event === 'SIGNED_OUT') {
-          let intentional = false
-          try {
-            const flagAt = parseInt(localStorage.getItem('biq_signout_intentional_at') || '0', 10)
-            intentional = flagAt > 0 && (Date.now() - flagAt) < 5000
-          } catch {}
-          if (!intentional) {
-            try { window.dispatchEvent(new CustomEvent('biq:session-expired')) } catch {}
-            setAuthPromptReason('expired')
-            setAuthPromptOpen(true)
-          }
+          takeSignOut()   // heard here; the boot path must not say it twice
+          promptExpired()
         }
+    }
+    function promptExpired() {
+      let intentional = false
+      try {
+        const flagAt = parseInt(localStorage.getItem('biq_signout_intentional_at') || '0', 10)
+        intentional = flagAt > 0 && (Date.now() - flagAt) < 5000
+      } catch {}
+      if (!intentional) {
+        try { window.dispatchEvent(new CustomEvent('biq:session-expired')) } catch {}
+        setAuthPromptReason('expired')
+        setAuthPromptOpen(true)
+      }
     }
     const { data: { subscription } } = supabase.auth.onAuthStateChange((event, session) => onAuthEvent(event, session))
 
@@ -493,9 +504,34 @@ export function AuthProvider({ children }) {
       if (Date.now() - at < 15000) return
       loadProfile(userId, userObj, 1)
     }
+    // THE TOKEN IS BACK after reads were held back for want of one (9 Dec
+    // 2026, lib/liveSession.js): read the profile again for the same player,
+    // whatever the throttle says. Its hydrate sends the owed streak days and
+    // the ledgers; App flushes the score outbox and saves the push token.
+    const back = (e) => {
+      const { userId, userObj } = lastLoadRef.current
+      if (!userId || e?.detail?.userId !== userId || activeUserIdRef.current !== userId) return
+      loadProfile(userId, userObj, 1)
+    }
+    // Coming back to the app with a dead token: ask for the session, which
+    // refreshes it. supabase-js does this itself on visibilitychange; the
+    // native resume is the second witness, in case a WebView misses that one.
+    let resumeSub = null
+    if (Capacitor.isNativePlatform?.()) {
+      try {
+        resumeSub = CapApp.addListener('resume', () => {
+          if (activeUserIdRef.current && !tokenLive()) supabase.auth.getSession().catch(() => {})
+        })
+      } catch { /* no App plugin: visibilitychange still covers it */ }
+    }
     window.addEventListener('online', again)
     document.addEventListener('visibilitychange', again)
-    return () => { window.removeEventListener('online', again); document.removeEventListener('visibilitychange', again) }
+    window.addEventListener('biq:session-back', back)
+    return () => {
+      window.removeEventListener('online', again); document.removeEventListener('visibilitychange', again)
+      window.removeEventListener('biq:session-back', back)
+      Promise.resolve(resumeSub).then((h) => h?.remove?.()).catch(() => {})
+    }
     // loadProfile is a fresh function each render but reads only refs and setters.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
@@ -550,10 +586,16 @@ export function AuthProvider({ children }) {
       const { data: gameStateData, error: gameStateError, status: gameStateStatus } = gameStateResult
 
       if (profileError) {
-        console.error('[loadProfile] profiles error', { userId, status: profileStatus, code: profileError.code, message: profileError.message, details: profileError.details, hint: profileError.hint })
         // Not hydrated: statsHydratedFor() stays false, so nothing writes this
         // phone's totals over the account's (see the note at its definition).
-        Sentry.captureException(profileError, { tags: { area: 'load-profile' } })
+        if (isHeldBack(profileError)) {
+          // No live token (lib/liveSession.js): not an error. The read runs
+          // again when the token is back ('biq:session-back' below).
+          console.warn('[loadProfile] held back: no live session yet', { userId })
+        } else {
+          console.error('[loadProfile] profiles error', { userId, status: profileStatus, code: profileError.code, message: profileError.message, details: profileError.details, hint: profileError.hint })
+          Sentry.captureException(profileError, { tags: { area: 'load-profile' } })
+        }
         retryLoadProfile(userId, userObj, attempt)
         return
       }
@@ -577,7 +619,7 @@ export function AuthProvider({ children }) {
       let gameState = null
       if (gameStateError) {
         console.error('[loadProfile] user_game_state error (non-fatal)', { userId, status: gameStateStatus, code: gameStateError.code, message: gameStateError.message })
-        Sentry.captureException(gameStateError, { tags: { area: 'load-game-state' } })
+        if (!isHeldBack(gameStateError)) Sentry.captureException(gameStateError, { tags: { area: 'load-game-state' } })
       } else if (!gameStateData) {
         console.warn('[loadProfile] no user_game_state row for user — trigger should have created one', { userId })
         Sentry.captureMessage('Empty result: user_game_state row missing for authenticated user', {
@@ -1576,6 +1618,7 @@ export function AuthProvider({ children }) {
     // a shared device from receiving pushes for the account that just signed
     // out. Best-effort, native-only (no-ops on web). (medical auth-session.)
     try { await unregisterPush(signedOutUid) } catch {}
+    setShownUser(null)
     await supabase.auth.signOut()
     guestFlag.clear()
     setIsGuest(false)

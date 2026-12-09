@@ -1,6 +1,7 @@
 import { createClient } from '@supabase/supabase-js'
 import { Capacitor } from '@capacitor/core'
 import { Preferences } from '@capacitor/preferences'
+import { guardFetch, noteSession } from './lib/liveSession.js'
 
 // Trim both values defensively. Trailing whitespace / newlines slip in
 // through env-var managers (Vercel dashboard paste, .env files saved by
@@ -99,6 +100,21 @@ export const supabase = createClient(supabaseUrl, supabaseKey, {
     storageKey: STORAGE_KEY,
     ...(isNative ? { storage: nativeStorage } : {}),
   },
+  // A request about to leave with the anon key while a signed-in player is on
+  // screen is held back like an offline fetch (lib/liveSession.js says why:
+  // the lapsed session, Sentry BALL-IQ-3V/3W/3X).
+  global: { fetch: guardFetch(supabaseKey) },
+})
+
+// Every auth event feeds the "token is live" flag. Subscribed here, at load,
+// so it hears events useAuth would miss: a refresh refused while the client
+// starts up sends SIGNED_OUT before any screen has subscribed. When a live
+// token arrives after requests were held back, say so outside this callback
+// (supabase-js must not be called from inside it): useAuth and App reload
+// what was skipped.
+supabase.auth?.onAuthStateChange?.((event, session) => {
+  const back = noteSession(event, session)
+  if (back) setTimeout(() => { try { window.dispatchEvent(new CustomEvent('biq:session-back', { detail: back })) } catch { /* no window */ } }, 0)
 })
 
 // Read the persisted session blob WITHOUT going through supabase-js.
