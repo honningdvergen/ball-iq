@@ -230,7 +230,7 @@ export const ERROR_COPY = {
   bad_display_name: 'Pick another name to play under.',
   rate_limited: 'Too many tries for now. Have another go in a bit.',
   too_many: "You're in ten leagues already. Leave one to join this.",
-  full: 'This league is full: twenty players.',
+  full: 'This league is full: 1,000 players.',
   not_found: "That invite doesn't open a league. Ask for a fresh link.",
   offline: "Couldn't reach Ball IQ. Check your connection and try again.",
   unavailable: "Leagues aren't open yet. Try again soon.",

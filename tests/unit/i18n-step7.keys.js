@@ -164,7 +164,7 @@ export const STEP7_EN = {
   'lg.err.bad_display_name': 'Pick another name to play under.',
   'lg.err.rate_limited': 'Too many tries for now. Have another go in a bit.',
   'lg.err.too_many': 'You\'re in ten leagues already. Leave one to join this.',
-  'lg.err.full': 'This league is full: twenty players.',
+  'lg.err.full': 'This league is full: 1,000 players.',
   'lg.err.not_found': 'That invite doesn\'t open a league. Ask for a fresh link.',
   'lg.err.offline': 'Couldn\'t reach Ball IQ. Check your connection and try again.',
   'lg.err.unavailable': 'Leagues aren\'t open yet. Try again soon.',
