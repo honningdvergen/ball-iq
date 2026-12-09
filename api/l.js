@@ -16,11 +16,13 @@
 // compares them): importing that file would pull the Supabase client into this
 // edge bundle.
 //
-// ⚠️ /l/ IS NOT YET IN apple-app-site-association on purpose: an iOS install
-// older than the first build with the league handler (29 Oct 2026, App.jsx
-// tryCapture) would catch the link and land on Home; in the browser the web
-// join works. Add /l/* there the day that build is live in the App Store. The
-// Android intent filter already lists /l/ (it ships inside the build).
+// /l/* IS IN apple-app-site-association since 9 Dec 2026 (build 1.9.3's
+// change): it was held out while an iOS install older than the first build
+// with the league handler (29 Oct 2026, App.jsx tryCapture) would catch the
+// link and land on Home. 1.9.2, live in the App Store, has the handler, so an
+// iPhone with the app now opens the join sheet in the app; without the app
+// the link still comes here. The Android intent filter lists /l/ too (it
+// ships inside the build).
 
 export const config = { runtime: 'edge' };
 

@@ -81,7 +81,7 @@ describe('the league invite landing', () => {
     }
   });
 
-  it('is wired as a rewrite beside /c/, and NOT in the deep-link files', () => {
+  it('is wired as a rewrite beside /c/, and in both deep-link files', () => {
     const v = JSON.parse(read('../../vercel.json'));
     const rw = v.rewrites.map((r) => r.source);
     expect(v.rewrites.find((r) => r.source === '/l/:token')?.destination).toBe('/api/l?t=:token');
@@ -90,10 +90,15 @@ describe('the league invite landing', () => {
     expect(rw.slice(0, rw.indexOf('/l/:token')).filter((src) => /^\/(\(\.\*\)|:)/.test(src))).toEqual([]);
     // Phase 2 (29 Oct 2026): the Android intent filter ships inside the build,
     // so it lists /l/. apple-app-site-association is served to EVERY install,
-    // so /l/ stays out of it until the first build with the league handler is
-    // live in the App Store (an older install would catch the link and land on
-    // Home). Flip this line on that release day.
-    expect(read('../../public/.well-known/apple-app-site-association')).not.toMatch(/"\/l\//);
+    // so /l/ stayed out of it until the first build with the league handler
+    // was live in the App Store (an older install would catch the link and
+    // land on Home). 9 Dec 2026 (build 1.9.3): 1.9.2 is live with it, so /l/*
+    // is in, beside the other app links.
+    const aasa = JSON.parse(read('../../public/.well-known/apple-app-site-association'));
+    const paths = aasa.applinks.details.flatMap((d) => d.components.map((c) => c['/']));
+    expect(paths).toContain('/l/*');
+    expect(paths).toEqual(expect.arrayContaining(['/join/*', '/c/*', '/open/*']));
+    expect(aasa.applinks.details.every((d) => d.appIDs.includes('A99W5L256P.app.balliq'))).toBe(true);
     expect(read('../../android/app/src/main/AndroidManifest.xml')).toMatch(/pathPrefix="\/l\/"/);
   });
 });

@@ -1102,9 +1102,10 @@ if (IS_NATIVE) { try { document.documentElement.classList.add("native-app"); } c
 // players are in the app (30-35 signed-in a week), and the web card only ever
 // showed to someone already in one. Every league surface now runs in the
 // native shell too; the next native build carries it. The /l/ Universal Link
-// stays OUT of apple-app-site-association until that build is live (an older
-// install would catch the link and land on Home); the Android intent filter
-// ships inside the build, so it is already in the manifest.
+// stayed OUT of apple-app-site-association until that build was live (an older
+// install would catch the link and land on Home); it is in since 9 Dec 2026,
+// as 1.9.2 in the App Store has the handler. The Android intent filter ships
+// inside the build, so it was already in the manifest.
 // ⚠️ 10 Nov 2026: phase 2 added this flag but left the sheets, the table screen
 // and the result sync on LEAGUES_WEB (web only), so in the app "Start a league"
 // set state that nothing rendered and the player landed on Home. Found on the

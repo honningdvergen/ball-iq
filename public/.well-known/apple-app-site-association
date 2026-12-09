@@ -15,6 +15,10 @@
           {
             "/": "/open/*",
             "comment": "Store event cards (App Store In-App Events, Play promotional content) open a game in the Ball IQ app"
+          },
+          {
+            "/": "/l/*",
+            "comment": "Mates' league invite links open the league's join sheet in the Ball IQ app (handler live since 1.9.2)"
           }
         ]
       }
