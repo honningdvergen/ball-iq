@@ -1637,6 +1637,10 @@ export function AuthProvider({ children }) {
     if (signOutError) {
       try { localStorage.setItem('biq_signout_intentional_at', String(Date.now())) } catch {}
       await forgetStoredSession()
+      // Whether or not the library sent SIGNED_OUT (it does through
+      // _removeSession today; a later auth-js may not), this phone is signed
+      // out now: the screen must not keep showing the player until a restart.
+      setUser(null)
     }
     // Only now is the guard turned off (9 Dec 2026): turned off before the
     // session was gone, three reads still in flight for the signed-in player

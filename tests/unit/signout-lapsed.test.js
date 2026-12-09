@@ -57,6 +57,8 @@ describe('a sign-out the server could not take still signs the phone out', () =>
     const src = readFileSync(new URL('../../src/useAuth.jsx', import.meta.url), 'utf8');
     expect(src).toMatch(/\(\{ error: signOutError \} = await supabase\.auth\.signOut\(\)\)/);
     expect(src).toMatch(/if \(signOutError\) \{[\s\S]{0,200}await forgetStoredSession\(\)/);
+    // And the screen is told directly, not only through the library's SIGNED_OUT.
+    expect(src).toMatch(/await forgetStoredSession\(\)[\s\S]{0,400}setUser\(null\)\n    \}/);
     // The guard stays on until the session is gone (anon reads were refused otherwise).
     expect(src.indexOf("setShownUser(null)\n    guestFlag.clear()")).toBeGreaterThan(src.indexOf("await forgetStoredSession()"));
   });
