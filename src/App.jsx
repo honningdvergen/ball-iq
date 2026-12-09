@@ -4464,6 +4464,9 @@ function AppInner() {
       flushScoreOutbox(user.id)
         .then(({ sent, dropped }) => { if (sent) loopEvent('score-outbox-flushed', { sent, dropped }); })
         .catch(() => { /* not back after all */ });
+      // The league's waiting results too (9 Dec 2026): sent only at a cold start,
+      // one could miss the server's window for good (lib/leagueResults.js).
+      try { if (LEAGUES_ON && localStorage.getItem("biq_league_outbox")) import("./lib/leagues.js").then((m) => m.flushLeagueOutbox()).catch(() => {}); } catch { /* private mode */ }
     };
     window.addEventListener('online', back);
     document.addEventListener('visibilitychange', back);

@@ -171,6 +171,31 @@ describe('recordLeagueResult: two panels, one request', () => {
     expect(lib.readLeagueOutbox()).toEqual([]);
   });
 
+  // 9 Dec 2026, the bug hunt of 1.9.3. The server takes a day's result until
+  // noon UTC the next day and answers null after that; a null is final here.
+  // So a result that waits must go as soon as the phone is back, not at the
+  // app's next cold start: App.jsx sends the outbox from the same handler that
+  // sends the score outbox ('online' and the return to the app).
+  it('a waiting result the server no longer takes is dropped for good, so the app sends it when the phone comes back', async () => {
+    const lib = await fresh();
+    lib.queueLeagueResult({ game: 'footle', edition: 166, bucket: 3, won: true });
+    session();
+    fetchMock.mockImplementation(async () => ({ ok: true, status: 200, text: async () => 'null' }));
+    await lib.flushLeagueOutbox();
+    expect(lib.readLeagueOutbox()).toEqual([]);
+    // Marked as sent: a later results panel never asks again.
+    expect(store.biq_lr_footle_166).toBe('1');
+    const { readFileSync } = await import('node:fs');
+    const { fileURLToPath } = await import('node:url');
+    const app = readFileSync(fileURLToPath(new URL('../../src/App.jsx', import.meta.url)), 'utf8');
+    const from = app.indexOf('AND WHEN THE PHONE COMES BACK');
+    const back = app.slice(from, app.indexOf("window.addEventListener('online', back)", from));
+    expect(from).toBeGreaterThan(0);
+    expect(back).toMatch(/flushScoreOutbox\(user\.id\)/);
+    expect(back).toMatch(/biq_league_outbox/);
+    expect(back).toMatch(/flushLeagueOutbox\(\)/);
+  });
+
   it('the outbox keeps the last sixteen, one per puzzle', async () => {
     const lib = await fresh();
     for (let i = 0; i < 20; i++) lib.queueLeagueResult({ game: 'daily7', edition: 20000 + i, bucket: 5, won: true });
