@@ -206,10 +206,13 @@ describe('big leagues (v4_3), the shape', () => {
     // get_my_leagues is not replaced: the Home card reads the whole table.
     expect(MIG43).not.toMatch(/function public\.get_my_leagues/);
   });
-  it('no client asks for the trim yet (the screen that reads it waits for Alex): 1.9.2 and this build get every row', () => {
+  // 9 Dec 2026 (build 1.9.3, BRIEF-1.9.3-league-screens.md): the screen that reads a trimmed table is
+  // built, so this build asks for the trim. 1.9.2 and older leave it out and still get every row.
+  it('this build asks for the trim in the one table call; nothing else passes it', () => {
     const LIB = read('../../src/lib/leagues.js');
-    expect(LIB).toContain("call('get_league_table', { p_league_id: id, p_week_start: weekStart })");
-    for (const f of ['../../src/lib/leagues.js', '../../src/lib/leagueWeeks.js', '../../src/screens/LeagueScreen.jsx', '../../src/components/LeagueHomeCard.jsx']) {
+    expect(LIB).toContain("call('get_league_table', { p_league_id: id, p_week_start: weekStart, p_trim: true })");
+    expect(LIB.match(/p_trim: true/g)).toHaveLength(1);
+    for (const f of ['../../src/lib/leagueWeeks.js', '../../src/screens/LeagueScreen.jsx', '../../src/components/LeagueHomeCard.jsx']) {
       expect(read(f), f).not.toMatch(/p_trim/);
     }
   });

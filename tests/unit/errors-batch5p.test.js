@@ -12,7 +12,8 @@ describe('errors that used to be silent or a dead end', () => {
   });
   it('a league join with no session says why instead of returning in silence', () => {
     const s = read('screens/LeagueScreen.jsx');
-    expect(s).toMatch(/if \(!\(await ensureSession\?\.\(\)\)\) \{ setBusy\(false\); saveLeagueUi\(\{ kind: "join", token, name: n \}\); setErr\(errorText\("offline"\)\);/);
+    // 9 Dec 2026 (build 1.9.3): the error also rides in the saved step, so a sheet remounted mid-join shows it.
+    expect(s).toMatch(/if \(!\(await ensureSession\?\.\(\)\)\) \{ setBusy\(false\); saveLeagueUi\(\{ kind: "join", token, name: n, err: "offline" \}\); setErr\(errorText\("offline"\)\);/);
   });
   it('Top 10\'s skeleton says it is slow after 8 s and offers Try again', () => {
     const s = read('screens/Top10.jsx');
