@@ -557,7 +557,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
                         autoCapitalize="characters"
                         autoCorrect="off"
                         spellCheck={false}
-                        aria-label={t('oh.codeAria')}
+                        aria-label={t('mp.roomCode')}
                         style={{ flex: 1, minWidth: 0, padding: '13px 14px', borderRadius: 12, border: `1px solid ${C.borderHi}`, background: C.card, color: C.t1, fontFamily: "'JetBrains Mono','SF Mono',ui-monospace,Menlo,monospace", fontSize: 16, fontWeight: 700, letterSpacing: '0.2em', textAlign: 'center', outline: 'none' }}
                       />
                       <button type="button" onClick={joinWithCode} disabled={joinBusy}

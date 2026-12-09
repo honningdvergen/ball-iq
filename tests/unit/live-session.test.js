@@ -287,11 +287,23 @@ describe('the calls anyone may make are never held', () => {
       expect(shouldHoldBack({ url: `https://example.supabase.co/rest/v1/rpc/${name}`, authorization: `Bearer ${KEY}`, key: KEY, shownUserId: UID }), name).toBe(true);
     }
   });
+  // 9 Dec 2026: or a function whose migration is written and not yet applied, when that
+  // file grants it to anon (league_for_word, v4_6; rpc-grants.test.js PENDING keeps the
+  // same name off the snapshot until it is applied). Take it off here when it is.
+  const PENDING_ANON = { league_for_word: 'v4_6_league_words.sql' };
   it('the list holds only functions production grants to anon', () => {
     const grants = JSON.parse(readFileSync('supabase/prod-snapshot/rpc-grants.json', 'utf8'));
     const rows = Array.isArray(grants) ? grants : (grants.functions || Object.values(grants).find(Array.isArray));
     const anon = new Set(rows.filter((f) => f.anon).map((f) => f.name));
-    for (const name of ANON_RPC) expect(anon.has(name), `${name} is granted to anon`).toBe(true);
+    for (const name of ANON_RPC) {
+      if (Object.hasOwn(PENDING_ANON, name)) {
+        expect(anon.has(name), `${name} is in the snapshot now: take it off PENDING_ANON`).toBe(false);
+        const sql = readFileSync(`supabase/migrations/${PENDING_ANON[name]}`, 'utf8');
+        expect(sql, name).toContain(`grant execute on function public.${name}(text) to anon, authenticated;`);
+        continue;
+      }
+      expect(anon.has(name), `${name} is granted to anon`).toBe(true);
+    }
   });
 });
 

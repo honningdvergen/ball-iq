@@ -71,17 +71,21 @@ describe('the final table\'s share picture on a trimmed table', () => {
   });
 });
 
+// Later on 9 Dec 2026 (BRIEF-1.9.3-league-words.md): anything that is neither a room's 6 nor a
+// league's 8, from 3 to 16 characters, is a league's WORD; fewer than 3 get the hint. What was
+// 'length' (7), 'notLeague' (8 outside the alphabet) and the room path for fewer than 6 are words
+// now. Every case is pinned in league-words.test.js; these keep their intent.
 describe('"Got a code?" routes a code by its length', () => {
-  it('6 is a room, 8 is a league, 7 is neither; fewer than 6 stays the room path as before', () => {
+  it('6 is a room, 8 is a league; 7 and 3 to 5 are words now, fewer than 3 the hint', () => {
     expect(codeRoute('K7QM2X')).toBe('room');
     expect(codeRoute('K7QM2XPA')).toBe('league');
     expect(codeRoute('k7qm-2xpa')).toBe('league'); // the box cleans as it always did: capitals, no punctuation
-    expect(codeRoute('K7QM2XP')).toBe('length');
-    expect(codeRoute('K7Q')).toBe('room');
-    expect(codeRoute('')).toBe('room');
+    expect(codeRoute('K7QM2XP')).toBe('word');
+    expect(codeRoute('K7Q')).toBe('word');
+    expect(codeRoute('')).toBe('short');
   });
-  it('8 characters that no league can have (0, O, 1, I, L) are not sent anywhere', () => {
-    for (const c of ['K7QM2XPL', 'K7QM2XP0', 'K7QM2XPO', 'K7QM2XP1', 'K7QM2XPI']) expect(codeRoute(c), c).toBe('notLeague');
+  it('8 characters that no league code can have (0, O, 1, I, L) are looked up as a word', () => {
+    for (const c of ['K7QM2XPL', 'K7QM2XP0', 'K7QM2XPO', 'K7QM2XP1', 'K7QM2XPI']) expect(codeRoute(c), c).toBe('word');
   });
   // 9 Dec 2026, the bug hunt of 1.9.3: the box cut a pasted link to "https://" and "HTTPS" stood in it.
   it('a pasted invite link gives its code: a league link its 8, a room link its 6, anything else nothing', () => {
@@ -101,19 +105,21 @@ describe('"Got a code?" routes a code by its length', () => {
   });
   // 9 Dec 2026: "That invite doesn't open a league. Ask for a fresh link." was said to someone who had typed a code.
   it('a code with no league behind it is told so in its own words, under the box and in the join sheet', async () => {
-    const { errorText, ERROR_COPY } = await import('../../src/lib/leagues.js');
+    const { errorText, ERROR_COPY, leagueFromBox } = await import('../../src/lib/leagues.js');
     expect(errorText('no_code')).toBe('No league has that code. Check it and try again.');
     expect(ERROR_COPY.no_code).toBe(en['lg.err.no_code']);
     expect(errorText('not_found')).toBe("That invite doesn't open a league. Ask for a fresh link."); // a named invite keeps its words
     const hub = read('../../src/screens/OnlineHubTab.jsx');
-    expect(hub).toMatch(/if \(!token\) \{ setJoinError\(lg\.errorText\("no_code"\)\); return; \}/);
+    expect(hub).toMatch(/if \(r\.error\) \{ setJoinError\(lg\.errorText\(r\.error\)\); return; \}/);
+    expect(await leagueFromBox('K7QM2XPL', 'league')).toEqual({ error: 'no_code' }); // a code the alphabet refuses
     expect(hub).not.toMatch(/errorText\("not_found"\)/);
     const sheet = read('../../src/screens/LeagueScreen.jsx');
-    expect(sheet).toMatch(/const said = r\.error === "not_found" && !invite\.name && !invite\.inviter \? "no_code" : r\.error;/);
+    expect(sheet).toMatch(/const said = r\.error === "not_found" && typed \? "no_word" : r\.error === "not_found" && !invite\.name && !invite\.inviter \? "no_code" : r\.error;/);
     expect(sheet).toMatch(/track\?\.\("league-join-fail", \{ reason: r\.error \}\)/);
   });
-  it('the box keeps at most 8 characters, and a league code makes the token its invite link carries', () => {
-    expect(cleanBoxCode('k7qm2xpa99')).toBe('K7QM2XPA');
+  it('the box keeps at most 16 characters (a word\'s most), and a league code makes the token its invite link carries', () => {
+    expect(cleanBoxCode('k7qm2xpa99')).toBe('K7QM2XPA99');
+    expect(cleanBoxCode('k7qm2xpa99abcdefgh')).toBe('K7QM2XPA99ABCDEF');
     const token = leagueInviteToken('K7QM2XPA');
     expect(token).toBe('K7QM2XPA.');
     expect(parseLeagueInviteToken(token)).toEqual({ code: 'K7QM2XPA', name: '', inviter: '' });
@@ -128,10 +134,10 @@ describe('"Got a code?" routes a code by its length', () => {
   it('the box is wired: the tab routes by codeRoute and App opens the join sheet with the token', () => {
     const hub = read('../../src/screens/OnlineHubTab.jsx');
     expect(hub).toContain('const route = codeRoute(joinCode);');
-    expect(hub).toContain('maxLength={8}');
+    expect(hub).toContain('maxLength={16}');
     expect(hub).toMatch(/import\("\.\.\/lib\/leagues\.js"\)/); // lazily: the tab's chunk does not carry the league lib
     const app = read('../../src/App.jsx');
-    expect(app).toContain('onJoinLeague={LEAGUES_ON ? (token) => setLeagueSheet({ kind: "join", token }) : undefined}');
+    expect(app).toContain('onJoinLeague={LEAGUES_ON ? (token, typed) => setLeagueSheet({ kind: "join", token, ...(typed ? { typed: true } : {}) }) : undefined}');
     expect(app).not.toMatch(/from ['"]\.\/lib\/codeRoute\.js['"]/); // never on Home's eager graph
   });
   it('the join sheet for a bare code says what it does, never "A mate invited you to a league"', () => {
@@ -144,8 +150,8 @@ describe('"Got a code?" routes a code by its length', () => {
     const noName = renderToStaticMarkup(h(LeagueJoinSheet, { token: 'K7QM2XPA..Alex', displayName: 'Sam' }));
     expect(noName).toContain('Alex invited you to</p><h2 class="lg-join-name">a league</h2>');
   });
-  it('the hint says both kinds', () => {
-    expect(en['oh.codeHint']).toBe('Room codes are 6 characters, league codes 8.');
+  it('the hint says each kind', () => {
+    expect(en['oh.codeHint']).toBe('Room codes are 6 characters. For a league, type its code or its word.');
   });
 });
 

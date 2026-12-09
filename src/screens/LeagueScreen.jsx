@@ -918,7 +918,7 @@ export function LeagueCreateSheet({ seed = "manual", vs = "", h2h = null, displa
 }
 
 // ── JOIN ─────────────────────────────────────────────────────────────────────
-export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensureSession, onClose, onJoined, track }) {
+export function LeagueJoinSheet({ token, typed = false, displayName = "", isGuest = false, ensureSession, onClose, onJoined, track }) {
   useT();
   const invite = useMemo(() => parseLeagueInviteToken(token), [token]);
   const ui = useLeagueUi();
@@ -940,22 +940,26 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
   const seen = useRef(false);
   useEffect(() => { if (!seen.current) { seen.current = true; track?.("league-join-view", { guest: !!isGuest }); } }, [track, isGuest]);
 
+  // A sheet opened from a league's word (typed, 9 Dec 2026) keeps saying so in its saved step,
+  // or after a guest's sign-in remount it would read "A mate invited you to".
+  const step = (v) => saveLeagueUi({ kind: "join", token, ...(typed ? { typed: true } : {}), ...v });
   const join = async () => {
     if (busy || !invite) return;
     const n = nameOk(name, 22);
     if (!n) { setErr(errorText("bad_display_name")); return; }
     setBusy(true); setErr("");
-    saveLeagueUi({ kind: "join", token, name: n, joining: true });
+    step({ name: n, joining: true });
     // No session (offline, or the guest sign-in failed): say so. It used to return in silence and the
     // button simply stopped spinning (3 Dec 2026, design errors pass).
-    if (!(await ensureSession?.())) { setBusy(false); saveLeagueUi({ kind: "join", token, name: n, err: "offline" }); setErr(errorText("offline")); track?.("league-join-fail", { reason: "session" }); return; }
+    if (!(await ensureSession?.())) { setBusy(false); step({ name: n, err: "offline" }); setErr(errorText("offline")); track?.("league-join-fail", { reason: "session" }); return; }
     const r = await joinLeague({ code: invite.code, displayName: n });
     setBusy(false);
     if (r?.error) {
       // A code typed in "Got a code?" (or a bare /l/CODE link) holds no invite and no link to ask
       // afresh: it is told the code opens nothing (9 Dec 2026). The count keeps the server's reason.
-      const said = r.error === "not_found" && !invite.name && !invite.inviter ? "no_code" : r.error;
-      saveLeagueUi({ kind: "join", token, name: n, err: said }); setErr(errorText(said)); track?.("league-join-fail", { reason: r.error }); return;
+      // A word's sheet (typed) says the word or code opens nothing.
+      const said = r.error === "not_found" && typed ? "no_word" : r.error === "not_found" && !invite.name && !invite.inviter ? "no_code" : r.error;
+      step({ name: n, err: said }); setErr(errorText(said)); track?.("league-join-fail", { reason: r.error }); return;
     }
     clearLeagueInvite();
     track?.("league-joined", { guest: !!isGuest, seed: r.seed || "manual" });
@@ -977,7 +981,9 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
   // calm (2 Dec 2026), as the create sheet since 17 Nov: the first focus went to
   // the name field, so on a phone the keyboard came up over the first screen a
   // stranger sees. The sheet now opens at rest; tapping the name brings the keyboard.
-  const bare = !invite.name && !invite.inviter;
+  // A league's word typed in the box (typed) carries the league's name and no inviter: it reads
+  // "Join Halverton", the bare form with the name in it (9 Dec 2026, v4_6).
+  const bare = !invite.inviter && (typed || !invite.name);
   return (
     <Sheet label={t("lg.joinAria", { name: invite.name || t("lg.theLeague") })} onClose={dismiss} full calm>
       <span className="lg-well" aria-hidden="true"><Trophy size={24} strokeWidth={2.2} /></span>
@@ -985,7 +991,7 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
           name and no inviter (9 Dec 2026): "A mate invited you to a league" was said to someone who had
           typed a code from a bio. Then the sheet says only what it does, as its own name does. */}
       {bare ? null : <p className="lg-sub lg-c">{t("lg.invited", { name: invite.inviter || t("su.aMate") })}</p>}
-      <h2 className={`lg-join-name${bare ? " is-bare" : ""}`}>{bare ? t("lg.joinAria", { name: t("lg.theLeague") }) : invite.name || t("lg.aLeague")}</h2>
+      <h2 className={`lg-join-name${bare ? " is-bare" : ""}`}>{bare ? t("lg.joinAria", { name: invite.name || t("lg.theLeague") }) : invite.name || t("lg.aLeague")}</h2>
       <ul className="lg-facts">
         {/* Which games score: four until Sunday 6 Dec 2026, five (Mystery Player too) from Monday 7 Dec. */}
         <li>{t(mysteryToday() ? "lg.f1b" : "lg.f1")}</li>

@@ -8288,6 +8288,7 @@ function AppInner() {
         {LEAGUES_ON && leagueSheet?.kind === "join" && (
           <TabErrorBoundary name="league-join" onExit={() => setLeagueSheet(null)}><React.Suspense fallback={leagueSheetFallback()}><LeagueJoinSheet
             token={leagueSheet.token}
+            typed={!!leagueSheet.typed}
             displayName={leagueDisplayName}
             isGuest={!user || !!isAnonUser}
             ensureSession={ensureLeagueSession}
@@ -8531,7 +8532,8 @@ function AppInner() {
               onOpenFriend={openFriendProfile}
               onJoinCode={hubJoinRoom}
               // A league's 8-character code typed in "Got a code?" opens its join sheet, as its link does.
-              onJoinLeague={LEAGUES_ON ? (token) => setLeagueSheet({ kind: "join", token }) : undefined}
+              // So does its word (v4_6, 9 Dec 2026), marked typed: the sheet says "Join Halverton", no "invited you".
+              onJoinLeague={LEAGUES_ON ? (token, typed) => setLeagueSheet({ kind: "join", token, ...(typed ? { typed: true } : {}) }) : undefined}
               displayName={(() => {
                 const isDef = (nm) => !nm || nm === "Player" || /^player_/i.test(nm);
                 if (authProfile?.username && !isDef(authProfile.username)) return authProfile.username;

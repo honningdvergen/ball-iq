@@ -243,6 +243,8 @@ export const ERROR_COPY = {
   // A code with no league behind it (9 Dec 2026): typed in "Got a code?", or a bare /l/CODE link.
   // "That invite… Ask for a fresh link" was said to someone who had typed a code and held no link.
   no_code: 'No league has that code. Check it and try again.',
+  // A word typed in "Got a code?" that no league has (v4_6, 9 Dec 2026). "Or code": the box takes both.
+  no_word: 'No league has that word or code. Check it and try again.',
   offline: "Couldn't reach Ball IQ. Check your connection and try again.",
   unavailable: "Leagues aren't open yet. Try again soon.",
 };
@@ -317,6 +319,44 @@ async function call(name, args) {
     }
     return { data };
   } catch (e) { return { error: e }; }
+}
+// A LEAGUE'S WORD (v4_6_league_words, 9 Dec 2026): HALVERTON for a creator's
+// league, typed in "Got a code?" instead of its 8 characters. Not through call():
+// a fresh install types the word before it has any session, and the lookup is
+// granted to anon for exactly that (as room_lookup is). It answers only the
+// league's code and name. A failed call is never told "no league has that
+// word": offline, or unavailable while the function is not in the database.
+//   { code, name } | { error: 'not_found' | 'offline' | 'unavailable' }
+export async function leagueForWord(word) {
+  try {
+    const { supabase } = await import('../supabase.js');
+    const { data, error } = await supabase.rpc('league_for_word', { p_word: String(word || '').toUpperCase().trim() });
+    if (error) {
+      if (error.code === 'PGRST202' || error.code === '42883' || /could not find the function/i.test(error.message || '')) return { error: 'unavailable' };
+      report(error, 'league-league_for_word');
+      return { error: 'offline' };
+    }
+    if (data && typeof data === 'object' && data.error === 'not_found') return { error: 'not_found' };
+    if (!data || typeof data !== 'object' || !LEAGUE_CODE_RE.test(String(data.code || ''))) return { error: 'offline' };
+    return { code: data.code, name: String(data.name || '') };
+  } catch { return { error: 'offline' }; }
+}
+/**
+ * What "Got a code?" opens for a league's code or word (lib/codeRoute.js):
+ * the join sheet's token, as its invite link carries it, or an error code.
+ * A word's token carries the league's name, and `typed` tells the sheet it
+ * was typed, not sent by a mate ("Join Halverton", no "invited you").
+ *   { token, typed } | { error }
+ */
+export async function leagueFromBox(code, route) {
+  if (route === 'league') {
+    const token = leagueInviteToken(code);
+    return token ? { token, typed: false } : { error: 'no_code' };
+  }
+  const r = await leagueForWord(code);
+  if (r.error) return { error: r.error === 'not_found' ? 'no_word' : r.error };
+  const token = leagueInviteToken(r.code, r.name);
+  return token ? { token, typed: true } : { error: 'no_word' };
 }
 const errCode = (r) => (r?.error ? (r.error.code === 'unavailable' ? 'unavailable' : 'offline') : r?.data?.error || null);
 

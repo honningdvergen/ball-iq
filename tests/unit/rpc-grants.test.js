@@ -121,7 +121,9 @@ describe('RPC grants match what the code calls', () => {
   // file grants it to anon, as ballpark_guess is).
   //   (Empty: ballpark_day, v3_9, was applied on 30 Nov 2026.)
   //   (Empty: partner_stats, v4_2, was applied on 9 Dec 2026.)
-  const PENDING = {};
+  // 9 Dec 2026: league_for_word (v4_6_league_words, written, not applied), a league's word
+  // typed in "Got a code?"; the file grants it to anon, as room_lookup is.
+  const PENDING = { league_for_word: 'v4_6_league_words.sql' };
   it('a pending function has its migration file, is called, and is not in prod yet', () => {
     for (const [name, file] of Object.entries(PENDING)) {
       const sql = readFileSync(join(ROOT, 'supabase/migrations', file), 'utf8');

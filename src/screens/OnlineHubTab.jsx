@@ -50,7 +50,7 @@ const LeagueHomeCard = React.lazy(() => import("../components/LeagueHomeCard.jsx
 //      and a podium over "Challenge your friends"; an account gets itself
 //      against its latest rival, its record, and "Create room".
 //   3. "Got a code?": the field and Join straight on the page, one fill each
-//      (since 9 Dec 2026 a league's 8-character code too: lib/codeRoute.js)
+//      (since 9 Dec 2026 a league's 8-character code or its word too: lib/codeRoute.js)
 //      (Alex, on a field inside a card: "probably do not need 2 different
 //      shadows in this field though"). Always on the screen, his choice
 //      ("On the screen"); for an account it comes before the lists, for a
@@ -75,16 +75,20 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
     try {
       // A LEAGUE'S CODE (9 Dec 2026): 8 characters open the league's join sheet,
       // exactly as its invite link does (the token without a name or an inviter;
-      // the sheet asks for a session only when Join league is tapped). 7, or 8
-      // that no league can have, are said here; 6 or fewer go the room's way.
+      // the sheet asks for a session only when Join league is tapped).
+      // A LEAGUE'S WORD (the same day, v4_6): anything else from 3 to 16 is
+      // looked up, signed out too, and a hit opens the same sheet with the
+      // league's name ("Join Halverton"). Fewer than 3 get the hint; 6 go the
+      // room's way (lib/codeRoute.js).
       const route = codeRoute(joinCode);
-      if (route === "length") { setJoinError(t("oh.codeHint")); return; }
-      if (route === "league" || route === "notLeague") {
+      if (route === "short") { setJoinError(t("oh.codeHint")); return; }
+      if (route === "league" || route === "word") {
         const lg = await import("../lib/leagues.js");
-        const token = route === "league" && onJoinLeague ? lg.leagueInviteToken(joinCode) : null;
-        if (!token) { setJoinError(lg.errorText("no_code")); return; }
-        lg.storeLeagueInvite(token);
-        onJoinLeague(token);
+        if (!onJoinLeague) { setJoinError(lg.errorText(route === "word" ? "no_word" : "no_code")); return; }
+        const r = await lg.leagueFromBox(joinCode, route);
+        if (r.error) { setJoinError(lg.errorText(r.error)); return; }
+        lg.storeLeagueInvite(r.token);
+        onJoinLeague(r.token, r.typed);
         return;
       }
       const res = await onJoinCode?.(joinCode);
@@ -126,9 +130,9 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
   // checked, the way in for everyone else, and something of the same height
   // in its place until the card has answered.
   const [, leaguesChanged] = React.useReducer((n) => n + 1, 0);
-  // A league just joined from this box: its code has done its job.
+  // A league just joined from this box: its code or its word has done its job.
   React.useEffect(() => {
-    const on = () => { leaguesChanged(); setJoinCode((c) => (codeRoute(c) === "league" ? "" : c)); };
+    const on = () => { leaguesChanged(); setJoinCode((c) => (codeRoute(c) === "league" || codeRoute(c) === "word" ? "" : c)); };
     window.addEventListener("biq:leagues-changed", on);
     return () => window.removeEventListener("biq:leagues-changed", on);
   }, []);
@@ -165,7 +169,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
             className={joinCode ? "is-code" : undefined}
             value={joinCode}
             onChange={(e) => { setJoinCode(cleanBoxCode(e.target.value)); if (joinError) setJoinError(""); }}
-            // A pasted invite link gives its code; the box would cut the link to its first 8 characters (lib/codeRoute.js).
+            // A pasted invite link gives its code; the box would cut the link to its first 16 characters (lib/codeRoute.js).
             onPaste={(e) => {
               let c = null;
               try { c = codeFromPaste(e.clipboardData?.getData("text")); } catch { /* no clipboard text: pasted as typed */ }
@@ -182,7 +186,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
             autoCorrect="off"
             autoComplete="off"
             spellCheck={false}
-            maxLength={8}
+            maxLength={16}
             disabled={joining}
             enterKeyHint="go"
             aria-label={t("oh.codeAria")}

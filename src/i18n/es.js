@@ -1464,9 +1464,9 @@ export default {
   'oh.create': 'Crear sala',
   'oh.codeHead': '¿Tienes un código?',
   'oh.codePh': 'Escríbelo aquí',
-  'oh.codeAria': 'Código de sala o de liga', // Not yet read by a native reviewer (9 Dec 2026)
+  'oh.codeAria': 'Código de sala, código de liga o palabra de liga', // Not yet read by a native reviewer (9 Dec 2026)
   'oh.join': 'Entrar',
-  'oh.codeHint': 'Los códigos de sala tienen 6 caracteres; los de liga, 8.', // Not yet read by a native reviewer (9 Dec 2026)
+  'oh.codeHint': 'Los códigos de sala tienen 6 caracteres. Para una liga, escribe su código o su palabra.', // Not yet read by a native reviewer (9 Dec 2026)
   'oh.recent': 'Rivales recientes',
   'oh.won': 'Ganada {line}',
   'oh.lost': 'Perdida {line}',
@@ -2472,4 +2472,6 @@ export default {
   'lg.more': '{n} más',
   // Un código de liga que no abre ninguna (9 Dec 2026). Not yet read by a native reviewer.
   'lg.err.no_code': 'Ninguna liga tiene ese código. Revísalo y vuelve a intentarlo.',
+  // Una palabra de liga que no abre ninguna (9 Dec 2026). Not yet read by a native reviewer (9 Dec 2026).
+  'lg.err.no_word': 'Ninguna liga tiene esa palabra o ese código. Revísalo y vuelve a intentarlo.',
 };

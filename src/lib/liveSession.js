@@ -159,10 +159,12 @@ export function takeSignOut() {
 const DATA_PATH = /^\/(rest|functions|storage)\/v1\//
 // Functions granted to anon that the app calls through this client
 // (supabase/prod-snapshot/rpc-grants.json): counts, a question report, the
-// sign-up name check, a room lookup. As a stranger they still do their job,
-// so a lapse must not stop them (tests/unit/live-session.test.js keeps this
-// list inside the granted ones).
-export const ANON_RPC = ['record_funnel_event', 'record_challenge_event', 'report_question', 'username_taken', 'room_lookup']
+// sign-up name check, a room lookup, a league's word (league_for_word, v4_6,
+// written 9 Dec 2026, not yet applied: until it is, the lookup simply fails
+// and the box says leagues are not open). As a stranger they still do their
+// job, so a lapse must not stop them (tests/unit/live-session.test.js keeps
+// this list inside the granted ones, a pending migration's grant included).
+export const ANON_RPC = ['record_funnel_event', 'record_challenge_event', 'report_question', 'username_taken', 'room_lookup', 'league_for_word']
 const ANON_OK = new RegExp(`^/rest/v1/rpc/(${ANON_RPC.join('|')})$`)
 
 /** Pure: should this request be held back? */
