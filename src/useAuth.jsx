@@ -7,7 +7,7 @@ import { Browser } from '@capacitor/browser'
 import { App as CapApp } from '@capacitor/app'
 import { SignInWithApple } from '@capacitor-community/apple-sign-in'
 
-import { supabase, readStoredSession } from './supabase.js'
+import { supabase, readStoredSession, forgetStoredSession } from './supabase.js'
 import { recordSignupAttribution } from './lib/firstTouch.js'
 import { safeSetItem } from './safeStorage.js'
 import { mergeWordleRecords, localBoardLeads } from './lib/wordleStatus.js'
@@ -1619,7 +1619,12 @@ export function AuthProvider({ children }) {
     // out. Best-effort, native-only (no-ops on web). (medical auth-session.)
     try { await unregisterPush(signedOutUid) } catch {}
     setShownUser(null)
-    await supabase.auth.signOut()
+    let signOutError = null
+    try { ({ error: signOutError } = await supabase.auth.signOut()) } catch (e) { signOutError = e }
+    // The server could not take it (lapsed token, no network): forget the
+    // session on this phone anyway, or the player is signed in again the
+    // moment the network returns (lib/supabase.js, forgetStoredSession).
+    if (signOutError) await forgetStoredSession()
     guestFlag.clear()
     setIsGuest(false)
   }

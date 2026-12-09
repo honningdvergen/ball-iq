@@ -124,6 +124,24 @@ supabase.auth?.onAuthStateChange?.((event, session) => {
 // outbox) instead of being demoted to a guest with a sign-in card — the
 // false logout that forked a real player's history in two. Returns the
 // parsed blob when it has a user, else null. Never throws.
+// A sign-out the server could not take (9 Dec 2026, the 1.9.3 bug hunt). With
+// the access token expired and the refresh failing, supabase.auth.signOut()
+// answers with an error and removes NOTHING: the player stays "Signed in as…"
+// and is fully signed in again when the network returns. So the stored
+// session is forgotten here as well. _removeSession is the library's own
+// clean-up (it also sends SIGNED_OUT); it is private, so it is used only if it
+// is there, and the stored key is removed by hand either way. Never throws.
+export async function forgetStoredSession() {
+  try {
+    const rm = supabase.auth && supabase.auth._removeSession
+    if (typeof rm === 'function') await rm.call(supabase.auth)
+  } catch { /* fall through to the key */ }
+  try {
+    if (isNative) await nativeStorage.removeItem(STORAGE_KEY)
+    else if (typeof localStorage !== 'undefined') localStorage.removeItem(STORAGE_KEY)
+  } catch { /* best-effort */ }
+}
+
 export async function readStoredSession() {
   try {
     const raw = isNative
