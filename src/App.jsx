@@ -38,7 +38,7 @@ import { levelName } from './i18n/names.js';
 import { dateToYMD, keyForDate, dayIndexForDate, msToNextLocalMidnight, formatCountdown } from './lib/date.js';
 import { bumpUsage } from './lib/usageCounters.js';
 import { readWordleTodayStatus, getWordleDateKey, countPriorFootleSolves } from './lib/wordleStatus.js';
-import { notificationsSupported, getNotifPermission, requestNotifPermission, scheduleReminderWindow, cancelTodayReminder, cancelAllReminders, onReminderTap } from './lib/notifications.js';
+import { notificationsSupported, getNotifPermission, requestNotifPermission, scheduleReminderWindow, cancelTodayReminder, cancelAllReminders, onReminderTap, resyncReminderHour } from './lib/notifications.js';
 import { webPushSupported, webPushPermission, enableWebPush, disableWebPush, refreshWebPushSubscription } from './lib/webpush.js';
 import { registerPush, onPushTap, initPushTapRouting } from './lib/push.js';
 import { maybeRequestReview, nativeAskBlockedReason, markBadReviewMoment, clearBadReviewMoment, webRatePromptEligible, markWebRatePromptShown } from './lib/review.js';
@@ -4475,6 +4475,9 @@ function AppInner() {
       last = 0;
       back();
       registerPush(user.id, { requestPermission: false });
+      // Directly too: a token saved earlier this session is not saved again,
+      // so its save would not carry a reminder hour that was held back.
+      resyncReminderHour();
     };
     window.addEventListener('biq:session-back', sessionBack);
     return () => {
