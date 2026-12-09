@@ -300,7 +300,7 @@ client role revoked) and partner_stats(text), security definer, anon + authentic
 A creator's private stats page (api/partner.js, /partner/<token>) reads it. Read back after applying: anon may execute
 partner_stats, public may not, anon/authenticated have no table privilege, RLS on, an unknown token returns null.
 
-## v4_3_big_leagues — WRITTEN 9 Dec 2026, NOT YET APPLIED (brief ball-iq-audit/2026-12-09/leagues/BRIEF-big-leagues.md)
+## v4_3_big_leagues — WRITTEN and APPLIED 9 Dec 2026 (about 15:20 Oslo, on Alex's yes) (brief ball-iq-audit/2026-12-09/leagues/BRIEF-big-leagues.md)
 A mates' league may hold up to 1,000 players. _league_standings rewritten as one grouped pass (same rows for the
 same data: 71 synthetic weeks of 1 to 200 members and all 576 real league-weeks compared old v. new, read-only, all
 identical; at 1,000 members, two weeks identical against the old body with te and s marked materialized, as unhinted
@@ -311,3 +311,9 @@ for 20 an hour per player and a 50,000 an hour backstop; join_league caps at 1,0
 Grants unchanged (restated after each function; get_league_table's on its new signature). functions.sql already carries the new bodies; until this is
 applied, production runs the previous ones (functions.sql at b2e0de2b). After applying: read back each
 function with pg_get_functiondef, has_function_privilege for anon/authenticated, get_advisors (security).
+Read back after applying v4_3: one get_league_table (p_league_id uuid, p_week_start integer, p_trim boolean), authenticated only;
+_league_standings granted to nobody; record_league_result and join_league authenticated only; a real 4-member league
+returns 4 rows, members 4, trimmed false (with and without p_trim), one is_me row; get_my_leagues answers. Security
+advisor: nothing new beyond the two partner tables (RLS, no policy, by design) and partner_stats (anon, by design).
+Not yet done: league-sql.test.js 'create, join, the table and a claim' fails under PGlite on main before v4_3 too
+(expected 7, got 16 for the claimer's points); a test-fixture question, not a v4_3 change.

@@ -73,6 +73,10 @@ for (const dir of DIRS) {
 // The functions anon may execute, by decision. Widening this is a security
 // decision taken in a migration and then here, never one that slips in.
 const ANON_CALLABLE = [
+  // 9 Dec 2026 (v4_2_partner_stats): a creator's private stats page reads
+  // counts of taps on their own link, by an unguessable token. Counts only;
+  // the partner tables stay closed to every client role.
+  'partner_stats',
   // 8 Dec 2026 (v4_1_username_taken): the sign-up screen asks whether one
   // name is taken before the account is made. A yes or no on a name that is
   // public on every leaderboard already; profiles stay closed to anon.
@@ -116,9 +120,8 @@ describe('RPC grants match what the code calls', () => {
   // snapshot, take the name off this list, and add it to ANON_CALLABLE (the
   // file grants it to anon, as ballpark_guess is).
   //   (Empty: ballpark_day, v3_9, was applied on 30 Nov 2026.)
-  //   9 Dec 2026: partner_stats (v4_2) is called by api/partner.js, the
-  //   creator's private stats page, which answers 503 until it is applied.
-  const PENDING = { partner_stats: 'v4_2_partner_stats.sql' };
+  //   (Empty: partner_stats, v4_2, was applied on 9 Dec 2026.)
+  const PENDING = {};
   it('a pending function has its migration file, is called, and is not in prod yet', () => {
     for (const [name, file] of Object.entries(PENDING)) {
       const sql = readFileSync(join(ROOT, 'supabase/migrations', file), 'utf8');

@@ -1968,3 +1968,56 @@ $function$;
 -- explicit revoke from public (standing rule).
 grant execute on function public.ballpark_day(text[], double precision[], double precision[], uuid) to anon, authenticated;
 revoke all on function public.ballpark_day(text[], double precision[], double precision[], uuid) from public;
+
+-- ════ v4_2_partner_stats (applied 2026-12-09), read back with pg_get_functiondef ════
+create or replace function public.partner_stats(p_token text)
+returns jsonb
+language plpgsql stable security definer set search_path to 'public'
+as $function$
+declare
+  v_p public.partners;
+begin
+  if p_token is null or p_token !~ '^[A-Za-z0-9_-]{32,64}$' then return null; end if;
+  select * into v_p from public.partners
+  where token_hash = encode(sha256(convert_to(p_token, 'UTF8')), 'hex');
+  if not found then return null; end if;
+
+  return (
+    with taps as (
+      select (fe.created_at at time zone 'Europe/London')::date as day,
+             coalesce(fe.meta ->> 'platform', 'web') as platform
+      from public.funnel_events fe
+      where fe.event = 'get-click'
+        and fe.meta ->> 'src' = v_p.src
+        and coalesce(fe.meta ->> 'bot', 'false') <> 'true'
+        and fe.created_at >= v_p.starts_at
+    ),
+    days as (
+      select day,
+             count(*) filter (where platform = 'ios')::int as ios,
+             count(*) filter (where platform = 'android')::int as android,
+             count(*) filter (where platform not in ('ios', 'android'))::int as other
+      from taps group by day
+    )
+    select jsonb_build_object(
+      'name', v_p.name,
+      'src', v_p.src,
+      'since', (v_p.starts_at at time zone 'Europe/London')::date,
+      'read_at', now(),
+      'taps', jsonb_build_object(
+        'ios', (select count(*) from taps where platform = 'ios'),
+        'android', (select count(*) from taps where platform = 'android'),
+        'other', (select count(*) from taps where platform not in ('ios', 'android'))
+      ),
+      'days', coalesce((select jsonb_agg(jsonb_build_object('day', day, 'ios', ios, 'android', android, 'other', other) order by day desc) from days), '[]'::jsonb),
+      'installs', coalesce((
+        select jsonb_agg(jsonb_build_object('week_start', pi.week_start, 'ios', pi.ios, 'android', pi.android, 'read_at', pi.read_at) order by pi.week_start desc)
+        from public.partner_installs pi where pi.partner_id = v_p.id
+      ), '[]'::jsonb)
+    )
+  );
+end;
+$function$;
+
+grant execute on function public.partner_stats(text) to anon, authenticated;
+revoke all on function public.partner_stats(text) from public;

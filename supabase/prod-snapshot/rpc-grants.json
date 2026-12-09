@@ -1,5 +1,5 @@
 {
-  "captured": "2026-11-30; username_taken added 2026-12-08 (v4_1), read from prod; get_league_table's third argument (p_trim) is v4_3_big_leagues, WRITTEN 9 Dec 2026, NOT YET APPLIED: prod has two until it is",
+  "captured": "2026-11-30; username_taken added 2026-12-08 (v4_1), read from prod; get_league_table's third argument (p_trim) is v4_3_big_leagues, WRITTEN 9 Dec 2026, NOT YET APPLIED: prod has two until it is; partner_stats added and get_league_table (p_trim) applied 2026-12-09 (v4_2, v4_3), read from prod",
   "project": "blcisypmngimqkwxrrdm",
   "source": "has_function_privilege(role, oid, EXECUTE) over pg_proc in schema public (prokind f), read-only via the Supabase MCP connector",
   "refresh": "Re-run the query in tests/unit/rpc-grants.test.js header and replace this file; the test then tells you what changed.",
@@ -286,6 +286,13 @@
       "anon": false,
       "authenticated": false,
       "returns": "trigger"
+    },
+    {
+      "name": "partner_stats",
+      "args": "p_token text",
+      "security_definer": true,
+      "anon": true,
+      "authenticated": true
     },
     {
       "name": "played_on",
