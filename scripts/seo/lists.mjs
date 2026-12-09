@@ -13485,13 +13485,13 @@ export const LISTS = [
   },
   {
     "slug": "copa-libertadores-winners",
-    "h1": "Copa Libertadores Winners: Every Champion by Year (1960–2025)",
-    "title": "Copa Libertadores Winners by Year (1960–2025) | Ball IQ",
-    "description": "The complete list of Copa Libertadores winners from 1960 to 2025, with runner-up and country for every final. Independiente lead with seven titles.",
+    "h1": "Copa Libertadores Winners: Every Champion by Year (1960–2026)",
+    "title": "Copa Libertadores Winners by Year (1960–2026) | Ball IQ",
+    "description": "The complete list of Copa Libertadores winners from 1960 to 2026, with runner-up and country for every final. Independiente lead with seven titles.",
     "intro": [
       "The Copa Libertadores is South America's premier club competition, the continental equivalent of Europe's Champions League. Contested since 1960 and named after the liberators who freed Latin America from colonial rule, it pits the best sides from CONMEBOL's ten member nations against each other every year, with the champion earning a place at the FIFA Club World Cup.",
       "For its first four decades the trophy was an Argentine and Uruguayan preserve. Independiente of Avellaneda turned dominance into an art form, winning seven titles including four in a row from 1972 to 1975, a run that has never been matched. Boca Juniors, Peñarol, Estudiantes and Nacional built the tournament's early mythology, and the fierce two-legged finals became notorious for their intensity.",
-      "The balance of power has shifted decisively toward Brazil in the modern era. Since 2019 every final has been won by a Brazilian club, and in 2025 Flamengo beat Palmeiras in Lima to claim a fourth crown. The table below lists every champion, runner-up and winning nation across the full history of the competition."
+      "The balance of power has shifted decisively toward Brazil in the modern era. Since 2019 every final has been won by a Brazilian club, and in 2025 Flamengo beat Palmeiras in Lima to claim a fourth crown. A year later Palmeiras won their own fourth, beating Estudiantes 1-0 in Montevideo in 2026. The table below lists every champion, runner-up and winning nation across the full history of the competition."
     ],
     "columns": [
       "Year",
@@ -13894,6 +13894,12 @@ export const LISTS = [
         "2025",
         "Flamengo",
         "Palmeiras",
+        "Brazil"
+      ],
+      [
+        "2026",
+        "Palmeiras",
+        "Estudiantes",
         "Brazil"
       ]
     ],
