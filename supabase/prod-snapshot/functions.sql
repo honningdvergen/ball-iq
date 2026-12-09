@@ -1242,7 +1242,7 @@ $function$;
 -- v4_2_big_leagues (WRITTEN 9 Dec 2026, NOT YET APPLIED; this file carries its
 -- bodies for _league_standings, get_league_table, record_league_result and
 -- join_league so it matches production once v4_2 is applied. Until then
--- production runs the v3_0/v4_0 bodies: git show HEAD~ of this file.)
+-- production runs the v3_0/v4_0 bodies: git show b2e0de2b:supabase/prod-snapshot/functions.sql.)
 -- The week's table as jsonb rows, ordered, with banter labels computed. Holds
 -- each row's user id under "uid": callers strip it before anything leaves.
 --   order:  points, then 10-point results, then days played; equal on all three

@@ -14,12 +14,16 @@
 --      materialized, so they are worked out once. The old body was quadratic
 --      in the members (each scanned the week's results eleven times, every
 --      row counted every row for "tied") and its plan worked te out again for
---      every pair of rows: 200 members took 1.1 s, 1,000 did not finish in
---      30 s. Order, ranks, ties and labels unchanged, the label text word for
---      word. Proof, read-only on production (build report, 9 Dec 2026): old
---      and new bodies on 71 synthetic weeks of 1 to 200 members and two of
---      1,000, and on all 576 real league-weeks (64 leagues, nine weeks each):
---      identical jsonb and identical text every time.
+--      every pair of rows. In a read-only harness on production (synthetic
+--      members and results in CTEs, no indexes, nested loops off) 200 members
+--      took 1.1 s with the old body and 14 ms with the new; at 1,000 the old
+--      body did not finish in 30 s and the new took 73 ms. Order, ranks, ties
+--      and labels unchanged, the label text word for word. Proof, same
+--      harness (build report, 9 Dec 2026): old and new bodies on 71 synthetic
+--      weeks of 1 to 200 members and on all 576 real league-weeks (64
+--      leagues, nine weeks each), identical jsonb and text every time; at
+--      1,000 members (two weeks) identical against the old body with te and s
+--      marked materialized, its only change, as unhinted it does not finish.
 --   2. get_league_table: a table of more than 50 rows goes out TRIMMED: the
 --      first 10 rows, plus the caller's own row and the rows directly above
 --      and below it, in the table's order, each with its true rank. A table of
