@@ -2040,8 +2040,7 @@ $function$;
 grant execute on function public.partner_stats(text) to anon, authenticated;
 revoke all on function public.partner_stats(text) from public;
 
--- ════ v4_6_league_words (WRITTEN 9 Dec 2026, NOT YET APPLIED: production has neither
--- leagues.word nor this function until it is). A league's word, typed in "Got a code?",
+-- ════ v4_6_league_words (APPLIED 10 Dec 2026, about 00:20 Oslo). A league's word, typed in "Got a code?",
 -- gives its code and name; callable signed-out, as room_lookup is. ════
 CREATE OR REPLACE FUNCTION public.league_for_word(p_word text)
  RETURNS jsonb

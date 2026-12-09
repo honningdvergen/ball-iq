@@ -340,7 +340,7 @@ function and still does not. Run as real SQL in PGlite (tests/unit/funnel-instal
 one. After applying: pg_get_functiondef, has_function_privilege for anon/authenticated/public, get_advisors
 (security), and one 'get-click' still lands from the site.
 
-## v4_6_league_words — WRITTEN 9 Dec 2026, NOT APPLIED (brief ball-iq-audit/2026-12-09/leagues/BRIEF-1.9.3-league-words.md; Alex, 9 Dec: "yeah hold 1.9.3 back for that, let us do it")
+## v4_6_league_words — APPLIED 10 Dec 2026 about 00:20 Oslo by HQ via apply_migration (Alex: "just go ahead with your work"); read back: 64 leagues, 0 with a word, league_for_word('halverton') = not_found, execute for anon + authenticated only, leagues_word_shape present. Words over 9 characters clip in the box at 320: set words of 9 or fewer (brief ball-iq-audit/2026-12-09/leagues/BRIEF-1.9.3-league-words.md; Alex, 9 Dec: "yeah hold 1.9.3 back for that, let us do it")
 A league may have one word, typed in the Multiplayer tab's "Got a code?" box instead of its 8-character code (a
 creator's viewers type HALVERTON). leagues gains word text, nullable, unique (index leagues_word_key), checked
 '^[A-Z0-9]{3,16}$', never 6 long (a room's length) and never 8 from the league alphabet (a league code's shape), so the

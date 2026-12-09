@@ -237,7 +237,7 @@ export const STEP7_EN = {
   // 9 Dec 2026 (build 1.9.3): the box takes a league's 8-character code too, so its name and hint say so.
   'oh.codeAria': 'Room code, league code or league word',
   'oh.join': 'Join',
-  'oh.codeHint': 'Room codes are 6 characters. For a league, type its code or its word.',
+  'oh.codeHint': 'Rooms: a 6-character code. Leagues: a code or word.',
   'oh.recent': 'Recent opponents',
   'oh.won': 'Won {line}',
   'oh.lost': 'Lost {line}',
@@ -1306,5 +1306,5 @@ export const STEP7_EN = {
   // A league code with no league behind it (9 Dec 2026).
   'lg.err.no_code': 'No league has that code. Check it and try again.',
   // A word typed in "Got a code?" that no league has (9 Dec 2026).
-  'lg.err.no_word': 'No league has that word or code. Check it and try again.',
+  'lg.err.no_word': 'Nothing has that code or word. Check it and try again.',
 };

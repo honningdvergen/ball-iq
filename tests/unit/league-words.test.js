@@ -93,7 +93,7 @@ describe('a word is looked up, signed out', () => {
     answer = { data: { error: 'not_found' }, error: null };
     const r = await lg.leagueFromBox('NOSUCHWORD', 'word');
     expect(r).toEqual({ error: 'no_word' });
-    expect(lg.errorText(r.error)).toBe('No league has that word or code. Check it and try again.');
+    expect(lg.errorText(r.error)).toBe('Nothing has that code or word. Check it and try again.');
   });
   it('a failed call is never told "no league has that word"', async () => {
     answer = { data: null, error: { code: 'XX000', message: 'boom' } };
@@ -135,9 +135,9 @@ describe('the join sheet opened from a word', () => {
 
 describe('the words', () => {
   it('English and Spanish', () => {
-    expect(en['oh.codeHint']).toBe('Room codes are 6 characters. For a league, type its code or its word.');
+    expect(en['oh.codeHint']).toBe('Rooms: a 6-character code. Leagues: a code or word.');
     expect(en['oh.codeAria']).toBe('Room code, league code or league word');
-    expect(en['lg.err.no_word']).toBe('No league has that word or code. Check it and try again.');
+    expect(en['lg.err.no_word']).toBe('Nothing has that code or word. Check it and try again.');
     expect(lg.ERROR_COPY.no_word).toBe(en['lg.err.no_word']);
     for (const k of ['oh.codeHint', 'oh.codeAria', 'lg.err.no_word']) expect(es[k], k).toBeTruthy();
   });
@@ -167,9 +167,9 @@ describe('the migration\'s shape', () => {
     expect(lines.at(-2)).toBe('grant execute on function public.league_for_word(text) to anon, authenticated;');
     expect(lines.at(-1)).toBe('revoke all on function public.league_for_word(text) from public;');
   });
-  it('the snapshot carries the body and the ledger says it is not applied', () => {
+  it('the snapshot carries the body and the ledger says it is applied (10 Dec 2026)', () => {
     expect(read('../../supabase/prod-snapshot/functions.sql')).toContain('CREATE OR REPLACE FUNCTION public.league_for_word(p_word text)');
-    expect(read('../../supabase/prod-snapshot/migrations-ledger.md')).toMatch(/## v4_6_league_words — WRITTEN 9 Dec 2026, NOT APPLIED/);
+    expect(read('../../supabase/prod-snapshot/migrations-ledger.md')).toMatch(/## v4_6_league_words — APPLIED 10 Dec 2026/);
   });
 });
 

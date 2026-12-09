@@ -244,7 +244,7 @@ export const ERROR_COPY = {
   // "That invite… Ask for a fresh link" was said to someone who had typed a code and held no link.
   no_code: 'No league has that code. Check it and try again.',
   // A word typed in "Got a code?" that no league has (v4_6, 9 Dec 2026). "Or code": the box takes both.
-  no_word: 'No league has that word or code. Check it and try again.',
+  no_word: 'Nothing has that code or word. Check it and try again.',
   offline: "Couldn't reach Ball IQ. Check your connection and try again.",
   unavailable: "Leagues aren't open yet. Try again soon.",
 };

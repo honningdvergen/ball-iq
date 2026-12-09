@@ -151,7 +151,7 @@ describe('"Got a code?" routes a code by its length', () => {
     expect(noName).toContain('Alex invited you to</p><h2 class="lg-join-name">a league</h2>');
   });
   it('the hint says each kind', () => {
-    expect(en['oh.codeHint']).toBe('Room codes are 6 characters. For a league, type its code or its word.');
+    expect(en['oh.codeHint']).toBe('Rooms: a 6-character code. Leagues: a code or word.');
   });
 });
 

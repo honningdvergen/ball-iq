@@ -1477,7 +1477,7 @@ export default registerEnglish({
   'oh.codePh': 'Type it here',
   'oh.codeAria': 'Room code, league code or league word',
   'oh.join': 'Join',
-  'oh.codeHint': 'Room codes are 6 characters. For a league, type its code or its word.',
+  'oh.codeHint': 'Rooms: a 6-character code. Leagues: a code or word.',
   'oh.recent': 'Recent opponents',
   'oh.won': 'Won {line}',
   'oh.lost': 'Lost {line}',
@@ -2612,5 +2612,5 @@ export default registerEnglish({
   'lg.err.no_code': 'No league has that code. Check it and try again.',
   // A word typed in "Got a code?" that no league has (v4_6, 9 Dec 2026): the box takes a league's code or its
   // word, so the line names both. Printed under the code box (OnlineHubTab.jsx) and in the join sheet (LeagueScreen.jsx).
-  'lg.err.no_word': 'No league has that word or code. Check it and try again.',
+  'lg.err.no_word': 'Nothing has that code or word. Check it and try again.',
 });
