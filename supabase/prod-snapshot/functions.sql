@@ -1239,6 +1239,10 @@ as $function$
   from public.leagues l where l.id = p_league_id;
 $function$;
 
+-- v4_2_big_leagues (WRITTEN 9 Dec 2026, NOT YET APPLIED; this file carries its
+-- bodies for _league_standings, get_league_table, record_league_result and
+-- join_league so it matches production once v4_2 is applied. Until then
+-- production runs the v3_0/v4_0 bodies: git show HEAD~ of this file.)
 -- The week's table as jsonb rows, ordered, with banter labels computed. Holds
 -- each row's user id under "uid": callers strip it before anything leaves.
 --   order:  points, then 10-point results, then days played; equal on all three
@@ -1266,37 +1270,50 @@ begin
       and lm.joined_day <= p_week_start + 6
       and (lm.left_at is null or lm.left_at >= v_whistle)
   ),
-  r as (
-    select m.user_id, lr.day_index, lr.points
-    from m
-    join public.league_results lr on lr.user_id = m.user_id
-    where lr.day_index between p_week_start and p_week_start + 6
-      and lr.day_index >= m.joined_day
-      and lr.recorded_at < v_whistle
-  ),
-  d as (
-    select r.user_id, r.day_index, sum(r.points)::int as pts
-    from r group by r.user_id, r.day_index
-  ),
+  -- One pass: each member with the week's results that count (from the day
+  -- they joined, recorded before the whistle), grouped by member. A member
+  -- with none keeps one row of nulls, so 0 points, 0 tens, 0 days and seven
+  -- empty days, as before. The join is one index probe per member on
+  -- league_results (user_id, day_index); nothing is scanned once per member.
   agg as (
     select m.user_id, m.display_name, m.joined_at, m.joined_day,
-      coalesce((select sum(d.pts) from d where d.user_id = m.user_id), 0)::int as points,
-      (select count(*) from r where r.user_id = m.user_id and r.points = 10)::int as tens,
-      (select count(*) from d where d.user_id = m.user_id)::int as days,
-      coalesce((select sum(d.pts) from d where d.user_id = m.user_id and d.day_index <= p_week_start + 3), 0)::int as early,
-      (select jsonb_agg((select d.pts from d where d.user_id = m.user_id and d.day_index = p_week_start + g.i) order by g.i)
-         from generate_series(0, 6) as g(i)) as per_day
+      coalesce(sum(lr.points), 0)::int as points,
+      (count(*) filter (where lr.points = 10))::int as tens,
+      count(distinct lr.day_index)::int as days,
+      coalesce(sum(lr.points) filter (where lr.day_index <= p_week_start + 3), 0)::int as early,
+      jsonb_build_array(
+        (sum(lr.points) filter (where lr.day_index = p_week_start))::int,
+        (sum(lr.points) filter (where lr.day_index = p_week_start + 1))::int,
+        (sum(lr.points) filter (where lr.day_index = p_week_start + 2))::int,
+        (sum(lr.points) filter (where lr.day_index = p_week_start + 3))::int,
+        (sum(lr.points) filter (where lr.day_index = p_week_start + 4))::int,
+        (sum(lr.points) filter (where lr.day_index = p_week_start + 5))::int,
+        (sum(lr.points) filter (where lr.day_index = p_week_start + 6))::int
+      ) as per_day
     from m
+    left join public.league_results lr
+      on lr.user_id = m.user_id
+     and lr.day_index between p_week_start and p_week_start + 6
+     and lr.day_index >= m.joined_day
+     and lr.recorded_at < v_whistle
+    group by m.user_id, m.display_name, m.joined_at, m.joined_day
   ),
   ranked as (
     select agg.*,
       rank() over (order by agg.points desc, agg.tens desc, agg.days desc) as rnk
     from agg
   ),
-  te as (
+  placed as (
+    select ranked.*, count(*) over (partition by ranked.rnk) as rnk_n
+    from ranked
+  ),
+  -- te and s are one row each, worked out once: left to the planner, a
+  -- cross join could work them out again for every row (seen in the old
+  -- body's plan: once per row, and te once per row of that).
+  te as materialized (
     select max(ranked.early) as top_early from ranked
   ),
-  s as (
+  s as materialized (
     select
       count(*) filter (where ranked.points > 0) as scorers,
       min(ranked.points) filter (where ranked.points > 0) as low,
@@ -1306,25 +1323,25 @@ begin
     from ranked cross join te
   )
   select jsonb_agg(jsonb_build_object(
-      'uid', ranked.user_id,
-      'rank', ranked.rnk,
-      'tied', (select count(*) from ranked t where t.rnk = ranked.rnk) > 1,
-      'name', ranked.display_name,
-      'points', ranked.points,
-      'tens', ranked.tens,
-      'days', ranked.days,
-      'per_day', ranked.per_day,
-      'joined_day', ranked.joined_day,
+      'uid', placed.user_id,
+      'rank', placed.rnk,
+      'tied', placed.rnk_n > 1,
+      'name', placed.display_name,
+      'points', placed.points,
+      'tens', placed.tens,
+      'days', placed.days,
+      'per_day', placed.per_day,
+      'joined_day', placed.joined_day,
       'labels', to_jsonb(array_remove(array[
-        case when ranked.rnk = 1 and ranked.points > 0 then 'crown' end,
-        case when s.scorers >= 3 and ranked.points > 0 and ranked.points = s.low and s.low < s.high then 'spoon' end,
-        case when s.scorers >= 4 and ranked.rnk > 3 and s.top_early > 0 and s.top_early_n = 1
-              and ranked.early = s.top_early then 'bottled' end,
-        case when ranked.days = 0 and ranked.joined_day <= p_week_start + 3 then 'ghost' end
+        case when placed.rnk = 1 and placed.points > 0 then 'crown' end,
+        case when s.scorers >= 3 and placed.points > 0 and placed.points = s.low and s.low < s.high then 'spoon' end,
+        case when s.scorers >= 4 and placed.rnk > 3 and s.top_early > 0 and s.top_early_n = 1
+              and placed.early = s.top_early then 'bottled' end,
+        case when placed.days = 0 and placed.joined_day <= p_week_start + 3 then 'ghost' end
       ]::text[], null))
-    ) order by ranked.rnk, ranked.joined_at)
+    ) order by placed.rnk, placed.joined_at)
   into v_out
-  from ranked cross join s;
+  from placed cross join s;
   return coalesce(v_out, '[]'::jsonb);
 end;
 $function$;
@@ -1448,8 +1465,16 @@ begin
   select lr.points into v_pts from public.league_results lr
   where lr.user_id = v_uid and lr.game = p_game and lr.edition = p_edition;
   if found then return v_pts; end if;
-  -- Global throttle, same posture as record_daily_result.
-  if (select count(*) from public.league_results where recorded_at > now() - interval '1 hour') >= 5000 then
+  -- Per player (v4_2): 20 an hour. One account can write at most 15 rows in
+  -- any hour (one per game and edition, three editions of each game live
+  -- within an hour), so this never stops an honest player.
+  if (select count(*) from public.league_results lr
+      where lr.user_id = v_uid and lr.recorded_at > now() - interval '1 hour') >= 20 then
+    return null;
+  end if;
+  -- Backstop for many accounts at once: ten leagues of 1,000 playing all five
+  -- games inside one hour.
+  if (select count(*) from public.league_results where recorded_at > now() - interval '1 hour') >= 50000 then
     return null;
   end if;
   insert into public.league_results (user_id, game, edition, day_index, bucket, won, points)
@@ -1554,7 +1579,7 @@ begin
   if v_had and v_existing.left_at is null then
     return jsonb_build_object('id', v_league.id, 'code', v_league.code, 'name', v_league.name, 'seed', v_league.seed);
   end if;
-  if (select count(*) from public.league_members lm where lm.league_id = v_league.id and lm.left_at is null) >= 20 then
+  if (select count(*) from public.league_members lm where lm.league_id = v_league.id and lm.left_at is null) >= 1000 then
     return jsonb_build_object('error', 'full');
   end if;
   if (select count(*) from public.league_members lm where lm.user_id = v_uid and lm.left_at is null) >= 10 then
@@ -1691,6 +1716,9 @@ declare
   v_last jsonb := null;
   v_winners text[];
   v_top integer;
+  v_n integer;
+  v_pos integer;
+  v_trimmed boolean;
 begin
   if v_uid is null then return null; end if;
   select * into v_member from public.league_members
@@ -1709,6 +1737,21 @@ begin
     where league_id = p_league_id and user_id = v_uid;
   else
     v_rows := public._league_standings(p_league_id, v_week);
+  end if;
+  v_rows := coalesce(v_rows, '[]'::jsonb);
+  -- A big table goes out trimmed (v4_2): the first 10 rows, and the caller's
+  -- own row with the one above and the one below, in the table's order, each
+  -- with its true rank. 50 rows or fewer go out whole, as before.
+  v_n := jsonb_array_length(v_rows);
+  select x.o into v_pos
+  from jsonb_array_elements(v_rows) with ordinality as x(e, o)
+  where x.e ->> 'uid' = v_uid::text
+  limit 1;
+  v_trimmed := v_n > 50;
+  if v_trimmed then
+    select coalesce(jsonb_agg(x.e order by x.o), '[]'::jsonb) into v_rows
+    from jsonb_array_elements(v_rows) with ordinality as x(e, o)
+    where x.o <= 10 or x.o between v_pos - 1 and v_pos + 1;
   end if;
   -- Last week's one line, from its stored final.
   if v_league.created_at < public._league_whistle(p_league_id, v_week - 7) then
@@ -1739,7 +1782,10 @@ begin
       'my_name', v_member.display_name
     ),
     'rows', public._league_public_rows(v_rows, v_uid, v_final),
-    'last_week', v_last
+    'last_week', v_last,
+    'members', v_n,
+    'trimmed', v_trimmed,
+    'my_pos', v_pos
   );
 end;
 $function$;

@@ -17,6 +17,13 @@ import { fileURLToPath } from 'node:url';
  * with it). The block below runs when it can be imported, from
  * node_modules or from the path in BIQ_PGLITE, and is skipped otherwise.
  * Adding `@electric-sql/pglite` to devDependencies makes it run on every build.
+ *
+ * 9 Dec 2026: v4_2_big_leagues.sql (written, not yet applied) is loaded after
+ * v4_0: leagues of up to 1,000, a table past 50 rows trimmed, 20 results an
+ * hour per player. Its three tests below were written without PGlite on the
+ * machine that wrote them, so they have not yet run: the first run with
+ * BIQ_PGLITE set is their first. The old and new tables were compared on
+ * production, read-only, instead (the build report of that day).
  */
 let PGlite = null;
 try {
@@ -26,6 +33,7 @@ try {
 const read = (p) => readFileSync(fileURLToPath(new URL(p, import.meta.url)), 'utf8');
 const MIG = read('../../supabase/migrations/v3_0_mates_leagues.sql');
 const MIG4 = read('../../supabase/migrations/v4_0_league_mystery.sql');
+const MIG42 = read('../../supabase/migrations/v4_2_big_leagues.sql');
 const SNAP = read('../../supabase/prod-snapshot/functions.sql');
 const PROFANE = SNAP.slice(SNAP.indexOf('CREATE OR REPLACE FUNCTION public.is_profane_username'));
 const PROFANE_FN = PROFANE.slice(0, PROFANE.indexOf('$function$\n;') + '$function$\n;'.length);
@@ -57,7 +65,7 @@ const U = {
 // Mondays long gone, so their whistles have blown: day 20724 is Mon 28 Sep
 // 2026. A player's results count in every league they are in, so each fixture
 // plays a week of its own.
-const WEEK = { tie: 20724, three: 20717, bottle: 20710, late: 20703 };
+const WEEK = { tie: 20724, three: 20717, bottle: 20710, late: 20703, big: 20696 };
 let W = WEEK.tie;
 
 run('mates leagues in SQL', () => {
@@ -104,6 +112,7 @@ run('mates leagues in SQL', () => {
     await db.exec(STUB);
     await db.exec(MIG);
     await db.exec(MIG4);
+    await db.exec(MIG42);
     for (const uid of Object.values(U)) {
       await db.query('insert into auth.users (id, is_anonymous) values ($1, $2)', [uid, uid === U.guest]);
     }
@@ -279,6 +288,66 @@ run('mates leagues in SQL', () => {
     expect(t2.rows.find((r) => r.is_me).points).toBe(7);
     const mine = await val('select public.get_my_leagues()');
     expect(mine.map((l) => l.name)).toContain('The Lads');
+  });
+
+  // v4_2: synthetic players, numbered so they never meet the fixtures above.
+  const synth = (tag, n) => Array.from({ length: n }, (_, i) => `00000000-0000-4000-${tag}-${String(i + 1).padStart(12, '0')}`);
+
+  it('v4_2: a table past 50 rows goes out trimmed (top 10, you and either side, true ranks); 50 or fewer go out whole', async () => {
+    const ids = synth('9000', 60);
+    await db.query('insert into auth.users (id) select unnest(string_to_array($1, \',\'))::uuid on conflict do nothing', [ids.join(',')]);
+    const id = await league('Big Sixty', ids.map((uid, i) => ({ uid, name: `P${i + 1}` })), WEEK.big);
+    // Six players on each total from 10 down to 1: shared ranks all the way down.
+    await results(ids.map((uid, i) => [uid, 'daily7', 0, 10 - Math.floor(i / 6)]));
+    await as(ids[29]);
+    const t = await val('select public.get_league_table($1, $2)', [id, WEEK.big]);
+    const full = await val('select standings from public.league_weeks where league_id = $1 and week_start = $2', [id, WEEK.big]);
+    expect(full.length, 'the stored final is whole').toBe(60);
+    const pos = full.findIndex((r) => r.uid === ids[29]) + 1;
+    expect(t.members).toBe(60);
+    expect(t.trimmed).toBe(true);
+    expect(t.my_pos).toBe(pos);
+    const kept = full.filter((r, i) => i < 10 || Math.abs(i + 1 - pos) <= 1);
+    expect(t.rows.map((r) => [r.name, r.rank, r.tied, r.points])).toEqual(kept.map((r) => [r.name, r.rank, r.tied, r.points]));
+    expect(t.rows.filter((r) => r.is_me).map((r) => r.name)).toEqual(['P30']);
+    expect(JSON.stringify(t), 'never another member\'s user id').not.toContain(ids[0]);
+    // A league of four: every row, as before, and the new fields say so.
+    await as(U.alex);
+    const small = await val('select public.get_league_table($1, $2)', [await val("select id from public.leagues where name = 'Tie FC'"), WEEK.tie]);
+    expect(small.rows.length).toBe(4);
+    expect(small.members).toBe(4);
+    expect(small.trimmed).toBe(false);
+    await as(null);
+  });
+
+  it('v4_2: a league is full at 1,000 active members', async () => {
+    const ids = synth('9100', 1001);
+    await db.query('insert into auth.users (id) select unnest(string_to_array($1, \',\'))::uuid on conflict do nothing', [ids.join(',')]);
+    await as(ids[0]);
+    const made = await val(`select public.create_league('Thousand', 'UTC', 'Owner')`);
+    await db.query(
+      `insert into public.league_members (league_id, user_id, display_name, joined_day)
+       select $1, u::uuid, 'Fan', 20000 from unnest(string_to_array($2, ',')) u`, [made.id, ids.slice(1, 999).join(',')]);
+    await as(ids[999]);
+    expect((await val('select public.join_league($1, $2)', [made.code, 'Fan 999'])).id, 'the thousandth gets in').toBe(made.id);
+    await as(ids[1000]);
+    expect(await val('select public.join_league($1, $2)', [made.code, 'Fan 1000'])).toEqual({ error: 'full' });
+    await as(null);
+  });
+
+  it('v4_2: record_league_result stops at 20 results an hour for one player, not for everyone', async () => {
+    const [busy, calm] = synth('9200', 2);
+    await db.query('insert into auth.users (id) select unnest(string_to_array($1, \',\'))::uuid on conflict do nothing', [`${busy},${calm}`]);
+    // Twenty rows in the last hour for one player (put straight in: no real player can make them).
+    await db.query(
+      `insert into public.league_results (user_id, game, edition, day_index, bucket, won, points, recorded_at)
+       select $1, 'top10', 50000 + g, 20000, 5, true, 5, now() - interval '10 minutes' from generate_series(1, 20) g`, [busy]);
+    const today = await val(`select (now() at time zone 'UTC')::date - date '1970-01-01'`);
+    await as(busy);
+    expect(await val('select public.record_league_result($1, $2, $3, $4)', ['daily7', today, 7, true]), 'the busy one').toBeNull();
+    await as(calm);
+    expect(await val('select public.record_league_result($1, $2, $3, $4)', ['daily7', today, 7, true]), 'everyone else').toBe(10);
+    await as(null);
   });
 
   it('anon holds nothing; helpers are granted to nobody; client functions to authenticated only', async () => {

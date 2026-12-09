@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { ERROR_COPY } from '../../src/lib/leagues.js';
+import EN from '../../src/i18n/en.js';
 import { LEAGUE_DAY_OFFSET, leagueDayIndex, leaguePoints, leagueWeekStart, LEAGUE_BUCKET_MAX, LEAGUE_GAMES, MYSTERY_LEAGUE_FROM_DAY, mysteryScoresOn } from '../../src/lib/leagueResults.js';
 import { MYSTERY_ANCHOR_DAY, mysteryNumber } from '../../src/lib/mysteryPlayer.js';
 import { WORDLE_ANCHOR_DAY, getFootleNumber } from '../../src/lib/footleNumber.js';
@@ -22,9 +24,14 @@ import { dayIndexForDate } from '../../src/lib/date.js';
  * 2 Dec 2026: Mystery Player scores from Monday 7 Dec (v4_0_league_mystery.sql
  * replaces _league_day_index, _league_points and record_league_result). A
  * function's body is its LAST definition across the migrations, in order.
+ *
+ * 9 Dec 2026: v4_2_big_leagues.sql (written, not yet applied) replaces
+ * _league_standings, get_league_table, record_league_result and join_league
+ * so a league can hold 1,000 players; its shape is pinned at the bottom.
  */
 const read = (p) => readFileSync(fileURLToPath(new URL(p, import.meta.url)), 'utf8');
-const MIG = read('../../supabase/migrations/v3_0_mates_leagues.sql') + '\n' + read('../../supabase/migrations/v4_0_league_mystery.sql');
+const MIG42 = read('../../supabase/migrations/v4_2_big_leagues.sql');
+const MIG = read('../../supabase/migrations/v3_0_mates_leagues.sql') + '\n' + read('../../supabase/migrations/v4_0_league_mystery.sql') + '\n' + MIG42;
 const fnBody = (name) => {
   const i = MIG.lastIndexOf(`create or replace function public.${name}(`);
   expect(i, `${name} is in the migration`).toBeGreaterThan(-1);
@@ -149,5 +156,72 @@ describe('Mystery Player\'s start, SQL and JS agree', () => {
     expect(mysteryScoresOn(leagueDayIndex('mystery', 126))).toBe(false);
     expect(mysteryScoresOn(leagueDayIndex('mystery', 127))).toBe(true);
     expect(mysteryScoresOn(null)).toBe(false);
+  });
+});
+
+// 9 Dec 2026: a league holds up to 1,000 players (v4_2_big_leagues.sql). The
+// numbers live in SQL; these pin them, and the words that say them.
+describe('big leagues (v4_2), the shape', () => {
+  const fnText = (src, name) => {
+    const i = src.indexOf(`create or replace function public.${name}(`);
+    return src.slice(i, src.indexOf('$function$;', i));
+  };
+  it('a league is full at 1,000 active members, a player is in at most 10, and the cap is the file\'s last function', () => {
+    const body = fnBody('join_league');
+    expect(body).toMatch(/lm\.league_id = v_league\.id and lm\.left_at is null\) >= 1000 then\s+return jsonb_build_object\('error', 'full'\)/);
+    expect(body).toMatch(/lm\.user_id = v_uid and lm\.left_at is null\) >= 10 then\s+return jsonb_build_object\('error', 'too_many'\)/);
+    const starts = [...MIG42.matchAll(/create or replace function public\.(\w+)\(/g)].map((m) => m[1]);
+    expect(starts.at(-1)).toBe('join_league');
+  });
+  it('the words for a full league say the same number, in English and Spanish', () => {
+    expect(ERROR_COPY.full).toBe('This league is full: 1,000 players.');
+    expect(EN['lg.err.full']).toBe(ERROR_COPY.full);
+    expect(read('../../src/i18n/es.js')).toContain("'lg.err.full': 'Esta liga está llena: 1000 jugadores.'");
+  });
+  it('the week\'s table is one grouped pass: no subquery per member, te and s worked out once', () => {
+    const body = fnBody('_league_standings');
+    expect(body).not.toMatch(/from d where d\.user_id = m\.user_id/);
+    expect(body).not.toMatch(/from ranked t where t\.rnk = ranked\.rnk/);
+    expect(body).toMatch(/left join public\.league_results lr\s+on lr\.user_id = m\.user_id/);
+    expect(body).toMatch(/group by m\.user_id, m\.display_name, m\.joined_at, m\.joined_day/);
+    expect(body).toMatch(/count\(\*\) over \(partition by ranked\.rnk\) as rnk_n/);
+    expect(body).toMatch(/te as materialized \(/);
+    expect(body).toMatch(/s as materialized \(/);
+    // The labels and the order are the old ones, word for word (the old body named the rows "ranked").
+    const OLD = fnText(read('../../supabase/migrations/v3_0_mates_leagues.sql'), '_league_standings');
+    const labels = (b) => b.slice(b.indexOf("'labels', to_jsonb(array_remove(array["), b.indexOf('into v_out')).replace(/\b(ranked|placed)\b/g, 'X');
+    expect(labels(body)).toBe(labels(OLD));
+    expect(labels(body)).toContain(') order by X.rnk, X.joined_at)');
+    expect(labels(body)).toMatch(/'crown'[\s\S]*'spoon'[\s\S]*'bottled'[\s\S]*'ghost'/);
+  });
+  it('get_league_table trims a table past 50 rows to the top 10 and the caller with a row either side, and says so', () => {
+    const body = fnBody('get_league_table');
+    expect(body).toMatch(/v_trimmed := v_n > 50;/);
+    expect(body).toMatch(/where x\.o <= 10 or x\.o between v_pos - 1 and v_pos \+ 1;/);
+    expect(body).toMatch(/'members', v_n,\s+'trimmed', v_trimmed,\s+'my_pos', v_pos/);
+    // Last week's winners still come from the whole stored final.
+    expect(body).toMatch(/v_prev := public\._league_final_rows\(p_league_id, v_week - 7\);/);
+    // get_my_leagues is not replaced: the Home card reads the whole table.
+    expect(MIG42).not.toMatch(/function public\.get_my_leagues/);
+  });
+  it('record_league_result: 20 an hour per player and a 50,000 backstop, in place of the global 5,000', () => {
+    const body = fnBody('record_league_result');
+    expect(body).toMatch(/lr\.user_id = v_uid and lr\.recorded_at > now\(\) - interval '1 hour'\) >= 20 then\s+return null;/);
+    expect(body).toMatch(/recorded_at > now\(\) - interval '1 hour'\) >= 50000 then\s+return null;/);
+    expect(body).not.toMatch(/>= 5000 then/);
+  });
+  it('every function v4_2 replaces keeps its live grants, the revoke from public last', () => {
+    for (const [sig, who] of [
+      ['_league_standings(uuid, integer)', null],
+      ['get_league_table(uuid, integer)', 'authenticated'],
+      ['record_league_result(text, integer, integer, boolean)', 'authenticated'],
+      ['join_league(text, text)', 'authenticated'],
+    ]) {
+      const lines = MIG42.split('\n').filter((l) => l.includes(`function public.${sig}`) && /^(grant|revoke)/.test(l));
+      expect(lines.length, sig).toBeGreaterThan(0);
+      expect(lines.at(-1), `${sig} ends with the revoke from public`).toMatch(/^revoke all on function .* from public(, anon, authenticated)?;$/);
+      if (who) expect(lines.some((l) => l === `grant execute on function public.${sig} to ${who};`), sig).toBe(true);
+      else expect(lines.some((l) => l.startsWith('grant')), `${sig} is granted to nobody`).toBe(false);
+    }
   });
 });

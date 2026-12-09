@@ -298,3 +298,12 @@ Security advisor: nothing new from this change. functions.sql updated in the sam
 v4_2_partner_stats (written 9 Dec 2026, NOT YET APPLIED): tables partners and partner_installs (RLS on, every
 client role revoked) and partner_stats(text), security definer, anon + authenticated, revoked from public.
 A creator's private stats page (api/partner.js, /partner/<token>) reads it; it answers 503 until this is applied.
+## v4_2_big_leagues — WRITTEN 9 Dec 2026, NOT YET APPLIED (brief ball-iq-audit/2026-12-09/leagues/BRIEF-big-leagues.md)
+A mates' league may hold up to 1,000 players. _league_standings rewritten as one grouped pass (same rows for the
+same data: 71 synthetic weeks of 1 to 200 members, two of 1,000, and all 576 real league-weeks compared old v. new,
+read-only, all identical); get_league_table trims a table of more than 50 rows to the top 10 plus the caller and
+the rows either side, and adds members, trimmed and my_pos; record_league_result swaps the global 5,000 an hour
+for 20 an hour per player and a 50,000 an hour backstop; join_league caps at 1,000 (was 20), last in the file.
+Grants unchanged (restated after each function). functions.sql already carries the new bodies; until this is
+applied, production runs the previous ones (git history of functions.sql). After applying: read back each
+function with pg_get_functiondef, has_function_privilege for anon/authenticated, get_advisors (security).
