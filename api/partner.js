@@ -9,7 +9,10 @@
 // src=<slug>: each phone goes to its own store carrying the tag, and each tap
 // writes one 'get-click' row. This page reads those taps, plus the weekly
 // store install counts we copy in by hand, through partner_stats(token)
-// (v4_2_partner_stats). Counts only: nothing about any player leaves the
+// (v4_2_partner_stats), and from v4_4_partner_installs_live the Android
+// installs the 1.9.3 app counts itself (src/lib/installReferrer.js), under
+// app_installs; without that key the page says the app is not counting yet.
+// Counts only: nothing about any player leaves the
 // database. The token is the only key, so the page is never indexed, never
 // cached and never sends a referrer.
 //
@@ -55,6 +58,11 @@ h2{font-size:16px;font-weight:700}
 .row .r{display:flex;gap:16px}
 @media (max-width:374px){.row{flex-direction:column;gap:2px}.row .r{gap:14px}}
 .none{font-size:13.5px;color:#9BA0B8;margin-top:8px}
+.st{margin-top:14px}
+.st+.st{border-top:1px solid #242730;padding-top:14px}
+.st .row:first-of-type{border-top:0}
+.mid{font-size:24px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums;margin-top:4px}
+.note{font-size:13.5px;color:#9BA0B8;margin-top:2px}
 .how{margin-top:22px;font-size:13.5px;color:#9BA0B8}
 .how p{margin-top:8px}
 `;
@@ -72,11 +80,22 @@ export function renderPartnerPage(s) {
   const src = /^[a-z0-9-]{1,40}$/.test(String(s?.src || '')) ? s.src : '';
   const installs = Array.isArray(s?.installs) ? s.installs : [];
   const days = (Array.isArray(s?.days) ? s.days : []).slice(0, 14);
-  const cell = (label, n) => `<span>${label} <b>${n == null ? 'not in yet' : fmt(n)}</b></span>`;
 
-  const installRows = installs.length
-    ? installs.map((w) => `<div class="row"><span>Week of ${esc(dayText(w.week_start))}</span><span class="r">${cell('App Store', w.ios)}${cell('Google Play', w.android)}</span></div>`).join('')
-    : `<p class="none">Apple and Google report installs a day or two late. We add them here every Monday.</p>`;
+  // Installs, one source at a time and each named (1.9.3, 9 Dec 2026). No
+  // total across them and nothing subtracted: each is shown as its source
+  // reports it, so the creator never sees less than an honest count gives.
+  const app = s?.app_installs && typeof s.app_installs === 'object' ? s.app_installs : null;
+  const appSince = app && dayText(app.since) ? (String(app.since) > String(s?.since || '') ? app.since : s.since) : null;
+  const appBlock = appSince
+    ? `<p class="mid">${fmt(app.android)}</p><p class="note">Counted by the Ball IQ app the first time it opens, since ${esc(dayText(appSince))}.</p>`
+    : `<p class="none">The Ball IQ app starts counting with its next Android update. Until then, Google's count below is the one to go by.</p>`;
+  const weekRows = (key, none) => (installs.length
+    ? installs.map((w) => `<div class="row"><span>Week of ${esc(dayText(w.week_start))}</span><b>${w[key] == null ? 'not in yet' : fmt(w[key])}</b></div>`).join('')
+    : `<p class="none">${none}</p>`);
+  const installRows = `
+  <div class="st"><p class="k">Android, counted by the app</p>${appBlock}</div>
+  <div class="st"><p class="k">App Store, Apple's count</p>${weekRows('ios', 'Apple reports a day or two late. We add it here every Monday.')}</div>
+  <div class="st"><p class="k">Google Play, Google's count</p>${weekRows('android', 'Google reports a few days late. We add it here every Monday.')}</div>`;
   const dayRows = days.length
     ? days.map((d) => `<div class="row"><span>${esc(dayText(d.day))}</span><span class="r"><span>iPhone <b>${fmt(d.ios)}</b></span><span>Android <b>${fmt(d.android)}</b></span><span>Computer <b>${fmt(d.other)}</b></span></span></div>`).join('')
     : `<p class="none">No taps yet.</p>`;
@@ -97,7 +116,9 @@ export function renderPartnerPage(s) {
   <h2>How we count</h2>
   <p>A tap is a person opening your link. The previews chat apps make of a link are not counted.</p>
   <p>iPhones go to the App Store and Android phones to Google Play, with your tag on the link. Computers go to Ball IQ in the browser.</p>
-  <p>Installs are the numbers the App Store and Google Play report for your tag. Apple only counts installs made soon after the tap, from people who share app data, so its number can be lower than the real one.</p>
+  <p>Android installs are counted by the Ball IQ app itself. The first time it opens, Google Play tells it which link it was installed from, and that counts as one install for you.</p>
+  <p>Apple only reports a number once at least 5 people have installed from your link, and only counts installs made within a day of the tap, so its number can be lower than the real one.</p>
+  <p>Google's own count arrives a few days late and is here to check against. Nothing is ever taken off any of these numbers.</p>
   <p>Questions: hello@balliq.app</p>
 </section>`;
   return page(`${s?.name || 'Partner'} · Ball IQ`, body);

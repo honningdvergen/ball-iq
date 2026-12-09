@@ -1,6 +1,10 @@
 // The creator's private stats page (api/partner.js) and its database half
 // (v4_2_partner_stats). 9 Dec 2026: a partner sees taps on their bio link and
 // the store installs we copy in each week. Counts only, never people.
+// 9 Dec 2026, later (1.9.3, v4_4_partner_installs_live): installs are shown
+// one source at a time: Android as counted by the app itself (app_installs),
+// then Apple's and Google's weekly counts, each in its own block. No total
+// across them, nothing subtracted.
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -8,6 +12,8 @@ import handler, { renderPartnerPage, dayText } from '../../api/partner.js';
 
 const ROOT = join(__dirname, '..', '..');
 const SQL = readFileSync(join(ROOT, 'supabase/migrations/v4_2_partner_stats.sql'), 'utf8');
+const SQL44 = readFileSync(join(ROOT, 'supabase/migrations/v4_4_partner_installs_live.sql'), 'utf8');
+const SNAP = readFileSync(join(ROOT, 'supabase/prod-snapshot/functions.sql'), 'utf8');
 const VERCEL = JSON.parse(readFileSync(join(ROOT, 'vercel.json'), 'utf8'));
 
 const STATS = {
@@ -24,8 +30,8 @@ describe('partner page', () => {
     expect(html).toContain('iPhone <b>1,200</b>');
     expect(html).toContain('balliq.app/halverton');
     expect(html).toContain('Week of 14 Dec');
-    expect(html).toContain('App Store <b>210</b>');
-    expect(html).toContain('Google Play <b>not in yet</b>');
+    expect(html).toContain("App Store, Apple's count</p><div class=\"row\"><span>Week of 14 Dec</span><b>210</b></div>");
+    expect(html).toContain("Google Play, Google's count</p><div class=\"row\"><span>Week of 14 Dec</span><b>not in yet</b></div>");
     expect(html).toContain('<span>10 Dec</span>');
     expect(html).toContain('noindex,nofollow');
   });
@@ -44,8 +50,33 @@ describe('partner page', () => {
     expect(html).toContain('every Monday');
   });
 
+  it('Android counted by the app: the number, and since when', () => {
+    const html = renderPartnerPage({ ...STATS, app_installs: { android: 58, since: '2026-12-10', days: [] } });
+    expect(html).toContain('Android, counted by the app</p><p class="mid">58</p>');
+    expect(html).toContain('Counted by the Ball IQ app the first time it opens, since 10 Dec.');
+    // The app started counting before this partner did: their own start day.
+    const early = renderPartnerPage({ ...STATS, app_installs: { android: 3, since: '2026-12-01' } });
+    expect(early).toContain('since 9 Dec.');
+  });
+
+  it('before the app counts, it prints no 0 for Android', () => {
+    for (const s of [STATS, { ...STATS, app_installs: { android: 0, since: null } }, { ...STATS, app_installs: 'x' }]) {
+      const html = renderPartnerPage(s);
+      expect(html).not.toContain('class="mid"');
+      expect(html).toContain('The Ball IQ app starts counting with its next Android update.');
+    }
+  });
+
+  it('never sums the sources into one installs figure', () => {
+    const html = renderPartnerPage({ ...STATS, app_installs: { android: 58, since: '2026-12-10' } });
+    // 58 + 210 would be 268; no such number, and the only big figure is the taps.
+    expect(html).not.toContain('268');
+    expect(html.match(/class="big"/g)).toHaveLength(1);
+    expect(html).toContain('Nothing is ever taken off any of these numbers.');
+  });
+
   it('prints no dash as punctuation', () => {
-    const text = renderPartnerPage(STATS).replace(/<style>[\s\S]*?<\/style>/, '').replace(/<[^>]+>/g, ' ');
+    const text = renderPartnerPage({ ...STATS, app_installs: { android: 1, since: '2026-12-10' } }).replace(/<style>[\s\S]*?<\/style>/, '').replace(/<[^>]+>/g, ' ');
     expect(text).not.toMatch(/ [-–—] /);
   });
 
@@ -87,5 +118,32 @@ describe('partner routes and SQL', () => {
 
   it('ends with the revoke from public', () => {
     expect(SQL.trim().split('\n').at(-1)).toBe('revoke all on function public.partner_stats(text) from public;');
+  });
+
+  it('v4_4 keeps the signature, the token check and the grants, and ends with the revoke from public', () => {
+    expect(SQL44).toContain('create or replace function public.partner_stats(p_token text)');
+    expect(SQL44).toContain('language plpgsql stable security definer set search_path to \'public\'');
+    expect(SQL44).toMatch(/token_hash = encode\(sha256\(convert_to\(p_token, 'UTF8'\)\), 'hex'\)/);
+    expect(SQL44).toContain('grant execute on function public.partner_stats(text) to anon, authenticated;');
+    expect(SQL44.trim().split('\n').at(-1)).toBe('revoke all on function public.partner_stats(text) from public;');
+    expect(SQL44).not.toMatch(/user_id|visitor_id/);
+    expect(SQL44).not.toMatch(/record_funnel_event\(/);
+  });
+
+  it('v4_4 counts install-referrer rows for this partner, Android, since the start', () => {
+    expect(SQL44).toMatch(/fe\.event = 'install-referrer'\s+and fe\.meta ->> 'src' = v_p\.src\s+and fe\.meta ->> 'platform' = 'android'\s+and fe\.created_at >= v_p\.starts_at/);
+    expect(SQL44).toContain("'app_installs', jsonb_build_object(");
+    // Nothing else in the answer changed from v4_2.
+    const body = (sql) => sql.slice(sql.indexOf('create or replace function'));
+    const v42 = body(SQL), v44 = body(SQL44);
+    for (const part of ["'taps', jsonb_build_object(", "'installs', coalesce((", "where fe.event = 'get-click'"]) {
+      expect(v42).toContain(part);
+      expect(v44).toContain(part);
+    }
+  });
+
+  it('the prod snapshot carries the v4_4 body', () => {
+    const body = SQL44.slice(SQL44.indexOf('create or replace function public.partner_stats'));
+    expect(SNAP.endsWith(body)).toBe(true);
   });
 });
