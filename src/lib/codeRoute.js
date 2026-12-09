@@ -24,3 +24,19 @@ export function codeRoute(raw) {
   if (c.length === 7) return 'length';
   return 'room';
 }
+
+/**
+ * A pasted invite link gives its code (9 Dec 2026, bug hunt of 1.9.3). The box
+ * holds 8 characters, so a pasted "https://balliq.app/l/K7QM2XPA.The-Lads.Alex"
+ * was cut to "https://" before it was cleaned and "HTTPS" stood in the box:
+ * a room that does not exist. That is the fresh install the box is for, with
+ * the link still in their chat. A league link (/l/ and its 8 characters) or a
+ * room link (/join/ and its 6); null for anything else, which is then pasted
+ * as it always was.
+ */
+export function codeFromPaste(text) {
+  const s = String(text || '');
+  const m = /\/l\/([23456789ABCDEFGHJKMNPQRSTUVWXYZ]{8})(?![A-Za-z0-9])/i.exec(s)
+    || /\/join\/([A-Za-z0-9]{6})(?![A-Za-z0-9])/i.exec(s);
+  return m ? m[1].toUpperCase() : null;
+}

@@ -9,7 +9,7 @@ import { useAcceptedFriends } from "../lib/acceptedFriends.js";
 import { rowLine } from "../lib/rowLine.jsx";
 import { FitName } from "../components/FitName.jsx";
 import { readMpHistory } from "../App.jsx";
-import { codeRoute, cleanBoxCode } from "../lib/codeRoute.js";
+import { codeRoute, cleanBoxCode, codeFromPaste } from "../lib/codeRoute.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useT } from "../i18n/index.js";
 import "./onlineHub.css";
@@ -165,6 +165,15 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
             className={joinCode ? "is-code" : undefined}
             value={joinCode}
             onChange={(e) => { setJoinCode(cleanBoxCode(e.target.value)); if (joinError) setJoinError(""); }}
+            // A pasted invite link gives its code; the box would cut the link to its first 8 characters (lib/codeRoute.js).
+            onPaste={(e) => {
+              let c = null;
+              try { c = codeFromPaste(e.clipboardData?.getData("text")); } catch { /* no clipboard text: pasted as typed */ }
+              if (!c) return;
+              e.preventDefault();
+              setJoinCode(c);
+              if (joinError) setJoinError("");
+            }}
             onKeyDown={(e) => { if (e.key === "Enter" && joinCode.length > 0) submitJoin(); }}
             onFocus={() => setJoinFocus(true)}
             onBlur={() => setJoinFocus(false)}

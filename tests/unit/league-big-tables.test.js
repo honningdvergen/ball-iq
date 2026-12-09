@@ -21,7 +21,7 @@ import { fileURLToPath } from 'node:url';
 const { stubGlobals, bootLang } = await import('./i18n-games.harness.js');
 const { __resetI18nForTests, registerEnglish } = await import('../../src/i18n/index.js');
 const en = (await import('../../src/i18n/en.js')).default;
-const { codeRoute, cleanBoxCode } = await import('../../src/lib/codeRoute.js');
+const { codeRoute, cleanBoxCode, codeFromPaste } = await import('../../src/lib/codeRoute.js');
 const { tableGap, tableSize, finalShareText, leagueInviteToken, parseLeagueInviteToken } = await import('../../src/lib/leagues.js');
 const { leagueCard, plainText } = await import('../../src/lib/leagueCard.js');
 const { LeagueTableView, LeagueJoinSheet } = await import('../../src/screens/LeagueScreen.jsx');
@@ -67,6 +67,22 @@ describe('"Got a code?" routes a code by its length', () => {
   });
   it('8 characters that no league can have (0, O, 1, I, L) are not sent anywhere', () => {
     for (const c of ['K7QM2XPL', 'K7QM2XP0', 'K7QM2XPO', 'K7QM2XP1', 'K7QM2XPI']) expect(codeRoute(c), c).toBe('notLeague');
+  });
+  // 9 Dec 2026, the bug hunt of 1.9.3: the box cut a pasted link to "https://" and "HTTPS" stood in it.
+  it('a pasted invite link gives its code: a league link its 8, a room link its 6, anything else nothing', () => {
+    expect(codeFromPaste('https://balliq.app/l/K7QM2XPA.The-Lads.Alex')).toBe('K7QM2XPA');
+    expect(codeFromPaste('Join my league: https://balliq.app/l/k7qm2xpa')).toBe('K7QM2XPA');
+    expect(codeFromPaste('balliq.app/l/K7QM2XPA?utm_source=x')).toBe('K7QM2XPA');
+    expect(codeFromPaste('https://balliq.app/join/AB2CD3')).toBe('AB2CD3');
+    expect(codeRoute(codeFromPaste('https://balliq.app/l/K7QM2XPA.Mates-league'))).toBe('league');
+    expect(codeRoute(codeFromPaste('https://balliq.app/join/AB2CD3'))).toBe('room');
+    // Not a link of ours, a code on its own, a league link with a letter no code has, a longer run: pasted as typed.
+    for (const t of ['K7QM2XPA', 'AB2CD3', 'https://balliq.app/l/K7QM2XPL', 'https://balliq.app/l/K7QM2XPA9', 'https://balliq.app/join/AB2CD3X', 'https://example.com/', '', null, undefined]) {
+      expect(codeFromPaste(t), String(t)).toBe(null);
+    }
+    const hub = readFileSync(fileURLToPath(new URL('../../src/screens/OnlineHubTab.jsx', import.meta.url)), 'utf8');
+    expect(hub).toMatch(/onPaste=\{/);
+    expect(hub).toMatch(/codeFromPaste\(e\.clipboardData\?\.getData\("text"\)\)/);
   });
   it('the box keeps at most 8 characters, and a league code makes the token its invite link carries', () => {
     expect(cleanBoxCode('k7qm2xpa99')).toBe('K7QM2XPA');
