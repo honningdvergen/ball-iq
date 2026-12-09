@@ -13929,7 +13929,7 @@ export const LISTS = [
         "a": "This page ranks clubs by titles. For the full year-by-year list, see our Copa Libertadores winners list."
       }
     ],
-    "updated": "2026-07-20",
+    "updated": "2026-12-09",
     "ctaName": "the Copa Libertadores",
     "also": {
       "h2": "Clubs With the Most Copa Libertadores Titles",

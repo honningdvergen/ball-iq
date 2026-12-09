@@ -229,7 +229,9 @@ describe('the schedule', () => {
       const jan = TOP10_LOG.slice(81);
       expect(jan).toHaveLength(31);
       for (const id of jan) {
-        expect(ON_DISK.lists[id].checked, id).toBe('2026-11-25');
+        // Checked on the day it was added, or re-checked since (live lists are
+        // re-read when their counts move: Alex, 9 Dec 2026). Never earlier.
+        expect(ON_DISK.lists[id].checked >= '2026-11-25', id).toBe(true);
         expect(TOP10_LOG.slice(0, 81)).not.toContain(id);
       }
     });
