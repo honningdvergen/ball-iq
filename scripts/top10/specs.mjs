@@ -501,31 +501,38 @@ export const TOP10_SPECS = [
   // verify-3a.md, verify-3b.md.
 
   // UEFA's own statistics feed, read directly, with qualifying left out. With
-  // qualifiers in, Shevchenko (59) joins and Kane and Salah tie on 54: the
-  // note is what makes this ten the ten. Fixed at the season's end because
-  // Mbappé, Haaland and Kane are all still scoring (71, 59 and 55 on 9 Oct).
-  // No third near miss: thirteenth is Ibrahimović and Shevchenko level on 48.
-  { id: 'champions-league-goals', checked: '2026-10-09', until: '2027-06-01', kind: 'player',
+  // qualifiers in, Shevchenko joins: the note is what makes this ten the ten.
+  // ⚠️ LIVE LIST (Alex, 9 Dec 2026: "update these lists so they are not
+  // stale"). Until 9 Dec it was frozen at the end of 2025-26 and showed
+  // Mbappé 70, sixth, behind Raúl, months after he passed him. It now carries
+  // the count on a named date and is re-read after every Champions League
+  // matchday that one of Mbappé, Haaland, Kane or Salah plays in.
+  // Re-read 9 Dec 2026 (before matchday 6): uefa.com "Champions League
+  // all-time top scorers" article, last updated 9 Dec 2026, excluding
+  // qualifying; UEFA all-time goals ranking page (Mbappé 76, Haaland 63,
+  // Kane 58); The Analyst (Opta, 8 Dec 2026) matches. No ties in the ten.
+  // Thirteenth is Ibrahimović and Shevchenko level on 48.
+  { id: 'champions-league-goals', checked: '2026-12-09', until: '2027-06-01', kind: 'player',
     title: 'Most Champions League goals',
-    note: 'UEFA’s count, qualifying left out, to the end of 2025-26. Level players by fewer games.',
-    asOf: '2026-10-09',
-    source: 'UEFA statistics feed, tournament phase (read 9 Oct 2026); uefa.com all-time top scorers, 10 Sep 2026; RSSSF, 18 Jun 2026',
+    note: 'UEFA’s count, qualifying left out, to 9 December 2026. Level players by fewer games.',
+    asOf: '2026-12-09',
+    source: 'uefa.com all-time top scorers, excluding qualifying (updated 9 Dec 2026); UEFA all-time goals ranking (read 9 Dec 2026); The Analyst / Opta (8 Dec 2026)',
     slots: [
       { name: 'Cristiano Ronaldo', clue: '140 goals' },
       { name: 'Lionel Messi', clue: '129 goals' },
       { name: 'Robert Lewandowski', clue: '109 goals' },
       { name: 'Karim Benzema', clue: '90 goals' },
+      { name: 'Kylian Mbappé', clue: '76 goals' },
       { name: 'Raúl', clue: '71 goals' },
-      { name: 'Kylian Mbappé', clue: '70 goals' },
-      { name: 'Erling Haaland', clue: '57 goals' },
+      { name: 'Erling Haaland', clue: '63 goals' },
+      { name: 'Harry Kane', clue: '58 goals' },
       { name: 'Thomas Müller', clue: '57 goals' },
       { name: 'Ruud van Nistelrooy', clue: '56 goals' },
-      { name: 'Harry Kane', clue: '54 goals' },
     ],
     nearMax: 2,
     near: [
-      { name: 'Thierry Henry', note: '50 goals, 4 short' },
-      { name: 'Mohamed Salah', note: '50 goals, 4 short' },
+      { name: 'Thierry Henry', note: '50 goals, 6 short' },
+      { name: 'Mohamed Salah', note: '50 goals, 6 short' },
     ] },
   // The CLUB's figures, all ten re-read from realmadrid.com. Six of them
   // differ by one to three elsewhere (Ronaldo 450 on the databases: a goal at
