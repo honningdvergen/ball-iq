@@ -2039,3 +2039,25 @@ $function$;
 
 grant execute on function public.partner_stats(text) to anon, authenticated;
 revoke all on function public.partner_stats(text) from public;
+
+-- ════ v4_6_league_words (WRITTEN 9 Dec 2026, NOT YET APPLIED: production has neither
+-- leagues.word nor this function until it is). A league's word, typed in "Got a code?",
+-- gives its code and name; callable signed-out, as room_lookup is. ════
+CREATE OR REPLACE FUNCTION public.league_for_word(p_word text)
+ RETURNS jsonb
+ LANGUAGE sql
+ STABLE SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+  select coalesce(
+    (select jsonb_build_object('code', l.code, 'name', l.name)
+       from public.leagues l
+      where p_word is not null
+        and length(p_word) <= 64
+        and l.word = upper(btrim(p_word))
+      limit 1),
+    jsonb_build_object('error', 'not_found'));
+$function$;
+
+grant execute on function public.league_for_word(text) to anon, authenticated;
+revoke all on function public.league_for_word(text) from public;

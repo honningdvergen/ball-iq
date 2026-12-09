@@ -339,3 +339,17 @@ function and still does not. Run as real SQL in PGlite (tests/unit/funnel-instal
 8 passed; skipped without it). It does NOT make an install row trustworthy: anyone with the public key can write
 one. After applying: pg_get_functiondef, has_function_privilege for anon/authenticated/public, get_advisors
 (security), and one 'get-click' still lands from the site.
+
+## v4_6_league_words — WRITTEN 9 Dec 2026, NOT APPLIED (brief ball-iq-audit/2026-12-09/leagues/BRIEF-1.9.3-league-words.md; Alex, 9 Dec: "yeah hold 1.9.3 back for that, let us do it")
+A league may have one word, typed in the Multiplayer tab's "Got a code?" box instead of its 8-character code (a
+creator's viewers type HALVERTON). leagues gains word text, nullable, unique (index leagues_word_key), checked
+'^[A-Z0-9]{3,16}$', never 6 long (a room's length) and never 8 from the league alphabet (a league code's shape), so the
+box can never read a word as a room or a code. Words are set by hand in SQL; no client writes one. New
+league_for_word(p_word text) returns jsonb {code, name} or {error:'not_found'}, stable security definer, upper-cases
+and trims; granted to anon and authenticated, revoke from public last (as room_lookup is anon: a fresh install has no
+session when it types the word). No throttle, as room_lookup has none. join_league and every other function
+unchanged; old clients call nothing new. functions.sql carries the body; rpc-grants.json does not list it until it is
+applied (tests/unit/rpc-grants.test.js PENDING). Run as real SQL in PGlite (tests/unit/league-words.test.js with
+BIQ_PGLITE set). After applying: pg_get_functiondef, has_function_privilege for anon/authenticated/public,
+get_advisors (security), refresh rpc-grants.json (take league_for_word off PENDING, add it to ANON_CALLABLE), then set
+the first word, e.g. update public.leagues set word = 'HALVERTON' where code = '<their code>'.
