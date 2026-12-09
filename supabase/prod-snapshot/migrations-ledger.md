@@ -329,7 +329,7 @@ functions.sql already carries the new body; production runs the v4_2 body until 
 pg_get_functiondef, has_function_privilege for anon/authenticated/public, get_advisors (security), and
 partner_stats on a real token answers app_installs.
 
-## v4_5_install_rows_never_dropped — WRITTEN, NOT APPLIED (9 Dec 2026, from the independent bug hunt of 1.9.3)
+## v4_5_install_rows_never_dropped — APPLIED 9 Dec 2026 about 19:27 Oslo on Alex's yes ("yes go ahead and apply it"); live definition matched the file's base first; read back: install-referrer cap in the body, security definer, anon + authenticated execute (from the independent bug hunt of 1.9.3)
 record_funnel_event(text, jsonb, uuid, boolean): 'install-referrer' rows get an hourly cap of their own (2,000) and
 are left out of the 3,000 an hour that stops every other event, so a creator's install is not dropped, without an
 error, in the hour a post lands (the Android app takes "no error" as counted and never sends it again). Same
