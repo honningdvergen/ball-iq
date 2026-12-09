@@ -234,9 +234,10 @@ export const STEP7_EN = {
   'oh.create': 'Create room',
   'oh.codeHead': 'Got a code?',
   'oh.codePh': 'Type it here',
-  'oh.codeAria': 'Room code',
+  // 9 Dec 2026 (build 1.9.3): the box takes a league's 8-character code too, so its name and hint say so.
+  'oh.codeAria': 'Room or league code',
   'oh.join': 'Join',
-  'oh.codeHint': 'Codes are 6 characters. Ask your mate for theirs.',
+  'oh.codeHint': 'Room codes are 6 characters, league codes 8.',
   'oh.recent': 'Recent opponents',
   'oh.won': 'Won {line}',
   'oh.lost': 'Lost {line}',

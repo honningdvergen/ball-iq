@@ -9,6 +9,7 @@ import { useAcceptedFriends } from "../lib/acceptedFriends.js";
 import { rowLine } from "../lib/rowLine.jsx";
 import { FitName } from "../components/FitName.jsx";
 import { readMpHistory } from "../App.jsx";
+import { codeRoute, cleanBoxCode } from "../lib/codeRoute.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useT } from "../i18n/index.js";
 import "./onlineHub.css";
@@ -49,6 +50,7 @@ const LeagueHomeCard = React.lazy(() => import("../components/LeagueHomeCard.jsx
 //      and a podium over "Challenge your friends"; an account gets itself
 //      against its latest rival, its record, and "Create room".
 //   3. "Got a code?": the field and Join straight on the page, one fill each
+//      (since 9 Dec 2026 a league's 8-character code too: lib/codeRoute.js)
 //      (Alex, on a field inside a card: "probably do not need 2 different
 //      shadows in this field though"). Always on the screen, his choice
 //      ("On the screen"); for an account it comes before the lists, for a
@@ -58,7 +60,7 @@ const LeagueHomeCard = React.lazy(() => import("../components/LeagueHomeCard.jsx
 //   5. "More ways to play": the mates' league (Home's row; new on this tab,
 //      in both drawings) and local pass and play, which ends in an arrow where
 //      it had a grey Play.
-export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displayName, avatarUrl, avatarId, onChallenge, onOpenFriend, needsAccount, userId, showSettings, onOpenSettings, onOpenNotifs, notifCount = 0, hasSession = false, onOpenLeague, onStartLeague }) {
+export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoinLeague, displayName, avatarUrl, avatarId, onChallenge, onOpenFriend, needsAccount, userId, showSettings, onOpenSettings, onOpenNotifs, notifCount = 0, hasSession = false, onOpenLeague, onStartLeague }) {
   // The words are t() since i18n step 7 (the oh.* keys; the title is tab.online).
   const t = useT();
   // Inline join-with-code — the code row lives ON the tab (no intermediate
@@ -71,6 +73,20 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displ
     if (joining) return;
     setJoining(true); setJoinError("");
     try {
+      // A LEAGUE'S CODE (9 Dec 2026): 8 characters open the league's join sheet,
+      // exactly as its invite link does (the token without a name or an inviter;
+      // the sheet asks for a session only when Join league is tapped). 7, or 8
+      // that no league can have, are said here; 6 or fewer go the room's way.
+      const route = codeRoute(joinCode);
+      if (route === "length") { setJoinError(t("oh.codeHint")); return; }
+      if (route === "league" || route === "notLeague") {
+        const lg = await import("../lib/leagues.js");
+        const token = route === "league" && onJoinLeague ? lg.leagueInviteToken(joinCode) : null;
+        if (!token) { setJoinError(lg.errorText("not_found")); return; }
+        lg.storeLeagueInvite(token);
+        onJoinLeague(token);
+        return;
+      }
       const res = await onJoinCode?.(joinCode);
       if (res && !res.ok && res.error) setJoinError(res.error);
     } finally { setJoining(false); }
@@ -110,9 +126,11 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displ
   // checked, the way in for everyone else, and something of the same height
   // in its place until the card has answered.
   const [, leaguesChanged] = React.useReducer((n) => n + 1, 0);
+  // A league just joined from this box: its code has done its job.
   React.useEffect(() => {
-    window.addEventListener("biq:leagues-changed", leaguesChanged);
-    return () => window.removeEventListener("biq:leagues-changed", leaguesChanged);
+    const on = () => { leaguesChanged(); setJoinCode((c) => (codeRoute(c) === "league" ? "" : c)); };
+    window.addEventListener("biq:leagues-changed", on);
+    return () => window.removeEventListener("biq:leagues-changed", on);
   }, []);
   const leagueMember = (() => { try { return localStorage.getItem("biq_league_member") === "1"; } catch { return false; } })();
   const leagueCardOn = !!onOpenLeague && (leagueMember || (() => {
@@ -146,7 +164,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displ
             type="text"
             className={joinCode ? "is-code" : undefined}
             value={joinCode}
-            onChange={(e) => { setJoinCode(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6)); if (joinError) setJoinError(""); }}
+            onChange={(e) => { setJoinCode(cleanBoxCode(e.target.value)); if (joinError) setJoinError(""); }}
             onKeyDown={(e) => { if (e.key === "Enter" && joinCode.length > 0) submitJoin(); }}
             onFocus={() => setJoinFocus(true)}
             onBlur={() => setJoinFocus(false)}
@@ -155,7 +173,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, displ
             autoCorrect="off"
             autoComplete="off"
             spellCheck={false}
-            maxLength={6}
+            maxLength={8}
             disabled={joining}
             enterKeyHint="go"
             aria-label={t("oh.codeAria")}

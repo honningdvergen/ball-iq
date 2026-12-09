@@ -1464,9 +1464,9 @@ export default {
   'oh.create': 'Crear sala',
   'oh.codeHead': '¿Tienes un código?',
   'oh.codePh': 'Escríbelo aquí',
-  'oh.codeAria': 'Código de sala',
+  'oh.codeAria': 'Código de sala o de liga', // Not yet read by a native reviewer (9 Dec 2026)
   'oh.join': 'Entrar',
-  'oh.codeHint': 'Los códigos tienen 6 caracteres: pídeselo a tu colega.', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
+  'oh.codeHint': 'Los códigos de sala tienen 6 caracteres; los de liga, 8.', // Not yet read by a native reviewer (9 Dec 2026)
   'oh.recent': 'Rivales recientes',
   'oh.won': 'Ganada {line}',
   'oh.lost': 'Perdida {line}',

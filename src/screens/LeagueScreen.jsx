@@ -893,9 +893,19 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
   const invite = useMemo(() => parseLeagueInviteToken(token), [token]);
   const ui = useLeagueUi();
   const [name, setName] = useState(() => String((ui?.kind === "join" && ui.name) || displayName || "").slice(0, 22));
-  const [err, setErr] = useState("");
+  // THE ANSWER IS KEPT WITH THE STEP (9 Dec 2026). A guest's first Join league
+  // signs them in, and the app remounts while it does (lib/leagues.js), so the
+  // sheet that asked is gone when the server answers: "not found" or "full"
+  // went nowhere and the button simply stopped spinning. That is a fresh
+  // install typing a league's code, the very player the code is for. The
+  // error now rides in the saved step, and the sheet on screen shows it.
+  const [err, setErr] = useState(() => (ui?.kind === "join" && ui.err ? errorText(ui.err) : ""));
   const [busy, setBusy] = useState(() => !!(ui?.kind === "join" && ui.joining));
-  useEffect(() => { if (ui?.kind === "join" && !ui.joining) setBusy(false); }, [ui]);
+  useEffect(() => {
+    if (ui?.kind !== "join" || ui.joining) return;
+    setBusy(false);
+    if (ui.err) setErr(errorText(ui.err));
+  }, [ui]);
   useEffect(() => { if (!busy) return undefined; const timer = setTimeout(() => setBusy(false), 15000); return () => clearTimeout(timer); }, [busy]);
   const seen = useRef(false);
   useEffect(() => { if (!seen.current) { seen.current = true; track?.("league-join-view", { guest: !!isGuest }); } }, [track, isGuest]);
@@ -908,10 +918,10 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
     saveLeagueUi({ kind: "join", token, name: n, joining: true });
     // No session (offline, or the guest sign-in failed): say so. It used to return in silence and the
     // button simply stopped spinning (3 Dec 2026, design errors pass).
-    if (!(await ensureSession?.())) { setBusy(false); saveLeagueUi({ kind: "join", token, name: n }); setErr(errorText("offline")); track?.("league-join-fail", { reason: "session" }); return; }
+    if (!(await ensureSession?.())) { setBusy(false); saveLeagueUi({ kind: "join", token, name: n, err: "offline" }); setErr(errorText("offline")); track?.("league-join-fail", { reason: "session" }); return; }
     const r = await joinLeague({ code: invite.code, displayName: n });
     setBusy(false);
-    if (r?.error) { saveLeagueUi({ kind: "join", token, name: n }); setErr(errorText(r.error)); track?.("league-join-fail", { reason: r.error }); return; }
+    if (r?.error) { saveLeagueUi({ kind: "join", token, name: n, err: r.error }); setErr(errorText(r.error)); track?.("league-join-fail", { reason: r.error }); return; }
     clearLeagueInvite();
     track?.("league-joined", { guest: !!isGuest, seed: r.seed || "manual" });
     // Opens the table now, or on the app's next mount if this one has gone.

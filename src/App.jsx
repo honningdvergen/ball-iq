@@ -8500,6 +8500,8 @@ function AppInner() {
               onChallenge={challengeFriend}
               onOpenFriend={openFriendProfile}
               onJoinCode={hubJoinRoom}
+              // A league's 8-character code typed in "Got a code?" opens its join sheet, as its link does.
+              onJoinLeague={LEAGUES_ON ? (token) => setLeagueSheet({ kind: "join", token }) : undefined}
               displayName={(() => {
                 const isDef = (nm) => !nm || nm === "Player" || /^player_/i.test(nm);
                 if (authProfile?.username && !isDef(authProfile.username)) return authProfile.username;
