@@ -1969,7 +1969,10 @@ $function$;
 grant execute on function public.ballpark_day(text[], double precision[], double precision[], uuid) to anon, authenticated;
 revoke all on function public.ballpark_day(text[], double precision[], double precision[], uuid) from public;
 
--- ════ v4_2_partner_stats (applied 2026-12-09), read back with pg_get_functiondef ════
+-- ════ v4_4_partner_installs_live (WRITTEN 9 Dec 2026, NOT YET APPLIED; this file carries
+-- its partner_stats body, which adds app_installs, so it matches production once v4_4
+-- is applied. Until then production runs the v4_2 body, applied 2026-12-09:
+-- git show 01270662:supabase/prod-snapshot/functions.sql.) ════
 create or replace function public.partner_stats(p_token text)
 returns jsonb
 language plpgsql stable security definer set search_path to 'public'
@@ -1998,6 +2001,14 @@ begin
              count(*) filter (where platform = 'android')::int as android,
              count(*) filter (where platform not in ('ios', 'android'))::int as other
       from taps group by day
+    ),
+    app as (
+      select (fe.created_at at time zone 'Europe/London')::date as day
+      from public.funnel_events fe
+      where fe.event = 'install-referrer'
+        and fe.meta ->> 'src' = v_p.src
+        and fe.meta ->> 'platform' = 'android'
+        and fe.created_at >= v_p.starts_at
     )
     select jsonb_build_object(
       'name', v_p.name,
@@ -2013,7 +2024,14 @@ begin
       'installs', coalesce((
         select jsonb_agg(jsonb_build_object('week_start', pi.week_start, 'ios', pi.ios, 'android', pi.android, 'read_at', pi.read_at) order by pi.week_start desc)
         from public.partner_installs pi where pi.partner_id = v_p.id
-      ), '[]'::jsonb)
+      ), '[]'::jsonb),
+      'app_installs', jsonb_build_object(
+        'android', (select count(*) from app),
+        'days', coalesce((select jsonb_agg(jsonb_build_object('day', d.day, 'android', d.n) order by d.day desc)
+                          from (select day, count(*)::int as n from app group by day) d), '[]'::jsonb),
+        'since', (select (min(fe.created_at) at time zone 'Europe/London')::date
+                  from public.funnel_events fe where fe.event = 'install-referrer')
+      )
     )
   );
 end;

@@ -317,3 +317,14 @@ returns 4 rows, members 4, trimmed false (with and without p_trim), one is_me ro
 advisor: nothing new beyond the two partner tables (RLS, no policy, by design) and partner_stats (anon, by design).
 Not yet done: league-sql.test.js 'create, join, the table and a claim' fails under PGlite on main before v4_3 too
 (expected 7, got 16 for the claimer's points); a test-fixture question, not a v4_3 change.
+
+## v4_4_partner_installs_live — WRITTEN 9 Dec 2026, NOT APPLIED (HQ applies it) (brief ball-iq-audit/2026-12-09/outreach/BRIEF-1.9.3-install-counting.md)
+partner_stats(text) gains app_installs { android, days, since }: 'install-referrer' rows (written by the 1.9.3 Android
+app, src/lib/installReferrer.js, meta { src, platform }, anonymous) with the partner's src, platform android, since
+starts_at; since is the London day of the first such row from any partner, null until one exists. Same signature,
+stable security definer, same token check; grants restated, anon + authenticated, revoke from public last.
+record_funnel_event unchanged (live definition read 9 Dec 2026: no event allow-list). The new expressions were run
+read-only on production (select only) against the real partner row: app_installs {android 0, days [], since null}.
+functions.sql already carries the new body; production runs the v4_2 body until this is applied. After applying:
+pg_get_functiondef, has_function_privilege for anon/authenticated/public, get_advisors (security), and
+partner_stats on a real token answers app_installs.
