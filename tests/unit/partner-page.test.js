@@ -52,7 +52,7 @@ describe('partner page', () => {
 
   it('Android counted by the app: the number, and since when', () => {
     const html = renderPartnerPage({ ...STATS, app_installs: { android: 58, since: '2026-12-10', days: [] } });
-    expect(html).toContain('Android, counted by the app</p><p class="mid">58</p>');
+    expect(html).toContain('Android, early count from the app</p><p class="mid">58</p>');
     expect(html).toContain('Counted by the Ball IQ app the first time it opens, since 10 Dec.');
     // The app started counting before this partner did: their own start day.
     const early = renderPartnerPage({ ...STATS, app_installs: { android: 3, since: '2026-12-01' } });
@@ -73,7 +73,11 @@ describe('partner page', () => {
     expect(html).not.toContain('268');
     expect(html.match(/class="big"/g)).toHaveLength(1);
     expect(html).toContain('Nothing is ever taken off any of these numbers.');
-    expect(html).toContain('For each store we pay on whichever count is higher.');
+    // Paid on the stores' own counts (Alex, 9 Dec 2026): the app's Android
+    // count can be written by anyone with the public key (1.9.3 bug hunt).
+    expect(html).toContain("Installs are paid on Apple's and Google's own counts.");
+    expect(html).toContain('It is an early look, not the number we pay on.');
+    expect(html).not.toContain('whichever count is higher');
   });
 
   it('prints no dash as punctuation', () => {

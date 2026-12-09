@@ -88,14 +88,14 @@ export function renderPartnerPage(s) {
   const appSince = app && dayText(app.since) ? (String(app.since) > String(s?.since || '') ? app.since : s.since) : null;
   const appBlock = appSince
     ? `<p class="mid">${fmt(app.android)}</p><p class="note">Counted by the Ball IQ app the first time it opens, since ${esc(dayText(appSince))}.</p>`
-    : `<p class="none">The Ball IQ app starts counting with its next Android update. Until then, Google's count below is the one to go by.</p>`;
+    : `<p class="none">The Ball IQ app starts counting with its next Android update. Until then, Google's count above is the one to go by.</p>`;
   const weekRows = (key, none) => (installs.length
     ? installs.map((w) => `<div class="row"><span>Week of ${esc(dayText(w.week_start))}</span><b>${w[key] == null ? 'not in yet' : fmt(w[key])}</b></div>`).join('')
     : `<p class="none">${none}</p>`);
   const installRows = `
-  <div class="st"><p class="k">Android, counted by the app</p>${appBlock}</div>
   <div class="st"><p class="k">App Store, Apple's count</p>${weekRows('ios', 'Apple reports a day or two late. We add it here every Monday.')}</div>
-  <div class="st"><p class="k">Google Play, Google's count</p>${weekRows('android', 'Google reports a few days late. We add it here every Monday.')}</div>`;
+  <div class="st"><p class="k">Google Play, Google's count</p>${weekRows('android', 'Google reports a few days late. We add it here every Monday.')}</div>
+  <div class="st"><p class="k">Android, early count from the app</p>${appBlock}</div>`;
   const dayRows = days.length
     ? days.map((d) => `<div class="row"><span>${esc(dayText(d.day))}</span><span class="r"><span>iPhone <b>${fmt(d.ios)}</b></span><span>Android <b>${fmt(d.android)}</b></span><span>Computer <b>${fmt(d.other)}</b></span></span></div>`).join('')
     : `<p class="none">No taps yet.</p>`;
@@ -116,10 +116,9 @@ export function renderPartnerPage(s) {
   <h2>How we count</h2>
   <p>A tap is a person opening your link. The previews chat apps make of a link are not counted.</p>
   <p>iPhones go to the App Store and Android phones to Google Play, with your tag on the link. Computers go to Ball IQ in the browser.</p>
-  <p>Android installs are counted by the Ball IQ app itself. The first time it opens, Google Play tells it which link it was installed from, and that counts as one install for you.</p>
+  <p>Installs are paid on Apple's and Google's own counts. Both are counted by the stores themselves, and we copy them here every Monday.</p>
   <p>Apple only reports a number once at least 5 people have installed from your link, and only counts installs made within a day of the tap, so its number can be lower than the real one.</p>
-  <p>Google's own count arrives a few days late and is here to check against. Nothing is ever taken off any of these numbers.</p>
-  <p>For each store we pay on whichever count is higher.</p>
+  <p>The Ball IQ app also counts Android installs the first time it opens, so you can see them days sooner. It is an early look, not the number we pay on. Nothing is ever taken off any of these numbers.</p>
   <p>Questions: hello@balliq.app</p>
 </section>`;
   return page(`${s?.name || 'Partner'} · Ball IQ`, body);
