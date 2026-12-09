@@ -310,6 +310,14 @@
       "destination": "/api/get"
     },
     {
+      "source": "/halverton",
+      "destination": "/api/get?src=halverton"
+    },
+    {
+      "source": "/partner/:t",
+      "destination": "/api/partner?t=:t"
+    },
+    {
       "source": "/p",
       "destination": "/api/p"
     },

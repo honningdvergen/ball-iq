@@ -294,3 +294,7 @@ day < 20794 -> null); _league_is_final needs five distinct games from Sunday 13 
 after applying: one check, one version of each function, anon no execute on any, helpers granted to nobody,
 record_league_result to authenticated only; _league_points('mystery',1,true)=10, give-up=1, edition 127 -> 20794.
 Security advisor: nothing new from this change. functions.sql updated in the same commit.
+
+v4_2_partner_stats (written 9 Dec 2026, NOT YET APPLIED): tables partners and partner_installs (RLS on, every
+client role revoked) and partner_stats(text), security definer, anon + authenticated, revoked from public.
+A creator's private stats page (api/partner.js, /partner/<token>) reads it; it answers 503 until this is applied.
