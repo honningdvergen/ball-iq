@@ -104,8 +104,11 @@ async function run(name, browser, base, opts) {
     for (const e of ['biq:session-back', 'biq:session-expired', 'biq:hydrated']) {
       window.addEventListener(e, (ev) => window.__biqEvents.push({ e, at: Date.now(), detail: ev.detail && typeof ev.detail === 'object' ? Object.keys(ev.detail) : null }))
     }
-    // Realtime must never open a socket to production with a made-up token.
-    window.WebSocket = function () { throw new Error('WebSocket blocked in repro') }
+    // Realtime must never open a socket to production with a made-up token:
+    // a socket that never connects.
+    class FakeWS { constructor(u) { this.url = String(u); this.readyState = 0 } send() {} close() { this.readyState = 3 } addEventListener() {} removeEventListener() {} }
+    FakeWS.CONNECTING = 0; FakeWS.OPEN = 1; FakeWS.CLOSING = 2; FakeWS.CLOSED = 3
+    window.WebSocket = FakeWS
   })
 
   const log = { token: [], data: [], console42501: 0, consoleHeldBack: 0 }
