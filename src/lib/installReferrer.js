@@ -56,7 +56,7 @@ const settle = (storage, why) => { try { storage.setItem(REF_KEY, `done:${why}`)
 async function sendInstall(src) {
   if (isSyntheticTraffic()) return 'synthetic';
   const { error } = await supabase.rpc('record_funnel_event', { // install-referrer: its own birthday line
-    p_event: EVENT,
+    p_event: 'install-referrer',
     p_meta: { src, platform: 'android' },
     p_visitor: null,
     p_anon: true,
