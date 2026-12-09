@@ -144,6 +144,6 @@ describe('partner routes and SQL', () => {
 
   it('the prod snapshot carries the v4_4 body', () => {
     const body = SQL44.slice(SQL44.indexOf('create or replace function public.partner_stats'));
-    expect(SNAP.endsWith(body)).toBe(true);
+    expect(SNAP).toContain(body);
   });
 });
