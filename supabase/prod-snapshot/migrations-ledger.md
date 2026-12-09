@@ -328,3 +328,14 @@ read-only on production (select only) against the real partner row: app_installs
 functions.sql already carries the new body; production runs the v4_2 body until this is applied. After applying:
 pg_get_functiondef, has_function_privilege for anon/authenticated/public, get_advisors (security), and
 partner_stats on a real token answers app_installs.
+
+## v4_5_install_rows_never_dropped — WRITTEN, NOT APPLIED (9 Dec 2026, from the independent bug hunt of 1.9.3)
+record_funnel_event(text, jsonb, uuid, boolean): 'install-referrer' rows get an hourly cap of their own (2,000) and
+are left out of the 3,000 an hour that stops every other event, so a creator's install is not dropped, without an
+error, in the hour a post lands (the Android app takes "no error" as counted and never sends it again). Same
+signature, defaults, limits and columns; the body is the live one (pg_get_functiondef, 9 Dec 2026) with the one `if`
+changed; grants restated, anon + authenticated, revoke from public last. functions.sql has never carried this
+function and still does not. Run as real SQL in PGlite (tests/unit/funnel-install-rows.test.js with BIQ_PGLITE set:
+8 passed; skipped without it). It does NOT make an install row trustworthy: anyone with the public key can write
+one. After applying: pg_get_functiondef, has_function_privilege for anon/authenticated/public, get_advisors
+(security), and one 'get-click' still lands from the site.
