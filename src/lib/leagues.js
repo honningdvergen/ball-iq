@@ -240,6 +240,9 @@ export const ERROR_COPY = {
   too_many: "You're in ten leagues already. Leave one to join this.",
   full: 'This league is full: 1,000 players.',
   not_found: "That invite doesn't open a league. Ask for a fresh link.",
+  // A code with no league behind it (9 Dec 2026): typed in "Got a code?", or a bare /l/CODE link.
+  // "That invite… Ask for a fresh link" was said to someone who had typed a code and held no link.
+  no_code: 'No league has that code. Check it and try again.',
   offline: "Couldn't reach Ball IQ. Check your connection and try again.",
   unavailable: "Leagues aren't open yet. Try again soon.",
 };

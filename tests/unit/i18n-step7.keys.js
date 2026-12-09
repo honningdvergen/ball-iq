@@ -1303,4 +1303,6 @@ export const STEP7_EN = {
   'au.err.weakPw': 'That password is too easy to guess. Pick a longer one that isn’t a common password.',
   // A big league's table (9 Dec 2026): the row between the first 10 and your own rows.
   'lg.more': '{n} more',
+  // A league code with no league behind it (9 Dec 2026).
+  'lg.err.no_code': 'No league has that code. Check it and try again.',
 };

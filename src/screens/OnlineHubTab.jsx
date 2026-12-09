@@ -82,7 +82,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
       if (route === "league" || route === "notLeague") {
         const lg = await import("../lib/leagues.js");
         const token = route === "league" && onJoinLeague ? lg.leagueInviteToken(joinCode) : null;
-        if (!token) { setJoinError(lg.errorText("not_found")); return; }
+        if (!token) { setJoinError(lg.errorText("no_code")); return; }
         lg.storeLeagueInvite(token);
         onJoinLeague(token);
         return;

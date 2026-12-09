@@ -2470,4 +2470,6 @@ export default {
   'dd.remindDay': 'Día {n}. ¿Aviso a las {h}?',
   // La fila de una liga grande entre los 10 primeros y tus filas (9 Dec 2026). Not yet read by a native reviewer.
   'lg.more': '{n} más',
+  // Un código de liga que no abre ninguna (9 Dec 2026). Not yet read by a native reviewer.
+  'lg.err.no_code': 'Ninguna liga tiene ese código. Revísalo y vuelve a intentarlo.',
 };

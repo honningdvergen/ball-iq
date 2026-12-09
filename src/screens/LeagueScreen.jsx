@@ -951,7 +951,12 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
     if (!(await ensureSession?.())) { setBusy(false); saveLeagueUi({ kind: "join", token, name: n, err: "offline" }); setErr(errorText("offline")); track?.("league-join-fail", { reason: "session" }); return; }
     const r = await joinLeague({ code: invite.code, displayName: n });
     setBusy(false);
-    if (r?.error) { saveLeagueUi({ kind: "join", token, name: n, err: r.error }); setErr(errorText(r.error)); track?.("league-join-fail", { reason: r.error }); return; }
+    if (r?.error) {
+      // A code typed in "Got a code?" (or a bare /l/CODE link) holds no invite and no link to ask
+      // afresh: it is told the code opens nothing (9 Dec 2026). The count keeps the server's reason.
+      const said = r.error === "not_found" && !invite.name && !invite.inviter ? "no_code" : r.error;
+      saveLeagueUi({ kind: "join", token, name: n, err: said }); setErr(errorText(said)); track?.("league-join-fail", { reason: r.error }); return;
+    }
     clearLeagueInvite();
     track?.("league-joined", { guest: !!isGuest, seed: r.seed || "manual" });
     // Opens the table now, or on the app's next mount if this one has gone.

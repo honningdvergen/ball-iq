@@ -2607,4 +2607,7 @@ export default registerEnglish({
   // A big league's table (v4_3, 9 Dec 2026): the row between the first 10 and your own rows, saying how many
   // players are left out there ({n}, from the server's my_pos). Printed by LeagueScreen.jsx.
   'lg.more': '{n} more',
+  // A league code with no league behind it (9 Dec 2026): typed in "Got a code?" or opened as a bare
+  // /l/CODE link. Printed under the code box (OnlineHubTab.jsx) and in the join sheet (LeagueScreen.jsx).
+  'lg.err.no_code': 'No league has that code. Check it and try again.',
 });

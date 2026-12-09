@@ -99,6 +99,19 @@ describe('"Got a code?" routes a code by its length', () => {
     expect(hub).toMatch(/onPaste=\{/);
     expect(hub).toMatch(/codeFromPaste\(e\.clipboardData\?\.getData\("text"\)\)/);
   });
+  // 9 Dec 2026: "That invite doesn't open a league. Ask for a fresh link." was said to someone who had typed a code.
+  it('a code with no league behind it is told so in its own words, under the box and in the join sheet', async () => {
+    const { errorText, ERROR_COPY } = await import('../../src/lib/leagues.js');
+    expect(errorText('no_code')).toBe('No league has that code. Check it and try again.');
+    expect(ERROR_COPY.no_code).toBe(en['lg.err.no_code']);
+    expect(errorText('not_found')).toBe("That invite doesn't open a league. Ask for a fresh link."); // a named invite keeps its words
+    const hub = read('../../src/screens/OnlineHubTab.jsx');
+    expect(hub).toMatch(/if \(!token\) \{ setJoinError\(lg\.errorText\("no_code"\)\); return; \}/);
+    expect(hub).not.toMatch(/errorText\("not_found"\)/);
+    const sheet = read('../../src/screens/LeagueScreen.jsx');
+    expect(sheet).toMatch(/const said = r\.error === "not_found" && !invite\.name && !invite\.inviter \? "no_code" : r\.error;/);
+    expect(sheet).toMatch(/track\?\.\("league-join-fail", \{ reason: r\.error \}\)/);
+  });
   it('the box keeps at most 8 characters, and a league code makes the token its invite link carries', () => {
     expect(cleanBoxCode('k7qm2xpa99')).toBe('K7QM2XPA');
     const token = leagueInviteToken('K7QM2XPA');
