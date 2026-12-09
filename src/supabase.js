@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js'
 import { Capacitor } from '@capacitor/core'
 import { Preferences } from '@capacitor/preferences'
-import { guardFetch, noteSession } from './lib/liveSession.js'
+import { guardFetch, noteSession, setRefreshKick, kickRefresh } from './lib/liveSession.js'
 
 // Trim both values defensively. Trailing whitespace / newlines slip in
 // through env-var managers (Vercel dashboard paste, .env files saved by
@@ -124,6 +124,24 @@ supabase.auth?.onAuthStateChange?.((event, session) => {
 // outbox) instead of being demoted to a guest with a sign-in card — the
 // false logout that forked a real player's history in two. Returns the
 // parsed blob when it has a user, else null. Never throws.
+// THE MINUTE AFTER THE NETWORK RETURNS (9 Dec 2026, the 1.9.3 bug hunt).
+// auth-js keeps a failed refresh for 60 s (REFRESH_FAILURE_COOLDOWN_MS) and
+// has no public way to forget it, so a phone back online sat held back for up
+// to a minute more (measured: 54 s). The kept failure is one field on the auth
+// client; clearing it makes the next getSession() refresh for real (0.3 s in
+// WebKit). Guarded, so a library version without the field just waits as
+// before. lib/liveSession.js decides when (kickRefresh: only while lapsed,
+// only when the phone says it is back, at most every 3 s).
+export function retryRefreshNow() {
+  try { if (supabase.auth && supabase.auth.lastRefreshFailure) supabase.auth.lastRefreshFailure = null } catch { /* waits out the cooldown */ }
+  return Promise.resolve().then(() => supabase.auth.getSession()).catch(() => {})
+}
+setRefreshKick(retryRefreshNow)
+try {
+  if (typeof window !== 'undefined') window.addEventListener('online', () => kickRefresh())
+  if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') kickRefresh() })
+} catch { /* no window: tests */ }
+
 // A sign-out the server could not take (9 Dec 2026, the 1.9.3 bug hunt). With
 // the access token expired and the refresh failing, supabase.auth.signOut()
 // answers with an error and removes NOTHING: the player stays "Signed in as…"

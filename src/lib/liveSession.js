@@ -29,6 +29,26 @@
 // A session the server truly refuses: auth-js removes it and sends
 // SIGNED_OUT, and useAuth turns that into the guest with the calm "Welcome
 // back" prompt. takeSignOut() covers the one it used to miss, at start-up.
+//
+// Added the same evening, from the independent bug hunt of this fix (each
+// one run against the real library, bug-hunt-1.9.3-scripts in the notes):
+//
+//  4. A 429 on the token refresh is not a refusal. auth-js treats every 4xx
+//     on the refresh as "the session is dead" and signs the player out; a
+//     rate limit says only "not now". guardFetch turns it into a fetch that
+//     did not reach the server and sends no refresh until the limit is over.
+//  5. kickRefresh(): the 60 s the library sits on a failed refresh is skipped
+//     when the phone says it is back (online, the return to the app). Never
+//     from a held request itself: a refresh that fails is retried for 25 s
+//     and every request waits on it, so asking on each held request made an
+//     offline phone hang where it now fails at once (tried, and taken out).
+//     supabase.js supplies the function; this file still imports nothing.
+//  6. The calls anyone may make (the anon-granted functions the app reaches
+//     through this client) are never held: they went through in a lapse
+//     before the guard and still do.
+//  7. noteSession() does not ask the clock whether a token just handed over
+//     is live. A phone whose clock runs an hour fast said "no" to every new
+//     token, and the token-back signal never fired there.
 
 let shownUserId = null
 let liveUntil = 0
@@ -40,6 +60,10 @@ let signOutUnheard = false
 // anon key after the sign-out; a guest never asks for that id, so they are
 // held back too, until someone else is shown.
 let goneUserId = null
+let lapsed = false            // a request for the shown player was held back and no fresh token has come since
+let refreshBlockedUntil = 0   // a 429 on the refresh: no refresh is sent before this
+let kick = null               // supabase.js: forget the failed refresh and ask again
+let lastKick = 0
 
 /** A request held back because no live token was there to send it with. */
 export class NoLiveSessionError extends TypeError {
@@ -64,7 +88,7 @@ export function setShownUser(userId) {
   if (!next && shownUserId) goneUserId = shownUserId
   if (next) goneUserId = null
   shownUserId = next
-  if (!shownUserId) heldBack = 0
+  if (!shownUserId) { heldBack = 0; lapsed = false }
 }
 export function shownUser() { return shownUserId }
 
@@ -82,13 +106,41 @@ export function noteSession(event, session, now = Date.now()) {
   const exp = Number(session?.expires_at) || 0
   liveUntil = session?.access_token && exp ? exp * 1000 : 0
   liveUserId = session?.user?.id || null
-  if (event === 'SIGNED_OUT') { heldBack = 0; signOutUnheard = true; return null }
-  if (heldBack > 0 && liveUserId && tokenLive(now)) {
+  if (event === 'SIGNED_OUT') { heldBack = 0; lapsed = false; signOutUnheard = true; return null }
+  // A token the server has just handed over is live whatever this phone's
+  // clock says (TOKEN_REFRESHED, SIGNED_IN). Any other event may carry a
+  // session read from the disk, so that one is checked against the clock.
+  const fresh = event === 'TOKEN_REFRESHED' || event === 'SIGNED_IN'
+  const live = !!(liveUserId && session?.access_token && (fresh || tokenLive(now)))
+  if (live) lapsed = false
+  if (heldBack > 0 && live) {
     const n = heldBack
     heldBack = 0
     return { userId: liveUserId, heldBack: n }
   }
   return null
+}
+
+/** Has a request been held back with no fresh token since? */
+export function isLapsed() { return lapsed }
+
+/** supabase.js hands over the function that forgets the failed refresh and asks for the session again. */
+export function setRefreshKick(fn) { kick = typeof fn === 'function' ? fn : null }
+
+/**
+ * Ask for a fresh token now instead of waiting out the library's 60 s. For
+ * the moments the phone says it is back (online, the return to the app): at
+ * most every 3 s, only while lapsed (a healthy session is never touched) and
+ * never inside a rate limit's wait. Returns whether it asked.
+ */
+export function kickRefresh(now = Date.now()) {
+  if (!kick || !lapsed || !shownUserId) return false
+  if (now < refreshBlockedUntil) return false
+  if (now - lastKick < 3_000) return false
+  lastKick = now
+  // Outside the caller's turn: the function calls supabase-js.
+  setTimeout(() => { try { Promise.resolve(kick()).catch(() => {}) } catch { /* the next signal asks again */ } }, 0)
+  return true
 }
 
 /**
@@ -105,12 +157,19 @@ export function takeSignOut() {
 }
 
 const DATA_PATH = /^\/(rest|functions|storage)\/v1\//
+// Functions granted to anon that the app calls through this client
+// (supabase/prod-snapshot/rpc-grants.json): counts, a question report, the
+// sign-up name check, a room lookup. As a stranger they still do their job,
+// so a lapse must not stop them (tests/unit/live-session.test.js keeps this
+// list inside the granted ones).
+export const ANON_RPC = ['record_funnel_event', 'record_challenge_event', 'report_question', 'username_taken', 'room_lookup']
+const ANON_OK = new RegExp(`^/rest/v1/rpc/(${ANON_RPC.join('|')})$`)
 
 /** Pure: should this request be held back? */
 export function shouldHoldBack({ url, authorization, key, shownUserId: shown, goneUserId: gone = null }) {
   let u
   try { u = new URL(url) } catch { return false }
-  if (!DATA_PATH.test(u.pathname)) return false
+  if (!DATA_PATH.test(u.pathname) || ANON_OK.test(u.pathname)) return false
   if (!(!authorization || authorization === `Bearer ${key}`)) return false
   if (shown) return true
   // Signed out a moment ago: a read still naming that player is theirs, not a guest's.
@@ -130,20 +189,51 @@ function headerOf(input, init, name) {
   return null
 }
 
+/** A token refresh the server answered with 429, or one not sent because that limit is still on. */
+export class RefreshRateLimitedError extends TypeError {
+  constructor() {
+    // "Failed to fetch" for the same reason as above: auth-js then keeps the
+    // session and tries again later, as it does for a dropped connection.
+    super('Failed to fetch: the token refresh is rate limited, tried again later')
+    this.name = 'RefreshRateLimitedError'
+  }
+}
+
+function isRefresh(url) {
+  try { const u = new URL(url); return u.pathname === '/auth/v1/token' && u.searchParams.get('grant_type') === 'refresh_token' } catch { return false }
+}
+
 /** The fetch for createClient's `global.fetch`. */
 export function guardFetch(key, baseFetch = (...a) => fetch(...a)) {
   return (input, init) => {
     const url = typeof input === 'string' ? input : (input?.url || String(input))
     if (shouldHoldBack({ url, authorization: headerOf(input, init, 'Authorization'), key, shownUserId, goneUserId })) {
       heldBack += 1
+      // Lapsed is about the player on screen: a late read for one who has left asks for no token.
+      if (shownUserId) lapsed = true
       let p = ''
       try { p = new URL(url).pathname } catch { /* kept empty */ }
       return Promise.reject(new NoLiveSessionError(p))
+    }
+    if (isRefresh(url)) {
+      // A RATE LIMIT IS NOT A REFUSAL. Only the refresh: a 429 on a sign-in
+      // must still reach the sign-in screen, which has its own words for it.
+      if (Date.now() < refreshBlockedUntil) return Promise.reject(new RefreshRateLimitedError())
+      return Promise.resolve(baseFetch(input, init)).then((res) => {
+        if (res && res.status === 429) {
+          let wait = 0
+          try { wait = Number(res.headers?.get?.('retry-after')) * 1000 } catch { /* no header */ }
+          // The server's own wait when it gives one, else a minute; never under 5 s, never over 5 min.
+          refreshBlockedUntil = Date.now() + Math.min(Math.max(wait > 0 ? wait : 60_000, 5_000), 300_000)
+          throw new RefreshRateLimitedError()
+        }
+        return res
+      })
     }
     return baseFetch(input, init)
   }
 }
 
 /** Tests only. */
-export function _resetLiveSession() { shownUserId = null; liveUntil = 0; liveUserId = null; heldBack = 0; signOutUnheard = false; goneUserId = null }
+export function _resetLiveSession() { shownUserId = null; liveUntil = 0; liveUserId = null; heldBack = 0; signOutUnheard = false; goneUserId = null; lapsed = false; refreshBlockedUntil = 0; kick = null; lastKick = 0 }
 export function _heldBackCount() { return heldBack }

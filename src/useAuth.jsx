@@ -17,7 +17,7 @@ import { unregisterPush } from './lib/push.js'
 import { syncOwed, clearSyncOwed, markSyncOwed } from './lib/syncOwed.js'
 import { serverErrorKey, logServerError } from './lib/serverErrors.js'
 import { t } from './i18n/index.js'
-import { setShownUser, isHeldBack, takeSignOut, tokenLive } from './lib/liveSession.js'
+import { setShownUser, isHeldBack, takeSignOut, tokenLive, isLapsed, kickRefresh } from './lib/liveSession.js'
 
 // PostHog identity (web only). public/ph.js is consent-gated and never loads
 // in the native app, so window.posthog only exists where it may be used. The
@@ -520,7 +520,10 @@ export function AuthProvider({ children }) {
     if (Capacitor.isNativePlatform?.()) {
       try {
         resumeSub = CapApp.addListener('resume', () => {
-          if (activeUserIdRef.current && !tokenLive()) supabase.auth.getSession().catch(() => {})
+          if (!activeUserIdRef.current) return
+          // Lapsed: skip the library's 60 s and refresh now. Otherwise only ask when the clock says the token has run out.
+          if (isLapsed()) kickRefresh()
+          else if (!tokenLive()) supabase.auth.getSession().catch(() => {})
         })
       } catch { /* no App plugin: visibilitychange still covers it */ }
     }
@@ -584,6 +587,12 @@ export function AuthProvider({ children }) {
 
       const { data: profileData, error: profileError, status: profileStatus } = profileResult
       const { data: gameStateData, error: gameStateError, status: gameStateStatus } = gameStateResult
+
+      // AN ANSWER FOR A PLAYER WHO IS NO LONGER HERE IS NOBODY'S (9 Dec 2026).
+      // A read still being retried when the player signed out came back
+      // refused, and was logged and sent to Sentry as this player's error.
+      // Nothing below may run for them: no report, no retry, no merge.
+      if (activeUserIdRef.current !== userId) return
 
       if (profileError) {
         // Not hydrated: statsHydratedFor() stays false, so nothing writes this
