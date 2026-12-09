@@ -2604,4 +2604,7 @@ export default registerEnglish({
   // A password on Supabase's leaked-password list (8 Dec 2026): under the password field at sign-up, and
   // in the reset-password overlay. Printed by Login.jsx and App.jsx through signinErrors/serverErrors.
   'au.err.weakPw': 'That password is too easy to guess. Pick a longer one that isn’t a common password.',
+  // A big league's table (v4_3, 9 Dec 2026): the row between the first 10 and your own rows, saying how many
+  // players are left out there ({n}, from the server's my_pos). Printed by LeagueScreen.jsx.
+  'lg.more': '{n} more',
 });

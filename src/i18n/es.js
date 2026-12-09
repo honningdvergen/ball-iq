@@ -2468,4 +2468,6 @@ export default {
   'se.offline': 'No se ha podido conectar con Ball IQ. Revisa tu conexión y vuelve a intentarlo.',
   // La frase del recordatorio desde una racha de 2 (7 Dec 2026), antes de la píldora "Activar". Not yet read by a native reviewer.
   'dd.remindDay': 'Día {n}. ¿Aviso a las {h}?',
+  // La fila de una liga grande entre los 10 primeros y tus filas (9 Dec 2026). Not yet read by a native reviewer.
+  'lg.more': '{n} más',
 };

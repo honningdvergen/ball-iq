@@ -1300,4 +1300,6 @@ export const STEP7_EN = {
   'dd.remindDay': 'Day {n}. A nudge at {h}?',
   // A password on the leaked-password list (8 Dec 2026).
   'au.err.weakPw': 'That password is too easy to guess. Pick a longer one that isn’t a common password.',
+  // A big league's table (9 Dec 2026): the row between the first 10 and your own rows.
+  'lg.more': '{n} more',
 };

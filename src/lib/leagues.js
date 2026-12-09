@@ -191,8 +191,16 @@ export function homeCardLine(l) {
 export const LABEL_COPY = { crown: 'Winner', spoon: 'Wooden spoon', bottled: 'Bottled it', ghost: "Didn't turn up" };
 export const labelText = (label) => (LABEL_COPY[label] ? t(`lg.lab.${label}`) : undefined);
 
-/** "The Lads, week of 13 Oct: Alex wins on 214. Wooden spoon: Sam. Bottled it: Jon." */
-export function finalShareText(meta, rows) {
+/**
+ * "The Lads, week of 13 Oct: Alex wins on 214. Wooden spoon: Sam. Bottled it: Jon."
+ * A trimmed table (v4_3) names no wooden spoon: everyone on the lowest score
+ * shares it and most of them are left out, so any name here could be one of
+ * many. "Bottled it" is one player at most (the SQL's top_early_n = 1), so it
+ * is named when that row is in the table and left out when it is not. The
+ * winners are the crown rows (rank 1), in the first 10 unless more than ten
+ * share first place, which this does not try to say.
+ */
+export function finalShareText(meta, rows, trimmed = false) {
   const winners = rows.filter((r) => r.labels?.includes('crown')).map((r) => r.name);
   const names = (lab) => rows.filter((r) => r.labels?.includes(lab)).map((r) => r.name);
   const and = (a) => (a.length <= 1 ? a.join('') : t('lg.and', { a: a.slice(0, -1).join(', '), b: a[a.length - 1] }));
@@ -201,7 +209,7 @@ export function finalShareText(meta, rows) {
   if (winners.length === 1) parts.push(t('lg.fsWins', { name: winners[0], n: top }));
   else if (winners.length > 1) parts.push(t('lg.fsShare', { names: and(winners), n: top }));
   else parts.push(t('lg.fsNobody'));
-  if (names('spoon').length) parts.push(t('lg.fsSpoon', { names: and(names('spoon')) }));
+  if (!trimmed && names('spoon').length) parts.push(t('lg.fsSpoon', { names: and(names('spoon')) }));
   if (names('bottled').length) parts.push(t('lg.fsBottled', { names: and(names('bottled')) }));
   return parts.join(' ');
 }
@@ -351,9 +359,31 @@ export async function renameInMyLeagues(name) {
   const done = await Promise.all(mine.map((l) => call('set_league_display_name', { p_league_id: l.id, p_name: name })));
   return done.some((r) => r.data === true);
 }
+// p_trim (v4_3, 9 Dec 2026): a table of more than 50 rows comes back as the
+// first 10, then the player's own row with the one above and the one below,
+// each with its true rank, plus `members` (the whole table's length),
+// `trimmed` and `my_pos` (the player's 1-based place in the whole order).
+// Clients up to 1.9.2 leave it out and get every row, as before.
 export async function getLeagueTable(id, weekStart = null) {
-  const r = await call('get_league_table', { p_league_id: id, p_week_start: weekStart });
+  const r = await call('get_league_table', { p_league_id: id, p_week_start: weekStart, p_trim: true });
   return r.error ? null : r.data || null;
+}
+/** How many players the table holds: the server's `members`, else the rows (an answer from before v4_3). */
+export const tableSize = (data) => (Number.isInteger(data?.members) && data.members > 0 ? data.members : (data?.rows || []).length);
+/**
+ * The rows a trimmed table leaves out between its 10th row and the player's
+ * first shown row (the one above them): { after: 10, count }, or null when
+ * nothing is left out there. From `my_pos`, never from ranks: a rank is
+ * shared by everyone tied, a position is not. The rows left out after the
+ * player's own (down to the bottom) are not counted or drawn (as drawn,
+ * PROPOSAL-a-big-league-table.png).
+ */
+export function tableGap(data) {
+  const rows = data?.rows || [];
+  const pos = data?.my_pos;
+  if (!data?.trimmed || !Number.isInteger(pos) || rows.length <= 10) return null;
+  const count = pos - 12;
+  return count > 0 ? { after: 10, count } : null;
 }
 
 // ── keeping a guest's league across a sign-in ──

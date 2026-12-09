@@ -577,11 +577,13 @@ describe('a finished week on the page', () => {
     past.meta.week_start = MON - 7;
     expect(finalShareText(past.meta, past.rows)).toMatch(/^The Lads, week of 5 Oct: Alex wins on 41\./);
     expect(SRC).toContain('data={view.table}');
-    expect(SRC).toContain('const text = finalShareText(meta, rows);');
+    // 9 Dec 2026 (build 1.9.3): a trimmed table names no wooden spoon (league-big-tables.test.js).
+    expect(SRC).toContain('const text = finalShareText(meta, rows, !!data?.trimmed);');
     expect(SRC).toContain('weekOfLabelEnglish(meta.week_start)');
   });
   it('league-table-view is still counted once, for the first table drawn', () => {
     expect(SRC.match(/"league-table-view"/g)).toHaveLength(1);
-    expect(SRC).toContain('if (v && !viewed.current) { viewed.current = true; track?.("league-table-view", { final: !!v.table.meta.is_final, members_bucket: membersBucket(v.table.rows.length) }); }');
+    // 9 Dec 2026 (build 1.9.3): the bucket counts the whole league (members), not the rows a trimmed table sends.
+    expect(SRC).toContain('if (v && !viewed.current) { viewed.current = true; track?.("league-table-view", { final: !!v.table.meta.is_final, members_bucket: membersBucket(tableSize(v.table)) }); }');
   });
 });

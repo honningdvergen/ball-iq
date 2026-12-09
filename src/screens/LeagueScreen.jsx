@@ -6,7 +6,7 @@ import {
   createLeague, joinLeague, leaveLeague, leagueInviteUrl, parseLeagueInviteToken,
   inviteShareText, h2hShareText, finalShareText, rankText, weekOfLabelEnglish,
   LABEL_COPY, errorText, membersBucket, clearLeagueInvite, h2hLeagueName,
-  saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays,
+  saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays, tableSize, tableGap,
 } from "../lib/leagues.js";
 import { leagueWeeks } from "../lib/leagueWeeks.js";
 import { leagueCard, playLabel, playText, headerLine, LEAGUE_MAX, LEAGUE_GAME } from "../lib/leagueCard.js";
@@ -242,7 +242,7 @@ export default function LeagueScreen({ leagueId, onBack, track, ...rest }) {
     const w = leagueWeeks(leagueId, (v) => {
       setView(v);
       setRetrying(false);
-      if (v && !viewed.current) { viewed.current = true; track?.("league-table-view", { final: !!v.table.meta.is_final, members_bucket: membersBucket(v.table.rows.length) }); }
+      if (v && !viewed.current) { viewed.current = true; track?.("league-table-view", { final: !!v.table.meta.is_final, members_bucket: membersBucket(tableSize(v.table)) }); }
     });
     weeks.current = w;
     w.load();
@@ -309,7 +309,7 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   const shareFinal = async () => {
     if (busy || !meta) return;
     setBusy(true);
-    const text = finalShareText(meta, rows);
+    const text = finalShareText(meta, rows, !!data?.trimmed);
     try {
       let files;
       try {
@@ -343,7 +343,9 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   // the first 14 leagues never got a second member. Alone, the solid button is
   // the invite and playing is the quiet one under it (lib/leagueCard.js), and
   // how points work is laid out where the table would be (part B, 2 Dec 2026).
-  const alone = rows.length === 1;
+  // Counted from the server's `members` (v4_3): a big table's rows are only some of its players.
+  const total = tableSize(data);
+  const alone = total === 1;
   // Alone, the rules are on the page; with mates they are a sheet behind the
   // "How points work" pill. Either way they step aside while leaving is asked.
   const helpOpen = alone || help;
@@ -364,12 +366,12 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   const first = playable[0];
   const playKey = first ? (first.key === "daily" ? "daily7" : first.key) : null;
   const play = playKey ? (playKey === "trail" ? { key: playKey, max: trailMax } : { key: playKey }) : null;
-  const card = leagueCard({ rows, meta, canSeeWeek: !!onThisWeek, play });
+  const card = leagueCard({ rows, meta, canSeeWeek: !!onThisWeek, play, members: total, trimmed: !!data.trimmed });
   // A table without this player in it is never drawn (lib/leagueWeeks.js asks for the player's own).
   if (!card) return <LeagueMissing onBack={onBack} />;
   return (
     <LeaguePitchPage
-      meta={meta} rows={rows} card={card} play={play} onPlay={() => first?.onTap?.()} days={days} last={last} alone={alone}
+      meta={meta} rows={rows} total={total} gap={tableGap(data)} trimmed={!!data.trimmed} card={card} play={play} onPlay={() => first?.onTap?.()} days={days} last={last} alone={alone}
       onBack={onBack} invite={invite} shareFinal={shareFinal} busy={busy} onThisWeek={onThisWeek} weekLine={weekLine}
       note={note} isAnon={isAnon} onSave={onSave} leaveCheck={leaveCheck} rulesShown={rulesShown} trailMax={trailMax} mystery={mystery}
       setHelp={setHelp} confirmLeave={confirmLeave} setConfirmLeave={setConfirmLeave}
@@ -541,13 +543,13 @@ function LeagueLoading({ onBack }) {
   );
 }
 
-function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, alone, onBack, invite, shareFinal, busy, onThisWeek, weekLine, note, isAnon, onSave, leaveCheck, rulesShown, trailMax, mystery, setHelp, confirmLeave, setConfirmLeave }) {
+function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, days, last, alone, onBack, invite, shareFinal, busy, onThisWeek, weekLine, note, isAnon, onSave, leaveCheck, rulesShown, trailMax, mystery, setHelp, confirmLeave, setConfirmLeave }) {
   useT();
   const root = useRef(null);
   usePitchFit(root);
 
   const final = !!meta.is_final;
-  const n = rows.length;
+  const n = total;
   const anyPts = rows.some((r) => r.points > 0);
   const line = headerLine(meta);
   // Today's column: the league's day as this phone also counts it. When the
@@ -558,7 +560,8 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, alone, on
   const noGames = card.action === "invite";
   // On a final seen before its week is over (early on Sunday), the next one has not started.
   const early = !alone && final && !onThisWeek && Number.isInteger(meta.today) && meta.today <= meta.week_start + 6;
-  const spoon = final ? rows.filter((r) => r.labels?.includes("spoon")).map((r) => r.name) : [];
+  // A trimmed table names no wooden spoon: everyone on the lowest score shares it, and most are left out (lib/leagues.js finalShareText).
+  const spoon = final && !trimmed ? rows.filter((r) => r.labels?.includes("spoon")).map((r) => r.name) : [];
   const listNames = (a) => (a.length <= 1 ? a.join("") : t("lg.and", { a: a.slice(0, -1).join(", "), b: a[a.length - 1] }));
 
   const button = (icon, label, onClick, extra = {}) => (
@@ -623,7 +626,7 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, alone, on
           </section>
         )
       ) : (
-        <div className={`lg-tb${showToday ? "" : " no-today"}`} role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
+        <div className={`lg-tb${showToday ? "" : " no-today"}${trimmed ? " is-big" : ""}`} role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
           <div className="lg-lab" role="row">
             {/* Read by screen readers only (2 Dec 2026): the two columns had no name. */}
             <span role="columnheader"><span className="sr-only">{t("mp.position")}</span></span>
@@ -634,12 +637,16 @@ function LeaguePitchPage({ meta, rows, card, play, onPlay, days, last, alone, on
           {rows.map((r, idx) => {
             const v = showToday ? r.per_day?.[tdi] || 0 : 0;
             return (
-              <div key={idx} className={`lg-r${r.is_me ? " is-me" : ""}`} role="row">
+              <React.Fragment key={idx}>
+              {/* A big table (v4_3): the first 10, "288 more" between dashed hairlines, then your rows, each with its own rank. */}
+              {gap && idx === gap.after ? <div className="lg-gap" role="row"><span role="cell">{t("lg.more", { n: gap.count })}</span></div> : null}
+              <div className={`lg-r${r.is_me ? " is-me" : ""}`} role="row">
                 <span className="lg-pl" role="cell">{anyPts ? rankText(r.rank, r.tied) : "–"}</span>
                 <span className="lg-nm" role="cell">{r.name}{r.is_me ? <> <span className="lg-yo">{t("lg.youName")}</span></> : null}</span>
                 {showToday && <span className={`lg-td${v > 0 ? "" : " is-z"}`} role="cell">{v > 0 ? `+${v}` : "0"}</span>}
                 <span className={`lg-pt${r.rank === 1 && anyPts && n > 1 ? " is-first" : ""}`} role="cell">{r.points}</span>
               </div>
+              </React.Fragment>
             );
           })}
         </div>

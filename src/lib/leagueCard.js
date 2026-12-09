@@ -10,6 +10,12 @@
 //            recorded today; null when none is left. Its name comes from the
 //            key (LEAGUE_GAME); `game` is used only for a key not listed there
 //   canSeeWeek  a finished week with a newer one after it (onThisWeek)
+//   members  the whole table's length (v4_3, 9 Dec 2026) when the server sent
+//            it: every "of N" and "N players" reads it, as a trimmed table's
+//            rows are only some of the players. Without it the rows are counted.
+//   trimmed  the rows are only some of the players (v4_3): how many share your
+//            place is then not known, so the line names one of them ("Level
+//            with Ben") and never counts the others.
 //
 // The headline is pieces: words, and { name } for a rival, so the page can let
 // a very long name shorten word by word without cutting the sentence.
@@ -76,9 +82,9 @@ const differ = (a, b) => a != null && b != null && a !== b;
  *            (the solid invite, and the quiet Play of `play` while a game is left)
  *   play     on 'alone', the game its quiet button plays (null: none left)
  */
-export function leagueCard({ rows = [], meta = {}, play = null, canSeeWeek = false }) {
+export function leagueCard({ rows = [], meta = {}, play = null, canSeeWeek = false, members = null, trimmed = false }) {
   const me = rows.find((r) => r.is_me);
-  const n = rows.length;
+  const n = Number.isInteger(members) && members > 0 ? members : rows.length;
   if (!me) return null;
   const mi = rows.indexOf(me);
 
@@ -149,7 +155,7 @@ export function leagueCard({ rows = [], meta = {}, play = null, canSeeWeek = fal
   const above = !isLevel && rows.indexOf(rival) < mi;
   const tieBreak = !isLevel && gap === 0;
   let gapLine;
-  if (isLevel) gapLine = level.length > 1 ? withName('lg.levelMore', { name, count: level.length - 1 }) : withName('lg.levelWith', { name });
+  if (isLevel) gapLine = level.length > 1 && !trimmed ? withName('lg.levelMore', { name, count: level.length - 1 }) : withName('lg.levelWith', { name });
   else if (tieBreak) gapLine = withName(above ? 'lg.tbBehind' : 'lg.tbAhead', { name });
   else gapLine = withName(above ? 'lg.behindBy' : 'lg.aheadBy', { name, count: gap });
   let reason = '';
