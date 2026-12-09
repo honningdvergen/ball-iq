@@ -1,4 +1,4 @@
--- v4_2_big_leagues — a mates' league may hold up to 1,000 players (9 Dec 2026).
+-- v4_3_big_leagues — a mates' league may hold up to 1,000 players (9 Dec 2026).
 --
 -- WRITTEN, NOT YET APPLIED. HQ applies it after review (brief:
 -- ball-iq-audit/2026-12-09/leagues/BRIEF-big-leagues.md; Alex, 9 Dec: "Yes, build both").
@@ -24,16 +24,21 @@
 --      leagues, nine weeks each), identical jsonb and text every time; at
 --      1,000 members (two weeks) identical against the old body with te and s
 --      marked materialized, its only change, as unhinted it does not finish.
---   2. get_league_table: a table of more than 50 rows goes out TRIMMED: the
---      first 10 rows, plus the caller's own row and the rows directly above
---      and below it, in the table's order, each with its true rank. A table of
---      50 or fewer goes out exactly as before. Three top-level fields are
---      added for every table: members (the full table's length), trimmed
---      (whether rows were left out) and my_pos (the caller's 1-based place in
---      the full order, null when not in it). The stored final in
---      league_weeks, _league_standings and get_my_leagues stay whole: the
---      Home card's count, place and leader and last week's winners are read
---      from the full rows.
+--   2. get_league_table gains p_trim boolean default false (the old
+--      two-argument function is dropped and the three-argument one made, so
+--      PostgREST never sees two). A caller that leaves it out, as every client
+--      up to and including 1.9.2 does, gets every row exactly as before. With
+--      p_trim true, a table of more than 50 rows goes out TRIMMED: the first
+--      10 rows, plus the caller's own row and the rows directly above and
+--      below it, in the table's order, each with its true rank. (Untrimmed,
+--      1.9.2 would print "298th of 13" and lose the spoon: the build report of
+--      9 Dec 2026.) Three top-level fields are added for every call: members
+--      (the full table's length), trimmed (whether rows were left out) and
+--      my_pos (the caller's 1-based place in the full order, null when not in
+--      it). No client passes p_trim yet: the screen that reads it waits for
+--      Alex. The stored final in league_weeks, _league_standings and
+--      get_my_leagues stay whole: the Home card's count, place and leader and
+--      last week's winners are read from the full rows.
 --   3. record_league_result: the global throttle (5,000 results an hour across
 --      everyone) is replaced by a per-player one: 20 an hour. A null answer is
 --      a result lost for good (the client marks it sent), so one big league's
@@ -154,9 +159,11 @@ $function$;
 -- The helper is granted to nobody, as it is live.
 revoke all on function public._league_standings(uuid, integer) from public, anon, authenticated;
 
--- 2. The table for one week, trimmed past 50 rows. Members only; never
---    another member's user id. Unchanged otherwise.
-create or replace function public.get_league_table(p_league_id uuid, p_week_start integer default null)
+-- 2. The table for one week; trimmed past 50 rows only when asked (p_trim).
+--    Members only; never another member's user id. Unchanged otherwise. The
+--    old signature goes first, so there is one get_league_table, not two.
+drop function if exists public.get_league_table(uuid, integer);
+create or replace function public.get_league_table(p_league_id uuid, p_week_start integer default null, p_trim boolean default false)
 returns jsonb
 language plpgsql security definer set search_path to 'public'
 as $function$
@@ -196,15 +203,15 @@ begin
     v_rows := public._league_standings(p_league_id, v_week);
   end if;
   v_rows := coalesce(v_rows, '[]'::jsonb);
-  -- A big table goes out trimmed (v4_2): the first 10 rows, and the caller's
-  -- own row with the one above and the one below, in the table's order, each
-  -- with its true rank. 50 rows or fewer go out whole, as before.
+  -- Asked for (p_trim) and big, a table goes out trimmed (v4_3): the first 10
+  -- rows, and the caller's own row with the one above and the one below, in
+  -- the table's order, each with its true rank. Otherwise whole, as before.
   v_n := jsonb_array_length(v_rows);
   select x.o into v_pos
   from jsonb_array_elements(v_rows) with ordinality as x(e, o)
   where x.e ->> 'uid' = v_uid::text
   limit 1;
-  v_trimmed := v_n > 50;
+  v_trimmed := coalesce(p_trim, false) and v_n > 50;
   if v_trimmed then
     select coalesce(jsonb_agg(x.e order by x.o), '[]'::jsonb) into v_rows
     from jsonb_array_elements(v_rows) with ordinality as x(e, o)
@@ -246,10 +253,10 @@ begin
   );
 end;
 $function$;
--- Authenticated only, as it is live; the revoke from public last.
-revoke all on function public.get_league_table(uuid, integer) from anon;
-grant execute on function public.get_league_table(uuid, integer) to authenticated;
-revoke all on function public.get_league_table(uuid, integer) from public;
+-- Authenticated only, as the two-argument one was live; the revoke from public last.
+revoke all on function public.get_league_table(uuid, integer, boolean) from anon;
+grant execute on function public.get_league_table(uuid, integer, boolean) to authenticated;
+revoke all on function public.get_league_table(uuid, integer, boolean) from public;
 
 -- 3. The only write of a result: a per-player limit in place of the global one.
 create or replace function public.record_league_result(
@@ -284,7 +291,7 @@ begin
   select lr.points into v_pts from public.league_results lr
   where lr.user_id = v_uid and lr.game = p_game and lr.edition = p_edition;
   if found then return v_pts; end if;
-  -- Per player (v4_2): 20 an hour. One account can write at most 15 rows in
+  -- Per player (v4_3): 20 an hour. One account can write at most 15 rows in
   -- any hour (one per game and edition, three editions of each game live
   -- within an hour), so this never stops an honest player.
   if (select count(*) from public.league_results lr

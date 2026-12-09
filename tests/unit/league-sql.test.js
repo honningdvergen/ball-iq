@@ -18,8 +18,8 @@ import { fileURLToPath } from 'node:url';
  * node_modules or from the path in BIQ_PGLITE, and is skipped otherwise.
  * Adding `@electric-sql/pglite` to devDependencies makes it run on every build.
  *
- * 9 Dec 2026: v4_2_big_leagues.sql (written, not yet applied) is loaded after
- * v4_0: leagues of up to 1,000, a table past 50 rows trimmed, 20 results an
+ * 9 Dec 2026: v4_3_big_leagues.sql (written, not yet applied) is loaded after
+ * v4_0: leagues of up to 1,000, a table past 50 rows trimmed when asked, 20 results an
  * hour per player. Its three tests below were written without PGlite on the
  * machine that wrote them, so they have not yet run: the first run with
  * BIQ_PGLITE set is their first. The old and new tables were compared on
@@ -33,7 +33,7 @@ try {
 const read = (p) => readFileSync(fileURLToPath(new URL(p, import.meta.url)), 'utf8');
 const MIG = read('../../supabase/migrations/v3_0_mates_leagues.sql');
 const MIG4 = read('../../supabase/migrations/v4_0_league_mystery.sql');
-const MIG42 = read('../../supabase/migrations/v4_2_big_leagues.sql');
+const MIG43 = read('../../supabase/migrations/v4_3_big_leagues.sql');
 const SNAP = read('../../supabase/prod-snapshot/functions.sql');
 const PROFANE = SNAP.slice(SNAP.indexOf('CREATE OR REPLACE FUNCTION public.is_profane_username'));
 const PROFANE_FN = PROFANE.slice(0, PROFANE.indexOf('$function$\n;') + '$function$\n;'.length);
@@ -112,7 +112,7 @@ run('mates leagues in SQL', () => {
     await db.exec(STUB);
     await db.exec(MIG);
     await db.exec(MIG4);
-    await db.exec(MIG42);
+    await db.exec(MIG43);
     for (const uid of Object.values(U)) {
       await db.query('insert into auth.users (id, is_anonymous) values ($1, $2)', [uid, uid === U.guest]);
     }
@@ -290,17 +290,22 @@ run('mates leagues in SQL', () => {
     expect(mine.map((l) => l.name)).toContain('The Lads');
   });
 
-  // v4_2: synthetic players, numbered so they never meet the fixtures above.
+  // v4_3: synthetic players, numbered so they never meet the fixtures above.
   const synth = (tag, n) => Array.from({ length: n }, (_, i) => `00000000-0000-4000-${tag}-${String(i + 1).padStart(12, '0')}`);
 
-  it('v4_2: a table past 50 rows goes out trimmed (top 10, you and either side, true ranks); 50 or fewer go out whole', async () => {
+  it('v4_3: asked to (p_trim), a table past 50 rows goes out trimmed (top 10, you and either side, true ranks); otherwise whole', async () => {
     const ids = synth('9000', 60);
     await db.query('insert into auth.users (id) select unnest(string_to_array($1, \',\'))::uuid on conflict do nothing', [ids.join(',')]);
     const id = await league('Big Sixty', ids.map((uid, i) => ({ uid, name: `P${i + 1}` })), WEEK.big);
     // Six players on each total from 10 down to 1: shared ranks all the way down.
     await results(ids.map((uid, i) => [uid, 'daily7', 0, 10 - Math.floor(i / 6)]));
     await as(ids[29]);
-    const t = await val('select public.get_league_table($1, $2)', [id, WEEK.big]);
+    // Not asked: every row, as 1.9.2 gets them, and the new fields.
+    const whole = await val('select public.get_league_table($1, $2)', [id, WEEK.big]);
+    expect(whole.rows.length).toBe(60);
+    expect(whole.trimmed).toBe(false);
+    expect(whole.members).toBe(60);
+    const t = await val('select public.get_league_table($1, $2, true)', [id, WEEK.big]);
     const full = await val('select standings from public.league_weeks where league_id = $1 and week_start = $2', [id, WEEK.big]);
     expect(full.length, 'the stored final is whole').toBe(60);
     const pos = full.findIndex((r) => r.uid === ids[29]) + 1;
@@ -313,14 +318,14 @@ run('mates leagues in SQL', () => {
     expect(JSON.stringify(t), 'never another member\'s user id').not.toContain(ids[0]);
     // A league of four: every row, as before, and the new fields say so.
     await as(U.alex);
-    const small = await val('select public.get_league_table($1, $2)', [await val("select id from public.leagues where name = 'Tie FC'"), WEEK.tie]);
+    const small = await val('select public.get_league_table($1, $2, true)', [await val("select id from public.leagues where name = 'Tie FC'"), WEEK.tie]);
     expect(small.rows.length).toBe(4);
     expect(small.members).toBe(4);
     expect(small.trimmed).toBe(false);
     await as(null);
   });
 
-  it('v4_2: a league is full at 1,000 active members', async () => {
+  it('v4_3: a league is full at 1,000 active members', async () => {
     const ids = synth('9100', 1001);
     await db.query('insert into auth.users (id) select unnest(string_to_array($1, \',\'))::uuid on conflict do nothing', [ids.join(',')]);
     await as(ids[0]);
@@ -335,7 +340,7 @@ run('mates leagues in SQL', () => {
     await as(null);
   });
 
-  it('v4_2: record_league_result stops at 20 results an hour for one player, not for everyone', async () => {
+  it('v4_3: record_league_result stops at 20 results an hour for one player, not for everyone', async () => {
     const [busy, calm] = synth('9200', 2);
     await db.query('insert into auth.users (id) select unnest(string_to_array($1, \',\'))::uuid on conflict do nothing', [`${busy},${calm}`]);
     // Twenty rows in the last hour for one player (put straight in: no real player can make them).

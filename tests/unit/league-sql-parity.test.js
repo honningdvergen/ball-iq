@@ -25,13 +25,13 @@ import { dayIndexForDate } from '../../src/lib/date.js';
  * replaces _league_day_index, _league_points and record_league_result). A
  * function's body is its LAST definition across the migrations, in order.
  *
- * 9 Dec 2026: v4_2_big_leagues.sql (written, not yet applied) replaces
+ * 9 Dec 2026: v4_3_big_leagues.sql (written, not yet applied) replaces
  * _league_standings, get_league_table, record_league_result and join_league
  * so a league can hold 1,000 players; its shape is pinned at the bottom.
  */
 const read = (p) => readFileSync(fileURLToPath(new URL(p, import.meta.url)), 'utf8');
-const MIG42 = read('../../supabase/migrations/v4_2_big_leagues.sql');
-const MIG = read('../../supabase/migrations/v3_0_mates_leagues.sql') + '\n' + read('../../supabase/migrations/v4_0_league_mystery.sql') + '\n' + MIG42;
+const MIG43 = read('../../supabase/migrations/v4_3_big_leagues.sql');
+const MIG = read('../../supabase/migrations/v3_0_mates_leagues.sql') + '\n' + read('../../supabase/migrations/v4_0_league_mystery.sql') + '\n' + MIG43;
 const fnBody = (name) => {
   const i = MIG.lastIndexOf(`create or replace function public.${name}(`);
   expect(i, `${name} is in the migration`).toBeGreaterThan(-1);
@@ -159,9 +159,9 @@ describe('Mystery Player\'s start, SQL and JS agree', () => {
   });
 });
 
-// 9 Dec 2026: a league holds up to 1,000 players (v4_2_big_leagues.sql). The
+// 9 Dec 2026: a league holds up to 1,000 players (v4_3_big_leagues.sql). The
 // numbers live in SQL; these pin them, and the words that say them.
-describe('big leagues (v4_2), the shape', () => {
+describe('big leagues (v4_3), the shape', () => {
   const fnText = (src, name) => {
     const i = src.indexOf(`create or replace function public.${name}(`);
     return src.slice(i, src.indexOf('$function$;', i));
@@ -170,7 +170,7 @@ describe('big leagues (v4_2), the shape', () => {
     const body = fnBody('join_league');
     expect(body).toMatch(/lm\.league_id = v_league\.id and lm\.left_at is null\) >= 1000 then\s+return jsonb_build_object\('error', 'full'\)/);
     expect(body).toMatch(/lm\.user_id = v_uid and lm\.left_at is null\) >= 10 then\s+return jsonb_build_object\('error', 'too_many'\)/);
-    const starts = [...MIG42.matchAll(/create or replace function public\.(\w+)\(/g)].map((m) => m[1]);
+    const starts = [...MIG43.matchAll(/create or replace function public\.(\w+)\(/g)].map((m) => m[1]);
     expect(starts.at(-1)).toBe('join_league');
   });
   it('the words for a full league say the same number, in English and Spanish', () => {
@@ -194,15 +194,24 @@ describe('big leagues (v4_2), the shape', () => {
     expect(labels(body)).toContain(') order by X.rnk, X.joined_at)');
     expect(labels(body)).toMatch(/'crown'[\s\S]*'spoon'[\s\S]*'bottled'[\s\S]*'ghost'/);
   });
-  it('get_league_table trims a table past 50 rows to the top 10 and the caller with a row either side, and says so', () => {
+  it('get_league_table trims a table past 50 rows only when asked (p_trim), to the top 10 and the caller with a row either side, and says so', () => {
     const body = fnBody('get_league_table');
-    expect(body).toMatch(/v_trimmed := v_n > 50;/);
+    // One function, three arguments: the two-argument one is dropped first, so PostgREST never sees two.
+    expect(MIG43).toMatch(/drop function if exists public\.get_league_table\(uuid, integer\);\ncreate or replace function public\.get_league_table\(p_league_id uuid, p_week_start integer default null, p_trim boolean default false\)/);
+    expect(body).toMatch(/v_trimmed := coalesce\(p_trim, false\) and v_n > 50;/);
     expect(body).toMatch(/where x\.o <= 10 or x\.o between v_pos - 1 and v_pos \+ 1;/);
     expect(body).toMatch(/'members', v_n,\s+'trimmed', v_trimmed,\s+'my_pos', v_pos/);
     // Last week's winners still come from the whole stored final.
     expect(body).toMatch(/v_prev := public\._league_final_rows\(p_league_id, v_week - 7\);/);
     // get_my_leagues is not replaced: the Home card reads the whole table.
-    expect(MIG42).not.toMatch(/function public\.get_my_leagues/);
+    expect(MIG43).not.toMatch(/function public\.get_my_leagues/);
+  });
+  it('no client asks for the trim yet (the screen that reads it waits for Alex): 1.9.2 and this build get every row', () => {
+    const LIB = read('../../src/lib/leagues.js');
+    expect(LIB).toContain("call('get_league_table', { p_league_id: id, p_week_start: weekStart })");
+    for (const f of ['../../src/lib/leagues.js', '../../src/lib/leagueWeeks.js', '../../src/screens/LeagueScreen.jsx', '../../src/components/LeagueHomeCard.jsx']) {
+      expect(read(f), f).not.toMatch(/p_trim/);
+    }
   });
   it('record_league_result: 20 an hour per player and a 50,000 backstop, in place of the global 5,000', () => {
     const body = fnBody('record_league_result');
@@ -210,14 +219,14 @@ describe('big leagues (v4_2), the shape', () => {
     expect(body).toMatch(/recorded_at > now\(\) - interval '1 hour'\) >= 50000 then\s+return null;/);
     expect(body).not.toMatch(/>= 5000 then/);
   });
-  it('every function v4_2 replaces keeps its live grants, the revoke from public last', () => {
+  it('every function v4_3 replaces keeps its live grants, the revoke from public last', () => {
     for (const [sig, who] of [
       ['_league_standings(uuid, integer)', null],
-      ['get_league_table(uuid, integer)', 'authenticated'],
+      ['get_league_table(uuid, integer, boolean)', 'authenticated'],
       ['record_league_result(text, integer, integer, boolean)', 'authenticated'],
       ['join_league(text, text)', 'authenticated'],
     ]) {
-      const lines = MIG42.split('\n').filter((l) => l.includes(`function public.${sig}`) && /^(grant|revoke)/.test(l));
+      const lines = MIG43.split('\n').filter((l) => l.includes(`function public.${sig}`) && /^(grant|revoke)/.test(l));
       expect(lines.length, sig).toBeGreaterThan(0);
       expect(lines.at(-1), `${sig} ends with the revoke from public`).toMatch(/^revoke all on function .* from public(, anon, authenticated)?;$/);
       if (who) expect(lines.some((l) => l === `grant execute on function public.${sig} to ${who};`), sig).toBe(true);

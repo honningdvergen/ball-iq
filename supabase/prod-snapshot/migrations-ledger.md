@@ -295,16 +295,19 @@ after applying: one check, one version of each function, anon no execute on any,
 record_league_result to authenticated only; _league_points('mystery',1,true)=10, give-up=1, edition 127 -> 20794.
 Security advisor: nothing new from this change. functions.sql updated in the same commit.
 
-v4_2_partner_stats (written 9 Dec 2026, NOT YET APPLIED): tables partners and partner_installs (RLS on, every
+v4_2_partner_stats (written and APPLIED 9 Dec 2026, about 15:10 Oslo, on Alex's yes): tables partners and partner_installs (RLS on, every
 client role revoked) and partner_stats(text), security definer, anon + authenticated, revoked from public.
-A creator's private stats page (api/partner.js, /partner/<token>) reads it; it answers 503 until this is applied.
-## v4_2_big_leagues — WRITTEN 9 Dec 2026, NOT YET APPLIED (brief ball-iq-audit/2026-12-09/leagues/BRIEF-big-leagues.md)
+A creator's private stats page (api/partner.js, /partner/<token>) reads it. Read back after applying: anon may execute
+partner_stats, public may not, anon/authenticated have no table privilege, RLS on, an unknown token returns null.
+
+## v4_3_big_leagues — WRITTEN 9 Dec 2026, NOT YET APPLIED (brief ball-iq-audit/2026-12-09/leagues/BRIEF-big-leagues.md)
 A mates' league may hold up to 1,000 players. _league_standings rewritten as one grouped pass (same rows for the
 same data: 71 synthetic weeks of 1 to 200 members and all 576 real league-weeks compared old v. new, read-only, all
 identical; at 1,000 members, two weeks identical against the old body with te and s marked materialized, as unhinted
-it does not finish); get_league_table trims a table of more than 50 rows to the top 10 plus the caller and
-the rows either side, and adds members, trimmed and my_pos; record_league_result swaps the global 5,000 an hour
+it does not finish); get_league_table gains p_trim boolean default false (the two-argument function is
+dropped): left out, as 1.9.2 does, every row as before; true, a table of more than 50 rows is trimmed to the top 10
+plus the caller and the rows either side; every answer adds members, trimmed and my_pos. No client passes p_trim yet; record_league_result swaps the global 5,000 an hour
 for 20 an hour per player and a 50,000 an hour backstop; join_league caps at 1,000 (was 20), last in the file.
-Grants unchanged (restated after each function). functions.sql already carries the new bodies; until this is
+Grants unchanged (restated after each function; get_league_table's on its new signature). functions.sql already carries the new bodies; until this is
 applied, production runs the previous ones (functions.sql at b2e0de2b). After applying: read back each
 function with pg_get_functiondef, has_function_privilege for anon/authenticated, get_advisors (security).

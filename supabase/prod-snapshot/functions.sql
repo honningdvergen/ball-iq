@@ -1239,9 +1239,10 @@ as $function$
   from public.leagues l where l.id = p_league_id;
 $function$;
 
--- v4_2_big_leagues (WRITTEN 9 Dec 2026, NOT YET APPLIED; this file carries its
+-- v4_3_big_leagues (WRITTEN 9 Dec 2026, NOT YET APPLIED; this file carries its
 -- bodies for _league_standings, get_league_table, record_league_result and
--- join_league so it matches production once v4_2 is applied. Until then
+-- join_league so it matches production once v4_3 is applied; get_league_table
+-- there takes a third argument, p_trim boolean default false. Until then
 -- production runs the v3_0/v4_0 bodies: git show b2e0de2b:supabase/prod-snapshot/functions.sql.)
 -- The week's table as jsonb rows, ordered, with banter labels computed. Holds
 -- each row's user id under "uid": callers strip it before anything leaves.
@@ -1465,7 +1466,7 @@ begin
   select lr.points into v_pts from public.league_results lr
   where lr.user_id = v_uid and lr.game = p_game and lr.edition = p_edition;
   if found then return v_pts; end if;
-  -- Per player (v4_2): 20 an hour. One account can write at most 15 rows in
+  -- Per player (v4_3): 20 an hour. One account can write at most 15 rows in
   -- any hour (one per game and edition, three editions of each game live
   -- within an hour), so this never stops an honest player.
   if (select count(*) from public.league_results lr
@@ -1699,7 +1700,7 @@ $function$;
 -- The table for one week (default: this week). Members only. Never returns
 -- another member's user id. Writes the final snapshot on the first read after
 -- the whistle or the early final, and marks the final as seen.
-create or replace function public.get_league_table(p_league_id uuid, p_week_start integer default null)
+create or replace function public.get_league_table(p_league_id uuid, p_week_start integer default null, p_trim boolean default false)
 returns jsonb
 language plpgsql security definer set search_path to 'public'
 as $function$
@@ -1739,15 +1740,15 @@ begin
     v_rows := public._league_standings(p_league_id, v_week);
   end if;
   v_rows := coalesce(v_rows, '[]'::jsonb);
-  -- A big table goes out trimmed (v4_2): the first 10 rows, and the caller's
-  -- own row with the one above and the one below, in the table's order, each
-  -- with its true rank. 50 rows or fewer go out whole, as before.
+  -- Asked for (p_trim) and big, a table goes out trimmed (v4_3): the first 10
+  -- rows, and the caller's own row with the one above and the one below, in
+  -- the table's order, each with its true rank. Otherwise whole, as before.
   v_n := jsonb_array_length(v_rows);
   select x.o into v_pos
   from jsonb_array_elements(v_rows) with ordinality as x(e, o)
   where x.e ->> 'uid' = v_uid::text
   limit 1;
-  v_trimmed := v_n > 50;
+  v_trimmed := coalesce(p_trim, false) and v_n > 50;
   if v_trimmed then
     select coalesce(jsonb_agg(x.e order by x.o), '[]'::jsonb) into v_rows
     from jsonb_array_elements(v_rows) with ordinality as x(e, o)

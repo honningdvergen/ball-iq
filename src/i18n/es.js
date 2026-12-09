@@ -1395,7 +1395,7 @@ export default {
   'lg.err.bad_display_name': 'Elige otro nombre para jugar.',
   'lg.err.rate_limited': 'Demasiados intentos por ahora. Vuelve a probar en un rato.',
   'lg.err.too_many': 'Ya estás en diez ligas. Sal de una para unirte a esta.',
-  'lg.err.full': 'Esta liga está llena: 1000 jugadores.', // Not yet read by a native reviewer (the cap went from 20 to 1,000, v4_2, 9 Dec 2026)
+  'lg.err.full': 'Esta liga está llena: 1000 jugadores.', // Not yet read by a native reviewer (the cap went from 20 to 1,000, v4_3, 9 Dec 2026)
   'lg.err.not_found': 'Esa invitación no abre ninguna liga. Pide un enlace nuevo.',
   'lg.err.offline': 'No se ha podido conectar con Ball IQ. Revisa tu conexión y vuelve a intentarlo.',
   'lg.err.unavailable': 'Las ligas aún no están abiertas. Vuelve a probar pronto.',
