@@ -206,6 +206,9 @@ async function run(name, browser, base, opts) {
     out.start = await snap('token still live')
     await page.waitForTimeout(opts.expiresIn * 1000 + 8000 - (Date.now() - t0))
     await nudge()
+    // The refresh is retried for up to 30 s; requests wait for it, then go.
+    await page.waitForTimeout(40000)
+    await nudge()
     await page.waitForTimeout(5000)
     out.afterExpiry = await snap('token expired while open, refresh failing')
     await shot('after-expiry')
