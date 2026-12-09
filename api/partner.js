@@ -44,7 +44,8 @@ h1{font-size:24px;font-weight:800;margin:6px 0 4px;line-height:1.2}
 .sub{font-size:13.5px;color:#9BA0B8}
 .card{background:#13151C;border:1px solid #242730;border-radius:14px;padding:18px;margin-top:16px}
 .big{font-size:48px;font-weight:800;line-height:1.05;color:#FFC107;font-variant-numeric:tabular-nums;margin:6px 0 2px}
-.split{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:13.5px;color:#E8EAF0}
+.split{display:flex;gap:4px 18px;flex-wrap:wrap;margin-top:10px;font-size:13.5px;color:#E8EAF0}
+.split span,.row span{white-space:nowrap}
 .split b,.row b{font-variant-numeric:tabular-nums;font-weight:700;color:#F0F1F5}
 .link{margin-top:14px;font-size:13.5px;color:#9BA0B8}
 .link span{color:#F0F1F5;font-weight:600}
@@ -52,6 +53,7 @@ h2{font-size:16px;font-weight:700}
 .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #242730;font-size:13.5px;color:#E8EAF0}
 .row:first-of-type{border-top:0}
 .row .r{display:flex;gap:16px}
+@media (max-width:374px){.row{flex-direction:column;gap:2px}.row .r{gap:14px}}
 .none{font-size:13.5px;color:#9BA0B8;margin-top:8px}
 .how{margin-top:22px;font-size:13.5px;color:#9BA0B8}
 .how p{margin-top:8px}
