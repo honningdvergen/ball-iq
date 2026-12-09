@@ -267,6 +267,17 @@ export function leagueDays(today, now = new Date()) {
 export const leagueTz = () => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'; } catch { return 'UTC'; } };
 export const leagueThisWeek = (today) => leagueWeekStart(today);
 
+/**
+ * The labels the final table's share PICTURE prints beside a name (9 Dec 2026,
+ * bug hunt of 1.9.3). On a trimmed table (v4_3) the picture shows the first 8
+ * of the first 10 rows, so "Wooden spoon" and "Didn't turn up" would name a
+ * few of the many who share them: in a league of 300 where six played, two
+ * strangers were singled out as not turning up while 292 others were not.
+ * The words beside the picture already leave the spoon out (finalShareText).
+ * The crown is always whole (rank 1), and "Bottled it" is one player at most.
+ */
+export const shareCardLabels = (labels, trimmed = false) => (labels || []).filter((l) => !trimmed || l === 'crown' || l === 'bottled');
+
 // ── calls ──
 // Through the app's Supabase client, loaded on demand so this file stays light
 // for the screens that import it. A missing function (migration not applied)

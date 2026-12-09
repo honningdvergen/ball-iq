@@ -56,6 +56,21 @@ const SMALL = (extra = {}) => ({
 const at = (fn) => { vi.useFakeTimers({ toFake: ['Date'] }); vi.setSystemTime(new Date('2026-12-09T11:00:00Z')); try { return fn(); } finally { vi.useRealTimers(); } };
 const draw = (data) => at(() => renderToStaticMarkup(h(LeagueTableView, { data, leagueId: 'L1' })));
 
+describe('the final table\'s share picture on a trimmed table', () => {
+  it('prints no "Wooden spoon" and no "Didn\'t turn up": the picture shows a few of the many who share them', async () => {
+    const { shareCardLabels } = await import('../../src/lib/leagues.js');
+    expect(shareCardLabels(['crown'], true)).toEqual(['crown']);
+    expect(shareCardLabels(['bottled'], true)).toEqual(['bottled']);
+    expect(shareCardLabels(['spoon', 'ghost'], true)).toEqual([]);
+    expect(shareCardLabels(['crown', 'ghost'], true)).toEqual(['crown']);
+    // A league of up to 50 is whole: every label, as before.
+    expect(shareCardLabels(['spoon', 'ghost', 'bottled', 'crown'], false)).toEqual(['spoon', 'ghost', 'bottled', 'crown']);
+    expect(shareCardLabels(undefined, true)).toEqual([]);
+    const screen = read('../../src/screens/LeagueScreen.jsx');
+    expect(screen).toMatch(/tags: shareCardLabels\(r\.labels, !!data\?\.trimmed\)/);
+  });
+});
+
 describe('"Got a code?" routes a code by its length', () => {
   it('6 is a room, 8 is a league, 7 is neither; fewer than 6 stays the room path as before', () => {
     expect(codeRoute('K7QM2X')).toBe('room');

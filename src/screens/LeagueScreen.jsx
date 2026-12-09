@@ -6,7 +6,7 @@ import {
   createLeague, joinLeague, leaveLeague, leagueInviteUrl, parseLeagueInviteToken,
   inviteShareText, h2hShareText, finalShareText, rankText, weekOfLabelEnglish,
   LABEL_COPY, errorText, membersBucket, clearLeagueInvite, h2hLeagueName,
-  saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays, tableSize, tableGap,
+  saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays, tableSize, tableGap, shareCardLabels,
 } from "../lib/leagues.js";
 import { leagueWeeks } from "../lib/leagueWeeks.js";
 import { leagueCard, playLabel, playText, headerLine, LEAGUE_MAX, LEAGUE_GAME } from "../lib/leagueCard.js";
@@ -319,7 +319,7 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
           // The card image is English by design (lib/shareCardRender.js).
           name: meta.name, weekLine: `${weekOfLabelEnglish(meta.week_start)} · Final table`,
           rows: rows.slice(0, 8).map((r) => ({ rank: rankText(r.rank, r.tied), name: r.name, points: r.points, me: r.is_me,
-            tags: (r.labels || []).map((l) => (l === "crown" && joint ? "Joint winners" : LABEL_COPY[l])).filter(Boolean) })),
+            tags: shareCardLabels(r.labels, !!data?.trimmed).map((l) => (l === "crown" && joint ? "Joint winners" : LABEL_COPY[l])).filter(Boolean) })),
           link: `balliq.app/l/${meta.code}`,
         });
         files = [new File([blob], "ball-iq-league.png", { type: "image/png" })];
