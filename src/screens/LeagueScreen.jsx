@@ -942,11 +942,15 @@ export function LeagueJoinSheet({ token, displayName = "", isGuest = false, ensu
   // calm (2 Dec 2026), as the create sheet since 17 Nov: the first focus went to
   // the name field, so on a phone the keyboard came up over the first screen a
   // stranger sees. The sheet now opens at rest; tapping the name brings the keyboard.
+  const bare = !invite.name && !invite.inviter;
   return (
     <Sheet label={t("lg.joinAria", { name: invite.name || t("lg.theLeague") })} onClose={dismiss} full calm>
       <span className="lg-well" aria-hidden="true"><Trophy size={24} strokeWidth={2.2} /></span>
-      <p className="lg-sub lg-c">{t("lg.invited", { name: invite.inviter || t("su.aMate") })}</p>
-      <h2 className="lg-join-name">{invite.name || t("lg.aLeague")}</h2>
+      {/* A code typed in "Got a code?", or a bare /l/CODE link (the share card prints one), carries no
+          name and no inviter (9 Dec 2026): "A mate invited you to a league" was said to someone who had
+          typed a code from a bio. Then the sheet says only what it does, as its own name does. */}
+      {bare ? null : <p className="lg-sub lg-c">{t("lg.invited", { name: invite.inviter || t("su.aMate") })}</p>}
+      <h2 className={`lg-join-name${bare ? " is-bare" : ""}`}>{bare ? t("lg.joinAria", { name: t("lg.theLeague") }) : invite.name || t("lg.aLeague")}</h2>
       <ul className="lg-facts">
         {/* Which games score: four until Sunday 6 Dec 2026, five (Mystery Player too) from Monday 7 Dec. */}
         <li>{t(mysteryToday() ? "lg.f1b" : "lg.f1")}</li>

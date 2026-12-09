@@ -24,7 +24,7 @@ const en = (await import('../../src/i18n/en.js')).default;
 const { codeRoute, cleanBoxCode } = await import('../../src/lib/codeRoute.js');
 const { tableGap, tableSize, finalShareText, leagueInviteToken, parseLeagueInviteToken } = await import('../../src/lib/leagues.js');
 const { leagueCard, plainText } = await import('../../src/lib/leagueCard.js');
-const { LeagueTableView } = await import('../../src/screens/LeagueScreen.jsx');
+const { LeagueTableView, LeagueJoinSheet } = await import('../../src/screens/LeagueScreen.jsx');
 
 const read = (p) => readFileSync(fileURLToPath(new URL(p, import.meta.url)), 'utf8');
 const h = React.createElement;
@@ -89,6 +89,16 @@ describe('"Got a code?" routes a code by its length', () => {
     const app = read('../../src/App.jsx');
     expect(app).toContain('onJoinLeague={LEAGUES_ON ? (token) => setLeagueSheet({ kind: "join", token }) : undefined}');
     expect(app).not.toMatch(/from ['"]\.\/lib\/codeRoute\.js['"]/); // never on Home's eager graph
+  });
+  it('the join sheet for a bare code says what it does, never "A mate invited you to a league"', () => {
+    const bare = renderToStaticMarkup(h(LeagueJoinSheet, { token: leagueInviteToken('K7QM2XPA'), displayName: 'Dodgy Keeper' }));
+    expect(bare).toContain('<h2 class="lg-join-name is-bare">Join the league</h2>');
+    expect(bare).not.toContain('invited you');
+    // An invite link with labels reads as it did.
+    const named = renderToStaticMarkup(h(LeagueJoinSheet, { token: 'K7QM2XPA.The-Lads.Alex', displayName: 'Sam' }));
+    expect(named).toContain('Alex invited you to</p><h2 class="lg-join-name">The Lads</h2>');
+    const noName = renderToStaticMarkup(h(LeagueJoinSheet, { token: 'K7QM2XPA..Alex', displayName: 'Sam' }));
+    expect(noName).toContain('Alex invited you to</p><h2 class="lg-join-name">a league</h2>');
   });
   it('the hint says both kinds', () => {
     expect(en['oh.codeHint']).toBe('Room codes are 6 characters, league codes 8.');
