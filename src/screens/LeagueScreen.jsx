@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from "react";
-import { ChevronDown, Copy, Check, Trophy, Share, ClipboardList, Route, ListOrdered, UserRoundSearch, UserPlus, X } from "lucide-react";
+import { ChevronDown, ChevronRight, Copy, Check, Trophy, Share, ClipboardList, Route, ListOrdered, UserRoundSearch, UserPlus, X, Ellipsis, Info, Plus, KeyRound, LogOut, Link, CalendarDays } from "lucide-react";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import "./league.css";
 import {
@@ -7,7 +7,9 @@ import {
   inviteShareText, h2hShareText, finalShareText, rankText, weekOfLabelEnglish,
   LABEL_COPY, errorText, membersBucket, clearLeagueInvite, h2hLeagueName,
   saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays, tableSize, tableGap, shareCardLabels,
+  getMyLeagues, cachedLeagues, homeCardLine, leaguesInOrder, isSoloLeague, finalUnseen, leagueDots, LEAGUE_CAP, leagueWordOf,
 } from "../lib/leagues.js";
+import { FitName } from "../components/FitName.jsx";
 import { leagueWeeks } from "../lib/leagueWeeks.js";
 import { leagueCard, playLabel, playText, headerLine, LEAGUE_MAX, LEAGUE_GAME } from "../lib/leagueCard.js";
 import GameHeader from "../components/GameHeader.jsx";
@@ -230,6 +232,7 @@ export default function LeagueScreen({ leagueId, onBack, track, ...rest }) {
   // (2 Dec 2026; the first open after a finished week shows its final).
   const [view, setView] = useState(undefined);
   const [retrying, setRetrying] = useState(false);
+  const leagues = useMyLeagues();
   const viewed = useRef(false);
   const weeks = useRef(null);
 
@@ -261,15 +264,48 @@ export default function LeagueScreen({ leagueId, onBack, track, ...rest }) {
     const retry = () => { if (retrying) return; setRetrying(true); weeks.current?.load(); };
     return <LeagueMissing onBack={onBack} onRetry={retry} retrying={retrying} />;
   }
-  return <LeagueTableView data={view.table} leagueId={leagueId} onBack={onBack} track={track} onThisWeek={view.past ? () => weeks.current?.thisWeek() : undefined} {...rest} />;
+  return <LeagueTableView data={view.table} leagueId={leagueId} onBack={onBack} track={track} onThisWeek={view.past ? () => weeks.current?.thisWeek() : undefined} leagues={leagues} {...rest} />;
 }
+
+/**
+ * Your leagues, for the switcher and Your leagues (10 Dec 2026): the answer this phone remembers at
+ * once (lib/leagues.js cachedLeagues), then the server's. Asked again when a league is made, joined
+ * or left. A failed fetch keeps what is there. null: nothing known yet.
+ */
+export function useMyLeagues() {
+  const [list, setList] = useState(() => cachedLeagues());
+  useEffect(() => {
+    let alive = true;
+    let asked = 0;
+    const load = () => {
+      const mine = ++asked;
+      getMyLeagues().then((l) => { if (alive && mine === asked && Array.isArray(l)) setList(l); }).catch(() => {});
+    };
+    load();
+    window.addEventListener("biq:leagues-changed", load);
+    return () => { alive = false; window.removeEventListener("biq:leagues-changed", load); };
+  }, []);
+  return list;
+}
+
+// A toast from this lazy chunk: the app's own (App.jsx listens for biq:show-toast), its words
+// already in the player's language, so neither App.jsx nor Home's English table grows.
+const toast = (msg) => { try { window.dispatchEvent(new CustomEvent("biq:show-toast", { detail: { msg } })); } catch { /* old WebView */ } };
 
 // onThisWeek: given only on a finished week with a newer one after it (its
 // final, opened once after the whistle); it is the quiet way on.
-export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = false, onSave, track, inviter = "", onThisWeek }) {
+//
+// SEVERAL LEAGUES (10 Dec 2026; docs/impeccable-groundwork/leagues-multi, rules 7 to 17 and 25
+// to 28). leagues: Your leagues (useMyLeagues), null while not known. With two or more the name
+// opens the switcher; Start and Join are then at its foot, and in the menu with one.
+//   onSwitch(id)  open another league's table      onStart()  the create sheet
+//   onJoinCode()  the "Got a code?" box             onLeft(n)  left, with n leagues still yours
+export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = false, onSave, track, inviter = "", onThisWeek, leagues = null, onSwitch, onStart, onJoinCode, onLeft }) {
   useT();
   const [help, setHelp] = useState(false);
   const [confirmLeave, setConfirmLeave] = useState(false);
+  const [inviting, setInviting] = useState(false);
+  const [switching, setSwitching] = useState(false);
   const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
   // Transfer Trail is worth 9 on a two-club day and 8 on a three-club day, so the card asks the
@@ -301,10 +337,12 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   const mystery = mysteryToday();
   const playable = nextUp.filter((n) => ["footle", "daily7", "trail", "top10", ...(mystery ? ["mystery"] : [])].includes(n.key === "daily" ? "daily7" : n.key));
 
+  // The invite sheet's Share link: the share sheet, or the link on the clipboard where there is none.
   const invite = useCallback(async () => {
-    if (!url) return;
+    if (!url) return null;
     const via = await shareOrCopy({ text: inviteShareText(meta.name, url) });
-    if (via) { track?.("league-invite-share", { via }); if (via === "copy") flash(t("lg.copied")); }
+    if (via) track?.("league-invite-share", { via });
+    return via;
   }, [url, meta, track]);
   const shareFinal = async () => {
     if (busy || !meta) return;
@@ -334,48 +372,63 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
     setBusy(true);
     const ok = await leaveLeague(leagueId);
     setBusy(false);
-    if (ok) { track?.("league-leave"); onBack?.(); } else flash(t("lg.leaveFail"));
+    if (!ok) { setConfirmLeave(false); flash(t("lg.leaveFail")); return; }
+    track?.("league-leave");
+    // "You left Work lads", then Your leagues while any is left, else Home (rules 26 and 28). How
+    // many are left: the remembered list, which leaving has just edited (lib/leagues.js forgetLeft).
+    toast(t("lg.youLeft", { name: meta.name }));
+    const left = (cachedLeagues() || (leagues || []).filter((l) => l.id !== leagueId)).length;
+    if (onLeft) onLeft(left); else onBack?.();
   };
 
   const days = leagueDays(meta.today);
   const last = data.last_week;
-  // A LEAGUE OF ONE NEEDS A MATE BEFORE IT NEEDS A SCORE (18 Nov 2026). 12 of
-  // the first 14 leagues never got a second member. Alone, the solid button is
-  // the invite and playing is the quiet one under it (lib/leagueCard.js), and
-  // how points work is laid out where the table would be (part B, 2 Dec 2026).
   // Counted from the server's `members` (v4_3): a big table's rows are only some of its players.
   const total = tableSize(data);
   const alone = total === 1;
-  // Alone, the rules are on the page; with mates they are a sheet behind the
-  // "How points work" pill. Either way they step aside while leaving is asked.
-  const helpOpen = alone || help;
-  const rulesShown = helpOpen && !confirmLeave;
-  const leaveCheck = confirmLeave && (
-    <div className="lg-confirm" role="group" aria-label={t("lg.leaveQ")}>
-      <span>{t("lg.leaveBody", { name: meta.name })}</span>
-      <span className="lg-confirm-links">
-        <button type="button" className="lg-pill" onClick={() => setConfirmLeave(false)}>{t("lg.stay")}</button>
-        <button type="button" className="lg-pill is-danger" onClick={leave} disabled={busy}>{t("lg.leaveYes")}</button>
-      </span>
-    </div>
-  );
+  // How many leagues are yours: the list once known, else this one. Two or more: the name opens
+  // the switcher, and Start and Join leave the menu for the switcher's foot (rules 8 and 9).
+  const count = Array.isArray(leagues) && leagues.length > 0 ? leagues.length : 1;
+  const many = count > 1;
 
   // THE PITCH-CARD PAGE (2 Dec 2026, Alex: "Yes, build it"; drawn in
-  // ball-iq-audit 2026-12-01/league/set-dec2), and since part B (build 208) for
-  // a league of one too (compose2/rules-table12): one page for every league.
+  // ball-iq-audit 2026-12-01/league/set-dec2): one page for every league.
   const first = playable[0];
   const playKey = first ? (first.key === "daily" ? "daily7" : first.key) : null;
   const play = playKey ? (playKey === "trail" ? { key: playKey, max: trailMax } : { key: playKey }) : null;
   const card = leagueCard({ rows, meta, canSeeWeek: !!onThisWeek, play, members: total, trimmed: !!data.trimmed });
   // A table without this player in it is never drawn (lib/leagueWeeks.js asks for the player's own).
   if (!card) return <LeagueMissing onBack={onBack} />;
+  // The ⋯ menu (rule 9, leagueMenuKeys): its rows, each with its icon, words and what it does.
+  const ITEM = {
+    share: { icon: Share, label: t("lg.shareFinal"), go: shareFinal },
+    week: { icon: CalendarDays, label: t("lg.thisWeek"), go: onThisWeek },
+    how: { icon: Info, label: t("lg.how"), go: () => setHelp(true), dialog: true },
+    start: { icon: Plus, label: t("lg.start"), go: onStart, dialog: true },
+    join: { icon: KeyRound, label: t("lg.joinMenu"), go: onJoinCode },
+    leave: { icon: LogOut, label: t("lg.leave"), go: () => setConfirmLeave(true), danger: true, dialog: true },
+  };
+  const menu = leagueMenuKeys({ final: !!meta.is_final, scored: rows.some((r) => r.points > 0), many, start: !!onStart, join: !!onJoinCode, seeWeek: card.action === "share" && !!onThisWeek })
+    .map((key) => ({ key, ...ITEM[key] }));
   return (
     <LeaguePitchPage
       meta={meta} rows={rows} total={total} gap={tableGap(data)} trimmed={!!data.trimmed} card={card} play={play} onPlay={() => first?.onTap?.()} days={days} last={last} alone={alone}
-      onBack={onBack} invite={invite} shareFinal={shareFinal} busy={busy} onThisWeek={onThisWeek} weekLine={weekLine}
-      note={note} isAnon={isAnon} onSave={onSave} leaveCheck={leaveCheck} rulesShown={rulesShown} trailMax={trailMax} mystery={mystery}
-      setHelp={setHelp} confirmLeave={confirmLeave} setConfirmLeave={setConfirmLeave}
-    />
+      onBack={onBack} shareFinal={shareFinal} busy={busy} onThisWeek={onThisWeek} weekLine={weekLine}
+      note={note} isAnon={isAnon} onSave={onSave} many={many} menu={menu}
+      onInvite={() => setInviting(true)} onSwitcher={() => setSwitching(true)}
+    >
+      {help && <RulesSheet onClose={() => setHelp(false)} trailMax={trailMax} mystery={mystery} />}
+      {inviting && <InviteSheet meta={meta} onShare={invite} track={track} onClose={() => setInviting(false)} />}
+      {confirmLeave && <LeaveSheet name={meta.name} busy={busy} onStay={() => setConfirmLeave(false)} onLeave={leave} />}
+      {switching && (
+        <SwitcherSheet
+          leagues={leagues} current={leagueId} onClose={() => setSwitching(false)}
+          onOpen={(id) => { setSwitching(false); if (id !== leagueId) onSwitch?.(id); }}
+          onStart={onStart ? () => { setSwitching(false); onStart(); } : undefined}
+          onJoinCode={onJoinCode ? () => { setSwitching(false); onJoinCode(); } : undefined}
+        />
+      )}
+    </LeaguePitchPage>
   );
 }
 
@@ -454,8 +507,9 @@ function fitPitchPage(root) {
   fitScoring(root);
   fitTable(root);
   // The league's name in the header: one line at 20, or the 16 step and as many lines as it needs.
+  // With two or more leagues the name is the switcher's button, fitted by FitName (rule 8) instead.
   const nm = root.querySelector(".gh.is-wrap .gh-name");
-  if (nm) {
+  if (nm && !nm.querySelector(".lg-sw")) {
     delete nm.dataset.step;
     if (lines(nm) > 1) nm.dataset.step = "";
   }
@@ -573,7 +627,7 @@ function LeagueLoading({ onBack }) {
   );
 }
 
-function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, days, last, alone, onBack, invite, shareFinal, busy, onThisWeek, weekLine, note, isAnon, onSave, leaveCheck, rulesShown, trailMax, mystery, setHelp, confirmLeave, setConfirmLeave }) {
+function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, days, last, alone, onBack, shareFinal, busy, onThisWeek, weekLine, note, isAnon, onSave, many = false, menu = [], onInvite, onSwitcher, children }) {
   useT();
   const root = useRef(null);
   usePitchFit(root);
@@ -587,7 +641,6 @@ function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, 
   // game just played, so the whole column goes; nobody's playing is ever shown.
   const tdi = Number.isInteger(meta.today) ? meta.today - meta.week_start : -1;
   const showToday = !final && tdi >= 0 && tdi <= 6 && days.mine === meta.today;
-  const noGames = card.action === "invite";
   // On a final seen before its week is over (early on Sunday), the next one has not started.
   const early = !alone && final && !onThisWeek && Number.isInteger(meta.today) && meta.today <= meta.week_start + 6;
   // A trimmed table names no wooden spoon: everyone on the lowest score shares it, and most are left out (lib/leagues.js finalShareText).
@@ -597,33 +650,37 @@ function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, 
   const button = (icon, label, onClick, extra = {}) => (
     <button type="button" className="lg-go" onClick={onClick} {...extra}><span className="lg-bl">{icon}{label}</span></button>
   );
-  const quiet = (icon, label, onClick, extra = {}) => (
-    <button type="button" className="lg-qt" onClick={onClick} {...extra}><span className="lg-bl">{icon}{label}</span></button>
-  );
+  // THE PANEL KEEPS ONE SOLID BUTTON (rule 10, 10 Dec 2026): Play, Share final or See this week, as
+  // leagueCard picks it. Alone it is a solid Play: the invite is the header tile and the quiet row
+  // under you, so it is not loud here too. No game left to play: no button, as the header tile is
+  // the only invite on the screen (rule 7).
   const action = card.action === "play" ? button(null, playText(play), onPlay, { "aria-label": playLabel(play) })
     : card.action === "share" ? button(<Share size={18} strokeWidth={2.4} aria-hidden="true" />, t("lg.shareFinal"), shareFinal, { disabled: busy })
     : card.action === "week" ? button(null, t("lg.thisWeek"), onThisWeek)
-    : card.action === "invite" ? <div className="lg-pills">{quiet(<UserPlus size={16} strokeWidth={2.4} aria-hidden="true" />, t("lg.invite"), invite)}</div>
-    // Alone: the invite is the solid button and Play the quiet one under it, 12 apart, both as
-    // wide as the wider and both on the card's centre line; never side by side, never full width.
-    : card.action === "alone" ? (
-      <div className="lg-act2">
-        {button(<UserPlus size={18} strokeWidth={2.4} aria-hidden="true" />, t("lg.soloInvite"), invite)}
-        {card.play ? quiet(null, playText(card.play), onPlay, { "aria-label": playLabel(card.play) }) : null}
-      </div>
-    )
+    : card.action === "alone" && card.play ? button(null, playText(card.play), onPlay, { "aria-label": playLabel(card.play) })
     : null;
-  // The tile on the right is the invite. No games left, the card carries it:
-  // the tile goes and its place stays, so nothing jumps. Alone, the card's
-  // solid button is the invite: no tile and no place kept.
-  const slot = alone ? null
-    : noGames ? <span className="lg-keep" aria-hidden="true" />
-    : <button type="button" className="gh-tile" onClick={invite} aria-label={t("lg.invite")}><UserPlus size={20} strokeWidth={2.2} aria-hidden="true" /></button>;
+  // The header (rule 7): back, the name, then two tiles, the invite and ⋯. With two or more leagues
+  // the name carries a chevron and opens the switcher (rule 8).
+  const name = meta.name.replace(/-/g, NB_HYPHEN);
+  const title = many ? (
+    <h1 className="lg-h1">
+      <button type="button" className="lg-sw" onClick={onSwitcher} aria-haspopup="dialog" aria-label={t("lg.switchAria", { name: meta.name })}>
+        <FitName className="lg-sw-n" steps={[18, 16, 15]} small={15}>{name}</FitName>
+        <ChevronDown size={18} strokeWidth={2.4} className="lg-sw-c" aria-hidden="true" />
+      </button>
+    </h1>
+  ) : <h1 className="lg-h1">{name}</h1>;
+  const slot = (
+    <>
+      <button type="button" className="gh-tile" onClick={onInvite} aria-haspopup="dialog" aria-label={t("lg.invite")}><UserPlus size={20} strokeWidth={2.2} aria-hidden="true" /></button>
+      <LeagueMenu items={menu} />
+    </>
+  );
 
   return (
     <div className="lg-screen lg-pg" ref={root}>
       {/* The name's hyphens never end a line, so "Five-a-Side" stays whole (drawn only; 3 Dec 2026, round 7). */}
-      <GameHeader wrapName title={<h1 className="lg-h1">{meta.name.replace(/-/g, NB_HYPHEN)}</h1>} onBack={onBack} slot={slot}>
+      <GameHeader wrapName title={title} onBack={onBack} slot={slot}>
         <p ref={weekLine} className="lg-hl lg-week" tabIndex={-1}><span className="lg-hl-l">{line.long}</span><span className="lg-hl-s">{line.short}</span></p>
       </GameHeader>
 
@@ -638,7 +695,7 @@ function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, 
               <React.Fragment key={i}>
                 {i > 0 ? <span className="lg-dot" aria-hidden="true"> · </span> : null}
                 {/* The points on offer are said with the Play button, once. */}
-                <span className="lg-f" aria-hidden={f.worth ? "true" : undefined}>{f.text}</span>
+                <span className="lg-f" aria-hidden={f.worth && action ? "true" : undefined}>{f.text}</span>
               </React.Fragment>
             ))}
           </p>
@@ -646,42 +703,39 @@ function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, 
         {action}
       </div>
 
-      {alone ? (
-        // Alone there is no table: how points work is laid out where it would be, and steps aside while leaving is asked.
-        rulesShown && (
-          <section className="lg-rc" aria-labelledby="lg-rc-t">
-            <h2 className="lg-rc-t" id="lg-rc-t">{t("lg.how")}</h2>
-            <p className="lg-intro">{keepEnd(t(mystery ? "lg.rIntro" : "lg.rIntro4"))}</p>
-            <Scoring trailMax={trailMax} mystery={mystery} />
-          </section>
-        )
-      ) : (
-        <div className={`lg-tb${showToday ? "" : " no-today"}${trimmed ? " is-big" : ""}`} role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
-          <div className="lg-lab" role="row">
-            {/* Read by screen readers only (2 Dec 2026): the two columns had no name. */}
-            <span role="columnheader"><span className="sr-only">{t("mp.position")}</span></span>
-            <span role="columnheader"><span className="sr-only">{t("pf.player")}</span></span>
-            {showToday && <span role="columnheader">{t("lg.today")}</span>}
-            <span role="columnheader">{t(final ? "lg.finalPts" : "lg.points")}</span>
-          </div>
-          {rows.map((r, idx) => {
-            const v = showToday ? r.per_day?.[tdi] || 0 : 0;
-            return (
-              <React.Fragment key={idx}>
-              {/* A big table (v4_3): the first 10, "288 more" between dashed hairlines, then your rows, each with its own rank. */}
-              {gap && idx === gap.after ? <div className="lg-gap" role="row"><span role="cell">{t("lg.more", { n: gap.count })}</span></div> : null}
-              <div className={`lg-r${r.is_me ? " is-me" : ""}`} role="row">
-                <span className="lg-pl" role="cell">{anyPts ? rankText(r.rank, r.tied) : "–"}</span>
-                <span className="lg-nm" role="cell">{r.name}{r.is_me ? <> <span className="lg-yo">{t("lg.youName")}</span></> : null}</span>
-                {showToday && <span className={`lg-td${v > 0 ? "" : " is-z"}`} role="cell">{v > 0 ? `+${v}` : "0"}</span>}
-                <span className={`lg-pt${r.rank === 1 && anyPts && n > 1 ? " is-first" : ""}`} role="cell">{r.points}</span>
-              </div>
-              </React.Fragment>
-            );
-          })}
+      {/* THE TABLE IS ALWAYS THERE (rule 11). Alone: you on row 1 with rank 1, then the quiet
+          "Invite a mate" row, outside the table's own rows so a button is never one of them. */}
+      <div className={`lg-tb${showToday ? "" : " no-today"}${trimmed ? " is-big" : ""}${alone ? " has-inv" : ""}`} role="table" aria-label={t(final ? "lg.ariaFinal" : "lg.ariaWeek", { name: meta.name })}>
+        <div className="lg-lab" role="row">
+          {/* Read by screen readers only (2 Dec 2026): the two columns had no name. */}
+          <span role="columnheader"><span className="sr-only">{t("mp.position")}</span></span>
+          <span role="columnheader"><span className="sr-only">{t("pf.player")}</span></span>
+          {showToday && <span role="columnheader">{t("lg.today")}</span>}
+          <span role="columnheader">{t(final ? "lg.finalPts" : "lg.points")}</span>
         </div>
+        {rows.map((r, idx) => {
+          const v = showToday ? r.per_day?.[tdi] || 0 : 0;
+          return (
+            <React.Fragment key={idx}>
+            {/* A big table (v4_3): the first 10, "288 more" between dashed hairlines, then your rows, each with its own rank. */}
+            {gap && idx === gap.after ? <div className="lg-gap" role="row"><span role="cell">{t("lg.more", { n: gap.count })}</span></div> : null}
+            <div className={`lg-r${r.is_me ? " is-me" : ""}`} role="row">
+              <span className="lg-pl" role="cell">{anyPts || alone ? rankText(r.rank, r.tied) : "–"}</span>
+              <span className="lg-nm" role="cell">{r.name}{r.is_me ? <> <span className="lg-yo">{t("lg.youName")}</span></> : null}</span>
+              {showToday && <span className={`lg-td${v > 0 ? "" : " is-z"}`} role="cell">{v > 0 ? `+${v}` : "0"}</span>}
+              <span className={`lg-pt${r.rank === 1 && anyPts && n > 1 ? " is-first" : ""}`} role="cell">{r.points}</span>
+            </div>
+            </React.Fragment>
+          );
+        })}
+      </div>
+      {alone && (
+        <button type="button" className="lg-inv" onClick={onInvite} aria-haspopup="dialog">
+          <UserPlus size={18} strokeWidth={2.2} aria-hidden="true" />{t("lg.soloInvite")}
+        </button>
       )}
 
+      {/* The captions stay; the pills and the Leave link under the table went to the ⋯ menu (rule 12). */}
       {(() => {
         const caps = [];
         if (!final && last && last.winners?.length > 0 && !onThisWeek) caps.push(t(last.winners.length > 1 ? "lg.lastShared" : "lg.lastWon", { names: last.winners.join(t("lg.andJoin")), n: last.points }));
@@ -690,35 +744,221 @@ function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, 
         return caps.length ? <div className="lg-caps">{caps.map((c, i) => <p key={i} className="lg-cap">{c}</p>)}</div> : null;
       })()}
 
-      <div className={`lg-ft${alone ? " is-solo" : ""}`}>
-        {/* Alone: no pills; the rules are already on the page. */}
-        {!alone && (
-          <div className="lg-pills">
-            {final && card.won && onThisWeek && <button type="button" className="lg-pl2" onClick={onThisWeek}>{t("lg.thisWeek")}</button>}
-            {/* A final where nobody scored has nothing worth sharing (review, 2 Dec 2026). */}
-            {final && !card.won && rows.some((r) => r.points > 0) && <button type="button" className="lg-pl2" onClick={shareFinal} disabled={busy}><Share size={16} strokeWidth={2.4} aria-hidden="true" />{t("lg.shareFinal")}</button>}
-            <button type="button" className="lg-pl2" onClick={() => { setHelp(true); setConfirmLeave(false); }} aria-haspopup="dialog">{t("lg.how")}</button>
-          </div>
-        )}
-        {note && <p className="lg-note" role="status">{note}</p>}
-        {leaveCheck}
-        {/* Last and plain: the one thing here nobody should hit by accident. */}
-        {!confirmLeave && <button type="button" className="lg-lv" onClick={() => setConfirmLeave(true)}>{t("lg.leave")}</button>}
-      </div>
+      {note && <p className="lg-note" role="status">{note}</p>}
 
       {(isAnon && onSave) || isMobileWeb() ? (
         <footer className="lg-foot2">
-          {isAnon && onSave && (
-            <div className="lg-save">
-              <span className="lg-cap">{t("lg.phoneOnly")}</span>
-              <button type="button" className="lg-pill" onClick={onSave}>{t("lg.save")}</button>
-            </div>
-          )}
+          {/* A guest (rule 13): one grey line, "Save them" a green text link 44 to the thumb. */}
+          {isAnon && onSave && <p className="lg-cap lg-save2">{t("lg.phoneLine")} <button type="button" className="lg-tl" onClick={onSave}>{t("lg.saveThem")}</button></p>}
           {isMobileWeb() && <p className="lg-cap">{t("lg.appSoon")}</p>}
         </footer>
       ) : null}
 
-      {!alone && rulesShown && <RulesSheet onClose={() => setHelp(false)} trailMax={trailMax} mystery={mystery} />}
+      {children}
+    </div>
+  );
+}
+
+/**
+ * What the ⋯ menu holds, in order (rule 9, 10 Dec 2026): on a final week where anyone scored, "Share
+ * final table" first; "See this week" next when you won it (its solid button is then the share, and
+ * the pill that led on went with the others); "How points work"; while this is your only league,
+ * "Start a league" and "Join with a code or word" (with two or more they are at the switcher's foot);
+ * then "Leave league", last, in red.
+ */
+export function leagueMenuKeys({ final = false, scored = false, many = false, start = true, join = true, seeWeek = false } = {}) {
+  return [
+    final && scored ? "share" : null,
+    seeWeek ? "week" : null,
+    "how",
+    !many && start ? "start" : null,
+    !many && join ? "join" : null,
+    "leave",
+  ].filter(Boolean);
+}
+
+// ── THE ⋯ MENU (rule 9, 10 Dec 2026) ─────────────────────────────────────────
+// A tile in the header and a small card under it, right-aligned to it: a row per item, an icon
+// and the words, Leave last in red under a hairline. Escape, a tap outside or a choice closes it;
+// the focus goes to its first row on opening and back to the tile on Escape.
+function LeagueMenu({ items }) {
+  useT();
+  const [open, setOpen] = useState(false);
+  const tile = useRef(null);
+  const box = useRef(null);
+  useEffect(() => {
+    if (!open) return undefined;
+    box.current?.querySelector("button")?.focus();
+    const onKey = (e) => { if (e.key === "Escape") { e.stopPropagation(); setOpen(false); tile.current?.focus(); } };
+    document.addEventListener("keydown", onKey, true);
+    return () => document.removeEventListener("keydown", onKey, true);
+  }, [open]);
+  const pick = (it) => { setOpen(false); if (!it.dialog) tile.current?.focus(); it.go?.(); };
+  return (
+    <span className="lg-mw">
+      <button ref={tile} type="button" className="gh-tile" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="lg-menu" aria-label={t("lg.options")}>
+        <Ellipsis size={20} strokeWidth={2.4} aria-hidden="true" />
+      </button>
+      {open && (
+        <>
+          <span className="lg-mscrim" aria-hidden="true" onClick={() => setOpen(false)} />
+          <div className="lg-menu" id="lg-menu" ref={box}>
+            {items.map((it) => {
+              const Icon = it.icon;
+              return (
+                <button key={it.key} type="button" className={`lg-mi${it.danger ? " is-danger" : ""}`} onClick={() => pick(it)}>
+                  <Icon size={18} strokeWidth={2.2} aria-hidden="true" />{it.label}
+                </button>
+              );
+            })}
+          </div>
+        </>
+      )}
+    </span>
+  );
+}
+
+// ── A LEAGUE AS A ROW (Your leagues and the switcher, rules 8 and 19) ────────
+// The name, its rank line, the league's own dots under the line, and a chevron; the league on
+// screen in green with a tick. 72 high; with the dots under the line the name is never cut. A
+// league of one says "Only you so far" and has no dots; an unseen final says so in yellow.
+function LeagueRow({ l, current = false, onOpen }) {
+  useT();
+  const solo = isSoloLeague(l);
+  const fin = finalUnseen(l);
+  const dots = leagueDots(l);
+  return (
+    <button type="button" className={`lg-lr${current ? " is-cur" : ""}`} onClick={() => onOpen?.(l.id)} aria-current={current ? "true" : undefined}>
+      <span className="lg-lr-b">
+        <span className="lg-lr-n">{l.name}</span>
+        <span className={`lg-lr-l${fin ? " is-fin" : ""}`}>{solo ? t("lg.soloLine") : homeCardLine(l)}</span>
+        {!solo && (
+          <span className="lg-dots" aria-hidden="true">
+            {dots.on.map((on, i) => <i key={i} className={`${on ? "is-on" : ""}${i === dots.today ? " is-today" : ""}`} />)}
+          </span>
+        )}
+      </span>
+      {current ? <Check size={18} strokeWidth={2.6} className="lg-lr-c" aria-hidden="true" /> : <ChevronRight size={18} strokeWidth={2.4} className="lg-lr-c" aria-hidden="true" />}
+    </button>
+  );
+}
+
+// Start a league and Join a league, under the leagues (rules 20 and 21). At ten they stay, greyed,
+// with no chevrons, each saying why; the server's too_many stays as a backstop.
+function LeagueActions({ count = 0, onStart, onJoinCode }) {
+  useT();
+  const full = count >= LEAGUE_CAP;
+  const row = (Icon, title, line, go) => (
+    <button type="button" className={`lg-lr lg-act${full ? " is-off" : ""}`} onClick={go} disabled={full || !go}>
+      <span className="lg-act-ic" aria-hidden="true"><Icon size={18} strokeWidth={2.4} /></span>
+      <span className="lg-lr-b">
+        <span className="lg-lr-n">{title}</span>
+        <span className="lg-lr-l">{line}</span>
+      </span>
+      {full ? null : <ChevronRight size={18} strokeWidth={2.4} className="lg-lr-c" aria-hidden="true" />}
+    </button>
+  );
+  return (
+    <div className="lg-lcard">
+      {row(Plus, t("lg.start"), full ? t("lg.capStart", { n: LEAGUE_CAP }) : t("home.league.sub"), onStart)}
+      {row(KeyRound, t("lg.joinRow"), full ? t("lg.capJoin") : t("lg.joinRowSub"), onJoinCode)}
+    </div>
+  );
+}
+
+// ── THE SWITCHER (rule 8) ────────────────────────────────────────────────────
+// "Your leagues", the league on screen in green with a tick, then Start and Join at the foot.
+// You never have to go back out to change league.
+export function SwitcherSheet({ leagues, current, onClose, onOpen, onStart, onJoinCode }) {
+  useT();
+  const list = leaguesInOrder(leagues);
+  return (
+    <Sheet label={t("lg.yourLeagues")} onClose={onClose} variant="is-list">
+      <h2 className="lg-sheet-title lg-st-l">{t("lg.yourLeagues")}</h2>
+      <div className="lg-lcard">{list.map((l) => <LeagueRow key={l.id} l={l} current={l.id === current} onOpen={onOpen} />)}</div>
+      <LeagueActions count={list.length} onStart={onStart} onJoinCode={onJoinCode} />
+    </Sheet>
+  );
+}
+
+// ── THE INVITE SHEET (rules 14 to 17) ────────────────────────────────────────
+// The header tile and the alone row both open it, and every member gets the same one. It prints
+// the league's word big with its code under it, or the code big; then where mates type it, a grey
+// Copy, and the solid Share link (the link stays the main way in). The server sends no word yet
+// (get_league_table, v4_6): until it does, every league shows its code.
+export function InviteSheet({ meta, onShare, onClose }) {
+  useT();
+  const word = leagueWordOf(meta);
+  const [copied, setCopied] = useState(false);
+  const [shared, setShared] = useState(false);
+  const timer = useRef(0);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(word || meta.code);
+      setCopied(true);
+      clearTimeout(timer.current);
+      timer.current = setTimeout(() => setCopied(false), 2200);
+    } catch { /* the sheet prints it */ }
+  };
+  const share = async () => {
+    const via = await onShare?.();
+    if (via === "copy") { setShared(true); clearTimeout(timer.current); timer.current = setTimeout(() => setShared(false), 2200); }
+  };
+  const [pre, post] = t("lg.codeLine", { code: "\u0001" }).split("\u0001");
+  return (
+    <Sheet label={t("lg.inviteTo", { name: meta.name })} onClose={onClose} variant="is-invite">
+      <h2 className="lg-sheet-title">{t("lg.inviteTo", { name: meta.name })}</h2>
+      <div className="lg-iv">
+        <p className="lg-iv-k">{t(word ? "lg.wordK" : "lg.codeK")}</p>
+        <p className={`lg-iv-big${word ? " is-word" : ""}`}><FitName steps={[28, 24, 20]} small={20}>{word || meta.code}</FitName></p>
+        {word && <p className="lg-iv-code">{pre}<b>{meta.code}</b>{post}</p>}
+      </div>
+      <p className="lg-sub lg-c">{t("lg.typeIt")}</p>
+      <button type="button" className="lg-grey" onClick={copy}>
+        {copied ? <Check size={18} strokeWidth={2.6} aria-hidden="true" /> : <Copy size={18} strokeWidth={2.2} aria-hidden="true" />}
+        {copied ? t("lg.copiedShort") : t(word ? "lg.copyWord" : "lg.copyCode")}
+      </button>
+      <button type="button" className="lg-solid" onClick={share}><Link size={18} strokeWidth={2.4} aria-hidden="true" />{shared ? t("lg.linkCopied") : t("lg.shareLink")}</button>
+    </Sheet>
+  );
+}
+
+// ── LEAVING (rule 25) ────────────────────────────────────────────────────────
+// A bottom sheet: "Leave Work lads?", what it does, then Stay and Leave with a red outline. The
+// line is HQ's (10 Dec 2026): the drawing's "Your points stay on this week's table" is not so, as
+// the table drops a member who left before the week's whistle; rejoining with the code restores it.
+export function LeaveSheet({ name, busy, onStay, onLeave }) {
+  useT();
+  return (
+    <Sheet label={t("lg.leaveTitle", { name })} onClose={onStay}>
+      <h2 className="lg-sheet-title">{t("lg.leaveTitle", { name })}</h2>
+      <p className="lg-sub lg-c">{t("lg.leaveLine")}</p>
+      <div className="lg-two">
+        <button type="button" className="lg-grey" onClick={onStay}>{t("lg.stay")}</button>
+        <button type="button" className="lg-grey is-danger" onClick={onLeave} disabled={busy}>{t("lg.leaveYes")}</button>
+      </div>
+    </Sheet>
+  );
+}
+
+// ── YOUR LEAGUES (rules 18 to 22) ────────────────────────────────────────────
+// A screen, not a sheet, from the Home and Multiplayer row with two or more leagues: one card of
+// league rows (leagues of one last), then Start and Join. Nothing on it is loud.
+export function LeagueListScreen(props) {
+  return <LeagueListView {...props} leagues={useMyLeagues()} />;
+}
+/** Your leagues drawn from a list (pure, so it can be drawn from fixtures). */
+export function LeagueListView({ leagues, onBack, onOpen, onStart, onJoinCode }) {
+  useT();
+  const list = leaguesInOrder(leagues);
+  return (
+    <div className="lg-screen lg-pg lg-list">
+      <GameHeader title={t("lg.yourLeagues")} onBack={onBack}>
+        <p className="lg-hl">{t("lg.nLeagues", { count: list.length, n: list.length })}</p>
+      </GameHeader>
+      {list.length > 0 && <div className="lg-lcard">{list.map((l) => <LeagueRow key={l.id} l={l} onOpen={onOpen} />)}</div>}
+      <LeagueActions count={list.length} onStart={onStart} onJoinCode={onJoinCode} />
     </div>
   );
 }
@@ -963,6 +1203,8 @@ export function LeagueJoinSheet({ token, typed = false, displayName = "", isGues
     }
     clearLeagueInvite();
     track?.("league-joined", { guest: !!isGuest, seed: r.seed || "manual" });
+    // "You're in Five-a-Side" over the table it opens (rule 24, 10 Dec 2026).
+    toast(t("lg.youreIn", { name: r.name || invite.name || t("lg.theLeague") }));
     // Opens the table now, or on the app's next mount if this one has gone.
     announceLeagueOpen(r.id);
     onJoined?.(r);

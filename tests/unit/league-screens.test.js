@@ -22,6 +22,14 @@ import { LeagueTableView, LeagueCreateSheet, LeagueJoinSheet, RulesSheet } from 
  * scoring table has one line a game (.lg-st, .lg-sr). The old page of one
  * (.lg-solid, .lg-ghost, the seats, the day strip) is gone, and its tests
  * with it, rewritten against the new markup below.
+ *
+ * 10 Dec 2026, several leagues (docs/impeccable-groundwork/leagues-multi, commit 08bc8e5df; Alex: "yeah
+ * we will build these fixes"): the header has two tiles, the invite and ⋯; the pills and "Leave league"
+ * under the table went into the ⋯ menu; alone the table is there with you on row 1, a quiet "Invite a
+ * mate" row under it and a solid Play; with nothing left to play the panel has no button and the header
+ * tile is the only invite; leaving asks in a bottom sheet. The tests below that pinned the old markup
+ * (.lg-act2, .lg-qt, .lg-rc, .lg-keep, the pills and .lg-lv, the in-page confirm) were rewritten by those
+ * rules; the rest of the new surfaces are pinned in league-multi.test.js.
  */
 const read = (p) => readFileSync(fileURLToPath(new URL(p, import.meta.url)), 'utf8');
 const solids = (html) => (html.match(/class="lg-solid"/g) || []).length;
@@ -80,12 +88,13 @@ describe('which games score', () => {
     expect(from).toContain('<span class="lg-f" aria-hidden="true">Up to 10 points in Mystery Player</span>');
   });
   it('the scoring table: five games, one line each, the range lowest to most; Mystery Player "from 7 Dec" until it scores', () => {
-    const before = at(BEFORE, () => renderToStaticMarkup(h(LeagueTableView, { data: solo(), nextUp: [] })));
+    // 10 Dec 2026: drawn from the sheet (behind ⋯); a league of one's page no longer lays the rules out.
+    const before = at(BEFORE, () => renderToStaticMarkup(h(RulesSheet, { onClose: () => {}, trailMax: null, mystery: false })));
     // Transfer Trail's most is the day's (8 or 9): on the first render it is not known yet, so nothing is printed.
     expect(scoring(before)).toEqual([['Footle', '5 to 10'], ['Transfer Trail', ''], ['Daily 7', '4 to 10'], ['Top 10', '1 to 10'], ['Mystery Player', 'from 7 Dec']]);
     expect(before).toContain('<p class="lg-intro">Up to four daily games score each day. Most points when the week ends wins.</p>');
     expect(before).toContain('<p class="lg-rn-x">Footle and Transfer Trail score more the sooner you solve them. Daily 7 is your right answers plus 3. Top 10 is a point a name.</p>');
-    const from = at(FROM, () => renderToStaticMarkup(h(LeagueTableView, { data: solo(), nextUp: [] })));
+    const from = at(FROM, () => renderToStaticMarkup(h(RulesSheet, { onClose: () => {}, trailMax: null, mystery: true })));
     expect(scoring(from).map((r) => r[1])).toEqual(['5 to 10', '', '4 to 10', '1 to 10', '5 to 10']);
     expect(from).toContain('<p class="lg-intro">Up to five daily games score each day. Most points when the week ends wins.</p>');
     expect(from).toContain('<p class="lg-rn-t">Scoring more</p><p class="lg-rn-x">Footle, Transfer Trail and Mystery Player score more the sooner you solve them. Daily 7 is your right answers plus 3. Top 10 is a point a name.</p>');
@@ -105,7 +114,7 @@ describe('which games score', () => {
     }
   });
   it('each game\'s tile in its own colour and its own lucide mark; Footle\'s is the tinted tile with an F, not the solid square', () => {
-    const html = at(FROM, () => renderToStaticMarkup(h(LeagueTableView, { data: solo(), nextUp: [] })));
+    const html = at(FROM, () => renderToStaticMarkup(h(RulesSheet, { onClose: () => {}, trailMax: null, mystery: true })));
     const tile = (g) => html.match(new RegExp(`<span class="lg-si" style="([^"]*)" aria-hidden="true">((?:(?!</span><span class="lg-sn").)*)</span><span class="lg-sn" role="cell" lang="en">${g}<`));
     expect(tile('Footle')[1]).toBe('--mr:88,204,2;--m:#8AE042');
     expect(tile('Footle')[2]).toBe('<span class="lg-sf">F</span>');
@@ -162,10 +171,11 @@ describe('the "How points work" sheet', () => {
     // Only ever shorter.
     expect(fit).toContain('sheet.style.maxHeight = `${(box.height - (cut - y)) / z}px`');
   });
-  it('the pill opens it; it steps aside while leaving is asked; it is not a league of one\'s', () => {
+  // 10 Dec 2026: the ⋯ menu's "How points work" opens it, for a league of one too (leagues-multi rule 9).
+  it('the ⋯ menu opens it, in every league', () => {
     const SRC = read('../../src/screens/LeagueScreen.jsx');
-    expect(SRC).toContain('{!alone && rulesShown && <RulesSheet onClose={() => setHelp(false)} trailMax={trailMax} mystery={mystery} />}');
-    expect(SRC).toMatch(/onClick=\{\(\) => \{ setHelp\(true\); setConfirmLeave\(false\); \}\} aria-haspopup="dialog">\{t\("lg\.how"\)\}/);
+    expect(SRC).toContain('{help && <RulesSheet onClose={() => setHelp(false)} trailMax={trailMax} mystery={mystery} />}');
+    expect(SRC).toContain('how: { icon: Info, label: t("lg.how"), go: () => setHelp(true), dialog: true },');
     // While its inner part scrolls a drag is a scroll, never a swipe to close.
     expect(SRC).toContain('const swipe = !full && !scrolls && !still;');
   });
@@ -193,44 +203,40 @@ describe('the league table', () => {
   // 18 Nov 2026: alone in a league the solid button was "Play today's" and
   // the invite a grey link. 12 of the first 14 leagues never got a second member.
   // Part B (build 208; compose2/rules-table12): a league of one is on the pitch-card page.
-  it('a league of one: "Just you so far", the solid invite and under it the quiet Play; how points work where the table would be', () => {
+  // 10 Dec 2026 (leagues-multi rules 10 and 11): alone the table is there, you on row 1, a quiet
+  // "Invite a mate" row under it; the panel's one button is a solid Play; the rules are behind ⋯.
+  it('a league of one: "Just you so far", a solid Play, the table with you on row 1 and the quiet invite row', () => {
     const html = at(FROM, () => renderToStaticMarkup(h(LeagueTableView, { data: solo(22), nextUp: [{ key: 'daily', name: "Today's Daily 7" }] })));
     expect(solids(html)).toBe(0);
     expect(gos(html)).toBe(1);
     expect(html).toContain('<span class="lg-hd-l">Just you so far</span>');
     expect(html).toContain('<p class="lg-small"><span class="lg-f">22 points this week</span><span class="lg-dot" aria-hidden="true"> · </span><span class="lg-f" aria-hidden="true">Up to 10 points in Daily 7</span></p>');
-    // The two buttons stacked, the invite first; Play's name starts with its printed words and carries the points.
-    expect(html).toMatch(/<div class="lg-act2"><button type="button" class="lg-go"><span class="lg-bl"><svg[^>]*lucide-user-plus[^>]*>.*?<\/svg>Invite a mate<\/span><\/button><button type="button" class="lg-qt" aria-label="Play Daily 7, up to 10 points"><span class="lg-bl">Play Daily 7<\/span><\/button><\/div>/);
-    // No invite tile and no kept place in the header; no league table, no pills.
-    expect(html).not.toMatch(/aria-label="Invite mates"|lg-keep|class="lg-tb|class="lg-pl2"|is-seat|lg-ghost|lg-tool/);
-    expect(html).toContain('<section class="lg-rc" aria-labelledby="lg-rc-t"><h2 class="lg-rc-t" id="lg-rc-t">How points work</h2><p class="lg-intro">Up to five daily games score each day. Most points when the week ends wins.</p><div class="lg-st"');
-    // The "On the table" notes are the sheet's, not this page's.
-    expect(html).not.toContain('On the table');
-    expect(html.indexOf('class="lg-lv"')).toBeGreaterThan(html.indexOf('class="lg-rc"'));
-    expect(html).toContain('<div class="lg-ft is-solo">');
-    // Nothing left to play: one button, and the line says so.
+    // Play's name starts with its printed words and carries the points.
+    expect(html).toContain('<button type="button" class="lg-go" aria-label="Play Daily 7, up to 10 points"><span class="lg-bl">Play Daily 7</span></button>');
+    // The invite is the header tile and the quiet row under the table: never the loud one.
+    expect(html).toContain('<button type="button" class="gh-tile" aria-haspopup="dialog" aria-label="Invite mates">');
+    expect(html).toMatch(/<button type="button" class="lg-inv" aria-haspopup="dialog"><svg[^>]*lucide-user-plus[^>]*>.*?<\/svg>Invite a mate<\/button>/);
+    expect(html).toContain('<div class="lg-tb has-inv" role="table" aria-label="The Lads, this week">');
+    expect(html).not.toMatch(/lg-act2|lg-qt|lg-keep|class="lg-pl2"|class="lg-lv"|is-seat|lg-ghost|lg-tool|lg-rc|class="lg-st"/);
+    // Nothing left to play: no button on the panel, and the line says so.
     const done = at(FROM, () => renderToStaticMarkup(h(LeagueTableView, { data: solo(22), nextUp: [] })));
-    expect(gos(done)).toBe(1);
-    expect(done).not.toMatch(/class="lg-qt"/);
+    expect(gos(done)).toBe(0);
     expect(done).toContain('<span class="lg-f">22 points this week</span><span class="lg-dot" aria-hidden="true"> · </span><span class="lg-f">Today’s games played</span>');
     // No points yet: only the points on offer; with none left too, only that today's are played.
     expect(at(FROM, () => renderToStaticMarkup(h(LeagueTableView, { data: solo(0), nextUp: [{ key: 'footle' }] })))).toContain('<p class="lg-small"><span class="lg-f" aria-hidden="true">Up to 10 points in Footle</span></p>');
     expect(at(FROM, () => renderToStaticMarkup(h(LeagueTableView, { data: solo(0), nextUp: [] })))).toContain('<p class="lg-small"><span class="lg-f">Today’s games played</span></p>');
-    // Both buttons the width of the wider, on the centre line, never side by side, never full width.
-    expect(read('../../src/screens/league.css')).toContain('.lg-pg .lg-act2{margin-top:16px;display:inline-grid;grid-template-columns:minmax(0,auto);row-gap:12px;justify-items:stretch;max-width:100%;}');
   });
   it('with mates in it, or once the week is final, there are no waiting seats and no quiet button', () => {
     for (const final of [false, true]) {
       const html = renderToStaticMarkup(h(LeagueTableView, { data: table(final), onBack: () => {}, nextUp: [{ key: 'trail', short: 'Transfer Trail' }] }));
       expect(html).not.toMatch(/is-seat|lg-ghost|lg-solid|lg-tool/);
-      // With mates: the pitch-card page. The invite is the header's tile, named by what it does.
+      // With mates: the pitch-card page. The invite is the header's tile, named by what it does, then ⋯.
       expect(html).toMatch(/^<div class="lg-screen lg-pg"><div class="gh is-wrap"><button type="button" class="gh-tile" aria-label="Back">/);
-      expect(html).toContain('<button type="button" class="gh-tile" aria-label="Invite mates"><svg');
-      // The rules shut until asked for (a sheet), the leader in gold, "Leave league" last and plain.
-      expect(html).toMatch(/class="lg-pl2" aria-haspopup="dialog">How points work<\/button>/);
-      expect(html).not.toMatch(/lg-rs-|class="lg-st"|class="lg-rc"/);
+      expect(html).toContain('<button type="button" class="gh-tile" aria-haspopup="dialog" aria-label="Invite mates"><svg');
+      expect(html).toContain('aria-label="League options"');
+      // The rules shut until asked for (the ⋯ menu), the leader in gold; no pills, no Leave link, no invite row.
+      expect(html).not.toMatch(/lg-rs-|class="lg-st"|class="lg-rc"|class="lg-pl2"|class="lg-lv"|class="lg-inv"/);
       expect(html).toMatch(/class="lg-pt is-first"/);
-      expect(html.lastIndexOf('class="lg-lv"')).toBeGreaterThan(html.lastIndexOf('class="lg-pl2"'));
       // The league's name is the page's one heading.
       expect(html.match(/<h1[ >]/g)).toHaveLength(1);
       expect(html).toContain('<div class="gh-name"><h1 class="lg-h1">The Lads</h1></div>');
@@ -242,14 +248,11 @@ describe('the league table', () => {
     expect(sf).toContain('<span class="lg-hd-l">Just you so far</span>');
     expect(sf).toContain('Final table · week of 12 Oct');
   });
-  it('leaving is asked with two real buttons, staying first', () => {
+  it('leaving is asked with two real buttons, staying first, in a bottom sheet (10 Dec 2026, rule 25)', () => {
     const SRC = read('../../src/screens/LeagueScreen.jsx');
-    expect(SRC).toMatch(/<button type="button" className="lg-pill" onClick=\{\(\) => setConfirmLeave\(false\)\}>\{t\("lg\.stay"\)\}<\/button>\s*<button type="button" className="lg-pill is-danger" onClick=\{leave\} disabled=\{busy\}>/);
-    expect(read('../../src/screens/league.css')).toMatch(/\.lg-confirm-links \.lg-pill\{flex:1;min-height:46px;/);
-    // While it is asked, the rules step aside; alone, the rules need no button.
-    expect(SRC).toContain('const helpOpen = alone || help;');
-    expect(SRC).toContain('const rulesShown = helpOpen && !confirmLeave;');
-    expect(SRC).toContain('rulesShown && (\n          <section className="lg-rc"');
+    expect(SRC).toContain('<button type="button" className="lg-grey" onClick={onStay}>{t("lg.stay")}</button>\n        <button type="button" className="lg-grey is-danger" onClick={onLeave} disabled={busy}>{t("lg.leaveYes")}</button>');
+    expect(read('../../src/screens/league.css')).toContain('.lg-two .lg-grey{flex:1;}');
+    expect(SRC).toContain('{confirmLeave && <LeaveSheet name={meta.name} busy={busy} onStay={() => setConfirmLeave(false)} onLeave={leave} />}');
   });
 
   it('the game is named by its key, never by the results panel\'s row ("Continue today\'s Footle")', () => {
@@ -262,21 +265,23 @@ describe('the league table', () => {
     }
   });
 
-  it('live, all played: no solid button, the quiet invite on the pitch, the header tile\'s place kept', () => {
+  // 10 Dec 2026 (rule 7): with mates the header tile is the only invite on the screen, so the quiet
+  // invite that stood on the pitch with nothing left to play went, and the tile stays.
+  it('live, all played: no button on the pitch, the header tile is the invite', () => {
     const html = renderToStaticMarkup(h(LeagueTableView, { data: table(false), nextUp: [] }));
     expect(solids(html) + gos(html)).toBe(0);
-    expect(html).toMatch(/<button type="button" class="lg-qt"><span class="lg-bl"><svg[^>]*lucide-user-plus[^>]*>.*?<\/svg>Invite mates<\/span><\/button>/);
+    expect(html).not.toMatch(/class="lg-qt"|lg-keep|class="lg-pills"/);
+    expect(html).toContain('<div class="lg-pitch"><p class="lg-hd">');
     expect(html).toContain('<span class="lg-f">Today’s games played</span>');
-    // The tile is not drawn but its place is, so the name wraps as on every other state.
-    expect(html).toContain('<span class="lg-keep" aria-hidden="true"></span></div>');
-    expect(html).not.toContain('class="gh-tile" aria-label="Invite mates"');
+    expect(html).toContain('class="gh-tile" aria-haspopup="dialog" aria-label="Invite mates"');
   });
 
-  it('final: the winner on the pitch, sharing a pill, the wooden spoon as a line; the other labels are for the share', async () => {
+  // 10 Dec 2026: sharing a final you did not win moved from a pill to the ⋯ menu, first (rule 9; league-multi.test.js).
+  it('final: the winner on the pitch, the wooden spoon as a line; the other labels are for the share', async () => {
     const html = renderToStaticMarkup(h(LeagueTableView, { data: table(true), nextUp: [{ key: 'trail' }] }));
     expect(solids(html) + gos(html)).toBe(0); // seen on its own week, before Monday: no way on yet
     expect(html).toContain('<span class="lg-hd-l">Alex won the week</span>');
-    expect(html).toMatch(/class="lg-pl2"><svg[^>]*lucide-share[^>]*>.*?<\/svg>Share final table<\/button>/);
+    expect(html).not.toContain('class="lg-pl2"');
     expect(html).toContain('<p class="lg-cap">Wooden spoon: Lee</p>');
     expect(html).toContain('<p class="lg-cap">New week starts Monday</p>');
     expect(html).not.toMatch(/Bottled it|Didn(&#x27;|')t turn up|>Winner</);
@@ -530,25 +535,27 @@ describe('the open table keeps up (10 Nov 2026)', () => {
 // 2 Dec 2026: last week's final opens once, with a quiet way on to this week.
 describe('a finished week on the page', () => {
   const SRC = read('../../src/screens/LeagueScreen.jsx');
-  it('not won: "See this week" is the pitch card\'s solid button, its printed words its name; sharing is a pill', () => {
+  // 10 Dec 2026: the pills under the table went to the ⋯ menu (leagues-multi rules 9 and 12).
+  it('not won: "See this week" is the pitch card\'s solid button, its printed words its name; sharing is in the menu', () => {
     const html = renderToStaticMarkup(h(LeagueTableView, { data: table(true), nextUp: [], onThisWeek: () => {} }));
     expect(gos(html)).toBe(1);
     expect(html).toContain('<button type="button" class="lg-go"><span class="lg-bl">See this week</span></button>');
-    expect(html).toMatch(/class="lg-pl2"><svg[^>]*>.*?<\/svg>Share final table<\/button><button type="button" class="lg-pl2" aria-haspopup="dialog">How points work/);
+    expect(html).not.toContain('class="lg-pl2"');
     // "Last week" on last week's own page would be the week before it.
     expect(html).not.toContain('Last week: ');
     // Opened in the week after it: no "New week starts Monday".
     const past = table(true); past.meta = { ...past.meta, today: MON + 7 };
     expect(renderToStaticMarkup(h(LeagueTableView, { data: past, nextUp: [], onThisWeek: () => {} }))).not.toContain('New week starts Monday');
   });
-  it('won: sharing is the solid button and "See this week" a pill', () => {
+  it('won: sharing is the solid button and "See this week" is in the menu', () => {
     const won = table(true);
     won.rows = won.rows.map((r) => ({ ...r, is_me: r.name === 'Alex' }));
     const html = renderToStaticMarkup(h(LeagueTableView, { data: won, nextUp: [], onThisWeek: () => {} }));
     expect(html).toContain('<p class="lg-hd is-won"><span class="lg-hd-l">You won the week</span></p>');
     expect(html).toContain('<span class="lg-f">11 points ahead of Sam and Kim</span>');
     expect(html).toMatch(/<button type="button" class="lg-go"><span class="lg-bl"><svg[^>]*lucide-share[^>]*>.*?<\/svg>Share final table<\/span><\/button>/);
-    expect(html).toContain('<button type="button" class="lg-pl2">See this week</button><button type="button" class="lg-pl2" aria-haspopup="dialog">How points work</button>');
+    expect(html).not.toContain('class="lg-pl2"');
+    expect(SRC).toContain('seeWeek: card.action === "share" && !!onThisWeek');
   });
   it('an early Sunday final has no such button and no line about last week; a live week keeps it', () => {
     const fin = renderToStaticMarkup(h(LeagueTableView, { data: table(true), nextUp: [] }));

@@ -234,6 +234,8 @@ const StitchUp = React.lazy(() => import('./screens/StitchUp.jsx'));
 const Ballpark = React.lazy(() => import('./screens/Ballpark.jsx'));
 const LeagueCreateSheet = lazyNamed(() => import('./screens/LeagueScreen.jsx'), 'LeagueCreateSheet');
 const LeagueJoinSheet = lazyNamed(() => import('./screens/LeagueScreen.jsx'), 'LeagueJoinSheet');
+// Your leagues (10 Dec 2026): two or more leagues are one row on Home, and it opens this.
+const LeagueListScreen = lazyNamed(() => import('./screens/LeagueScreen.jsx'), 'LeagueListScreen');
 import { HomeScreen } from './screens/HomeScreen.jsx';
 import { BALLPARK_PREVIEW, BALLPARK_LIVE } from './lib/ballparkPreview.js';
 // Today's Ballpark from its save alone (no question bank): for the Today list
@@ -3244,11 +3246,20 @@ function AppInner() {
     return v;
   });
   const setLeagueSheet = useCallback((v) => { writeLeagueUiInline(v); setLeagueSheetRaw(v); }, []);
+  // A table opened from Your leagues goes back there; any other goes back Home (10 Dec 2026).
+  const leagueFromList = useRef(false);
   const openLeagueTable = useCallback((id) => {
     if (!id) return;
+    leagueFromList.current = false;
     setLeagueSheet(null);
     setLeagueId(id);
     setScreen("league");
+  }, [setLeagueSheet]);
+  const openLeagueList = useCallback(() => { setLeagueSheet(null); setScreen("leagues"); }, [setLeagueSheet]);
+  const openLeagueFromList = useCallback((id) => { openLeagueTable(id); leagueFromList.current = true; }, [openLeagueTable]);
+  const openLeagueCreateFromLeagues = useCallback(() => {
+    loopEvent("league-create-open", { from: "leagues" });
+    setLeagueSheet({ kind: "create", seed: "manual", vs: "", h2h: null });
   }, [setLeagueSheet]);
   // A join or a create announces the table (lib/leagues.js announceLeagueOpen),
   // possibly from a sheet that this remount replaced: honour it either way.
@@ -3751,6 +3762,14 @@ function AppInner() {
     try { return localStorage.getItem("biq_onboarded") === "1"; } catch { return true; }
   });
   const [tab, setTab] = useState("home");
+  // "Join a league" / "Join with a code or word" (leagues, 10 Dec 2026): the Multiplayer tab's
+  // "Got a code?" box, which takes a league's code or word, scrolled to and focused.
+  const openLeagueCode = useCallback(() => {
+    setLeagueSheet(null);
+    setScreen("home");
+    setTab("online");
+    setTimeout(() => { try { const f = document.querySelector(".online-hub .oh-field input"); f?.scrollIntoView({ block: "center" }); f?.focus(); } catch {} }, 120);
+  }, [setLeagueSheet]);
   // 4th usage counter: opening the Profile tab is the stats-appetite signal.
   useEffect(() => { if (tab === 'profile') bumpUsage('stats-view'); }, [tab]);
   // ── EACH TAB KEEPS ITS OWN SCROLL (Alex, 7 Nov 2026: "can we make tab
@@ -8086,7 +8105,7 @@ function AppInner() {
                 phone: "an old bug up top left"). `stitch` joined on 30 Nov 2026,
                 the same mistake a third time (Alex, on a picture of it). A test
                 now holds every screen to this list: wordmark-screens.test.js. */}
-            {!["settings", "home", "league", "online-stage1", "online-stage1-lobby", "club-quiz", "results", "local-setup", "local-results", "wordle", "trail", "top10", "top10lib", "draft", "mystery", "stadiums", "quiz-topics", "daily-review", "review", "blocked-users", "friend-profile", "ballpark", "stitch"].includes(screen) && (
+            {!["settings", "home", "league", "leagues", "online-stage1", "online-stage1-lobby", "club-quiz", "results", "local-setup", "local-results", "wordle", "trail", "top10", "top10lib", "draft", "mystery", "stadiums", "quiz-topics", "daily-review", "review", "blocked-users", "friend-profile", "ballpark", "stitch"].includes(screen) && (
               <button
                 className="logo"
                 onClick={handleHomeClick}
@@ -8475,6 +8494,7 @@ function AppInner() {
               onOpenNotifs={user ? openNotifs : undefined}
               firstSession={showFirstQuizTip}
               onOpenLeague={LEAGUES_ON ? openLeagueTable : undefined}
+              onOpenLeagues={LEAGUES_ON ? openLeagueList : undefined}
               onStartLeague={LEAGUES_ON ? openLeagueCreateFromHome : undefined}
             />
             </TabErrorBoundary>
@@ -8552,6 +8572,7 @@ function AppInner() {
               // an invite-link player can be in a league).
               hasSession={!!user}
               onOpenLeague={LEAGUES_ON ? openLeagueTable : undefined}
+              onOpenLeagues={LEAGUES_ON ? openLeagueList : undefined}
               onStartLeague={LEAGUES_ON ? openLeagueCreateFromOnline : undefined}
             />
             </TabErrorBoundary>
@@ -8920,12 +8941,24 @@ function AppInner() {
           <TabErrorBoundary name="league" onExit={goHome}><React.Suspense fallback={<ScreenLoading label="Loading the table" />}><LeagueScreen
             key={leagueId}
             leagueId={leagueId}
-            onBack={goHome}
+            onBack={() => { if (leagueFromList.current) setScreen("leagues"); else goHome(); }}
             nextUp={dailyDoneServices.nextUp}
             isAnon={!!isAnonUser}
             onSave={() => openAuthPrompt?.("save")}
             track={loopEvent}
             inviter={leagueDisplayName}
+            onSwitch={setLeagueId}
+            onStart={openLeagueCreateFromLeagues}
+            onJoinCode={openLeagueCode}
+            onLeft={(left) => { if (left > 0) setScreen("leagues"); else goHome(); }}
+          /></React.Suspense></TabErrorBoundary>
+        )}
+        {screen === "leagues" && LEAGUES_ON && (
+          <TabErrorBoundary name="leagues" onExit={goHome}><React.Suspense fallback={<ScreenLoading label="Loading" />}><LeagueListScreen
+            onBack={goHome}
+            onOpen={openLeagueFromList}
+            onStart={openLeagueCreateFromLeagues}
+            onJoinCode={openLeagueCode}
           /></React.Suspense></TabErrorBoundary>
         )}
         {screen === "top10lib" && (

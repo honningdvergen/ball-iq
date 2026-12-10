@@ -26,16 +26,13 @@
 .lg-links .lg-link{position:relative;display:inline-flex;align-items:center;}
 .lg-links .lg-link::after{content:"";position:absolute;top:-6px;right:0;bottom:-6px;left:0;}
 .lg-note{margin:0;text-align:center;font-size:12.5px;font-weight:700;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);}
-.lg-confirm{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;padding:16px 14px;border:1px solid var(--border);border-radius:16px;font-size:14px;line-height:1.4;color:var(--t1);-webkit-text-fill-color:var(--t1);}
-/* Two real buttons, a thumb wide: they were two grey words, 36 and 27 px
-   across (18 Nov 2026). Staying is first and plain; leaving is the red one. */
-.lg-confirm-links{display:flex;gap:10px;width:100%;}
-.lg-confirm-links .lg-pill{flex:1;min-height:46px;font-size:14.5px;}
-.lg-pill.is-danger{background:transparent;border-color:rgba(255,95,95,0.4);color:var(--red);-webkit-text-fill-color:var(--red);}
-.lg-save{display:flex;align-items:center;justify-content:space-between;gap:12px;}
-/* Save is the row's one action: 44 high, a thumb's height (3 Dec 2026, round 6). */
-.lg-save .lg-pill{min-height:44px;padding:0 18px;}
-.lg-pill{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 14px;border-radius:999px;border:1px solid var(--border2);background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;}
+/* The sheets' grey button (Copy, Stay), as wide and as tall as the solid one beside or under it. Leaving's
+   is the red outline (10 Dec 2026, the leave sheet; the in-page confirm with its two pills went). */
+.lg-grey{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:12px 18px;border-radius:999px;border:1px solid transparent;background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:15.5px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;box-sizing:border-box;}
+.lg-grey.is-danger{background:transparent;border-color:rgba(255,95,95,0.55);color:var(--red);-webkit-text-fill-color:var(--red);}
+.lg-grey:disabled{opacity:0.6;cursor:default;}
+.lg-two{display:flex;gap:12px;margin-top:6px;}
+.lg-two .lg-grey{flex:1;}
 
 /* Sheets. */
 /* touch-action:none on the scrim and the sheet: a drag on either pans nothing,
@@ -106,7 +103,6 @@
 .lg-screen.lg-pg{gap:0;padding-top:0;padding-left:0;padding-right:0;font-variant-numeric:normal;}
 /* The header: the shared GameHeader (wrapName), the name as the page's one h1, the invite tile on the right. */
 .lg-pg .lg-h1{display:inline;margin:0;font:inherit;letter-spacing:inherit;color:inherit;-webkit-text-fill-color:inherit;}
-.lg-pg .lg-keep{flex:none;width:44px;height:44px;align-self:flex-start;}
 /* A long league name (3 Dec 2026, round 7; Alex: "can we make the font smaller perhaps?"): a name that runs
    past one line at 20 takes the 16 step and wraps, never cut (fitPitchPage sets data-step). */
 .lg-pg .gh.is-wrap .gh-name[data-step]{font-size:16px;line-height:20px;}
@@ -137,9 +133,6 @@
 .lg-pg .lg-go:active{transform:scale(0.98);}
 .lg-pg .lg-bl{display:block;text-wrap:balance;position:relative;top:-0.5px;padding:6px 0;}
 .lg-pg .lg-bl svg{display:inline-block;vertical-align:-3px;margin-right:6px;}
-/* The quiet button on the pitch: the app's tinted pill (onlineHub.css), one flat colour so no stripe shows through. */
-.lg-pg .lg-pitch .lg-pills{margin-top:16px;justify-content:center;}
-.lg-pg .lg-qt{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:#16491A;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);font-family:inherit;font-size:13.5px;line-height:17px;font-weight:700;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
 /* The table card. Places start at the card's 16 padding, left-aligned, so "1", "=2" and "=12" share one clean
    left edge (3 Dec 2026, round 7; Alex: "start the numbers, the 1 and 2 a bit further to the left"; they were
    right-aligned 64 from the screen's edge). Names stay at 76, under the league's name.
@@ -189,17 +182,15 @@
 /* Under the table: grey lines, then pills, then "Leave league" on its own row, its letters 16 under the pills. */
 .lg-pg .lg-caps{margin-top:12px;display:flex;flex-direction:column;gap:4px;}
 .lg-pg .lg-cap{margin:0;font-size:13.5px;line-height:17px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);text-wrap:balance;}
-.lg-pg .lg-ft{margin-top:24px;display:flex;flex-direction:column;align-items:flex-start;}
 .lg-pg .lg-pills{display:flex;flex-wrap:wrap;gap:8px;max-width:100%;}
 .lg-pg .lg-pl2{display:inline-flex;align-items:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:var(--s1);color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:13.5px;line-height:17px;font-weight:600;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
 .lg-pg .lg-pl2 svg{flex:none;margin-right:6px;}
 .lg-pg .lg-pl2:disabled,.lg-pg .lg-pl2.is-busy{opacity:0.6;cursor:default;}
-.lg-pg .lg-lv{margin-top:2px;min-height:44px;display:flex;align-items:center;padding:0;border:0;background:none;font-family:inherit;font-size:13.5px;line-height:17px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
-.lg-pg .lg-ft .lg-note{margin-top:12px;align-self:stretch;}
-.lg-pg .lg-ft .lg-confirm{margin-top:16px;align-self:stretch;}
-/* A league of one: no pills; "Leave league" straight under the rules card, with the page's 32 under it. */
-.lg-pg .lg-ft.is-solo{margin-top:0;}
+.lg-pg > .lg-note{margin-top:12px;}
 .lg-pg .lg-foot2{margin-top:16px;display:flex;flex-direction:column;gap:8px;}
+/* A guest's line (rule 13): grey, then "Save them" in green as a text link, 44 to the thumb. */
+.lg-pg .lg-tl{position:relative;display:inline;padding:0;border:0;background:none;font:inherit;font-weight:700;color:var(--grn-soft);-webkit-text-fill-color:var(--grn-soft);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+.lg-pg .lg-tl::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:44px;margin-top:-22px;}
 /* Cannot load, and loading: the page's own shapes. */
 .lg-pg .lg-miss{margin:16px 0 0;font-size:16px;line-height:20px;font-weight:500;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 .lg-pg > .lg-pills{margin-top:16px;}
@@ -216,13 +207,7 @@
 /* PART B (2 Dec 2026, build 208; drawn in ball-iq-audit 2026-12-01/league/compose2/rules-table12, values from
    drawG.table13.mjs). Alex turned down two-line rows ("everything with different spacing too"): every game row is
    ONE line and 56 high. */
-/* A league of one: the solid invite, and under it, 12 apart, the quiet Play; both as wide as the wider, centred. */
-.lg-pg .lg-act2{margin-top:16px;display:inline-grid;grid-template-columns:minmax(0,auto);row-gap:12px;justify-items:stretch;max-width:100%;}
-.lg-pg .lg-act2 .lg-go{margin-top:0;}
-/* Where the table would be: how points work in one card, its lines running to the card's edges (--bl). */
-.lg-pg .lg-rc{--bl:16px;margin-top:24px;padding:16px 16px 18px;background:var(--s1);border-radius:20px;display:flex;flex-direction:column;font-variant-numeric:normal;}
-.lg-pg .lg-rc-t{margin:0;font-size:16px;line-height:20px;font-weight:800;letter-spacing:-0.01em;color:var(--t1);-webkit-text-fill-color:var(--t1);}
-.lg-pg .lg-rc .lg-intro{margin-top:8px;}
+/* Since 10 Dec 2026 a league of one has its table and the rules are behind the ⋯ menu only, in this sheet. */
 .lg-pg .lg-intro{margin:0;font-size:13.5px;line-height:18px;font-weight:500;color:var(--t1);-webkit-text-fill-color:var(--t1);}
 /* The scoring table: a label row 34 high, five game rows 56 high (12, a 32 tile, 12), a hairline edge to edge
    over and under the labels, between the rows and closing the table. */
@@ -274,3 +259,63 @@
 .lg-pg .lg-rs-k{position:relative;margin:16px calc(-1 * var(--bl)) 0;padding:12px var(--bl) 0;font-size:12px;line-height:15px;font-weight:700;letter-spacing:0.02em;color:var(--t2);-webkit-text-fill-color:var(--t2);}
 .lg-pg .lg-rs-k::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:rgba(255,255,255,0.07);}
 .lg-pg .lg-rs-k + .lg-rn{margin-top:8px;}
+
+/* SEVERAL LEAGUES (10 Dec 2026; drawn in docs/impeccable-groundwork/leagues-multi, commit 08bc8e5df; Alex: "yeah
+   we will build these fixes"). The Home row's count, the header's switcher and ⋯ menu, the alone row, the league
+   rows of Your leagues and the switcher, Start and Join, the invite and leave sheets. */
+/* "Your leagues 2": the count in Home's grey number style (app.css .t7s-no). */
+.lg-home-n{font-size:12px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
+/* The header's two tiles, 8 apart as drawn (the header's own gap is 12). */
+.lg-pg .gh > .gh-tile + .lg-mw{margin-left:-4px;}
+/* The name with two or more leagues is the switcher's button: the name, then a grey chevron. FitName steps it
+   20, 18, 16, 15, then wraps by words at 15 (rule 8). */
+.lg-pg .lg-sw{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-height:24px;padding:0;border:0;background:none;font:inherit;letter-spacing:inherit;color:inherit;-webkit-text-fill-color:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+.lg-pg .lg-sw-n{flex:0 1 auto;min-width:0;}
+.lg-pg .lg-sw-c{flex:none;color:var(--t2);}
+.lg-pg .gh.is-wrap .gh-name:has(.lg-sw){overflow:visible;}
+/* The ⋯ menu: a card under the tile, its right edge on the tile's, 4 below it. */
+.lg-pg .lg-mw{position:relative;flex:none;align-self:flex-start;}
+.lg-pg .lg-mscrim{position:fixed;inset:0;z-index:40;}
+.lg-pg .lg-menu{position:absolute;z-index:41;top:48px;right:0;min-width:220px;max-width:calc(100vw - 32px);padding:4px 0;background:var(--s2);border:1px solid var(--border);border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,0.55);display:flex;flex-direction:column;}
+.lg-pg .lg-mi{display:flex;align-items:center;gap:12px;min-height:48px;padding:0 16px;border:0;background:none;font-family:inherit;font-size:14.5px;line-height:18px;font-weight:600;color:var(--t1);-webkit-text-fill-color:var(--t1);text-align:left;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+.lg-pg .lg-mi svg{flex:none;color:var(--t2);}
+.lg-pg .lg-mi.is-danger{margin-top:4px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.07);color:var(--red);-webkit-text-fill-color:var(--red);}
+.lg-pg .lg-mi.is-danger svg{color:var(--red);}
+/* Alone (rule 11): you on row 1, then the quiet "Invite a mate" row, in the table's card but not one of its rows. */
+.lg-pg .lg-tb.has-inv{border-radius:20px 20px 0 0;}
+.lg-pg .lg-inv{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:0 16px;border:0;border-radius:0 0 20px 20px;background:var(--s1);box-shadow:inset 0 1px 0 rgba(255,255,255,0.07);font-family:inherit;font-size:16px;line-height:20px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
+/* League rows (Your leagues, the switcher; rule 19): 72 high, the name, the line, the league's own dots under it. */
+.lg-pg .lg-lcard{display:flex;flex-direction:column;background:var(--s1);border-radius:20px;overflow:hidden;}
+.lg-pg .lg-lr{position:relative;display:flex;align-items:center;gap:12px;width:100%;min-height:72px;padding:12px 16px;border:0;background:none;font-family:inherit;text-align:left;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;box-sizing:border-box;}
+.lg-pg .lg-lr + .lg-lr::before{content:"";position:absolute;left:16px;right:16px;top:0;height:1px;background:rgba(255,255,255,0.07);}
+.lg-pg .lg-lr-b{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;}
+.lg-pg .lg-lr-n{font-size:14px;line-height:18px;font-weight:800;letter-spacing:-0.2px;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
+.lg-pg .lg-lr-l{font-size:12.5px;line-height:16px;font-weight:500;color:var(--t2);-webkit-text-fill-color:var(--t2);overflow-wrap:anywhere;}
+.lg-pg .lg-lr-l.is-fin{font-weight:700;color:var(--gold);-webkit-text-fill-color:var(--gold);}
+.lg-pg .lg-lr .lg-dots{margin-top:5px;gap:3px;}
+.lg-pg .lg-lr .lg-dots i{width:6px;height:6px;}
+.lg-pg .lg-lr-c{flex:none;color:#5E6270;}
+/* The league on screen, in the switcher: its name in green, a tick for the chevron. */
+.lg-pg .lg-lr.is-cur .lg-lr-n,.lg-pg .lg-lr.is-cur .lg-lr-c{color:var(--accent);-webkit-text-fill-color:var(--accent);}
+/* Start and Join (rules 20 and 21): 64 high, a green tile; at ten leagues greyed, no chevron, 80 high. */
+.lg-pg .lg-act{min-height:64px;}
+.lg-pg .lg-act-ic{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--accent-dim);color:var(--accent);}
+.lg-pg .lg-act.is-off{min-height:80px;cursor:default;}
+.lg-pg .lg-act.is-off .lg-act-ic{background:rgba(255,255,255,0.05);color:var(--t3);}
+.lg-pg .lg-act.is-off .lg-lr-n{color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.lg-pg .lg-act.is-off .lg-lr-l{color:var(--t3);-webkit-text-fill-color:var(--t3);}
+/* Your leagues: the header, one card of leagues, then Start and Join; 16 between. Nothing loud (rule 22). */
+.lg-pg.lg-list{gap:16px;}
+.lg-pg.lg-list .lg-hl{margin:3px 0 0;}
+/* The switcher: its title on the left, the leagues and the actions in cards. */
+.lg-pg .lg-sheet.is-list{gap:16px;}
+.lg-pg .lg-st-l{text-align:left;}
+/* The invite sheet (rules 14 to 16): the code or the word big, the line, Copy, then the solid Share link. */
+.lg-pg .lg-sheet.is-invite{gap:14px;padding-top:26px;}
+.lg-pg .lg-iv{margin:10px 0 6px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;}
+.lg-pg .lg-iv-k{margin:0;font-size:13px;line-height:16px;font-weight:700;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.lg-pg .lg-iv-big{margin:4px 0 0;max-width:100%;font-size:34px;line-height:40px;font-weight:900;letter-spacing:0.16em;color:var(--t1);-webkit-text-fill-color:var(--t1);font-variant-numeric:tabular-nums;}
+.lg-pg .lg-iv-big.is-word{letter-spacing:0.02em;}
+.lg-pg .lg-iv-code{margin:2px 0 0;font-size:13px;line-height:16px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);}
+.lg-pg .lg-iv-code b{font-weight:800;letter-spacing:0.14em;color:var(--t1);-webkit-text-fill-color:var(--t1);font-variant-numeric:tabular-nums;}
+.lg-pg .lg-sheet.is-invite .lg-sub{margin-bottom:8px;}
