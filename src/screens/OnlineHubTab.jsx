@@ -10,6 +10,7 @@ import { rowLine } from "../lib/rowLine.jsx";
 import { FitName } from "../components/FitName.jsx";
 import { readMpHistory } from "../App.jsx";
 import { codeRoute, cleanBoxCode, codeFromPaste } from "../lib/codeRoute.js";
+import { useKeyboardAwareInput } from "../lib/useKeyboardAwareInput.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useT } from "../i18n/index.js";
 import "./onlineHub.css";
@@ -69,6 +70,12 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
   const [joining, setJoining] = React.useState(false);
   const [joinError, setJoinError] = React.useState("");
   const [joinFocus, setJoinFocus] = React.useState(false);
+  // The keyboard covered "Got a code?" on iPhone (seen in the simulator, 10 Dec 2026): for a guest
+  // the box is the last thing on the tab, and with Keyboard resize "none" the page is never told.
+  // The shared hook gives the keyboard's real height: a spacer that tall lets the page scroll, and
+  // keepInputVisible brings the box up above the keyboard when it opens.
+  const { inputRef: joinRef, kbInset, keepInputVisible } = useKeyboardAwareInput();
+  React.useEffect(keepInputVisible, [kbInset, joinFocus, keepInputVisible]);
   const submitJoin = async () => {
     if (joining) return;
     setJoining(true); setJoinError("");
@@ -165,6 +172,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
               was 14.5 and only grew to 17 once you typed — by which point the
               zoom had already fired. Never drop a focusable field below 16. */}
           <input
+            ref={joinRef}
             type="text"
             className={joinCode ? "is-code" : undefined}
             value={joinCode}
@@ -390,6 +398,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
       {needsAccount && joinBlock}
       </div>{/* /.online-col-b */}
       </div>{/* /.online-cols */}
+      {joinFocus && kbInset > 0 && <div className="oh-kb-space" aria-hidden="true" style={{ height: kbInset }} />}
     </div>
   );
 }
