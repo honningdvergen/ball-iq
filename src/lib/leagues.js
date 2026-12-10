@@ -43,7 +43,13 @@ const cleanLabel = (s, max) => String(s || '').replace(/\./g, ' ').replace(/[^\p
 // apostrophe is dropped, so "Mates' league" is Mates-league, not
 // Mates'%20league (a chat app can also end a link at the apostrophe). The
 // label is only the preview; the real name comes from the server.
-const enc = (s) => encodeURIComponent(String(s).replace(/'/g, '').replace(/ /g, '-')).replace(/\./g, '%2E');
+// A hyphen in the name travels as an underscore (10 Dec 2026): it used to
+// travel as itself and came back as a space, so "Five-a-Side" opened as
+// "Five a Side". Not a percent code: the app decodes the token once before it
+// is parsed (App.jsx), so %2D would arrive as "-". Not "~": a build from
+// before this change strips it ("FiveaSide"), where "_" still reads
+// "Five_a_Side". A real underscore travels as a space.
+const enc = (s) => encodeURIComponent(String(s).replace(/'/g, '').replace(/_/g, ' ').replace(/-/g, '_').replace(/ /g, '-')).replace(/\./g, '%2E');
 
 /** "K7QM2XPA.The-Lads.Alex"; the inviter is optional. Null for a bad code. */
 export function leagueInviteToken(code, name = '', inviter = '') {
@@ -64,7 +70,7 @@ export function parseLeagueInviteToken(token) {
   const raw = String(token || '').trim();
   const m = /^([23456789ABCDEFGHJKMNPQRSTUVWXYZ]{8})(?:\.([^.]*))?(?:\.([^.]*))?$/i.exec(raw);
   if (!m) return null;
-  const dec = (s) => { let v; try { v = decodeURIComponent(s || ''); } catch { v = s || ''; } return v.replace(/-/g, ' '); };
+  const dec = (s) => { let v; try { v = decodeURIComponent(s || ''); } catch { v = s || ''; } return v.replace(/-/g, ' ').replace(/_/g, '-'); };
   return { code: m[1].toUpperCase(), name: cleanLabel(dec(m[2]), 32), inviter: cleanLabel(dec(m[3]), 22) };
 }
 
