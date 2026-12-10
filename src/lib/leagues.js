@@ -193,6 +193,63 @@ export function homeCardLine(l) {
   return t('lg.pts', { count: pts, place, n: pts });
 }
 
+// ── SEVERAL LEAGUES (10 Dec 2026; drawn in docs/impeccable-groundwork/leagues-multi,
+// commit 08bc8e5df, Alex: "yeah we will build these fixes") ──
+/** The most leagues a player can be in: join_league and create_league answer `too_many` past it. */
+export const LEAGUE_CAP = 10;
+/** A league with nobody else in it, and not on a final: "Only you so far". */
+export const isSoloLeague = (l) => !!l && l.members === 1 && !l.is_final;
+/** Your leagues in the list's order: the server's (latest activity first), leagues of one last. */
+export const leaguesInOrder = (list) => [...(list || []).filter((l) => !isSoloLeague(l)), ...(list || []).filter(isSoloLeague)];
+/** A league's unseen final, as the Home card reads it. */
+export const finalUnseen = (l) => !!l?.last_final_unseen && !seenFinal(l.id, l.week_start - 7);
+/** A league's place has something behind it: a rank, and points on the table. */
+const ranked = (l) => !!l?.my_rank && !((l.my_points || 0) === 0 && !l.leader_points);
+/**
+ * The one line of the Home and Multiplayer row with two or more leagues (rule 4): an unseen final
+ * table first ("Final table is in: Family"), then your best place ("1st in Work lads", a tie on
+ * place going to the league with the latest activity, the list's own order), else "Only you so
+ * far". A league with mates where nobody has scored yet has no place to show: then the line is
+ * the one league's own, "Points from today, Monday to Sunday".
+ */
+export function leaguesRowLine(list) {
+  const all = list || [];
+  const fin = all.find(finalUnseen);
+  if (fin) return t('lg.finalInName', { name: fin.name });
+  const best = all.filter((l) => !isSoloLeague(l) && ranked(l)).sort((a, b) => a.my_rank - b.my_rank)[0];
+  if (best) return t('lg.placeIn', { place: `${best.my_tied ? '=' : ''}${ordinalText(best.my_rank, ordinal)}`, name: best.name });
+  return all.some((l) => !isSoloLeague(l)) ? t('lg.pointsFrom') : t('lg.soloLine');
+}
+/**
+ * The week's seven dots for one league: { on: [7 booleans], today } (today: the dot to ring, or -1).
+ * Each league counts from the day you joined it (`my_days`, the server's); a day before that is unlit.
+ */
+export function leagueDots(l, now = new Date()) {
+  const on = Array.from({ length: 7 }, (_, i) => l?.my_days?.[i] != null);
+  const at = leagueDays(l?.today ?? 0, now).mine - (l?.week_start ?? 0);
+  return { on, today: l?.is_final || at < 0 || at > 6 ? -1 : at };
+}
+/**
+ * The Home row's dots with two or more leagues (rule 5): a day is lit if it counts in ANY of your
+ * leagues. Leagues keep their creator's time zone, so one league's Monday can be another's Sunday:
+ * each lit day is placed on the calendar (its league's week_start + i) and read back on the
+ * phone's own week, never OR-ed by position.
+ */
+export function unionDots(list, now = new Date()) {
+  const phone = dayIndexForDate(now);
+  const week = leagueWeekStart(phone);
+  const lit = new Set();
+  for (const l of list || []) {
+    if (!Number.isInteger(l?.week_start)) continue;
+    (l.my_days || []).forEach((v, i) => { if (v != null) lit.add(l.week_start + i); });
+  }
+  return { on: Array.from({ length: 7 }, (_, i) => lit.has(week + i)), today: phone - week };
+}
+/** Where leaving a league lands (rules 26 and 28): Your leagues while any is left, else Home. */
+export const landAfterLeave = (left) => ((left || 0) > 0 ? 'leagues' : 'home');
+/** The word a league is typed as, when the server sends one (v4_6 words; get_league_table does not, yet). */
+export const leagueWordOf = (meta) => (typeof meta?.word === 'string' && /^[A-Z0-9]{3,16}$/.test(meta.word) ? meta.word : null);
+
 // English, for the share card image (English by design); labelText is the player's language.
 export const LABEL_COPY = { crown: 'Winner', spoon: 'Wooden spoon', bottled: 'Bottled it', ghost: "Didn't turn up" };
 export const labelText = (label) => (LABEL_COPY[label] ? t(`lg.lab.${label}`) : undefined);
