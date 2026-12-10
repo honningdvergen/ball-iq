@@ -83,9 +83,9 @@ The header tile and the alone row both open it.
     - "Start a league", with "Weekly · Monday to Sunday" under it;
     - "Join a league", with "With a code or word" under it.
 
-    Both are 64 high. The one-line label "Join with a code or word" is cut at 320 in a row, so the row splits it into a title and a line. In the menu it fits as one line.
-21. **At ten leagues, Start and Join stay**, greyed and without chevrons, both 80 high:
-    - Start reads "You're in 10 leagues, the most allowed".
+    Both are 72 high, the same as the league rows above them, so every row on the screen is one height. The one-line label "Join with a code or word" is cut at 320 in a row, so the row splits it into a title and a line. In the menu it fits as one line.
+21. **At ten leagues, Start and Join stay**, greyed and without chevrons, still 72 high, so no row grows at ten:
+    - Start reads "10 leagues is the most allowed". The brief's wording, "You're in 10 leagues, the most allowed", is 230px wide and the line has 204px at 320, so it wrapped and made the row taller. The shorter line is 183px and fits on one line at both widths.
     - Join reads "Leave one to join another".
     - The server's `lg.err.too_many` stays as a backstop.
 22. **Nothing on this screen is loud.**
@@ -115,7 +115,7 @@ The header tile and the alone row both open it.
 - "Your leagues", "{n} leagues", "1 league"
 - "{place} in {name}"
 - "Join with a code or word" (menu), "Join a league" and "With a code or word" (rows)
-- "You're in 10 leagues, the most allowed", "Leave one to join another"
+- "10 leagues is the most allowed", "Leave one to join another"
 - "Invite to {name}", "Your league's word", "Your league's code", "Code {code}"
 - "Mates type it in Got a code? on Multiplayer."
 - "Copy word", "Copy code", "Share link"
