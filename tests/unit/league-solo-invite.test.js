@@ -27,11 +27,15 @@ describe('the Home card for a league of one', () => {
     expect(CARD).toContain('if (!url || sharing.current) return;');
     // 25 Nov 2026: the Multiplayer tab carries the same row, so the count names where the card
     // stands. Home passes nothing and still counts as "home".
-    expect(CARD).toContain('export default function LeagueHomeCard({ onOpen, onStart, wait = null, from = "home" }) {');
+    // 10 Dec 2026: onOpenAll, Your leagues for two or more (league-multi.test.js).
+    expect(CARD).toContain('export default function LeagueHomeCard({ onOpen, onOpenAll, onStart, wait = null, from = "home" }) {');
     expect(CARD).toContain('loopEvent("league-invite-share", { via, from });');
   });
+  // 10 Dec 2026 (leagues-multi rule 3): two or more leagues are one "Your leagues" row, so a league
+  // of one can no longer stand in for the others; the one-league row draws the only league there is.
   it('a league with mates is never hidden behind a new league of one', () => {
-    expect(CARD).toContain('const l = list.find((x) => !solo(x)) ?? list[0];');
+    expect(CARD).toContain('if (list.length > 1) {');
+    expect(CARD.indexOf('if (list.length > 1) {')).toBeLessThan(CARD.indexOf('const l = list[0];'));
   });
   it('a cancelled share sheet is not a copy: nothing is claimed', () => {
     expect(CARD).toMatch(/if \(e && \(e\.name === "AbortError" \|\| \/cancel\/i\.test\(e\.message \|\| ""\)\)\) return null;/);

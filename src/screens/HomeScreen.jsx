@@ -123,6 +123,7 @@ function HomeScreenImpl({
   // Mates' leagues: the App passes this on the web only (never in a native
   // shell, phase 1), so its absence hides the card everywhere else.
   onOpenLeague,
+  onOpenLeagues,
   onStartLeague,
 }) {
   const { user, profile: authProfile } = useAuth();
@@ -584,7 +585,7 @@ function HomeScreenImpl({
       <div className="home-section-title">{t("home.mates")}</div>
       {/* The league: the card for a member, the way in for everyone else. */}
       {leagueCardOn ? (
-        <React.Suspense fallback={leagueWait}><LeagueHomeCard onOpen={onOpenLeague} onStart={onStartLeague} wait={leagueWait} /></React.Suspense>
+        <React.Suspense fallback={leagueWait}><LeagueHomeCard onOpen={onOpenLeague} onOpenAll={onOpenLeagues} onStart={onStartLeague} wait={leagueWait} /></React.Suspense>
       ) : onStartLeague ? (
         // In no league: the way in (LeagueStartRow says why it is here).
         <LeagueStartRow onStart={onStartLeague} />

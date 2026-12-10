@@ -60,7 +60,7 @@ const LeagueHomeCard = React.lazy(() => import("../components/LeagueHomeCard.jsx
 //   5. "More ways to play": the mates' league (Home's row; new on this tab,
 //      in both drawings) and local pass and play, which ends in an arrow where
 //      it had a grey Play.
-export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoinLeague, displayName, avatarUrl, avatarId, onChallenge, onOpenFriend, needsAccount, userId, showSettings, onOpenSettings, onOpenNotifs, notifCount = 0, hasSession = false, onOpenLeague, onStartLeague }) {
+export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoinLeague, displayName, avatarUrl, avatarId, onChallenge, onOpenFriend, needsAccount, userId, showSettings, onOpenSettings, onOpenNotifs, notifCount = 0, hasSession = false, onOpenLeague, onOpenLeagues, onStartLeague }) {
   // The words are t() since i18n step 7 (the oh.* keys; the title is tab.online).
   const t = useT();
   // Inline join-with-code — the code row lives ON the tab (no intermediate
@@ -365,7 +365,7 @@ export function OnlineHubTab({ startMode, setOnlineAutoCreate, onJoinCode, onJoi
       <div className="home-section-title">{t("oh.more")}</div>
       <div className="oh-list">
         {leagueCardOn ? (
-          <React.Suspense fallback={leagueWait}><LeagueHomeCard onOpen={onOpenLeague} onStart={onStartLeague} wait={leagueWait} from="multiplayer" /></React.Suspense>
+          <React.Suspense fallback={leagueWait}><LeagueHomeCard onOpen={onOpenLeague} onOpenAll={onOpenLeagues} onStart={onStartLeague} wait={leagueWait} from="multiplayer" /></React.Suspense>
         ) : onStartLeague ? (
           <LeagueStartRow onStart={onStartLeague} />
         ) : null}

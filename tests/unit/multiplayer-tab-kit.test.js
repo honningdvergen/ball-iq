@@ -96,7 +96,8 @@ describe('the tab does what it did', () => {
   });
 
   it('the league row is Home\'s, counted under its own name', () => {
-    expect(HUB).toContain('<LeagueHomeCard onOpen={onOpenLeague} onStart={onStartLeague} wait={leagueWait} from="multiplayer" />');
+    // 10 Dec 2026: with two or more leagues the row opens Your leagues (onOpenAll; league-multi.test.js).
+    expect(HUB).toContain('<LeagueHomeCard onOpen={onOpenLeague} onOpenAll={onOpenLeagues} onStart={onStartLeague} wait={leagueWait} from="multiplayer" />');
     expect(APP).toContain('loopEvent("league-create-open", { from: "multiplayer" });');
     expect(APP).toContain('loopEvent("league-create-open", { from: "home" });');
   });

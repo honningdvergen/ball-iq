@@ -1409,7 +1409,6 @@ export default registerEnglish({
   'lg.err.offline': 'Couldn\'t reach Ball IQ. Check your connection and try again.',
   'lg.err.unavailable': 'Leagues aren\'t open yet. Try again soon.',
   'lg.missing': 'This table isn’t available right now.',
-  'lg.copied': 'Invite link copied',
   'lg.copiedShort': 'Copied',
   'lg.leaveFail': 'Couldn\'t leave just now',
   'lg.shareFinal': 'Share final table',
@@ -1420,13 +1419,10 @@ export default registerEnglish({
   'lg.copyLink': 'Copy invite link',
   'lg.how': 'How points work',
   'lg.leave': 'Leave league',
-  'lg.leaveQ': 'Leave this league?',
-  'lg.leaveBody': 'Leave {name}? Your points stay on this week’s table.',
   'lg.leaveYes': 'Leave',
   'lg.stay': 'Stay',
   'lg.lastWon': 'Last week: {names} won on {n}',
   'lg.lastShared': 'Last week: {names} shared it on {n}',
-  'lg.phoneOnly': 'Your points live on this phone',
   'lg.save': 'Save',
   'lg.appSoon': 'Playing in the app? League points arrive in the next update.',
   'lg.inviteTitle': 'Invite your mates',
@@ -1456,8 +1452,6 @@ export default registerEnglish({
   'lg.yourName': 'Your name in the table',
   'lg.joining': 'Joining…',
   'lg.join': 'Join league',
-  'lg.more_one': '+{n} more league',
-  'lg.more_other': '+{n} more leagues',
   // The Multiplayer tab (screens/OnlineHubTab.jsx); its title is tab.online.
   // Reworded on 25 Nov 2026 with the tab's rebuild, as drawn and approved: oh.rival,
   // oh.noMatches, oh.pitch, oh.pitchSub, oh.codePh and oh.localSub; oh.codeHead and oh.more
@@ -2613,4 +2607,41 @@ export default registerEnglish({
   // A word typed in "Got a code?" that no league has (v4_6, 9 Dec 2026): the box takes a league's code or its
   // word, so the line names both. Printed under the code box (OnlineHubTab.jsx) and in the join sheet (LeagueScreen.jsx).
   'lg.err.no_word': 'Nothing has that code or word. Check it and try again.',
+  // SEVERAL LEAGUES (10 Dec 2026; drawn in docs/impeccable-groundwork/leagues-multi, Alex: "yeah we will build
+  // these fixes"). The Home and Multiplayer row with two or more leagues (LeagueHomeCard.jsx), Your leagues and
+  // the switcher (LeagueScreen.jsx). {place} is "1st" or "=2nd".
+  'lg.yourLeagues': 'Your leagues',
+  'lg.nLeagues_one': '{n} league',
+  'lg.nLeagues_other': '{n} leagues',
+  'lg.placeIn': '{place} in {name}',
+  'lg.finalInName': 'Final table is in: {name}',
+  // Start and Join: a title and a line in a row (Your leagues, the switcher), one line in the ⋯ menu. At ten
+  // leagues ({n}, the most allowed) both stay, greyed, each saying why.
+  'lg.joinMenu': 'Join with a code or word',
+  'lg.joinRow': 'Join a league',
+  'lg.joinRowSub': 'With a code or word',
+  'lg.capStart': 'You’re in {n} leagues, the most allowed',
+  'lg.capJoin': 'Leave one to join another',
+  // The invite sheet (LeagueScreen.jsx InviteSheet): the league's word big with its code under it, or the code.
+  'lg.inviteTo': 'Invite to {name}',
+  'lg.wordK': 'Your league’s word',
+  'lg.codeK': 'Your league’s code',
+  'lg.codeLine': 'Code {code}',
+  'lg.typeIt': 'Mates type it in Got a code? on Multiplayer.',
+  'lg.copyWord': 'Copy word',
+  'lg.copyCode': 'Copy code',
+  'lg.shareLink': 'Share link',
+  // Toasts: after joining (the table opens under it) and after leaving.
+  'lg.youreIn': 'You’re in {name}',
+  'lg.youLeft': 'You left {name}',
+  // A guest's line under the table: the words, then "Save them" as a green text link.
+  'lg.phoneLine': 'Your points live on this phone.',
+  'lg.saveThem': 'Save them',
+  // Read by screen readers: the ⋯ tile, and the league's name when it opens the switcher.
+  'lg.options': 'League options',
+  'lg.switchAria': '{name}, switch league',
+  // Leaving asks in a bottom sheet. The line is HQ's correction of the drawing (10 Dec 2026): a member who
+  // leaves comes off this week's table, and rejoining with the code brings the row back.
+  'lg.leaveTitle': 'Leave {name}?',
+  'lg.leaveLine': 'You’ll come off this week’s table. Rejoin any time with the code.',
 });
