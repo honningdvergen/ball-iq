@@ -80,7 +80,21 @@ describe('the order, where leaving lands, and the word', () => {
     expect(lib.landAfterLeave(1)).toBe('leagues');
     expect(lib.landAfterLeave(0)).toBe('home');
     const APP = read('src/App.jsx');
-    expect(APP).toContain('onLeft={(left) => { if (left > 0) setScreen("leagues"); else goHome(); }}');
+    expect(APP).toContain('onLeft={(left) => { if (left > 0) setScreen("leagues"); else leaveLeagueList(); }}');
+  });
+  it('back goes where it came from: Your leagues, or the tab it was opened from; Android\'s back button the same (10 Dec 2026)', () => {
+    const APP = read('src/App.jsx');
+    // The last tab shown with the tabs on screen is noted, and given back on the way out.
+    expect(APP).toContain('useEffect(() => { if (screen === "home") leagueTab.current = tab; }, [screen, tab]);');
+    expect(APP).toContain('const leaveLeagueList = () => { const tb = leagueTab.current; goHome(); if (tb && tb !== "home") setTab(tb); };');
+    expect(APP).toContain('const leaveLeagueTable = () => { if (leagueFromList.current) { setScreen("leagues"); return; } leaveLeagueList(); };');
+    // The on-screen arrows and Android's back button use the same two.
+    expect(APP).toContain('onBack={leaveLeagueTable}');
+    expect(APP).toContain('onBack={leaveLeagueList}');
+    expect(APP).toContain('if (screen === "league") { leaveLeagueTable(); return; }');
+    expect(APP).toContain('if (screen === "leagues") { leaveLeagueList(); return; }');
+    // Before the catch-all that sends every other screen Home.
+    expect(APP.indexOf('if (screen === "leagues") { leaveLeagueList(); return; }')).toBeLessThan(APP.indexOf('if (screen !== "home") { goHome(); return; }'));
   });
   it("a league's word only when the server sends one in its own shape", () => {
     expect(lib.leagueWordOf({ word: 'SUNDAYLADS' })).toBe('SUNDAYLADS');

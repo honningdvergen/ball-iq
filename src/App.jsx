@@ -3248,6 +3248,9 @@ function AppInner() {
   const setLeagueSheet = useCallback((v) => { writeLeagueUiInline(v); setLeagueSheetRaw(v); }, []);
   // A table opened from Your leagues goes back there; any other goes back Home (10 Dec 2026).
   const leagueFromList = useRef(false);
+  // The tab a league or Your leagues was opened from (10 Dec 2026): back returns to it, so
+  // Multiplayer's row goes back to Multiplayer, not Home. Kept with the tab, below.
+  const leagueTab = useRef("home");
   const openLeagueTable = useCallback((id) => {
     if (!id) return;
     leagueFromList.current = false;
@@ -3762,6 +3765,8 @@ function AppInner() {
     try { return localStorage.getItem("biq_onboarded") === "1"; } catch { return true; }
   });
   const [tab, setTab] = useState("home");
+  // The last tab shown with the tabs on screen: where a league or Your leagues goes back to.
+  useEffect(() => { if (screen === "home") leagueTab.current = tab; }, [screen, tab]);
   // "Join a league" / "Join with a code or word" (leagues, 10 Dec 2026): the Multiplayer tab's
   // "Got a code?" box, which takes a league's code or word, scrolled to and focused.
   const openLeagueCode = useCallback(() => {
@@ -7550,6 +7555,11 @@ function AppInner() {
     setActiveLeague(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [screen]);
+  // Your leagues' back arrow, and Android's back button on it: the tab it was opened from.
+  const leaveLeagueList = () => { const tb = leagueTab.current; goHome(); if (tb && tb !== "home") setTab(tb); };
+  // A league table's back arrow, and Android's back button on it: Your leagues when it was opened
+  // from there, else the tab it was opened from (10 Dec 2026; Android's went Home either way).
+  const leaveLeagueTable = () => { if (leagueFromList.current) { setScreen("leagues"); return; } leaveLeagueList(); };
   // The all-clubs screen's back arrow, and Android's back button on it.
   const leaveClubList = () => {
     if (!clubListFromQuiz.current) { goHome(); return; }
@@ -7865,6 +7875,8 @@ function AppInner() {
       if (screen === "friend-profile") { closeFriendProfile(); return; }
       if (screen === "club-quiz") { leaveClubList(); return; }
       if (screen === "top10lib") { leaveTop10Lib(); return; }
+      if (screen === "league") { leaveLeagueTable(); return; }
+      if (screen === "leagues") { leaveLeagueList(); return; }
       if (screen === "online-stage1") { clearPendingJoin(); setOnlineAutoCreate(false); setPendingInviteFriendId(null); goHome(); setTab("online"); return; }
       if (screen !== "home") { goHome(); return; }
       if (tab !== "home") { setTab("home"); return; }
@@ -8941,7 +8953,7 @@ function AppInner() {
           <TabErrorBoundary name="league" onExit={goHome}><React.Suspense fallback={<ScreenLoading label="Loading the table" />}><LeagueScreen
             key={leagueId}
             leagueId={leagueId}
-            onBack={() => { if (leagueFromList.current) setScreen("leagues"); else goHome(); }}
+            onBack={leaveLeagueTable}
             nextUp={dailyDoneServices.nextUp}
             isAnon={!!isAnonUser}
             onSave={() => openAuthPrompt?.("save")}
@@ -8950,12 +8962,12 @@ function AppInner() {
             onSwitch={setLeagueId}
             onStart={openLeagueCreateFromLeagues}
             onJoinCode={openLeagueCode}
-            onLeft={(left) => { if (left > 0) setScreen("leagues"); else goHome(); }}
+            onLeft={(left) => { if (left > 0) setScreen("leagues"); else leaveLeagueList(); }}
           /></React.Suspense></TabErrorBoundary>
         )}
         {screen === "leagues" && LEAGUES_ON && (
           <TabErrorBoundary name="leagues" onExit={goHome}><React.Suspense fallback={<ScreenLoading label="Loading" />}><LeagueListScreen
-            onBack={goHome}
+            onBack={leaveLeagueList}
             onOpen={openLeagueFromList}
             onStart={openLeagueCreateFromLeagues}
             onJoinCode={openLeagueCode}
