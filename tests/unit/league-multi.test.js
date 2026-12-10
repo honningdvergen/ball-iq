@@ -193,7 +193,7 @@ describe('Your leagues and the switcher (rules 8, 18 to 22)', () => {
     const acts = html.slice(html.lastIndexOf('<div class="lg-lcard">'));
     expect(acts).toContain('<button type="button" class="lg-lr lg-act is-off" disabled="">');
     expect((acts.match(/disabled=""/g) || []).length).toBe(2);
-    expect(text(acts)).toBe('Start a league You’re in 10 leagues, the most allowed Join a league Leave one to join another');
+    expect(text(acts)).toBe('Start a league 10 leagues is the most allowed Join a league Leave one to join another');
     expect(acts).not.toContain('lucide-chevron-right');
     const nine = renderToStaticMarkup(h(LeagueListView, { leagues: ten.slice(0, 9), onStart: () => {}, onJoinCode: () => {} }));
     expect(nine).not.toContain('is-off');

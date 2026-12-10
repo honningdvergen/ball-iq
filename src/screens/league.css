@@ -298,9 +298,9 @@
 /* The league on screen, in the switcher: its name in green, a tick for the chevron. */
 .lg-pg .lg-lr.is-cur .lg-lr-n,.lg-pg .lg-lr.is-cur .lg-lr-c{color:var(--accent);-webkit-text-fill-color:var(--accent);}
 /* Start and Join (rules 20 and 21): 64 high, a green tile; at ten leagues greyed, no chevron, 80 high. */
-.lg-pg .lg-act{min-height:64px;}
+.lg-pg .lg-act{min-height:72px;}
 .lg-pg .lg-act-ic{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--accent-dim);color:var(--accent);}
-.lg-pg .lg-act.is-off{min-height:80px;cursor:default;}
+.lg-pg .lg-act.is-off{min-height:72px;cursor:default;}
 .lg-pg .lg-act.is-off .lg-act-ic{background:rgba(255,255,255,0.05);color:var(--t3);}
 .lg-pg .lg-act.is-off .lg-lr-n{color:var(--t2);-webkit-text-fill-color:var(--t2);}
 .lg-pg .lg-act.is-off .lg-lr-l{color:var(--t3);-webkit-text-fill-color:var(--t3);}

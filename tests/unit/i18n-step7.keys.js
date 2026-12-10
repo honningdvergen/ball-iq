@@ -1312,7 +1312,7 @@ export const STEP7_EN = {
   'lg.joinMenu': 'Join with a code or word',
   'lg.joinRow': 'Join a league',
   'lg.joinRowSub': 'With a code or word',
-  'lg.capStart': 'You’re in {n} leagues, the most allowed',
+  'lg.capStart': '{n} leagues is the most allowed',
   'lg.capJoin': 'Leave one to join another',
   'lg.inviteTo': 'Invite to {name}',
   'lg.wordK': 'Your league’s word',

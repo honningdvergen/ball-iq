@@ -2478,7 +2478,7 @@ export default {
   'lg.joinMenu': 'Unirte con un código o una palabra',
   'lg.joinRow': 'Únete a una liga',
   'lg.joinRowSub': 'Con un código o una palabra',
-  'lg.capStart': 'Estás en {n} ligas, el máximo',
+  'lg.capStart': '{n} ligas es el máximo',
   'lg.capJoin': 'Sal de una para unirte a otra',
   'lg.inviteTo': 'Invita a colegas a {name}',
   'lg.wordK': 'La palabra de tu liga',
