@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { noindexHtml } from '../../scripts/seo/prune.mjs';
+import { noindexHtml, PRUNED, prunedOn } from '../../scripts/seo/prune.mjs';
 
 // 2 Dec 2026: pruned pages are noindex for Google only, so Bing and Copilot keep citing them.
 describe('noindexHtml (Google-only noindex for pruned pages)', () => {
@@ -18,5 +18,16 @@ describe('noindexHtml (Google-only noindex for pruned pages)', () => {
   it('is idempotent', () => {
     const once = noindexHtml(page);
     expect(noindexHtml(once)).toBe(once);
+  });
+});
+
+// 10 Dec 2026: /football-quiz/ canonicals to /quiz/ (pruned 2 Dec) and lists the same club links.
+describe('the football quiz hub is pruned with its own date', () => {
+  it('is in PRUNED and carries 10 Dec, while the 2 Dec and older sections keep theirs', () => {
+    expect(PRUNED.has('/football-quiz/')).toBe(true);
+    expect(prunedOn('/football-quiz/')).toBe('2026-12-10');
+    expect(prunedOn('/quiz/')).toBe('2026-12-02');
+    expect(prunedOn('/nl/quiz/feyenoord/')).toBe('2026-12-02');
+    expect(prunedOn('/xi/')).not.toBe('2026-12-10');
   });
 });
