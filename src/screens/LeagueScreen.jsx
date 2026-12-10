@@ -1089,7 +1089,9 @@ export function LeagueCreateSheet({ seed = "manual", vs = "", h2h = null, displa
     if (ui?.kind === "create" && ui.made) { setMade(ui.made); setBusy(false); }
     else if (ui?.kind === "create" && !ui.creating) setBusy(false);
   }, [ui]);
-  useEffect(() => { if (!busy) return undefined; const timer = setTimeout(() => setBusy(false), 15000); return () => clearTimeout(timer); }, [busy]);
+  // No answer in 15 seconds (a network that hangs rather than fails): the button comes back and
+  // says why. It used to come back in silence, so a tap looked like it did nothing (10 Dec 2026).
+  useEffect(() => { if (!busy) return undefined; const timer = setTimeout(() => { setBusy(false); setErr(errorText("offline")); }, 15000); return () => clearTimeout(timer); }, [busy]);
   const close = () => { saveLeagueUi(null); onClose?.(); };
   const url = made ? leagueInviteUrl(made.code, made.name, displayName) : "";
   const text = made ? (h2h ? h2hShareText(h2h, url) : inviteShareText(made.name, url)) : "";
@@ -1100,9 +1102,11 @@ export function LeagueCreateSheet({ seed = "manual", vs = "", h2h = null, displa
     if (!n) { setErr(errorText("bad_name")); return; }
     setBusy(true); setErr("");
     saveLeagueUi({ kind: "create", seed, vs, h2h, name: n, creating: true });
-    if (!(await ensureSession?.())) { setBusy(false); saveLeagueUi({ kind: "create", seed, vs, h2h, name: n }); return; }
+    // No session (offline, or the guest sign-in failed): say so, as the join sheet does since 3 Dec.
+    // Here it still returned in silence and the button simply stopped spinning (10 Dec 2026).
+    if (!(await ensureSession?.())) { setBusy(false); saveLeagueUi({ kind: "create", seed, vs, h2h, name: n }); setErr(errorText("offline")); return; }
     const r = await createLeague({ name: n, displayName: nameOk(displayName, 22) || "Player", seed });
-    setBusy(false);
+    setBusy(false); setErr("");
     if (r?.error) { saveLeagueUi({ kind: "create", seed, vs, h2h, name: n }); setErr(errorText(r.error)); return; }
     track?.("league-created", { seed });
     saveLeagueUi({ kind: "create", seed, vs, h2h, made: r });
@@ -1176,7 +1180,9 @@ export function LeagueJoinSheet({ token, typed = false, displayName = "", isGues
     setBusy(false);
     if (ui.err) setErr(errorText(ui.err));
   }, [ui]);
-  useEffect(() => { if (!busy) return undefined; const timer = setTimeout(() => setBusy(false), 15000); return () => clearTimeout(timer); }, [busy]);
+  // No answer in 15 seconds (a network that hangs rather than fails, measured 10 Dec 2026): the
+  // button comes back and says why, as it does offline. It used to come back in silence.
+  useEffect(() => { if (!busy) return undefined; const timer = setTimeout(() => { setBusy(false); setErr(errorText("offline")); }, 15000); return () => clearTimeout(timer); }, [busy]);
   const seen = useRef(false);
   useEffect(() => { if (!seen.current) { seen.current = true; track?.("league-join-view", { guest: !!isGuest }); } }, [track, isGuest]);
 
