@@ -198,7 +198,9 @@
 .t10-board.is-fit .t10-name.is-wide { font-size: 12px; letter-spacing: -0.015em; }
 .t10-board.is-fit.is-s .t10-name.is-wide { font-size: 11px; }
 .t10-board.is-l { gap: 8px 8px; }
-.t10-board.is-l .t10-cell { padding: 8px 9px; gap: 9px; }
+/* 5px top and bottom (was 8): a two-line name and its figure fit a 60px row, so a long name no
+   longer makes its row taller than the rest (65.2 at 393, measured 11 Dec 2026). */
+.t10-board.is-l .t10-cell { padding: 5px 9px; gap: 9px; }
 .t10-board.is-l .t10-rank { width: 28px; height: 28px; border-radius: 9px; font-size: 13.5px; }
 .t10-board.is-l .t10-name { font-size: 14.5px; line-height: 1.2; }
 .t10-board.is-l .t10-clue { font-size: 12.5px; }
@@ -215,10 +217,12 @@
   .t10-board.is-l .t10-name.is-long { font-size: 10.5px; }
 }
 @media (max-width: 340px) {
-  .t10-board.is-l .t10-cell { padding: 8px 7px; gap: 7px; }
+  .t10-board.is-l .t10-cell { padding: 5px 7px; gap: 7px; }
   .t10-board.is-l .t10-rank { width: 24px; height: 24px; font-size: 12.5px; }
   .t10-board.is-l .t10-name { font-size: 13px; }
   .t10-board.is-l .t10-cell.is-open .t10-clue { font-size: 13.5px; }
+  /* 15 letters and up, a size down at 320: Aubameyang's full name took three lines (78.4). */
+  .t10-board.is-l .t10-name.is-wide { font-size: 12px; }
 }
 .t10-board.is-s { gap: 4px 6px; }
 .t10-board.is-s .t10-cell { padding: 2px 6px; gap: 6px; }
