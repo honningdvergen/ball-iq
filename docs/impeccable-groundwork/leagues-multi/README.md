@@ -1,118 +1,140 @@
 # Leagues: more than one league (drawings for 1.9.3)
 
-Drawings only. No app code. Fake names and points.
+Drawings only, no app code. Names and points are fake.
 
-The drawings were made by rendering the real components (LeagueHomeCard, MultiplayerCard, LeagueTableView) with fake data. The new parts were a throwaway fork of LeaguePitchPage. Every state is drawn at 393 and at 320.
+These are the real components (LeagueHomeCard, MultiplayerCard, LeagueJoinSheet, LeagueTableView) rendered with fake data, plus a throwaway fork of LeaguePitchPage for the new parts. Every state is drawn at 393 and 320.
+
+Round 2 folds in the research add-on:
+- a switcher on the league name;
+- an invite sheet with the code as text;
+- Start and Join always in reach;
+- an invite row only when you are alone;
+- joining by link with no account.
 
 | Sheet | What it shows |
 |---|---|
-| `leagues-0-today-*.png` | Today in 1.9.3: "+1 more" opens nothing, pills and Leave under the table, no table when alone |
+| `leagues-0-today-*.png` | Today in 1.9.3, for comparison |
 | `leagues-1-rows-*.png` | Home and Multiplayer rows: one league, one league alone, two or more |
-| `leagues-2-league-*.png` | League screen: one league, the ⋯ menu, guest |
-| `leagues-2b-alone-final-*.png` | Alone (my pick and the other option), the final week, the final week's menu |
-| `leagues-3-list-*.png` | Your leagues: two, ten, leaving one of two, after leaving |
+| `leagues-2-league-*.png` | One league: the table, the menu, alone, the invite sheet with a code and with a word |
+| `leagues-3-many-*.png` | Two or more leagues: the switcher on the name, the switcher sheet, the menu, Your leagues with two and with ten |
+| `leagues-4-week-link-*.png` | The final week and its menu, a mate joining by link, in as a guest, leaving one of two, after leaving |
 
-## What I decided where the brief is silent
+## The rules this draws
 
 ### Home and Multiplayer row
 
-1. **One league:** the row stays as it is today, and a tap opens its table.
-2. **One league, alone:** today's solo row stays. Its "Invite a mate" pill sits beside the row button, not inside it.
-3. **Two or more:** the same row at the same height, measured at 68 on Home and 72 on Multiplayer, the same as the one-league row at both widths. It has:
-   - the trophy;
-   - the title "Your leagues" with the count after it, in the grey number style Home already uses for "No. 412";
-   - one line;
-   - your dots;
-   - a chevron.
-
-   It has no pill. A tap opens Your leagues.
-4. **The line shows one thing**, the first of these that applies:
-   - a final table you have not opened: "Final table is in: Family";
-   - otherwise your best place: "1st in Work lads";
-   - otherwise "Only you so far".
-5. **The dots show every day you scored in any of your leagues.**
-   - The server counts `my_days` per league, from the day you joined, so a league you joined on Thursday has fewer dots.
-   - Home shows the union: a day is on if it counts in any league.
-   - On Your leagues each row shows that league's own dots. In the drawing, "Uni flat 2019" and "Cousins" were joined mid-week.
+1. **One league:** today's row, unchanged. Tap opens the table.
+2. **One league, alone:** today's solo row, unchanged. Its "Invite a mate" pill sits beside the row button, not inside it.
+3. **Two or more leagues:** the same row at the same height. It measures 68 on Home and 72 on Multiplayer, the same as the one-league row, at both widths.
+   - It shows the trophy, then "Your leagues" with the count in Home's grey number style, one line, your dots and a chevron.
+   - It has no pill. Tap opens Your leagues.
+4. **The row's one line** is the first of these that applies:
+   - an unseen final table: "Final table is in: Family";
+   - your best place: "1st in Work lads";
+   - "Only you so far".
+5. **The dots.** The server counts `my_days` per league, from the day you joined. The Home row lights a day if it counts in any of your leagues. Each row on Your leagues shows that league's own dots; in the drawing, Uni flat 2019 and Cousins were joined mid-week.
 6. **"+1 more league" goes.**
 
-### Your leagues
+### League screen header
 
-7. **It is a screen, not a sheet.** Ten rows do not fit in a sheet at 320.
-8. **Header:** "Your leagues". The line under it reads "2 leagues".
-9. **One card of rows.** Each row has:
-   - the name;
-   - the same rank line Home uses;
-   - the dots under that line;
-   - a chevron.
+7. **Back, name, then two tiles: invite, then ⋯.** The invite tile is today's tile. When you're not alone, it is the only invite on the screen.
+8. **Two or more leagues: the name gets a chevron.**
+   - Tap the name to open the switcher sheet: "Your leagues", your leagues with the current one in green with a tick, then Start a league and Join a league at the bottom.
+   - You never have to go back out to change league.
+   - To fit beside the chevron and the two tiles, the name steps down from 20 to 18, 16, then 15px, as FitName does on Multiplayer. Below that it wraps by words. At 320, "Five-a-Side" fits at 15px; at 393 it stays at 20px.
+9. **The ⋯ menu:**
+   - **One league:** How points work, Start a league, Join with a code or word, then a divider and Leave league in red.
+   - **Two or more leagues:** How points work, then Leave league. Start and Join sit at the bottom of the switcher instead.
+   - **Final week:** "Share final table" comes first in either case.
 
-   There are no icons, so the names line up. With the dots under the line, the name and line get the full width, so nothing is cut at 320. Home already moved its dots under for the same reason. Every row is 72 high, the solo row included.
-10. **Order:** the order the server gives, with solo leagues last. That is the same rule Home uses to pick its one league.
-11. **A solo league** shows "Only you so far" and no dots.
-12. **An unseen final table** shows its line in gold. Nothing else on the screen has colour.
-13. **A second card sits below** with two rows, 64 high:
-    - "Start a league", with "Weekly · Monday to Sunday" under it (today's Start row line). It opens today's create sheet.
-    - "Join a league", with "With a code or word" under it. It opens a sheet with the same box as "Got a code?" on Multiplayer, which already takes league codes and words.
+### League screen body
 
-    The brief's label "Join with a code or word" is cut at 320 on one line, so it is split into a title and a line.
-14. **At ten leagues** both rows are replaced by one grey line: "Ten is the most. Leave one to start or join another." The server's own error text stays as a backstop.
-15. **Nothing on this screen is loud.** The rows are the content.
+10. **The panel keeps one solid button:** Play, Share final or See this week, as leagueCard picks it today.
+    - Alone, the button is a solid Play. The invite is the quiet row under you and the header tile, so it is not loud in the panel too.
+11. **The table is always there.**
+    - **Alone:** you on row 1 with rank 1, then a quiet grey "Invite a mate" row.
+    - **Two or more members:** no invite row. The invite is the header tile only.
+12. **The pills and the Leave link under the table go.** The captions stay ("Last week: Sam won on 52", "Wooden spoon: Kat").
+13. **Guest:** one grey line at the bottom: "Your points live on this phone. Save them", where "Save them" is a green text link with a 44 tap area.
 
-### League screen
+### Invite sheet
 
-16. **The header's right tile becomes ⋯.** Today it is the invite tile. The menu holds:
-    - How points work;
-    - Start or join a league;
-    - a divider, then Leave league in red.
-17. **"Start or join a league" opens Your leagues.** That is how someone in one league starts a second without leaving the first. This fixes what happened to Alex.
-18. **The panel keeps its one solid button from leagueCard:** Play, Share final or See this week. The `invite` action no longer puts a button in the panel, because the invite row on the table covers it.
-19. **The table is always there.** The invite is the last row of the table card: "Invite mates" in green, as tall as the player rows.
-20. **Alone:**
-    - You are on row 1, ranked 1.
-    - Then comes a grey row: "Invite mates to fill your table".
-    - The panel keeps its solid "Invite a mate" with a quiet Play under it, because most new leagues never get a second player.
-    - That makes two invites on one screen. The panel one is the loud one, and the row is quiet, as the brief asks.
-    - **Pick:** keep both.
-    - **Other option, drawn beside it:** the panel has a solid Play only, and the invite lives only in the quiet row.
-21. **The pills under the table go** (How points work, Share final, See this week). On a final week the panel already carries Share final, if you won, or See this week.
-    - One gap: if you did not win, Share final has no home.
-    - **Pick:** on a final week, "Share final table" becomes the first item of the ⋯ menu. This is drawn.
-22. **The captions stay under the table** ("Last week: Sam won on 52", "Wooden spoon: Kat").
-23. **Guest:** one grey line at the bottom: "Your points live on this phone. Save them". "Save them" is a green text link with a 44 tap area. It replaces the box with the pill.
+The header tile and the alone row both open it.
+
+14. **Title:** "Invite to Five-a-Side".
+15. **What it prints:**
+    - **League with a word:** "Your league's word", the word in big type, then "Code K7QM2XPR" as text under it.
+    - **League without a word:** "Your league's code", with the 8 characters in big type.
+16. **Then three things:**
+    - the line "Mates type it in Got a code? on Multiplayer.";
+    - a grey "Copy word" or "Copy code" button;
+    - a solid "Share link" button.
+
+    Share link is the loud one, because the link stays the main way in.
+17. **Every member gets the same sheet.** The creator's sheet is no different.
+
+### Your leagues (from Home)
+
+18. **It is a screen, not a sheet.** The header reads "Your leagues" and the line under it "2 leagues".
+19. **One card of league rows**, 72 high, with the name, the rank line, the dots under the line and a chevron. With the dots under the line, the name is never cut at 320.
+    - Solo leagues go last, showing "Only you so far" and no dots.
+    - An unseen final shows its line in gold.
+20. **Then a second card:**
+    - "Start a league", with "Weekly · Monday to Sunday" under it;
+    - "Join a league", with "With a code or word" under it.
+
+    Both are 64 high. The one-line label "Join with a code or word" is cut at 320 in a row, so the row splits it into a title and a line. In the menu it fits as one line.
+21. **At ten leagues, Start and Join stay**, greyed and without chevrons, both 80 high:
+    - Start reads "You're in 10 leagues, the most allowed".
+    - Join reads "Leave one to join another".
+    - The server's `lg.err.too_many` stays as a backstop.
+22. **Nothing on this screen is loud.**
+
+### Joining by link
+
+23. **The link stays the main way in.**
+    - A mate taps it and gets today's join sheet: "Jo invited you to", the league, the three facts, "Your name in the table", Join league.
+    - There is no account step: the sheet starts a guest session.
+24. **After Join they are on the table, playing.** They get a toast, "You're in Five-a-Side", and the guest Save line at the bottom, so they save later.
 
 ### Leaving
 
-24. **Leave asks in a bottom sheet.**
-    - Title: "Leave Work lads?"
-    - Body: "Your points stay on this week's table." That is today's `lg.leaveBody` wording.
-    - Buttons: Stay, and Leave in a red outline.
-    - This replaces today's inline check.
-25. **After leaving, with leagues left:** you land on Your leagues, the league is gone, and a toast says "You left Work lads".
-    - With one league left, Home goes back to the one-league row.
-    - With none left, you land on Home, which shows "Start a league" again.
+25. **Leave asks in a bottom sheet:** "Leave Work lads?", "Your points stay on this week's table.", then Stay, and Leave with a red outline.
+26. **Leaving one of two** lands on Your leagues with the other still there, and a toast: "You left Work lads".
+27. **From then on, with one league**, the Home row is the one-league row again, and a tap opens that table straight away.
+28. **Leaving your last league** lands on Home, which shows Start a league again.
+
+### Left out, as asked
+
+- movement arrows;
+- a big public table centred on you;
+- leagues everyone joins automatically.
 
 ## New strings (en)
 
-- "Your leagues"
-- "{n} leagues" and "1 league"
+- "Your leagues", "{n} leagues", "1 league"
 - "{place} in {name}"
-- "Start or join a league"
-- "Join a league" and "With a code or word"
-- "Ten is the most. Leave one to start or join another."
-- "Invite mates to fill your table"
-- "Your points live on this phone." already exists. "Save them" is new.
-- "You left {name}"
-- ⋯ button label for screen readers: "League options"
+- "Join with a code or word" (menu), "Join a league" and "With a code or word" (rows)
+- "You're in 10 leagues, the most allowed", "Leave one to join another"
+- "Invite to {name}", "Your league's word", "Your league's code", "Code {code}"
+- "Mates type it in Got a code? on Multiplayer."
+- "Copy word", "Copy code", "Share link"
+- "You're in {name}", "You left {name}"
+- "Save them". "Your points live on this phone." already exists.
+- Screen-reader labels: "League options" for ⋯, and "{name}, switch league" for the name.
 
-## For HQ to know
+## Found on main, not changed here
 
-- **Multiplayer heights:** the league row is 72 and Pass and play is 76 (79 at 320). Main is already like this and these drawings do not change it, but the rows are uneven, which Alex dislikes.
-- **The Multiplayer row cuts at 320**, on main today: "Five-a-S…" and "2nd · 7 behi…". The dots stay to the right there, because Home's rule that moves them under the line is Home-only. The two-league row would cut the same way ("Your lea…"). **Pick:** give the Multiplayer row Home's dots-under layout. This is not drawn.
-- **Rank numbers** in the table sit 40px in from the card edge. These drawings do not move them.
-- **Fantasy Premier League**, from its own help page:
+- **The invite link drops a name's hyphens.** `enc()` in `src/lib/leagues.js` writes spaces as "-", and `parseLeagueInviteToken` turns every "-" back into a space. So "Five-a-Side" arrives in the join sheet as "Five a Side", as the drawing shows. A small fix is to encode a real hyphen differently from a space.
+- **The Multiplayer league row cuts at 320:** "Five-a-S…" and "2nd · 7 behi…". The dots stay on the right there, because Home's dots-under rule is Home-only. **Pick:** give the Multiplayer row Home's layout. Not drawn.
+- **Multiplayer heights are uneven:** the league row is 72 and Pass and play is 76 (79 at 320).
+- **Rank numbers** in the table sit 40px in from the card edge.
+
+## Fantasy Premier League
+
+- **From its help page:**
   - You can be in up to 30 private leagues.
-  - Each league has an "Options" link, and Invite Friends sits behind it, like our ⋯.
-- **Fantasy Premier League**, recalled and not checked on a page:
-  - The list shows your rank on the right of each league.
+  - Each league has an "Options" link, with Invite Friends behind it.
+- **Recalled, not checked on a page:**
+  - Your rank sits on the right of each league in the list.
   - Create and join sit at the top. We put them at the bottom, as the brief asks.
-- **Server cap:** 10 leagues (`lg.err.too_many`). Hitting it is now handled before the server is asked.
