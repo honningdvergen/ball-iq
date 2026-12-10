@@ -76,7 +76,7 @@ describe('the league invite landing', () => {
   });
 
   it('the edge parse and the app parse agree', () => {
-    for (const t of ['K7QM2XPA.The%20Lads.Alex', 'k7qm2xpa', 'K7QM2XPA.%C3%98degaard%20FC', 'K7QM2XPA..Sam', 'bad', leagueInviteToken('K7QM2XPA', 'St. Pauli', 'J.Doe')]) {
+    for (const t of ['K7QM2XPA.The%20Lads.Alex', 'k7qm2xpa', 'K7QM2XPA.%C3%98degaard%20FC', 'K7QM2XPA..Sam', 'bad', leagueInviteToken('K7QM2XPA', 'St. Pauli', 'J.Doe'), leagueInviteToken('K7QM2XPA', 'Five-a-Side', 'Jean-Luc'), 'K7QM2XPA.Five-a-Side']) {
       expect(parseInvite(t), t).toEqual(parseLeagueInviteToken(t));
     }
   });

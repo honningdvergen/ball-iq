@@ -41,6 +41,20 @@ describe('the invite token', () => {
     expect(parseLeagueInviteToken(leagueInviteToken('K7QM2XPA', 'x'.repeat(80))).name).toHaveLength(32);
   });
 
+  it('a hyphen in a name comes back as a hyphen, not a space (10 Dec 2026)', () => {
+    const t = leagueInviteToken('K7QM2XPA', 'Five-a-Side', 'Jean-Luc');
+    expect(t).toBe('K7QM2XPA.Five_a_Side.Jean_Luc');
+    expect(parseLeagueInviteToken(t)).toEqual({ code: 'K7QM2XPA', name: 'Five-a-Side', inviter: 'Jean-Luc' });
+    // Decoded once on the way in (App.jsx, searchParams), still a hyphen.
+    expect(parseLeagueInviteToken(decodeURIComponent(t))).toEqual({ code: 'K7QM2XPA', name: 'Five-a-Side', inviter: 'Jean-Luc' });
+    // Spaces and hyphens together.
+    expect(parseLeagueInviteToken(leagueInviteToken('K7QM2XPA', 'Sunday Five-a-Side'))).toMatchObject({ name: 'Sunday Five-a-Side' });
+    // A real underscore travels as a space: the label is only the preview.
+    expect(parseLeagueInviteToken(leagueInviteToken('K7QM2XPA', 'Lads_FC'))).toMatchObject({ name: 'Lads FC' });
+    // A link made before the change still opens, its hyphens read as spaces as they always did.
+    expect(parseLeagueInviteToken('K7QM2XPA.Five-a-Side.Alex')).toEqual({ code: 'K7QM2XPA', name: 'Five a Side', inviter: 'Alex' });
+  });
+
   it('refuses a code outside the alphabet', () => {
     expect(leagueInviteToken('K7QM2XP0', 'Lads')).toBeNull();     // 0 is not in it
     expect(leagueInviteToken('K7QM2XP', 'Lads')).toBeNull();      // seven characters
