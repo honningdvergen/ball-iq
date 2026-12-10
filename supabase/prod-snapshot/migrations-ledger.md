@@ -353,3 +353,7 @@ applied (tests/unit/rpc-grants.test.js PENDING). Run as real SQL in PGlite (test
 BIQ_PGLITE set). After applying: pg_get_functiondef, has_function_privilege for anon/authenticated/public,
 get_advisors (security), refresh rpc-grants.json (take league_for_word off PENDING, add it to ANON_CALLABLE), then set
 the first word, e.g. update public.leagues set word = 'HALVERTON' where code = '<their code>'.
+
+
+## v4_7_league_word_in_table — APPLIED 10 Dec 2026 ~22:10 Oslo by HQ via apply_migration (Alex: "Yes, add it")
+get_league_table meta now carries `word` (null when the league has none) so the invite sheet prints a league's word big with the code under it. Body taken from production's own prosrc (the repo snapshot had drifted); only the one 'word' line changed. Read back: the word line is present; execute for authenticated + postgres only, as before.

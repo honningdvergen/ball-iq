@@ -1700,6 +1700,7 @@ $function$;
 -- The table for one week (default: this week). Members only. Never returns
 -- another member's user id. Writes the final snapshot on the first read after
 -- the whistle or the early final, and marks the final as seen.
+-- get_league_table: production body as of v4_7 (10 Dec 2026), which adds meta.word.
 create or replace function public.get_league_table(p_league_id uuid, p_week_start integer default null, p_trim boolean default false)
 returns jsonb
 language plpgsql security definer set search_path to 'public'
@@ -1740,9 +1741,6 @@ begin
     v_rows := public._league_standings(p_league_id, v_week);
   end if;
   v_rows := coalesce(v_rows, '[]'::jsonb);
-  -- Asked for (p_trim) and big, a table goes out trimmed (v4_3): the first 10
-  -- rows, and the caller's own row with the one above and the one below, in
-  -- the table's order, each with its true rank. Otherwise whole, as before.
   v_n := jsonb_array_length(v_rows);
   select x.o into v_pos
   from jsonb_array_elements(v_rows) with ordinality as x(e, o)
@@ -1754,7 +1752,6 @@ begin
     from jsonb_array_elements(v_rows) with ordinality as x(e, o)
     where x.o <= 10 or x.o between v_pos - 1 and v_pos + 1;
   end if;
-  -- Last week's one line, from its stored final.
   if v_league.created_at < public._league_whistle(p_league_id, v_week - 7) then
     v_prev := public._league_final_rows(p_league_id, v_week - 7);
     if v_prev is not null and jsonb_array_length(v_prev) > 0 then
@@ -1772,6 +1769,7 @@ begin
       'id', v_league.id,
       'name', v_league.name,
       'code', v_league.code,
+      'word', v_league.word,
       'tz', v_league.tz,
       'seed', v_league.seed,
       'week_start', v_week,
