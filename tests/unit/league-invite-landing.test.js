@@ -33,7 +33,7 @@ describe('the league invite landing', () => {
       const { status, html } = await land(t);
       expect(status).toBe(200);
       expect(unesc(meta(html, 'og:title'))).toBe('Alex invited you to The Lads on Ball IQ');
-      expect(unesc(meta(html, 'og:description'))).toBe('Mon to Sun · Footle, Daily 7, Transfer Trail, Top 10 · Free');
+      expect(unesc(meta(html, 'og:description'))).toBe('Mon to Sun · Footle, Daily 7, Transfer Trail, Top 10, Mystery Player · Free');
       const img = new URL(unesc(meta(html, 'og:image')));
       expect(img.pathname).toBe('/api/og');
       expect(Object.fromEntries(img.searchParams)).toEqual({ t: 'league', n: 'The Lads', w: 'Alex' });

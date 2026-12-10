@@ -81,7 +81,7 @@ export default async function handler(req) {
   const inv = parseInvite(url.searchParams.get('t'));
   const who = inv?.inviter || 'A mate';
   const title = inv ? `${who} invited you to ${inv.name || 'a league'} on Ball IQ` : 'Ball IQ: play the dailies against your mates';
-  const description = 'Mon to Sun · Footle, Daily 7, Transfer Trail, Top 10 · Free';
+  const description = 'Mon to Sun · Footle, Daily 7, Transfer Trail, Top 10, Mystery Player · Free';
   const ogQ = new URLSearchParams({ t: 'league' });
   if (inv?.name) ogQ.set('n', inv.name);
   if (inv?.inviter) ogQ.set('w', inv.inviter);

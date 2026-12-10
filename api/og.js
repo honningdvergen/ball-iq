@@ -289,7 +289,7 @@ function leagueCard(sp) {
     h('div', { style: { flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 22 } },
       h('div', { style: { fontSize: 32, fontWeight: 700, color: gold, display: 'flex' } }, `${who} invited you`),
       h('div', { style: { fontSize: name.length > 18 ? 76 : 96, fontWeight: 900, lineHeight: 1.02, letterSpacing: -2, color: '#FFFFFF', display: 'flex' } }, name),
-      h('div', { style: { fontSize: 28, fontWeight: 600, color: '#9BA0B8', display: 'flex' } }, 'Mon to Sun · Footle, Daily 7, Transfer Trail, Top 10 · Free'),
+      h('div', { style: { fontSize: 28, fontWeight: 600, color: '#9BA0B8', display: 'flex' } }, 'Mon to Sun · Footle, Daily 7, Transfer Trail, Top 10, Mystery Player · Free'),
       h('div', { style: { display: 'flex', alignItems: 'center', gap: 18, marginTop: 10 } },
         h('div', { style: { display: 'flex', fontSize: 24, fontWeight: 800, color: '#0B0C10', background: '#58CC02', padding: '12px 26px', borderRadius: 999 } }, 'Join the league'),
         h('div', { style: { display: 'flex', fontSize: 22, fontWeight: 600, color: '#9BA0B8' } }, 'Points start the day you join'),
