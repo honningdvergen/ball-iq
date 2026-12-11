@@ -2046,7 +2046,9 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 .notif-dot{position:absolute;top:8px;right:9px;width:7px;height:7px;border-radius:50%;background:#FF4D4D;border:1.5px solid var(--s2);pointer-events:none;}
 .bn-badge{margin-left:auto;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:#FF3B30;color:#fff;font-size:10px;font-weight:800;line-height:18px;text-align:center;font-family:var(--font);}
 .notif-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.5);display:flex;align-items:flex-start;justify-content:center;z-index:210;padding:64px 16px 20px;animation:fadeIn 0.15s ease;}
-.notif-panel{background:var(--s1);border:1px solid var(--border);border-radius:18px;width:100%;max-width:400px;max-height:min(70vh,560px);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh-lg);animation:slideUp 0.22s cubic-bezier(0.22,1,0.36,1);}
+.notif-panel{background:var(--s1);border:1px solid var(--border);border-radius:18px;width:100%;max-width:400px;max-height:min(70vh,560px);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh-lg);transform-origin:top right;animation:notifDrop 200ms cubic-bezier(0.22,1,0.36,1);}
+/* Drops from the bell (motion audit, 11 Dec 2026); it borrowed slideUp and rose from mid-screen. */
+@keyframes notifDrop{from{opacity:0;transform:translateY(-6px) scale(0.97);}to{opacity:1;transform:none;}}
 .notif-hdr{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--border);}
 .notif-title{font-size:16px;font-weight:800;color:var(--text);letter-spacing:-0.2px;}
 .notif-close{width:32px;height:32px;border-radius:9px;border:none;background:var(--s2);color:var(--t2);font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-family:inherit;}
