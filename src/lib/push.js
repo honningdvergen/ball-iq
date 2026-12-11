@@ -45,9 +45,13 @@ let _retryTimer = null;
 // all three fail. A phone that has used up its sign-ups (a limit on the phone,
 // shared by every app on it) is not ours to fix: it is kept as a warning, one
 // issue per error word, so it is counted without reading as a bug.
+// FIS_AUTH_ERROR (11 Dec, BALL-IQ-44): Firebase could not vouch for the phone
+// itself, here Play's test robot with its clock set to 2027. A wrong clock or
+// a broken Play services install on the phone, so it is a warning too. If it
+// ever comes from many real phones, the warning issue still counts them.
 const PUSH_RETRY_MS = [30_000, 120_000, 600_000];
 const PUSH_TRANSIENT = /SERVICE_NOT_AVAILABLE|TIMEOUT|INTERNAL_SERVER_ERROR|PHONE_REGISTRATION_ERROR/;
-const PUSH_PHONE_SIDE = /TOO_MANY_REGISTRATIONS|SERVICE_NOT_AVAILABLE|TIMEOUT|INTERNAL_SERVER_ERROR|PHONE_REGISTRATION_ERROR/;
+const PUSH_PHONE_SIDE = /TOO_MANY_REGISTRATIONS|FIS_AUTH_ERROR|SERVICE_NOT_AVAILABLE|TIMEOUT|INTERNAL_SERVER_ERROR|PHONE_REGISTRATION_ERROR/;
 
 export function pushErrorCode(msg) {
   const m = String(msg || '').match(/\b([A-Z][A-Z_]{5,})\b/);

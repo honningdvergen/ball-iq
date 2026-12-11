@@ -77,6 +77,14 @@ describe('push sign-up errors', () => {
     expect(opts.fingerprint).toEqual(['push-registration', 'TOO_MANY_REGISTRATIONS']);
   });
 
+  it('a phone Firebase cannot vouch for is a warning, not retried', () => {
+    listeners.registrationError(MSG('FIS_AUTH_ERROR'));
+    expect(register).not.toHaveBeenCalled();
+    const [, opts] = captureException.mock.calls[0];
+    expect(opts.level).toBe('warning');
+    expect(opts.fingerprint).toEqual(['push-registration', 'FIS_AUTH_ERROR']);
+  });
+
   it('an unknown failure is still a real error', () => {
     listeners.registrationError({ error: 'no valid “aps-environment” entitlement string found for application' });
     expect(captureException.mock.calls[0][1].level).toBe('error');
