@@ -2590,7 +2590,12 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
    amber so the class is unchanged wherever it is used without them. */
 .todays-seven-secondary{--mode:var(--gold);--mode-rgb:255,170,0;position:relative;display:flex;align-items:center;gap:12px;width:100%;padding:14px;border-radius:14px;background:var(--s1);color:var(--t1);-webkit-text-fill-color:var(--t1);border:1px solid var(--border);cursor:pointer;font-family:inherit;text-align:left;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;box-shadow:0 2px 10px rgba(0,0,0,0.18);overflow:hidden;margin-bottom:12px;transition:transform 0.1s,box-shadow 0.15s;contain:layout paint style;}
 .todays-seven-secondary:active{transform:scale(0.99);}
-.t7s-icon{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:13px;background:rgba(var(--mode-rgb),0.14);border:1px solid rgba(var(--mode-rgb),0.3);color:var(--mode);flex-shrink:0;}
+.t7s-icon{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:13px;background:rgba(var(--mode-rgb),0.14);border:1px solid rgba(var(--mode-rgb),0.3);color:var(--mode);flex-shrink:0;position:relative;}
+/* THE DONE TICK (11 Dec 2026, proposal): a filled green disc with a white tick over the icon's
+   bottom-right corner, ringed 2px in the card colour so it reads clean against the well. The
+   icon keeps its mode colour. 18 across with the ring; 5px of it hangs past the well, inside the
+   row's 11px of air and its 12px gap. */
+.t7s-done{position:absolute;right:-5px;bottom:-5px;box-sizing:border-box;width:18px;height:18px;border-radius:50%;background:var(--green);color:#fff;box-shadow:0 0 0 2px var(--s1);display:flex;align-items:center;justify-content:center;pointer-events:none;}
 /* Footle's icon is the same green F tile the website's Today block uses. */
 .t7s-icon .t7s-f{--fh-tile:30px;border-radius:8px;}
 .t7s-no{margin-left:6px;font-size:12px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
@@ -3714,6 +3719,8 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
     margin: 0 0 12px !important; color: var(--t1) !important; -webkit-text-fill-color: var(--t1) !important;
   }
   .daily-zone .todays-seven-secondary .t7s-icon { width: 32px !important; height: 32px !important; border-radius: 10px !important; background: rgba(var(--mode-rgb),0.14) !important; border: 1px solid rgba(var(--mode-rgb),0.3) !important; color: var(--mode) !important; font-size: 16px !important; }
+  /* The done tick in step with the 32px icon (the base 18 would cover half of it). */
+  .daily-zone .todays-seven-secondary .t7s-done { width: 15px; height: 15px; right: -4px; bottom: -4px; }
   .daily-zone .todays-seven-secondary .t7s-title { font-size: 14px !important; color: var(--t1) !important; -webkit-text-fill-color: var(--t1) !important; }
   .daily-zone .todays-seven-secondary .t7s-sub { font-size: 12.5px !important; color: var(--t2) !important; -webkit-text-fill-color: var(--t2) !important; }
   .daily-zone .todays-seven-secondary .t7s-cta { background: var(--accent) !important; border: 0 !important; color: var(--grn-ink) !important; -webkit-text-fill-color: var(--grn-ink) !important; border-radius: 999px; padding: 7px 13px !important; font-size: 12px !important; }

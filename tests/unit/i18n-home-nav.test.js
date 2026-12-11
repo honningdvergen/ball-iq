@@ -151,7 +151,13 @@ const { renderAll, SCENARIOS } = await import('./i18n-home-nav.scenarios.js');
 // <span class="t7s-p">Whose career is it?</span>, and <span class="t7s-p">Guess who from clues</span>
 // becomes two pieces, <span class="t7s-p">Guess who</span><span class="t7s-p"> · from clues</span>.
 // Nothing else moved.
-const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-home-nav.golden.json', import.meta.url)), 'utf8'));
+// INTENDED CHANGE, 11 Dec 2026 (the done tick on Home's daily rows; a proposal, lands only on Alex's
+// yes). 6 of 22 entries moved: the Home states with at least one finished row outside the done strip.
+// The golden was proven to re-serialise byte for byte first. The rule, exact: in every
+// <button class="todays-seven-secondary is-mode …is-done…">, <span class="t7s-done"> holding lucide's
+// Check (11, stroke 3.5) is added as the last thing inside its <span class="t7s-icon">. Each old
+// entry rewritten by that rule equals its new render byte for byte; on the other 16 it changes nothing.
+const GOLDEN =JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-home-nav.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context: a 15 KB "expected"
 // dump says nothing, this says which string moved.

@@ -1,6 +1,6 @@
 import React from "react";
 import { currentAvatarId } from '../lib/currentAvatar.js';
-import { CircleCheck, CircleHelp, Flame, Zap, Trophy, Shield, ClipboardList, Route, ListOrdered, Heart, UserRoundSearch, Dices, Newspaper, Settings, Pencil, Target, ChevronRight } from "lucide-react";
+import { Check, CircleCheck, CircleHelp, Flame, Zap, Trophy, Shield, ClipboardList, Route, ListOrdered, Heart, UserRoundSearch, Dices, Newspaper, Settings, Pencil, Target, ChevronRight } from "lucide-react";
 import { useAuth } from "../useAuth.jsx";
 import { APP_NAME, MIN_RATED_ANSWERS } from "../lib/scoring.js";
 import { getLevelInfo } from "../lib/scoring.js";
@@ -562,7 +562,13 @@ function HomeScreenImpl({
                   style={{ "--mode": r.accent, "--mode-rgb": r.rgb }}
                   onClick={r.onTap}
                 >
-                  <span className="t7s-icon" aria-hidden="true">{r.icon || <r.Icon size={22} strokeWidth={2} />}</span>
+                  {/* A DONE TICK ON THE ICON (11 Dec 2026, proposal): a game finished
+                      today carries a small filled green tick on its icon, as
+                      LinkedIn's daily games do, so the list says what is done at
+                      a glance. Inside the aria-hidden well, so it adds no words:
+                      every done row's name already ends "Review" and its line
+                      says "Done", "Solved in" or "Out of guesses". */}
+                  <span className="t7s-icon" aria-hidden="true">{r.icon || <r.Icon size={22} strokeWidth={2} />}{r.done ? <span className="t7s-done"><Check size={11} strokeWidth={3.5} /></span> : null}</span>
                   <span className="t7s-body">
                     <span className="t7s-title"><span className="t7s-name">{r.name}</span>{r.no ? <span className="t7s-no">{t("home.row.no", { n: r.no })}</span> : null}</span>
                     <span className="t7s-sub">{r.sub}</span>
