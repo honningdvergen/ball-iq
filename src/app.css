@@ -128,7 +128,7 @@
    drop to --green-ink for AA. (0,3,0) beats the later per-category (0,2,0). */
 
 /* Smooth theme transitions */
-.cta,.opt,.mode-item,.q-card,.settings-card,.settings-panel,.sbar-box,.rc,.sbox,.pc,.icon-btn,.back-btn,.chip,.typed-inp{
+.cta,.opt,.mode-item,.q-card,.settings-card,.settings-panel,.sbar-box,.rc,.tf-rc,.sbox,.pc,.icon-btn,.back-btn,.chip,.typed-inp{
   transition:background 0.18s,border-color 0.15s,color 0.18s;
 }
 /* Global: kill the grey/white tap flash Safari draws on every tappable element. */
@@ -967,6 +967,11 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .pc-score{font-size:24px;font-weight:800;color:var(--text);}
 .pc.me .pc-score{color:var(--accent);}
 .rc{background:var(--s1);border:none;border-radius:var(--r);padding:26px 20px;text-align:center;margin-bottom:14px;box-shadow:0 4px 20px rgba(0,0,0,0.4);}
+/* True or False's result card has its own name (motion audit, 11 Dec 2026). As .rc it took the daily
+   result card's pitch stripes, left alignment and rise from resultCard.css, which loads first for every
+   play. .rc above stays: the daily card still takes its margin and border from it. The 28px top clears
+   the results back button (44px tall at top 8), which overlapped the card's corner. */
+.tf-rc{background:var(--s1);border:none;border-radius:var(--r);padding:26px 20px;text-align:center;margin:28px 0 14px;box-shadow:0 4px 20px rgba(0,0,0,0.4);}
 .rc-icon{font-size:40px;margin-bottom:10px;animation:iconPop 0.5s cubic-bezier(0.34,1.56,0.64,1);}
 @keyframes iconPop{from{transform:scale(0.3);opacity:0;}to{transform:scale(1);opacity:1;}}
 .score-big{animation:scoreReveal 0.6s cubic-bezier(0.34,1.56,0.64,1) 0.15s both;}

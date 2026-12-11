@@ -113,7 +113,7 @@ export function TrueFalseResults({ result, onRetry, onHome, onShare }) {
       <div style={{textAlign:"center",padding:"8px 0 4px"}}>
         <span style={{fontSize:10,fontFamily:"'Inter',sans-serif",color:"var(--accent)",letterSpacing:2}}>{t("tf.label")}</span>
       </div>
-      <div className="rc">
+      <div className="tf-rc">
         <div className="rc-icon">{emoji}</div>
         <div className="rc-title">{title}</div>
         {/* The accent is the app's "this went well" signal, so it is earned

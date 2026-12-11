@@ -648,6 +648,12 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // The old golden rewritten by it equals the new render byte for byte; the other 94 are byte-identical.
 // The classic panel's "Remind me each day at 19:00" button ("dd: footle won in 3, everything on,
 // loading", streak 5) keeps its words.
+// INTENDED CHANGE, 12 Dec 2026 (motion audit item 31, batch A): True or False's result card was
+// class "rc", the daily result card's name, so it took that card's pitch stripes and rise. It is
+// "tf-rc" now. Three entries moved, "true or false: perfect 10", "true or false: 7 of 10" and
+// "true or false: 3 of 10", and only those. The golden was proven to re-serialise byte for byte
+// first. The rule, exact: '<div class="rc">' becomes '<div class="tf-rc">' (once in each). The old
+// golden rewritten by it equals the new render byte for byte; every other entry is byte-identical.
 const GOLDEN =JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
