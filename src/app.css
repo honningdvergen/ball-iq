@@ -2613,7 +2613,11 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
    and spends the mode colour on the icon only (front.css .fd-play); the app
    tinted the pill per mode, so "Play" came in four colours and the eye could
    not rank the rows. Review / Invite are the quiet pill (.is-done, .mp-row). */
-.t7s-cta{display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);border:0;border-radius:999px;font-size:12px;font-weight:800;flex-shrink:0;letter-spacing:0.01em;}
+.t7s-cta{display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);border:0;border-radius:999px;font-size:12px;font-weight:800;flex-shrink:0;letter-spacing:0.01em;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
+/* The pill answers the press (motion audit, 11 Dec 2026): in the flat daily card the row has no fill,
+   so its 1% shrink was all a thumb got, and a cold game chunk shows nothing for 260 ms. Only rows that
+   are one button: a div row holding two pill buttons would dip both pills when one is pressed. */
+button.todays-seven-secondary:active .t7s-cta{transform:scale(0.95);}
 .todays-seven-secondary.is-done .t7s-cta,.mp-row .t7s-cta{background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);border:1px solid var(--border2);}
 /* ⭐ THE FOUR DAILIES ARE BRANDED TILES, NOT LIST ROWS (Alex, 2026-09-06:
    "should we not have that same color on the tiles on our homepage now?").
