@@ -1089,7 +1089,7 @@ const CTA_INSET = (() => {
                 onPointerDown={e => { if (!isAnswered) e.currentTarget.style.transform = "scale(0.97)"; }}
                 onPointerUp={e => { e.currentTarget.style.transform = ""; }}
                 style={{padding:"20px 8px",fontSize:17,fontWeight:800,borderRadius:16,
-                  background:bg,border,color,cursor:isAnswered?"default":"pointer",transition:"all 0.2s",fontFamily:"inherit",
+                  background:bg,border,color,cursor:isAnswered?"default":"pointer",transition:"background-color .2s ease, border-color .2s ease, color .2s ease, opacity .2s ease, transform 120ms cubic-bezier(0.22,1,0.36,1)",fontFamily:"inherit",
                   opacity: isAnswered && !isCorrect && !isChosen ? 0.55 : 1}}>
                 {isAnswered && isCorrect ? "✓ " : isAnswered && isChosen && !isCorrect ? "✗ " : ""}{t(val ? "quiz.true" : "quiz.false")}
               </button>

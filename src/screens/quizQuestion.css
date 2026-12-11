@@ -128,8 +128,8 @@
 .quiz-wrap.qq .qq-o.correct .qq-w,.quiz-wrap.qq .qq-o.is-ok .qq-w{background:rgba(255,255,255,0.22);color:#fff;}
 .quiz-wrap.qq .qq-o.wrong .qq-w,.quiz-wrap.qq .qq-o.is-no .qq-w{background:rgba(255,255,255,0.2);color:#fff;}
 .quiz-wrap.qq .qq-o.neutral-after,.quiz-wrap.qq .qq-o.is-dim{opacity:.5;color:#F2F3F6;}
-/* True or false had a 0.2s ease on everything; it keeps it. */
-.quiz-wrap.qq .qq-o:not(.opt){transition:all 0.2s;}
+/* True or false keeps its 0.2s colour fade; the press is 120ms (motion audit, 11 Dec 2026). */
+.quiz-wrap.qq .qq-o:not(.opt){transition:background-color .2s ease,color .2s ease,box-shadow .2s ease,opacity .2s ease,transform 120ms cubic-bezier(0.22,1,0.36,1);}
 
 /* "Why?" in pass and play (the solo quiz's explanation is in the verdict panel below): a plain
    card, the bulb and the word in yellow, the explanation in the body colour. The 0.4s fade is the
