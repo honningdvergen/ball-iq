@@ -163,6 +163,11 @@ export const PRUNED = new Set([
   '/pt/quiz/benfica/', '/pt/quiz/sporting-cp/', '/pt/quiz/porto/', '/tr/quiz/galatasaray/',
   '/id/quiz/manchester-united/', '/it/quiz/juventus/', '/it/quiz/inter-milan/', '/it/quiz/ac-milan/',
   '/it/quiz/roma/', '/nl/quiz/feyenoord/',
+  // 6. THE FOOTBALL QUIZ HUB, 10 Dec 2026 (Google only). Section 5 missed it: its
+  //    canonical is /quiz/, which section 5 made noindex, and it is the same list
+  //    of club quiz links. A 10 Dec crawl found it still indexable and linked from
+  //    472 pages. Keep any later line after this one (prunedOn reads the order).
+  '/football-quiz/',
 ]);
 
 // The day a pruned page became noindex: the date its line in sitemap-moved.xml
@@ -170,12 +175,16 @@ export const PRUNED = new Set([
 // 28 Nov deep cut) starts at '/quiz/ajax/'; everything before it is 26 Oct.
 // A Set keeps insertion order, so keep new deep-cut lines after that entry.
 // Section 5 (2 Dec, every templated quiz page) starts at '/quiz/'.
+// Section 6 (10 Dec, the football quiz hub) starts at '/football-quiz/'.
 export const PRUNED_TEMPLATES_ON = '2026-12-02';
+export const PRUNED_HUB_ON = '2026-12-10';
 const PRUNED_ORDER = [...PRUNED];
 const DEEP_FROM = PRUNED_ORDER.indexOf('/quiz/ajax/');
 const TEMPLATES_FROM = PRUNED_ORDER.indexOf('/quiz/');
+const HUB_FROM = PRUNED_ORDER.indexOf('/football-quiz/');
 export function prunedOn(path) {
   const i = PRUNED_ORDER.indexOf(path);
+  if (i >= 0 && HUB_FROM >= 0 && i >= HUB_FROM) return PRUNED_HUB_ON;
   if (i >= 0 && TEMPLATES_FROM >= 0 && i >= TEMPLATES_FROM) return PRUNED_TEMPLATES_ON;
   return i >= 0 && DEEP_FROM >= 0 && i >= DEEP_FROM ? PRUNED_DEEP_ON : PRUNED_ON;
 }
