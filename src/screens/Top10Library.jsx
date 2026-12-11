@@ -19,6 +19,11 @@ import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { t, useT, getLang, fmtLocale } from "../i18n/index.js";
 import { rich } from "../i18n/rich.jsx";
 
+// Reduce Motion: a scroll this file asks to glide jumps instead (motion audit, 11 Dec 2026).
+const isCalm = () => {
+  try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; }
+};
+
 // The words are t() since i18n step 7 (the tl.* keys). The lists themselves
 // (titles, notes) are the game's data, like the question bank's English.
 const SKIN = { "--t10": MODE_ACCENT.top10, "--t10-rgb": MODE_RGB.top10 };
@@ -139,7 +144,7 @@ export default function Top10Library({ onBack, onPlay, clubInfo }) {
     const next = slug === mine ? null : slug;
     setMine(next); setMyTop10Club(next);
     // The starred club jumps to the top: take the reader there to see it.
-    if (next) try { rootRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }); } catch { /* old WebKit */ }
+    if (next) try { rootRef.current?.scrollIntoView({ behavior: isCalm() ? "auto" : "smooth", block: "start" }); } catch { /* old WebKit */ }
   };
   const toggle = (key) => setOpenKey((k) => (k === key ? null : key));
   const myLists = mine ? groups?.clubs.get(mine) : null;

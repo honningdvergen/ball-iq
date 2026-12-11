@@ -1,5 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
+// Reduce Motion: a scroll this file asks to glide jumps instead (motion audit, 11 Dec 2026).
+const isCalm = () => {
+  try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; }
+};
+
 /**
  * Keep a focused text input clear of the on-screen keyboard.
  *
@@ -355,7 +360,7 @@ export function useKeyboardAwareInput() {
     const id = requestAnimationFrame(() => {
       // `center` clears the keyboard without needing to know which ancestor
       // actually scrolls — these modes differ in that.
-      try { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch { /* older WebViews */ }
+      try { el.scrollIntoView({ block: 'center', behavior: isCalm() ? 'auto' : 'smooth' }); } catch { /* older WebViews */ }
     });
     return () => cancelAnimationFrame(id);
   }, []);

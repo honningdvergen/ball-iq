@@ -160,8 +160,9 @@ a{-webkit-tap-highlight-color:transparent;}
     -webkit-user-select:text;user-select:text;-webkit-touch-callout:default;
   }
 }
-html,#root{background:var(--bg);min-height:100vh;min-height:100dvh;scroll-behavior:smooth;}
-body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:100vh;min-height:100dvh;-webkit-font-smoothing:antialiased;transition:color 0.18s;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;overscroll-behavior-y:contain;}
+/* No scroll-behavior:smooth on the page (motion audit, 11 Dec 2026): it turned every scrollTo/scrollIntoView without a behavior into an animation (App.jsx:3430, QuizEngine.jsx:553, the onboarding step). A scroll that should glide says behavior:"smooth" itself. */
+html,#root{background:var(--bg);min-height:100vh;min-height:100dvh;}
+body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:100vh;min-height:100dvh;-webkit-font-smoothing:antialiased;transition:color 0.18s;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;}
 /* Form controls draw in the browser's own face unless told otherwise, and one
    button at a time kept forgetting (sign-in links, "?", "Got it", Settings rows;
    groundwork batches 3-5, 2 Dec 2026). One rule ends it; a class or inline
@@ -272,7 +273,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 .pill--green{background:rgba(88,204,2,0.15);color:var(--green-ink);}
 .pill--amber{background:rgba(255,193,7,0.15);color:var(--gold);}
 .pill--neutral{background:rgba(255,255,255,0.08);color:var(--t2);}
-.app{max-width:420px;margin:0 auto;padding:0 20px 0;min-height:100vh;min-height:100dvh;background:var(--bg);transition:none;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;}
+.app{max-width:420px;margin:0 auto;padding:0 20px 0;min-height:100vh;min-height:100dvh;background:var(--bg);transition:none;-webkit-overflow-scrolling:touch;}
 .mi-name,.sr-label,.sr-desc,.settings-row,.tab-label,.lcard-t,.lcard-s,.rc-title,.score-pct,.sbox-k,.badge-name,.profile-iq-line,.profile-level-badge{font-size:14px;}
 .q-text{font-size:18px !important;}
 .sbar{position:sticky;top:0;z-index:10;height:env(safe-area-inset-top,0);background:var(--bg);}
@@ -288,8 +289,8 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 /* Hover is for a mouse (motion audit, 11 Dec 2026): on a phone a tapped control kept its hover state until the next tap elsewhere. */
 @media (hover: hover) and (pointer: fine){.icon-btn:hover{background:var(--s2);border-color:var(--border2);color:var(--text);}}
 .icon-btn:active{transform:scale(0.95);}
-.screen{animation:none;opacity:1;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;}
-.tab-content{animation:none;opacity:1;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;}
+.screen{animation:none;opacity:1;-webkit-overflow-scrolling:touch;}
+.tab-content{animation:none;opacity:1;-webkit-overflow-scrolling:touch;}
 @keyframes sIn{from{transform:translateY(4px);}to{transform:translateY(0);}}
 .cta{border-radius:var(--r);padding:15px 16px 15px 18px;cursor:pointer;transition:all 0.2s cubic-bezier(0.22,1,0.36,1);border:1px solid var(--border);text-align:left;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--s1);position:relative;overflow:hidden;color:var(--t1);font-family:inherit;}
 .cta:hover{transform:translateY(-1px);border-color:var(--border2);}

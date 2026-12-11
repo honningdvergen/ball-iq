@@ -3426,10 +3426,10 @@ function AppInner() {
   // QA S-03: screens are full-page swaps, but nothing reset the scroll — so
   // quitting a Classic quiz returned you to Home still scrolled wherever you
   // had been, leaving the Daily 7 / Footle cards below the fold. The daily
-  // habit should cost one tap, not a scroll. Instant, never smooth: html sets
-  // scroll-behavior:smooth, which would otherwise animate a long scroll on
-  // every navigation ('instant' is a valid ScrollBehavior; the catch covers
-  // engines that reject the enum).
+  // habit should cost one tap, not a scroll. Instant, never smooth (the page
+  // itself has no smooth default since 11 Dec 2026; 'instant' stays as belt and
+  // braces; it is a valid ScrollBehavior; the catch covers engines that reject
+  // the enum).
   // The exception: a way BACK to a tab (Settings back, or back from a past
   // game opened from History) sets restoreOnHomeRef, and the tab comes back
   // at the place it was left (round 11 rulings, 4 Dec 2026). tabScrollRef and

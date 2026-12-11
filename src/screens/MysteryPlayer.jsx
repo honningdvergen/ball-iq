@@ -38,6 +38,11 @@ import './mystery.css';
 import ANSWER_IDS from "../data/mysteryAnswers.json";
 import { HeatBar, GuessRow, HintStrip, HintSheet, CreditsSheet, Face, FlagImg } from './mysteryParts.jsx';
 
+// Reduce Motion: a scroll this file asks to glide jumps instead (motion audit, 11 Dec 2026).
+const isCalm = () => {
+  try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; }
+};
+
 // Mystery Player — guess the secret footballer. Every guess returns a RANK
 // against the whole pool; the answer is 1. Under each guess, four tiles say how
 // it compares with the secret player (lib/mysteryRules.js tileVerdicts): a club
@@ -186,7 +191,7 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
     scrollToFinishRef.current = false;
     let id = requestAnimationFrame(() => {
       id = requestAnimationFrame(() => {
-        try { if (rootRef.current?.scrollIntoView) rootRef.current.scrollIntoView({ block: 'start', behavior: 'smooth' }); else window.scrollTo({ top: 0, behavior: 'smooth' }); } catch { /* old WebView */ }
+        try { if (rootRef.current?.scrollIntoView) rootRef.current.scrollIntoView({ block: 'start', behavior: isCalm() ? 'auto' : 'smooth' }); else window.scrollTo({ top: 0, behavior: isCalm() ? 'auto' : 'smooth' }); } catch { /* old WebView */ }
       });
     });
     return () => cancelAnimationFrame(id);

@@ -550,8 +550,8 @@ const CTA_INSET = (() => {
       let low = 0;
       wrap.querySelectorAll(".qq-o").forEach((el) => { low = Math.max(low, el.getBoundingClientRect().bottom); });
       const over = low - (top - 12);
-      // "instant", not "auto": the page's CSS sets scroll-behavior:smooth, so "auto" animated and the
-      // "+1" below was measured mid-scroll (3 Dec 2026).
+      // "instant", not "auto": the page's CSS set scroll-behavior:smooth until 11 Dec 2026, so "auto"
+      // animated and the "+1" below was measured mid-scroll (3 Dec 2026). "instant" stays as belt and braces.
       if (low && over > 0) { try { window.scrollBy({ top: Math.ceil(over), behavior: "instant" }); } catch { window.scrollBy(0, Math.ceil(over)); } }
     } catch { /* older WebViews */ }
     const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;

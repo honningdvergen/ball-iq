@@ -68,6 +68,11 @@ import { useT } from "../i18n/index.js";
 import en from "../i18n/en.js";
 import "./quiz.css";
 
+// Reduce Motion: a scroll this file asks to glide jumps instead (motion audit, 11 Dec 2026).
+const isCalm = () => {
+  try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; }
+};
+
 // The two topics that are modes, not categories: each is still started by its
 // own mode so nothing downstream can tell the difference. Names and summaries
 // are qz.<key> / qz.<key>Sum in src/i18n/en.js; `short` is the key of the name
@@ -199,7 +204,7 @@ export function QuizScreen({ initialTopic, onStartMode, onStartCat, onStartClub,
         // On a phone the keyboard takes the lower half: bring the field to the
         // top, so the matches under it are above the keyboard.
         const el = e.currentTarget;
-        if (!wide) setTimeout(() => { try { el.scrollIntoView({ block: "start", behavior: "smooth" }); } catch { /* old WebView */ } }, 280);
+        if (!wide) setTimeout(() => { try { el.scrollIntoView({ block: "start", behavior: isCalm() ? "auto" : "smooth" }); } catch { /* old WebView */ } }, 280);
       }}
       onKeyDown={(e) => {
         if (e.key === "Enter") { if (query && clubs[0]) pickClub(clubs[0]); else e.currentTarget.blur(); }
