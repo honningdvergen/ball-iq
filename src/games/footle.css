@@ -205,7 +205,7 @@ body.biq-web.in-focused-play .wd-grid{--wd-chrome:474px;}
 /* Quiet until the row is full: a bright green ENTER over an empty row asked
    for a press that could only shake (play-test, 14 Oct 2026). Still tappable. */
 .wd-key-enter.is-short{background:var(--s3);color:var(--t3);-webkit-text-fill-color:var(--t3);box-shadow:none;}
-.wd-key-enter:hover{filter:brightness(1.06);}
+@media (hover: hover) and (pointer: fine){.wd-key-enter:hover{filter:brightness(1.06);}}
 .wd-key-enter:active{opacity:0.85;}
 @media (max-height: 700px) {
   .wd-screen{gap:6px;padding:4px 0 2px;}

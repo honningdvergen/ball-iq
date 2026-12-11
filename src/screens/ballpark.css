@@ -40,11 +40,11 @@
 
 /* Keys without outlines: twelve quiet tiles, not twelve boxes. */
 .bp-pad{margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
-.bp-key{min-height:56px;display:flex;align-items:center;justify-content:center;border-radius:16px;border:0;background:var(--s1);font-family:inherit;font-size:23px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--t1);-webkit-text-fill-color:var(--t1);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-user-select:none;user-select:none;}
+.bp-key{min-height:56px;display:flex;align-items:center;justify-content:center;border-radius:16px;border:0;background:var(--s1);font-family:inherit;font-size:23px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--t1);-webkit-text-fill-color:var(--t1);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-user-select:none;user-select:none;transition:background-color 120ms ease,transform 120ms cubic-bezier(0.22,1,0.36,1);}
 .bp-key:active{background:var(--s2);transform:scale(0.97);}
 
 .bp-actions{margin-top:20px;display:flex;flex-direction:column;gap:12px;}
-.bp-solid{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;padding:12px 18px;border-radius:999px;border:0;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:16px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.bp-solid{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;padding:12px 18px;border-radius:999px;border:0;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:16px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
 .bp-solid:disabled{opacity:0.4;cursor:default;}
 .bp-solid:active:not(:disabled){transform:scale(0.98);}
 .bp-solid:focus-visible,.bp-key:focus-visible,.bp-src:focus-visible{outline:2px solid var(--bp);outline-offset:2px;}

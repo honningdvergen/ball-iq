@@ -20,7 +20,7 @@
 .dd-share:active{transform:scale(0.98);}
 /* The league offer: the one quiet pill under the share (7 Nov 2026). Hairline
    and surface only; the share above it stays the single solid fill. */
-.dd-league{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:6px 13px;border-radius:999px;border:1px solid var(--border2);background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.dd-league{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:6px 13px;border-radius:999px;border:1px solid var(--border2);background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
 .dd-league:active{transform:scale(0.98);}
 .dd-share-alts{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;}
 .dd-share-alt{display:inline-block;padding:0;border:0;background:none;font-family:inherit;font-size:12.5px;font-weight:700;color:var(--t2);-webkit-text-fill-color:var(--t2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
@@ -69,7 +69,7 @@
      was on seven things at once. Share is the one loud thing; the mode keeps
      its colour in the icon well only. */
   background:transparent;border:1px solid var(--border2);
-  color:var(--t1);-webkit-text-fill-color:var(--t1);-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+  color:var(--t1);-webkit-text-fill-color:var(--t1);-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
 .dd-up:active{transform:scale(0.985);}
 .dd-up-k{font-size:12.5px;font-weight:700;color:var(--t2);-webkit-text-fill-color:var(--t2);}
 .dd-up-main{display:flex;align-items:center;gap:12px;}
@@ -149,7 +149,7 @@
 /* The reminder asked for in words (21 Nov 2026): one button under the streak
    row, in the streak's own amber, tinted and never solid, so the green Share
    below stays the panel's one solid thing. */
-.dd-remind{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,170,0,0.42);background:rgba(255,170,0,0.10);color:var(--gold);-webkit-text-fill-color:var(--gold);font-family:inherit;font-size:14px;font-weight:800;letter-spacing:-0.1px;line-height:1.2;text-align:center;text-wrap:balance;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.dd-remind{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,170,0,0.42);background:rgba(255,170,0,0.10);color:var(--gold);-webkit-text-fill-color:var(--gold);font-family:inherit;font-size:14px;font-weight:800;letter-spacing:-0.1px;line-height:1.2;text-align:center;text-wrap:balance;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
 .dd-remind svg{flex:none;}
 /* The smallest phones (320 wide): the label stays on one line. */
 @media (max-width: 359px){.dd-remind{font-size:13px;padding:10px;gap:6px;}}

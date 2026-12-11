@@ -11,7 +11,7 @@
 .lg-week:focus{outline:none;}
 .lg-c{justify-content:center;text-align:center;}
 
-.lg-solid{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:12px 18px;border-radius:999px;border:0;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:15.5px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.lg-solid{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;padding:12px 18px;border-radius:999px;border:0;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:15.5px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
 .lg-solid:disabled{opacity:0.65;cursor:default;}
 .lg-solid:active{transform:scale(0.98);}
 .lg-links{display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;gap:0;}
@@ -89,7 +89,7 @@
 .lg-solo{display:flex;align-items:center;gap:10px;width:100%;min-height:72px;margin:0 0 12px;padding:12px 14px;border-radius:16px;border:1px solid var(--border);background:var(--s1);box-sizing:border-box;}
 .lg-solo-open{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:0;border:0;background:none;color:inherit;font-family:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;}
 /* Tinted, not solid: Home's one solid thing stays the next daily's Play. */
-.lg-solo-invite{flex:none;min-height:44px;padding:8px 13px;border-radius:999px;border:1px solid rgba(88,204,2,0.45);background:rgba(88,204,2,0.12);color:var(--accent);-webkit-text-fill-color:var(--accent);font-family:inherit;font-size:13px;font-weight:800;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.lg-solo-invite{flex:none;min-height:44px;padding:8px 13px;border-radius:999px;border:1px solid rgba(88,204,2,0.45);background:rgba(88,204,2,0.12);color:var(--accent);-webkit-text-fill-color:var(--accent);font-family:inherit;font-size:13px;font-weight:800;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
 .lg-solo-invite:active{transform:scale(0.98);}
 @media (prefers-reduced-motion: reduce){.lg-solo-invite:active{transform:none;}}
 .lg-home-chev{flex-shrink:0;color:var(--t3);-webkit-text-fill-color:var(--t3);}
@@ -128,7 +128,7 @@
 .lg-pg .lg-small[data-two] .lg-f{display:block;text-wrap:balance;}
 .lg-pg .lg-small[data-two] .lg-dot{display:none;}
 /* The one solid button on the page: as wide as its words plus 20 each side, never full width. */
-.lg-pg .lg-go{margin-top:16px;display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:16px;line-height:20px;font-weight:800;letter-spacing:0;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.lg-pg .lg-go{margin-top:16px;display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:44px;padding:0 20px;box-sizing:border-box;border:0;border-radius:999px;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);font-family:inherit;font-size:16px;line-height:20px;font-weight:800;letter-spacing:0;text-align:center;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
 .lg-pg .lg-go:disabled{opacity:0.65;cursor:default;}
 .lg-pg .lg-go:active{transform:scale(0.98);}
 .lg-pg .lg-bl{display:block;text-wrap:balance;position:relative;top:-0.5px;padding:6px 0;}

@@ -71,7 +71,7 @@
    tile, the steps and what it puts beside them. Filled, not outlined. */
 .qq .qq-hd{display:flex;align-items:center;gap:14px;position:relative;min-height:44px;}
 .quiz-wrap.qq .qq-tile{flex:none;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;border-radius:14px;background:var(--s1);color:var(--t2);display:grid;place-items:center;cursor:pointer;}
-.quiz-wrap.qq .qq-tile:hover{background:var(--s2);color:var(--t1);}
+@media (hover: hover) and (pointer: fine){.quiz-wrap.qq .qq-tile:hover{background:var(--s2);color:var(--t1);}}
 .qq .qq-tile svg{display:block;}
 .qq .qq-gap{flex:1;}
 /* A step per question: done ones green or red by how they went, the current one

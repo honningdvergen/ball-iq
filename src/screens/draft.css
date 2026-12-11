@@ -291,6 +291,6 @@ html.is-android .dr-take { padding-bottom: var(--foot-clear); }
 .dr-info .dr-source { margin: 4px 0 12px; }
 .dr-info-close {
   min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--border);
-  background: transparent; color: var(--t1); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+  background: transparent; color: var(--t1); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; transition: transform 120ms cubic-bezier(0.22,1,0.36,1);
 }
 .dr-info-close:active { transform: scale(0.97); }
