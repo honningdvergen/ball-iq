@@ -21,16 +21,22 @@ const CSS = readFileSync(fileURLToPath(new URL('../../src/app.css', import.meta.
  * The bar's geometry is stated three times with !important mirrors (base, the
  * display-mode:standalone block, the native >=1024 block); each one could bring
  * the transform back on the surface Alex is looking at, so all are checked.
+ *
+ * 12 Dec 2026 (motion audit item 8): a FOURTH tuck rule, in the Reduce Motion
+ * block at the end of app.css, takes the slide away (transform:none) so the bar
+ * only fades for those players. It moves nothing, so it is the one tuck allowed
+ * no translateY, and it must stay inside prefers-reduced-motion.
  */
 const blocks = [...CSS.matchAll(/(^|[\s,}])((?:html\.native-app\s+)?\.tab-bar(?:\.tab-bar--tucked)?|\.tab-bar--tucked)\s*\{([^}]*)\}/g)]
   .map((m) => ({ sel: m[2].trim(), body: m[3] }));
 
 describe('.tab-bar is centred by auto margins, never by a transform', () => {
-  it('finds the base rule, both mirrors and the three tucks (a zero means the scan broke)', () => {
+  it('finds the base rule, both mirrors and the three tucks, plus the Reduce Motion one (a zero means the scan broke)', () => {
     const positioned = blocks.filter((b) => /position:\s*fixed/.test(b.body));
     expect(positioned.length).toBe(3);
     const tucks = blocks.filter((b) => b.sel.includes('tab-bar--tucked'));
-    expect(tucks.length).toBe(3);
+    expect(tucks.length).toBe(4);
+    expect(tucks.filter((b) => /transform:\s*none/.test(b.body)).length).toBe(1);
   });
 
   it('no .tab-bar rule uses left:50% or translateX', () => {
@@ -49,8 +55,19 @@ describe('.tab-bar is centred by auto margins, never by a transform', () => {
   });
 
   it('the tuck only moves the bar down', () => {
-    for (const b of blocks.filter((x) => x.sel.includes('tab-bar--tucked'))) {
+    for (const b of blocks.filter((x) => x.sel.includes('tab-bar--tucked') && !/transform:\s*none/.test(x.body))) {
       expect(b.body, b.sel).toMatch(/transform:\s*translateY\(140%\)/);
     }
+  });
+
+  it('only Reduce Motion takes the slide away, and only from the tuck', () => {
+    const rule = 'html .tab-bar.tab-bar--tucked{transform:none !important;}';
+    const at = CSS.indexOf(rule);
+    expect(at).toBeGreaterThan(-1);
+    expect(CSS.indexOf(rule, at + 1)).toBe(-1);
+    // The nearest @media before it is the reduced one, and that block has not closed yet.
+    const media = CSS.lastIndexOf('@media', at);
+    expect(CSS.slice(media, media + 40)).toMatch(/^@media \(prefers-reduced-motion: reduce\)/);
+    expect(CSS.slice(media, at)).not.toMatch(/\n\}/);
   });
 });
