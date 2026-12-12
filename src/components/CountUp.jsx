@@ -3,13 +3,21 @@ import { haptic } from "../lib/feedback.js";
 
 // Animated count-up for score numbers. Moved out of App.jsx on 2026-09-06
 // (review E16). `haptic` comes from App along the seam the screens already use.
+// Reduce Motion: the number is simply there, with no wait and no count
+// (motion audit item 12, 12 Dec 2026). The same helper as Draft, Top 10 and
+// Mystery Race; copied, not imported, as they do.
+const isCalm = () => {
+  try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; }
+};
 export function CountUp({ value, duration = 900, delay = 150, triggerHaptic = false, suffix = "", ...rest }) {
-  const [display, setDisplay] = useState(0);
+  const [display, setDisplay] = useState(() => (isCalm() ? Number(value) || 0 : 0));
   const rafRef = useRef(null);
   const startRef = useRef(null);
   useEffect(() => {
     const target = Number(value) || 0;
     if (target === 0) { setDisplay(0); return; }
+    // The haptic still marks the score, at once.
+    if (isCalm()) { setDisplay(target); if (triggerHaptic && typeof haptic === "function") haptic("correct"); return; }
     const timeoutId = setTimeout(() => {
       const step = (t) => {
         if (!startRef.current) startRef.current = t;

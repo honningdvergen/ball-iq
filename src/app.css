@@ -1,14 +1,19 @@
 *{box-sizing:border-box;margin:0;padding:0;}
 
 /* Sprint #23 U3 P1: accessibility — global respect for the OS
-   "Reduce motion" preference. Neutralises every CSS animation
-   and transition in the app for users who've opted out, without
-   needing to retrofit each individual @keyframes rule. */
+   "Reduce motion" preference.
+   GENTLER, NOT A KILL SWITCH (motion audit, 12 Dec 2026). The universal rule
+   still keeps keyframe animations to one instant frame, because they mostly
+   carry movement. Transitions now run: they carry the colour and opacity
+   feedback (answers, pills, presses) a Reduce Motion player still needs. The
+   few things that would travel, the spinners that must keep turning and the
+   items that waited and then jumped are handled one element at a time in the
+   reduced block at the END of this file. Delays are never zeroed here: the
+   starting cover and Footle's reveal depend on theirs. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
 }
@@ -4398,3 +4403,18 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
    green, so the play-again button is the one green thing on the screen. */
 .mp-quiet{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;margin:0 0 10px;padding:12px 16px;border-radius:999px;background:var(--s1);border:1px solid var(--bd2);color:var(--text);font:700 14.5px/1.25 var(--font);cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-text-fill-color:currentColor;}
 .mp-quiet svg{flex:none;color:var(--t2);}
+
+/* REDUCE MOTION, ONE ELEMENT AT A TIME (motion audit, 12 Dec 2026; see the note
+   at the top of this file). Transitions run again under Reduce Motion, so:
+   - the tab bar fades away on scroll instead of sliding 140% down;
+   - the loading spinners keep turning, slower, instead of freezing (a frozen
+     ring reads as a stuck app);
+   - the result items that waited up to a second and then appeared in one jump
+     (score, title, the three boxes, "new best", a Trail club) are simply there.
+   Each selector beats the universal rule at the top by its own specificity. */
+@media (prefers-reduced-motion: reduce){
+  html .tab-bar.tab-bar--tucked{transform:none !important;}
+  .tab-bar.tab-bar{transition:opacity .2s ease !important;}
+  .state-spin,.btn-spin,.avatar-spinner{animation-duration:1.2s !important;animation-iteration-count:infinite !important;}
+  .score-big,.rc-title,.s-row .sbox,.new-best,.tt-club{animation-delay:0s !important;}
+}
