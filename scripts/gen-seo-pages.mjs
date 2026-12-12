@@ -6091,7 +6091,7 @@ ${footer()}`;
 // one for a reader whose calendar runs behind it).
 const TOP10_PLAY_CSS = `
   .t10-play{padding:4px 0 8px}
-  .t10-card{max-width:520px;margin:0 auto;padding:18px 18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:14px}
+  .t10-card{max-width:520px;margin:0;padding:18px 18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:14px}
   .t10-card h2{margin:0 0 6px;font-size:16px;font-weight:800;letter-spacing:-.01em}
   .t10-card p{margin:0 0 16px;font-size:13.5px;line-height:1.45;color:var(--tx3)}
   @media (max-width:520px){.t10-card .btn-green{display:flex;justify-content:center}}
