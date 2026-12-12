@@ -72,6 +72,12 @@ describe('the /football-grid/ hub', () => {
     // decision, not an oversight — do not add it to catch their traffic.
     expect(block.toLowerCase()).not.toContain('immaculate');
   });
+  it('claims no grid on the club pages, which have carried none since 26 Oct 2026', () => {
+    const gen = read('scripts/gen-seo-pages.mjs');
+    const block = gen.slice(gen.indexOf('const GRID_PAGE'), gen.indexOf('function buildGamesPage'));
+    expect(block).not.toMatch(/every club page|each club page|own grid/i);
+    expect(block).not.toContain('/#grid');
+  });
   it('is reachable: the grid is in the one games list', () => {
     expect(GAMES_NAV.some((g) => g.href === '/football-grid/')).toBe(true);
   });

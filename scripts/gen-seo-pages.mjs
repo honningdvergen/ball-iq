@@ -4532,13 +4532,13 @@ var c=document.getElementById('gm-countdown');if(c){var t=new Date(d);t.setHours
 const GRID_PAGE = {
   slug: 'football-grid',
   title: 'Football Grid — Daily Tiki-Taka-Toe Puzzle',
-  description: 'A new football grid every day. Nine cells, name a player for each pair of clubs. Free, no sign-up, and a different grid on every club page.',
+  description: 'A new football grid every day. Nine cells, name a player for each pair of clubs. Free, no sign-up.',
   h1: 'Football Grid',
   faq: [
     { q: 'Is this the same as tiki-taka-toe?',
       a: 'Yes — it is the same format. Three clubs down the side, three across the top, and you name a player who turned out for both clubs in each cell. Ours is built from a verified career database, so a cell is only ever set when we can confirm the overlap.' },
     { q: 'How often does the grid change?',
-      a: 'Every day, and the same grid is served to everyone. Each club page carries its own grid, so there is a different puzzle on Arsenal than on Liverpool on the same day.' },
+      a: 'Every day, at midnight local time, and everyone gets the same grid.' },
     { q: 'What happens if I name someone you do not have?',
       a: 'It says we cannot confirm them, not that you are wrong. Our records are a subset of football, so a player we cannot place at both clubs may still have played for both. We will never tell you a right answer is wrong.' },
     { q: 'Do I need an account?',
@@ -4549,7 +4549,11 @@ const GRID_PAGE = {
 function buildFootballGridPage() {
   const cfg = GRID_PAGE;
   const canonical = `${SITE.base}/${cfg.slug}/`;
-  // Every club page that actually carries a grid, so the links here are real.
+  // Every club with a fair grid; one of them is featured each day.
+  // ⚠️ CLUB PAGES HAVE CARRIED NO GRID SINCE 26 OCT 2026 (8d192d92). Until
+  // 12 Dec 2026 this page still linked 84 "<club> grid" anchors that no longer
+  // existed and its copy promised a grid per club. The grid plays here alone;
+  // tests/unit/games-hub.test.js keeps the promise from coming back.
   const withGrid = CLUBS.filter((c) => gridBuilder().sectionFor(c.club, c.slug, gridDayIndex(), gridAbsDay()));
   if (!withGrid.length) return;
   // The featured grid rotates, so the hub is a different puzzle each day rather
@@ -4579,16 +4583,9 @@ ${NAV}
 <section class="sec narrow">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="${SITE.base}/">Home</a> › <span>Football Grid</span></nav>
 <h1 style="font-weight:800">${esc(cfg.h1)}</h1>
-<p class="hero-sub" style="margin:8px 0 0;color:var(--tx2);font-size:16px;max-width:60ch">Three clubs down, three across. Name a player who turned out for both — nine cells, nine guesses. A new grid every day, and a different one on every club page.</p>
+<p class="hero-sub" style="margin:8px 0 0;color:var(--tx2);font-size:16px;max-width:60ch">Three clubs down, three across. Name a player who turned out for both: nine cells, nine guesses. A new grid every day.</p>
 </section>
 ${grid.html}
-<section class="sec narrow">
-<h2>A grid on every club</h2>
-<p style="margin:0 0 14px;color:var(--tx2);max-width:62ch">Most football grids give you one puzzle a day for a whole league. Every club below has its own, built from that club's real career overlaps.</p>
-<div class="fg-clubs">
-${withGrid.map((c) => `<a class="fg-club" href="${SITE.base}/quiz/${c.slug}/#grid">${esc(c.name)} grid</a>`).join('\n')}
-</div>
-</section>
 ${appCtaBand('the grid')}
 <section class="sec narrow">
 <h2>Football Grid — FAQ</h2>
@@ -4599,7 +4596,7 @@ ${footer()}`;
   const dir = resolve(DIST, cfg.slug);
   mkdirSync(dir, { recursive: true });
   writeFileSync(resolve(dir, 'index.html'), html, 'utf8');
-  console.log(`  ✓ /${cfg.slug}/ — hub + ${withGrid.length} club grids linked (featured: ${feat.name})`);
+  console.log(`  ✓ /${cfg.slug}/ — featured: ${feat.name}, one of ${withGrid.length} clubs with a fair grid`);
 }
 
 function buildGamesPage() {
