@@ -26,6 +26,7 @@ import { SpeedInsights } from '@vercel/speed-insights/react';
 import { mpCreateRoom, mpJoinRoom, mpLeaveRoom, mpLookupRoom, useMpRetryStatus } from './multiplayerRpc.js';
 import { serverErrorKey, logServerError } from './lib/serverErrors.js';
 import { useModalA11y, closeTopModal, anyModalOpen } from './useModalA11y.js';
+import { useSheetExit } from './useSheetExit.js';
 import VersionBanner from './VersionBanner.jsx';
 import { useInstallPrompt, useInstallBanner } from './installPrompt.js';
 import { FOOTLE_SHORT } from './lib/modeCopy.js';
@@ -7795,6 +7796,11 @@ function AppInner() {
   const leaveRoomModalRef = useRef(null);
   const howToPlayRef = useRef(null);
   useModalA11y({ isOpen: showFriendsPicker, onClose: () => setShowFriendsPicker(false), ref: friendsPickerRef });
+  // These three sheets leave as they came (motion audit item 24, 12 Dec 2026): src/useSheetExit.js
+  // keeps each drawn for its 200 ms exit; the open state itself still turns false at the tap.
+  const friendsSheet = useSheetExit(showFriendsPicker);
+  const rateSheet = useSheetExit(!!showRatePrompt);
+  const nameSheet = useSheetExit(!!askShareName);
   // Escape and the back gesture close the sheet through here; the backdrop and
   // "Maybe later" already log rate-prompt-dismissed with their `how`, and this
   // exit did not — so a third of dismissals were invisible to the funnel.
@@ -8148,8 +8154,8 @@ function AppInner() {
             itself reads "Start here". Cleared where it always was — when any
             game starts (see startMode). */}
         {/* Rate prompt */}
-        {askShareName && (
-          <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:998,display:"flex",alignItems:"flex-end",animation:"fadeIn 0.2s ease"}} onClick={cancelShareName}>
+        {nameSheet.drawn && (
+          <div className={nameSheet.cls} aria-hidden={nameSheet.hidden} style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:998,display:"flex",alignItems:"flex-end"}} onClick={cancelShareName}>
             <div ref={shareNameRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("sn.aria")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(40px + env(safe-area-inset-bottom, 34px))",textAlign:"center",animation:"slideUp 0.3s cubic-bezier(0.22,1,0.36,1)"}} onClick={e => e.stopPropagation()}>
               <div style={{marginBottom:12}}><span className="mark-well is-grn" aria-hidden="true"><Share size={22} strokeWidth={2.2} /></span></div>
               <div style={{fontSize:20,fontWeight:800,marginBottom:8,color:"var(--t1)"}}>{t("sn.title")}</div>
@@ -8174,8 +8180,8 @@ function AppInner() {
             </div>
           </div>
         )}
-        {showRatePrompt && (
-          <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:998,display:"flex",alignItems:"flex-end",animation:"fadeIn 0.3s ease"}} onClick={() => { loopEvent("rate-prompt-dismissed", { view: rateView, how: "backdrop" }); setShowRatePrompt(false); }}>
+        {rateSheet.drawn && (
+          <div className={rateSheet.cls} aria-hidden={rateSheet.hidden} style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:998,display:"flex",alignItems:"flex-end"}} onClick={() => { loopEvent("rate-prompt-dismissed", { view: rateView, how: "backdrop" }); setShowRatePrompt(false); }}>
             <div ref={ratePromptRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("rt.aria", { app: APP_NAME })} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(48px + env(safe-area-inset-bottom, 34px))",textAlign:"center"}} onClick={e => e.stopPropagation()}>
               {rateView === "ask" ? (
                 <>
@@ -8431,8 +8437,8 @@ function AppInner() {
         {streakToast && <div className={`streak-toast${tabBarShown ? " over-tabs" : ""}`} role="status" aria-live="polite"><Flame size={15} strokeWidth={2.6} aria-hidden="true" /><span>{rich(t("ts.dayStreak"), { s: <strong>{t("ts.dayStreakB", { n: streakToast })}</strong> })}</span></div>}
 
         {/* ── PLAY WITH FRIENDS SHEET ── */}
-        {showFriendsPicker && (
-          <div className="diff-overlay" onClick={() => setShowFriendsPicker(false)}>
+        {friendsSheet.drawn && (
+          <div className={`diff-overlay ${friendsSheet.cls}`} aria-hidden={friendsSheet.hidden} onClick={() => setShowFriendsPicker(false)}>
             <div ref={friendsPickerRef} tabIndex={-1} className="diff-sheet" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true">
               <div className="diff-sheet-title">{t("tab.online")}</div>
               <div className="diff-sheet-sub">{t("fp.who")}</div>
