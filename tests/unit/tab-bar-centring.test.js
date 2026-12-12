@@ -25,7 +25,8 @@ const CSS = readFileSync(fileURLToPath(new URL('../../src/app.css', import.meta.
  * 12 Dec 2026 (motion audit item 8): a FOURTH tuck rule, in the Reduce Motion
  * block at the end of app.css, takes the slide away (transform:none) so the bar
  * only fades for those players. It moves nothing, so it is the one tuck allowed
- * no translateY, and it must stay inside prefers-reduced-motion.
+ * no translateY, and it must stay inside prefers-reduced-motion. It names the
+ * native app's >=1024 mirror too (html.native-app), which outranks plain html.
  */
 const blocks = [...CSS.matchAll(/(^|[\s,}])((?:html\.native-app\s+)?\.tab-bar(?:\.tab-bar--tucked)?|\.tab-bar--tucked)\s*\{([^}]*)\}/g)]
   .map((m) => ({ sel: m[2].trim(), body: m[3] }));
@@ -61,7 +62,7 @@ describe('.tab-bar is centred by auto margins, never by a transform', () => {
   });
 
   it('only Reduce Motion takes the slide away, and only from the tuck', () => {
-    const rule = 'html .tab-bar.tab-bar--tucked{transform:none !important;}';
+    const rule = 'html .tab-bar.tab-bar--tucked,html.native-app .tab-bar.tab-bar--tucked{transform:none !important;}';
     const at = CSS.indexOf(rule);
     expect(at).toBeGreaterThan(-1);
     expect(CSS.indexOf(rule, at + 1)).toBe(-1);

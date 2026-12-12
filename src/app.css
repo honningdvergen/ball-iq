@@ -4441,10 +4441,11 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
      ring reads as a stuck app);
    - the result items that waited up to a second and then appeared in one jump
      (score, title, the three boxes, "new best", a Trail club) are simply there.
-   Each selector beats the universal rule at the top by its own specificity. */
+   Each selector beats the universal rule at the top by its own specificity; the
+   html.native-app copies match the native app's own >=1024 mirrors, which are more specific. */
 @media (prefers-reduced-motion: reduce){
-  html .tab-bar.tab-bar--tucked{transform:none !important;}
-  .tab-bar.tab-bar{transition:opacity .2s ease !important;}
+  html .tab-bar.tab-bar--tucked,html.native-app .tab-bar.tab-bar--tucked{transform:none !important;}
+  .tab-bar.tab-bar,html.native-app .tab-bar.tab-bar{transition:opacity .2s ease !important;}
   .state-spin,.btn-spin,.avatar-spinner{animation-duration:1.2s !important;animation-iteration-count:infinite !important;}
   .score-big,.rc-title,.s-row .sbox,.new-best,.tt-club{animation-delay:0s !important;}
 }
