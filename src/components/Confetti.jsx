@@ -11,11 +11,18 @@ export function Confetti() {
     const ctx = canvas.getContext("2d");
     // visualViewport reflects the actual visible area (excludes a collapsed
     // mobile URL bar). innerWidth/Height fall back for older WebViews.
-    canvas.width = window.visualViewport?.width ?? window.innerWidth;
-    canvas.height = window.visualViewport?.height ?? window.innerHeight;
+    const W = window.visualViewport?.width ?? window.innerWidth;
+    const H = window.visualViewport?.height ?? window.innerHeight;
+    // Drawn at the screen's own resolution, in CSS pixels: at 1x it was stretched
+    // 3x on an iPhone and blurry (motion audit item 9, 12 Dec 2026). Capped at 3x,
+    // which is every phone's screen today.
+    const dpr = Math.min(window.devicePixelRatio || 1, 3);
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     const pieces = Array.from({length:80}, () => ({
-      x: Math.random() * canvas.width,
-      y: Math.random() * canvas.height - canvas.height,
+      x: Math.random() * W,
+      y: Math.random() * H - H,
       w: Math.random() * 10 + 5,
       h: Math.random() * 6 + 3,
       r: Math.random() * Math.PI * 2,
@@ -24,18 +31,22 @@ export function Confetti() {
       vx: (Math.random() - 0.5) * 2,
       color: ["#58CC02","#FFC800","#FF4B4B","#1CB0F6","#CE82FF","#FF9600"][Math.floor(Math.random()*6)],
     }));
-    let alive = true;
-    const draw = () => {
+    let alive = true, last = 0;
+    // Moves by elapsed time, as tuned at 60 frames a second: the same fall on a
+    // 30, 60 or 120 Hz screen. A stall counts as at most 50 ms, so nothing jumps.
+    const draw = (now) => {
       if (!alive) return;
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const k = last ? Math.min(now - last, 50) / 16.667 : 1;
+      last = now;
+      ctx.clearRect(0, 0, W, H);
       pieces.forEach(p => {
-        p.y += p.vy; p.x += p.vx; p.r += p.dr;
+        p.y += p.vy * k; p.x += p.vx * k; p.r += p.dr * k;
         ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r);
-        ctx.fillStyle = p.color; ctx.globalAlpha = Math.max(0, 1 - p.y / canvas.height);
+        ctx.fillStyle = p.color; ctx.globalAlpha = Math.max(0, 1 - p.y / H);
         ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
         ctx.restore();
       });
-      if (pieces.some(p => p.y < canvas.height)) requestAnimationFrame(draw);
+      if (pieces.some(p => p.y < H)) requestAnimationFrame(draw);
     };
     requestAnimationFrame(draw);
     return () => { alive = false; };
