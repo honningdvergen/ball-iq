@@ -123,9 +123,8 @@ body.biq-web.in-focused-play .wd-grid{--wd-chrome:474px;}
 .wd-row--active .wd-tile{border-color:var(--wd-edge);}
 .wd-row--future .wd-tile{opacity:0.45;}
 .wd-tile--next{border-color:rgba(88,204,2,0.55);box-shadow:inset 0 0 0 1px rgba(88,204,2,0.14);}
-@media (prefers-reduced-motion: no-preference) {
-  .wd-tile--next{animation:wdNextPulse 1.9s ease-in-out infinite;}
-}
+/* The caret is still: it no longer pulses the whole game while the player thinks; the green
+   edge already marks the box (motion audit item 13, 12 Dec 2026). */
 .wd-tile.wd-green{background:var(--accent);border-color:var(--accent);color:var(--bg);--wd-face:var(--accent);--wd-ink:var(--bg);}
 .wd-tile.wd-yellow{background:var(--gold);border-color:var(--gold);color:var(--bg);--wd-face:var(--gold);--wd-ink:var(--bg);}
 .wd-tile.wd-grey{background:#2E323E;border-color:#2E323E;color:var(--text);--wd-face:#2E323E;--wd-ink:var(--text);}

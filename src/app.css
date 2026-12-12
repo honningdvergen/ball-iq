@@ -2325,9 +2325,6 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
    a glance: the active row is brighter, the next slot carries a soft accent
    caret, and unplayed rows recede. Colour/size only — no layout change, so the
    grid still fits every word length. */
-@media (prefers-reduced-motion: no-preference){
-  @keyframes wdNextPulse{0%,100%{border-color:rgba(88,204,2,0.4);}50%{border-color:rgba(88,204,2,0.85);}}
-}
 /* ⚠️ 1.08:1 AGAINST THE PAGE. --s2 (#1B1E27) is all but the page colour, so a
    letter ruled OUT looked the same as one never guessed — in the mode whose
    whole feedback language is three tile states. Home's hero has always used a
