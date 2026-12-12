@@ -23,11 +23,17 @@ import { loopEvent } from "../lib/funnel.js";
 // two things here are quiet, a league pill and a way to put the card away.
 const WHAT = { footle: "Footle", trail: "Transfer Trail", top10: "Top 10" };
 const counted = new Set();
+// Replies whose drop-in has played, this page life (motion audit item 20, 12 Dec 2026). The
+// card used to slide in again on every return to Home: a remount replayed it, and so did the
+// Home tab coming back from display:none, which restarts a CSS animation. The entrance class
+// now comes off once it has played, and a remount does not put it back.
+const entered = new Set();
 const inLeague = () => { try { return localStorage.getItem("biq_league_member") === "1"; } catch { return false; } };
 
 export default function MateReplyCard({ onStartLeague }) {
   const t = useT();
   const [queue, setQueue] = useState([]);
+  const [settled, setSettled] = useState("");
   useEffect(() => {
     let alive = true;
     const load = () => fetchNewReplies().then((l) => { if (alive) setQueue(l); }).catch(() => {});
@@ -69,8 +75,10 @@ export default function MateReplyCard({ onStartLeague }) {
       window.location.assign(`/play?${q.toString()}`);
     } catch { /* nothing to do */ }
   };
+  const enter = !entered.has(shownKey) && settled !== shownKey;
+  const landed = (e) => { if (e.target !== e.currentTarget) return; entered.add(shownKey); setSettled(shownKey); };
   return (
-    <section className={`mr-card${r > 0 ? " is-win" : ""}`} aria-label={t("mr.played", { name, what: WHAT[reply.game] })}>
+    <section className={`mr-card${r > 0 ? " is-win" : ""}${enter ? " is-in" : ""}`} onAnimationEnd={landed} aria-label={t("mr.played", { name, what: WHAT[reply.game] })}>
       <div className="mr-top">
         <span className="mr-kicker"><Swords size={14} strokeWidth={2.4} aria-hidden="true" /> {t("mr.played", { name, what: WHAT[reply.game] })}</span>
         <button type="button" className="mr-x" onClick={putAway} aria-label={t("mr.close")}><X size={16} strokeWidth={2.4} aria-hidden="true" /></button>
