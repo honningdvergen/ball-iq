@@ -6377,6 +6377,11 @@ function buildSitemap(livePages, listPages = [], esPages = [], questionPages = [
 // Rotated 2 Dec 2026: every ping with the old key (967335a8…) got HTTP 403
 // "UserForbiddedToAccessSite: verify the site using the key" although its file served
 // 200; Bing had cached a failed key check. Watch the next build log for this line.
+// ⚠️ 13 Dec 2026: the new key got the same 403 from bing.com/indexnow AND
+// api.indexnow.org (which answers with Bing's error), while yandex.com/indexnow
+// took the same key at once (200/202) and Bing Webmaster Tools > IndexNow listed
+// that URL minutes later ("Source: Self"): engines share every submission. So
+// the ping goes to Yandex, which reaches Bing. Do not rotate the key again.
 const INDEXNOW_KEY = '6ebe57403dfb793e224ef7dab711ac60';
 async function pingIndexNow(urlList) {
   if (process.env.VERCEL_ENV !== 'production') {
@@ -6384,7 +6389,7 @@ async function pingIndexNow(urlList) {
     return;
   }
   try {
-    const res = await fetch('https://api.indexnow.org/indexnow', {
+    const res = await fetch('https://yandex.com/indexnow', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json; charset=utf-8' },
       body: JSON.stringify({
