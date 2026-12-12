@@ -147,11 +147,19 @@ export const PRUNED = new Set([
   //    7 impressions all November (arsenal) against 878 before. Google keeps the daily
   //    games, the games hub, the lists, Home and the plain pages. Alex: "yes go ahead".
   //    The quiz hubs go too: with their pages gone they are lists of links Google can't see.
+  //    ⚠️ BACK IN GOOGLE, 7 Dec 2026 (wave one, Alex: "let's say the big club quiz
+  //    pages already ... Let's make sure that they all kind of look a bit different
+  //    from each other"): Arsenal, Liverpool, Chelsea, Barcelona, Real Madrid and
+  //    Manchester City left this list after each was rewritten as its own page
+  //    (scripts/seo/club-own.mjs: own prose, own section in its own shape, own
+  //    headings and order; overlap measured with scripts/seo/club-overlap.mjs).
+  //    A club leaves this list ONLY with an entry in club-own.mjs. Next wave after
+  //    the Search Console read about 21 Dec 2026, a few pages at a time.
   '/quiz/', '/es/quiz/', '/pt/quiz/', '/tr/quiz/', '/it/quiz/', '/de/quiz/', '/nl/quiz/', '/id/quiz/',
   '/quiz/premier-league/', '/quiz/champions-league/', '/quiz/la-liga/', '/quiz/serie-a/',
-  '/quiz/bundesliga/', '/quiz/super-lig/', '/quiz/chivas/', '/quiz/arsenal/', '/quiz/liverpool/',
-  '/quiz/manchester-united/', '/quiz/manchester-city/', '/quiz/tottenham/', '/quiz/chelsea/',
-  '/quiz/newcastle/', '/quiz/barcelona/', '/quiz/real-madrid/', '/quiz/bayern-munich/', '/quiz/psg/',
+  '/quiz/bundesliga/', '/quiz/super-lig/', '/quiz/chivas/',
+  '/quiz/manchester-united/', '/quiz/tottenham/',
+  '/quiz/newcastle/', '/quiz/bayern-munich/', '/quiz/psg/',
   '/quiz/inter-milan/', '/quiz/juventus/', '/quiz/ac-milan/', '/quiz/borussia-dortmund/',
   '/quiz/galatasaray/', '/quiz/celtic/', '/quiz/rangers/', '/quiz/feyenoord/', '/quiz/besiktas/',
   '/quiz/red-star-belgrade/', '/quiz/aston-villa/', '/quiz/everton/', '/quiz/leeds-united/',

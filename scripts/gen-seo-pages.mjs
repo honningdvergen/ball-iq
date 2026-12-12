@@ -103,6 +103,7 @@ import { GAMES_NAV } from '../src/marketing/siteNav.js';
 import { recentFootleAnswers } from './seo/footle-answer-page.mjs';
 import { recentDailyDays } from './seo/daily-answers-page.mjs';
 import { CLUBS } from './seo/clubs.mjs';
+import { CLUB_OWN, renderOwnFeature, CLUB_OWN_CSS } from './seo/club-own.mjs';
 import { MOVED_QUESTION_SLUGS } from './seo/moved-questions.mjs';
 import { CURATED_FACTS as FUN_FACTS } from './seo/funFactsCurated.js';
 import { tiersFor, DEFAULT_TIERS } from './seo/clubTiers.mjs';
@@ -1278,7 +1279,7 @@ const WIDGET_CAP = 60;
 // `fold`: show this many answers open and the rest under ONE disclosure
 // ("Show the other N"), so a 58-question club page is not 25 phone screens
 // of answers while nothing is hidden behind a per-question button.
-function renderAnswerList(name, rows, { spread = 0, fold = 0 } = {}) {
+function renderAnswerList(name, rows, { spread = 0, fold = 0, heading, sub: ownSub } = {}) {
   const picked = spreadPick(rows, spread);
   // Answers are VISIBLE (29 Oct 2026). The searches that brought these pages
   // their traffic were "liverpool quiz with answers", "arsenal quiz with
@@ -1287,7 +1288,7 @@ function renderAnswerList(name, rows, { spread = 0, fold = 0 } = {}) {
   // button every answer and explanation (60% of the page's words) was hidden
   // until tapped, which served neither them nor a crawler weighing the page.
   // The paced widget above still hides its answers, so the game is intact.
-  const sub = picked.length < rows.length
+  const sub = ownSub !== undefined ? ownSub : picked.length < rows.length
     ? 'A selection from the quiz above, from the easiest to the hardest, each with its answer and the reason it is right. Play the quiz first if you want a clean score.'
     : 'Every question from the quiz above, each with its answer and the reason it is right. Play the quiz first if you want a clean score.';
   const item = (r) => `<li><p class="ans-q">${nbHtml(r.q)}</p><p class="ans-a"><b>${nbHtml(r.o[r.a])}.</b>${r.hint ? ` ${esc(r.hint)}` : ''}</p></li>`;
@@ -1297,8 +1298,8 @@ function renderAnswerList(name, rows, { spread = 0, fold = 0 } = {}) {
     ? `\n<li class="ans-more"><details><summary>Show the other ${rest.length} questions</summary><ol class="ans-list" start="${open.length + 1}">\n${rest.map(item).join('\n')}\n</ol></details></li>`
     : '';
   return `<section class="sec narrow" id="answers">
-<h2>${esc(name)} quiz answers, explained</h2>
-<p class="sub">${sub}</p>
+<h2>${esc(heading || `${name} quiz answers, explained`)}</h2>
+${sub ? `<p class="sub">${sub}</p>` : ''}
 <ol class="ans-list">
 ${open.map(item).join('\n')}${more}
 </ol>
@@ -2446,7 +2447,15 @@ ${footer(cfg.lang)}`;
   return { lang: cfg.lang, canonical, clubs: clubsInLang.length };
 }
 
-function buildClubPage(cfg, clubPages, catPages, playerPages = [], nationPages = []) {
+function buildClubPage(baseCfg, clubPages, catPages, playerPages = [], nationPages = []) {
+  // ⚠️ OWN PAGES (7 Dec 2026, scripts/seo/club-own.mjs): a club written as its
+  // own page replaces the clubs.mjs title, description, h1, prose and FAQ, and
+  // gets its own hero figures, section, headings and section order. These are
+  // the club pages Google is allowed to index again; see the note there.
+  const own = CLUB_OWN[baseCfg.slug] || null;
+  const cfg = own
+    ? { ...baseCfg, title: own.title, description: own.description, h1: own.h1, intro: own.intro, faq: own.faq }
+    : baseCfg;
   const all = clubRows(cfg.club);
   const hints = clubHintRows(cfg.club);
   if (hints.length < MIN_HINTS) {
@@ -2490,6 +2499,7 @@ function buildClubPage(cfg, clubPages, catPages, playerPages = [], nationPages =
   // a question or the prose changes, printed in the byline and the sitemap.
   const changed = lastmodFor(`/quiz/${cfg.slug}/`, contentKeyOf({
     rows: all.map((r) => [r.id, r.q, r.o, r.a, r.hint || '']), intro: cfg.intro, faq: cfg.faq || null, title: cfg.title, description: cfg.description,
+    ...(own ? { own } : {}),
   }));
   // ⚠️ null when this club has no FAIR grid — 76 of 96 pages qualify. A page
   // with a thin or mismatched grid is worse than a page without one.
@@ -2568,7 +2578,21 @@ function buildClubPage(cfg, clubPages, catPages, playerPages = [], nationPages =
       { hreflang: 'x-default', href: canonical },
     ]
     : [];
-  const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld, ads: true, ogImage, alternates, accent: CLUB_COLOR[cfg.slug] })}
+  const H = own?.headings || {};
+  // Below the link mesh: the club's own sections, in its own order.
+  const SECTIONS = {
+    feature: () => (own?.feature ? renderOwnFeature(own.feature) : ''),
+    about: () => renderClubAbout(cfg.name, rest, H.about),
+    answers: () => renderAnswerList(cfg.name, quizRows, { fold: 20, heading: H.answers, sub: own ? (own.answersSub ?? '') : undefined }),
+    faq: () => `<section class="sec narrow">
+<h2 id="faq">${esc(H.faq || `${cfg.name} quiz — FAQ`)}</h2>
+${renderFaq(cfg.faq)}
+</section>`,
+  };
+  const lower = own
+    ? own.order.map((k) => SECTIONS[k]()).join('\n')
+    : [SECTIONS.about(), SECTIONS.answers(), clubCheckLine(), SECTIONS.faq()].join('\n');
+  const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld, ads: true, ogImage, alternates, accent: CLUB_COLOR[cfg.slug], extraHead: own ? CLUB_OWN_CSS : '' })}
 <body>
 ${NAV}
 <main id="main">
@@ -2586,7 +2610,8 @@ ${heroTwoCol({
     // the description is the snippet, and a page that opens with its own
     // snippet reads as written for the result page (26 Oct 2026).
     lead,
-    chips: [
+    // Own pages show three facts about the club itself (club-own.mjs).
+    chips: own ? own.chips : [
       // ⚠️ NO COUNTS. See the note on the stat strip in audit-no-question-count.mjs
       // — this row printed "556 questions / 151 hard ones" live.
       { n: 'Free', label: 'always' },
@@ -2620,7 +2645,7 @@ ${/* 26 Oct 2026: the second app band and the Football Grid are gone from club
      Google's who / how / when. */''}
 <p class="byline" data-nosnippet>Questions researched against sources and verified by Alex, who makes Ball IQ in Oslo &middot; Updated ${niceDate(changed)} &middot; <a href="${SITE.base}/about/">How they are checked</a></p>
 <section class="sec">
-<h2>More quizzes to try</h2>
+<h2>${esc(H.more || 'More quizzes to try')}</h2>
 ${renderTiles(related.slice(0, 12))}
 <p class="tiles-all"><a href="${SITE.base}/quiz/clubs/">All club quizzes &rarr;</a></p>
 ${/* Link to this club's TEXT Q&A page. Without this the /questions layer
@@ -2651,18 +2676,12 @@ ${/* ⚠️ THE WORDING IS A STATEMENT, NOT AN OFFER. It read "Prefer another
      to pass authority to a layer that was orphaned, and a bare language name
      would carry none of the club keyword. */''}
 ${twins.length ? `<p style="margin:10px 2px 0;color:var(--tx3);font-size:13.5px">Other languages: ${twins.map((t) => `<a href="${SITE.base}/${t.lang}/quiz/${cfg.slug}/" hreflang="${t.lang}" style="color:var(--grn);font-weight:600">${esc(LANG_LABEL[t.lang] || t.lang)} — ${esc(t.h1)}</a>`).join(' · ')}</p>` : ''}
-${renderListLinks(cfg.name)}
+${renderListLinks(cfg.name, own ? { heading: H.lists, sub: '' } : {})}
 </section>
 ${/* Prose AFTER the band + mesh, per the ACTION BEFORE PROSE note above: the
      write-up is now open and on the page, which is what the reviewer needed;
      it does not need to push the install band and the mesh below the cliff. */''}
-${renderClubAbout(cfg.name, rest)}
-${renderAnswerList(cfg.name, quizRows, { fold: 20 })}
-${clubCheckLine()}
-<section class="sec narrow">
-<h2 id="faq">${esc(cfg.name)} quiz — FAQ</h2>
-${renderFaq(cfg.faq)}
-</section>
+${lower}
 ${adSlot('afterFaq')}
 </main>
 ${footer()}`;
@@ -2941,12 +2960,12 @@ function listsMentioning(name, limit = 4) {
   return hits.sort((a, b) => b.n - a.n).slice(0, limit);
 }
 
-function renderListLinks(name) {
+function renderListLinks(name, { heading, sub = 'Free reference tables — every winner, every top scorer, checked and dated.' } = {}) {
   const hits = listsMentioning(name);
   if (!hits.length) return '';
   return `<section class="sec narrow">
-<h2 id="records">${esc(name)} in the record books</h2>
-<p class="sub" style="color:var(--tx3);margin:-6px 0 14px">Free reference tables — every winner, every top scorer, checked and dated.</p>
+<h2 id="records">${esc(heading || `${name} in the record books`)}</h2>
+${sub ? `<p class="sub" style="color:var(--tx3);margin:-6px 0 14px">${esc(sub)}</p>` : ''}
 <ul class="llinks">${hits.map((h) => `<li><a href="${SITE.base}/lists/${h.slug}/"><span class="llink-t">${esc(h.h1)}</span><span class="llink-n">${h.n} entries</span></a></li>`).join('')}</ul>
 </section>`;
 }
