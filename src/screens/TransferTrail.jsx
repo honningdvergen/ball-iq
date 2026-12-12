@@ -123,6 +123,15 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
   const [attempts, setAttempts] = useState(() => savedAtMount.current.attempts || []);
   const [entry, setEntry] = useState("");
   const [shake, setShake] = useState(false);
+  // ONE shake timer (motion audit item 29, 12 Dec 2026): a second wrong guess inside 420 ms
+  // used to be cut short by the first guess's timer. Each shake now runs its full 420 ms.
+  const shakeTimer = useRef(0);
+  const shakeOnce = useCallback(() => {
+    clearTimeout(shakeTimer.current);
+    setShake(true);
+    shakeTimer.current = setTimeout(() => setShake(false), 420);
+  }, []);
+  useEffect(() => () => clearTimeout(shakeTimer.current), []);
   const [giveUpArmed, setGiveUpArmed] = useState(false);
 
   const won = attempts.some((a) => !a.skipped && guessMatchesPlayer(a.text, player));
@@ -222,8 +231,8 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
     // a wall of silence in the newer modes. Paired with the haptics that were
     // already here, so the two channels always agree.
     if (hit) { haptic("hardCorrect"); playSound("correct"); }
-    else { haptic("wrong"); playSound("wrong"); setShake(true); setTimeout(() => setShake(false), 420); }
-  }, [done, entry, player, misses]);
+    else { haptic("wrong"); playSound("wrong"); shakeOnce(); }
+  }, [done, entry, player, misses, shakeOnce]);
 
   // GIVE UP (Alex, playing 213 on 4 Dec: "i was completely clueless on which
   // player it was"). Two taps, as in Mystery Player and Top 10. It spends the
@@ -613,7 +622,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
                 // lib/trail.js, enterGuess: a guess is a player, never loose text.
                 const name = enterGuess({ text: entry, isAnswer: guessMatchesPlayer(entry.trim(), player), top: suggestions[0]?.name, poolReady: pool.length > 0 });
                 if (name) submit(false, name);
-                else if (entry.trim()) { setShake(true); setTimeout(() => setShake(false), 420); }
+                else if (entry.trim()) shakeOnce();
               }}
               placeholder={t("game.typePlayer")}
               aria-label={t("game.yourGuess")}

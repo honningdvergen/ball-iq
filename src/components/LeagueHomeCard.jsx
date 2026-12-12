@@ -48,6 +48,10 @@ export default function LeagueHomeCard({ onOpen, onOpenAll, onStart, wait = null
   // One share sheet at a time: a second tap while it is open throws, and the
   // fallback would then claim "Link copied" and count a second invite.
   const sharing = useRef(false);
+  // ONE "Copied" timer (motion audit item 29, 12 Dec 2026): a second copy restarts the 2.2 s,
+  // instead of the first copy's timer clearing it early.
+  const copiedTimer = useRef(0);
+  useEffect(() => () => clearTimeout(copiedTimer.current), []);
   useEffect(() => {
     let alive = true;
     // Only the newest fetch may answer: a slow first one must not put an
@@ -107,7 +111,7 @@ export default function LeagueHomeCard({ onOpen, onOpenAll, onStart, wait = null
       try { via = await shareInvite(inviteShareText(l.name, url)); } finally { sharing.current = false; }
       if (!via) return;
       loopEvent("league-invite-share", { via, from });
-      if (via === "copy") { setCopied(true); setTimeout(() => setCopied(false), 2200); }
+      if (via === "copy") { clearTimeout(copiedTimer.current); setCopied(true); copiedTimer.current = setTimeout(() => setCopied(false), 2200); }
     };
     return (
       <div className="lg-solo" role="group" aria-label={l.name}>

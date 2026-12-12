@@ -297,6 +297,15 @@ function MultiplayerLobby({ code, onExit, defaultName, defaultAvatar, onRematch,
   const [startError, setStartError] = useState("");
   const [showReconnecting, setShowReconnecting] = useState(false);
   const [copyToast, setCopyToast] = useState("");
+  // ONE "Copied" timer (motion audit item 29, 12 Dec 2026): a second copy inside the first's
+  // time used to be cleared early by the first copy's timer. Each note now gets its full time.
+  const copyTimer = useRef(0);
+  const flashCopy = useCallback((msg, ms) => {
+    clearTimeout(copyTimer.current);
+    setCopyToast(msg);
+    copyTimer.current = setTimeout(() => setCopyToast(""), ms);
+  }, []);
+  useEffect(() => () => clearTimeout(copyTimer.current), []);
   // Host-chosen format. "classic" = 10Q race, "sprint" = 5Q race,
   // "survival" = 15Q escalating elimination (sets room.mode='survival').
   // Lobby-only state (the actual question count lands in startGame's
@@ -438,12 +447,11 @@ function MultiplayerLobby({ code, onExit, defaultName, defaultAvatar, onRematch,
     try { loopEvent('mp-invite-shared', { via: 'code' }); } catch {}
     try {
       await navigator.clipboard.writeText(code);
-      setCopyToast(tNow("share.mpCodeCopied"));
+      flashCopy(tNow("share.mpCodeCopied"), 1800);
     } catch {
-      setCopyToast(tNow("share.mpCopyFail"));
+      flashCopy(tNow("share.mpCopyFail"), 1800);
     }
-    setTimeout(() => setCopyToast(""), 1800);
-  }, [code]);
+  }, [code, flashCopy]);
 
   // Sprint #92 GGG4: share the path-based invite URL via the native iOS
   // share sheet (@capacitor/share) on native, navigator.share on web,
@@ -484,13 +492,11 @@ function MultiplayerLobby({ code, onExit, defaultName, defaultAvatar, onRematch,
     }
     try {
       await navigator.clipboard.writeText(`${text} ${url}`);
-      setCopyToast(tNow("share.mpInviteCopied"));
-      setTimeout(() => setCopyToast(""), 2200);
+      flashCopy(tNow("share.mpInviteCopied"), 2200);
     } catch {
-      setCopyToast(tNow("share.mpShareFail"));
-      setTimeout(() => setCopyToast(""), 2200);
+      flashCopy(tNow("share.mpShareFail"), 2200);
     }
-  }, [code, myPlayer?.name]);
+  }, [code, myPlayer?.name, flashCopy]);
 
   const handleStart = useCallback(async () => {
     if (starting) return;

@@ -307,6 +307,10 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   const [inviting, setInviting] = useState(false);
   const [switching, setSwitching] = useState(false);
   const [note, setNote] = useState("");
+  // ONE note timer (motion audit item 29, 12 Dec 2026): a second note restarts the 2.2 s,
+  // instead of the first note's timer clearing it early.
+  const noteTimer = useRef(0);
+  useEffect(() => () => clearTimeout(noteTimer.current), []);
   const [busy, setBusy] = useState(false);
   // Transfer Trail is worth 9 on a two-club day and 8 on a three-club day, so the card asks the
   // day's real trail before it promises anything (leagueCard.js playMax). The answer log loads in
@@ -332,7 +336,7 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
     weekLine.current?.focus();
   }, [meta?.week_start]);
   const url = meta ? leagueInviteUrl(meta.code, meta.name, inviter || meta.my_name) : null;
-  const flash = (s) => { setNote(s); setTimeout(() => setNote(""), 2200); };
+  const flash = (s) => { clearTimeout(noteTimer.current); setNote(s); noteTimer.current = setTimeout(() => setNote(""), 2200); };
   // The games that score today, in Today's order: the four, and Mystery Player from Monday 7 Dec 2026.
   const mystery = mysteryToday();
   const playable = nextUp.filter((n) => ["footle", "daily7", "trail", "top10", ...(mystery ? ["mystery"] : [])].includes(n.key === "daily" ? "daily7" : n.key));
