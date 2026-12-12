@@ -628,16 +628,16 @@ export const GAMES_PAGE = {
   h1: 'Football games',
   title: 'Football Games — Daily Puzzles, Quizzes and Wordle | Ball IQ',
   description:
-    'Seven daily football puzzles, from Footle to Top 10, plus quiz modes for every club and league. Free in the browser, no sign-up.',
-  lede: 'Seven daily puzzles that reset every midnight, quiz modes for every mood, a quiz for every club. Free, in the browser, no sign-up.',
+    'Six daily football puzzles, from Footle to Top 10, plus quiz modes for every club and league. Free in the browser, no sign-up.',
+  lede: 'Six daily puzzles that reset every midnight, quiz modes for every mood, a quiz for every club. Free, in the browser, no sign-up.',
   body: [
-    `Ball IQ's football games are built for people who actually know football, not for a two-minute tap-through. The seven daily puzzles reset every midnight and are the same for everyone: Footle, the football Wordle, where the answer is always a footballer's surname; the Daily 7, seven questions the whole world gets identically so a score is worth comparing; Transfer Trail, a career revealed one club at a time; Top 10, where you name every entry on a list with three lives; Mystery Player, one secret footballer and unlimited guesses, each ranked by how close it is; Football Grid, nine cells and one player for each; and Guess the XI, a famous line-up to name from its positions and shirt numbers.`,
+    `Ball IQ's football games are built for people who actually know football, not for a two-minute tap-through. The six daily puzzles reset every midnight and are the same for everyone: Footle, the football Wordle, where the answer is always a footballer's surname; the Daily 7, seven questions the whole world gets identically so a score is worth comparing; Transfer Trail, a career revealed one club at a time; Top 10, where you name every entry on a list with three lives; Mystery Player, one secret footballer and unlimited guesses, each ranked by how close it is; and Football Grid, nine cells and one player for each.`,
     `Around them sit the quiz modes — Classic against the clock, Survival where one miss ends it, Hot Streak, Legends for the pre-2000 greats, Chaos for quotes and nicknames, Stadiums — and a quiz for every club and league on file, from Real Madrid to Hajduk Split, each researched, fact-checked and given the reason behind every answer. Everything here plays free in the browser; the free app keeps your streaks and adds live 1v1 against a friend.`,
   ],
   faq: [
-    { q: 'What football games can I play here?', a: 'Seven daily puzzles: Footle (the football Wordle), the Daily 7 quiz, Transfer Trail, Top 10, Mystery Player, Football Grid and Guess the XI. Plus quiz modes (Classic, Survival, Hot Streak, Legends, Chaos, Stadiums) and a quiz for every club and league on file.' },
+    { q: 'What football games can I play here?', a: 'Six daily puzzles: Footle (the football Wordle), the Daily 7 quiz, Transfer Trail, Top 10, Mystery Player and Football Grid. Plus quiz modes (Classic, Survival, Hot Streak, Legends, Chaos, Stadiums, Guess the XI) and a quiz for every club and league on file.' },
     { q: 'Are the games free? Do I need an account?', a: 'Free, no account, straight in the browser. The free Ball IQ app adds streaks, daily reminders and live multiplayer against a friend.' },
-    { q: 'When do the daily games reset?', a: 'At midnight, local time. Everyone playing on the same calendar day gets the same Footle, the same seven questions, the same career, the same list of ten, the same mystery player, the same grid and the same line-up.' },
+    { q: 'When do the daily games reset?', a: 'At midnight, local time. Everyone playing on the same calendar day gets the same Footle, the same seven questions, the same career, the same list of ten, the same mystery player and the same grid.' },
     { q: 'Can I play on my phone?', a: 'Yes — every game is a responsive web page sized for touch, and the same games are in the free iOS and Android app.' },
     { q: 'How is this different from other football games sites?', a: 'The questions are researched against sources and fact-checked rather than scraped, every answer comes with the reason it is the answer, and small clubs get the same depth as the giants.' },
   ],

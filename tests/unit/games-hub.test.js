@@ -25,13 +25,13 @@ describe('the /football-games/ hub', () => {
     // One count everywhere (12 Dec 2026): the FAQ said "Four daily puzzles"
     // while the hub showed five tiles and the body named seven games.
     const dailies = GAMES_NAV.filter((g) => g.daily).length;
-    const words = { 7: 'seven' };
+    const words = { 6: 'six' };
     expect(words[dailies]).toBeTruthy();
     expect(GAMES_PAGE.description.toLowerCase()).toContain(`${words[dailies]} daily`);
     expect(GAMES_PAGE.lede.toLowerCase()).toContain(`${words[dailies]} daily`);
     expect(GAMES_PAGE.body[0].toLowerCase()).toContain(`${words[dailies]} daily`);
     expect(GAMES_PAGE.faq[0].a.toLowerCase()).toContain(`${words[dailies]} daily`);
-    expect(copy.toLowerCase()).not.toMatch(/\b(four|five|six) daily\b/);
+    expect(copy.toLowerCase()).not.toMatch(/\b(four|five|seven) daily\b/);
     for (const g of GAMES_NAV.filter((x) => x.daily)) expect(GAMES_PAGE.faq[0].a).toContain(g.name);
   });
   it('one games list: siteNav feeds the footer and the hub', () => {
@@ -39,10 +39,10 @@ describe('the /football-games/ hub', () => {
     // 'grid' joined 2026-09-12 — the Football Grid resolves its day in the
     // browser against a frozen schedule, so it is a daily in the same sense the
     // other four are, not a mode that happens to change.
-    // 12 Dec 2026: 'top10' joined with its page, /top-10/ (it had none), and
-    // 'xi' moved up from the modes: one line-up a day, the same for everyone.
-    // The hub's tiles, FAQ, body and meta all say seven.
-    expect(GAMES_NAV.filter((g) => g.daily).map((g) => g.key)).toEqual(['footle', 'daily', 'trail', 'top10', 'mystery', 'grid', 'xi']);
+    // 12 Dec 2026: 'top10' joined with its page, /top-10/ (it had none).
+    // 13 Dec 2026: Guess the XI stays a mode, not a daily (Alex's call).
+    // The hub's tiles, FAQ, body and meta all say six.
+    expect(GAMES_NAV.filter((g) => g.daily).map((g) => g.key)).toEqual(['footle', 'daily', 'trail', 'top10', 'mystery', 'grid']);
     expect(read('scripts/seo/shell.mjs')).toContain('GAMES_NAV.map((g) => [g.name, g.href])');
     expect(read('scripts/gen-seo-pages.mjs')).toContain("import { GAMES_NAV } from '../src/marketing/siteNav.js';");
   });
