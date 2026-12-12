@@ -153,8 +153,14 @@ export const PRUNED = new Set([
   //    Manchester City left this list after each was rewritten as its own page
   //    (scripts/seo/club-own.mjs: own prose, own section in its own shape, own
   //    headings and order; overlap measured with scripts/seo/club-overlap.mjs).
-  //    A club leaves this list ONLY with an entry in club-own.mjs. Next wave after
-  //    the Search Console read about 21 Dec 2026, a few pages at a time.
+  //    A club leaves this list ONLY with an entry in club-own.mjs, with ONE
+  //    exception: /it/quiz/juventus/ and /it/quiz/ac-milan/ (back 13 Dec 2026, Alex),
+  //    the only quiz pages whose Google clicks held through the 20 Oct drop
+  //    (Juventus 2.2 a day before, 2.4 after; Milan 1.15 to 1.35) and 21 clicks
+  //    on 3-6 Dec before this list hid them. They come back unchanged, as a test.
+  //    Landed with the six own pages on 13 Dec, not after the 19-21 Dec read
+  //    (Alex: "can we index a few english clubs etc too"). Next wave after that
+  //    read, a few pages at a time.
   '/quiz/', '/es/quiz/', '/pt/quiz/', '/tr/quiz/', '/it/quiz/', '/de/quiz/', '/nl/quiz/', '/id/quiz/',
   '/quiz/premier-league/', '/quiz/champions-league/', '/quiz/la-liga/', '/quiz/serie-a/',
   '/quiz/bundesliga/', '/quiz/super-lig/', '/quiz/chivas/',
@@ -169,7 +175,7 @@ export const PRUNED = new Set([
   '/es/quiz/boca-juniors/', '/es/quiz/river-plate/', '/es/quiz/barcelona/', '/es/quiz/real-madrid/',
   '/es/quiz/independiente/', '/es/quiz/san-lorenzo/', '/es/quiz/club-america/', '/es/quiz/chivas/',
   '/pt/quiz/benfica/', '/pt/quiz/sporting-cp/', '/pt/quiz/porto/', '/tr/quiz/galatasaray/',
-  '/id/quiz/manchester-united/', '/it/quiz/juventus/', '/it/quiz/inter-milan/', '/it/quiz/ac-milan/',
+  '/id/quiz/manchester-united/', '/it/quiz/inter-milan/',
   '/it/quiz/roma/', '/nl/quiz/feyenoord/',
 ]);
 
