@@ -33,7 +33,7 @@ import { FOOTLE_SHORT } from './lib/modeCopy.js';
 import { noBreakScores } from './lib/noBreakScore.js';
 import { APP_NAME, LEVELS, getLevelInfo, computeBadges, getXPForResult } from './lib/scoring.js';
 import { newHotStreakRun, hotStreakAnswer, hotStreakFinish } from './lib/hotStreakRun.js';
-import { createToastQueue } from './lib/toastQueue.js';
+import { createToastQueue, toastMs } from './lib/toastQueue.js';
 import { HELD_KEY, holdToast, dropHeld, holdFinishCelebrations, nextHeld, heldToastFor, celebratedPatch } from './lib/heldToasts.js';
 import { levelName } from './i18n/names.js';
 import { dateToYMD, keyForDate, dayIndexForDate, msToNextLocalMidnight, formatCountdown } from './lib/date.js';
@@ -4177,19 +4177,53 @@ function AppInner() {
   // (lib/toastQueue.js) lets the one showing finish, and cuts a plain toast
   // short to ~1.2 s when the streak toast arrives. Created once, on first render.
   const toastQueueRef = useRef(null);
+  // A TOAST LEAVES, IT DOES NOT VANISH (motion audit item 16, 12 Dec 2026). hide() marks the
+  // pill as leaving (app.css .is-leaving, 160 ms) and unmounts it after. A handover (plain to
+  // streak, or back) still cuts the leaving pill at once: two pills never show together.
+  const [toastLeaving, setToastLeaving] = useState(false);
+  const [streakLeaving, setStreakLeaving] = useState(false);
+  const toastLeaveRef = useRef({});
   if (!toastQueueRef.current) {
     toastQueueRef.current = createToastQueue({
       show: (kind, payload) => {
-        if (kind === "streak") { setStreakToast(payload); return; }
+        clearTimeout(toastLeaveRef.current[kind]);
+        toastLeaveRef.current[kind] = 0;
+        const other = kind === "streak" ? "plain" : "streak";
+        if (toastLeaveRef.current[other]) {
+          clearTimeout(toastLeaveRef.current[other]);
+          toastLeaveRef.current[other] = 0;
+          if (other === "streak") { setStreakToast(null); setStreakLeaving(false); }
+          else { setToast(null); setToastLeaving(false); }
+        }
+        if (kind === "streak") { setStreakLeaving(false); setStreakToast(payload); return; }
+        setToastLeaving(false);
         setToast(payload.msg);
         setToastKind(payload.kind);
       },
-      hide: (kind) => { if (kind === "streak") setStreakToast(null); else setToast(null); },
+      hide: (kind) => {
+        if (kind === "streak") setStreakLeaving(true); else setToastLeaving(true);
+        clearTimeout(toastLeaveRef.current[kind]);
+        toastLeaveRef.current[kind] = setTimeout(() => {
+          toastLeaveRef.current[kind] = 0;
+          if (kind === "streak") { setStreakToast(null); setStreakLeaving(false); }
+          else { setToast(null); setToastLeaving(false); }
+        }, 160);
+      },
     });
   }
   useEffect(() => () => toastQueueRef.current?.dispose(), []);
-  const showToast = useCallback((msg, duration = 2800, kind = null) => {
-    toastQueueRef.current.push("plain", { msg, kind }, duration);
+  // The toast's time stands still while the app is in the background, and it gets at least
+  // 1.5 s once the player is back (lib/toastQueue.js pause/resume).
+  useEffect(() => {
+    const onVis = () => { const q = toastQueueRef.current; if (!q) return; if (document.hidden) q.pause(); else q.resume(); };
+    document.addEventListener("visibilitychange", onVis);
+    const leave = toastLeaveRef.current;
+    return () => { document.removeEventListener("visibilitychange", onVis); Object.values(leave).forEach(clearTimeout); };
+  }, []);
+  // A tap on the pill puts it away; whatever waits follows on the same spot.
+  const dismissToast = useCallback(() => { toastQueueRef.current?.dismiss(); }, []);
+  const showToast = useCallback((msg, duration, kind = null) => {
+    toastQueueRef.current.push("plain", { msg, kind }, duration ?? toastMs(msg));
   }, []);
   // After the self-heal's reload (main.jsx) a screen the player opened lands
   // back on Home; the notice pill says why, once, within a minute of it.
@@ -8144,8 +8178,8 @@ function AppInner() {
 
         {/* Global toasts */}
         {toast && (toastKind === "fail"
-          ? <div className={`notice-pill is-fail${tabBarShown ? " over-tabs" : ""}`} role="status" aria-live="polite"><CircleAlert size={18} strokeWidth={2.2} aria-hidden="true" /><span>{toast}</span></div>
-          : <div className={`toast${tabBarShown ? " over-tabs" : ""}`} role="status" aria-live="polite">{toast}</div>)}
+          ? <div className={`notice-pill is-fail${tabBarShown ? " over-tabs" : ""}${toastLeaving ? " is-leaving" : ""}`} role="status" aria-live="polite" onClick={dismissToast}><CircleAlert size={18} strokeWidth={2.2} aria-hidden="true" /><span>{toast}</span></div>
+          : <div className={`toast${tabBarShown ? " over-tabs" : ""}${toastLeaving ? " is-leaving" : ""}`} role="status" aria-live="polite" onClick={dismissToast}>{toast}</div>)}
 
         {/* The first-session tip card left the home on 2026-09-06 (critique: the
             first block on the screen had no action but a ✕, and it said "start
@@ -8434,7 +8468,7 @@ function AppInner() {
             <button onClick={() => setLevelUpOverlay(null)} style={{marginTop:40,minHeight:44,padding:"12px 32px",background:"var(--accent)",color:"var(--grn-ink)",border:"none",borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)",fontSize:15,fontWeight:700,fontFamily:"inherit",cursor:"pointer"}}>{t("lu.go")}</button>
           </div>
         )}
-        {streakToast && <div className={`streak-toast${tabBarShown ? " over-tabs" : ""}`} role="status" aria-live="polite"><Flame size={15} strokeWidth={2.6} aria-hidden="true" /><span>{rich(t("ts.dayStreak"), { s: <strong>{t("ts.dayStreakB", { n: streakToast })}</strong> })}</span></div>}
+        {streakToast && <div className={`streak-toast${tabBarShown ? " over-tabs" : ""}${streakLeaving ? " is-leaving" : ""}`} role="status" aria-live="polite" onClick={dismissToast}><Flame size={15} strokeWidth={2.6} aria-hidden="true" /><span>{rich(t("ts.dayStreak"), { s: <strong>{t("ts.dayStreakB", { n: streakToast })}</strong> })}</span></div>}
 
         {/* ── PLAY WITH FRIENDS SHEET ── */}
         {friendsSheet.drawn && (

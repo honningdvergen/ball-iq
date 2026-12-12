@@ -14,13 +14,22 @@
 
 export const CUT_SHORT_MS = 1200;
 
+// Reading time (motion audit item 16, 12 Dec 2026): 2.8 s for a few words, as before,
+// longer for a sentence, at most 6 s. Only for a toast that names no time of its own.
+export const toastMs = (msg) => (typeof msg === 'string' ? Math.min(6000, Math.max(2800, 1200 + 55 * msg.length)) : 2800);
+
 export function createToastQueue({ show, hide, now = () => Date.now(), setT = setTimeout, clearT = clearTimeout }) {
-  let current = null; // { kind, payload, startedAt, endsAt, timer }
+  let current = null; // { kind, payload, startedAt, endsAt, timer, pausedLeft }
   let waiting = []; // at most one per kind, streak first
+  let away = false; // the app is in the background: no toast's time runs
 
   const arm = (at) => {
     if (current.timer) clearT(current.timer);
+    current.timer = null;
     current.endsAt = at;
+    // In the background the time is held, whatever armed it (a new toast, a cut short).
+    if (away) { current.pausedLeft = Math.max(0, at - now()); return; }
+    current.pausedLeft = null;
     current.timer = setT(finish, Math.max(0, at - now()));
   };
 
@@ -62,6 +71,26 @@ export function createToastQueue({ show, hide, now = () => Date.now(), setT = se
         const cut = Math.max(now(), current.startedAt + CUT_SHORT_MS);
         if (cut < current.endsAt) arm(cut);
       }
+    },
+    // The app went to the background: hold the time left (motion audit item 16, 12 Dec 2026).
+    // A suspended iOS WebView fires the overdue timer the moment it returns, so a toast
+    // raised as the player switched away used to be gone on arrival.
+    pause() {
+      if (away) return;
+      away = true;
+      if (current) arm(current.endsAt);
+    },
+    // Back in front: the rest of its time, and never less than 1.5 s to be seen.
+    resume() {
+      if (!away) return;
+      away = false;
+      if (current && current.pausedLeft != null) arm(now() + Math.max(current.pausedLeft, 1500));
+    },
+    // A tap on the pill: it finishes now, and whatever waits follows on the same spot.
+    dismiss() {
+      if (!current) return;
+      if (current.timer) clearT(current.timer);
+      finish();
     },
     // A toast's owner went away (unmount): drop everything, fire nothing more.
     dispose() {

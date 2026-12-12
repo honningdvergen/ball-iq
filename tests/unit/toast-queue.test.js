@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { createToastQueue, CUT_SHORT_MS } from '../../src/lib/toastQueue.js';
+import { createToastQueue, CUT_SHORT_MS, toastMs } from '../../src/lib/toastQueue.js';
 
 // A fake clock: timers fire in order when advanced.
 function rig() {
@@ -123,5 +123,113 @@ describe('toast queue: one spot, one toast at a time (design ruling 3 Dec 2026)'
     r.q.dispose();
     r.advance(10000);
     expect(r.log.filter((l) => l.startsWith('show plain'))).toEqual([]);
+  });
+
+  // Motion audit item 16 (12 Dec 2026): the time holds while the app is in the
+  // background, and a tap on the pill finishes it at once.
+  it('pause holds the toast however long the app is away', () => {
+    const r = rig();
+    r.q.push('plain', 'a', 2800);
+    r.advance(500);
+    r.q.pause();
+    r.advance(10_000);
+    expect(r.shown.plain).toBe('a');
+  });
+
+  it('resume gives back the time that was left', () => {
+    const r = rig();
+    r.q.push('plain', 'a', 2800);
+    r.advance(800);
+    r.q.pause();
+    r.advance(10_000);
+    r.q.resume();
+    r.advance(1999);
+    expect(r.shown.plain).toBe('a');
+    r.advance(1);
+    expect(r.shown.plain).toBe(null);
+  });
+
+  it('resume gives at least 1.5 s to be seen', () => {
+    const r = rig();
+    r.q.push('plain', 'a', 2800);
+    r.advance(2500);
+    r.q.pause();
+    r.advance(10_000);
+    r.q.resume();
+    r.advance(1499);
+    expect(r.shown.plain).toBe('a');
+    r.advance(1);
+    expect(r.shown.plain).toBe(null);
+  });
+
+  it('pause and resume with nothing showing do nothing', () => {
+    const r = rig();
+    r.q.pause();
+    r.q.resume();
+    r.advance(5000);
+    expect(r.log).toEqual([]);
+    r.q.push('plain', 'a', 2800);
+    r.advance(2800);
+    expect(r.shown.plain).toBe(null);
+  });
+
+  it('a toast that arrives while the app is away waits for its return to start counting', () => {
+    const r = rig();
+    r.q.pause();
+    r.q.push('plain', 'a', 2800);
+    r.advance(10_000);
+    expect(r.shown.plain).toBe('a');
+    r.q.resume();
+    r.advance(2799);
+    expect(r.shown.plain).toBe('a');
+    r.advance(1);
+    expect(r.shown.plain).toBe(null);
+  });
+
+  it('a same-kind toast while away replaces the one showing and keeps its full time for the return', () => {
+    const r = rig();
+    r.q.push('plain', 'a', 2800);
+    r.advance(1000);
+    r.q.pause();
+    r.q.push('plain', 'b', 4000);
+    r.advance(10_000);
+    expect(r.shown.plain).toBe('b');
+    r.q.resume();
+    r.advance(3999);
+    expect(r.shown.plain).toBe('b');
+    r.advance(1);
+    expect(r.shown.plain).toBe(null);
+  });
+
+  it('dismiss finishes the toast now, and the waiting one follows on the same spot', () => {
+    const r = rig();
+    r.q.push('streak', 5, 3000);
+    r.q.push('plain', 'a', 2800);
+    r.advance(400);
+    r.q.dismiss();
+    expect(r.shown.streak).toBe(null);
+    expect(r.shown.plain).toBe('a');
+    expect(r.both()).toBe(false);
+    r.advance(2799);
+    expect(r.shown.plain).toBe('a');
+    r.advance(1);
+    expect(r.shown.plain).toBe(null);
+  });
+
+  it('dismiss leaves no timer behind, and does nothing with nothing showing', () => {
+    const r = rig();
+    r.q.dismiss();
+    r.q.push('plain', 'a', 2800);
+    r.q.dismiss();
+    r.advance(10_000);
+    expect(r.log.filter((l) => l.startsWith('hide plain'))).toHaveLength(1);
+  });
+
+  it('a toast reads for 2.8 s at least, longer by its length, 6 s at most', () => {
+    expect(toastMs('Copied')).toBe(2800);
+    expect(toastMs('Question history cleared')).toBe(2800);
+    expect(toastMs('x'.repeat(40))).toBe(3400);
+    expect(toastMs('x'.repeat(200))).toBe(6000);
+    expect(toastMs(null)).toBe(2800);
   });
 });

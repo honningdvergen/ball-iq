@@ -1736,7 +1736,7 @@ button.friends-lb-row:hover{background:var(--s3);}
    stands where the notice pill stands (24 above the safe area, or 10 above the tab bar with
    .over-tabs, below) and wears its look without an icon: --s2 fill, --bd2 border, 600 13.5/18,
    max-content, centred. While the offline pill is up it stands on top of it, as a failed load does. */
-.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:999;display:flex;align-items:center;justify-content:center;width:max-content;max-width:calc(100% - 32px);min-height:44px;box-sizing:border-box;padding:10px 16px;border-radius:22px;background:var(--s2);border:1px solid var(--bd2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);white-space:normal;text-align:center;text-wrap:pretty;animation:fadeIn 0.18s ease;}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:999;display:flex;align-items:center;justify-content:center;width:max-content;max-width:calc(100% - 32px);min-height:44px;box-sizing:border-box;padding:10px 16px;border-radius:22px;background:var(--s2);border:1px solid var(--bd2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);white-space:normal;text-align:center;text-wrap:pretty;animation:toastIn 220ms cubic-bezier(0.22,1,0.36,1);}
 /* Sprint #27 Y3 F1: at desktop, recenter the toast against the .app column
    instead of the full viewport. Sidebar (220px) + .app left margin (40px)
    + half of .app max-width (440px) = 700px from viewport left. The base
@@ -2004,6 +2004,11 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
    part of the app rather than a browser alert. */
 .modal-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:flex;align-items:flex-end;justify-content:center;z-index:200;padding:0;animation:fadeIn 0.15s ease;}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+/* The toast and the notice pill rise 8px as they fade in, and sink 6px as they fade out
+   (motion audit item 16, 12 Dec 2026). The individual translate property, so it composes with
+   every placement's transform; an engine without it simply fades. */
+@keyframes toastIn{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+@keyframes toastOut{from{opacity:1;translate:0 0}to{opacity:0;translate:0 6px}}
 @keyframes profileSkeletonPulse{0%,100%{opacity:0.4}50%{opacity:0.7}}
 .skeleton{background:var(--s2);border-radius:8px;animation:profileSkeletonPulse 1.4s ease-in-out infinite;display:block;}
 .btn-spin{display:inline-block;width:16px;height:16px;border:2px solid currentColor;border-top-color:transparent;border-radius:50%;animation:spin 0.7s linear infinite;opacity:0.85;vertical-align:-3px;}
@@ -2454,7 +2459,7 @@ body.biq-web .state-area.is-screen{position:relative;top:auto;right:auto;bottom:
    one dark pill with a drawn icon, 10 above the tab bar where there is one, 24 above the safe
    area where there is not. Its words wrap greedily, as in the drawing Alex approved (no text-wrap:
    balance left a dead gap at the right, and pretty broke the lines differently from the drawing). */
-.notice-pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:1300;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100% - 32px);min-height:44px;padding:10px 16px 10px 12px;border-radius:22px;background:var(--s2);border:1px solid var(--border2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);text-align:left;animation:fadeIn 0.18s ease;}
+.notice-pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:1300;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100% - 32px);min-height:44px;padding:10px 16px 10px 12px;border-radius:22px;background:var(--s2);border:1px solid var(--border2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);text-align:left;animation:toastIn 220ms cubic-bezier(0.22,1,0.36,1);}
 .notice-pill > svg{flex:none;}
 .notice-pill.is-offline > svg{color:#FFB37A;}
 .notice-pill.is-online > svg{color:var(--grn-soft);}
@@ -2484,6 +2489,11 @@ html.biq-offline .streak-toast{animation:fadeIn 0.18s ease;}
    own bottom bar (html.biq-bar, Footle's keyboard): there the measure finds a key in the bar's
    bottom row and set the pill on the keyboard; the biq-bar rule above already clears the bar. */
 html.biq-offbar:not(.biq-bar) .notice-pill:not(.over-tabs),html.biq-offbar:not(.biq-bar) .toast:not(.over-tabs),html.biq-offbar:not(.biq-bar) .streak-toast:not(.over-tabs){bottom:calc(var(--biq-offbar-h, 0px) + 10px);}
+/* A toast leaves over 160 ms, then unmounts (App.jsx hide; motion audit item 16, 12 Dec 2026).
+   !important on the name and fill only: they must beat the placement rules above that set
+   their own fade, while Reduce Motion's 0.01ms duration still makes it instant. No taps on a
+   pill that is going. */
+.toast.is-leaving,.notice-pill.is-leaving,.streak-toast.is-leaving{animation-name:toastOut !important;animation-duration:160ms;animation-timing-function:cubic-bezier(0.22,1,0.36,1);animation-delay:0s;animation-fill-mode:forwards !important;pointer-events:none;}
 /* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
 html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-notice-h, 44px) + 10px);}
 /* The large well (round 7, 3 Dec 2026): 64 with a 30 icon, where the mark opens a whole screen
