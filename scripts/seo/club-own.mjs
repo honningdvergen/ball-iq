@@ -36,7 +36,7 @@ export const CLUB_OWN = {
     h1: 'Arsenal Quiz: From Woolwich to the Invincibles',
     chips: [
       { n: '49', label: 'league games unbeaten' },
-      { n: '0', label: 'defeats in 2003-04' },
+      { n: '0', label: 'league defeats in 2003-04' },
       { n: '228', label: 'Henry goals' },
     ],
     intro: [
@@ -77,7 +77,7 @@ export const CLUB_OWN = {
     intro: [
       'Liverpool exist because of a row about rent: Everton left Anfield for Goodison Park in 1892, and the ground\'s owner, John Houlding, formed a new club to play there.',
       'Bill Shankly arrived in December 1959 with Liverpool in the Second Division. Promotion came in 1962 and the title in 1964, and the boot room he built handed on to Bob Paisley, who won three European Cups in nine seasons as manager.',
-      'Kenny Dalglish won the Double as player-manager in 1985-86. Then came a thirty-year wait for the league, ended by Jürgen Klopp\'s side in 2019-20, and Arne Slot won it again in his first season, 2024-25.',
+      'Kenny Dalglish won the Double as player-manager in 1985-86 and the league twice more by 1990. Then came a thirty-year wait for the league, ended by Jürgen Klopp\'s side in 2019-20, and Arne Slot won it again in his first season, 2024-25.',
     ],
     feature: {
       kind: 'timeline',
@@ -104,11 +104,11 @@ export const CLUB_OWN = {
   },
 
   chelsea: {
-    title: 'Chelsea Quiz: Munich 2012 and All Five UEFA Trophies',
-    description: 'From Osgood in Athens in 1971 to Wrocław in 2025, Chelsea have won all five UEFA club trophies. Name the finals and the scorers. Answers explained.',
+    title: 'Chelsea Quiz: Munich 2012 and All Five Major UEFA Trophies',
+    description: 'From Osgood in Athens in 1971 to Wrocław in 2025, Chelsea have won all five major UEFA club trophies. Name the finals and the scorers. Answers explained.',
     h1: 'Chelsea Quiz: The Club That Won the Full Set',
     chips: [
-      { n: '5/5', label: 'UEFA trophies' },
+      { n: '5/5', label: 'major UEFA trophies' },
       { n: '95', label: 'points in 2004-05' },
       { n: '211', label: 'Lampard goals' },
     ],
@@ -121,7 +121,7 @@ export const CLUB_OWN = {
     feature: {
       kind: 'set',
       heading: 'The full set, and when each piece arrived',
-      note: 'The first time Chelsea won each of the five UEFA club trophies.',
+      note: 'The first time Chelsea won each of the five major UEFA club trophies.',
       items: [
         { name: 'Cup Winners\' Cup', year: '1971', text: 'Real Madrid, 2-1 in a replay in Athens' },
         { name: 'Super Cup', year: '1998', text: 'Real Madrid, 1-0 in Monaco' },
@@ -153,7 +153,7 @@ export const CLUB_OWN = {
     intro: [
       'FC Barcelona started with a newspaper advert: in October 1899 the Swiss footballer Joan Gamper asked in a local sports paper for players to form a club, and it was founded that November.',
       'Johan Cruyff shaped it twice, as a player from 1973 and as the coach whose Dream Team won Barcelona\'s first European Cup, at Wembley in 1992. His ideas lived on at La Masia, the academy, and in 2010 three of its graduates, Lionel Messi, Andrés Iniesta and Xavi, took all three places on the Ballon d\'Or podium.',
-      'Pep Guardiola, another La Masia graduate, then won six trophies in 2009, the first team to win six in a calendar year.',
+      'A year before that podium, Pep Guardiola, another La Masia graduate, had coached them to six trophies in 2009, the first team to win six in a calendar year.',
       'Les Corts, Ronaldinho, Messi\'s 672 goals and a good few clásicos are in the quiz as well.',
     ],
     feature: {
