@@ -98,7 +98,7 @@ const QB = QB_ALL.filter((q) => !q.tag || !RETIRED_TAGS.has(q.tag));
 import { rootCss } from '../src/design/tokens.js';
 import { shellHeader, shellFooter, SHELL_CSS } from './seo/shell.mjs';
 import { shellStrings } from './seo/shell-i18n.mjs';
-import { SITE, HUB, CATEGORIES, LISTICLES, ABOUT, CONTACT, TERMS, FOOTLE_PAGE, MYSTERY_PAGE, TRAIL_PAGE, DAILY7_PAGE, GAMES_PAGE, XI_PAGE } from './seo/content.mjs';
+import { SITE, HUB, CATEGORIES, LISTICLES, ABOUT, CONTACT, TERMS, FOOTLE_PAGE, MYSTERY_PAGE, TRAIL_PAGE, DAILY7_PAGE, GAMES_PAGE, XI_PAGE, TOP10_PAGE } from './seo/content.mjs';
 import { GAMES_NAV } from '../src/marketing/siteNav.js';
 import { recentFootleAnswers } from './seo/footle-answer-page.mjs';
 import { recentDailyDays } from './seo/daily-answers-page.mjs';
@@ -153,6 +153,8 @@ import {
   WORDLE_ANSWER_LOG,
   WORDLE_FULL_NAMES,
 } from '../src/lib/wordle.js';
+// Top 10's anchor day, for /top-10/'s guard that it names past lists only.
+import { TOP10_ANCHOR_DAY } from '../src/data/top10Meta.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -4473,9 +4475,9 @@ ${footer()}`;
 // "football games" is the second head term Alex queued (top 5 on it and on
 // "football quiz"). The pages holding page one in our cluster are daily
 // football puzzle hubs, so this is one: today's Footle playable at the top
-// (playable beats readable — 109-145s vs 2.3s), the four dailies with their
-// played-state, every mode as a card, the two quiz directories, FAQ, and an
-// ItemList of Game entities for the answer engines. Every page's header Games
+// (playable beats readable — 109-145s vs 2.3s), the dailies (seven since
+// 12 Dec 2026) with their played-state, every mode as a card, the two quiz
+// directories, FAQ, and an ItemList of Game entities for the answer engines. Every page's header Games
 // link points here (shell.mjs + SiteHeader.jsx), so ~300 pages send a real
 // link instead of a homepage anchor. The games themselves are GAMES_NAV in
 // src/marketing/siteNav.js — the footer renders the same list.
@@ -4496,15 +4498,16 @@ const GAMES_CSS = `
   .gm-dir{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--bd2);color:var(--tx);font-weight:700;font-size:14px;text-decoration:none}
   .gm-dir:hover{border-color:var(--bd3);text-decoration:none}
 `;
-// Played-state for the four daily cards + the countdown, from the same
+// Played-state for the daily cards that keep one (Top 10 joined 12 Dec 2026;
+// the Grid and Guess the XI keep none) + the countdown, from the same
 // localStorage keys the app and the front door read. Local date on purpose:
 // the dailies roll at LOCAL midnight. Best effort; the page reads fine without it.
 const GAMES_STATE_JS = `(function(){try{
 var d=new Date(),ymd=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-var keys={footle:'biq_wordle_'+ymd,daily:'biq_daily_'+ymd,trail:'biq_trail_'+ymd,mystery:'biq_mystery_'+ymd};
+var keys={footle:'biq_wordle_'+ymd,daily:'biq_daily_'+ymd,trail:'biq_trail_'+ymd,top10:'biq_top10_'+ymd,mystery:'biq_mystery_'+ymd};
 Object.keys(keys).forEach(function(k){var el=document.querySelector('[data-gm-state="'+k+'"]');if(!el)return;var raw=null;try{raw=localStorage.getItem(keys[k])}catch(e){}
 if(!raw){el.textContent='Not played yet';return}var st=null;try{st=JSON.parse(raw)}catch(e){}
-var done=k==='footle'?(st&&st.status&&st.status!=='playing'):k==='daily'?(st&&typeof st.score==='number'):k==='trail'?(st&&st.status&&st.status!=='playing'):(st&&(st.won||st.gaveUp));
+var done=k==='footle'?(st&&st.status&&st.status!=='playing'):k==='daily'?(st&&typeof st.score==='number'):k==='trail'?(st&&st.status&&st.status!=='playing'):k==='top10'?(st&&st.status==='done'):(st&&(st.won||st.gaveUp));
 el.textContent=done?'Played today \\u2713':'In progress';if(done)el.classList.add('is-done')});
 var c=document.getElementById('gm-countdown');if(c){var t=new Date(d);t.setHours(24,0,0,0);var ms=t-d,h=Math.floor(ms/3.6e6),m=Math.floor(ms%3.6e6/6e4);c.textContent=(h?h+'h ':'')+m+'m'}
 }catch(e){}})();`;
@@ -5933,6 +5936,16 @@ const DIR_POPULAR = ['Arsenal', 'Liverpool', 'Man United', 'Real Madrid', 'Barce
 // The Daily 7 is not built here: it is SERVED (api/daily-play.js →
 // scripts/seo/daily-play-page.mjs) because its questions change daily and
 // Vercel serves a static file before any rewrite.
+// The daily games' own pages, for each page's "The other daily games". Top 10
+// joined on 12 Dec 2026 with /top-10/ (buildTop10Page, below).
+const DAILY_SIBLINGS = [
+  { slug: 'football-wordle', name: 'Footle', blurb: "the daily football Wordle, where you guess the footballer's surname in six." },
+  { slug: 'daily-football-quiz', name: 'Daily 7', blurb: 'seven questions, the same for everyone, once a day.' },
+  { slug: 'mystery-player', name: 'Mystery Player', blurb: 'one secret footballer, unlimited guesses, every guess ranked by closeness.' },
+  { slug: 'transfer-trail', name: 'Transfer Trail', blurb: 'name the player from his career path, one club at a time.' },
+  { slug: 'top-10', name: 'Top 10', blurb: 'one football list a day: name all ten with three lives.' },
+];
+
 function buildDailyGamePage(cfg) {
   const canonical = `${SITE.base}/${cfg.slug}/`;
   const island = islandAssets(`src/islands/${cfg.gameParam}.jsx`);
@@ -5990,12 +6003,7 @@ function buildDailyGamePage(cfg) {
   // Cross-links between the daily games. These are the ONLY internal links each
   // page would otherwise have beyond the nav, and an orphan page is exactly how
   // the Transfer Trail stayed dark — so this is load-bearing, not garnish.
-  const siblings = [
-    { slug: 'football-wordle', name: 'Footle', blurb: "the daily football Wordle — guess the footballer's surname in six." },
-    { slug: 'daily-football-quiz', name: 'Daily 7', blurb: 'seven questions, the same for everyone, once a day.' },
-    { slug: 'mystery-player', name: 'Mystery Player', blurb: 'one secret footballer, unlimited guesses, every guess ranked by closeness.' },
-    { slug: 'transfer-trail', name: 'Transfer Trail', blurb: 'name the player from his career path, one club at a time.' },
-  ].filter((x) => x.slug !== cfg.slug);
+  const siblings = DAILY_SIBLINGS.filter((x) => x.slug !== cfg.slug);
 
   // The game is right below the hero, so — as on the Footle page — no "Play"
   // button that leaves the page, no store badges above the board, and no
@@ -6066,6 +6074,138 @@ ${footer()}`;
   mkdirSync(dir, { recursive: true });
   writeFileSync(resolve(dir, 'index.html'), html, 'utf8');
   return { slug: cfg.slug, name: cfg.game };
+}
+
+// ── /top-10/ (12 Dec 2026) ────────────────────────────────────────────────────
+// Top 10 was the one daily with no page (/top-10/ was a 404), so nothing could
+// link the mode. Same shape and style as /transfer-trail/ and /mystery-player/
+// above, with one difference: the game is the app's own screen and has no
+// island, so where their board sits this page has a card that links to it
+// (/play?game=top10). Not folded into buildDailyGamePage, which needs an
+// island and would ship the Mystery practice board in its place.
+//
+// ⚠️ PAST LISTS ONLY. The page may name lists as examples, but a list named
+// on or before its day is a list played with the answers half known. Each
+// example must be in the schedule and must have finished everywhere: its day
+// is at least two before the build's own (one for the build's calendar day,
+// one for a reader whose calendar runs behind it).
+const TOP10_PLAY_CSS = `
+  .t10-play{padding:4px 0 8px}
+  .t10-card{max-width:520px;margin:0 auto;padding:18px 18px 20px;background:var(--card);border:1px solid var(--bd);border-radius:14px}
+  .t10-card h2{margin:0 0 6px;font-size:16px;font-weight:800;letter-spacing:-.01em}
+  .t10-card p{margin:0 0 16px;font-size:13.5px;line-height:1.45;color:var(--tx3)}
+  @media (max-width:520px){.t10-card .btn-green{display:flex;justify-content:center}}
+`;
+function top10PastExamples(ids) {
+  const data = JSON.parse(readFileSync(resolve(ROOT, 'src/data/top10Lists.json'), 'utf8'));
+  const d = new Date();
+  const todayNo = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAY_MS) - TOP10_ANCHOR_DAY + 1;
+  return ids.map((id) => {
+    const day = data.log.indexOf(id) + 1;
+    if (day < 1) throw new Error(`[top-10] example "${id}" is not in the Top 10 schedule`);
+    if (day > todayNo - 2) throw new Error(`[top-10] example "${id}" is Top 10 #${day}, not yet past everywhere (today is #${todayNo}): name an older list`);
+    if (data.log.indexOf(id, day) !== -1) throw new Error(`[top-10] example "${id}" comes round again later in the schedule`);
+    return data.lists[id].title;
+  });
+}
+function buildTop10Page(cfg) {
+  const canonical = `${SITE.base}/${cfg.slug}/`;
+  const playHref = `${SITE.base}/play?game=top10`;
+  const examples = top10PastExamples(cfg.examples);
+  const ld = jsonLd({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.base}/` },
+          { '@type': 'ListItem', position: 2, name: cfg.game, item: canonical },
+        ],
+      },
+      {
+        '@type': 'Game',
+        name: cfg.game,
+        alternateName: cfg.alternateName,
+        url: canonical,
+        description: cfg.description,
+        genre: ['Puzzle', 'Sports trivia', 'List game'],
+        gamePlatform: ['Web browser', 'iOS', 'Android'],
+        numberOfPlayers: { '@type': 'QuantitativeValue', value: 1 },
+        isAccessibleForFree: true,
+        inLanguage: 'en',
+        playMode: 'SinglePlayer',
+        publisher: { '@type': 'Organization', name: 'Ball IQ', url: `${SITE.base}/` },
+      },
+      {
+        '@type': 'WebApplication',
+        name: `${cfg.game}: ${cfg.lede}`,
+        url: canonical,
+        applicationCategory: 'GameApplication',
+        operatingSystem: 'Any',
+        browserRequirements: 'Requires JavaScript',
+        isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      },
+    ],
+  });
+  const howHtml = cfg.how
+    .map(([t, d], i) => `<p><strong>${i + 1}. ${esc(t)}.</strong> ${esc(d).replace(/ (\S+ \S+)$/, ' <span style="white-space:nowrap">$1</span>')}</p>`)
+    .join('\n');
+  const pastLine = `Past lists include ${examples.slice(0, -1).map(esc).join(', ')} and ${esc(examples[examples.length - 1])}.`;
+  const bodyHtml = [esc(cfg.body[0]), pastLine, ...cfg.body.slice(1).map(esc)].map((pp) => `<p>${pp}</p>`).join('\n');
+  const siblings = DAILY_SIBLINGS.filter((x) => x.slug !== cfg.slug);
+  const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld })}
+<body>
+${NAV}
+<main id="main">
+${heroSection({
+    crumbItems: [
+      { name: 'Home', url: `${SITE.base}/` },
+      { name: cfg.game, url: canonical },
+    ],
+    badge: null,
+    kind: 'Daily game',
+    name: cfg.game,
+    h1: cfg.h1,
+    lead: cfg.lede,
+    statLine: null,
+    playHref: null,
+    noStores: true,
+  })}
+<style>
+${FW_TODAY_CSS}
+${DAILY_HERO_CSS}
+${TOP10_PLAY_CSS}
+</style>
+<section class="sec t10-play" id="today" aria-labelledby="t10-today-h">
+<div class="t10-card">
+<h2 id="t10-today-h">Today's list</h2>
+<p>The same ten for everyone, new at midnight. Three lives, three hints.</p>
+<a class="btn-green" href="${playHref}">Play today's Top 10</a>
+</div>
+</section>
+<section class="sec"><h2>How to play</h2>
+<div class="prose">
+${howHtml}
+</div></section>
+<section class="sec"><h2>What makes it different</h2>
+<div class="prose">
+${bodyHtml}
+</div></section>
+<section class="sec"><h2>The other daily games</h2>
+<div class="prose">
+${siblings.map((x) => `<p><a href="${SITE.base}/${x.slug}/"><strong>${esc(x.name)}</strong></a>: ${esc(x.blurb)}</p>`).join('\n')}
+</div></section>
+${appCtaBand('football')}
+<section class="sec"><h2>${esc(cfg.game)} FAQ</h2>
+${renderFaq(cfg.faq)}
+</section>
+</main>
+${footer()}`;
+  const dir = resolve(DIST, cfg.slug);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(resolve(dir, 'index.html'), html, 'utf8');
+  console.log(`  ✓ /${cfg.slug}/ — past lists named: ${examples.length}`);
 }
 
 function buildClubsDirectoryPage(catPages) {
@@ -6311,6 +6451,7 @@ function buildSitemap(livePages, listPages = [], esPages = [], questionPages = [
     { loc: `${SITE.base}/${GRID_PAGE.slug}/`, freq: 'daily', pri: '0.9' },
     { loc: `${SITE.base}/${MYSTERY_PAGE.slug}/`, freq: 'weekly', pri: '0.8' },
     { loc: `${SITE.base}/${TRAIL_PAGE.slug}/`, freq: 'weekly', pri: '0.8' },
+    { loc: `${SITE.base}/${TOP10_PAGE.slug}/`, freq: 'weekly', pri: '0.8' },
     { loc: `${SITE.base}/${DAILY7_PAGE.slug}/`, freq: 'daily', pri: '0.9' },
     /* Localised hubs. They carry the head term in each language and are the
        entry point the localised club pages hang off, so they get a higher
@@ -6391,6 +6532,7 @@ function buildLlmsTxt(livePages, clubPages, playerPages = [], listPages = []) {
     `- [Guess the XI](${SITE.base}/xi/): daily game — name all eleven players from a famous starting lineup; positions and shirt numbers given.`,
     `- [Transfer Trail](${SITE.base}/transfer-trail/): daily game — name the player from their transfer history, one club revealed per miss.`,
     `- [Mystery Player](${SITE.base}/mystery-player/): daily guessing game — find the footballer, every guess tells you warmer or colder.`,
+    `- [Top 10](${SITE.base}/top-10/): daily list game: name all ten on a ranked football list with three lives.`,
     ...cats.map((p) => `- [${p.name}](${SITE.base}/quiz/${p.slug}/): ${p.name} questions and answers, each with a fact-checked explanation.`),
   ].join('\n');
   const clubLinks = clubPages
@@ -6523,6 +6665,7 @@ async function main() {
   buildFootballGridPage();
   buildFunFactsPage();
   buildXiPage();
+  buildTop10Page(TOP10_PAGE);
   buildQuotesPage();
   buildFootballQuizPage();
   buildNicknamesPage();
