@@ -2019,6 +2019,18 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
    the lifted card surface, one hairline, and a scrim that blurs what is
    behind it so the dialog is clearly ON TOP rather than beside. */
 .modal-box{background:var(--s1);border:1px solid var(--border);border-bottom:none;border-radius:20px 20px 0 0;padding:12px 20px calc(18px + env(safe-area-inset-bottom,0px));width:100%;max-width:440px;box-shadow:0 -8px 40px rgba(0,0,0,0.5);animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1);}
+/* The leave-quiz sheet opens and closes on transitions, so it can turn around halfway
+   (motion audit item 24, 12 Dec 2026). In 280 ms, out 200 ms (a transition takes the
+   timing of the state it goes to); the scrim takes no taps while it closes. Opt-in by
+   .is-tx: the other sheets on .modal-overlay keep their keyframes. Under Reduce Motion
+   the sheet does not slide; the scrim and the sheet fade together. */
+.modal-overlay.is-tx{animation:none;opacity:0;transition:opacity 160ms cubic-bezier(0.22,1,0.36,1);pointer-events:none;}
+.modal-overlay.is-tx.is-open{opacity:1;transition-duration:200ms;pointer-events:auto;}
+.modal-overlay.is-tx .modal-box{animation:none;transform:translateY(100%);transition:transform 200ms cubic-bezier(0.22,1,0.36,1);}
+.modal-overlay.is-tx.is-open .modal-box{transform:none;transition-duration:280ms;}
+@media (prefers-reduced-motion: reduce){
+  .modal-overlay.is-tx .modal-box{transform:none;transition:none;}
+}
 .modal-grab{width:36px;height:4px;border-radius:99px;background:var(--border);margin:0 auto 16px;}
 /* Centred and stacked (Alex, 2026-09-06: the icon-well-beside-title version
    "looks outdated"): title, one line, a full-width primary, the destructive

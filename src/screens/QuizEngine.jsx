@@ -303,6 +303,25 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   // the final question's just-added bonus rather than a pre-bonus stale value.
   useEffect(() => { prevTimeLeftRef.current = timeLeft; timeLeftRef.current = timeLeft; }, [timeLeft]);
   const [showQuit, setShowQuit] = useState(false);
+  // THE SHEET LEAVES AS IT CAME (motion audit item 24, 12 Dec 2026). showQuit is the sheet
+  // being open (the clock, the focus trap, back) and still turns false at the tap.
+  // quitLeaving keeps it drawn for its 200 ms exit; quitIn adds "is-open" two frames after
+  // it mounts, so its transitions have a start. Transitions, not keyframes: a close while it
+  // opens, or a reopen while it closes, turns around from where the sheet is.
+  const [quitLeaving, setQuitLeaving] = useState(false);
+  const [quitIn, setQuitIn] = useState(false);
+  const closeQuit = useCallback(() => { setShowQuit(false); setQuitLeaving(true); }, []);
+  useEffect(() => {
+    if (!showQuit) { setQuitIn(false); return undefined; }
+    setQuitLeaving(false);
+    let id = requestAnimationFrame(() => { id = requestAnimationFrame(() => setQuitIn(true)); });
+    return () => cancelAnimationFrame(id);
+  }, [showQuit]);
+  useEffect(() => {
+    if (!quitLeaving) return undefined;
+    const id = setTimeout(() => setQuitLeaving(false), 240);
+    return () => clearTimeout(id);
+  }, [quitLeaving]);
   // THE CLOCK STOPS UNDER THE LEAVE SHEET (3 Dec 2026, design ruling). The question's one
   // deadline lives here; while the sheet is open its remaining time is held and nothing counts,
   // and "Keep playing" starts the same time again. The sheet's scrim already blurs the board
@@ -312,7 +331,7 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   // dialog/hook count masked this sheet having none until the engine got its
   // own file (E16, brick 9) and the a11y-structure test counted it alone.
   const quitRef = useRef(null);
-  useModalA11y({ isOpen: showQuit, onClose: () => setShowQuit(false), ref: quitRef });
+  useModalA11y({ isOpen: showQuit, onClose: closeQuit, ref: quitRef });
   // The sheet's first button takes focus as it opens (the hook above), and WebKit drew the
   // keyboard's focus ring on it for a player who had only touched the screen. The ring is for
   // the keyboard: it shows when the last thing pressed was a key (2 Dec 2026).
@@ -417,7 +436,7 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
   useEffect(() => {
     const onHwBack = (e) => {
       e.preventDefault();
-      if (showQuit) { setShowQuit(false); return; }
+      if (showQuit) { closeQuit(); return; }
       // Q1 before the clock starts (or in an untimed mode) has nothing at
       // stake — exit instantly. Once a timed run is live, a back press is a
       // question with time draining: confirm it (audit #5 — a mis-tap on Q1
@@ -427,7 +446,7 @@ export function QuizEngine({ questions, mode, diff, timerEnabled, timerSecondsOv
     };
     window.addEventListener("biq:hw-back", onHwBack);
     return () => window.removeEventListener("biq:hw-back", onHwBack);
-  }, [idx, showQuit, onBack, timed, armed]);
+  }, [idx, showQuit, closeQuit, onBack, timed, armed]);
 
   const isTyped = q?.type === "typed";
   const isTF = q?.type === "tf";
@@ -874,8 +893,8 @@ const CTA_INSET = (() => {
   // Questions answered so far: the one on screen counts once it is answered or
   // timed out (2 Dec 2026: three answered read "1 right from 2 answered").
   const doneN = idx + (answered ? 1 : 0);
-  const quitSheet = showQuit && (
-        <div className="modal-overlay" onClick={() => setShowQuit(false)}>
+  const quitSheet = (showQuit || quitLeaving) && (
+        <div className={`modal-overlay is-tx${quitIn && showQuit ? " is-open" : ""}`} aria-hidden={showQuit ? undefined : "true"} onClick={closeQuit}>
           <div ref={quitRef} tabIndex={-1} className={`modal-box${keyNav ? "" : " qq-quiet"}`} role="dialog" aria-modal="true" aria-labelledby="quit-title" onClick={e => e.stopPropagation()}>
             <div className="modal-grab" aria-hidden="true" />
             {/* The stake, not a generic warning (2026-09-06, Alex: "this screen
@@ -890,7 +909,7 @@ const CTA_INSET = (() => {
                 : lastTwoTied(t("quiz.leaveLost"))}</div>
             </div>
             <div className="modal-btns">
-              <button className="modal-btn modal-cancel" onClick={() => setShowQuit(false)}>{t("quiz.keepPlaying")}</button>
+              <button className="modal-btn modal-cancel" onClick={closeQuit}>{t("quiz.keepPlaying")}</button>
               {/* ⚠️ A rage-quit is a stated bad moment. The app already knows —
                   it rendered a confirm dialog and the player said yes — and it
                   did nothing with that. Abandoning mid-quiz is not the mood to
