@@ -264,7 +264,6 @@ function Sheet({ labelId, onClose, className = '', children }) {
     <div className="mq-sheet-wrap">
       <div className="mq-dim" onClick={onClose} aria-hidden="true" />
       <section ref={ref} className={`mq-sheet ${className}`} role="dialog" aria-modal="true" aria-labelledby={labelId}>
-        <i className="mq-grab" aria-hidden="true" />
         {children}
       </section>
     </div>

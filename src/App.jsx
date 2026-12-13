@@ -2949,13 +2949,12 @@ function ReportReasonSheet({ onPick, onSkip, onCancel }) {
     ["too-easy", Moon, tl("rp.easy")],
     ["too-hard", BrickWall, tl("rp.hard")],
   ];
-  // Same sheet as the quit confirm (grab, head, stacked rows, quiet exit) so a
+  // Same sheet as the quit confirm (head, stacked rows, quiet exit) so a
   // report feels like the app, not a browser prompt. Rows are the app's row
   // anatomy: icon well, one line, the whole row is the target.
   return (
     <div className="modal-overlay" role="dialog" aria-modal="true" aria-label={tl("rp.aria")} onClick={onCancel}>
       <div ref={ref} tabIndex={-1} className="modal-box" onClick={(e) => e.stopPropagation()}>
-        <div className="modal-grab" aria-hidden="true" />
         <div className="modal-head">
           <div className="modal-title">{tl("rp.title")}</div>
           <div className="modal-body">{tl("rp.sub")}</div>
@@ -8767,7 +8766,6 @@ function AppInner() {
               aria-label={t("jg.title")}
               className="modal-box"
             >
-              <div className="modal-grab" aria-hidden="true" />
               <div className="modal-head">
                 <div aria-hidden="true" style={{width:52,height:52,borderRadius:15,margin:"0 auto 4px",display:"flex",alignItems:"center",justifyContent:"center",background:"rgba(88,204,2,0.14)",border:"1px solid rgba(88,204,2,0.30)"}}>
                   <Gamepad2 size={24} strokeWidth={2.25} color="#58CC02" />

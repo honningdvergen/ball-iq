@@ -53,7 +53,6 @@ export function PickerSheet({ slots, count, seat, onName, onPick, onClose }) {
     <div className="pp-sheet-wrap">
       <div className="pp-scrim" onClick={onClose} aria-hidden="true" />
       <div ref={ref} className="pp-sheet" role="dialog" aria-modal="true" aria-label={t("lp.sheetLabel")} tabIndex={-1}>
-        <i className="pp-grab" aria-hidden="true" />
         <div className="pp-sh-top">
           <PlayerDisc p={me} size={64} />
           <input className="pp-sh-in" value={s.name} placeholder={placeholder} maxLength={16} autoComplete="off" autoCorrect="off" spellCheck={false}

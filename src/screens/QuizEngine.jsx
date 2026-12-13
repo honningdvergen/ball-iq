@@ -896,7 +896,6 @@ const CTA_INSET = (() => {
   const quitSheet = (showQuit || quitLeaving) && (
         <div className={`modal-overlay is-tx${quitIn && showQuit ? " is-open" : ""}`} aria-hidden={showQuit ? undefined : "true"} onClick={closeQuit}>
           <div ref={quitRef} tabIndex={-1} className={`modal-box${keyNav ? "" : " qq-quiet"}`} role="dialog" aria-modal="true" aria-labelledby="quit-title" onClick={e => e.stopPropagation()}>
-            <div className="modal-grab" aria-hidden="true" />
             {/* The stake, not a generic warning (2026-09-06, Alex: "this screen
                 also looks dull"): a sheet in the app's vocabulary — icon well,
                 what is actually on the line, one green primary, a quiet exit. */}

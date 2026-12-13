@@ -2031,7 +2031,10 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 /* The dialog reads as a sheet of the app's own material, not a grey slab:
    the lifted card surface, one hairline, and a scrim that blurs what is
    behind it so the dialog is clearly ON TOP rather than beside. */
-.modal-box{background:var(--s1);border:1px solid var(--border);border-bottom:none;border-radius:20px 20px 0 0;padding:12px 20px calc(18px + env(safe-area-inset-bottom,0px));width:100%;max-width:440px;box-shadow:0 -8px 40px rgba(0,0,0,0.5);animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1);}
+/* No drag handle (motion audit item 35, 13 Dec 2026): the grey bar says "drag me down" and these
+   sheets do not drag. Its 4px and the 16px under it went into the top padding (26 + the head's 6),
+   so the head stays where it was. */
+.modal-box{background:var(--s1);border:1px solid var(--border);border-bottom:none;border-radius:20px 20px 0 0;padding:26px 20px calc(18px + env(safe-area-inset-bottom,0px));width:100%;max-width:440px;box-shadow:0 -8px 40px rgba(0,0,0,0.5);animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1);}
 /* The leave-quiz sheet opens and closes on transitions, so it can turn around halfway
    (motion audit item 24, 12 Dec 2026). In 280 ms, out 200 ms (a transition takes the
    timing of the state it goes to); the scrim takes no taps while it closes. Opt-in by
@@ -2055,7 +2058,6 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 @media (prefers-reduced-motion: reduce){
   .sheet-tx > *{transform:none;transition:none;}
 }
-.modal-grab{width:36px;height:4px;border-radius:99px;background:var(--border);margin:0 auto 16px;}
 /* Centred and stacked (Alex, 2026-09-06: the icon-well-beside-title version
    "looks outdated"): title, one line, a full-width primary, the destructive
    choice as plain text under it — the shape of a modern quit-lesson sheet. */

@@ -77,8 +77,7 @@
 /* ── The picker sheet ──────────────────────────────────────────────────── */
 .pp-sheet-wrap { position: fixed; inset: 0; z-index: 900; display: flex; align-items: flex-end; justify-content: center; }
 .pp-scrim { position: absolute; inset: 0; background: rgba(5,6,9,0.62); }
-.pp-sheet { position: relative; width: 100%; max-width: 520px; max-height: 100%; overflow-y: auto; padding: 10px 20px max(30px, env(safe-area-inset-bottom, 0px)); border-radius: 28px 28px 0 0; background: #171A22; outline: none; font-family: var(--font); }
-.pp-grab { display: block; width: 40px; height: 5px; margin: 0 auto 18px; border-radius: 3px; background: #2E3340; }
+.pp-sheet { position: relative; width: 100%; max-width: 520px; max-height: 100%; overflow-y: auto; padding: 33px 20px max(30px, env(safe-area-inset-bottom, 0px)); border-radius: 28px 28px 0 0; background: #171A22; outline: none; font-family: var(--font); }
 .pp-sh-top { display: flex; align-items: center; gap: 16px; }
 .pp-sh-in { flex: 1; min-width: 0; height: 56px; padding: 0 16px; border: 0; border-radius: 16px; background: #0F1117; color: #fff; caret-color: var(--pc); font: 600 17px/1 var(--font); outline: none; -webkit-appearance: none; appearance: none; }
 .pp .pp-sh-in:focus-visible, .pp-sh-in:focus { outline: none; box-shadow: inset 0 0 0 1.5px var(--pc); }

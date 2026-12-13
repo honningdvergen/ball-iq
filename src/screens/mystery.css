@@ -237,11 +237,10 @@ span.mq-go { display: inline-flex; align-items: center; cursor: inherit; }
 .mq-dim { position: absolute; inset: 0; background: rgba(5, 6, 9, 0.62); }
 .mq-sheet {
   position: relative; width: 100%; max-width: 560px; margin: 0 auto; max-height: 92vh; overflow-y: auto; box-sizing: border-box;
-  padding: 10px 20px calc(34px + env(safe-area-inset-bottom, 0px)); border-radius: 28px 28px 0 0;
+  padding: 32px 20px calc(34px + env(safe-area-inset-bottom, 0px)); border-radius: 28px 28px 0 0;
   background: radial-gradient(120% 60% at 50% 0%, rgba(46, 124, 21, 0.34), rgba(46, 124, 21, 0) 70%), linear-gradient(180deg, #151B19, #111318);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08); color: #fff;
 }
-.mq-grab { display: block; width: 36px; height: 4px; margin: 0 auto 18px; border-radius: 2px; background: #353A47; }
 .mq-sheet h2 { margin: 0 4px; font-size: 24px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; color: #fff; }
 .mq-sheet-sub { margin: 8px 4px 18px; font-size: 13.5px; line-height: 1.35; font-weight: 500; color: #9BA0B8; }
 .mq-o {

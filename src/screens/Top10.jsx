@@ -180,7 +180,6 @@ function AboutSheet({ list, onClose }) {
     <div className="t10-sheet-wrap">
       <div className="t10-dim" onClick={onClose} aria-hidden="true" />
       <section ref={ref} className="t10-sheet" role="dialog" aria-modal="true" aria-labelledby="t10-about-h">
-        <i className="t10-grab" aria-hidden="true" />
         <h2 id="t10-about-h">{list.title}</h2>
         {list.note ? <p className="t10-sheet-note">{list.note}</p> : null}
         {list.asOf ? (

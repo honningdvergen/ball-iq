@@ -26,7 +26,9 @@ describe('timed quiz start + quit (2026-09-06)', () => {
     // The question on screen counts once answered (2 Dec 2026: three answered read "2 answered").
     expect(APP).toContain('const doneN = idx + (answered ? 1 : 0);');
     expect(en['quiz.leaveBody']).toBe('{score} right from {n} answered. That\'s lost if you quit.');
-    expect(APP).toMatch(/className="modal-grab"/);
+    // 13 Dec 2026 (motion audit item 35): no drag handle. It said "drag me down" and the sheet does not drag.
+    expect(APP).not.toMatch(/modal-grab/);
+    expect(CSS).not.toMatch(/\.modal-grab\{/);
     expect(APP).not.toMatch(/modal-well/);
     expect(CSS).toMatch(/\.modal-overlay\{[^}]*align-items:flex-end/);
     expect(CSS).toMatch(/\.modal-head\{[^}]*flex-direction:column/);
