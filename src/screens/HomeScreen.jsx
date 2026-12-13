@@ -151,10 +151,14 @@ function HomeScreenImpl({
     } catch { return false; }
   }, [loginStreak, todayNum]);
   // Lit now, and unlit before the finish: drawn unlit on the first frame, then lit.
+  // The transitions (is-fresh) come on only with the change ("go"): on during the
+  // first frame too, they would animate the lit pill to unlit first (seen in
+  // WebKit, which had already styled the lit pill before the unlit class landed).
   const freshPill = !!fresh?.pill && !streakOpen && loginStreak > 0;
   const pillUnlit = streakOpen || (freshPill && fresh.phase === "pre");
   const pillPress = streakPulsing || (freshPill && fresh.phase === "go");
-  const freshTick = (key) => (fresh?.games?.includes(key) ? (fresh.phase === "pre" ? " is-fresh is-pre" : " is-fresh") : "");
+  const pillFresh = freshPill && fresh.phase === "go";
+  const freshTick = (key) => (fresh?.games?.includes(key) ? (fresh.phase === "pre" ? " is-pre" : " is-fresh") : "");
   const [, leaguesChanged] = React.useReducer((n) => n + 1, 0);
   React.useEffect(() => {
     window.addEventListener("biq:leagues-changed", leaguesChanged);
@@ -332,7 +336,7 @@ function HomeScreenImpl({
                 <HomeGreeting />
               </div>
               {loginStreak > 0 && (
-                <span className={`hst-streak${pillUnlit ? ' is-open' : ''}${pillPress ? ' is-pulsing' : ''}${freshPill ? ' is-fresh' : ''}`} aria-label={t(streakOpen ? "home.streakOpen" : "home.streak", { count: loginStreak })}>
+                <span className={`hst-streak${pillUnlit ? ' is-open' : ''}${pillPress ? ' is-pulsing' : ''}${pillFresh ? ' is-fresh' : ''}`} aria-label={t(streakOpen ? "home.streakOpen" : "home.streak", { count: loginStreak })}>
                   <span className="hst-flame" aria-hidden="true"><Flame size={14} strokeWidth={2.4} /></span>
                   <span className="hst-num">{loginStreak}</span>
                 </span>

@@ -12,7 +12,7 @@ describe('the unlit streak pill', () => {
   it('is the same pill with one more class, and says so to a screen reader', () => {
     // 13 Dec 2026 (motion batch D, items 7 and 19): on the first Home view after a finish that kept
     // the streak, the pill is also drawn unlit for its first frame (pillUnlit) and lights at 120ms.
-    expect(home).toContain("className={`hst-streak${pillUnlit ? ' is-open' : ''}${pillPress ? ' is-pulsing' : ''}${freshPill ? ' is-fresh' : ''}`}");
+    expect(home).toContain("className={`hst-streak${pillUnlit ? ' is-open' : ''}${pillPress ? ' is-pulsing' : ''}${pillFresh ? ' is-fresh' : ''}`}");
     expect(home).toContain('const pillUnlit = streakOpen || (freshPill && fresh.phase === "pre");');
     expect(home).toContain('const freshPill = !!fresh?.pill && !streakOpen && loginStreak > 0;');
     expect(home).toContain('aria-label={t(streakOpen ? "home.streakOpen" : "home.streak", { count: loginStreak })}');
