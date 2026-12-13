@@ -309,6 +309,8 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
   const boardRef = useRef(null);
   const [fit, setFit] = useState({ row: T10_ROW_MAX, tight: false, size: "l" });
   const beat = useRef(0);
+  // A pick tapped while another is held for its beat (motion audit item 26).
+  const queued = useRef(null);
   // The tiles' places just before a hit fills its rank (see the slide below).
   const slideFrom = useRef(null);
   // A pick still in the air when the screen closes is dropped: the player never
@@ -445,6 +447,13 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
   }, [day.picks.length]);
 
   const pick = useCallback((s) => {
+    // A SECOND PICK DURING THE BEAT WAITS FOR IT (motion audit item 26, 13 Dec
+    // 2026). It did nothing: the tap was refused, the name stayed typed and had
+    // to be tapped again. It is kept now (the latest one, if there are two) and
+    // played the moment the held pick settles, through the effect below, so it
+    // is judged against the board with the first pick on it. The beat is not
+    // shortened, and picks still never stack on a held one.
+    if (judging && s && !g.done) { queued.current = s; return; }
     if (g.done || !s || judging) return;
     const outcome = outcomeOf(list, day, s.key);
     if (outcome === "repeat") return;
@@ -495,6 +504,14 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
     haptic("soft");
     beat.current = setTimeout(settle, BEAT_MS);
   }, [g.done, g.score, g.lives, judging, list, day, total, haptic, playSound, inputRef]);
+  // The waiting pick, once the held one has settled (a game that ended with it
+  // drops it: pick() refuses a finished game, and a repeat as ever).
+  useEffect(() => {
+    if (judging || !queued.current) return;
+    const s = queued.current;
+    queued.current = null;
+    pick(s);
+  }, [judging, pick]);
 
   // A hint (Alex, 23 Oct: "I was stuck, need a hint", and the only way out was
   // giving up): the first letter of the highest-ranked name still open, shown

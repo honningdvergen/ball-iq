@@ -499,6 +499,11 @@ describe('what only a phone shows (pinned after the simulator pass of 2026-10-09
     // one, a pick still in the air when the screen closes is dropped rather
     // than recorded unseen, and reduced motion skips the wait entirely.
     expect(SCREEN).toMatch(/if \(g\.done \|\| !s \|\| judging\) return;/);
+    // 13 Dec 2026 (motion audit item 26): a pick tapped during the beat is no longer refused.
+    // It waits in a ref (the latest one) and is played when the held pick settles, against
+    // the board with that pick on it; it still never stacks on the held one.
+    expect(SCREEN).toMatch(/if \(judging && s && !g\.done\) \{ queued\.current = s; return; \}/);
+    expect(SCREEN).toMatch(/if \(judging \|\| !queued\.current\) return;\n    const s = queued\.current;\n    queued\.current = null;\n    pick\(s\);/);
     expect(SCREEN).toMatch(/useEffect\(\(\) => \(\) => clearTimeout\(beat\.current\), \[\]\)/);
     expect(SCREEN).toMatch(/if \(isCalm\(\)\) \{ settle\(\); return; \}/);
     // The pick is written only when it settles, never at the tap.
