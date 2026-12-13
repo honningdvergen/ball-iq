@@ -97,6 +97,10 @@ function HomeScreenImpl({
   profile,
   loginStreak,
   streakPulsing,
+  // The first Home view after a daily's finish (App.jsx, homeFresh): { pill,
+  // games, phase: "pre" | "go" }, or null. "pre" is the first frame, as it was
+  // before the finish; "go" is the change, at 120ms.
+  fresh = null,
   bestLoginStreak,
   stats,
   xp,
@@ -146,6 +150,11 @@ function HomeScreenImpl({
       return Number.isFinite(last) && last > 0 && last < todayNum;
     } catch { return false; }
   }, [loginStreak, todayNum]);
+  // Lit now, and unlit before the finish: drawn unlit on the first frame, then lit.
+  const freshPill = !!fresh?.pill && !streakOpen && loginStreak > 0;
+  const pillUnlit = streakOpen || (freshPill && fresh.phase === "pre");
+  const pillPress = streakPulsing || (freshPill && fresh.phase === "go");
+  const freshTick = (key) => (fresh?.games?.includes(key) ? (fresh.phase === "pre" ? " is-fresh is-pre" : " is-fresh") : "");
   const [, leaguesChanged] = React.useReducer((n) => n + 1, 0);
   React.useEffect(() => {
     window.addEventListener("biq:leagues-changed", leaguesChanged);
@@ -323,7 +332,7 @@ function HomeScreenImpl({
                 <HomeGreeting />
               </div>
               {loginStreak > 0 && (
-                <span className={`hst-streak${streakOpen ? ' is-open' : ''}${streakPulsing ? ' is-pulsing' : ''}`} aria-label={t(streakOpen ? "home.streakOpen" : "home.streak", { count: loginStreak })}>
+                <span className={`hst-streak${pillUnlit ? ' is-open' : ''}${pillPress ? ' is-pulsing' : ''}${freshPill ? ' is-fresh' : ''}`} aria-label={t(streakOpen ? "home.streakOpen" : "home.streak", { count: loginStreak })}>
                   <span className="hst-flame" aria-hidden="true"><Flame size={14} strokeWidth={2.4} /></span>
                   <span className="hst-num">{loginStreak}</span>
                 </span>
@@ -568,7 +577,7 @@ function HomeScreenImpl({
                       a glance. Inside the aria-hidden well, so it adds no words:
                       every done row's name already ends "Review" and its line
                       says "Done", "Solved in" or "Out of guesses". */}
-                  <span className="t7s-icon" aria-hidden="true">{r.icon || <r.Icon size={22} strokeWidth={2} />}{r.done ? <span className="t7s-done"><Check size={11} strokeWidth={3.5} /></span> : null}</span>
+                  <span className="t7s-icon" aria-hidden="true">{r.icon || <r.Icon size={22} strokeWidth={2} />}{r.done ? <span className={`t7s-done${freshTick(r.key)}`}><Check size={11} strokeWidth={3.5} /></span> : null}</span>
                   <span className="t7s-body">
                     <span className="t7s-title"><span className="t7s-name">{r.name}</span>{r.no ? <span className="t7s-no">{t("home.row.no", { n: r.no })}</span> : null}</span>
                     <span className="t7s-sub">{r.sub}</span>

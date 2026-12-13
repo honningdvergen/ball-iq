@@ -10,7 +10,11 @@ const css = readFileSync('src/app.css', 'utf8');
 
 describe('the unlit streak pill', () => {
   it('is the same pill with one more class, and says so to a screen reader', () => {
-    expect(home).toContain("className={`hst-streak${streakOpen ? ' is-open' : ''}${streakPulsing ? ' is-pulsing' : ''}`}");
+    // 13 Dec 2026 (motion batch D, items 7 and 19): on the first Home view after a finish that kept
+    // the streak, the pill is also drawn unlit for its first frame (pillUnlit) and lights at 120ms.
+    expect(home).toContain("className={`hst-streak${pillUnlit ? ' is-open' : ''}${pillPress ? ' is-pulsing' : ''}${freshPill ? ' is-fresh' : ''}`}");
+    expect(home).toContain('const pillUnlit = streakOpen || (freshPill && fresh.phase === "pre");');
+    expect(home).toContain('const freshPill = !!fresh?.pill && !streakOpen && loginStreak > 0;');
     expect(home).toContain('aria-label={t(streakOpen ? "home.streakOpen" : "home.streak", { count: loginStreak })}');
   });
   it('reads the stored record: open means its last day is before today', () => {
@@ -53,5 +57,34 @@ describe('the day line says what playing does', () => {
   it('no shield is drawn on Home', () => {
     expect(home).not.toMatch(/<Shield\b/);
     expect(home).not.toMatch(/shieldsAvailable|hi\.shields/);
+  });
+});
+
+// 13 Dec 2026 (motion batch D, items 7 and 19; EMIL-ADD-REMOVE A1). The first Home view after a
+// finish shows the change: the pill lights and the done tick settles, at 120ms; the held toast
+// stays at 900ms. The old pulse fires only while Home is on screen, as one 360ms press, no glow.
+describe('the first Home view after a finish', () => {
+  const app = readFileSync('src/App.jsx', 'utf8');
+  it('the finish writes the key before the tick rewrites the record, and Home reads it once, before paint', () => {
+    const w = app.indexOf('localStorage.setItem(HOME_FRESH_KEY,');
+    expect(w).toBeGreaterThan(-1);
+    expect(w).toBeLessThan(app.indexOf('tickLoginStreak({ onPanel: true });'));
+    expect(app).toContain('const wasOpen = Number(rec?.streak) > 0 && Number(rec?.lastDay) > 0 && Number(rec?.lastDay) < day;');
+    const r = app.indexOf('useLayoutEffect(() => {\n    if (!homeInFront) return;');
+    expect(r).toBeGreaterThan(-1);
+    expect(app.slice(r, r + 400)).toContain('localStorage.removeItem(HOME_FRESH_KEY)');
+    expect(app).toContain('const t = reduce ? null : setTimeout(go, 120);');
+  });
+  it('the old pulse needs Home on screen', () => {
+    expect(app).toContain('if (!pulsedRef.current && homeInFrontRef.current && loginStreak > initialStreakRef.current && loginStreak > 0) {');
+  });
+  it('one press, no glow; the colour and the tick move by transition; Reduce Motion keeps only colour and fade', () => {
+    expect(css).toContain('.hst-streak.is-pulsing{animation:streakPulse 360ms var(--ease-out);}');
+    expect(css).toContain('@keyframes streakPulse{0%{transform:scale(1)}40%{transform:scale(1.06)}100%{transform:scale(1)}}');
+    expect(css).not.toMatch(/@keyframes streakPulse\{[^}]*box-shadow/);
+    expect(css).toContain('-webkit-text-fill-color 300ms var(--ease-out)');
+    expect(css).toContain('.t7s-done.is-pre{opacity:0;transform:scale(0.9);}');
+    expect(css).toContain('.hst-streak.is-pulsing{animation:none !important;}');
+    expect(home).toContain('className={`t7s-done${freshTick(r.key)}`}');
   });
 });

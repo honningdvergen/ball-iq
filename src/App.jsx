@@ -111,6 +111,8 @@ const lazyNamed = (loader, name) => React.lazy(() => loader().then(m => ({ defau
 // the screen, and would otherwise stay up over the Home it sent the player to.
 const SUSPENSE_TABS = new Set(["Loading online", "Loading history"]);
 const SUSPENSE_CLOSE = { "Loading sign-in": "onClose" };
+// A daily's finish, for the first Home view after it (homeFresh, AppInner): { day, games, pill }.
+const HOME_FRESH_KEY = "biq_home_fresh";
 // ⚠️ A SCREEN'S FILE THAT HANGS (round 14 bad-connection hunt, 4 Dec 2026).
 // The loader said "taking longer than usual" and offered only Back to Home, and
 // coming back joined the same hung load: React.lazy keeps its promise for the
@@ -4088,22 +4090,6 @@ function AppInner() {
   // Sprint #11 Stage 3: replaced session-stable random taglines with
   // context-aware sub-text computed inline in the greeting block (reflects
   // today's actionable state — Footle done, Today's 7 done, both, neither).
-  // Streak chip pulse — fires once per session when the daily-streak load
-  // effect bumps loginStreak past the value persisted at last app close.
-  // initialStreakRef captures the synchronous useState value on mount;
-  // pulsedRef gates against firing more than once per session even if
-  // state churns. Same-day re-visits won't pulse (initial === current).
-  const initialStreakRef = useRef(loginStreak);
-  const pulsedRef = useRef(false);
-  const [streakPulsing, setStreakPulsing] = useState(false);
-  useEffect(() => {
-    if (!pulsedRef.current && loginStreak > initialStreakRef.current && loginStreak > 0) {
-      pulsedRef.current = true;
-      setStreakPulsing(true);
-      const t = setTimeout(() => setStreakPulsing(false), 1500);
-      return () => clearTimeout(t);
-    }
-  }, [loginStreak]);
   // Audit Phase 5 (H1): cluster-track the 9 unguarded celebration setTimeouts
   // in handleComplete (perfect score, personal bests, streak milestones,
   // comeback, category mastery, IQ best, survival best, rate prompt). Each
@@ -4264,6 +4250,55 @@ function AppInner() {
   const homeInFront = screen === "home" && tab === "home";
   const homeInFrontRef = useRef(homeInFront);
   homeInFrontRef.current = homeInFront;
+  // Streak chip pulse: once per session, when loginStreak rises past the value
+  // it had at mount WHILE HOME IS ON SCREEN (a streak repair, or the cloud sync
+  // at start-up). The finish's own tick happens on the finish panel, with Home
+  // unmounted, so it never fired visibly there; that moment is homeFresh below
+  // (motion batch D, items 7 and 19, 13 Dec 2026). initialStreakRef captures
+  // the synchronous useState value on mount; pulsedRef keeps it to one.
+  const initialStreakRef = useRef(loginStreak);
+  const pulsedRef = useRef(false);
+  const [streakPulsing, setStreakPulsing] = useState(false);
+  useEffect(() => {
+    if (!pulsedRef.current && homeInFrontRef.current && loginStreak > initialStreakRef.current && loginStreak > 0) {
+      pulsedRef.current = true;
+      setStreakPulsing(true);
+      const t = setTimeout(() => setStreakPulsing(false), 400);
+      return () => clearTimeout(t);
+    }
+  }, [loginStreak]);
+  // THE FIRST HOME VIEW AFTER A FINISH (13 Dec 2026, motion batch D, items 7 and
+  // 19; EMIL-ADD-REMOVE A1). A daily's finish writes HOME_FRESH_KEY (the
+  // daily-completed handler): the rows finished since Home was last in front,
+  // and whether the streak pill was drawn unlit before. The first time Home is
+  // in front it is read once, before paint: the pill is drawn unlit, then at
+  // 120ms it lights (colour 300ms, one 360ms press of 1 to 1.06), and the done
+  // tick on each row just finished settles in over 200ms with it. The held toast
+  // stays at 900ms (above): the eye gets the change first, the words second.
+  // Reduce Motion: a 150ms colour change and tick fade, no scale, no wait.
+  const [homeFresh, setHomeFresh] = useState(null);
+  useLayoutEffect(() => {
+    if (!homeInFront) return;
+    let f = null;
+    try { f = JSON.parse(localStorage.getItem(HOME_FRESH_KEY) || "null"); localStorage.removeItem(HOME_FRESH_KEY); } catch { /* nothing to show */ }
+    if (!f || f.day !== localDayNow() || !(f.pill || f.games?.length)) return;
+    setHomeFresh({ pill: !!f.pill, games: Array.isArray(f.games) ? f.games : [], phase: "pre" });
+  }, [homeInFront]);
+  useEffect(() => {
+    if (!homeFresh) return undefined;
+    let reduce = false;
+    try { reduce = !!window.matchMedia?.("(prefers-reduced-motion: reduce)").matches; } catch { /* no window */ }
+    if (homeFresh.phase === "pre") {
+      // Under Reduce Motion, the next frame: the unlit first frame has to paint for the colour to change from it.
+      let raf = 0;
+      const go = () => setHomeFresh((x) => (x && x.phase === "pre" ? { ...x, phase: "go" } : x));
+      const t = reduce ? null : setTimeout(go, 120);
+      if (reduce) raf = requestAnimationFrame(() => { raf = requestAnimationFrame(go); });
+      return () => { if (t) clearTimeout(t); cancelAnimationFrame(raf); };
+    }
+    const t = setTimeout(() => setHomeFresh(null), reduce ? 200 : 420);
+    return () => clearTimeout(t);
+  }, [homeFresh]);
   useEffect(() => {
     if (!homeInFront) return undefined;
     const timer = setTimeout(() => {
@@ -6340,6 +6375,19 @@ function AppInner() {
       // The RPC is idempotent per local day (lastDay === today → ticked:false),
       // so solving all four modes ticks once. The finish panel states the
       // streak, so the toast stays away (onPanel).
+      // For the first Home view after this finish (homeFresh): the row, and
+      // whether the pill was unlit (its stored last day before today), read
+      // BEFORE the tick rewrites it. Kept until Home is in front: two finishes
+      // in a row both get their tick, and the pill lights once.
+      try {
+        const day = localDayNow();
+        const rec = JSON.parse(localStorage.getItem("biq_login_streak") || "null");
+        const wasOpen = Number(rec?.streak) > 0 && Number(rec?.lastDay) > 0 && Number(rec?.lastDay) < day;
+        const prev = JSON.parse(localStorage.getItem(HOME_FRESH_KEY) || "null");
+        const keep = prev && prev.day === day && Array.isArray(prev.games) ? prev : { games: [], pill: false };
+        const row = e?.detail?.game || "daily"; // Daily 7's dispatch carries no game; its Home row is "daily"
+        localStorage.setItem(HOME_FRESH_KEY, JSON.stringify({ day, games: [...new Set([...keep.games, row])], pill: !!keep.pill || wasOpen }));
+      } catch { /* full storage: Home simply shows the end state */ }
       tickLoginStreak({ onPanel: true });
       // The daily_complete chord + heavy haptic used to be Daily 7's private
       // reward (it fires them in handleComplete, whose dispatch above carries
@@ -8499,6 +8547,7 @@ function AppInner() {
               profile={profile}
               loginStreak={loginStreak}
               streakPulsing={streakPulsing}
+              fresh={homeFresh}
               bestLoginStreak={bestLoginStreak}
               stats={stats}
               xp={xp}
