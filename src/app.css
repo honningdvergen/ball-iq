@@ -701,11 +701,10 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .screen.foot-clear{padding-bottom:var(--foot-clear);}
 .q-top{display:flex;align-items:center;gap:10px;margin-bottom:18px;position:relative;}
 .prog-wrap{flex:1;height:3px;background:var(--border);border-radius:2px;overflow:hidden;}
-/* The bar grows by transform, not width (motion audit item 36, 13 Dec 2026): App.jsx sets
-   scaleX(done/total) from the left. Its 1px corner went: scaled, it squashed, and the track's own
-   rounded, clipped ends draw the line's ends anyway. The other live bars (.timer-fill, .xp-fill,
-   .dd-bar i) are pills whose round end a scale would squash, so they keep width. */
-.prog-bar{width:100%;height:100%;background:var(--accent);transform-origin:left center;transition:transform 0.45s var(--ease-out);}
+/* Width, not scaleX (motion audit item 36, 13 Dec 2026): like every live bar (.timer-fill,
+   .xp-fill, .dd-bar i) its leading end is rounded (1px here), which a scale would squash, so it
+   stays on width. Only the permanent will-change: width went, from the others. */
+.prog-bar{height:100%;background:var(--accent);border-radius:1px;transition:width 0.45s var(--ease-out);}
 /* ── Per-question pips ────────────────────────────────────────────────────────
    One chip per question, the club-page treatment brought into the app: green
    for right, red for wrong, dim for not-yet, and the current question given a

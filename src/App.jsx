@@ -1370,7 +1370,7 @@ function HotStreakEngine({ questions, onComplete, onBack, onHowToPlay, rulesOpen
       <div className="hs-head">
         <div className="q-top">
           <button className="back-btn" onClick={() => { clearInterval(timerRef.current); onBack(); }} aria-label={t("game.goBack")}><BackArrow /></button>
-          <div className="prog-wrap"><div className="prog-bar" style={{transform:`scaleX(${pct / 100})`, background:barColor, transition:'transform 1s linear'}} /></div>
+          <div className="prog-wrap"><div className="prog-bar" style={{width:`${pct}%`, background:barColor, transition:'width 1s linear'}} /></div>
           {picked && !picked.correct && <span className="hs-miss" aria-hidden="true">&minus;{HOT_STREAK_MISS_S}s</span>}
           <span className="q-ctr" style={{color: timeLeft <= 10 ? 'var(--red)' : 'var(--t2)', fontWeight: timeLeft <= 10 ? 800 : 500}}>{timeLeft}s</span>
           {onHowToPlay && <button className="icon-btn" onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}>?</button>}
@@ -1525,7 +1525,7 @@ function TrueFalseEngine({ questions, onComplete, onBack, onHowToPlay }) {
     <div className="quiz-wrap" onClick={onHoldTap}>
       <div className="q-top">
         <button className="back-btn" onClick={onBack} aria-label={t("game.goBack")}><BackArrow /></button>
-        <div className="prog-wrap"><div className="prog-bar" style={{transform:`scaleX(${(idx + (picked?1:0)) / total})`}} /></div>
+        <div className="prog-wrap"><div className="prog-bar" style={{width:`${((idx + (picked?1:0)) / total) * 100}%`}} /></div>
         <span className="q-ctr">{idx + 1}/{total}</span>
         {onHowToPlay && <button className="icon-btn" onClick={onHowToPlay} aria-label={t("game.howTo")} title={t("game.howTo")}>?</button>}
       </div>
