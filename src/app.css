@@ -287,7 +287,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 .hdr-xp{flex:1;min-width:80px;display:flex;align-items:center;gap:8px;}
 .hdr-xp-lbl{font-family:var(--font);font-size:11px;font-weight:700;color:var(--t3);letter-spacing:0.02em;flex-shrink:0;font-variant-numeric:tabular-nums;}
 .hdr-xp-track{flex:1;height:6px;background:var(--s2);border-radius:999px;overflow:hidden;}
-.hdr-xp-fill{height:100%;background:var(--accent);border-radius:999px;transition:width 0.6s cubic-bezier(0.22,1,0.36,1);will-change:width;}
+.hdr-xp-fill{height:100%;background:var(--accent);border-radius:999px;transition:width 0.6s cubic-bezier(0.22,1,0.36,1);}
 .logo em{color:var(--accent);font-style:normal;}
 .hdr-actions{display:flex;align-items:center;gap:8px;}
 .icon-btn{min-width:44px;min-height:44px;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--s1);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:inherit;color:var(--t2);transition:background-color .15s ease,border-color .15s ease,color .15s ease,transform 120ms cubic-bezier(0.22,1,0.36,1);flex-shrink:0;}
@@ -742,7 +742,11 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .screen.foot-clear{padding-bottom:var(--foot-clear);}
 .q-top{display:flex;align-items:center;gap:10px;margin-bottom:18px;position:relative;}
 .prog-wrap{flex:1;height:3px;background:var(--border);border-radius:2px;overflow:hidden;}
-.prog-bar{height:100%;background:var(--accent);border-radius:1px;transition:width 0.45s cubic-bezier(0.22,1,0.36,1);}
+/* The bar grows by transform, not width (motion audit item 36, 13 Dec 2026): App.jsx sets
+   scaleX(done/total) from the left. Its 1px corner went: scaled, it squashed, and the track's own
+   rounded, clipped ends draw the line's ends anyway. The other live bars (.timer-fill, .xp-fill,
+   .dd-bar i) are pills whose round end a scale would squash, so they keep width. */
+.prog-bar{width:100%;height:100%;background:var(--accent);transform-origin:left center;transition:transform 0.45s cubic-bezier(0.22,1,0.36,1);}
 /* ── Per-question pips ────────────────────────────────────────────────────────
    One chip per question, the club-page treatment brought into the app: green
    for right, red for wrong, dim for not-yet, and the current question given a
@@ -894,7 +898,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .hint-note{font-size:12px;color:var(--t3);margin-top:7px;font-style:italic;display:flex;align-items:center;gap:5px;}
 .timer-row{display:flex;align-items:center;gap:10px;margin-bottom:12px;}
 .timer-track{flex:1;height:4px;background:var(--border);border-radius:2px;overflow:hidden;}
-.timer-fill{height:100%;border-radius:2px;transition:width 0.9s linear,background 0.3s;will-change:width;}
+.timer-fill{height:100%;border-radius:2px;transition:width 0.9s linear,background 0.3s;}
 .timer{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:15px;font-weight:700;color:var(--t2);min-width:28px;text-align:right;}
 .timer.urgent{color:var(--red);animation:tp 0.5s ease infinite alternate;}
 @keyframes tp{from{opacity:1;}to{opacity:0.4;}}
@@ -1818,7 +1822,7 @@ button.friends-lb-row:hover{background:var(--s3);}
 .xp-level-name{font-size:13px;font-weight:700;letter-spacing:-0.1px;flex:1;}
 .xp-total{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:11px;color:var(--t2);font-weight:600;}
 .xp-track{height:6px;background:var(--s3);border-radius:3px;overflow:hidden;}
-.xp-fill{height:100%;background:linear-gradient(90deg,var(--accent),#16a34a);border-radius:3px;transition:width 0.6s cubic-bezier(0.22,1,0.36,1);will-change:width;}
+.xp-fill{height:100%;background:linear-gradient(90deg,var(--accent),#16a34a);border-radius:3px;transition:width 0.6s cubic-bezier(0.22,1,0.36,1);}
 .xp-next{font-size:10.5px;color:var(--t3);margin-top:5px;font-weight:500;opacity:0.8;}
 @keyframes xpPop{from{opacity:0;transform:translateX(-50%) scale(0.85);}to{opacity:1;transform:translateX(-50%) scale(1);}}
 .wr-summary{font-family:var(--font);font-size:11px;font-weight:600;color:var(--t2);letter-spacing:0.2px;cursor:pointer;padding:10px 0;list-style:none;display:flex;align-items:center;gap:6px;}
