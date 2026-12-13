@@ -182,15 +182,12 @@ describe('the schedule', () => {
   describe('January 2027 (appended 25 Nov 2026)', () => {
     const ymd = (i) => new Date((TOP10_ANCHOR_DAY + i) * 86400000).toISOString().slice(0, 10);
 
-    it('the log runs to 31 January 2027, and stops there', () => {
-      expect(TOP10_LOG).toHaveLength(112);
+    // 14 Dec 2026: the last-day lines moved to the February block below.
+    it('January ends on 31 January 2027, #112', () => {
       expect(ON_DISK.log).toEqual(TOP10_LOG);
-      expect(ymd(TOP10_LOG.length - 1)).toBe('2027-01-31');
+      expect(ymd(111)).toBe('2027-01-31');
       expect(getTop10Number(new Date(2027, 0, 31))).toBe(112);
       expect(getTop10Id(new Date(2027, 0, 31), ON_DISK.log)).toBe('premier-league-belgian-scorers');
-      expect(getTop10Id(new Date(2027, 1, 1), ON_DISK.log)).toBe(null);
-      expect(isTop10Live(new Date(2027, 0, 31), ON_DISK.log.length)).toBe(true);
-      expect(isTop10Live(new Date(2027, 1, 1), ON_DISK.log.length)).toBe(false);
     });
 
     it('the month opens on ten famous names, a day after the year’s list', () => {
@@ -226,7 +223,7 @@ describe('the schedule', () => {
     });
 
     it('every January list was checked on the day it was added, and none is one of the old 81', () => {
-      const jan = TOP10_LOG.slice(81);
+      const jan = TOP10_LOG.slice(81, 112);
       expect(jan).toHaveLength(31);
       for (const id of jan) {
         // Checked on the day it was added, or re-checked since (live lists are
@@ -244,6 +241,87 @@ describe('the schedule', () => {
       expect(l.slots.map((s) => [s.name, born.get(s.key)]).filter(([n]) => /Ronaldo/.test(n))).toEqual([['Cristiano Ronaldo', 1985], ['Ronaldo', 1976]]);
       const suarez = l.near.find((n) => n.name === 'Luis Suárez');
       expect(born.get(suarez.key)).toBe(1935);
+    });
+  });
+
+  // 14 Dec 2026: February 2027 appended (28 lists, #113 to #140), checked on
+  // 13 Dec 2026 (~/ball-iq-audit/2026-12-13/top10-february/). The last-day lines
+  // moved here from the January block; the first 112 days are now frozen too.
+  // When March is appended, move the last-day lines again and keep the rest.
+  describe('February 2027 (appended 14 Dec 2026)', () => {
+    const ymd = (i) => new Date((TOP10_ANCHOR_DAY + i) * 86400000).toISOString().slice(0, 10);
+    const FEB = [
+      'champions-league-2025-26-league-phase', 'wolves-premier-league-goals', 'ac-milan-serie-a-goals',
+      'portugal-caps', 'schalke-bundesliga-goals', 'eredivisie-2025-26-table', 'blackburn-premier-league-goals',
+      'czech-republic-caps', 'lazio-serie-a-goals', 'la-liga-2025-26-club-goals', 'ballon-dor-2026-ranking',
+      'norway-caps', 'psv-eredivisie-goals', 'swansea-premier-league-goals', 'real-betis-la-liga-goals',
+      'colombia-caps', 'ac-milan-serie-a-appearances', 'werder-bremen-bundesliga-goals', 'brasileirao-2026-table',
+      'southampton-premier-league-goals', 'greece-caps', 'parma-serie-a-goals', 'feyenoord-eredivisie-goals',
+      'primeira-liga-2025-26-club-goals', 'norway-top-scorers', 'inter-serie-a-appearances',
+      'gladbach-bundesliga-goals', 'norwich-premier-league-goals',
+    ];
+
+    it('the log runs to 28 February 2027, and stops there', () => {
+      expect(TOP10_LOG).toHaveLength(140);
+      expect(ON_DISK.log).toEqual(TOP10_LOG);
+      expect(ymd(TOP10_LOG.length - 1)).toBe('2027-02-28');
+      expect(getTop10Number(new Date(2027, 1, 1))).toBe(113);
+      expect(getTop10Number(new Date(2027, 1, 28))).toBe(140);
+      expect(getTop10Id(new Date(2027, 1, 1), ON_DISK.log)).toBe('champions-league-2025-26-league-phase');
+      expect(getTop10Id(new Date(2027, 1, 28), ON_DISK.log)).toBe('norwich-premier-league-goals');
+      expect(getTop10Id(new Date(2027, 2, 1), ON_DISK.log)).toBe(null);
+      expect(isTop10Live(new Date(2027, 1, 28), ON_DISK.log.length)).toBe(true);
+      expect(isTop10Live(new Date(2027, 2, 1), ON_DISK.log.length)).toBe(false);
+    });
+
+    it('the month is the owner’s order, one list a day', () => {
+      expect(TOP10_LOG.slice(112)).toEqual(FEB);
+    });
+
+    // The hash a build made on the 112-day schedule carries (top10Meta.js at
+    // aa38615b). An installed app accepts the longer file only if its first
+    // 112 days still hash to this, so it must never change.
+    it('the 112 days to 31 January 2027 are exactly the days already shipped', () => {
+      expect(logHash(TOP10_LOG.slice(0, 112))).toBe('32549f13');
+      expect(logHash(TOP10_LOG.slice(0, 81))).toBe('28efadb9');
+      expect(TOP10_LOG[111]).toBe('premier-league-belgian-scorers');
+    });
+
+    it('every February list was checked on 13 Dec 2026, and none is one of the first 112', () => {
+      for (const id of FEB) {
+        expect(ON_DISK.lists[id].checked, id).toBe('2026-12-13');
+        expect(TOP10_LOG.slice(0, 112)).not.toContain(id);
+      }
+    });
+
+    // The national lists can change only in the next window, from 22 March.
+    it('the caps and scorer lists stop before the March window', () => {
+      const until = new Map(TOP10_SPECS.map((s) => [s.id, s.until]));
+      for (const id of ['portugal-caps', 'czech-republic-caps', 'norway-caps', 'colombia-caps', 'greece-caps', 'norway-top-scorers']) {
+        expect(until.get(id), id).toBe('2027-03-22');
+      }
+    });
+
+    // Names the guess box would otherwise split in two, read from --print:
+    // a man the pool spells another way is pinned to the pool's entry; the
+    // Kremers twins are two entries; Betis' Edu (born 1979) is his own entry
+    // and the pool's Edu (born 1978) is accepted for his slot.
+    it('the pinned and doubled names resolve to the right entries', () => {
+      const greece = ON_DISK.lists['greece-caps'];
+      expect(greece.slots[8].key).toBe('Q109417');
+      expect(greece.near.map((n) => n.key)).toContain('Q202404');
+      expect(ON_DISK.lists['werder-bremen-bundesliga-goals'].slots[4].key).toBe('Q160363');
+      const twins = ON_DISK.lists['schalke-bundesliga-goals'].slots.filter((s) => /Kremers/.test(s.name)).map((s) => s.key);
+      expect(twins).toEqual(['x:erwin kremers', 'Q698071']);
+      const edu = ON_DISK.lists['real-betis-la-liga-goals'].slots[9];
+      expect([edu.key, edu.also]).toEqual(['x:edu:1979', ['Q314750']]);
+    });
+
+    // AZ '67 and AZ Alkmaar are one club in the guess box (the checker's fold,
+    // 13 Dec 2026): "AZ" leads to one entry, never two.
+    it('AZ is one club', () => {
+      const az = ON_DISK.pools.club.filter((c) => [c.key, ...(c.aka || []).map(normaliseName)].includes('az'));
+      expect(az.map((c) => c.name)).toEqual(['AZ Alkmaar']);
     });
   });
 

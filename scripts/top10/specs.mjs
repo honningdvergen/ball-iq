@@ -3073,6 +3073,695 @@ export const TOP10_SPECS = [
       { name: 'Eusébio', note: '1 win, 1 short' },
       { name: 'Bobby Charlton', note: '1 win, 1 short' },
     ] },
+
+  // ── February 2027 batch, added 14 Dec 2026 ─────────────────────────────────
+  // Twenty-eight lists for 1 to 28 February, written here in the order they
+  // are played. Each was researched from two or more sources on 13 Dec 2026
+  // and then re-derived by a second, independent checker told to break it;
+  // where the checker asked for a change it is made here (Colombia's count,
+  // Inter's and Southampton's near names, Southampton's and Greece's notes,
+  // Greece's two pool spellings, the AZ fold in CLUB_CANON). Reports and every
+  // URL read: ~/ball-iq-audit/2026-12-13/top10-february/ (research-A.md,
+  // verify-A.md, research-B.md, verify-B.md). Checked and kept back for later:
+  // the Romanian and Czech scorers, Wolves' and Stoke's Premier League games,
+  // the MLS 2026 and Saudi 2025-26 tables, the 2025 Ballon d'Or ranking. Held:
+  // Middlesbrough's Premier League goals and Peru caps (a count still open).
+  // The national lists are dated 13 Dec 2026: there is no men's window before
+  // 22 March 2027 (the 2027 Asian Cup moved to December 2027).
+
+  // A finished league phase. Nothing can change it.
+  { id: 'champions-league-2025-26-league-phase', checked: '2026-12-13', until: '2027-12-31', kind: 'club',
+    title: 'Champions League 2025-26 table',
+    note: 'Points in the 2025-26 league phase (8 games). Level clubs by goal difference, then goals.',
+    asOf: '2026-12-13',
+    source: 'Wikipedia 2025-26 UEFA Champions League league phase (table); ESPN standings 2025-26 (all 36 clubs on 8 played): the top fifteen agree',
+    slots: [
+      { name: 'Arsenal', clue: '24 points' },
+      { name: 'Bayern Munich', clue: '21 points' },
+      { name: 'Liverpool', clue: '18 points' },
+      { name: 'Tottenham Hotspur', clue: '17 points' },
+      { name: 'Barcelona', clue: '16 points' },
+      { name: 'Chelsea', clue: '16 points' },
+      { name: 'Sporting CP', clue: '16 points' },
+      { name: 'Manchester City', clue: '16 points' },
+      { name: 'Real Madrid', clue: '15 points' },
+      { name: 'Inter Milan', clue: '15 points' },
+    ],
+    near: [
+      { name: 'Paris Saint-Germain', note: '14 points, 1 short' },
+      { name: 'Newcastle United', note: '14 points, 1 short' },
+      { name: 'Juventus', note: '13 points, 2 short' },
+    ] },
+  // Wolves were relegated in May 2026: closed until August 2027.
+  { id: 'wolves-premier-league-goals', club: 'wolves', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Wolves’ Premier League goals',
+    note: 'Premier League only, 2003 to 2026. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Wolves record table (Premier League, goals); Soccerbase Wolves squad pages 2003-04, 2009-12, 2018-26, summed; Wikipedia career tables: every number agrees',
+    slots: [
+      { name: 'Raúl Jiménez', born: 1991, clue: '40 goals' },
+      { name: 'Matheus Cunha', clue: '29 goals' },
+      { name: 'Hwang Hee-chan', clue: '24 goals' },
+      { name: 'Steven Fletcher', born: 1987, clue: '22 goals' },
+      { name: 'Rúben Neves', clue: '21 goals' },
+      { name: 'Kevin Doyle', born: 1983, clue: '18 goals' },
+      { name: 'Diogo Jota', clue: '16 goals' },
+      { name: 'Matt Jarvis', clue: '15 goals' },
+      { name: 'Jørgen Strand Larsen', clue: '15 goals' },
+      { name: 'Daniel Podence', clue: '12 goals' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Matt Doherty', note: '11 goals, 1 short' },
+      { name: 'Pedro Neto', born: 2000, note: '11 goals, 1 short' },
+    ] },
+  // Serie A only: Milan's all-competition scorers are a different list. No
+  // current Milan player has more than 47.
+  { id: 'ac-milan-serie-a-goals', club: 'ac-milan', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Milan’s Serie A goals',
+    note: 'Serie A only, from 1929: Serie B, cups and Europe not counted.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Milan record table (Serie A, goals); Italian Wikipedia season tables, Serie A rows summed; English Wikipedia infoboxes: the same ten, one-goal differences that move no place',
+    slots: [
+      { name: 'Gunnar Nordahl', clue: '210 goals' },
+      { name: 'Andriy Shevchenko', clue: '127 goals' },
+      { name: 'Gianni Rivera', clue: '122 goals' },
+      { name: 'José Altafini', clue: '120 goals' },
+      { name: 'Aldo Boffi', clue: '108 goals' },
+      { name: 'Marco van Basten', clue: '90 goals' },
+      { name: 'Renzo Burini', clue: '88 goals' },
+      { name: 'Nils Liedholm', clue: '80 goals' },
+      { name: 'Kaká', clue: '77 goals' },
+      { name: 'Zlatan Ibrahimović', clue: '76 goals' },
+    ],
+    near: [
+      { name: 'Filippo Inzaghi', note: '73 goals, 3 short' },
+      { name: 'Pierino Prati', note: '73 goals, 3 short' },
+      { name: 'Pietro Arcari', note: '68 goals, 8 short' },
+    ] },
+  // Held in January for one-cap differences; settled now: Wikipedia's table,
+  // the players' own pages and 11v11 agree (Transfermarkt is the outlier).
+  // Ronaldo has retired from international football, so 234 is final.
+  { id: 'portugal-caps', checked: '2026-12-13', until: '2027-03-22', kind: 'player',
+    title: 'Most Portugal caps (men)',
+    note: 'Portugal men’s caps to 13 Dec 2026, Wikipedia’s count.',
+    asOf: '2026-12-13',
+    source: 'Wikipedia Portugal national team, most appearances (updated 17 Nov 2026); 11v11 Portugal appearances (to 17 Nov 2026); player infoboxes; RSSSF record internationals for the retired near names',
+    slots: [
+      { name: 'Cristiano Ronaldo', born: 1985, clue: '234 caps' },
+      { name: 'João Moutinho', clue: '146 caps' },
+      { name: 'Pepe', born: 1983, clue: '141 caps' },
+      { name: 'Luís Figo', clue: '127 caps' },
+      { name: 'Bernardo Silva', clue: '116 caps' },
+      { name: 'Nani', clue: '112 caps' },
+      { name: 'Fernando Couto', clue: '110 caps' },
+      { name: 'Rui Patrício', clue: '108 caps' },
+      { name: 'Bruno Fernandes', clue: '99 caps' },
+      { name: 'Bruno Alves', clue: '96 caps' },
+    ],
+    near: [
+      { name: 'Rui Costa', note: '94 caps, 2 short' },
+      { name: 'Ricardo Carvalho', note: '89 caps, 7 short' },
+      { name: 'Pauleta', note: '88 caps, 8 short' },
+    ] },
+  // ⚠️ THE KREMERS TWINS share a surname and a birth date, so no `born` can
+  // tell them apart; their first names do. Helmut is the pool's entry, Erwin
+  // is not in the pool and becomes his own extra entry, so typing "Kremers"
+  // offers both. Erwin is 49 to 51 and Helmut 45 or 46 across the counts:
+  // neither range crosses a neighbour.
+  { id: 'schalke-bundesliga-goals', club: 'schalke-04', checked: '2026-12-13', until: '2027-06-01', kind: 'player',
+    title: 'Schalke’s Bundesliga goals',
+    note: 'Bundesliga only, from 1963: 2. Bundesliga goals not counted. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Schalke record table (Bundesliga, goals); fussballdaten.de season tables; RSSSF Erwin and Helmut Kremers files; DFB data centre (Bundesliga and 2. Bundesliga apart): the ten and the cut agree on every count',
+    slots: [
+      { name: 'Klaus Fischer', clue: '182 goals' },
+      { name: 'Klaas-Jan Huntelaar', clue: '84 goals' },
+      { name: 'Ebbe Sand', clue: '73 goals' },
+      { name: 'Kevin Kuranyi', clue: '71 goals' },
+      { name: 'Olaf Thon', clue: '52 goals' },
+      { name: 'Erwin Kremers', clue: '50 goals' },
+      { name: 'Ingo Anderbrügge', clue: '46 goals' },
+      { name: 'Helmut Kremers', clue: '45 goals' },
+      { name: 'Rüdiger Abramczik', clue: '44 goals' },
+      { name: 'Gerald Asamoah', clue: '44 goals' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Jefferson Farfán', note: '39 goals, 5 short' },
+      { name: 'Klaus Täuber', note: '39 goals, 5 short' },
+    ] },
+  // The league's own final table. Nothing can change it. AZ is one club in the
+  // guess box, written "AZ Alkmaar" (see 'az 67' and 'az' in CLUB_CANON).
+  { id: 'eredivisie-2025-26-table', checked: '2026-12-13', until: '2027-12-31', kind: 'club',
+    title: 'Eredivisie 2025-26: the top ten',
+    note: 'Points in the 2025-26 Eredivisie, final table.',
+    asOf: '2026-12-13',
+    source: 'Wikipedia 2025-26 Eredivisie (final table, all 34 played); Transfermarkt final table; ESPN standings: all eighteen rows agree',
+    slots: [
+      { name: 'PSV', clue: '84 points' },
+      { name: 'Feyenoord', clue: '65 points' },
+      { name: 'NEC Nijmegen', clue: '59 points' },
+      { name: 'FC Twente', clue: '58 points' },
+      { name: 'Ajax', clue: '56 points' },
+      { name: 'FC Utrecht', clue: '53 points' },
+      { name: 'AZ Alkmaar', clue: '52 points' },
+      { name: 'Heerenveen', clue: '51 points' },
+      { name: 'Groningen', clue: '48 points' },
+      { name: 'Sparta Rotterdam', clue: '43 points' },
+    ],
+    near: [
+      { name: 'Fortuna Sittard', note: '39 points, 4 short' },
+      { name: 'Go Ahead Eagles', note: '38 points, 5 short' },
+      { name: 'Excelsior', note: '38 points, 5 short' },
+    ] },
+  // Blackburn are in the Championship in 2026-27. Soccerbase's 1994-95 pages
+  // are empty, so that season is the season article's squad table.
+  { id: 'blackburn-premier-league-goals', club: 'blackburn-rovers', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Blackburn’s Premier League goals',
+    note: 'Premier League only, 1992 to 2012. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Blackburn record table (Premier League, goals); Soccerbase Blackburn squad pages season by season; Wikipedia 1992-93, 1993-94 and 1994-95 season articles; Wikipedia career tables',
+    slots: [
+      { name: 'Alan Shearer', clue: '112 goals' },
+      { name: 'Chris Sutton', clue: '47 goals' },
+      { name: 'Kevin Gallacher', clue: '46 goals' },
+      { name: 'Benni McCarthy', clue: '37 goals' },
+      { name: 'Morten Gamst Pedersen', clue: '34 goals' },
+      { name: 'David Dunn', born: 1979, clue: '31 goals' },
+      { name: 'Andy Cole', born: 1971, clue: '27 goals' },
+      { name: 'Jason Wilcox', clue: '27 goals' },
+      { name: 'Tim Sherwood', clue: '25 goals' },
+      { name: 'Jason Roberts', born: 1978, clue: '24 goals' },
+    ],
+    near: [
+      { name: 'Roque Santa Cruz', note: '23 goals, 1 short' },
+      { name: 'Mike Newell', note: '22 goals, 2 short' },
+      { name: 'Damien Duff', note: '21 goals, 3 short' },
+    ] },
+  // Fifth and sixth settled on the FA's own table: Baroš 93 (Transfermarkt's 94
+  // is the outlier), Souček 94 after his cap against Spain on 12 Nov 2026.
+  // Šmicer's first cap was for Czechoslovakia, hence 80.
+  { id: 'czech-republic-caps', checked: '2026-12-13', until: '2027-03-22', kind: 'player',
+    title: 'Most Czech Republic caps (men)',
+    note: 'Caps for the Czech Republic since 1994, to 13 Dec 2026. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'FAČR most caps (fotbal.cz); RSSSF Czech record internationals (to 25 Jun 2026); Wikipedia Czech Republic national team (updated 15 Nov 2026) and infoboxes; Transfermarkt record internationals',
+    slots: [
+      { name: 'Petr Čech', clue: '124 caps' },
+      { name: 'Karel Poborský', clue: '118 caps' },
+      { name: 'Tomáš Rosický', clue: '105 caps' },
+      { name: 'Jaroslav Plašil', clue: '103 caps' },
+      { name: 'Tomáš Souček', clue: '94 caps' },
+      { name: 'Milan Baroš', clue: '93 caps' },
+      { name: 'Jan Koller', clue: '91 caps' },
+      { name: 'Pavel Nedvěd', clue: '91 caps' },
+      { name: 'Vladimír Darida', clue: '80 caps' },
+      { name: 'Vladimír Šmicer', clue: '80 caps' },
+    ],
+    near: [
+      { name: 'Tomáš Ujfaluši', note: '78 caps, 2 short' },
+      { name: 'Marek Jankulovski', note: '78 caps, 2 short' },
+      { name: 'Vratislav Lokvenc', note: '74 caps, 6 short' },
+    ] },
+  // Serie A only (from 1929). Immobile has retired; the best current Lazio
+  // scorer is fourteen short of tenth.
+  { id: 'lazio-serie-a-goals', club: 'lazio', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Lazio’s Serie A goals',
+    note: 'Serie A only, from 1929: Serie B goals not counted.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Lazio record table (Serie A, goals); Italian Wikipedia Lazio statistics and records (Serie A goals) and season tables, Serie A rows summed; English infoboxes for the near names',
+    slots: [
+      { name: 'Ciro Immobile', clue: '169 goals' },
+      { name: 'Silvio Piola', clue: '143 goals' },
+      { name: 'Giuseppe Signori', clue: '107 goals' },
+      { name: 'Tommaso Rocchi', clue: '82 goals' },
+      { name: 'Giorgio Chinaglia', clue: '77 goals' },
+      { name: 'Aldo Puccinelli', clue: '76 goals' },
+      { name: 'Bruno Giordano', clue: '68 goals' },
+      { name: 'Sergej Milinković-Savić', clue: '57 goals' },
+      { name: 'Miroslav Klose', clue: '54 goals' },
+      { name: 'Renzo Garlaschelli', clue: '49 goals' },
+    ],
+    near: [
+      { name: 'Goran Pandev', note: '48 goals, 1 short' },
+      { name: 'Luis Alberto', born: 1992, note: '47 goals, 2 short' },
+      { name: 'Felipe Anderson', note: '45 goals, 4 short' },
+    ] },
+  // A finished season. The 2025-26 La Liga table itself has a tie at tenth;
+  // the goals do not.
+  { id: 'la-liga-2025-26-club-goals', checked: '2026-12-13', until: '2027-12-31', kind: 'club',
+    title: 'La Liga goals, 2025-26',
+    note: 'Goals scored by each club in the 2025-26 La Liga. Level clubs alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Wikipedia 2025-26 La Liga (final table, goals for); Transfermarkt final table; ESPN standings: all twenty figures agree',
+    slots: [
+      { name: 'Barcelona', clue: '95 goals' },
+      { name: 'Real Madrid', clue: '77 goals' },
+      { name: 'Villarreal', clue: '72 goals' },
+      { name: 'Atlético Madrid', clue: '62 goals' },
+      { name: 'Real Betis', clue: '59 goals' },
+      { name: 'Real Sociedad', clue: '59 goals' },
+      { name: 'Celta Vigo', clue: '53 goals' },
+      { name: 'Elche', clue: '49 goals' },
+      { name: 'Levante', clue: '47 goals' },
+      { name: 'Mallorca', clue: '47 goals' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Sevilla', note: '46 goals, 1 short' },
+      { name: 'Valencia', note: '46 goals, 1 short' },
+    ] },
+  // The vote of 26 Oct 2026. Final.
+  { id: 'ballon-dor-2026-ranking', checked: '2026-12-13', until: '2027-12-31', kind: 'player',
+    title: 'Ballon d’Or 2026: the top ten',
+    note: 'Points in the 2026 men’s Ballon d’Or vote, 100 jurors.',
+    asOf: '2026-12-13',
+    source: 'Wikipedia 2026 Ballon d’Or (ranking with points); ESPN full ranking 1-30 (30 Oct 2026); BBC; Le Parisien; ballondor.com detailed ranking: the same thirteen numbers',
+    slots: [
+      { name: 'Harry Kane', clue: '1,055 points' },
+      { name: 'Kylian Mbappé', clue: '1,027 points' },
+      { name: 'Lamine Yamal', clue: '881 points' },
+      { name: 'Rodri', born: 1996, clue: '726 points' },
+      { name: 'Lionel Messi', clue: '612 points' },
+      { name: 'Khvicha Kvaratskhelia', clue: '541 points' },
+      { name: 'Ousmane Dembélé', born: 1997, clue: '418 points' },
+      { name: 'Erling Haaland', clue: '378 points' },
+      { name: 'Michael Olise', clue: '296 points' },
+      { name: 'Fabián Ruiz', clue: '201 points' },
+    ],
+    near: [
+      { name: 'Jude Bellingham', note: '107 points, 94 short' },
+      { name: 'Pau Cubarsí', note: '101 points, 100 short' },
+      { name: 'Achraf Hakimi', note: '65 points, 136 short' },
+    ] },
+  // The cut is one cap between two active men; counted line-up by line-up
+  // through 17 Nov 2026. Norway's first 2027 match is on 27 March.
+  { id: 'norway-caps', checked: '2026-12-13', until: '2027-03-22', kind: 'player',
+    title: 'Most Norway caps (men)',
+    note: 'Norway men’s caps to 13 December 2026. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'RSSSF Norway most caps and its 2026 line-ups (through 17 Nov 2026); Wikipedia Norway national team and infoboxes; NFF squad page; Transfermarkt record internationals',
+    slots: [
+      { name: 'John Arne Riise', clue: '110 caps' },
+      { name: 'Thorbjørn Svenssen', clue: '104 caps' },
+      { name: 'Henning Berg', clue: '100 caps' },
+      { name: 'Erik Thorstvedt', clue: '97 caps' },
+      { name: 'John Carew', clue: '91 caps' },
+      { name: 'Brede Hangeland', clue: '91 caps' },
+      { name: 'Øyvind Leonhardsen', clue: '86 caps' },
+      { name: 'Morten Gamst Pedersen', clue: '83 caps' },
+      { name: 'Kjetil Rekdal', clue: '83 caps' },
+      { name: 'Ørjan Nyland', clue: '80 caps' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Steffen Iversen', note: '79 caps, 1 short' },
+      { name: 'Martin Ødegaard', note: '79 caps, 1 short' },
+    ] },
+  // Luuk de Jong has left PSV; the best current PSV scorer is far from the cut.
+  { id: 'psv-eredivisie-goals', club: 'psv', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'PSV’s Eredivisie goals',
+    note: 'Eredivisie only, 1956 to today.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt PSV record table (Eredivisie, goals); voetbalstats.nl PSV Eredivisie scorers; worldfootball.net (Feb 2025); PSV’s own site (Van der Kuijlen 308)',
+    slots: [
+      { name: 'Willy van der Kuijlen', clue: '308 goals' },
+      { name: 'Luuk de Jong', clue: '151 goals' },
+      { name: 'Coen Dillen', clue: '120 goals' },
+      { name: 'Luc Nilis', clue: '110 goals' },
+      { name: 'Hallvar Thoresen', clue: '106 goals' },
+      { name: 'Mateja Kežman', clue: '105 goals' },
+      { name: 'Romário', clue: '98 goals' },
+      { name: 'Wim Kieft', clue: '90 goals' },
+      { name: 'René van de Kerkhof', clue: '85 goals' },
+      { name: 'Harry Lubse', clue: '81 goals' },
+    ],
+    near: [
+      { name: 'Jan Vennegoor of Hesselink', note: '75 goals, 6 short' },
+      { name: 'Jurrie Koolhof', note: '69 goals, 12 short' },
+      { name: 'Ruud van Nistelrooy', note: '62 goals, 19 short' },
+    ] },
+  // Swansea are in the Championship in 2026-27. André Ayew, not Jordan (8).
+  { id: 'swansea-premier-league-goals', club: 'swansea-city', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Swansea’s Premier League goals',
+    note: 'Premier League only, 2011 to 2018. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Swansea record table (Premier League, goals); Soccerbase Swansea squad pages 2011-12 to 2017-18; Wikipedia career tables (Bony 27; Transfermarkt alone has 28)',
+    slots: [
+      { name: 'Gylfi Sigurdsson', clue: '34 goals' },
+      { name: 'Wilfried Bony', clue: '27 goals' },
+      { name: 'Michu', clue: '20 goals' },
+      { name: 'Nathan Dyer', clue: '17 goals' },
+      { name: 'Wayne Routledge', clue: '16 goals' },
+      { name: 'Danny Graham', born: 1985, clue: '15 goals' },
+      { name: 'Fernando Llorente', clue: '15 goals' },
+      { name: 'Bafétimbi Gomis', clue: '13 goals' },
+      { name: 'André Ayew', born: 1989, clue: '12 goals' },
+      { name: 'Ki Sung-yueng', clue: '12 goals' },
+    ],
+    near: [
+      { name: 'Jonjo Shelvey', note: '10 goals, 2 short' },
+      { name: 'Jonathan de Guzmán', note: '9 goals, 3 short' },
+      { name: 'Scott Sinclair', note: '9 goals, 3 short' },
+    ] },
+  // ⚠️ "Edu" here is the Brazilian born 1979, who is not in the pool; the
+  // pool's only Edu (born 1978, Arsenal) is a different man, so he is accepted
+  // for that slot too (see `player` in gen-top10.mjs).
+  { id: 'real-betis-la-liga-goals', club: 'real-betis', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Betis’ La Liga goals',
+    note: 'La Liga only. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Betis record table (La Liga, goals); Spanish Wikipedia Betis scorers and statistics annexes (1.ª Div.); Real Betis’ own site (Sep 2024); Marca (9 Apr 2020)',
+    slots: [
+      { name: 'Poli Rincón', clue: '78 goals' },
+      { name: 'Rubén Castro', clue: '77 goals' },
+      { name: 'Alfonso Pérez', clue: '69 goals' },
+      { name: 'Fernando Ansola', clue: '54 goals' },
+      { name: 'Joaquín', born: 1981, clue: '53 goals' },
+      { name: 'Julio Cardeñosa', clue: '39 goals' },
+      { name: 'Borja Iglesias', clue: '39 goals' },
+      { name: 'Finidi George', clue: '38 goals' },
+      { name: 'Gabriel Calderón', clue: '37 goals' },
+      { name: 'Edu', born: 1979, clue: '36 goals' },
+    ],
+    near: [
+      { name: 'Rogelio Sosa', note: '34 goals, 2 short' },
+      { name: 'Luis Aragonés', note: '33 goals, 3 short' },
+      { name: 'Ricardo Oliveira', note: '32 goals, 4 short' },
+    ] },
+  // ONE COUNT THROUGHOUT: RSSSF's and Wikipedia's (James 131, Ospina 130,
+  // Falcao 104, Rincón 84). The Colombian FA's own count has James and Ospina
+  // level on 131; every statistics page a fan can check has James first.
+  { id: 'colombia-caps', checked: '2026-12-13', until: '2027-03-22', kind: 'player',
+    title: 'Most Colombia caps (men)',
+    note: 'Colombia men’s caps to 13 December 2026. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'RSSSF century list (to 1 Sep 2026) and Colombia record internationals; English Wikipedia Colombia national team and records page (17 Nov 2026); 11v11; national-football-teams.com',
+    slots: [
+      { name: 'James Rodríguez', clue: '131 caps' },
+      { name: 'David Ospina', clue: '130 caps' },
+      { name: 'Juan Cuadrado', clue: '116 caps' },
+      { name: 'Carlos Valderrama', clue: '111 caps' },
+      { name: 'Radamel Falcao', clue: '104 caps' },
+      { name: 'Mario Yepes', clue: '102 caps' },
+      { name: 'Leonel Álvarez', clue: '101 caps' },
+      { name: 'Davinson Sánchez', clue: '89 caps' },
+      { name: 'Carlos Sánchez', born: 1986, clue: '88 caps' },
+      { name: 'Freddy Rincón', clue: '84 caps' },
+    ],
+    near: [
+      { name: 'Luis Díaz', born: 1997, note: '79 caps, 5 short' },
+      { name: 'Luis Carlos Perea', note: '78 caps, 6 short' },
+      { name: 'Luis Amaranto Perea', note: '75 caps, 9 short' },
+    ] },
+  // Serie A only. Two Maldinis and two Baresis in the pool, hence the years.
+  // No current Milan player is within 50 games of tenth.
+  { id: 'ac-milan-serie-a-appearances', club: 'ac-milan', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Milan’s Serie A games',
+    note: 'Serie A only, from 1929: Serie B, cups and Europe not counted.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Milan record table (Serie A, games); Italian Wikipedia season tables, Serie A rows summed; English Wikipedia career tables and infoboxes; Italian Wikipedia, Omero Tognon (294 in Serie A)',
+    slots: [
+      { name: 'Paolo Maldini', born: 1968, clue: '647 games' },
+      { name: 'Gianni Rivera', clue: '500 games' },
+      { name: 'Franco Baresi', born: 1960, clue: '470 games' },
+      { name: 'Alessandro Costacurta', clue: '458 games' },
+      { name: 'Mauro Tassotti', clue: '363 games' },
+      { name: 'Nils Liedholm', clue: '360 games' },
+      { name: 'Cesare Maldini', born: 1932, clue: '346 games' },
+      { name: 'Massimo Ambrosini', clue: '344 games' },
+      { name: 'Gennaro Gattuso', clue: '335 games' },
+      { name: 'Clarence Seedorf', clue: '300 games' },
+    ],
+    near: [
+      { name: 'Omero Tognon', note: '294 games, 6 short' },
+      { name: 'Demetrio Albertini', note: '293 games, 7 short' },
+      { name: 'Roberto Donadoni', note: '287 games, 13 short' },
+    ] },
+  // Bundesliga only: Schütz's Oberliga goals before 1963 are left out.
+  // ⚠️ The pool has Aílton under his full name (Q160363, born 1973, Werder),
+  // hence the pin: written "Aílton" alone he became a second entry, and a
+  // right pick of the pool's man would have cost a life.
+  { id: 'werder-bremen-bundesliga-goals', club: 'werder-bremen', checked: '2026-12-13', until: '2027-06-01', kind: 'player',
+    title: 'Werder’s Bundesliga goals',
+    note: 'Bundesliga only, from 1963: Oberliga goals not counted. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Werder record table (Bundesliga, goals); fussballdaten.de season tables; DFB data centre (Bundesliga and 2. Bundesliga apart); German Wikipedia Werder player list',
+    slots: [
+      { name: 'Claudio Pizarro', clue: '109 goals' },
+      { name: 'Marco Bode', clue: '101 goals' },
+      { name: 'Frank Neubarth', clue: '97 goals' },
+      { name: 'Rudi Völler', clue: '97 goals' },
+      { name: 'Aílton', pin: 'Q160363', clue: '88 goals' },
+      { name: 'Werner Görts', clue: '73 goals' },
+      { name: 'Arnold Schütz', clue: '69 goals' },
+      { name: 'Uwe Reinders', clue: '67 goals' },
+      { name: 'Norbert Meier', clue: '66 goals' },
+      { name: 'Wynton Rufer', clue: '59 goals' },
+    ],
+    near: [
+      { name: 'Andreas Herzog', note: '57 goals, 2 short' },
+      { name: 'Jürgen Röber', note: '57 goals, 2 short' },
+      { name: 'Horst-Dieter Höttges', note: '55 goals, 4 short' },
+    ] },
+  // The season ended on 2 Dec 2026. Bragantino above Vasco on goal difference
+  // (both 15 wins), the league's order after wins.
+  { id: 'brasileirao-2026-table', checked: '2026-12-13', until: '2027-12-31', kind: 'club',
+    title: 'Brasileirão 2026: the top ten',
+    note: 'Points in the 2026 Série A, final table. Level clubs by wins, then goal difference.',
+    asOf: '2026-12-13',
+    source: 'Wikipedia 2026 Campeonato Brasileiro Série A (final standings); Transfermarkt table Série A 2026; ESPN standings: the top fifteen agree',
+    slots: [
+      { name: 'Flamengo', clue: '82 points' },
+      { name: 'Palmeiras', clue: '75 points' },
+      { name: 'Cruzeiro', clue: '72 points' },
+      { name: 'Fluminense', clue: '63 points' },
+      { name: 'Bahia', clue: '60 points' },
+      { name: 'Athletico Paranaense', clue: '58 points' },
+      { name: 'Santos', clue: '56 points' },
+      { name: 'Bragantino', clue: '53 points' },
+      { name: 'Vasco da Gama', clue: '53 points' },
+      { name: 'Atlético Mineiro', clue: '52 points' },
+    ],
+    near: [
+      { name: 'São Paulo', note: '49 points, 3 short' },
+      { name: 'Corinthians', note: '47 points, 5 short' },
+      { name: 'Coritiba', note: '47 points, 5 short' },
+    ] },
+  // On the Premier League's own count (Le Tissier 100, Østenstad 28; Soccerbase
+  // has 101 and 29). Its thirteenth place is a tie, so two near names only.
+  { id: 'southampton-premier-league-goals', club: 'southampton', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Southampton’s Premier League goals',
+    note: 'Premier League only, 1992 to 2025, on the league’s count. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Premier League stats feed (all-time and Southampton by season); Transfermarkt Southampton record table (Premier League, goals); StatMuse; Wikipedia career tables',
+    slots: [
+      { name: 'Matt Le Tissier', clue: '100 goals' },
+      { name: 'James Beattie', clue: '68 goals' },
+      { name: 'James Ward-Prowse', clue: '49 goals' },
+      { name: 'Marians Pahars', clue: '42 goals' },
+      { name: 'Danny Ings', clue: '41 goals' },
+      { name: 'Rickie Lambert', clue: '28 goals' },
+      { name: 'Shane Long', clue: '28 goals' },
+      { name: 'Egil Østenstad', clue: '28 goals' },
+      { name: 'Jay Rodriguez', clue: '26 goals' },
+      { name: 'Ché Adams', clue: '25 goals' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Graziano Pellè', note: '23 goals, 2 short' },
+      { name: 'Kevin Phillips', born: 1973, note: '22 goals, 3 short' },
+    ] },
+  // ⚠️ TWO POOL SPELLINGS: the pool has Charisteas as "Aggelos Charisteas"
+  // (hence the pin) and Samaras as "Giorgos Samaras". Written any other way,
+  // each becomes a second entry and a right pick of the pool's man costs a life.
+  { id: 'greece-caps', checked: '2026-12-13', until: '2027-03-22', kind: 'player',
+    title: 'Most Greece caps (men)',
+    note: 'Greece men’s caps to 13 Dec 2026, Wikipedia’s count. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Wikipedia Greece national team, most capped players (updated 16 Nov 2026); EU-Football.info (retired men); Transfermarkt record internationals; EPO and BBC line-ups, Greece v Serbia 16 Nov 2026 (Bakasetas 84)',
+    slots: [
+      { name: 'Giorgos Karagounis', clue: '139 caps' },
+      { name: 'Theodoros Zagorakis', clue: '120 caps' },
+      { name: 'Kostas Katsouranis', clue: '116 caps' },
+      { name: 'Vasilis Torosidis', clue: '101 caps' },
+      { name: 'Angelos Basinas', clue: '100 caps' },
+      { name: 'Stratos Apostolakis', clue: '96 caps' },
+      { name: 'Antonios Nikopolidis', clue: '90 caps' },
+      { name: 'Sokratis Papastathopoulos', clue: '90 caps' },
+      { name: 'Angelos Charisteas', pin: 'Q109417', clue: '88 caps' },
+      { name: 'Anastasios Bakasetas', clue: '84 caps' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Dimitris Salpingidis', note: '82 caps, 2 short' },
+      { name: 'Giorgos Samaras', note: '81 caps, 3 short' },
+    ] },
+  // Parma are in Serie A, but no current player has more than 14.
+  { id: 'parma-serie-a-goals', club: 'parma', checked: '2026-12-13', until: '2027-06-01', kind: 'player',
+    title: 'Parma’s Serie A goals',
+    note: 'Serie A only, 1990 to 2026. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Parma record table (Serie A, goals); English and Italian Wikipedia career tables, Serie A rows summed; Italian Wikipedia, Alessandro Melli (season table)',
+    slots: [
+      { name: 'Hernán Crespo', clue: '72 goals' },
+      { name: 'Alberto Gilardino', clue: '50 goals' },
+      { name: 'Gianfranco Zola', clue: '49 goals' },
+      { name: 'Marco Di Vaio', clue: '41 goals' },
+      { name: 'Alessandro Melli', clue: '40 goals' },
+      { name: 'Enrico Chiesa', clue: '33 goals' },
+      { name: 'Faustino Asprilla', clue: '26 goals' },
+      { name: 'Amauri', clue: '25 goals' },
+      { name: 'Adriano', born: 1982, clue: '23 goals' },
+      { name: 'Gervinho', clue: '23 goals' },
+    ],
+    near: [
+      { name: 'Sebastian Giovinco', note: '22 goals, 1 short' },
+      { name: 'Igor Budan', note: '20 goals, 3 short' },
+      { name: 'Jonathan Biabiany', note: '20 goals, 3 short' },
+    ] },
+  // No current Feyenoord player is within reach; Berghuis is at Ajax.
+  { id: 'feyenoord-eredivisie-goals', club: 'feyenoord', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Feyenoord’s Eredivisie goals',
+    note: 'Eredivisie only, 1956 to today.',
+    asOf: '2026-12-13',
+    source: 'voetbalstats.nl Feyenoord Eredivisie scorers; Dutch Wikipedia Feyenoord top scorers (Eredivisie column, to 14 Jun 2026); Transfermarkt Feyenoord record table (Eredivisie, goals)',
+    slots: [
+      { name: 'Cor van der Gijp', clue: '162 goals' },
+      { name: 'Ove Kindvall', clue: '129 goals' },
+      { name: 'Dirk Kuyt', clue: '102 goals' },
+      { name: 'Henk Schouten', clue: '89 goals' },
+      { name: 'Peter Houtman', clue: '84 goals' },
+      { name: 'Willem van Hanegem', clue: '81 goals' },
+      { name: 'Coen Moulijn', clue: '78 goals' },
+      { name: 'Jon Dahl Tomasson', clue: '75 goals' },
+      { name: 'Piet Kruiver', clue: '74 goals' },
+      { name: 'Steven Berghuis', clue: '70 goals' },
+    ],
+    near: [
+      { name: 'André Hoekstra', note: '66 goals, 4 short' },
+      { name: 'Theo de Jong', note: '61 goals, 9 short' },
+      { name: 'Pierre van Hooijdonk', note: '60 goals, 10 short' },
+    ] },
+  // A finished season. Champions Porto are third.
+  { id: 'primeira-liga-2025-26-club-goals', checked: '2026-12-13', until: '2027-12-31', kind: 'club',
+    title: 'Primeira Liga goals, 2025-26',
+    note: 'Goals scored by each club in the 2025-26 Primeira Liga. Level clubs alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Wikipedia 2025-26 Primeira Liga (final table, goals for); Transfermarkt final table; ESPN standings: all eighteen figures agree',
+    slots: [
+      { name: 'Sporting CP', clue: '89 goals' },
+      { name: 'Benfica', clue: '74 goals' },
+      { name: 'Porto', clue: '66 goals' },
+      { name: 'Braga', clue: '64 goals' },
+      { name: 'Estoril', clue: '54 goals' },
+      { name: 'Arouca', clue: '47 goals' },
+      { name: 'Gil Vicente', clue: '47 goals' },
+      { name: 'Famalicão', clue: '42 goals' },
+      { name: 'Vitória de Guimarães', clue: '39 goals' },
+      { name: 'Estrela Amadora', clue: '38 goals' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Moreirense', note: '37 goals, 1 short' },
+      { name: 'Nacional', note: '37 goals, 1 short' },
+    ] },
+  // Steffen Iversen, not his father Odd (19). Haaland and Sørloth are active,
+  // but Norway play nothing before 27 March.
+  { id: 'norway-top-scorers', checked: '2026-12-13', until: '2027-03-22', kind: 'player',
+    title: 'Norway’s top scorers (men)',
+    note: 'Norway men’s goals to 13 December 2026. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'RSSSF Norway top scorers (through 17 Nov 2026); Wikipedia Norway national team, top goalscorers; Transfermarkt top scorers: all ten agree',
+    slots: [
+      { name: 'Erling Haaland', clue: '68 goals' },
+      { name: 'Jørgen Juve', clue: '33 goals' },
+      { name: 'Einar Gundersen', clue: '26 goals' },
+      { name: 'Alexander Sørloth', clue: '26 goals' },
+      { name: 'Harald Hennum', clue: '25 goals' },
+      { name: 'John Carew', clue: '24 goals' },
+      { name: 'Tore André Flo', clue: '23 goals' },
+      { name: 'Ole Gunnar Solskjær', clue: '23 goals' },
+      { name: 'Gunnar Thoresen', clue: '22 goals' },
+      { name: 'Steffen Iversen', clue: '21 goals' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Jan Åge Fjørtoft', note: '20 goals, 1 short' },
+      { name: 'Joshua King', note: '20 goals, 1 short' },
+    ] },
+  // Serie A only, where there is no tie at the cut (the all-competition list
+  // has one). Thirteenth depends on whose count is used, so two near names.
+  { id: 'inter-serie-a-appearances', club: 'inter-milan', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Inter’s Serie A games',
+    note: 'Serie A only, from 1929: cups and Europe not counted.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Inter record table (Serie A, games); Italian Wikipedia season tables, Serie A rows summed; English Wikipedia infoboxes: the same ten, one-game differences that move no place',
+    slots: [
+      { name: 'Javier Zanetti', clue: '615 games' },
+      { name: 'Giuseppe Bergomi', clue: '518 games' },
+      { name: 'Giacinto Facchetti', clue: '474 games' },
+      { name: 'Sandro Mazzola', clue: '416 games' },
+      { name: 'Mario Corso', clue: '413 games' },
+      { name: 'Giuseppe Baresi', born: 1958, clue: '392 games' },
+      { name: 'Samir Handanović', clue: '380 games' },
+      { name: 'Tarcisio Burgnich', clue: '357 games' },
+      { name: 'Walter Zenga', clue: '328 games' },
+      { name: 'Iván Córdoba', clue: '323 games' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Alessandro Altobelli', note: '317 games, 6 short' },
+      { name: 'Esteban Cambiasso', note: '315 games, 8 short' },
+    ] },
+  // No current Gladbach player is in the club's top 25 Bundesliga scorers.
+  { id: 'gladbach-bundesliga-goals', club: 'borussia-monchengladbach', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Gladbach’s Bundesliga goals',
+    note: 'Bundesliga only, 1965 to today.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Gladbach record table (Bundesliga, goals); worldfootball.net Gladbach Bundesliga scorers; German Wikipedia Borussia Mönchengladbach records; andivanloudt.de (kicker count)',
+    slots: [
+      { name: 'Jupp Heynckes', clue: '195 goals' },
+      { name: 'Herbert Laumen', clue: '97 goals' },
+      { name: 'Hans-Jörg Criens', clue: '92 goals' },
+      { name: 'Günter Netzer', clue: '82 goals' },
+      { name: 'Uwe Rahn', clue: '81 goals' },
+      { name: 'Allan Simonsen', clue: '76 goals' },
+      { name: 'Frank Mill', clue: '71 goals' },
+      { name: 'Lars Stindl', clue: '62 goals' },
+      { name: 'Hans-Günter Bruns', clue: '61 goals' },
+      { name: 'Martin Dahlin', clue: '60 goals' },
+    ],
+    near: [
+      { name: 'Wilfried Hannes', note: '58 goals, 2 short' },
+      { name: 'Alassane Pléa', note: '58 goals, 2 short' },
+      { name: 'Raffael', born: 1985, note: '58 goals, 2 short' },
+    ] },
+  // Norwich are in the Championship in 2026-27. A one-goal cut, but every
+  // source agrees and every man has left the club.
+  { id: 'norwich-premier-league-goals', club: 'norwich-city', checked: '2026-12-13', until: '2027-08-01', kind: 'player',
+    title: 'Norwich’s Premier League goals',
+    note: 'Premier League only, 1992 to 2022. Level players alphabetically.',
+    asOf: '2026-12-13',
+    source: 'Transfermarkt Norwich record table (Premier League, goals); StatMuse; Premier League stats feed by season; Wikipedia Norwich season articles 1992-95',
+    slots: [
+      { name: 'Chris Sutton', clue: '33 goals' },
+      { name: 'Grant Holt', clue: '23 goals' },
+      { name: 'Teemu Pukki', clue: '22 goals' },
+      { name: 'Mark Robins', clue: '19 goals' },
+      { name: 'Efan Ekoku', clue: '15 goals' },
+      { name: 'Anthony Pilkington', clue: '14 goals' },
+      { name: 'Wes Hoolahan', clue: '12 goals' },
+      { name: 'Robert Snodgrass', clue: '12 goals' },
+      { name: 'Ruel Fox', clue: '11 goals' },
+      { name: 'Steve Morison', clue: '10 goals' },
+    ],
+    nearMax: 2,
+    near: [
+      { name: 'Jeremy Goss', note: '9 goals, 1 short' },
+      { name: 'David Phillips', born: 1963, note: '9 goals, 1 short' },
+    ] },
 ];
 
 // Days since epoch of Top 10 #1 (the shared day index: local calendar date as a
@@ -3230,6 +3919,37 @@ export const TOP10_LOG = [
   'borussia-dortmund-appearances',   // Fri 29  #110
   'euro-goals-scored',               // Sat 30  #111
   'premier-league-belgian-scorers',  // Sun 31  #112
+  // February 2027, added 14 Dec 2026: twenty-eight new lists, #113 to #140,
+  // in the order the owner set (brief of 14 Dec 2026). The first 112 days are
+  // untouched (hash 32549f13, pinned in tests/unit/top10.test.js).
+  'champions-league-2025-26-league-phase', // Mon 1 Feb 2027  #113
+  'wolves-premier-league-goals',     // Tue 2  #114
+  'ac-milan-serie-a-goals',          // Wed 3  #115
+  'portugal-caps',                   // Thu 4  #116
+  'schalke-bundesliga-goals',        // Fri 5  #117
+  'eredivisie-2025-26-table',        // Sat 6  #118
+  'blackburn-premier-league-goals',  // Sun 7  #119
+  'czech-republic-caps',             // Mon 8  #120
+  'lazio-serie-a-goals',             // Tue 9  #121
+  'la-liga-2025-26-club-goals',      // Wed 10  #122
+  'ballon-dor-2026-ranking',         // Thu 11  #123
+  'norway-caps',                     // Fri 12  #124
+  'psv-eredivisie-goals',            // Sat 13  #125
+  'swansea-premier-league-goals',    // Sun 14  #126
+  'real-betis-la-liga-goals',        // Mon 15  #127
+  'colombia-caps',                   // Tue 16  #128
+  'ac-milan-serie-a-appearances',    // Wed 17  #129
+  'werder-bremen-bundesliga-goals',  // Thu 18  #130
+  'brasileirao-2026-table',          // Fri 19  #131
+  'southampton-premier-league-goals', // Sat 20  #132
+  'greece-caps',                     // Sun 21  #133
+  'parma-serie-a-goals',             // Mon 22  #134
+  'feyenoord-eredivisie-goals',      // Tue 23  #135
+  'primeira-liga-2025-26-club-goals', // Wed 24  #136
+  'norway-top-scorers',              // Thu 25  #137
+  'inter-serie-a-appearances',       // Fri 26  #138
+  'gladbach-bundesliga-goals',       // Sat 27  #139
+  'norwich-premier-league-goals',    // Sun 28  #140
 ];
 
 // One name per club. Keys are folded spellings found in the tables and in
@@ -3243,7 +3963,8 @@ export const CLUB_CANON = {
   'internazionale': 'Inter Milan',
   'ambrosiana inter': 'Inter Milan',
   'tsv 1860 munich': '1860 Munich',
-  'az 67': 'AZ',
+  'az 67': 'AZ Alkmaar',
+  'az': 'AZ Alkmaar',
   'koln': '1. FC Köln',
   'fc schalke 04': 'Schalke 04',
   'schalke': 'Schalke 04',
