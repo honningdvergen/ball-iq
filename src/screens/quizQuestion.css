@@ -204,11 +204,10 @@
 @keyframes qqGlow{0%{box-shadow:0 0 0 0 rgba(138,224,66,0)}40%{box-shadow:0 0 0 3px rgba(138,224,66,0.55),0 10px 34px rgba(88,204,2,0.45)}100%{box-shadow:0 0 0 0 rgba(138,224,66,0)}}
 @keyframes qqStep{0%{background:#1E222C;box-shadow:none}70%{background:#9BF25A;box-shadow:0 0 10px 2px rgba(138,224,66,0.7)}100%{background:#66E61A;box-shadow:none}}
 @keyframes qqRise{from{transform:translateY(100%)}to{transform:none}}
-@keyframes qqIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes qqPop{0%{opacity:0;transform:scale(.6)}15%{opacity:1;transform:scale(1.1)}35%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
 @keyframes qqFly{0%{opacity:0;transform:scale(.6)}15%{opacity:1;transform:scale(1.1)}35%{opacity:1;transform:scale(1)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.5)}}
-/* The "+1": a solid lime pill, 28 high, on the right end of your tile, that flies to your step
-   (in Survival, to the run's count) and fades as it lands. Drawn only inside the query below. */
+/* The "+1": a solid lime pill, 28 high. It once flew to your step; since 3 Dec 2026 it only pops
+   in place on your tile (is-stay, below) and fades there. Drawn only inside the query below. */
 /* A "+1" that pops in place is drawn inside its tile (3 Dec 2026): at the tile's right end, carried by any scroll. */
 .quiz-wrap.qq .qq-o.correct,.quiz-wrap.qq .qq-o.is-ok{position:relative;}
 .quiz-wrap.qq .qq-o .qq-fly.is-stay{position:absolute;left:auto;top:50%;right:16px;margin-top:-14px;}
@@ -226,11 +225,13 @@
   .qq .qq-fly{display:block;animation:qqFly 900ms cubic-bezier(.5,0,.3,1) 250ms both;}
   /* Its step is off screen: the "+1" pops on the tile and fades in place. */
   .qq .qq-fly.is-stay{animation:qqPop 900ms ease-out 250ms both;}
-  /* Your step stays its unanswered grey until the "+1" lands, then fills with a short brighten. */
-  .qq.is-right .qq-steps i.is-new{animation:qqStep 300ms ease-out 1000ms both;}
-  /* The panel rises at 180 ms (260 ms); Next fades up into it at 520 ms (220 ms). */
+  /* Your step fills with a short brighten at 250 ms, together with the "+1" on the tile: one
+     cause, two marks (motion batch D, 13 Dec 2026). It waited until 1000 ms for a "+1" that used
+     to fly to it; that flight ended on 3 Dec. */
+  .qq.is-right .qq-steps i.is-new{animation:qqStep 300ms ease-out 250ms both;}
+  /* The panel rises at 180 ms (260 ms) and carries Next with it: one entrance for the panel and
+     what is in it (motion batch D; Next had its own fade at 520 ms). */
   .quiz-wrap.qq .qq-panel{animation:qqRise 260ms cubic-bezier(.2,.8,.2,1) 180ms backwards;}
-  .quiz-wrap.qq .qq-panel .qq-next{animation:qqIn 220ms ease-out 520ms backwards;}
 }
 
 /* The leave sheet (QuizEngine.jsx): its first button takes focus as the sheet opens. The ring is

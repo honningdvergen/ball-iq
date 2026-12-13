@@ -133,12 +133,16 @@ describe('the verdict panel after an answer', () => {
     expect(outside).not.toMatch(/animation:[^;}]*\bqq(Lift|Glow|Step|Rise|In|Fly)\b/);
     expect(outside).toContain('.qq .qq-fly{display:none;');
     expect(src).toContain('if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;');
-    // Next keeps its own press after it has arrived.
-    expect(css).toContain('.quiz-wrap.qq .qq-panel .qq-next{animation:qqIn 220ms ease-out 520ms backwards;}');
+    // Next rides in with the panel and has no entrance of its own (motion batch D, 13 Dec 2026:
+    // it used to fade up at 520 ms on qqIn, which is gone).
+    expect(css).toContain('.quiz-wrap.qq .qq-panel{animation:qqRise 260ms cubic-bezier(.2,.8,.2,1) 180ms backwards;}');
+    expect(css).not.toMatch(/\.qq-next\{animation/);
+    expect(css).not.toContain('qqIn');
   });
-  it('only the step just answered waits for the "+1"', () => {
+  it('only the step just answered lights, at 250 ms with the "+1" (motion batch D, 13 Dec 2026; it was 1000 ms)', () => {
     expect(src).toContain('(answered && i === marks.length - 1 ? "ok is-new" : "ok")');
-    expect(css).toContain('.qq.is-right .qq-steps i.is-new{animation:qqStep 300ms ease-out 1000ms both;}');
+    expect(css).toContain('.qq.is-right .qq-steps i.is-new{animation:qqStep 300ms ease-out 250ms both;}');
+    expect(css).toContain('.qq .qq-fly.is-stay{animation:qqPop 900ms ease-out 250ms both;}');
   });
 });
 
