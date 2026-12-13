@@ -330,3 +330,8 @@ html.biq-cb .wd-ct.is-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-
 .rc.is-footle .rc-hero:not(.is-name){justify-content:center;align-items:flex-end;min-height:0;}
 .rc.is-footle .rc-hero:not(.is-name) .rc-say{padding-bottom:5px;}
 .rc.is-footle .rc-pic{margin-top:14px;}
+/* The finish panel waits for the card (motion audit item 22, 13 Dec 2026): while
+   the board grows into the card, FootballWordle sets data-landing on the screen
+   and the panel's groups hold their first frame; they run, 100ms and 90ms steps
+   as ever, from the moment the card has landed. */
+.wd-screen[data-landing] .dd-g{animation-play-state:paused;}

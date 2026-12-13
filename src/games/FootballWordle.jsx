@@ -331,7 +331,8 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
   const screenRef = useRef(null);
   const morphFromRef = useRef(null);
   const morphRafRef = useRef(0);
-  useEffect(() => () => cancelAnimationFrame(morphRafRef.current), []);
+  const holdRef = useRef(0);
+  useEffect(() => () => { cancelAnimationFrame(morphRafRef.current); clearTimeout(holdRef.current); }, []);
   useLayoutEffect(() => {
     const from = morphFromRef.current;
     morphFromRef.current = null;
@@ -339,6 +340,8 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
     const card = screenRef.current && screenRef.current.querySelector("section.rc.is-footle");
     const grid = card && card.querySelector(".wd-cg");
     if (!card || !grid || typeof card.animate !== "function") return;
+    const screen = screenRef.current;
+    let release = () => {};
     try {
       card.style.animation = "none";
       const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -346,8 +349,19 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
       // board. A fade from 0 left WebKit a frame or two with neither the rows
       // nor the card while the animation was pending (motion review, 4 Dec).
       if (reduce) return;
+      // THE PANEL WAITS FOR THE CARD (motion audit item 22, 13 Dec 2026). The
+      // finish panel's groups (dailyDone.css .dd-g, 100ms plus 90ms steps) ran
+      // from this commit, but the card lands only when the morph below ends,
+      // after its quiet-frame wait: the words under the card could finish
+      // arriving before the card itself. The groups are held at their first
+      // frame (footle.css, [data-landing]) and let go when the card has landed,
+      // so their whole timeline, gaps and all, starts there. Every way out of
+      // the morph lets them go, and so does a timer, so they can never stay hidden.
+      screen.dataset.landing = "1";
+      release = () => { clearTimeout(holdRef.current); delete screen.dataset.landing; };
+      holdRef.current = setTimeout(release, 1500 / (Number(window.__biqMotionRate) || 1)); // film scripts slow it; 1 in the app
       const c = card.getBoundingClientRect(), g = grid.getBoundingClientRect();
-      if (!g.width || !from.width) return;
+      if (!g.width || !from.width) { release(); return; }
       const k = from.width / g.width;
       const ox = g.left - c.left, oy = g.top - c.top;
       const r = Math.round(8 / k);
@@ -373,7 +387,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
       card.style.clipPath = pose.clipPath;
       if (letter) tiles.forEach((el) => { el.style.fontSize = letter; });
       const ease = "cubic-bezier(0.16, 1, 0.3, 1)";
-      const clear = () => { card.style.transform = ""; card.style.clipPath = ""; card.style.transformOrigin = ""; tiles.forEach((el) => { el.style.fontSize = ""; }); };
+      const clear = () => { card.style.transform = ""; card.style.clipPath = ""; card.style.transformOrigin = ""; tiles.forEach((el) => { el.style.fontSize = ""; }); release(); };
       // The morph keeps its own clock: each frame moves it on by the frame's
       // time, but never by more than 20ms. A busy frame (the finish panel, the
       // confetti, a slow phone) then costs a little time instead of a jump: on
@@ -406,7 +420,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
         if (letter) tiles.forEach((el) => { anims.push(el.animate([{ fontSize: letter }, { fontSize: `${own}px` }], { duration: 420, easing: ease })); el.style.fontSize = ""; });
         card.style.transform = "";
         card.style.clipPath = "";
-        const done = () => { card.style.transformOrigin = ""; };
+        const done = () => { card.style.transformOrigin = ""; release(); };
         anim.onfinish = done; anim.oncancel = done;
         run(anims);
       } catch { clear(); /* never leave the card in its start pose */ } };
@@ -425,7 +439,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
         morphRafRef.current = requestAnimationFrame(wait);
       };
       morphRafRef.current = requestAnimationFrame(wait);
-    } catch { /* an old WebView without clip-path animation: the card is already in place */ }
+    } catch { release(); /* an old WebView without clip-path animation: the card is already in place */ }
   }, [over]);
   // The app's one streak; on the static page, where there is none, Footle's own.
   const finishStreak = dailyDone?.streak || { count: state.status === "won" ? computeFootleStreak(date) : 0, label: t("dd.l.footle") };
