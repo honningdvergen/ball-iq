@@ -176,6 +176,12 @@ export function OnboardingScreen({ onDone }) {
   const wrapRef = useRef(null);
   const stepRef = useRef(null);
   const actRef = useRef(null);
+  // An answer tapped HERE (not adopted from the shell, which drew its own): the
+  // verdict fades in and "Let's play" arrives (app.css, .is-new), and Skip
+  // slides to its new place from where it stood (motion batch D, item 41).
+  const [answeredHere, setAnsweredHere] = useState(false);
+  const skipRef = useRef(null);
+  const skipFrom = useRef(null);
 
   // Fit before the first paint and again on every answer (an answer adopted
   // from the shell included, so the handover does not jump), on a resize, and
@@ -190,6 +196,31 @@ export function OnboardingScreen({ onDone }) {
     let cancelled = false;
     try { document.fonts?.ready?.then(() => { if (!cancelled) fit(false); }); } catch { /* ignore */ }
     return () => { cancelled = true; ro?.disconnect(); window.removeEventListener("resize", onResize); };
+  }, [answered]);
+
+  // SKIP NEVER JUMPS (13 Dec 2026, motion batch D, item 41; EMIL-ADD-REMOVE A2's
+  // alternative). The green button joins the row on the answer and Skip's label
+  // turns to "Look around first", so Skip lands somewhere else: left of the
+  // button at 393, above it at 320, where the row wraps. Reserving the button's
+  // slot from the first frame would have kept it still, but it moved Skip off
+  // centre before the answer (115px at 393), so instead Skip is drawn where it
+  // stood and slides to its new place (centre to centre), 240ms on the house
+  // curve, starting with the button 100ms after the tap. Under Reduce Motion it
+  // simply moves.
+  useLayoutEffect(() => {
+    const from = skipFrom.current;
+    skipFrom.current = null;
+    const el = skipRef.current;
+    if (!answered || !from || !el?.animate) return;
+    try {
+      if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+      const to = el.getBoundingClientRect();
+      const dx = (from.left + from.width / 2) - (to.left + to.width / 2);
+      const dy = (from.top + from.height / 2) - (to.top + to.height / 2);
+      if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
+      el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: "none" }],
+        { duration: 240, delay: 100, easing: "cubic-bezier(0.22, 1, 0.36, 1)", fill: "backwards" });
+    } catch { /* an older WebView: Skip simply moves */ }
   }, [answered]);
 
   const persistAndFinish = (startGame) => {
@@ -339,7 +370,13 @@ export function OnboardingScreen({ onDone }) {
                       // area with nothing focusable in it cannot be scrolled from
                       // a keyboard (axe: scrollable-region-focusable).
                       aria-disabled={answered || undefined}
-                      onClick={() => { if (answered) return; haptic(isCorrect ? "heavy" : "soft"); setSampleAnswered(i); }}
+                      onClick={() => {
+                        if (answered) return;
+                        haptic(isCorrect ? "heavy" : "soft");
+                        try { skipFrom.current = skipRef.current?.getBoundingClientRect() || null; } catch { skipFrom.current = null; }
+                        setAnsweredHere(true);
+                        setSampleAnswered(i);
+                      }}
                     >
                       {/* The Quiz's tile (3 Dec 2026): a key well that takes the
                           tick or the cross on the reveal. A mark, not only a
@@ -363,7 +400,7 @@ export function OnboardingScreen({ onDone }) {
                   button are the only greens. A live region, so a screen reader
                   hears the verdict as soon as a tile is tapped (the tiles'
                   marks are aria-hidden). */}
-              <div className="onboard-sample-fb" role="status" aria-live="polite">
+              <div className={`onboard-sample-fb${answeredHere ? " is-new" : ""}`} role="status" aria-live="polite">
                 {sampleAnswered === null ? "" : (sampleAnswered === ONBOARD_SAMPLE.a
                   ? <>{t("ob.right")}</>
                   : t("ob.wrong", { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] }))}
@@ -374,7 +411,7 @@ export function OnboardingScreen({ onDone }) {
                 bottom of the screen (3 Dec 2026), so "Let's play" is never
                 below the fold. */}
             <div ref={actRef} className="onboard-actions">
-              <button className="onboard-skip" onClick={skip}>{t(answered ? "ob.later" : "ob.skip")}</button>
+              <button ref={skipRef} className="onboard-skip" onClick={skip}>{t(answered ? "ob.later" : "ob.skip")}</button>
               {/* THE QUESTION IS THE ONE THING TO DO (11 Nov 2026). A solid green
                   "Start playing" sat here from the first frame, louder than the
                   four answers above it, so the eye went to the way past the
@@ -383,7 +420,7 @@ export function OnboardingScreen({ onDone }) {
                   button now arrives WITH the verdict, as the next step; before
                   that the only other control is a quiet Skip. */}
               {sampleAnswered !== null && (
-                <button className="onboard-btn onboard-btn-inline" onClick={next}>{t("ob.play")}</button>
+                <button className={`onboard-btn onboard-btn-inline${answeredHere ? " is-new" : ""}`} onClick={next}>{t("ob.play")}</button>
               )}
             </div>
           </div>

@@ -1898,6 +1898,12 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
    one loud thing (no glow), never wrapping inside itself; the row wraps when it must. */
 .onboard-wrap.is-sample .onboard-actions{position:absolute;left:0;right:0;bottom:0;z-index:2;flex-wrap:wrap;gap:6px 10px;width:auto;max-width:none;margin:0;padding:28px max(20px, calc(50vw - 176px)) calc(24px + env(safe-area-inset-bottom,0px));background:linear-gradient(to bottom,rgba(11,12,16,0),var(--bg) 26px);}
 .onboard-wrap.is-sample .onboard-skip{flex:none;white-space:nowrap;}
+/* An answer tapped on this screen (13 Dec 2026, motion batch D, item 41): the verdict fades in with
+   the tile (200ms), and "Let's play" arrives 100ms later from a hair smaller (240ms), cause then
+   effect. Skip slides over to make room (OnboardingScreen.jsx). No tile pop: that went on 3 Dec. */
+@keyframes obArrive{from{opacity:0;transform:scale(0.97)}to{opacity:1;transform:none}}
+.onboard-sample-fb.is-new{animation:fadeIn 200ms var(--ease-out) both;}
+.onboard-wrap.is-sample .onboard-btn-inline.is-new{animation:obArrive 240ms var(--ease-out) 100ms backwards;}
 .onboard-wrap.is-sample .onboard-btn-inline{flex:1 1 120px;max-width:220px;white-space:nowrap;box-shadow:none;}
 /* When the group does not fit (large text, small phones): the same rhythm, smaller, and even (Alex
    on the large-text drawing: "too crammed"). Mark to title 16, title to question 6, question to
@@ -4376,4 +4382,7 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
   .tab-bar.tab-bar,html.native-app .tab-bar.tab-bar{transition:opacity .2s ease !important;}
   .state-spin,.btn-spin,.avatar-spinner{animation-duration:1.2s !important;animation-iteration-count:infinite !important;}
   .score-big,.rc-title,.s-row .sbox,.new-best,.tt-club{animation-delay:0s !important;}
+  /* Onboarding's answer (motion batch D): the verdict and "Let's play" fade in over 150ms, together,
+     with no scale and no wait. */
+  .onboard-sample-fb.is-new,.onboard-wrap.is-sample .onboard-btn-inline.is-new{animation-name:fadeIn !important;animation-duration:150ms !important;animation-delay:0s !important;}
 }
