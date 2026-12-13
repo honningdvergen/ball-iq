@@ -78,6 +78,13 @@
 /* Dark-only app: tell the UA so the system keyboard, form controls,
    scrollbars and selection UI come back dark. See index.html. */
 :root{color-scheme:dark;}
+/* NAMED MOTION (motion audit item 38, 13 Dec 2026). The house curves, named once; every copy in
+   this file uses them (there were 48 hand-typed ease-outs and 7 pops). Here, not in tokens.js,
+   which is inlined into every SEO page. Other stylesheets (dailyDone.css, footle.css and so on)
+   also load on the static pages without this file, so they keep the literal curve.
+   --ease-out: the house ease-out, for everything that enters, leaves or presses.
+   --ease-pop: the overshooting pop, kept where a celebration still uses it. */
+:root{--ease-out:cubic-bezier(0.22,1,0.36,1);--ease-pop:cubic-bezier(0.34,1.56,0.64,1);}
 /* ⚠️ NO PALETTE HERE. The tokens (--bg, --s1, --border, --text, --accent,
    --gold, --btn-shine, --r, --sh …) live in src/design/tokens.js and reach
    the app through design/tokens.css (imported by main.jsx before this file),
@@ -287,17 +294,17 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 .hdr-xp{flex:1;min-width:80px;display:flex;align-items:center;gap:8px;}
 .hdr-xp-lbl{font-family:var(--font);font-size:11px;font-weight:700;color:var(--t3);letter-spacing:0.02em;flex-shrink:0;font-variant-numeric:tabular-nums;}
 .hdr-xp-track{flex:1;height:6px;background:var(--s2);border-radius:999px;overflow:hidden;}
-.hdr-xp-fill{height:100%;background:var(--accent);border-radius:999px;transition:width 0.6s cubic-bezier(0.22,1,0.36,1);}
+.hdr-xp-fill{height:100%;background:var(--accent);border-radius:999px;transition:width 0.6s var(--ease-out);}
 .logo em{color:var(--accent);font-style:normal;}
 .hdr-actions{display:flex;align-items:center;gap:8px;}
-.icon-btn{min-width:44px;min-height:44px;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--s1);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:inherit;color:var(--t2);transition:background-color .15s ease,border-color .15s ease,color .15s ease,transform 120ms cubic-bezier(0.22,1,0.36,1);flex-shrink:0;}
+.icon-btn{min-width:44px;min-height:44px;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--s1);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:inherit;color:var(--t2);transition:background-color .15s ease,border-color .15s ease,color .15s ease,transform 120ms var(--ease-out);flex-shrink:0;}
 /* Hover is for a mouse (motion audit, 11 Dec 2026): on a phone a tapped control kept its hover state until the next tap elsewhere. */
 @media (hover: hover) and (pointer: fine){.icon-btn:hover{background:var(--s2);border-color:var(--border2);color:var(--text);}}
 .icon-btn:active{transform:scale(0.95);}
 .screen{animation:none;opacity:1;-webkit-overflow-scrolling:touch;}
 .tab-content{animation:none;opacity:1;-webkit-overflow-scrolling:touch;}
 @keyframes sIn{from{transform:translateY(4px);}to{transform:translateY(0);}}
-.cta{border-radius:var(--r);padding:15px 16px 15px 18px;cursor:pointer;transition:all 0.2s cubic-bezier(0.22,1,0.36,1);border:1px solid var(--border);text-align:left;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--s1);position:relative;overflow:hidden;color:var(--t1);font-family:inherit;}
+.cta{border-radius:var(--r);padding:15px 16px 15px 18px;cursor:pointer;transition:all 0.2s var(--ease-out);border:1px solid var(--border);text-align:left;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--s1);position:relative;overflow:hidden;color:var(--t1);font-family:inherit;}
 .cta:hover{transform:translateY(-1px);border-color:var(--border2);}
 /* ── HOME STAT CHIPS (top row: IQ / Streak / Games) ── */
 /* Home section title — sentence-case header for grouped content (Daily,
@@ -356,7 +363,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 /* Pulse fires once per session when loginStreak exceeds the value
    captured at AppInner mount (i.e. user just earned today's streak day).
    Subtle by design — celebrating the moment, not demanding attention. */
-.hst-streak.is-pulsing{animation:streakPulse 1.5s cubic-bezier(0.22,1,0.36,1);}
+.hst-streak.is-pulsing{animation:streakPulse 1.5s var(--ease-out);}
 .hst-flame{display:inline-flex;line-height:1;}
 .hst-num{font-family:var(--font);font-size:15.5px;font-weight:800;color:var(--gold);-webkit-text-fill-color:var(--gold);font-variant-numeric:tabular-nums;line-height:1;}
 @keyframes streakPulse{
@@ -623,7 +630,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
    in 280ms over a scrim that fades in 200ms; a sheet that animates its close (.sheet-tx,
    .modal-overlay.is-tx, the league sheet's swipe) goes in 200ms. They ranged from 220 to 320ms. */
 .diff-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.55);z-index:410;display:flex;align-items:flex-end;animation:fadeIn 0.2s ease;}
-.diff-sheet{width:100%;background:var(--s1);border-radius:20px 20px 0 0;padding:22px 20px calc(24px + env(safe-area-inset-bottom,34px));animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1);}
+.diff-sheet{width:100%;background:var(--s1);border-radius:20px 20px 0 0;padding:22px 20px calc(24px + env(safe-area-inset-bottom,34px));animation:slideUp 0.28s var(--ease-out);}
 .diff-sheet-title{font-size:17px;font-weight:800;color:var(--t1);text-align:center;margin-bottom:6px;letter-spacing:-0.3px;}
 .diff-sheet-sub{font-size:13px;color:var(--t3);text-align:center;margin-bottom:18px;}
 .diff-options{display:flex;flex-direction:column;gap:10px;}
@@ -671,12 +678,12 @@ html.native-app,html.native-app *{scrollbar-width:none;}
 html.native-app ::-webkit-scrollbar{display:none;}
 .quick-play-scroll{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-ms-overflow-style:none;margin:0 -20px;padding:0 20px 4px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;}
 .quick-play-scroll::-webkit-scrollbar{display:none;}
-.qp-chip{display:flex;flex-direction:column;align-items:flex-start;gap:2px;flex-shrink:0;background:var(--s1);border:1px solid var(--border);border-radius:14px;padding:12px 14px;cursor:pointer;transition:all 0.18s cubic-bezier(0.22,1,0.36,1);text-align:left;scroll-snap-align:start;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;min-width:118px;color:var(--t1);font-family:inherit;}
+.qp-chip{display:flex;flex-direction:column;align-items:flex-start;gap:2px;flex-shrink:0;background:var(--s1);border:1px solid var(--border);border-radius:14px;padding:12px 14px;cursor:pointer;transition:all 0.18s var(--ease-out);text-align:left;scroll-snap-align:start;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;min-width:118px;color:var(--t1);font-family:inherit;}
 @media (hover: hover) { .qp-chip:hover{background:var(--s2);border-color:var(--border2);transform:translateY(-1px);} }
 .qp-chip:active{transform:scale(0.97);}
 .sbar-box{background:var(--s1);border:none;border-radius:12px;padding:14px 10px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,0.3);}
 .page-hdr{display:flex;align-items:center;gap:12px;padding:18px 0 22px;}
-.back-btn{min-width:44px;min-height:44px;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--s1);cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--t2);transition:background-color .15s ease,border-color .15s ease,color .15s ease,transform 120ms cubic-bezier(0.22,1,0.36,1);}
+.back-btn{min-width:44px;min-height:44px;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--s1);cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--t2);transition:background-color .15s ease,border-color .15s ease,color .15s ease,transform 120ms var(--ease-out);}
 @media (hover: hover) and (pointer: fine){.back-btn:hover{background:var(--s2);border-color:var(--border2);color:var(--text);}}
 .back-btn:active{transform:scale(0.95);}
 .page-title{font-size:19px;font-weight:700;letter-spacing:-0.4px;}
@@ -746,7 +753,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
    scaleX(done/total) from the left. Its 1px corner went: scaled, it squashed, and the track's own
    rounded, clipped ends draw the line's ends anyway. The other live bars (.timer-fill, .xp-fill,
    .dd-bar i) are pills whose round end a scale would squash, so they keep width. */
-.prog-bar{width:100%;height:100%;background:var(--accent);transform-origin:left center;transition:transform 0.45s cubic-bezier(0.22,1,0.36,1);}
+.prog-bar{width:100%;height:100%;background:var(--accent);transform-origin:left center;transition:transform 0.45s var(--ease-out);}
 /* ── Per-question pips ────────────────────────────────────────────────────────
    One chip per question, the club-page treatment brought into the app: green
    for right, red for wrong, dim for not-yet, and the current question given a
@@ -771,7 +778,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 }
 .q-top-right{display:flex;align-items:center;gap:8px;flex-shrink:0;}
 .q-ctr{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:13px;color:var(--t2);white-space:nowrap;font-weight:500;letter-spacing:0.04em;}
-.q-score-live{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:13px;font-weight:700;color:var(--accent);white-space:nowrap;animation:scorePop 0.25s cubic-bezier(0.34,1.56,0.64,1);}
+.q-score-live{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:13px;font-weight:700;color:var(--accent);white-space:nowrap;animation:scorePop 0.25s var(--ease-pop);}
 .q-score-tick{font-size:12px;font-weight:600;}
 /* The verdict banner when an answer row already shows it: for a screen reader
    only. Spelt out here because .feedback's own box (padding, min-height,
@@ -842,7 +849,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
    The global prefers-reduced-motion killswitch at the top of this file already
    disables it for anyone who asked. */
 @keyframes optCorrectPop{0%{transform:scale(1)}45%{transform:scale(1.035)}100%{transform:scale(1)}}
-.opt.correct{border-color:rgba(88,204,2,0.55);background:rgba(88,204,2,0.12);color:var(--green-ink);animation:optCorrectPop 150ms cubic-bezier(0.34,1.56,0.64,1);}
+.opt.correct{border-color:rgba(88,204,2,0.55);background:rgba(88,204,2,0.12);color:var(--green-ink);animation:optCorrectPop 150ms var(--ease-pop);}
 /* The wrong pick shakes once (2026-10-07). It used to change colour and sit
    still while the right answer popped beside it, so the eye went to the pop
    and the player's own answer got no acknowledgement. Same shape and length as
@@ -892,7 +899,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .ac-row:last-child{border-bottom:none;}
 @media (hover: hover) and (pointer: fine){.ac-row:hover{background:var(--s3);}}
 .ac-hi{color:var(--accent);font-weight:600;}
-.typed-btn{width:100%;margin-top:9px;padding:13px;background:var(--accent);border:none;border-radius:999px;font-family:var(--font);font-size:14px;font-weight:700;color:#0a1a00;cursor:pointer;transition:background-color .15s ease,opacity .15s ease,transform 120ms cubic-bezier(0.22,1,0.36,1);}
+.typed-btn{width:100%;margin-top:9px;padding:13px;background:var(--accent);border:none;border-radius:999px;font-family:var(--font);font-size:14px;font-weight:700;color:#0a1a00;cursor:pointer;transition:background-color .15s ease,opacity .15s ease,transform 120ms var(--ease-out);}
 @media (hover: hover) and (pointer: fine){.typed-btn:hover{background:var(--accent);transform:translateY(-1px);}}
 .typed-btn:disabled{opacity:0.25;cursor:default;transform:none;}
 .hint-note{font-size:12px;color:var(--t3);margin-top:7px;font-style:italic;display:flex;align-items:center;gap:5px;}
@@ -984,11 +991,11 @@ html.native-app ::-webkit-scrollbar{display:none;}
    play. .rc above stays: the daily card still takes its margin and border from it. The 28px top clears
    the results back button (44px tall at top 8), which overlapped the card's corner. */
 .tf-rc{background:var(--s1);border:none;border-radius:var(--r);padding:26px 20px;text-align:center;margin:28px 0 14px;box-shadow:0 4px 20px rgba(0,0,0,0.4);}
-.rc-icon{font-size:40px;margin-bottom:10px;animation:iconPop 0.5s cubic-bezier(0.34,1.56,0.64,1);}
+.rc-icon{font-size:40px;margin-bottom:10px;animation:iconPop 0.5s var(--ease-pop);}
 @keyframes iconPop{from{transform:scale(0.3);opacity:0;}to{transform:scale(1);opacity:1;}}
-.score-big{animation:scoreReveal 0.6s cubic-bezier(0.34,1.56,0.64,1) 0.15s both;}
+.score-big{animation:scoreReveal 0.6s var(--ease-pop) 0.15s both;}
 @keyframes scoreReveal{from{transform:scale(0.5) translateY(10px);opacity:0;}to{transform:scale(1) translateY(0);opacity:1;}}
-.rc-title{animation:sIn 0.4s cubic-bezier(0.22,1,0.36,1) 0.05s both;}
+.rc-title{animation:sIn 0.4s var(--ease-out) 0.05s both;}
 .rc-title{font-size:24px;font-weight:800;letter-spacing:-0.4px;margin-bottom:4px;}
 .rc-sub{font-size:13px;color:var(--t2);}
 /* ⚠️ EVERY SCORE WAS CELEBRATION GREEN, INCLUDING 1/7. The accent is the app's
@@ -999,7 +1006,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .score-big.is-strong{color:var(--accent);}
 .score-pct{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:11px;color:var(--t3);}
 .s-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-bottom:14px;}
-.sbox{background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:13px 10px;text-align:center;animation:sboxIn 0.4s cubic-bezier(0.22,1,0.36,1) both;}
+.sbox{background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:13px 10px;text-align:center;animation:sboxIn 0.4s var(--ease-out) both;}
 .s-row .sbox:nth-child(1){animation-delay:0.55s;}
 .s-row .sbox:nth-child(2){animation-delay:0.65s;}
 .s-row .sbox:nth-child(3){animation-delay:0.75s;}
@@ -1010,12 +1017,12 @@ html.native-app ::-webkit-scrollbar{display:none;}
    Hot Streak's "new best" starts at 150ms, from 0.9 (motion audit item 33, 13 Dec 2026): it
    waited a full second, after a quick player had moved on, and grew from 0.85. True or False's
    perfect line keeps its old wait and start below: that screen's order is item 32, Alex's call. */
-.new-best{animation:bestPop 0.6s cubic-bezier(0.34,1.56,0.64,1) 0.15s both;text-align:center;margin:10px 0 6px;padding:10px 14px;background:linear-gradient(135deg,rgba(255,204,0,0.15),rgba(255,149,0,0.10));border:1px solid rgba(255,204,0,0.35);border-radius:10px;font-size:14px;font-weight:800;color:var(--gold);letter-spacing:0.2px;}
+.new-best{animation:bestPop 0.6s var(--ease-pop) 0.15s both;text-align:center;margin:10px 0 6px;padding:10px 14px;background:linear-gradient(135deg,rgba(255,204,0,0.15),rgba(255,149,0,0.10));border:1px solid rgba(255,204,0,0.35);border-radius:10px;font-size:14px;font-weight:800;color:var(--gold);letter-spacing:0.2px;}
 @keyframes bestPop{from{opacity:0;transform:scale(0.9);}60%{transform:scale(1.04);}to{opacity:1;transform:scale(1);}}
 .tf-rc ~ .new-best{animation-name:bestPopTf;animation-delay:1s;}
 @keyframes bestPopTf{from{opacity:0;transform:scale(0.85);}60%{transform:scale(1.04);}to{opacity:1;transform:scale(1);}}
 .iq-result{text-align:center;padding:26px 0 8px;transition:opacity 0.4s;}
-.iq-revealed .iq-label{animation:sIn 0.5s cubic-bezier(0.22,1,0.36,1);}
+.iq-revealed .iq-label{animation:sIn 0.5s var(--ease-out);}
 .iq-score-wrap{display:flex;justify-content:center;margin:0 0 4px;}
 .iq-ring{width:152px;height:152px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:18px auto 8px;transition:transform 0.3s;}
 .iq-ring.great{animation:iqPulse 1.5s ease infinite;}
@@ -1040,9 +1047,9 @@ html.native-app ::-webkit-scrollbar{display:none;}
 
 /* XP pop — used wherever +XP earned is shown. Brief scale-in on mount so
    the reward registers visually instead of fading in like a stat row. */
-.xp-earned-pop{animation:xpEarnedPop 0.7s cubic-bezier(0.34,1.56,0.64,1) 0.4s both;}
+.xp-earned-pop{animation:xpEarnedPop 0.7s var(--ease-pop) 0.4s both;}
 @keyframes xpEarnedPop{from{opacity:0;transform:scale(0.7);}60%{opacity:1;transform:scale(1.08);}to{opacity:1;transform:scale(1);}}
-.btn{width:100%;padding:14px;border-radius:11px;font-family:var(--font);font-size:14px;font-weight:700;cursor:pointer;transition:background .18s cubic-bezier(0.22,1,0.36,1),border-color .18s cubic-bezier(0.22,1,0.36,1),color .18s cubic-bezier(0.22,1,0.36,1),box-shadow .18s cubic-bezier(0.22,1,0.36,1),transform 120ms cubic-bezier(0.22,1,0.36,1);border:none;letter-spacing:-0.1px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;color:var(--text);}
+.btn{width:100%;padding:14px;border-radius:11px;font-family:var(--font);font-size:14px;font-weight:700;cursor:pointer;transition:background .18s var(--ease-out),border-color .18s var(--ease-out),color .18s var(--ease-out),box-shadow .18s var(--ease-out),transform 120ms var(--ease-out);border:none;letter-spacing:-0.1px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;color:var(--text);}
 .btn-p{background:linear-gradient(135deg,var(--accent),#16a34a);color:#0a1a00;box-shadow:0 4px 20px rgba(88,204,2,0.28);}
 @media (hover: hover) and (pointer: fine){.btn-p:hover{background:linear-gradient(135deg,var(--accent),var(--accent));transform:translateY(-1px);}}
 .btn-s{background:var(--s1);color:var(--text);border:1px solid var(--border);}
@@ -1117,7 +1124,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
    It exists because every way out of the report sheet used to file a report. */
 .modal-btn.report-cancel{color:var(--t3);-webkit-text-fill-color:var(--t3);font-weight:700;min-height:44px;}
 .report-reasons{display:flex;flex-direction:column;gap:6px;margin:4px 0 10px;}
-.report-reason{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:8px 12px;background:var(--s2);border:1px solid var(--border);border-radius:14px;color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:14px;font-weight:700;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
+.report-reason{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:8px 12px;background:var(--s2);border:1px solid var(--border);border-radius:14px;color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:14px;font-weight:700;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;transition:transform 120ms var(--ease-out);}
 .report-reason:active{transform:scale(0.985);}
 .report-reason-well{width:32px;height:32px;border-radius:9px;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:var(--s1);border:1px solid var(--border2);color:var(--t2);}
 .report-reason-label{flex:1;min-width:0;}
@@ -1128,7 +1135,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 
 /* ── LOCAL GAME: ROUND SUMMARY (between-question flash) ── */
 .local-summary-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(11,12,16,0.85);z-index:450;display:flex;align-items:center;justify-content:center;padding:24px;animation:fadeIn 0.18s ease;}
-.local-summary-card{width:100%;max-width:340px;background:var(--s1);border:1px solid var(--border);border-radius:18px;padding:20px 18px;box-shadow:var(--sh-lg);animation:slideUp 0.25s cubic-bezier(0.22,1,0.36,1);}
+.local-summary-card{width:100%;max-width:340px;background:var(--s1);border:1px solid var(--border);border-radius:18px;padding:20px 18px;box-shadow:var(--sh-lg);animation:slideUp 0.25s var(--ease-out);}
 .local-summary-title{font-size:13px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--t3);text-align:center;margin-bottom:12px;}
 .local-summary-row{display:flex;align-items:center;gap:10px;padding:8px 6px;border-bottom:0.5px solid var(--border);font-size:14px;}
 .local-summary-row:last-child{border-bottom:none;}
@@ -1197,7 +1204,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .toggle.off{background:transparent;box-shadow:inset 0 0 0 2px var(--t3);}
 /* 44 by 44 to the thumb, 42 by 24 to the eye (30 Nov 2026). */
 .toggle::after{content:"";position:absolute;top:-10px;right:-1px;bottom:-10px;left:-1px;}
-.toggle-knob{width:18px;height:18px;border-radius:50%;background:white;position:absolute;top:3px;transition:left 0.2s cubic-bezier(0.22,1,0.36,1),top 0.2s cubic-bezier(0.22,1,0.36,1),width 0.2s cubic-bezier(0.22,1,0.36,1),height 0.2s cubic-bezier(0.22,1,0.36,1),background 0.2s;box-shadow:0 1px 3px rgba(0,0,0,0.3);}
+.toggle-knob{width:18px;height:18px;border-radius:50%;background:white;position:absolute;top:3px;transition:left 0.2s var(--ease-out),top 0.2s var(--ease-out),width 0.2s var(--ease-out),height 0.2s var(--ease-out),background 0.2s;box-shadow:0 1px 3px rgba(0,0,0,0.3);}
 .toggle.on .toggle-knob{left:21px;}
 .toggle.off .toggle-knob{left:5px;top:5px;width:14px;height:14px;background:var(--t3);box-shadow:none;}
 /* A switch that cannot be used (Daily reminders while notifications are blocked; SettingsScreen.jsx)
@@ -1236,7 +1243,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .install-banner-title{font-size:13px;font-weight:700;color:var(--t1);letter-spacing:-0.05px;}
 .install-banner-desc{font-size:11.5px;color:var(--t2);line-height:1.35;}
 .install-banner-actions{display:flex;gap:6px;align-items:center;flex-shrink:0;}
-.install-banner-btn{padding:7px 14px;min-height:34px;background:var(--accent);color:var(--grn-ink);border:none;border-radius:999px;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-fill-color:var(--grn-ink);transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
+.install-banner-btn{padding:7px 14px;min-height:34px;background:var(--accent);color:var(--grn-ink);border:none;border-radius:999px;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;-webkit-appearance:none;appearance:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-fill-color:var(--grn-ink);transition:transform 120ms var(--ease-out);}
 @media (hover: hover) and (pointer: fine){.install-banner-btn:hover{filter:brightness(1.05);}}
 .install-banner-btn:active{transform:scale(0.98);}
 .install-banner-dismiss{background:transparent;border:none;color:var(--t3);font-size:18px;line-height:1;padding:4px 6px;cursor:pointer;-webkit-appearance:none;appearance:none;font-family:inherit;}
@@ -1319,7 +1326,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
   background:rgba(32,35,44,0.72);
   backdrop-filter:blur(16px) saturate(55%);
   -webkit-backdrop-filter:blur(16px) saturate(55%);
-  transition:transform .28s cubic-bezier(0.22,1,0.36,1),opacity .22s ease;
+  transition:transform .28s var(--ease-out),opacity .22s ease;
   border:0.5px solid rgba(255,255,255,0.18);
   border-radius:30px;
   box-shadow:0 10px 34px rgba(0,0,0,0.48), 0 2px 8px rgba(0,0,0,0.28),
@@ -1367,7 +1374,7 @@ html.is-android .tab-bar{ bottom:56px; }
      even see the online tab". Inactive icon + label now sit in --t2 at full
      opacity (~7:1); active stays green icon + white label. */
   /* Press 0.95 on the house ease-out, no overshoot (motion audit, 11 Dec 2026): the most-tapped control in the app; 0.88 on a 1.56 overshoot dipped past its target and bounced on release. */
-  transition:transform 160ms cubic-bezier(0.22,1,0.36,1);
+  transition:transform 160ms var(--ease-out);
 }
 .tab-item:active{transform:scale(0.95);}
 /* Active state signaled via opacity + green text/icon color (see
@@ -1408,7 +1415,7 @@ html.is-android .tab-bar{ bottom:56px; }
 
    Animating transform (not left/inset) keeps it on the compositor, so it stays
    smooth on the cheap Androids where the backdrop-filter above is already
-   expensive. The easing is the same cubic-bezier(.22,1,.36,1) the bar itself
+   expensive. The easing is the same var(--ease-out) the bar itself
    uses to tuck away — it should feel like one object, not two systems.
 
    top/bottom:6px matches .tab-bar's own vertical padding so the inner capsule
@@ -1735,7 +1742,7 @@ button.friends-lb-row:hover{background:var(--s3);}
 .crop-btn.secondary:active:not(:disabled){transform:scale(0.98);}
 
 .emoji-picker-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.5);z-index:400;display:flex;align-items:flex-end;}
-.emoji-picker-sheet{width:100%;background:var(--s1);border-radius:20px 20px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,34px));animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1);}
+.emoji-picker-sheet{width:100%;background:var(--s1);border-radius:20px 20px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,34px));animation:slideUp 0.28s var(--ease-out);}
 .emoji-picker-title{font-size:14px;font-weight:700;margin-bottom:14px;text-align:center;color:var(--t2);}
 /* Responsive grid: as many 44px+ columns as the sheet width allows. iPhone
    SE (~280px sheet content) gets 5 columns; standard phones 6-7; large phones
@@ -1748,7 +1755,7 @@ button.friends-lb-row:hover{background:var(--s3);}
    stands where the notice pill stands (24 above the safe area, or 10 above the tab bar with
    .over-tabs, below) and wears its look without an icon: --s2 fill, --bd2 border, 600 13.5/18,
    max-content, centred. While the offline pill is up it stands on top of it, as a failed load does. */
-.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:999;display:flex;align-items:center;justify-content:center;width:max-content;max-width:calc(100% - 32px);min-height:44px;box-sizing:border-box;padding:10px 16px;border-radius:22px;background:var(--s2);border:1px solid var(--bd2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);white-space:normal;text-align:center;text-wrap:pretty;animation:toastIn 220ms cubic-bezier(0.22,1,0.36,1);}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:999;display:flex;align-items:center;justify-content:center;width:max-content;max-width:calc(100% - 32px);min-height:44px;box-sizing:border-box;padding:10px 16px;border-radius:22px;background:var(--s2);border:1px solid var(--bd2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);white-space:normal;text-align:center;text-wrap:pretty;animation:toastIn 220ms var(--ease-out);}
 /* Sprint #27 Y3 F1: at desktop, recenter the toast against the .app column
    instead of the full viewport. Sidebar (220px) + .app left margin (40px)
    + half of .app max-width (440px) = 700px from viewport left. The base
@@ -1822,7 +1829,7 @@ button.friends-lb-row:hover{background:var(--s3);}
 .xp-level-name{font-size:13px;font-weight:700;letter-spacing:-0.1px;flex:1;}
 .xp-total{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:11px;color:var(--t2);font-weight:600;}
 .xp-track{height:6px;background:var(--s3);border-radius:3px;overflow:hidden;}
-.xp-fill{height:100%;background:linear-gradient(90deg,var(--accent),#16a34a);border-radius:3px;transition:width 0.6s cubic-bezier(0.22,1,0.36,1);}
+.xp-fill{height:100%;background:linear-gradient(90deg,var(--accent),#16a34a);border-radius:3px;transition:width 0.6s var(--ease-out);}
 .xp-next{font-size:10.5px;color:var(--t3);margin-top:5px;font-weight:500;opacity:0.8;}
 @keyframes xpPop{from{opacity:0;transform:translateX(-50%) scale(0.85);}to{opacity:1;transform:translateX(-50%) scale(1);}}
 .wr-summary{font-family:var(--font);font-size:11px;font-weight:600;color:var(--t2);letter-spacing:0.2px;cursor:pointer;padding:10px 0;list-style:none;display:flex;align-items:center;gap:6px;}
@@ -1895,7 +1902,7 @@ details[open] .wr-summary::before{transform:rotate(90deg);}
    24 above the safe area, 10 above the tab bar with .over-tabs, on top of the offline pill while it
    is up. lib/toastQueue.js keeps it and the plain toast from ever showing together. It takes the
    plain toast's size (same day): min-height 44, radius 22, padding 10 16, its words centred. */
-.streak-toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--gold);color:#1a0a00;min-height:44px;box-sizing:border-box;padding:10px 16px;border-radius:22px;font-size:13px;font-weight:700;z-index:998;display:flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 20px rgba(251,191,36,0.4);animation:xpPop 0.3s cubic-bezier(0.22,1,0.36,1);white-space:nowrap;}
+.streak-toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--gold);color:#1a0a00;min-height:44px;box-sizing:border-box;padding:10px 16px;border-radius:22px;font-size:13px;font-weight:700;z-index:998;display:flex;align-items:center;justify-content:center;gap:7px;box-shadow:0 4px 20px rgba(251,191,36,0.4);animation:xpPop 0.3s var(--ease-out);white-space:nowrap;}
 /* ── OFFLINE BANNER ── informational, sits above tab-bar, never blocks UI */
 /* While the offline pill shows, every page ends with room for it, so the last row can always be
    scrolled clear of it (batch 8, 3 Dec 2026: "Share my card" on Profile at 320). The pill keeps the
@@ -1908,7 +1915,7 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 .iq-hist-label{font-family:var(--font);font-size:9px;color:var(--t3);letter-spacing:0.2px;margin-bottom:10px;}
 .iq-hist-bars{display:flex;align-items:flex-end;gap:6px;height:52px;}
 .iq-hist-col{display:flex;flex-direction:column;align-items:center;gap:4px;flex:1;}
-.iq-hist-bar{width:100%;border-radius:3px 3px 0 0;min-height:4px;transition:height 0.4s cubic-bezier(0.22,1,0.36,1);}
+.iq-hist-bar{width:100%;border-radius:3px 3px 0 0;min-height:4px;transition:height 0.4s var(--ease-out);}
 .iq-hist-n{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:9px;color:var(--t3);font-weight:500;}
 
 
@@ -2027,26 +2034,26 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 /* A new question fades in over 150ms and does not rise (motion audit, 11 Dec 2026): its answers
    arrive at once, and a 260ms fade with a 6px rise let them read before the question. */
 @keyframes qFadeIn{from{opacity:0}to{opacity:1}}
-.q-fade{animation:qFadeIn 150ms cubic-bezier(0.22,1,0.36,1);}
+.q-fade{animation:qFadeIn 150ms var(--ease-out);}
 /* Transfer Trail: a club arriving is the game's one reveal, and it used to
    appear in a single frame (2026-10-07). 260ms, the entrance a question had until 11 Dec 2026. */
 @keyframes ttClubIn{from{opacity:0;transform:translateY(8px) scale(0.98)}to{opacity:1;transform:none}}
-.tt-club{animation:ttClubIn 0.26s cubic-bezier(0.22,1,0.36,1) both;}
+.tt-club{animation:ttClubIn 0.26s var(--ease-out) both;}
 /* The dialog reads as a sheet of the app's own material, not a grey slab:
    the lifted card surface, one hairline, and a scrim that blurs what is
    behind it so the dialog is clearly ON TOP rather than beside. */
 /* No drag handle (motion audit item 35, 13 Dec 2026): the grey bar says "drag me down" and these
    sheets do not drag. Its 4px and the 16px under it went into the top padding (26 + the head's 6),
    so the head stays where it was. */
-.modal-box{background:var(--s1);border:1px solid var(--border);border-bottom:none;border-radius:20px 20px 0 0;padding:26px 20px calc(18px + env(safe-area-inset-bottom,0px));width:100%;max-width:440px;box-shadow:0 -8px 40px rgba(0,0,0,0.5);animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1);}
+.modal-box{background:var(--s1);border:1px solid var(--border);border-bottom:none;border-radius:20px 20px 0 0;padding:26px 20px calc(18px + env(safe-area-inset-bottom,0px));width:100%;max-width:440px;box-shadow:0 -8px 40px rgba(0,0,0,0.5);animation:slideUp 0.28s var(--ease-out);}
 /* The leave-quiz sheet opens and closes on transitions, so it can turn around halfway
    (motion audit item 24, 12 Dec 2026). In 280 ms, out 200 ms (a transition takes the
    timing of the state it goes to); the scrim takes no taps while it closes. Opt-in by
    .is-tx: the other sheets on .modal-overlay keep their keyframes. Under Reduce Motion
    the sheet does not slide; the scrim and the sheet fade together. */
-.modal-overlay.is-tx{animation:none;opacity:0;transition:opacity 160ms cubic-bezier(0.22,1,0.36,1);pointer-events:none;}
+.modal-overlay.is-tx{animation:none;opacity:0;transition:opacity 160ms var(--ease-out);pointer-events:none;}
 .modal-overlay.is-tx.is-open{opacity:1;transition-duration:200ms;pointer-events:auto;}
-.modal-overlay.is-tx .modal-box{animation:none;transform:translateY(100%);transition:transform 200ms cubic-bezier(0.22,1,0.36,1);}
+.modal-overlay.is-tx .modal-box{animation:none;transform:translateY(100%);transition:transform 200ms var(--ease-out);}
 .modal-overlay.is-tx.is-open .modal-box{transform:none;transition-duration:280ms;}
 @media (prefers-reduced-motion: reduce){
   .modal-overlay.is-tx .modal-box{transform:none;transition:none;}
@@ -2055,9 +2062,9 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
    the friends picker, the share-name and rate sheets, the photo menu. The overlay fades,
    its sheet slides; !important on animation only, to beat the keyframes some of them set
    inline (motion audit item 24, 12 Dec 2026). */
-.sheet-tx{animation:none !important;opacity:0;transition:opacity 160ms cubic-bezier(0.22,1,0.36,1);pointer-events:none;}
+.sheet-tx{animation:none !important;opacity:0;transition:opacity 160ms var(--ease-out);pointer-events:none;}
 .sheet-tx.is-open{opacity:1;transition-duration:200ms;pointer-events:auto;}
-.sheet-tx > *{animation:none !important;transform:translateY(100%);transition:transform 200ms cubic-bezier(0.22,1,0.36,1);}
+.sheet-tx > *{animation:none !important;transform:translateY(100%);transition:transform 200ms var(--ease-out);}
 .sheet-tx.is-open > *{transform:none;transition-duration:280ms;}
 @media (prefers-reduced-motion: reduce){
   .sheet-tx > *{transform:none;transition:none;}
@@ -2108,7 +2115,7 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 .notif-dot{position:absolute;top:8px;right:9px;width:7px;height:7px;border-radius:50%;background:#FF4D4D;border:1.5px solid var(--s2);pointer-events:none;}
 .bn-badge{margin-left:auto;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:#FF3B30;color:#fff;font-size:10px;font-weight:800;line-height:18px;text-align:center;font-family:var(--font);}
 .notif-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.5);display:flex;align-items:flex-start;justify-content:center;z-index:210;padding:64px 16px 20px;animation:fadeIn 0.15s ease;}
-.notif-panel{background:var(--s1);border:1px solid var(--border);border-radius:18px;width:100%;max-width:400px;max-height:min(70vh,560px);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh-lg);transform-origin:top right;animation:notifDrop 200ms cubic-bezier(0.22,1,0.36,1);}
+.notif-panel{background:var(--s1);border:1px solid var(--border);border-radius:18px;width:100%;max-width:400px;max-height:min(70vh,560px);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh-lg);transform-origin:top right;animation:notifDrop 200ms var(--ease-out);}
 /* Drops from the bell (motion audit, 11 Dec 2026); it borrowed slideUp and rose from mid-screen. */
 @keyframes notifDrop{from{opacity:0;transform:translateY(-6px) scale(0.97);}to{opacity:1;transform:none;}}
 .notif-hdr{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--border);}
@@ -2207,7 +2214,7 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 .og-progress-label{font-size:10px;font-weight:800;letter-spacing:0.12em;color:var(--t3);text-transform:uppercase;}
 .og-progress-val{font-family:var(--font);font-size:15px;font-weight:800;color:var(--text);font-variant-numeric:tabular-nums;}
 .og-progress-bar{height:6px;background:var(--s2);border-radius:999px;overflow:hidden;}
-.og-progress-fill{height:100%;background:linear-gradient(90deg,var(--accent),#46A302);border-radius:999px;transition:width 0.4s cubic-bezier(0.22,1,0.36,1);}
+.og-progress-fill{height:100%;background:linear-gradient(90deg,var(--accent),#46A302);border-radius:999px;transition:width 0.4s var(--ease-out);}
 
 .og-q{padding:18px 12px 22px;background:var(--s1);border:1px solid var(--border);border-radius:16px;margin-bottom:14px;text-align:center;}
 .og-q-number{font-size:11px;font-weight:800;letter-spacing:0.14em;color:var(--accent);text-transform:uppercase;margin-bottom:10px;}
@@ -2470,7 +2477,7 @@ body.biq-web .state-area.is-screen{position:relative;top:auto;right:auto;bottom:
    one dark pill with a drawn icon, 10 above the tab bar where there is one, 24 above the safe
    area where there is not. Its words wrap greedily, as in the drawing Alex approved (no text-wrap:
    balance left a dead gap at the right, and pretty broke the lines differently from the drawing). */
-.notice-pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:1300;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100% - 32px);min-height:44px;padding:10px 16px 10px 12px;border-radius:22px;background:var(--s2);border:1px solid var(--border2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);text-align:left;animation:toastIn 220ms cubic-bezier(0.22,1,0.36,1);}
+.notice-pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:1300;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100% - 32px);min-height:44px;padding:10px 16px 10px 12px;border-radius:22px;background:var(--s2);border:1px solid var(--border2);box-shadow:0 10px 30px rgba(0,0,0,0.5);font:600 13.5px/18px var(--font);color:var(--tx2);text-align:left;animation:toastIn 220ms var(--ease-out);}
 .notice-pill > svg{flex:none;}
 .notice-pill.is-offline > svg{color:#FFB37A;}
 .notice-pill.is-online > svg{color:var(--grn-soft);}
@@ -2504,7 +2511,7 @@ html.biq-offbar:not(.biq-bar) .notice-pill:not(.over-tabs),html.biq-offbar:not(.
    !important on the name and fill only: they must beat the placement rules above that set
    their own fade, while Reduce Motion's 0.01ms duration still makes it instant. No taps on a
    pill that is going. */
-.toast.is-leaving,.notice-pill.is-leaving,.streak-toast.is-leaving{animation-name:toastOut !important;animation-duration:160ms;animation-timing-function:cubic-bezier(0.22,1,0.36,1);animation-delay:0s;animation-fill-mode:forwards !important;pointer-events:none;}
+.toast.is-leaving,.notice-pill.is-leaving,.streak-toast.is-leaving{animation-name:toastOut !important;animation-duration:160ms;animation-timing-function:var(--ease-out);animation-delay:0s;animation-fill-mode:forwards !important;pointer-events:none;}
 /* ...and the page gets the pill's room at its foot, so the last row can scroll clear of it. */
 html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-notice-h, 44px) + 10px);}
 /* The large well (round 7, 3 Dec 2026): 64 with a 30 icon, where the mark opens a whole screen
@@ -2677,7 +2684,7 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
    and spends the mode colour on the icon only (front.css .fd-play); the app
    tinted the pill per mode, so "Play" came in four colours and the eye could
    not rank the rows. Review / Invite are the quiet pill (.is-done, .mp-row). */
-.t7s-cta{display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);border:0;border-radius:999px;font-size:12px;font-weight:800;flex-shrink:0;letter-spacing:0.01em;transition:transform 120ms cubic-bezier(0.22,1,0.36,1);}
+.t7s-cta{display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;background:var(--accent);color:var(--grn-ink);-webkit-text-fill-color:var(--grn-ink);border:0;border-radius:999px;font-size:12px;font-weight:800;flex-shrink:0;letter-spacing:0.01em;transition:transform 120ms var(--ease-out);}
 /* The pill answers the press (motion audit, 11 Dec 2026): in the flat daily card the row has no fill,
    so its 1% shrink was all a thumb got, and a cold game chunk shows nothing for 260 ms. Only rows that
    are one button: a div row holding two pill buttons would dip both pills when one is pressed. */
@@ -2971,7 +2978,7 @@ button.todays-seven-secondary:active .t7s-cta{transform:scale(0.95);}
 
   /* Thin progress under the top bar. */
   .qd-progress { display: block; height: 4px; background: var(--s2); }
-  .qd-progress-fill { height: 100%; background: var(--accent); transition: width 0.45s cubic-bezier(0.22,1,0.36,1); }
+  .qd-progress-fill { height: 100%; background: var(--accent); transition: width 0.45s var(--ease-out); }
 
   /* ── Play area: a comfortably-wide column, centered BOTH axes (matches the
      handoff — the play sits in the middle of the screen, not crammed at the
@@ -3607,7 +3614,7 @@ button.todays-seven-secondary:active .t7s-cta{transform:scale(0.95);}
     border-radius: 28px !important;
     box-shadow: 0 10px 34px rgba(0,0,0,0.48), 0 2px 8px rgba(0,0,0,0.28),
                 inset 0 1px 0 rgba(255,255,255,0.10) !important;
-    transition: transform .28s cubic-bezier(0.22,1,0.36,1), opacity .22s ease !important;
+    transition: transform .28s var(--ease-out), opacity .22s ease !important;
   }
   /* Android's floor has to be mirrored here too, and with !important, or the
      rule above wins and drops the bar back into the system navigation on every
@@ -3822,7 +3829,7 @@ button.todays-seven-secondary:active .t7s-cta{transform:scale(0.95);}
 @keyframes mpGoRise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
 @keyframes mpGoBlock { from { transform:scaleY(0); } to { transform:scaleY(1); } }
 @keyframes mpGoGlow { 0%, 100% { opacity:0.45; } 50% { opacity:0.9; } }
-.mp-go-emoji { position:relative; display:inline-block; animation:mpGoPop 0.55s cubic-bezier(0.34,1.56,0.64,1) both; }
+.mp-go-emoji { position:relative; display:inline-block; animation:mpGoPop 0.55s var(--ease-pop) both; }
 .mp-go-emoji.mp-go-winner::before { content:""; position:absolute; inset:-26px; border-radius:50%; background:radial-gradient(circle, rgba(234,179,8,0.28), transparent 65%); animation:mpGoGlow 2.6s ease-in-out 0.6s infinite; pointer-events:none; }
 .mp-go-headline { animation:mpGoRise 0.45s ease-out 0.18s both; }
 .mp-go-sub { animation:mpGoRise 0.45s ease-out 0.30s both; }
@@ -3833,7 +3840,7 @@ button.todays-seven-secondary:active .t7s-cta{transform:scale(0.95);}
 .mp-podium { display:flex; align-items:flex-end; gap:10px; margin:4px 0 14px; border-bottom:2px solid var(--border); }
 .mp-podium-col { flex:1; min-width:0; display:flex; flex-direction:column; align-items:center; gap:7px; }
 .mp-podium-who { display:flex; flex-direction:column; align-items:center; gap:3px; min-width:0; max-width:100%; animation:mpGoRise 0.45s ease-out both; }
-.mp-podium-block { width:100%; border-radius:12px 12px 0 0; display:flex; align-items:flex-start; justify-content:center; padding-top:7px; font-size:22px; line-height:1; transform-origin:bottom; animation:mpGoBlock 0.5s cubic-bezier(0.22,1,0.36,1) both; }
+.mp-podium-block { width:100%; border-radius:12px 12px 0 0; display:flex; align-items:flex-start; justify-content:center; padding-top:7px; font-size:22px; line-height:1; transform-origin:bottom; animation:mpGoBlock 0.5s var(--ease-out) both; }
 .mp-podium-1 .mp-podium-block { height:92px; background:linear-gradient(180deg, rgba(234,179,8,0.30), rgba(234,179,8,0.08)); border:1px solid rgba(234,179,8,0.45); border-bottom:none; animation-delay:0.65s; }
 .mp-podium-2 .mp-podium-block { height:64px; background:linear-gradient(180deg, rgba(148,163,184,0.26), rgba(148,163,184,0.07)); border:1px solid rgba(148,163,184,0.4); border-bottom:none; animation-delay:0.42s; }
 .mp-podium-3 .mp-podium-block { height:46px; background:linear-gradient(180deg, rgba(196,132,72,0.26), rgba(196,132,72,0.07)); border:1px solid rgba(196,132,72,0.4); border-bottom:none; animation-delay:0.22s; }
@@ -3950,7 +3957,7 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
     border-radius: 28px !important;
     box-shadow: 0 10px 34px rgba(0,0,0,0.48), 0 2px 8px rgba(0,0,0,0.28),
                 inset 0 1px 0 rgba(255,255,255,0.10) !important;
-    transition: transform .28s cubic-bezier(0.22,1,0.36,1), opacity .22s ease !important;
+    transition: transform .28s var(--ease-out), opacity .22s ease !important;
   }
   /* The Android floor has to be mirrored anywhere .tab-bar's bottom is pinned
      with !important, or the bar drops into the system navigation. */
