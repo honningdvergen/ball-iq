@@ -17,6 +17,7 @@ import { resolve, relative, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE, CATEGORIES } from './seo/content.mjs';
 import { CLUBS } from './seo/clubs.mjs';
+import { CLUB_OWN } from './seo/club-own.mjs';
 import { PLAYERS } from './seo/players.mjs';
 import { NATIONS } from './seo/nations.mjs';
 import { PRUNED } from './seo/prune.mjs';
@@ -260,8 +261,11 @@ check('Club pages carry the byline and ≤12 "More quizzes" tiles', (fail) => {
     const byline = html.match(/<p\b[^>]*\bclass\s*=\s*"byline"[^>]*>([\s\S]*?)<\/p>/i);
     if (!byline) fail(`${rel(file)}: no <p class="byline">`);
     else if (!byline[1].includes(BYLINE)) fail(`${rel(file)}: byline does not say "${BYLINE}"`);
-    const sec = html.match(/<h2>More quizzes to try<\/h2>([\s\S]*?)<\/section>/);
-    if (!sec) { fail(`${rel(file)}: no "More quizzes to try" section`); continue; }
+    // Own pages (scripts/seo/club-own.mjs, 13 Dec 2026) name this section their own way.
+    const moreH = CLUB_OWN[c.slug]?.headings?.more || 'More quizzes to try';
+    const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    const sec = html.split(`<h2>${esc(moreH)}</h2>`)[1]?.match(/^([\s\S]*?)<\/section>/);
+    if (!sec) { fail(`${rel(file)}: no "${moreH}" section`); continue; }
     const tiles = (sec[1].match(/<a\b[^>]*\bclass\s*=\s*"tile"/g) || []).length;
     if (tiles > MAX_MORE_TILES) fail(`${rel(file)}: ${tiles} "More quizzes" tiles (max ${MAX_MORE_TILES})`);
     if (tiles === 0) fail(`${rel(file)}: "More quizzes" section has no tiles`);
