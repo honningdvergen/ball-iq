@@ -18,40 +18,7 @@
   }
 }
 
-/* ── MARKETING HERO MOTION ──────────────────────────────────────────────
-   Three effects, all functional — nothing decorative. Scattered ornamental
-   animation is the fastest way to make a page read as machine-made, so the
-   test each of these passes is "does it tell the visitor something true?".
 
-   1. .mkt-rise — the hero ASSEMBLES rather than appearing. Expo-out easing
-      (0.16,1,0.3,1); 380ms with a 60ms stagger, which is inside the 250-350ms
-      per-item guidance once the offset is counted.
-   2. .mkt-live-hint — the answer options looked like a screenshot until you
-      touched one. A slow breathe on the FIRST option says "this is playable"
-      without a word of instruction. Stops the moment anything is answered.
-   3. transform/opacity only — no width/height animation, so no layout thrash
-      on a page whose LCP we care about.
-
-   The global prefers-reduced-motion killswitch at the top of this file
-   neutralises all three; no per-rule retrofit needed. */
-@keyframes mktRise{from{opacity:0;transform:translate3d(0,14px,0)}to{opacity:1;transform:none}}
-.mkt-rise{animation:mktRise 380ms cubic-bezier(0.16,1,0.3,1) both;will-change:transform,opacity}
-.mkt-rise-1{animation-delay:40ms}
-.mkt-rise-2{animation-delay:110ms}
-.mkt-rise-3{animation-delay:180ms}
-.mkt-rise-4{animation-delay:260ms}
-@keyframes mktBreathe{
-  0%,100%{border-color:var(--border2);box-shadow:0 0 0 0 rgba(88,204,2,0)}
-  50%{border-color:rgba(88,204,2,0.55);box-shadow:0 0 0 4px rgba(88,204,2,0.07)}
-}
-.mkt-live-hint{animation:mktBreathe 2.8s ease-in-out infinite}
-
-/* Sprint #23 U3 P2: tab swap micro-fade. Three home tabs (Home /
-   Daily / Profile) stay mounted via display:none toggling so per-tab
-   state survives switches; this 120ms opacity fade plays each time
-   a pane returns from display:none to visible. Sub-perception for
-   "lag" but smooths the instant swap. Neutralised automatically by
-   the reduced-motion rule above. */
 /* ⚠️ NO FADE, AND contain:content.
    The fade repainted a whole freshly-laid-out screen for 120ms on every tab
    tap, on top of the relayout that showing a display:none subtree already
@@ -60,7 +27,6 @@
    document — the trace showed 406 of 454 nodes needing layout for what is
    visually one subtree swap. */
 .tab-pane{contain:content;}
-@keyframes tabPaneFadeIn{from{opacity:0;}to{opacity:1;}}
 /* Lazy game-screen loading spinner (ScreenLoading in App.jsx). The six game
    screens used to fall back to `null`, so tapping one showed an EMPTY frame
    while its chunk downloaded — which reads as a dead button, not as loading.
@@ -140,7 +106,7 @@
    drop to --green-ink for AA. (0,3,0) beats the later per-category (0,2,0). */
 
 /* Smooth theme transitions */
-.cta,.opt,.mode-item,.q-card,.settings-card,.settings-panel,.sbar-box,.rc,.tf-rc,.sbox,.pc,.icon-btn,.back-btn,.chip,.typed-inp{
+.opt,.mode-item,.q-card,.settings-card,.settings-panel,.sbar-box,.rc,.tf-rc,.sbox,.pc,.icon-btn,.back-btn,.typed-inp{
   transition:background 0.18s,border-color 0.15s,color 0.18s;
 }
 /* Global: kill the grey/white tap flash Safari draws on every tappable element. */
@@ -220,7 +186,7 @@ button,input,select,textarea{font-family:inherit;}
 .btn-3d:focus-visible{outline:3px solid rgba(88,204,2,0.4);outline-offset:2px;}
 /* 1.2 web a11y: a visible keyboard-focus ring across all interactive elements —
    previously only .btn-3d had one, so desktop Tab navigation was invisible. */
-button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play-card:focus-visible,.mode-item:focus-visible,.tab-item:focus-visible,.icon-btn:focus-visible,input:focus-visible,.typed-inp:focus-visible,[role="button"]:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+button:focus-visible,a:focus-visible,.opt:focus-visible,.play-card:focus-visible,.mode-item:focus-visible,.tab-item:focus-visible,.icon-btn:focus-visible,input:focus-visible,.typed-inp:focus-visible,[role="button"]:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
 /* Visually hidden but readable by screen readers — for live-region announcements. */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
 .btn-3d.amber{background:#FFC800;color:#3D2A00;-webkit-text-fill-color:#3D2A00;box-shadow:0 8px 22px -8px rgba(255,200,0,0.55);}
@@ -304,8 +270,6 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 .screen{animation:none;opacity:1;-webkit-overflow-scrolling:touch;}
 .tab-content{animation:none;opacity:1;-webkit-overflow-scrolling:touch;}
 @keyframes sIn{from{transform:translateY(4px);}to{transform:translateY(0);}}
-.cta{border-radius:var(--r);padding:15px 16px 15px 18px;cursor:pointer;transition:all 0.2s var(--ease-out);border:1px solid var(--border);text-align:left;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--s1);position:relative;overflow:hidden;color:var(--t1);font-family:inherit;}
-.cta:hover{transform:translateY(-1px);border-color:var(--border2);}
 /* ── HOME STAT CHIPS (top row: IQ / Streak / Games) ── */
 /* Home section title — sentence-case header for grouped content (Daily,
    More modes). Different from .ds-eyebrow (which stays UPPERCASE/muted
@@ -373,11 +337,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
   100% { transform: scale(1);    box-shadow: 0 0 0 0 rgba(255,193,7,0.0); }
 }
 .home-stat-row{display:flex;gap:10px;margin-bottom:24px;}
-.home-stat-chip{flex:1;padding:10px 12px;border-radius:14px;background:var(--s1);border:1px solid var(--border);contain:layout paint style;display:flex;align-items:center;gap:10px;}
 .home-stat-chip-desktop-only{display:none;}
-.home-stat-chip.tappable{background:var(--s2);border:1px solid rgba(88,204,2,0.28);cursor:pointer;font-family:inherit;text-align:left;color:inherit;touch-action:manipulation;-webkit-appearance:none;appearance:none;transition:background 0.15s,border-color 0.15s,transform 0.1s;}
-.home-stat-chip.tappable:hover{background:var(--s3);border-color:rgba(88,204,2,0.45);}
-.home-stat-chip.tappable:active{transform:scale(0.98);}
 .hsc-left{flex-shrink:0;display:flex;flex-direction:column;}
 .hsc-right{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:5px;}
 .home-stat-hint{font-family:var(--font);font-size:9px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent);margin-top:2px;}
@@ -414,8 +374,6 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
    the right. Both cards share .util-rail base styling for paired calm
    utility weight; identity (green for MP, gold for WC) lives in the
    icon-chip tint and CTA pill color. */
-.util-rail{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border-radius:14px;font-family:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;margin-bottom:12px;transition:transform 0.1s,border-color 0.15s,background 0.15s,box-shadow 0.15s;contain:layout paint style;}
-.util-rail:active{transform:scale(0.99);}
 .util-icon{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;font-size:16px;line-height:1;flex-shrink:0;}
 .util-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;}
 .util-title{font-size:14px;font-weight:800;letter-spacing:-0.2px;line-height:1.2;}
@@ -646,9 +604,6 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 .diff-option-name{font-size:15px;font-weight:800;color:var(--t1);}
 .diff-option-desc{font-size:12px;color:var(--t2);margin-top:2px;font-weight:500;}
 
-.dhero-compact{width:100%;display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--s1);border:1px solid rgba(88,204,2,0.25);border-radius:12px;cursor:pointer;font-family:inherit;color:var(--t1);transition:background 0.15s,transform 0.1s,border-color 0.15s;box-shadow:0 1px 6px rgba(0,0,0,0.18);}
-.dhero-compact:hover{background:var(--s2);border-color:rgba(88,204,2,0.4);}
-.dhero-compact:active{transform:scale(0.99);}
 
 /* ── Play button: neutral elevated (accent reserved for Daily action) ── */
 .cta-play{background:var(--s1);border:1px solid var(--border);}
@@ -678,9 +633,6 @@ html.native-app,html.native-app *{scrollbar-width:none;}
 html.native-app ::-webkit-scrollbar{display:none;}
 .quick-play-scroll{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-ms-overflow-style:none;margin:0 -20px;padding:0 20px 4px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;}
 .quick-play-scroll::-webkit-scrollbar{display:none;}
-.qp-chip{display:flex;flex-direction:column;align-items:flex-start;gap:2px;flex-shrink:0;background:var(--s1);border:1px solid var(--border);border-radius:14px;padding:12px 14px;cursor:pointer;transition:all 0.18s var(--ease-out);text-align:left;scroll-snap-align:start;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;min-width:118px;color:var(--t1);font-family:inherit;}
-@media (hover: hover) { .qp-chip:hover{background:var(--s2);border-color:var(--border2);transform:translateY(-1px);} }
-.qp-chip:active{transform:scale(0.97);}
 .sbar-box{background:var(--s1);border:none;border-radius:12px;padding:14px 10px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,0.3);}
 .page-hdr{display:flex;align-items:center;gap:12px;padding:18px 0 22px;}
 .back-btn{min-width:44px;min-height:44px;width:44px;height:44px;border-radius:10px;border:1px solid var(--border);background:var(--s1);cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--t2);transition:background-color .15s ease,border-color .15s ease,color .15s ease,transform 120ms var(--ease-out);}
@@ -690,9 +642,6 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .settings-panel{background:var(--s1);border:1px solid var(--border);border-radius:var(--r);padding:16px 18px;margin-bottom:12px;}
 .sp-section{margin-bottom:16px;}
 .sp-section:last-child{margin-bottom:0;}
-.chip{padding:6px 12px;border-radius:7px;font-size:12px;font-weight:500;border:1px solid var(--border);background:var(--s2);color:var(--t2);cursor:pointer;transition:all 0.15s;white-space:nowrap;}
-.chip.on{background:var(--accent-dim);border-color:var(--accent-b);color:var(--accent);}
-.chip:hover:not(.on){border-color:var(--border2);color:var(--text);}
 .cat-scroll-wrap{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;}
 .cat-scroll-wrap::-webkit-scrollbar{display:none;}
 .cat-scroll-inner{display:flex;gap:6px;padding-bottom:2px;}
@@ -708,7 +657,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 /* 1.2 web: desktop hover feedback on the large card CTAs (mobile-first, so they
    only animated on :active before — felt dead under a mouse). */
 @media (hover: hover) {
-  .footle-hero:hover,.todays-seven-secondary:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(0,0,0,0.32);}
+  .todays-seven-secondary:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(0,0,0,0.32);}
 }
 .mode-item:active{background:var(--s2);transform:scale(0.98);}
 .mi-icon{font-size:18px;flex-shrink:0;width:38px;height:38px;background:var(--s2);border-radius:9px;display:flex;align-items:center;justify-content:center;}
@@ -1025,11 +974,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .tf-rc ~ .new-best{animation-name:bestPopTf;animation-delay:1s;}
 @keyframes bestPopTf{from{opacity:0;transform:scale(0.85);}60%{transform:scale(1.04);}to{opacity:1;transform:scale(1);}}
 .iq-result{text-align:center;padding:26px 0 8px;transition:opacity 0.4s;}
-.iq-revealed .iq-label{animation:sIn 0.5s var(--ease-out);}
 .iq-score-wrap{display:flex;justify-content:center;margin:0 0 4px;}
-.iq-ring{width:152px;height:152px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:18px auto 8px;transition:transform 0.3s;}
-.iq-ring.great{animation:iqPulse 1.5s ease infinite;}
-@keyframes iqPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.04);}}
 .iq-ring-inner{width:120px;height:120px;border-radius:50%;background:var(--s1);display:flex;flex-direction:column;align-items:center;justify-content:center;}
 .iq-num{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:44px;font-weight:700;letter-spacing:-0.02em;color:var(--text);}
 .iq-sub{font-size:9px;color:var(--t3);font-family:var(--font);letter-spacing:0.2px;margin-top:2px;}
@@ -1048,10 +993,6 @@ html.native-app ::-webkit-scrollbar{display:none;}
 /* Funny label as a prominent pill below the ring — pops on reveal. */
 .iq-label-pill{display:inline-block;margin:6px auto 12px;padding:10px 22px;background:rgba(88,204,2,0.12);border:1px solid rgba(88,204,2,0.4);border-radius:999px;font-size:16px;font-weight:800;letter-spacing:-0.2px;color:var(--text);max-width:92%;}
 
-/* XP pop — used wherever +XP earned is shown. Brief scale-in on mount so
-   the reward registers visually instead of fading in like a stat row. */
-.xp-earned-pop{animation:xpEarnedPop 0.7s var(--ease-pop) 0.4s both;}
-@keyframes xpEarnedPop{from{opacity:0;transform:scale(0.7);}60%{opacity:1;transform:scale(1.08);}to{opacity:1;transform:scale(1);}}
 .btn{width:100%;padding:14px;border-radius:11px;font-family:var(--font);font-size:14px;font-weight:700;cursor:pointer;transition:background .18s var(--ease-out),border-color .18s var(--ease-out),color .18s var(--ease-out),box-shadow .18s var(--ease-out),transform 120ms var(--ease-out);border:none;letter-spacing:-0.1px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;color:var(--text);}
 .btn-p{background:linear-gradient(135deg,var(--accent),#16a34a);color:#0a1a00;box-shadow:0 4px 20px rgba(88,204,2,0.28);}
 @media (hover: hover) and (pointer: fine){.btn-p:hover{background:linear-gradient(135deg,var(--accent),var(--accent));transform:translateY(-1px);}}
@@ -1064,14 +1005,9 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .lcard-t{font-size:16px;font-weight:700;margin-bottom:4px;letter-spacing:-0.2px;}
 .lcard-s{font-size:13px;color:var(--t2);line-height:1.7;margin-bottom:16px;}
 .inp-lbl{font-family:var(--font);font-size:9px;font-weight:500;color:var(--t3);letter-spacing:0.2px;display:block;margin-bottom:7px;}
-.inp{width:100%;padding:12px 15px;border:1px solid var(--border);border-radius:10px;font-family:var(--font);font-size:16px;color:var(--text);background:var(--s2);transition:all 0.15s;outline:none;margin-bottom:12px;font-weight:500;}
-.inp:focus{border-color:var(--accent-b);background:var(--s1);}
 .code-box{background:var(--accent-dim);border:1px solid var(--accent-b);border-radius:11px;padding:18px;text-align:center;margin-bottom:13px;}
 .code-val{font-family:'JetBrains Mono','SF Mono',ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums;font-size:28px;font-weight:700;color:var(--accent);letter-spacing:8px;}
 .code-hint{font-size:12px;color:var(--t2);margin-top:5px;}
-.wdot{width:6px;height:6px;border-radius:50%;background:var(--s3);}
-.wdot.on{background:var(--green);animation:dp 1.2s ease infinite;}
-@keyframes dp{0%,100%{opacity:1;}50%{opacity:0.2;}}
 .cdown{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:65vh;}
 .player-input-row{display:flex;align-items:center;gap:9px;margin-bottom:8px;}
 .player-num{width:28px;height:28px;border-radius:7px;background:var(--s2);border:1px solid var(--border);font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--t3);font-family:var(--font);}
@@ -1081,10 +1017,6 @@ html.native-app ::-webkit-scrollbar{display:none;}
    and the Login inputs. Do not shrink for layout; shorten the placeholder. */
 .player-inp{flex:1;padding:11px 13px;border:1px solid var(--border);border-radius:9px;font-family:var(--font);font-size:16px;color:var(--text);background:var(--s1);outline:none;transition:all 0.15s;font-weight:500;}
 .player-inp:focus{border-color:var(--accent-b);background:var(--s2);}
-.remove-btn{width:28px;height:28px;border-radius:7px;border:none;background:var(--s2);color:var(--t3);font-size:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all 0.15s;}
-.remove-btn:hover{background:rgba(248,113,113,0.12);color:var(--red);}
-.add-player-btn{width:100%;padding:11px;border-radius:9px;border:1px dashed var(--border);background:transparent;color:var(--t2);font-family:var(--font);font-size:13px;font-weight:500;cursor:pointer;transition:all 0.15s;margin-bottom:14px;}
-.add-player-btn:hover{border-color:var(--accent-b);color:var(--accent);background:var(--accent-dim);}
 
 /* ── LOCAL MULTIPLAYER SETUP ── */
 .local-section-label{margin:12px 0 8px;}
@@ -1136,13 +1068,6 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .local-out-list{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0 10px;max-width:340px;}
 .local-out-chip{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:20px;background:var(--s2);border:1px solid var(--border);font-size:11px;color:var(--t3);opacity:0.65;}
 
-/* ── LOCAL GAME: ROUND SUMMARY (between-question flash) ── */
-.local-summary-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(11,12,16,0.85);z-index:450;display:flex;align-items:center;justify-content:center;padding:24px;animation:fadeIn 0.18s ease;}
-.local-summary-card{width:100%;max-width:340px;background:var(--s1);border:1px solid var(--border);border-radius:18px;padding:20px 18px;box-shadow:var(--sh-lg);animation:slideUp 0.25s var(--ease-out);}
-.local-summary-title{font-size:13px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--t3);text-align:center;margin-bottom:12px;}
-.local-summary-row{display:flex;align-items:center;gap:10px;padding:8px 6px;border-bottom:0.5px solid var(--border);font-size:14px;}
-.local-summary-row:last-child{border-bottom:none;}
-.local-summary-score{font-family:var(--font);font-variant-numeric:tabular-nums;font-weight:800;color:var(--accent);}
 
 /* ── LOCAL GAME: LOCKED ANSWER STATE (neutral blue highlight on picked option) ── */
 .opt.locked{border-color:rgba(255,193,7,0.55) !important;background:rgba(255,193,7,0.12) !important;color:#FFD24A !important;}
@@ -1216,8 +1141,6 @@ html.native-app ::-webkit-scrollbar{display:none;}
 /* Daily reminders' line, which can run to two lines, keeps clear of its switch. */
 .settings-row.sr-remind{gap:16px;}
 .size-btns{display:flex;gap:5px;}
-.size-btn{padding:11px 14px;min-height:44px;border-radius:6px;font-size:12px;font-weight:600;border:1px solid var(--border);background:var(--s2);color:var(--t2);cursor:pointer;transition:all 0.13s;font-family:inherit;-webkit-appearance:none;appearance:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
-.size-btn.on{background:var(--accent-dim);border-color:var(--accent-b);color:var(--accent);}
 /* ── INSTALL CARD (Sprint #34 BB2) ── */
 .install-card-header{display:flex;align-items:flex-start;gap:14px;padding:14px 16px;border-bottom:1px solid var(--border);}
 .install-card-icon{width:40px;height:40px;border-radius:10px;flex-shrink:0;display:block;}
@@ -1611,17 +1534,12 @@ html.is-android .tab-bar{ bottom:56px; }
 .profile-avatar-wrap{position:relative;}
 .profile-avatar{width:72px;height:72px;border-radius:50%;background:var(--accent-dim);border:2px solid var(--accent-b);display:flex;align-items:center;justify-content:center;font-size:32px;cursor:pointer;transition:all 0.2s;}
 .profile-avatar:active{transform:scale(0.93);}
-.profile-avatar-edit{position:absolute;bottom:-2px;right:-2px;width:28px;height:28px;border-radius:50%;background:var(--s2);border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--t1);font-weight:800;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,0.25);transition:transform 0.12s;}
-.profile-avatar-edit:hover{transform:scale(1.05);}
-.profile-avatar-edit:active{transform:scale(0.95);}
 .profile-name{font-size:20px;font-weight:800;letter-spacing:-0.3px;cursor:pointer;}
 .profile-name-input{font-size:18px;font-weight:700;text-align:center;background:transparent;border:none;border-bottom:1.5px solid var(--accent);color:var(--text);font-family:var(--font);outline:none;width:100%;max-width:220px;padding:2px 4px;}
 /* .profile-level-badge uses .pill--neutral tokens with a little extra gap/padding for the emoji+text+XP layout. */
 .profile-level-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(88,204,2,0.10);color:var(--green-ink);padding:5px 12px;border-radius:999px;font-family:var(--font);font-size:12px;font-weight:700;letter-spacing:0.04em;}
 .profile-iq-line{font-size:13px;color:var(--t2);}
 .profile-iq-line strong{font-family:var(--font);font-variant-numeric:tabular-nums;color:var(--accent);}
-.share-profile-btn{width:100%;padding:14px;border-radius:12px;background:transparent;border:1.5px solid var(--accent-b);color:var(--accent);font-family:var(--font);font-size:14px;font-weight:700;cursor:pointer;transition:all 0.15s;margin-bottom:12px;}
-.share-profile-btn:hover{background:var(--accent-dim);}
 /* ── YOUR JOURNEY (league pyramid) ── */
 .journey-section{margin:2px 0 16px;background:var(--s1);border:1px solid var(--border);border-radius:14px;padding:14px 14px 10px;box-shadow:0 2px 10px rgba(0,0,0,0.28);}
 .journey-title{font-size:14px;font-weight:800;color:var(--t1);letter-spacing:-0.2px;margin-bottom:12px;display:flex;align-items:center;gap:8px;}
@@ -1924,9 +1842,6 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 
 /* ── SOCIAL HUB ── */
 .social-intro{font-size:14px;color:var(--t2);line-height:1.7;margin-bottom:18px;}
-.social-card{background:var(--s1);border-radius:16px;padding:18px 16px;display:flex;align-items:flex-start;gap:14px;cursor:pointer;margin-bottom:12px;transition:background 0.18s,transform 0.12s;box-shadow:0 2px 12px rgba(0,0,0,0.35);touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
-.social-card:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(0,0,0,0.4);}
-.social-card:active{transform:scale(0.98);}
 .social-tip{font-size:12px;color:var(--t3);background:var(--s1);border-radius:12px;padding:12px 14px;line-height:1.6;margin-top:4px;box-shadow:0 1px 6px rgba(0,0,0,0.2);}
 
 /* ── ONBOARDING ── */
@@ -2151,8 +2066,6 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
    duplicate selector this far from its twin is how the tray's tinting went
    unnoticed in the first place. Removed rather than reconciled; there is one
    `.feedback` rule now and it is the one at the top of this file. */
-.next-btn{padding:9px 18px;background:var(--s1);border:1.5px solid var(--border2);border-radius:10px;font-family:var(--font);font-size:13px;font-weight:700;color:var(--text);cursor:pointer;white-space:nowrap;transition:all 0.15s;flex-shrink:0;}
-.next-btn:hover{background:var(--s2);border-color:var(--accent);color:var(--accent);}
 /* ⚠️ THIS WAS A SECOND, DIFFERENT PRIMARY BUTTON. Alex, 2026-08-25, with the
    quiz beside Home: *"does the next button in the quiz also look a bit
    outdated? compared to the play buttons on the home screen or invite friends
@@ -2188,11 +2101,6 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 .og-code-hint{font-size:11px;color:var(--t3);margin-top:6px;}
 .og-waiting{display:flex;flex-direction:column;align-items:center;gap:10px;padding:20px 0;}
 .og-waiting-text{font-size:14px;color:var(--t2);font-weight:600;}
-.og-pulse{display:flex;gap:6px;}
-.og-pulse span{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:ogPulse 1.2s ease infinite;}
-.og-pulse span:nth-child(2){animation-delay:0.2s;}
-.og-pulse span:nth-child(3){animation-delay:0.4s;}
-@keyframes ogPulse{0%,100%{opacity:0.3;transform:scale(0.85);}50%{opacity:1;transform:scale(1.1);}}
 
 .og-vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:18px 0 4px;}
 .og-player{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 12px;background:var(--s1);border:1px solid var(--border);border-radius:16px;}
@@ -3335,16 +3243,6 @@ button.todays-seven-secondary:active .t7s-cta{transform:scale(0.95);}
   .fh-tile.ffh-title-f { width: 43px; height: 43px; border-radius: 10px; border: none;
     font-size: 27px; font-weight: 800; letter-spacing: 0; flex: 0 0 auto; }
   .ffh-sub { font-size: 14px; color: #B9C2C0; margin-top: 10px; }
-  .ffh-cta {
-    display: inline-flex; align-items: center; gap: 9px; margin-top: 20px;
-    padding: 13px 30px; border: none; border-radius:999px; cursor: pointer;
-    background: var(--accent); color: var(--grn-ink); font-family: inherit; font-weight: 800; font-size: 15.5px;
-    box-shadow: 0 10px 26px -8px rgba(88,204,2,0.6);
-    -webkit-appearance: none; appearance: none;
-    transition: filter 0.12s, transform 0.12s;
-  }
-  .ffh-cta:hover { filter: brightness(1.06); transform: translateY(-1px); }
-  .ffh-cta:active { transform: translateY(0); }
   .ffh-actions { display: flex; align-items: center; gap: 12px; margin-top: 20px; flex-wrap: wrap; }
   .ffh-solved {
     display: inline-flex; align-items: center; padding: 9px 16px; border-radius: 12px;
