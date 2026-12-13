@@ -249,6 +249,26 @@ One frame: `max-width: 1200px`, padding `clamp(20px, 4vw, 44px)`. The site heade
 
 Flat. Depth is expressed by surface tone, not by shadow: `bg` → `card` → `card-inset`, and a 1px `border` around anything that can be pressed. The only shadows in the system are the search dropdown's (`0 18px 44px rgba(0,0,0,.55)`) and, inside the game, the app's own card shadow tokens. There are no glows behind heroes or buttons, no gradients on bands, no grain.
 
+## Motion
+
+Motion confirms a tap, shows a state change, or marks a reward. How often a player sees it decides how much of it there is: anything seen every question or every tab tap gets near-invisible motion, and the delight is spent on rare moments (the finish, a new best, a level-up). Sources: Impeccable's animate guide and Emil Kowalski's skills (the `emil-*` skills), compared in `~/ball-iq-audit/2026-12-11/aiforui-study/STUDY.md`.
+
+**Curves and durations**
+- One house curve, `cubic-bezier(0.22, 1, 0.36, 1)`, for everything that enters, leaves or responds to a tap. No `ease-in` on interface motion.
+- The overshoot `cubic-bezier(0.34, 1.56, 0.64, 1)` is the celebration curve: once-per-game moments only (result icon, new best, level-up). Never on a press or on per-question feedback.
+- Press feedback 100–160ms. Routine state changes under 300ms. Sheets and modals 220–320ms in, and out faster than in. A once-per-game reveal may run longer.
+
+**Rules**
+- Every pressable scales to 0.97–0.98 on `:active`, with a transform transition at press speed on the house curve. No bounce on a press, and never below 0.95.
+- Never `transition: all`; name the properties (`transform`, `background-color`, `border-color`, `opacity`).
+- Hover motion lives inside `@media (hover: hover)`; a tap on a phone leaves hover stuck on.
+- Entrances start from `scale(0.95)` or more, together with opacity, never from near zero.
+- Choreography never holds back a tap: a button is visible and tappable as soon as the player could want it, the quiz's Next included. Group staggers stay short (the finish groups step 90ms apart, the owner's call of 16 Oct).
+- Anything a player can trigger twice in a second (toasts, toggles, sheets) uses transitions, not keyframes, and every timer is cancelled when the state changes.
+- Animate `transform` and `opacity`; colour changes on press are fine. Movement is timed by the clock, never by frame count.
+- Reduced motion means gentler, not none: keep opacity and colour changes, drop movement and delays.
+- Toasts: one at a time, in one spot. A toast that carries a sentence stays at least 4 seconds and waits while the app is in the background; a one-word "Copied" may go after about 2.
+
 ## Shapes
 
 Miniature tiles (the lead card's 22px board, the legend swatches) use the `tile` radius, 5px — a quarter of their size, the same proportion 8px is on the game's larger tiles.
