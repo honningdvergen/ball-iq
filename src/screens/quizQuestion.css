@@ -169,9 +169,10 @@
 /* The verdict panel: pinned to the bottom, full width, the tile surface with a light tint of the
    verdict (green 10%, red 7%), a hairline along its top and no coloured stripe. The engine gives
    the page bottom room for it (--qq-room, the panel's measured height), so nothing ends behind it.
-   It is never taller than half the screen: a long explanation scrolls inside it. */
+   It is never taller than half the screen: a long explanation scrolls inside it. Half the screen
+   that is there (dvh, motion audit item 40, 13 Dec 2026), with the vh line for an older browser. */
 .quiz-wrap.qq.is-rev{padding-bottom:calc(var(--qq-room, 0px) + 24px);}
-.quiz-wrap.qq .qq-panel{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;flex-direction:column;gap:12px;max-height:50vh;margin:0;padding:14px 20px max(14px, env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,0.08);border-radius:22px 22px 0 0;background:var(--s1);}
+.quiz-wrap.qq .qq-panel{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;flex-direction:column;gap:12px;max-height:50vh;max-height:50dvh;margin:0;padding:14px 20px max(14px, env(safe-area-inset-bottom,0px));border-top:1px solid rgba(255,255,255,0.08);border-radius:22px 22px 0 0;background:var(--s1);}
 .quiz-wrap.qq.is-right .qq-panel{background:linear-gradient(rgba(88,204,2,0.10),rgba(88,204,2,0.10)),var(--s1);}
 .quiz-wrap.qq.is-miss .qq-panel,.quiz-wrap.qq.is-out .qq-panel{background:linear-gradient(rgba(255,71,71,0.07),rgba(255,71,71,0.07)),var(--s1);}
 /* Row one: a 32 round icon (a tint, a coloured glyph), then the word at 20/24, 800. It leaves 40

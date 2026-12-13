@@ -737,7 +737,10 @@ html.native-app ::-webkit-scrollbar{display:none;}
    Android's 48dp three-button nav. On a scrolling container the extra room at the
    end is harmless. The standalone mirror and the ≥1024px reflow both override only
    max-width/margin here, so this base rule reaches native too. */
-.quiz-wrap{padding-top:20px;padding-bottom:calc(16px + max(env(safe-area-inset-bottom,34px),34px));min-height:calc(100vh - 40px);}
+/* dvh after the vh (motion audit item 40, 13 Dec 2026): in Safari in a tab, vh is the tallest
+   viewport (the address bar hidden), so the quiz sized itself to the wrong height as the bar moved.
+   A browser without dvh keeps the vh line. */
+.quiz-wrap{padding-top:20px;padding-bottom:calc(16px + max(env(safe-area-inset-bottom,34px),34px));min-height:calc(100vh - 40px);min-height:calc(100dvh - 40px);}
 /* THE SAME CLEARANCE FOR THE FOOT OF A FINISH SCREEN. Seen in the simulator on
    12 Oct 2026 (iPhone 17): Daily 7's "Back to Home" sat 11pt from the bottom
    of the glass, on top of the home indicator, and the way out of Transfer
