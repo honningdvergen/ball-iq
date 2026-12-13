@@ -714,7 +714,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
           </div>
           <div className={`t10-say${judging ? " is-wait" : said ? ` is-${said.tone}` : ""}`} aria-live="polite">
             {judging
-              ? <span key="wait">{judging.name}<b className="t10-dots" aria-hidden="true"><i /><i /><i /></b></span>
+              ? <span key="wait">{judging.name}</span>
               : said ? <span key={said.n}>{said.text}</span> : null}
           </div>
         </>

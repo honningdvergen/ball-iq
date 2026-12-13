@@ -116,13 +116,11 @@
 .t10-say.is-near { color: var(--gold); }
 .t10-say.is-miss { color: var(--red); }
 .t10-say > span { display: inline-block; animation: t10Rise 260ms ease-out both; }
-/* The held pick: its name and three dots, in plain white, saying nothing yet. */
+/* The held pick: its name, in plain white, saying nothing yet. The board's ripple says "looking".
+   Three blinking dots sat after the name until 13 Dec 2026 (motion batch D): built for the old
+   380 ms beat, they never finished one blink inside the 220 ms one. */
 .t10-say.is-wait { color: var(--t1); }
 .t10-say.is-wait > span { animation: none; }
-.t10-dots { display: inline-flex; gap: 3px; margin-left: 7px; vertical-align: 2px; }
-.t10-dots i { width: 4px; height: 4px; border-radius: 50%; background: currentColor; opacity: 0.25; animation: t10Dot 380ms ease-in-out infinite; }
-.t10-dots i:nth-child(2) { animation-delay: 90ms; }
-.t10-dots i:nth-child(3) { animation-delay: 180ms; }
 
 /* The board: ranks one to five down the left, six to ten down the right, so
    all ten stay on screen above a phone keyboard.
@@ -307,7 +305,6 @@
 
 @keyframes t10Flip { from { transform: perspective(520px) rotateX(-78deg); opacity: 0.25; } to { transform: none; opacity: 1; } }
 @keyframes t10Wait { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
-@keyframes t10Dot { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
 @keyframes t10Shake { 20%, 60% { transform: translateX(-4px); } 40%, 80% { transform: translateX(4px); } }
 @keyframes t10Rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
