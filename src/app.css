@@ -999,9 +999,14 @@ html.native-app ::-webkit-scrollbar{display:none;}
 @keyframes sboxIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
 .sbox-v{font-size:22px;font-weight:800;letter-spacing:-0.5px;}
 .sbox-k{font-family:var(--font);font-size:9px;color:var(--t3);margin-top:3px;letter-spacing:0.8px;}
-/* New best / category breakdown callouts */
-.new-best{animation:bestPop 0.6s cubic-bezier(0.34,1.56,0.64,1) 1.0s both;text-align:center;margin:10px 0 6px;padding:10px 14px;background:linear-gradient(135deg,rgba(255,204,0,0.15),rgba(255,149,0,0.10));border:1px solid rgba(255,204,0,0.35);border-radius:10px;font-size:14px;font-weight:800;color:var(--gold);letter-spacing:0.2px;}
-@keyframes bestPop{from{opacity:0;transform:scale(0.85);}60%{transform:scale(1.04);}to{opacity:1;transform:scale(1);}}
+/* New best / category breakdown callouts.
+   Hot Streak's "new best" starts at 150ms, from 0.9 (motion audit item 33, 13 Dec 2026): it
+   waited a full second, after a quick player had moved on, and grew from 0.85. True or False's
+   perfect line keeps its old wait and start below: that screen's order is item 32, Alex's call. */
+.new-best{animation:bestPop 0.6s cubic-bezier(0.34,1.56,0.64,1) 0.15s both;text-align:center;margin:10px 0 6px;padding:10px 14px;background:linear-gradient(135deg,rgba(255,204,0,0.15),rgba(255,149,0,0.10));border:1px solid rgba(255,204,0,0.35);border-radius:10px;font-size:14px;font-weight:800;color:var(--gold);letter-spacing:0.2px;}
+@keyframes bestPop{from{opacity:0;transform:scale(0.9);}60%{transform:scale(1.04);}to{opacity:1;transform:scale(1);}}
+.tf-rc ~ .new-best{animation-name:bestPopTf;animation-delay:1s;}
+@keyframes bestPopTf{from{opacity:0;transform:scale(0.85);}60%{transform:scale(1.04);}to{opacity:1;transform:scale(1);}}
 .iq-result{text-align:center;padding:26px 0 8px;transition:opacity 0.4s;}
 .iq-revealed .iq-label{animation:sIn 0.5s cubic-bezier(0.22,1,0.36,1);}
 .iq-score-wrap{display:flex;justify-content:center;margin:0 0 4px;}
@@ -3802,7 +3807,9 @@ button.todays-seven-secondary:active .t7s-cta{transform:scale(0.95);}
    count-up (JS, LobbyEnded), and a stepped podium for 3+ rooms. Gold stays
    reserved for the winner, silver/bronze mirror the old row accents. Base
    styles only — nothing here touches the ≥1024 reflow or standalone mirror. */
-@keyframes mpGoPop { 0% { opacity:0; transform:scale(0.4); } 60% { opacity:1; transform:scale(1.12); } 100% { opacity:1; transform:scale(1); } }
+/* The emoji starts from 0.9, not 0.4 (motion audit item 33, 13 Dec 2026): it ballooned up from
+   under half its size. */
+@keyframes mpGoPop { 0% { opacity:0; transform:scale(0.9); } 60% { opacity:1; transform:scale(1.12); } 100% { opacity:1; transform:scale(1); } }
 @keyframes mpGoRise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
 @keyframes mpGoBlock { from { transform:scaleY(0); } to { transform:scaleY(1); } }
 @keyframes mpGoGlow { 0%, 100% { opacity:0.45; } 50% { opacity:0.9; } }
