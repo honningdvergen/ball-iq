@@ -6378,16 +6378,19 @@ function AppInner() {
       // For the first Home view after this finish (homeFresh): the row, and
       // whether the pill was unlit (its stored last day before today), read
       // BEFORE the tick rewrites it. Kept until Home is in front: two finishes
-      // in a row both get their tick, and the pill lights once.
-      try {
-        const day = localDayNow();
-        const rec = JSON.parse(localStorage.getItem("biq_login_streak") || "null");
-        const wasOpen = Number(rec?.streak) > 0 && Number(rec?.lastDay) > 0 && Number(rec?.lastDay) < day;
-        const prev = JSON.parse(localStorage.getItem(HOME_FRESH_KEY) || "null");
-        const keep = prev && prev.day === day && Array.isArray(prev.games) ? prev : { games: [], pill: false };
-        const row = e?.detail?.game || "daily"; // Daily 7's dispatch carries no game; its Home row is "daily"
-        localStorage.setItem(HOME_FRESH_KEY, JSON.stringify({ day, games: [...new Set([...keep.games, row])], pill: !!keep.pill || wasOpen }));
-      } catch { /* full storage: Home simply shows the end state */ }
+      // in a row both get their tick, and the pill lights once. Not when Home
+      // is already in front: the change is on screen, and the pulse shows it.
+      if (!homeInFrontRef.current) {
+        try {
+          const day = localDayNow();
+          const rec = JSON.parse(localStorage.getItem("biq_login_streak") || "null");
+          const wasOpen = Number(rec?.streak) > 0 && Number(rec?.lastDay) > 0 && Number(rec?.lastDay) < day;
+          const prev = JSON.parse(localStorage.getItem(HOME_FRESH_KEY) || "null");
+          const keep = prev && prev.day === day && Array.isArray(prev.games) ? prev : { games: [], pill: false };
+          const row = e?.detail?.game || "daily"; // Daily 7's dispatch carries no game; its Home row is "daily"
+          localStorage.setItem(HOME_FRESH_KEY, JSON.stringify({ day, games: [...new Set([...keep.games, row])], pill: !!keep.pill || wasOpen }));
+        } catch { /* full storage: Home simply shows the end state */ }
+      }
       tickLoginStreak({ onPanel: true });
       // The daily_complete chord + heavy haptic used to be Daily 7's private
       // reward (it fires them in handleComplete, whose dispatch above carries
