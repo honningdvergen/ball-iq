@@ -619,8 +619,11 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.cta:focus-visible,.play
 .play-card.soon-tile .play-card-desc{font-size:11px;-webkit-line-clamp:1;}
 
 /* ── CLASSIC DIFFICULTY SHEET ── */
-.diff-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.55);z-index:410;display:flex;align-items:flex-end;animation:fadeIn 0.18s ease;}
-.diff-sheet{width:100%;background:var(--s1);border-radius:20px 20px 0 0;padding:22px 20px calc(24px + env(safe-area-inset-bottom,34px));animation:slideUp 0.25s cubic-bezier(0.22,1,0.36,1);}
+/* ONE OPEN SPEED, ONE CLOSE SPEED (motion audit item 34, 13 Dec 2026): every bottom sheet rises
+   in 280ms over a scrim that fades in 200ms; a sheet that animates its close (.sheet-tx,
+   .modal-overlay.is-tx, the league sheet's swipe) goes in 200ms. They ranged from 220 to 320ms. */
+.diff-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.55);z-index:410;display:flex;align-items:flex-end;animation:fadeIn 0.2s ease;}
+.diff-sheet{width:100%;background:var(--s1);border-radius:20px 20px 0 0;padding:22px 20px calc(24px + env(safe-area-inset-bottom,34px));animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1);}
 .diff-sheet-title{font-size:17px;font-weight:800;color:var(--t1);text-align:center;margin-bottom:6px;letter-spacing:-0.3px;}
 .diff-sheet-sub{font-size:13px;color:var(--t3);text-align:center;margin-bottom:18px;}
 .diff-options{display:flex;flex-direction:column;gap:10px;}
@@ -1728,7 +1731,7 @@ button.friends-lb-row:hover{background:var(--s3);}
 .crop-btn.secondary:active:not(:disabled){transform:scale(0.98);}
 
 .emoji-picker-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.5);z-index:400;display:flex;align-items:flex-end;}
-.emoji-picker-sheet{width:100%;background:var(--s1);border-radius:20px 20px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,34px));animation:slideUp 0.25s cubic-bezier(0.22,1,0.36,1);}
+.emoji-picker-sheet{width:100%;background:var(--s1);border-radius:20px 20px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,34px));animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1);}
 .emoji-picker-title{font-size:14px;font-weight:700;margin-bottom:14px;text-align:center;color:var(--t2);}
 /* Responsive grid: as many 44px+ columns as the sheet width allows. iPhone
    SE (~280px sheet content) gets 5 columns; standard phones 6-7; large phones
@@ -2007,7 +2010,7 @@ body:has(.offline-banner) main::after{content:"";display:block;height:64px;}
 /* A bottom SHEET, not a centred box (2026-09-06) — the same surface the
    share-name and (former) notification sheets used, so a confirm reads as
    part of the app rather than a browser alert. */
-.modal-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:flex;align-items:flex-end;justify-content:center;z-index:200;padding:0;animation:fadeIn 0.15s ease;}
+.modal-overlay{position:fixed;top:0;right:0;bottom:0;left:0;inset:0;background:rgba(0,0,0,0.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:flex;align-items:flex-end;justify-content:center;z-index:200;padding:0;animation:fadeIn 0.2s ease;}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
 /* The toast and the notice pill rise 8px as they fade in, and sink 6px as they fade out
    (motion audit item 16, 12 Dec 2026). The individual translate property, so it composes with

@@ -654,6 +654,14 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // "true or false: 3 of 10", and only those. The golden was proven to re-serialise byte for byte
 // first. The rule, exact: '<div class="rc">' becomes '<div class="tf-rc">' (once in each). The old
 // golden rewritten by it equals the new render byte for byte; every other entry is byte-identical.
+// INTENDED CHANGE, 13 Dec 2026 (motion audit item 34, batch C: one open speed for every bottom
+// sheet, 280ms). Settings' three confirm sheets rose in 0.3s. Four entries moved, "settings: reset
+// stats sheet", "settings: sign out sheet", "settings: delete sheet" and "settings: deleting", and
+// only those. The golden was proven to re-serialise byte for byte first, and the new render was
+// dumped with a temporary copy of this test. The rule, exact: 'animation:slideUp 0.3s
+// cubic-bezier(0.22,1,0.36,1)' becomes 'animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1)' (once
+// in each). The old golden rewritten by it equals the new render byte for byte; the other 92 are
+// byte-identical. Script: ball-iq-audit/2026-12-11/motion-audit/after-C/how/golden34.py.
 const GOLDEN =JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

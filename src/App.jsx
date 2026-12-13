@@ -8190,7 +8190,7 @@ function AppInner() {
         {/* Rate prompt */}
         {nameSheet.drawn && (
           <div className={nameSheet.cls} aria-hidden={nameSheet.hidden} style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:998,display:"flex",alignItems:"flex-end"}} onClick={cancelShareName}>
-            <div ref={shareNameRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("sn.aria")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(40px + env(safe-area-inset-bottom, 34px))",textAlign:"center",animation:"slideUp 0.3s cubic-bezier(0.22,1,0.36,1)"}} onClick={e => e.stopPropagation()}>
+            <div ref={shareNameRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("sn.aria")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(40px + env(safe-area-inset-bottom, 34px))",textAlign:"center",animation:"slideUp 0.28s cubic-bezier(0.22,1,0.36,1)"}} onClick={e => e.stopPropagation()}>
               <div style={{marginBottom:12}}><span className="mark-well is-grn" aria-hidden="true"><Share size={22} strokeWidth={2.2} /></span></div>
               <div style={{fontSize:20,fontWeight:800,marginBottom:8,color:"var(--t1)"}}>{t("sn.title")}</div>
               <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.6,marginBottom:20}}>
@@ -8267,7 +8267,7 @@ function AppInner() {
         )}
         {howToPlay && (
           <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:998,display:"flex",alignItems:"flex-end",animation:"fadeIn 0.2s ease"}} onClick={() => setHowToPlay(null)}>
-            <div ref={howToPlayRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={howToPlaySheet(howToPlay, t)?.title || t("game.howTo")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"24px 20px calc(40px + env(safe-area-inset-bottom, 34px))",animation:"slideUp 0.3s cubic-bezier(0.22,1,0.36,1)"}} onClick={e => e.stopPropagation()}>
+            <div ref={howToPlayRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={howToPlaySheet(howToPlay, t)?.title || t("game.howTo")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"24px 20px calc(40px + env(safe-area-inset-bottom, 34px))",animation:"slideUp 0.28s cubic-bezier(0.22,1,0.36,1)"}} onClick={e => e.stopPropagation()}>
               <div style={{fontSize:18,fontWeight:800,marginBottom:16,color:"var(--t1)"}}>{howToPlaySheet(howToPlay, t)?.title}</div>
               {howToPlaySheet(howToPlay, t)?.steps.map((step, i) => (
                 <div key={i} style={{display:"flex",gap:12,alignItems:"flex-start",marginBottom:12}}>
@@ -8291,7 +8291,7 @@ function AppInner() {
               role="dialog"
               aria-modal="true"
               aria-label={t("lr.aria")}
-              style={{width:"100%",maxWidth:480,maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderTop:"1px solid var(--border)",borderRadius:"22px 22px 0 0",padding:"22px 22px 28px",animation:"slideUp 0.3s cubic-bezier(0.22,1,0.36,1)"}}
+              style={{width:"100%",maxWidth:480,maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderTop:"1px solid var(--border)",borderRadius:"22px 22px 0 0",padding:"22px 22px 28px",animation:"slideUp 0.28s cubic-bezier(0.22,1,0.36,1)"}}
               onClick={(e) => e.stopPropagation()}
             >
               <div style={{fontSize:18,fontWeight:800,color:"var(--text)",marginBottom:8}}>{t("lr.title")}</div>
@@ -8326,7 +8326,7 @@ function AppInner() {
               role="dialog"
               aria-modal="true"
               aria-label={t("ch.aria")}
-              style={{width:"100%",maxWidth:480,maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderTop:"1px solid var(--border)",borderRadius:"22px 22px 0 0",padding:"22px 22px calc(28px + env(safe-area-inset-bottom, 0px))",textAlign:"center",animation:"slideUp 0.3s cubic-bezier(0.22,1,0.36,1)"}}
+              style={{width:"100%",maxWidth:480,maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderTop:"1px solid var(--border)",borderRadius:"22px 22px 0 0",padding:"22px 22px calc(28px + env(safe-area-inset-bottom, 0px))",textAlign:"center",animation:"slideUp 0.28s cubic-bezier(0.22,1,0.36,1)"}}
               onClick={(e) => e.stopPropagation()}
             >
               <div aria-hidden="true" style={{width:56,height:56,borderRadius:16,margin:"0 auto 12px",display:"flex",alignItems:"center",justifyContent:"center",background:"rgba(88,204,2,0.14)",border:"1px solid rgba(88,204,2,0.30)"}}>
@@ -8391,7 +8391,7 @@ function AppInner() {
               role="dialog"
               aria-modal="true"
               aria-label={t("ch.resultAria")}
-              style={{width:"100%",maxWidth:480,maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderTop:"1px solid var(--border)",borderRadius:"22px 22px 0 0",padding:"22px 22px calc(28px + env(safe-area-inset-bottom, 0px))",textAlign:"center",animation:"slideUp 0.3s cubic-bezier(0.22,1,0.36,1)"}}
+              style={{width:"100%",maxWidth:480,maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderTop:"1px solid var(--border)",borderRadius:"22px 22px 0 0",padding:"22px 22px calc(28px + env(safe-area-inset-bottom, 0px))",textAlign:"center",animation:"slideUp 0.28s cubic-bezier(0.22,1,0.36,1)"}}
               onClick={(e) => e.stopPropagation()}
             >
               <div style={{fontSize:44,marginBottom:8}} aria-hidden="true">

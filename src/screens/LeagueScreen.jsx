@@ -1041,9 +1041,10 @@ function Sheet({ label, onClose, full = false, calm = false, variant = "", still
       if (!dragging) return;
       if (dy <= Math.min(120, el.offsetHeight / 3)) { rest(); return; }
       dragging = false;
-      el.style.transition = "transform .18s ease-out";
+      // The app's one close speed for a sheet, 200ms on the house curve (motion audit item 34).
+      el.style.transition = "transform .2s cubic-bezier(0.22,1,0.36,1)";
       el.style.transform = "translateY(105%)";
-      timer = setTimeout(() => onCloseRef.current?.(), 170);
+      timer = setTimeout(() => onCloseRef.current?.(), 190);
     };
     el.addEventListener("touchstart", start, { passive: true });
     el.addEventListener("touchmove", move, { passive: true });
