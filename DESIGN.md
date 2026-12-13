@@ -259,7 +259,7 @@ Motion confirms a tap, shows a state change, or marks a reward. How often a play
 - Press feedback 100–160ms. Routine state changes under 300ms. Sheets and modals 220–320ms in, and out faster than in. A once-per-game reveal may run longer.
 
 **Rules**
-- Every pressable scales to 0.97–0.98 on `:active`, with a transform transition at press speed on the house curve. No bounce on a press, and never below 0.95.
+- Every pressable scales to 0.95–0.98 on `:active` (0.95 for small targets such as the tab bar and the Play pill, 0.97–0.98 for wide ones), with a transform transition at press speed on the house curve. No bounce on a press, and never below 0.95.
 - Never `transition: all`; name the properties (`transform`, `background-color`, `border-color`, `opacity`).
 - Hover motion lives inside `@media (hover: hover)`; a tap on a phone leaves hover stuck on.
 - Entrances start from `scale(0.95)` or more, together with opacity, never from near zero.
@@ -267,7 +267,7 @@ Motion confirms a tap, shows a state change, or marks a reward. How often a play
 - Anything a player can trigger twice in a second (toasts, toggles, sheets) uses transitions, not keyframes, and every timer is cancelled when the state changes.
 - Animate `transform` and `opacity`; colour changes on press are fine. Movement is timed by the clock, never by frame count.
 - Reduced motion means gentler, not none: keep opacity and colour changes, drop movement and delays.
-- Toasts: one at a time, in one spot. A toast that carries a sentence stays at least 4 seconds and waits while the app is in the background; a one-word "Copied" may go after about 2.
+- Toasts: one at a time, in one spot. They stay for their length (`toastMs` in `src/lib/toastQueue.js`: 2.8s for a few words, up to 6s for a long sentence), wait while the app is in the background, and go on a tap. An in-place "Copied" may go after about 2s.
 
 ## Shapes
 
