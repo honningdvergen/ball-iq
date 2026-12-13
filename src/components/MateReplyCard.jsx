@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Swords, X } from "lucide-react";
 import "./mateReply.css";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
@@ -34,6 +34,8 @@ export default function MateReplyCard({ onStartLeague }) {
   const t = useT();
   const [queue, setQueue] = useState([]);
   const [settled, setSettled] = useState("");
+  const cardRef = useRef(null);
+  const closing = useRef(false);
   useEffect(() => {
     let alive = true;
     const load = () => fetchNewReplies().then((l) => { if (alive) setQueue(l); }).catch(() => {});
@@ -57,7 +59,33 @@ export default function MateReplyCard({ onStartLeague }) {
 
   const name = reply.name || t("gc.aMate");
   const r = compareScores(reply.game, reply.mine, reply.theirs);
-  const putAway = () => { markReplySeen(reply); setQueue((q) => q.filter((x) => replyKey(x) !== shownKey)); };
+  const drop = () => { closing.current = false; setQueue((q) => q.filter((x) => replyKey(x) !== shownKey)); };
+  // PUT AWAY, HOME CLOSES THE GAP (motion audit item 27, 13 Dec 2026). The card
+  // went in one frame and everything under it jumped up about 130px. When it is
+  // the last reply, its height, padding, border and margin now close together
+  // with a fade (240ms, the house ease-out) and it is removed at the end. A
+  // reply waiting behind it takes its place at once, as before. Reduce Motion:
+  // gone at once.
+  const putAway = () => {
+    if (closing.current) return;
+    markReplySeen(reply);
+    const el = cardRef.current;
+    let calm = false;
+    try { calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { /* old WebView */ }
+    if (queue.length > 1 || calm || !el || typeof el.animate !== "function") { drop(); return; }
+    closing.current = true;
+    try {
+      const cs = getComputedStyle(el);
+      el.style.overflow = "hidden";
+      el.style.pointerEvents = "none";
+      const a = el.animate([
+        { height: `${el.offsetHeight}px`, paddingTop: cs.paddingTop, paddingBottom: cs.paddingBottom, borderTopWidth: cs.borderTopWidth, borderBottomWidth: cs.borderBottomWidth, marginBottom: cs.marginBottom, opacity: 1 },
+        { height: "0px", paddingTop: "0px", paddingBottom: "0px", borderTopWidth: "0px", borderBottomWidth: "0px", marginBottom: "0px", opacity: 0 },
+      ], { duration: 240, easing: "cubic-bezier(0.22,1,0.36,1)", fill: "forwards" });
+      a.onfinish = drop;
+      a.oncancel = drop;
+    } catch { drop(); }
+  };
   const league = () => {
     loopEvent("mate-reply-league", { game: reply.game });
     putAway();
@@ -78,7 +106,8 @@ export default function MateReplyCard({ onStartLeague }) {
   const enter = !entered.has(shownKey) && settled !== shownKey;
   const landed = (e) => { if (e.target !== e.currentTarget) return; entered.add(shownKey); setSettled(shownKey); };
   return (
-    <section className={`mr-card${r > 0 ? " is-win" : ""}${enter ? " is-in" : ""}`} onAnimationEnd={landed} aria-label={t("mr.played", { name, what: WHAT[reply.game] })}>
+    // key: a reply that arrives behind a closing card gets a fresh element, never the collapsed one.
+    <section key={shownKey} ref={cardRef} className={`mr-card${r > 0 ? " is-win" : ""}${enter ? " is-in" : ""}`} onAnimationEnd={landed} aria-label={t("mr.played", { name, what: WHAT[reply.game] })}>
       <div className="mr-top">
         <span className="mr-kicker"><Swords size={14} strokeWidth={2.4} aria-hidden="true" /> {t("mr.played", { name, what: WHAT[reply.game] })}</span>
         <button type="button" className="mr-x" onClick={putAway} aria-label={t("mr.close")}><X size={16} strokeWidth={2.4} aria-hidden="true" /></button>
