@@ -205,7 +205,7 @@ export function OnboardingScreen({ onDone }) {
   // slot from the first frame would have kept it still, but it moved Skip off
   // centre before the answer (115px at 393), so instead Skip is drawn where it
   // stood and slides to its new place (centre to centre), 240ms on the house
-  // curve, starting with the button 100ms after the tap. Under Reduce Motion it
+  // curve, starting at the tap so it is mostly clear before the button arrives 100ms later (a 100ms wait let its new label sit under the fading-in button). Under Reduce Motion it
   // simply moves.
   useLayoutEffect(() => {
     const from = skipFrom.current;
@@ -219,7 +219,7 @@ export function OnboardingScreen({ onDone }) {
       const dy = (from.top + from.height / 2) - (to.top + to.height / 2);
       if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return;
       el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: "none" }],
-        { duration: 240, delay: 100, easing: "cubic-bezier(0.22, 1, 0.36, 1)", fill: "backwards" });
+        { duration: 240, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
     } catch { /* an older WebView: Skip simply moves */ }
   }, [answered]);
 
