@@ -34,7 +34,7 @@ import { noBreakScores } from './lib/noBreakScore.js';
 import { APP_NAME, LEVELS, getLevelInfo, computeBadges, getXPForResult } from './lib/scoring.js';
 import { newHotStreakRun, hotStreakAnswer, hotStreakFinish } from './lib/hotStreakRun.js';
 import { createToastQueue, toastMs } from './lib/toastQueue.js';
-import { HELD_KEY, holdToast, dropHeld, holdFinishCelebrations, nextHeld, heldToastFor, celebratedPatch } from './lib/heldToasts.js';
+import { HELD_KEY, holdToast, holdLevelUp, dropHeld, holdFinishCelebrations, nextHeld, heldToastFor, celebratedPatch } from './lib/heldToasts.js';
 import { levelName } from './i18n/names.js';
 import { dateToYMD, keyForDate, dayIndexForDate, msToNextLocalMidnight, formatCountdown } from './lib/date.js';
 import { bumpUsage } from './lib/usageCounters.js';
@@ -4047,12 +4047,11 @@ function AppInner() {
     } catch {}
     return 0;
   });
-  const [levelUpOverlay, setLevelUpOverlay] = useState(null);
-  const levelUpTimerRef = useRef(null);
   // A promotion earned on a DAILY finish: { game, name, Icon }. It is shown as
-  // one quiet line inside that game's DailyDone panel, never as the overlay
-  // above (return research, 16 Oct 2026: the overlay covered the result the
-  // player had just earned). Cleared when the player is back on Home.
+  // one quiet line inside that game's DailyDone panel, never as an overlay
+  // (return research, 16 Oct 2026: the overlay covered the result the player
+  // had just earned). Cleared when the player is back on Home. A promotion in
+  // any other mode waits for Home as a held toast (awardXp, 13 Dec 2026).
   const [dailyPromotion, setDailyPromotion] = useState(null);
   const [howToPlay, setHowToPlay] = useState(null);
   // ⚠️ A STORED STREAK IS NOT AUTOMATICALLY A LIVE ONE — run it through
@@ -4147,19 +4146,17 @@ function AppInner() {
   screenRef.current = screen;
   const ratingAskAllowed = useCallback(() => !RATING_ASK_BLOCKED.has(screenRef.current), []);
   // The second half of "is this a lull?" (16 Nov 2026): never over another
-  // sheet, never over the level-up overlay. A league sheet, the head-to-head
+  // sheet. (It also waited out the level-up overlay until 13 Dec 2026, when
+  // that overlay became a toast held for Home.) A league sheet, the head-to-head
   // result, a report or a join gate may have opened in the 3.5 s the ask
   // waits, and Apple's card on top of one of ours is two modals at once (the
   // collision the notification sheet once lost). Returns the reason to log,
   // or null. Nothing is spent on a held ask: the cooldown is stamped only
   // when the request goes out, so the next good moment gets it.
-  const levelUpRef = useRef(null);
-  levelUpRef.current = levelUpOverlay;
-  const ratingAskHeld = useCallback(() => (anyModalOpen() ? "sheet-open" : levelUpRef.current ? "level-up" : null), []);
-  // Single cleanup on unmount: clear any in-flight toast/overlay timers so
+  const ratingAskHeld = useCallback(() => (anyModalOpen() ? "sheet-open" : null), []);
+  // Single cleanup on unmount: clear any in-flight celebration timers so
   // tabbing away mid-toast doesn't leave dangling setState callbacks.
   useEffect(() => () => {
-    if (levelUpTimerRef.current) clearTimeout(levelUpTimerRef.current);
     celebrationTimeoutsRef.current.forEach(clearTimeout);
     celebrationTimeoutsRef.current = [];
   }, []);
@@ -4270,7 +4267,7 @@ function AppInner() {
   useEffect(() => {
     if (!homeInFront) return undefined;
     const timer = setTimeout(() => {
-      // Left Home in the meantime, or a sheet or the level-up is over it: kept for the next visit.
+      // Left Home in the meantime, or a sheet is over it: kept for the next visit.
       if (!homeInFrontRef.current || ratingAskHeld()) return;
       let saved = {};
       try { saved = JSON.parse(localStorage.getItem("biq_stats") || "{}") || {}; } catch { /* unreadable: nothing is celebrated yet */ }
@@ -4279,7 +4276,8 @@ function AppInner() {
       const shown = heldToastFor(item);
       dropHeld(item.id);
       if (!shown) return;
-      showToast(tl(shown.key, { ...shown.vars, app: APP_NAME }), shown.duration);
+      const vars = item.kind === "level" ? { ...shown.vars, name: levelName(shown.vars.name) } : shown.vars;
+      showToast(tl(shown.key, { ...vars, app: APP_NAME }), shown.duration);
       if (shown.big) { haptic("heavy"); playSound("streak"); }
       if (shown.confetti) setMilestoneConfetti(true);
       setStats(p => {
@@ -6271,8 +6269,10 @@ function AppInner() {
 
   // opts.daily: the daily's key ('footle' | 'daily7' | 'trail' | 'top10' |
   // 'mystery'). A promotion on a daily finish becomes a quiet line inside that
-  // finish (dailyPromotion -> DailyDone `promoted`), never the overlay. Every
-  // other mode keeps the full-screen celebration.
+  // finish (dailyPromotion -> DailyDone `promoted`). In every other mode it is
+  // held for Home (lib/heldToasts.js) and said there as one quiet toast.
+  // NOTHING IS LAID OVER A FINISH (13 Dec 2026, motion batch D): a full-screen
+  // overlay with confetti covered the result 1.6 s after it appeared.
   const awardXp = useCallback((earned, opts) => {
     if (!earned || earned <= 0) return;
     const dailyKey = opts?.daily || null;
@@ -6284,23 +6284,15 @@ function AppInner() {
       const leveledUp = newInfo.level.name !== oldInfo.level.name;
       // XP toast intentionally not fired here — every result screen
       // already shows a static "+N XP earned" footer, so the floating
-      // toast was duplicating the same indicator. Level-ups outside the
-      // dailies still get the full-screen levelUpOverlay below.
+      // toast was duplicating the same indicator.
       if (leveledUp && dailyKey) {
         // Out of the updater (a state set inside another state's updater is
         // render-phase work). No haptic, no sound, no confetti: the result is
         // the moment, the promotion is a footnote to it.
         setTimeout(() => setDailyPromotion({ game: dailyKey, name: newInfo.level.name, Icon: newInfo.level.Icon }), 0);
       } else if (leveledUp) {
-        if (levelUpTimerRef.current) clearTimeout(levelUpTimerRef.current);
-        levelUpTimerRef.current = setTimeout(() => {
-          setLevelUpOverlay({ name: newInfo.level.name, Icon: newInfo.level.Icon }); haptic("levelup"); playSound("levelup");
-          levelUpTimerRef.current = setTimeout(() => setLevelUpOverlay(null), TIMINGS.STREAK_TOAST);
-        // 1600, not 400 (2026-10-07): at 400 the overlay covered the result
-        // while its score was still counting up (200ms delay + 900ms), so the
-        // player never saw the number land. The score finishes first, then the
-        // level-up takes the screen.
-        }, 1600);
+        // Out of the updater, as above. Shown on the next Home visit.
+        setTimeout(() => { if (holdLevelUp(newInfo.level.name)) setHeldTick(n => n + 1); }, 0);
       }
       return newXp;
     });
@@ -6804,13 +6796,8 @@ function AppInner() {
     if (willAskNativeReview) {
       // The Daily 7 is counted on its own, apart from the quiz results.
       const trigger = mode === "daily" ? "daily" : "results";
-      const askAfterResults = (waited) => {
+      const askAfterResults = () => {
         if (!ratingAskAllowed()) { loopEvent("rate-prompt-skipped", { reason: "screen-changed", engine: "native", trigger }); return; }
-        // The level-up overlay is up from 1.6 s to 5.1 s after a result that
-        // crosses a level (awardXp), which is exactly when this fires, and a
-        // level-up round is among the best moments there are. Wait it out
-        // once instead of losing the ask.
-        if (!waited && ratingAskHeld() === "level-up") { celebrationTimeoutsRef.current.push(setTimeout(() => askAfterResults(true), 2400)); return; }
         const held = ratingAskHeld(); if (held) { loopEvent("rate-prompt-skipped", { reason: held, engine: "native", trigger }); return; }
         // ⚠️ ASK THE POLICY BEFORE CLAIMING WE SHOWED ANYTHING. maybeRequestReview
         // returns false in silence on a bad moment / cooldown / lifetime cap, so
@@ -6821,7 +6808,7 @@ function AppInner() {
         loopEvent("rate-prompt-shown", { engine: "native", trigger });
         maybeRequestReview();
       };
-      celebrationTimeoutsRef.current.push(setTimeout(() => askAfterResults(false), 3500));
+      celebrationTimeoutsRef.current.push(setTimeout(askAfterResults, 3500));
     }
 
     // 🏅 PERSONAL BEST celebration — only for standard quiz modes (not daily).
@@ -6893,9 +6880,11 @@ function AppInner() {
       const notifWillClaim = IS_NATIVE && mode === "daily"
         && localStorage.getItem('biq_notif_enabled') !== '1'
         && parseInt(localStorage.getItem('biq_notif_asks_v2') || '0', 10) < 2;
-      // Level-up guard (fresh-code audit): the full-screen level-up overlay
-      // owns +400..+3900ms; the auth sheet at +2000ms would cover it. Skip
-      // and leave the once-flag unset so the nudge takes the next peak.
+      // Level-up guard (fresh-code audit): a finish that crosses a level
+      // skips the nudge and leaves the once-flag unset, so the nudge takes the
+      // next peak. Written for the full-screen level-up overlay; since 13 Dec
+      // 2026 the level-up is a toast held for Home, which an open sheet on
+      // Home would hold back to the next visit, so the guard stays.
       // (Note: in the normal path the flag is set at SCHEDULE time, 2s
       // before the sheet is actually displayed.)
       const nudgeEarned = getXPForResult(res.score, res.total, mode);
@@ -8453,20 +8442,6 @@ function AppInner() {
             completion (or first 3-day streak) before spending the one-shot iOS
             permission prompt. "Yes" routes through the same enable path as the
             Settings toggle. */}
-        {levelUpOverlay && (
-          <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(11,12,16,0.97)",zIndex:999,display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",animation:"fadeIn 0.3s ease"}}>
-            <Confetti />
-            <div style={{textAlign:"center",padding:"0 32px"}}>
-              <div style={{marginBottom:16,animation:"iconPop 0.6s cubic-bezier(0.34,1.56,0.64,1)",display:"flex",justifyContent:"center"}}>
-                {levelUpOverlay.Icon && <levelUpOverlay.Icon size={80} strokeWidth={1.6} color="var(--gold)" />}
-              </div>
-              <div style={{fontSize:14,color:"var(--gold)",fontWeight:700,letterSpacing:0.3,marginBottom:8}}>{t("lu.promoted")}</div>
-              <div style={{fontSize:32,fontWeight:800,color:"#fff",letterSpacing:"-0.5px",marginBottom:12}}>{levelName(levelUpOverlay.name)}</div>
-              <div style={{fontSize:14,color:"rgba(255,255,255,0.6)"}}>{t("lu.keep")}</div>
-            </div>
-            <button onClick={() => setLevelUpOverlay(null)} style={{marginTop:40,minHeight:44,padding:"12px 32px",background:"var(--accent)",color:"var(--grn-ink)",border:"none",borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)",fontSize:15,fontWeight:700,fontFamily:"inherit",cursor:"pointer"}}>{t("lu.go")}</button>
-          </div>
-        )}
         {streakToast && <div className={`streak-toast${tabBarShown ? " over-tabs" : ""}${streakLeaving ? " is-leaving" : ""}`} role="status" aria-live="polite" onClick={dismissToast}><Flame size={15} strokeWidth={2.6} aria-hidden="true" /><span>{rich(t("ts.dayStreak"), { s: <strong>{t("ts.dayStreakB", { n: streakToast })}</strong> })}</span></div>}
 
         {/* ── PLAY WITH FRIENDS SHEET ── */}

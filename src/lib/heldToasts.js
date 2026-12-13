@@ -1,7 +1,9 @@
 // No toast over a finish screen (3 Dec 2026, HQ). The one-shot moments a
 // finish can cross (a games-played milestone, a login-streak milestone, and the
 // streak's shield and reset notes, which the daily finish's tick used to show
-// over its panel) are HELD here and shown one per visit on Home.
+// over its panel) are HELD here and shown one per visit on Home. A level-up
+// outside the dailies joined them on 13 Dec 2026 (motion batch D): it used to
+// lay a full-screen overlay over the result 1.6 s after it appeared.
 //
 // A milestone counts as celebrated only once it has actually shown on Home
 // (App.jsx sets lastGamesMilestone / streakNCelebrated then), so closing the app
@@ -35,6 +37,18 @@ export function holdToast(item, store = ls()) {
 
 export function dropHeld(id, store = ls()) {
   write(readHeld(store).filter((x) => x.id !== id), store);
+}
+
+// A level reached outside the dailies (the dailies say it on their own panel).
+// Only the newest level waits: one reached later replaces one not yet shown.
+// The level's own name is kept (LEVELS, lib/scoring.js), never its words.
+export function holdLevelUp(name, store = ls()) {
+  if (!name) return false;
+  const id = `level:${name}`;
+  const list = readHeld(store);
+  if (list.some((x) => x.id === id)) return false;
+  write(list.filter((x) => x.kind !== 'level'), store);
+  return holdToast({ id, kind: 'level', name }, store);
 }
 
 export const gamesMilestone = (n) => n === 10 || n === 50 || n === 100 || (n > 10 && n % 25 === 0);
@@ -78,6 +92,9 @@ export function heldToastFor(item) {
   }
   if (item.kind === 'shield') return { key: 'ts.shield', vars: { n }, big: true };
   if (item.kind === 'reset') return { key: 'ts.reset', vars: { n, best: item.best }, duration: 4200 };
+  // Quiet, as on a daily's panel: no haptic, no sound, no confetti. `name` is the
+  // level's own name; App puts it into words (levelName) as the toast shows.
+  if (item.kind === 'level') return { key: 'dd.promoted', vars: { name: item.name } };
   return null;
 }
 

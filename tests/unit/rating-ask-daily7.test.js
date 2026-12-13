@@ -5,6 +5,9 @@
 //   - guests were excluded so the save-your-progress sheet could own the
 //     moment, but that sheet was removed on 6 Sep and the exclusion stayed.
 // And one rule for every ask: never over another sheet or the level-up overlay.
+// 13 Dec 2026 (motion batch D, item 30): there is no level-up overlay any more.
+// A level-up outside the dailies is a toast held for Home, so nothing waits it
+// out and the ask is held for an open sheet only.
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -37,16 +40,14 @@ describe('the Daily 7 asks for a rating', () => {
     expect(HOOK_N).not.toMatch(/setNotifPromptOpen\(true\)/);
     expect(APP).not.toMatch(/setNotifPromptOpen\(true\)/);
   });
-  it('a level-up overlay delays the results ask once instead of swallowing it', () => {
-    const from = APP.indexOf('const askAfterResults = (waited) => {');
+  it('the results ask goes once at 3.5 s; there is no level-up overlay to wait out', () => {
+    const from = APP.indexOf('const askAfterResults = () => {');
     expect(from).toBeGreaterThan(-1);
     const body = APP.slice(from, from + 1900);
-    expect(body).toContain('if (!waited && ratingAskHeld() === "level-up") { celebrationTimeoutsRef.current.push(setTimeout(() => askAfterResults(true), 2400)); return; }');
-    expect(body).toContain('celebrationTimeoutsRef.current.push(setTimeout(() => askAfterResults(false), 3500));');
-    // 3.5 s + 2.4 s is past the overlay's end (1.6 s + STREAK_TOAST).
-    const toast = Number((APP.match(/STREAK_TOAST:\s*(\d+)/) || [])[1]);
-    expect(toast).toBeGreaterThan(0);
-    expect(3500 + 2400).toBeGreaterThan(1600 + toast);
+    expect(body).toContain('celebrationTimeoutsRef.current.push(setTimeout(askAfterResults, 3500));');
+    expect(body).not.toContain('"level-up"');
+    expect(APP).not.toContain('levelUpOverlay');
+    expect(APP).not.toContain('levelUpTimerRef');
   });
   it('a web prompt held back by an open sheet does not spend the session\'s one ask', () => {
     expect((APP.match(/if \(held\) \{ setRatePromptShown\(false\); loopEvent\("rate-prompt-skipped", \{ reason: held, engine: "web"/g) || []).length).toBe(2);
@@ -65,9 +66,9 @@ describe('no rating ask lands on top of another sheet', () => {
   it('the hook says whether any sheet is open', () => {
     expect(HOOK).toMatch(/export function anyModalOpen\(\) \{\s*return modalStack\.length > 0\s*\}/);
   });
-  it('held for an open sheet or the level-up overlay, and says which', () => {
-    expect(APP).toContain('const ratingAskHeld = useCallback(() => (anyModalOpen() ? "sheet-open" : levelUpRef.current ? "level-up" : null), []);');
-    expect(APP).toContain('levelUpRef.current = levelUpOverlay;');
+  it('held for an open sheet, and says so', () => {
+    expect(APP).toContain('const ratingAskHeld = useCallback(() => (anyModalOpen() ? "sheet-open" : null), []);');
+    expect(APP).not.toContain('levelUpRef');
   });
   it('every ask checks it after the screen gate and before it claims to have shown anything', () => {
     const shown = [...APP.matchAll(/loopEvent\("rate-prompt-shown"/g)].map((m) => m.index);

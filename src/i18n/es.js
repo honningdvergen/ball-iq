@@ -2097,9 +2097,6 @@ export default {
   'ch.challengedYou': '{name} te ha retado',
   'ch.gotOne': 'Tienes un reto del Daily 7',
   'ch.open': 'Abrir',
-  'lu.promoted': 'Asciendes a',
-  'lu.keep': 'Sigue jugando para llegar al siguiente nivel',
-  'lu.go': '¡Vamos!',
   'fp.who': '¿Quién se apunta?',
   'fp.onlineSub': 'En directo, con hasta 7 colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'fp.localSub': 'Pasaos el móvil, en la misma sala',

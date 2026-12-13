@@ -2132,10 +2132,6 @@ export default registerEnglish({
   'ch.challengedYou': '{name} challenged you',
   'ch.gotOne': 'You\'ve got a Daily 7 challenge',
   'ch.open': 'Open',
-  // The level-up overlay (App.jsx); the level's name is lvl.<index>.
-  'lu.promoted': 'Promoted to',
-  'lu.keep': 'Keep playing to reach the next level',
-  'lu.go': 'Let’s go',
   // The multiplayer picker sheet (App.jsx); its title is tab.online.
   'fp.who': 'Who\'s joining?',
   'fp.onlineSub': 'Real-time with up to 7 mates',

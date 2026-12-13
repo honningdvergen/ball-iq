@@ -6,6 +6,9 @@
 // its panel), are held in lib/heldToasts.js and shown on the next visit to Home.
 // One counts as celebrated only once it has shown there.
 //
+// 13 Dec 2026 (motion batch D, item 30): a level-up outside the dailies is held
+// the same way, instead of a full-screen overlay over the result at 1.6 s.
+//
 // These play it through: a finish holds, Home shows it once, then never again,
 // and a reload in between loses nothing. The Home visit below is App.jsx's drain
 // step by step (pinned against the source at the end).
@@ -13,7 +16,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
-  HELD_KEY, holdToast, readHeld, holdFinishCelebrations, nextHeld, heldToastFor, dropHeld, celebratedPatch,
+  HELD_KEY, holdToast, holdLevelUp, readHeld, holdFinishCelebrations, nextHeld, heldToastFor, dropHeld, celebratedPatch,
 } from '../../src/lib/heldToasts.js';
 import en from '../../src/i18n/en.js';
 import es from '../../src/i18n/es.js';
@@ -106,11 +109,26 @@ describe('held toasts', () => {
     expect(celebratedPatch({ kind: 'shield', n: 12 })).toBe(null);
   });
 
+  it('a level-up outside the dailies: held with the level\'s own name, quiet, and only the newest waits', () => {
+    const store = mem();
+    expect(holdLevelUp('Non-League', store)).toBe(true);
+    expect(holdLevelUp('Non-League', store)).toBe(false);
+    holdToast({ id: 'games:10', kind: 'games', n: 10 }, store);
+    expect(holdLevelUp('Championship', store)).toBe(true);
+    // The older level is gone; the milestone held in between keeps its place.
+    expect(readHeld(store).map((x) => x.id)).toEqual(['games:10', 'level:Championship']);
+    expect(heldToastFor({ kind: 'level', name: 'Championship' })).toEqual({ key: 'dd.promoted', vars: { name: 'Championship' } });
+    expect(celebratedPatch({ kind: 'level', name: 'Championship' })).toBe(null);
+    expect(homeVisit(store)).toBe('ts.games10');
+    expect(homeVisit(store)).toBe('dd.promoted');
+    expect(homeVisit(store)).toBe(null);
+  });
+
   it('every key a held toast can show exists in English and Spanish', () => {
     const items = [
       { kind: 'games', n: 10 }, { kind: 'games', n: 50 }, { kind: 'games', n: 100 }, { kind: 'games', n: 75 },
       { kind: 'streak', n: 3 }, { kind: 'streak', n: 7 }, { kind: 'streak', n: 30 }, { kind: 'streak', n: 100 },
-      { kind: 'shield', n: 4 }, { kind: 'reset', n: 1, best: 4 },
+      { kind: 'shield', n: 4 }, { kind: 'reset', n: 1, best: 4 }, { kind: 'level', name: 'Non-League' },
     ];
     for (const it of items) {
       const { key } = heldToastFor(it);
@@ -151,6 +169,13 @@ describe('App.jsx lays no toast over a finish', () => {
       expect(i, step).toBeGreaterThan(last);
       last = i;
     }
+  });
+
+  it('a level-up outside the dailies is held, never laid over the result; the toast says the level in words', () => {
+    expect(APP).toContain('setTimeout(() => { if (holdLevelUp(newInfo.level.name)) setHeldTick(n => n + 1); }, 0);');
+    expect(APP).not.toContain('levelUpOverlay');
+    expect(APP).toContain('const vars = item.kind === "level" ? { ...shown.vars, name: levelName(shown.vars.name) } : shown.vars;');
+    expect(en['lu.promoted']).toBeUndefined();
   });
 
   it('a reset, a deleted account and a sign-out clear the queue', () => {
