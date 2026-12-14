@@ -467,8 +467,9 @@ async function main() {
   for (let c = 0; c < nChunks && ran < MAX_CHUNKS; c++) {
     const nnn = String(c + 1).padStart(3, '0');
     const final = path.join(OUT, `candidates-${nnn}.json`);
-    if (fs.existsSync(final) && !REDO.has(nnn)) continue;
     const partial = path.join(OUT, `.partial-${nnn}.json`);
+    // a half-done file always resumes, even over an older finished one (a redo cut short)
+    if (fs.existsSync(final) && !REDO.has(nnn) && !fs.existsSync(partial)) continue;
     const players = order.slice(c * CHUNK, (c + 1) * CHUNK);
     await ensureWikidata(players);
     WD.clear();
