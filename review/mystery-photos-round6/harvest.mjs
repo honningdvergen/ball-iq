@@ -145,6 +145,46 @@ function leadingName(title) {
   return run.length >= 2 && run.length <= 4 ? run.join(' ') : null;
 }
 
+// several people in the frame, read from the words: "from left ...", or the player's name joined to another
+// full name ("X and Y Z", "Y Z & X", "X vs Y Z"; in the title also "X, Y Z")
+const GROUP_MARKERS = [' von links ', ' v l ', ' from left ', ' left to right ', ' l r ', ' de gauche a droite ', ' da sinistra ', ' de izquierda a derecha ', ' van links naar rechts '];
+const JOIN = String.raw`(?:and|&|und|et|y|e|with|mit|con|avec|vs\.?|v\.?|gegen|against|contre|contra)`;
+const PERSON = String.raw`\p{Lu}[\p{Ll}'’-]+(?: \p{Lu}[\p{Ll}'’-]+){1,2}`;
+// clubs, nations and club-like words are not people
+const CLUBBY = new Set('fc sc ac cf sl sk fk afc cd sv vfb vfl tsv bsc ssc us as rc ud sd ca cr se ec ik if bk ff united city town rovers athletic athletico atletico albion forest county wanderers rangers celtic hotspur villa palace rp republic national team nationalmannschaft selection seleccion women men u21 u19 u17 olympic stadium arena park cup league'.split(' '));
+let PLACES = null;
+function notAPerson(phrase) {
+  const t = tokens(phrase);
+  if (t.some((w) => CLUBBY.has(w))) return true;
+  if (!PLACES) {
+    PLACES = new Set();
+    for (const c of readJson('src/data/mysteryCareers.json').c) PLACES.add(tokens(c).join(' '));
+    for (const p of readJson('src/data/mysteryPool.json')) { PLACES.add(tokens(p.nat).join(' ')); PLACES.add(tokens(p.club).join(' ')); PLACES.add(tokens(p.country).join(' ')); }
+  }
+  const j = t.join(' ');
+  return [...PLACES].some((x) => x && (x === j || x.includes(' ' + j) || x.startsWith(j + ' ')));
+}
+function fold(s) { return String(s).replace(/[øØæÆœŒßłŁđĐðþıİ]/g, (c) => FOLD[c]).normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+function severalPeople(title, desc, forms) {
+  const hay = norm(title + ' ' + desc);
+  for (const m of GROUP_MARKERS) if (hay.includes(m)) return 'several people (' + m.trim() + ')';
+  const names = forms.map((f) => f.trim()).filter((f) => f.includes(' '));
+  for (const [text, joinRe] of [[fold(title), `(?:${JOIN}|,)`], [fold(desc), JOIN]]) {
+    const plain = text.replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ');
+    for (const n of names) {
+      // the name forms are folded to lower case: match each letter in either case
+      const esc = n.split(' ').map((w) => [...w].map((ch) => (/[a-z]/.test(ch) ? `[${ch}${ch.toUpperCase()}]` : ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).join('')).join('[\\s_-]+');
+      const fwd = new RegExp(`(?<![\\p{L}])${esc}\\s*${joinRe}\\s+(${PERSON})`, 'u');
+      const back = new RegExp(`(${PERSON})\\s*${joinRe}\\s+${esc}(?![\\p{L}])`, 'u');
+      for (const re of [fwd, back]) {
+        const m = plain.match(re);
+        if (m && !names.some((x) => norm(m[1]).includes(' ' + x + ' ') || norm(x).includes(norm(m[1]))) && !notAPerson(m[1])) return `several people (with ${m[1]})`;
+      }
+    }
+  }
+  return null;
+}
+
 // every other pool player's whole name (2+ words), to drop files that name someone else too
 let OTHER = null;
 function otherPlayer(hay, forms) {
@@ -231,6 +271,8 @@ function judge(player, forms, file) {
   const inTitle = forms.some((f) => nt.includes(f));
   const inDesc = forms.some((f) => norm(desc).includes(f));
   if (!inTitle && !inDesc) return { why: 'does not name the player as a whole name' };
+  const several = severalPeople(title, desc, forms);
+  if (several) return { why: several };
   const other = otherPlayer(hay, forms);
   if (other) return { why: `also names another player (${other})` };
   if (!inTitle) {
@@ -406,7 +448,7 @@ async function main() {
   log(`stopped: ${ran} file(s) this run, ${requests} requests, ${lagSeconds}s waited for server lag`);
 }
 
-export { judge, nameForms, categoryFiles, fileInfo, wikidata, buildOrder };
+export { severalPeople, judge, nameForms, categoryFiles, fileInfo, wikidata, buildOrder };
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) main().catch((e) => {
   log(e instanceof Stop403 ? `STOPPED on 403: ${e.message}` : `ERROR: ${e.stack || e.message}`);
   process.exit(1);

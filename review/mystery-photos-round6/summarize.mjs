@@ -18,7 +18,7 @@ for (const r of rows) {
   s.done++; s.cands += r.candidates.length;
   if (r.candidates.length) s.withC++; else s.none++;
   for (const d of r.dropped) {
-    const k = d.why.replace(/\(.*\)/, '(…)').replace(/\d{4}/g, 'YYYY').replace(/\d+x\d+/, 'WxH');
+    const k = (d.why.startsWith('licence') || d.why.startsWith('several') ? d.why.replace(/several people \(with .*\)/, 'several people (with another name)') : d.why.replace(/\(.*\)/, '(…)')).replace(/\d{4}/g, 'YYYY').replace(/\d+x\d+/, 'WxH');
     why.set(k, (why.get(k) || 0) + 1);
   }
   if (!r.candidates.length) {
@@ -40,7 +40,7 @@ Records only: nothing was downloaded and no face was looked at. The Mac still ha
 ## Who is in the list
 
 - \`src/data/mysteryPool.json\` (fame order), minus every id in \`src/data/mysteryPhotoLean.json\`, minus the reserved set, minus the Mac's round.
-- **The Mac's 1,500** are the ids in `skip-mac-round5.txt` (the full list, sent by the HQ session because the brief's copy was cut short after 26 ids). It is not simply the first 1,500 players without a photo by fame: 951 of its ids differ from that.
+- **The Mac's 1,500** are the ids in \`skip-mac-round5.txt\` (the full list, sent by the HQ session because the brief's copy was cut short after 26 ids). It is not simply the first 1,500 players without a photo by fame: 951 of its ids differ from that.
 - Groups, from \`src/data/mysteryCareers.json\` spells \`[club, start, end]\`:
 ${Object.values(G).map((g) => `  - ${g}`).join('\n')}
   - Players born before 1985 whose record still shows an open spell (usually a missing end date) go to b if any spell ended 2015 or later, otherwise c.
@@ -63,10 +63,14 @@ Players with no candidate, why: ${[...noneWhy.entries()].sort((a, b) => b[1] - a
 |---|---:|
 ${top.map(([k, n]) => `| ${k} | ${n} |`).join('\n')}
 
+## Licence note for the owner
+
+Files under Commons' own **"Attribution" licence** (free, attribution only) are dropped, because the brief allows only CC0, PD, CC BY and CC BY-SA. They are the most common licence drop (${[...why.entries()].filter(([k]) => k.includes('Attribution')).reduce((s, [, n]) => s + n, 0)} files so far). If that licence is acceptable, those files can be let back in from \`dropped\`, where each one is listed.
+
 ## Rules applied (\`harvest.mjs\`)
 
 1. Files come only from the Q-id's own Wikidata P18 and the files directly in its own P373 Commons category (\`cmtype=file\`, no subcategories; at most 1,000 files a category, noted when cut). No search by name.
-2. Identity from records: the file title or its description must contain the player's whole name (the pool name, or a Wikidata label or alias of two or more words, either word order for two-word names, after folding accents). A family name alone does not count; a one-word name counts only for one-word pool names (mononyms). A file whose title holds the family name but not the whole name is dropped (relatives and namesakes). A file dated, or with a year in its title, before the player was 15 is dropped. Faces were never used.
+2. Identity from records: the file title or its description must contain the player's whole name (the pool name, or a Wikidata label or alias of two or more words, either word order for two-word names, after folding accents). A family name alone does not count; a one-word name counts only for one-word pool names (mononyms). A file whose title holds the family name but not the whole name is dropped (relatives and namesakes). A file whose title or description also names another pool player, or joins the player's name to another full name ("X and Y Z", "X vs Y Z", in the title also "X, Y Z"), or says "from left" / "von links", is dropped as possibly several people. A file dated, or with a year in its title, before the player was 15 is dropped. Faces were never used. (File 001 was harvested before the several-people check; \`refilter.mjs\` applied it afterwards from the stored title and the first 300 characters of the description.)
 3. Licences: CC0, public domain, CC BY, CC BY-SA only (from \`extmetadata\` License / LicenseShortName; NC, ND, GFDL-only, non-free dropped). The author and licence are stored with every candidate; a file with no author in its record is dropped. Logos, signatures, statues and artworks, graves, cards and stamps, team photos, collages and AI images are dropped by words in the title or description and by Commons categories.
 4. The original is at least 600 px on its short side; only JPEG, PNG, WebP or TIFF.
 5. One request at a time, at least 2 s apart, sent as POST, batched (50 entities or titles a call), \`maxlag=5\` waited out, 429 and Retry-After honoured, stop on 403. User-Agent \`player-photo-research/1.0\`.
