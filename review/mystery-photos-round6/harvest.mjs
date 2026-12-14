@@ -17,6 +17,8 @@ const CHUNK = 500;
 const MAC_ROUND = 1500;          // the Mac's round: the ids in skip-mac-round5.txt
 const MIN_SHORT = 600;
 const CAT_FILE_CAP = 1000;
+const UNNAMED_CAP = 8;
+const REDO = new Set((process.env.REDO || '').split(',').filter(Boolean));   // e.g. REDO=001,002 redoes finished files
 const MIN_GAP_MS = Number(process.env.MIN_GAP_MS || 2000);
 const MAX_CHUNKS = Number(process.env.MAX_CHUNKS || 1e9);
 const COMMIT = process.env.COMMIT === '1';
@@ -419,6 +421,15 @@ async function harvestBlock(players, done, savePartial) {
       }
     }
     sortCandidates(res.candidates);
+    // at most UNNAMED_CAP files that don't name him (owner, 14 Dec 2026): they are mostly group and wide
+    // shots, and each one costs the Mac a download and a face check
+    let unnamed = 0;
+    res.candidates = res.candidates.filter((c) => {
+      if (c.namesPlayer) return true;
+      if (++unnamed <= UNNAMED_CAP) return true;
+      res.dropped.push({ file: c.file, why: `over the cap of ${UNNAMED_CAP} unnamed files` });
+      return false;
+    });
     if (!res.notes.length) delete res.notes;
     done.set(p.id, res);
     savePartial();
@@ -456,7 +467,7 @@ async function main() {
   for (let c = 0; c < nChunks && ran < MAX_CHUNKS; c++) {
     const nnn = String(c + 1).padStart(3, '0');
     const final = path.join(OUT, `candidates-${nnn}.json`);
-    if (fs.existsSync(final)) continue;
+    if (fs.existsSync(final) && !REDO.has(nnn)) continue;
     const partial = path.join(OUT, `.partial-${nnn}.json`);
     const players = order.slice(c * CHUNK, (c + 1) * CHUNK);
     await ensureWikidata(players);
