@@ -54,6 +54,19 @@ export default async function handler(req) {
     country: req.headers.get('x-vercel-ip-country') || null,
   };
   console.log(JSON.stringify({ t: 'loop-hit', ...hit }));
+  // PHONES WITHOUT THE APP GO TO THEIR STORE (Alex, 14 Dec 2026: "A link that
+  // gets you directly into the App Store or play store if you do not have the
+  // app or directly into the daily mode that is shared [if] the person getting
+  // the link ... already [has] the app"). With the app installed the phone never
+  // asks this page: /c/* is a universal link (public/.well-known) and an Android
+  // App Link (AndroidManifest), and the app opens the shared daily itself. So a
+  // person on an iPhone, iPad or Android phone who lands HERE has no app, or is
+  // in a chat app's own browser that does not hand links over; both go to the
+  // store via /get (right storefront, Play referrer, Apple campaign, one
+  // get-click row with src share-<game>). Computers keep the puzzle in the
+  // browser. Crawlers keep the card: they read the <head> and follow nothing.
+  const phone = !hit.bot && /iPhone|iPad|iPod|Android/i.test(req.headers.get('user-agent') || '');
+  const storeUrl = (game) => `${origin}/get?src=share-${game}`;
   // ⚠️ THE GATE THIS SHIPPED WITHOUT (2026-09-07, found by the instrument
   // register). Every OTHER writer in the repo passes a synthetic-traffic
   // check; this one wrote a prod row from every local run and every e2e that
@@ -122,6 +135,7 @@ export default async function handler(req) {
     // to the app as gr, so the mate's device can report its result back.
     const rid = (url.searchParams.get('r') || '').trim();
     const gUrl = `${origin}/play?game=${game}&gc=${encodeURIComponent(token)}${/^[A-Z2-7]{12}$/.test(rid) ? `&gr=${rid}` : ''}`;
+    const gGo = phone ? storeUrl(game) : gUrl;
     const gHtml = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -140,15 +154,15 @@ export default async function handler(req) {
 <meta name="twitter:title" content="${esc(gTitle)}">
 <meta name="twitter:description" content="${esc(gDesc)}">
 <meta name="twitter:image" content="${esc(gImage)}">
-<meta http-equiv="refresh" content="0; url=${esc(gUrl)}">
+<meta http-equiv="refresh" content="0; url=${esc(gGo)}">
 <style>body{margin:0;background:#0B0C10;color:#fff;font-family:-apple-system,system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center}a{color:#58CC02}</style>
 </head>
 <body>
-<p>Opening <a href="${esc(gUrl)}">Ball IQ</a>…</p>
-<script>location.replace(${JSON.stringify(gUrl)});</script>
+<p>Opening <a href="${esc(gGo)}">Ball IQ</a>…</p>
+<script>location.replace(${JSON.stringify(gGo)});</script>
 </body>
 </html>`;
-    return new Response(gHtml, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=0, s-maxage=300' } });
+    return new Response(gHtml, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'private, no-store' } });
   }
 
   // SCORE.YYYYMMDD[.Name] — score 0-7, name optional (URI-encoded by the
@@ -195,6 +209,8 @@ export default async function handler(req) {
     ? `${origin}/play?c=${m[1]}.${m[2]}${name ? '.' + encodeURIComponent(name).replace(/\./g, '%2E') : ''}${fQ}`
     : `${origin}/play`;
 
+  const go = phone ? storeUrl('daily7') : appUrl;
+
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -215,19 +231,21 @@ export default async function handler(req) {
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${esc(ogImage)}">
-<meta http-equiv="refresh" content="0; url=${esc(appUrl)}">
+<meta http-equiv="refresh" content="0; url=${esc(go)}">
 <style>body{margin:0;background:#0B0C10;color:#fff;font-family:-apple-system,system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center}a{color:#58CC02}</style>
 </head>
 <body>
-<p>Opening <a href="${esc(appUrl)}">Ball IQ</a>…</p>
-<script>location.replace(${JSON.stringify(appUrl)});</script>
+<p>Opening <a href="${esc(go)}">Ball IQ</a>…</p>
+<script>location.replace(${JSON.stringify(go)});</script>
 </body>
 </html>`;
 
   return new Response(html, {
     headers: {
       'content-type': 'text/html; charset=utf-8',
-      'cache-control': 'public, max-age=0, s-maxage=300',
+      // private, no-store (14 Dec 2026): a phone gets the store and a computer
+      // the puzzle, so a shared edge copy would send one to the other's place.
+      'cache-control': 'private, no-store',
     },
   });
 }
