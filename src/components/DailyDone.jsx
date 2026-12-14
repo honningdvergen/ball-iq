@@ -72,6 +72,8 @@ import "./dailyDone.css";
 //   card        what the result card says (components/ResultCard.jsx); with `picture`, the
 //               game's own picture for the card; with `render(action)` (layout "one" only), a
 //               card the host draws itself, handed the one Share button to put inside it
+//   fresh       a finish made now, not a Review or a reopen (the host knows): on the sweep row of
+//               layout "one", the dash it just earned fills in once (motion batch E, item 23)
 //   layout      "one": the finish as ONE object (24 Nov 2026, Footle first, the Daily 7 the same
 //               day). The card carries the picture and the Share button; under it sit one caption
 //               line and the other dailies as one filled list. Needs `card`. Every other host
@@ -236,11 +238,13 @@ export function cardWords(today, card, t, isArchive = false) {
 // 7 lit the SECOND dash and "1 of 4 done" read as "step 2 of 4". Now N done
 // lights the first N, all in one colour: the order means nothing but the count.
 // A puzzle just lost is the newest dash, so it is the last lit one, in grey.
-const dayDashes = (total, doneN, lostHere) => Array.from({ length: total }, (_, i) => (
-  <i key={i} className={i < doneN ? (lostHere && i === doneN - 1 ? "is-lost" : "is-done") : ""} />
+// `fill`: the dash this finish just earned fills in, once (the last bar fills; motion batch E,
+// item 23; Alex, 14 Dec 2026). Only on a fresh finish that completes the day (dailyDone.css is-new).
+const dayDashes = (total, doneN, lostHere, fill = false) => Array.from({ length: total }, (_, i) => (
+  <i key={i} className={i < doneN ? `${lostHere && i === doneN - 1 ? "is-lost" : "is-done"}${fill && i === doneN - 1 ? " is-new" : ""}` : ""} />
 ));
 
-export function DailyDone({ game, edition, won, bucket, isArchive = false, streak, onShare, challengeGrid = "", shareDetail = "", remind, nextUp = [], day = null, save, stitch = null, GetAppCTA = null, track, bucketMax = null, promoted = null, card = null, layout = null, xpTotal = null }) {
+export function DailyDone({ game, edition, won, bucket, isArchive = false, streak, onShare, challengeGrid = "", shareDetail = "", remind, nextUp = [], day = null, save, stitch = null, GetAppCTA = null, track, bucketMax = null, promoted = null, card = null, layout = null, xpTotal = null, fresh = false }) {
   const t = useT();
   const [now, setNow] = useState(() => new Date());
   const [dist, setDist] = useState(null);
@@ -684,7 +688,7 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
                   <span className="dd-li-h">{t("dd.sweep")}</span>
                 </span>
                 <span className="dd-day-bar" role="img" aria-label={t("dd.dayAria", { n: doneN, total: keys.length })}>
-                  {dayDashes(keys.length, doneN, lostHere)}
+                  {dayDashes(keys.length, doneN, lostHere, fresh)}
                 </span>
               </div>
             </div>

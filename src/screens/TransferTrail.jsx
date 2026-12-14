@@ -717,6 +717,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
         <div style={{ marginTop: 6 }}>
           <DailyDone
             game="trail"
+            fresh={!finishedBefore(savedAtMount.current.status)}
             card={trailCard}
             layout="one"
             xpTotal={dailyDone?.xpTotal}

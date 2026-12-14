@@ -157,6 +157,8 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   const [lastId, setLastId] = useState(null);
   const [won, setWon] = useState(() => !!saved?.won);
   const [wonNow, setWonNow] = useState(false);
+  // Finished (solved or given up) before this visit: a look back, not a finish made now.
+  const [doneAtMount] = useState(() => !!(saved?.won || saved?.gaveUp));
   // Confetti is for the player's first ever Mystery Player solve (motion batch E, item 10,
   // 14 Dec 2026): a solve saved on any other day makes this one an ordinary win.
   const [mysteryWonBefore] = useState(() => wonBefore(/^biq_mystery_\d{4}-\d{2}-\d{2}$/, `biq_mystery_${dateToYMD(date)}`, (sv) => !!sv?.won));
@@ -528,7 +530,7 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
           save line, Back to Home. A give-up reads "Revealed after N guesses". */}
       {done && answer && (
         <div className="mq-fin-wrap">
-          <DailyDone game="mystery" edition={mysteryNumber(date)} won={won} bucket={won ? n : 0} isArchive={isArchive}
+          <DailyDone game="mystery" fresh={!doneAtMount} edition={mysteryNumber(date)} won={won} bucket={won ? n : 0} isArchive={isArchive}
             layout="one" card={finishCard} streak={finishStreak} onShare={() => shareResult(won)}
             remind={dailyDone?.remind} nextUp={dailyDone?.nextUp || []} day={dailyDone?.day} save={dailyDone?.save} GetAppCTA={GetAppCTA} track={dailyDone?.track} promoted={dailyDone?.promoted} xpTotal={dailyDone?.xpTotal} />
           <ResultFoot onHome={onExit} pill />

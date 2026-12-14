@@ -334,4 +334,4 @@ html.biq-cb .wd-ct.is-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-
    the board grows into the card, FootballWordle sets data-landing on the screen
    and the panel's groups hold their first frame; they run, 100ms and 90ms steps
    as ever, from the moment the card has landed. */
-.wd-screen[data-landing] .dd-g{animation-play-state:paused;}
+.wd-screen[data-landing] .dd-g,.wd-screen[data-landing] .dd-day-bar i.is-new{animation-play-state:paused;}

@@ -786,6 +786,7 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
         <div className="t10-result">
           <DailyDone
             game="top10"
+            fresh={!reopened.current}
             card={top10Card}
             layout="one"
             xpTotal={dailyDone?.xpTotal}

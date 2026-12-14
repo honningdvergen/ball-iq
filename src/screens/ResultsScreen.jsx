@@ -341,7 +341,7 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
           carries Share (it was a solid green button under the card), and under
           it sit one caption line and the other dailies as one list. */}
       {cardFinish && (
-        <DailyDone game="daily7" edition={result.dailyEdition ?? dayIndexForDate(new Date())} isArchive={!!result.dailyArchive} won bucket={result.score}
+        <DailyDone game="daily7" fresh edition={result.dailyEdition ?? dayIndexForDate(new Date())} isArchive={!!result.dailyArchive} won bucket={result.score}
           streak={dailyDone.streak} onShare={onShare} remind={dailyDone.remind} nextUp={dailyDone.nextUp} day={dailyDone.day}
           save={dailyDone.save} track={dailyDone.track} promoted={dailyDone.promoted} card={dailyCard} layout="one" xpTotal={dailyDone.xpTotal} />
       )}
@@ -469,7 +469,7 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
           </div>
           {isDaily && dailyDone && (
             <div style={{margin:"18px 0"}}>
-              <DailyDone game="daily7" edition={result.dailyEdition ?? dayIndexForDate(new Date())} isArchive={!!result.dailyArchive} won bucket={result.score}
+              <DailyDone game="daily7" fresh edition={result.dailyEdition ?? dayIndexForDate(new Date())} isArchive={!!result.dailyArchive} won bucket={result.score}
                 streak={dailyDone.streak} onShare={onShare} remind={dailyDone.remind} nextUp={dailyDone.nextUp} day={dailyDone.day}
                 save={dailyDone.save} track={dailyDone.track} promoted={dailyDone.promoted} />
             </div>

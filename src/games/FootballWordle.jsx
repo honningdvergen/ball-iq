@@ -960,6 +960,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
         <div>
           <DailyDone
             game="footle"
+            fresh={!wasFinishedAtMount.current}
             edition={getFootleNumber(date)}
             won={state.status === "won"}
             bucket={state.status === "won" ? state.guesses.length : 0}
