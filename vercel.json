@@ -47,11 +47,6 @@
       "permanent": false
     },
     {
-      "source": "/igs",
-      "destination": "/?utm_source=instagram&utm_medium=story",
-      "permanent": false
-    },
-    {
       "source": "/tt",
       "destination": "/?utm_source=tiktok",
       "permanent": false
