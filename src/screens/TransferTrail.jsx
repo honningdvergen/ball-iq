@@ -68,6 +68,7 @@ import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { trailDetail } from "../lib/shareDetail.js";
 import BackArrow from "../components/BackArrow.jsx";
 import { trailEventOn } from "../lib/trailEvents.js";
+import { wonBefore, CARD_LANDS_MS } from "../lib/celebrate.js";
 
 function loadDay(ymd) {
   try {
@@ -120,6 +121,10 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
   // has written to it: what tells a finish made now from one made earlier.
   const savedAtMount = useRef(null);
   if (savedAtMount.current === null) savedAtMount.current = (daily ? loadDay(ymd) : stitch.load?.()) || {};
+  // Confetti is for the player's first ever Trail win (motion batch E, item 10, 14 Dec 2026):
+  // a daily Trail won on any other day makes this one an ordinary win.
+  const trailWonBefore = useRef(null);
+  if (trailWonBefore.current === null) trailWonBefore.current = wonBefore(/^biq_trail_\d{4}-\d{2}-\d{2}$/, daily ? `biq_trail_${ymd}` : "", (sv) => sv?.status === "won");
   const [attempts, setAttempts] = useState(() => savedAtMount.current.attempts || []);
   const [entry, setEntry] = useState("");
   const [shake, setShake] = useState(false);
@@ -444,8 +449,9 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
   return (
     <div className="screen" style={{ display: "flex", flexDirection: "column", minHeight: "100%", paddingBottom: kbInset ? 20 + kbInset : "var(--foot-clear, 20px)", maxWidth: 640, marginLeft: "auto", marginRight: "auto", width: "100%" }}>
       {/* Only for a solve made now. It used to fall again on every review of a
-          solved Trail. */}
-      {won && !finishedBefore(savedAtMount.current.status) && Confetti ? <Confetti /> : null}
+          solved Trail. And only for the first Trail ever won, from the moment
+          the card lands (motion batch E, item 10, 14 Dec 2026). */}
+      {won && !finishedBefore(savedAtMount.current.status) && Confetti && !trailWonBefore.current ? <Confetti delay={CARD_LANDS_MS} /> : null}
 
       {/* embedded: on the static page the H1 above already names the game,
           so the title row is one masthead line, like Footle's: the number and

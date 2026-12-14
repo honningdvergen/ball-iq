@@ -108,7 +108,8 @@ export function TrueFalseResults({ result, onRetry, onHome, onShare }) {
   const xpEarned = score * 8;
   return (
     <div className="screen foot-clear" style={{paddingTop:8, position:"relative"}}>
-      {pct >= 80 && <Confetti />}
+      {/* A perfect run only (motion batch E, item 10, 14 Dec 2026): it fell at 80% or more. */}
+      {isPerfect && <Confetti />}
       <ResultsCloseBtn onClose={onHome} />
       <div style={{textAlign:"center",padding:"8px 0 4px"}}>
         <span style={{fontSize:10,fontFamily:"'Inter',sans-serif",color:"var(--accent)",letterSpacing:2}}>{t("tf.label")}</span>

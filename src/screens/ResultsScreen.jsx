@@ -7,6 +7,7 @@ import { useEffect } from "react";
 import { ArrowLeftRight, RotateCcw, Share, Star, Trophy } from "lucide-react";
 import { haptic } from "../lib/feedback.js";
 import { Confetti } from "../components/Confetti.jsx";
+import { CARD_LANDS_MS } from "../lib/celebrate.js";
 import { DailyDone, DEFAULT_ICON } from "../components/DailyDone.jsx";
 import { ResultCard } from "../components/ResultCard.jsx";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
@@ -109,7 +110,12 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
 
 
   const xpEarned = getXPForResult(result.score, result.total, mode);
-  const showConfetti = isSurvival ? result.score >= 10 : pct >= 80;
+  // CONFETTI ONLY FOR RARE WINS (motion batch E, item 10; Alex, 14 Dec 2026). It fell at 80%
+  // or more, so a 6/7 Daily 7 and any quiz at 80% threw it. Now: a perfect Daily 7 (isPerfect
+  // needs ten questions, so the Daily 7 has its own check), a perfect ten, and a Survival run
+  // of 10 or more, starting as the card lands (lib/celebrate.js).
+  const perfectDaily = isDaily && result.total > 0 && result.score === result.total;
+  const showConfetti = perfectDaily || isPerfect || (isSurvival && result.score >= 10);
 
   // Daily 7 is one-shot: "Play Again" would just re-call startMode('daily')
   // and toast "Already done today" — a dead primary button. Point the CTA at
@@ -289,7 +295,7 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
 
   return (
     <div className="screen foot-clear" style={{paddingTop:8, position:"relative"}}>
-      {(isPerfect || showConfetti) && <Confetti />}
+      {showConfetti && <Confetti delay={CARD_LANDS_MS} />}
       <div className="rd-mobile">
       {/* THE DAILY 7'S FINISH HAS FOOTLE'S HEADER (round two, 24 Nov 2026): the
           back arrow, the game named once with its day, one line under it, and

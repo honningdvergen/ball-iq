@@ -21,6 +21,7 @@ import {
 import { Lightbulb, CircleHelp } from 'lucide-react';
 import { getWordleDateKey } from '../lib/wordleStatus.js';
 import { safeSetItem } from '../safeStorage.js';
+import { wonBefore } from '../lib/celebrate.js';
 import { APP_NAME } from '../lib/scoring.js';
 import GameTitle from "../components/GameTitle.jsx";
 import { getFootleXP } from '../lib/footleXp.js';
@@ -218,6 +219,10 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
   // mounted. Distinguishes a fresh solve (fire confetti once) from re-opening
   // a solved puzzle later in the day (no confetti on every revisit).
   const wasFinishedAtMount = useRef(state.status !== "playing");
+  // Confetti is for the player's first ever Footle win (motion batch E, item 10, 14 Dec 2026):
+  // a win saved on any other day's board means this one is an ordinary win.
+  const footleWonBefore = useRef(null);
+  if (footleWonBefore.current === null) footleWonBefore.current = wonBefore(/^biq_wordle_\d{4}-\d{2}-\d{2}$/, storageKey, (sv) => sv?.status === "won");
   // The game's end is the "natural pause" the deferred consent bar waits for on
   // Footle arrivals (index.html sets __biqConsentDefer = 'game' for /footle).
   // Without this the bar would wait until the player left the screen; with a
@@ -332,23 +337,28 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
   const morphFromRef = useRef(null);
   const morphRafRef = useRef(0);
   const holdRef = useRef(0);
+  // The card has landed: the morph ended, or there was none (motion batch E, item 10: where
+  // confetti stays, it starts here, not with the board; audit C3).
+  const [cardLanded, setCardLanded] = useState(false);
   useEffect(() => () => { cancelAnimationFrame(morphRafRef.current); clearTimeout(holdRef.current); }, []);
   useLayoutEffect(() => {
     const from = morphFromRef.current;
     morphFromRef.current = null;
-    if (!over || !from) return;
+    if (!over) return;
+    const landed = () => setCardLanded(true);
+    if (!from) { landed(); return; }
     const card = screenRef.current && screenRef.current.querySelector("section.rc.is-footle");
     const grid = card && card.querySelector(".wd-cg");
-    if (!card || !grid || typeof card.animate !== "function") return;
+    if (!card || !grid || typeof card.animate !== "function") { landed(); return; }
     const screen = screenRef.current;
-    let release = () => {};
+    let release = landed;
     try {
       card.style.animation = "none";
       const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       // Reduced motion: the card is simply there in the commit that removes the
       // board. A fade from 0 left WebKit a frame or two with neither the rows
       // nor the card while the animation was pending (motion review, 4 Dec).
-      if (reduce) return;
+      if (reduce) { landed(); return; }
       // THE PANEL WAITS FOR THE CARD (motion audit item 22, 13 Dec 2026). The
       // finish panel's groups (dailyDone.css .dd-g, 100ms plus 90ms steps) ran
       // from this commit, but the card lands only when the morph below ends,
@@ -358,7 +368,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
       // so their whole timeline, gaps and all, starts there. Every way out of
       // the morph lets them go, and so does a timer, so they can never stay hidden.
       screen.dataset.landing = "1";
-      release = () => { clearTimeout(holdRef.current); delete screen.dataset.landing; };
+      release = () => { clearTimeout(holdRef.current); delete screen.dataset.landing; landed(); };
       holdRef.current = setTimeout(release, 1500 / (Number(window.__biqMotionRate) || 1)); // film scripts slow it; 1 in the app
       const c = card.getBoundingClientRect(), g = grid.getBoundingClientRect();
       if (!g.width || !from.width) { release(); return; }
@@ -929,7 +939,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
           screen's own result block (the win word, "The answer was …", the
           "Solved in 3/6 · +48 XP" pill). What stays here is the confetti; the
           report link sits under the panel. */}
-      {state.status === "won" && revealed && !wasFinishedAtMount.current && Confetti && <Confetti />}
+      {state.status === "won" && revealed && !wasFinishedAtMount.current && !footleWonBefore.current && cardLanded && Confetti && <Confetti />}
 
       {/* The return loop, built once for all four dailies (components/DailyDone.jsx):
           streak · countdown + remind · SHARE · how everyone did · still open today

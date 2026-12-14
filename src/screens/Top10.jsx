@@ -49,6 +49,7 @@ import "../i18n/en.js"; // the full English table: not on Home's eager path
 import "./top10.css";
 import { top10Detail } from "../lib/shareDetail.js";
 import BackArrow from "../components/BackArrow.jsx";
+import { CARD_LANDS_MS } from "../lib/celebrate.js";
 
 const PLACEHOLDER = { player: "game.typePlayer", club: "top10.typeClub", nation: "top10.typeNation" };
 const SKIN = { "--t10": MODE_ACCENT.top10, "--t10-rgb": MODE_RGB.top10 };
@@ -634,7 +635,8 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
 
   return (
     <div className={`screen t10${fit.tight ? " is-tight" : ""}`} style={{ ...SKIN, paddingBottom: kbInset ? 20 + kbInset : "var(--foot-clear, 20px)" }}>
-      {g.perfect && Confetti && !reopened.current ? <Confetti /> : null}
+      {/* A perfect list stays a confetti moment (motion batch E, item 10, 14 Dec 2026); it starts as the card lands. */}
+      {g.perfect && Confetti && !reopened.current ? <Confetti delay={CARD_LANDS_MS} /> : null}
       {/* A mate's score takes the whole second line; its number is still read out. */}
       <Head number={number} sub={sub} onBack={onBack} embedded={embedded}
         line={isArchive || embedded ? null : (

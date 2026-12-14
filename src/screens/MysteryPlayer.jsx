@@ -28,6 +28,7 @@ import { usePlayerPool } from '../lib/usePlayerPool.js';
 import { rankPlayerSuggestions, suggestionSubtitle, SUGGEST_MAX } from '../lib/playerSearch.js';
 import { MODE_ACCENT } from '../lib/accents.js';
 import { dateToYMD } from '../lib/date.js';
+import { wonBefore } from '../lib/celebrate.js';
 import { useKeyboardAwareInput, visibleBottom } from '../lib/useKeyboardAwareInput.js';
 // The day's answer: from the schedule the SITE serves when an installed app
 // has kept a good copy (lib/scheduleRemote.js), else the bundled schedule.
@@ -156,6 +157,9 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   const [lastId, setLastId] = useState(null);
   const [won, setWon] = useState(() => !!saved?.won);
   const [wonNow, setWonNow] = useState(false);
+  // Confetti is for the player's first ever Mystery Player solve (motion batch E, item 10,
+  // 14 Dec 2026): a solve saved on any other day makes this one an ordinary win.
+  const [mysteryWonBefore] = useState(() => wonBefore(/^biq_mystery_\d{4}-\d{2}-\d{2}$/, `biq_mystery_${dateToYMD(date)}`, (sv) => !!sv?.won));
   // The heat bar fades in after the first guess, not over a game picked up again.
   const [startedEmpty] = useState(() => !saved?.guesses?.length);
   // ⚠️ THE TERMINAL STATE THIS MODE NEVER HAD (added 2026-08-17): without a
@@ -509,7 +513,8 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
       {!done && showRules && <p className="mq-rules">{t('mq.rules')}</p>}
 
       {/* Only for a solve made now, as on the Trail: not on every look at a solved day. */}
-      {wonNow && Confetti ? <Confetti /> : null}
+      {/* The card here has no rise of its own, so the confetti starts with it. */}
+      {wonNow && !mysteryWonBefore && Confetti ? <Confetti /> : null}
       {done && !answer && (
         <p style={{ margin: '4px 0 14px', color: 'var(--t3)', fontSize: 13 }}>{t('mp.loadingAnswer')}</p>
       )}

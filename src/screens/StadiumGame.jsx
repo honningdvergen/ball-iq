@@ -3,6 +3,7 @@ import { useKeyboardAwareInput } from "../lib/useKeyboardAwareInput.js";
 import { STADIUM_LEAGUES, matchStadium } from "../data/stadiums.js";
 import { LEAGUE_QUIZ_BY_CAT } from "../App.jsx";
 import { Confetti } from "../components/Confetti.jsx";
+import { wonBefore } from "../lib/celebrate.js";
 import { haptic, playSound } from "../lib/feedback.js";
 import { CLUB_ABBR, CLUB_PACKS } from "../data/clubPacks.js";
 import { clubColour, clubAbbr, packColourMap, tint, lift, onColour, crestPaint } from "../lib/clubColour.js";
@@ -185,6 +186,13 @@ function StadiumBoard({ league, onExit, shareCard }) {
   useT();
   const total = league.clubs.length;
   const [state, setState] = useState(() => loadState(league.id));
+  // CONFETTI FOR THE FIRST LEAGUE EVER COMPLETED, AS IT IS COMPLETED (motion batch E, item 10,
+  // 14 Dec 2026). It fell on every completed board, and again on every look at one.
+  const [finishedNow, setFinishedNow] = useState(false);
+  const [leagueWonBefore] = useState(() => wonBefore(new RegExp(`^${KEY_PREFIX}`), KEY_PREFIX + league.id, (sv, k) => {
+    const l = STADIUM_LEAGUES.find((x) => KEY_PREFIX + x.id === k);
+    return !!l && !sv?.gaveUp && Array.isArray(sv?.solved) && sv.solved.length === l.clubs.length;
+  }));
   const [text, setText] = useState("");
   const [shake, setShake] = useState(false);
   const [justSolved, setJustSolved] = useState(null);
@@ -294,7 +302,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
     setText("");
     setJustSolved(hit);
     setTimeout(() => setJustSolved(null), 900);
-    if (nextSolved.length === total) finish(nextSolved, false);
+    if (nextSolved.length === total) { setFinishedNow(true); finish(nextSolved, false); }
     else { haptic("correct"); playSound("correct"); }
   };
 
@@ -340,6 +348,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
   const resetRun = () => {
     setConfirmReset(false);
     setState({ solved: [], clubsHidden: false, letters: {}, gaveUp: false, named: [] });
+    setFinishedNow(false);
     setText("");
     try { inputRef.current?.focus(); } catch {}
   };
@@ -429,7 +438,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
 
       {done && (
         <div style={{ marginTop: 12, borderRadius: 16, padding: "18px 16px", textAlign: "center", background: state.gaveUp ? "var(--s2)" : "rgba(88,204,2,0.08)", border: `1px solid ${state.gaveUp ? "var(--border)" : "rgba(88,204,2,0.35)"}` }}>
-          {!state.gaveUp && Confetti ? <Confetti /> : null}
+          {!state.gaveUp && finishedNow && !leagueWonBefore && Confetti ? <Confetti /> : null}
           <div style={{ fontSize: 19, fontWeight: 900, color: "var(--text)" }}>
             {state.gaveUp ? t("sg.fullList") : hintsUsed === 0 ? t("sg.clean") : t("sg.every")}
           </div>

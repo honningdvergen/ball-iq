@@ -1,6 +1,8 @@
 import { useEffect, useRef } from 'react';
 
-export function Confetti() {
+// `delay` (ms): wait before the first piece falls. Where confetti stays (rare wins only,
+// motion batch E, 14 Dec 2026), a host starts it as its result card lands, not with it.
+export function Confetti({ delay = 0 } = {}) {
   const canvasRef = useRef(null);
   useEffect(() => {
     // Honor prefers-reduced-motion (vestibular disorders / migraine): skip the
@@ -31,7 +33,7 @@ export function Confetti() {
       vx: (Math.random() - 0.5) * 2,
       color: ["#58CC02","#FFC800","#FF4B4B","#1CB0F6","#CE82FF","#FF9600"][Math.floor(Math.random()*6)],
     }));
-    let alive = true, last = 0;
+    let alive = true, last = 0, waitId = 0;
     // Moves by elapsed time, as tuned at 60 frames a second: the same fall on a
     // 30, 60 or 120 Hz screen. A stall counts as at most 50 ms, so nothing jumps.
     const draw = (now) => {
@@ -48,8 +50,9 @@ export function Confetti() {
       });
       if (pieces.some(p => p.y < H)) requestAnimationFrame(draw);
     };
-    requestAnimationFrame(draw);
-    return () => { alive = false; };
-  }, []);
+    if (delay > 0) waitId = setTimeout(() => requestAnimationFrame(draw), delay);
+    else requestAnimationFrame(draw);
+    return () => { alive = false; clearTimeout(waitId); };
+  }, [delay]);
   return <canvas ref={canvasRef} aria-hidden="true" style={{position:"fixed",top:0,left:0,pointerEvents:"none",zIndex:500,width:"100%",height:"100%"}} />;
 }
