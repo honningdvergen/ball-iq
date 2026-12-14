@@ -184,6 +184,66 @@
    "corner-flagpost-min-m",
    "lampard-chelsea-goals",
    "euro24-goals"
+  ],
+  [
+   "ellen-white-england-goals",
+   "del-piero-juve-apps",
+   "bundesliga-media-rights-2025-29"
+  ],
+  [
+   "vela-2019-mls-goals",
+   "prinz-germany-goals",
+   "afcon-2023-winner-prize"
+  ],
+  [
+   "psg-1516-ligue1-points",
+   "benzema-real-goals",
+   "nwsl-2024-salary-cap"
+  ],
+  [
+   "sykora-europa-league-goal-s",
+   "rodri-ballon-dor-2024-points",
+   "libertadores-2024-winner-prize"
+  ],
+  [
+   "leverkusen-2324-conceded",
+   "zanetti-inter-minutes",
+   "ligue1-tv-rights-2018-tender"
+  ],
+  [
+   "mcaneny-fastest-goal-s",
+   "korbel-bundesliga-apps",
+   "mls-2024-salary-budget"
+  ],
+  [
+   "milan-serie-a-unbeaten-run",
+   "lilly-usa-caps",
+   "cwc25-oceania-participation-fee"
+  ],
+  [
+   "saot-data-points-per-player",
+   "lloyd-intl-goals",
+   "van-der-kuijlen-eredivisie-goals"
+  ],
+  [
+   "inter-miami-2024-points",
+   "onnis-french-top-flight-goals",
+   "real-madrid-1112-liga-goals"
+  ],
+  [
+   "eusebio-portugal-goals",
+   "al-rihla-sensor-rate",
+   "weuro25-final-crowd"
+  ],
+  [
+   "rapinoe-intl-goals",
+   "bonmati-ballon-dor-2024-points",
+   "mls-2024-average-crowd"
+  ],
+  [
+   "etoo-afcon-goals",
+   "wondolowski-mls-goals",
+   "nwsl-2024-minimum-salary"
   ]
  ],
  "questions": [
@@ -1431,6 +1491,410 @@
     "url": "https://www.si.com/soccer/2019/08/06/peter-schmeichel-great-dane-who-redefined-modern-goalkeeping"
    },
    "prefix": "£"
+  },
+  {
+   "id": "ellen-white-england-goals",
+   "q": "How many goals did Ellen White score for England's women's team before she retired in August 2022, weeks after winning the Euros?",
+   "answer": 52,
+   "unit": "goals",
+   "how": "Twelve years and 113 caps, most of them as the starting centre-forward.",
+   "source": {
+    "name": "The FA (England Football)",
+    "url": "https://englandfootball.com/articles/2022/Aug/22/englands-ellen-white-announces-retirement-from-football-20220822"
+   }
+  },
+  {
+   "id": "del-piero-juve-apps",
+   "q": "How many official matches did Alessandro Del Piero play for Juventus, from his arrival in 1993 to his departure in 2012?",
+   "answer": 705,
+   "unit": "matches",
+   "how": "Nineteen seasons, one of them in Serie B, and most of them with cup and European games on top of the league.",
+   "source": {
+    "name": "Juventus",
+    "url": "https://juventus.com/en/news/articles/happy-birthday-alessandro-del-piero"
+   }
+  },
+  {
+   "id": "bundesliga-media-rights-2025-29",
+   "q": "In December 2024 the DFL sold the German-language media rights for the Bundesliga and Bundesliga 2 for the four seasons from 2025-26 to 2028-29. How much did it say the clubs would receive in total, in euros?",
+   "answer": 4484000000,
+   "unit": "euros",
+   "how": "It was only about two per cent up on the previous four-year cycle, and the league says just one other league in the world has a bigger domestic deal.",
+   "source": {
+    "name": "Bundesliga (DFL)",
+    "url": "https://bundesliga.com/en/bundesliga/news/dfl-increases-national-media-revenue-to-1121-billion-per-season-from-2025-26-29981"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "vela-2019-mls-goals",
+   "q": "How many goals did Carlos Vela score for LAFC in the 2019 MLS regular season, when he won the Golden Boot?",
+   "answer": 34,
+   "unit": "goals",
+   "how": "He broke Josef Martinez's record of 31 and finished with a hat-trick on the final day.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/538587-most-goals-scored-by-a-player-during-a-major-league-soccer-season"
+   }
+  },
+  {
+   "id": "prinz-germany-goals",
+   "q": "How many goals did Birgit Prinz score for Germany's women's team, from her debut in 1994 to her last international in 2011?",
+   "answer": 128,
+   "unit": "goals",
+   "how": "Seventeen years as the side's main striker, including two World Cup wins.",
+   "source": {
+    "name": "DFB data centre",
+    "url": "https://datencenter.dfb.de/teams/deutschland-27385/record_scorers"
+   }
+  },
+  {
+   "id": "afcon-2023-winner-prize",
+   "q": "Côte d'Ivoire won the 2023 Africa Cup of Nations, played in early 2024 on home soil. How much prize money did CAF award the winners, in US dollars?",
+   "answer": 7000000,
+   "unit": "dollars",
+   "how": "CAF raised it just before the tournament, and the beaten finalists, Nigeria, got a little over half as much.",
+   "source": {
+    "name": "CAF",
+    "url": "https://www.cafonline.com/caf-africa-cup-of-nations/news/caf-increases-afcon-prize-money-by-40/"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "psg-1516-ligue1-points",
+   "q": "How many points did Paris Saint-Germain finish with in the 2015-16 Ligue 1 season, their fourth title in a row?",
+   "answer": 96,
+   "unit": "points",
+   "how": "Thirty-eight games, and they lost just two of them.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/117521-highest-points-total-in-a-single-ligue-1-season-by-a-team"
+   }
+  },
+  {
+   "id": "benzema-real-goals",
+   "q": "How many goals did Karim Benzema score for Real Madrid in official matches, from his arrival in 2009 to his departure in 2023?",
+   "answer": 354,
+   "unit": "goals",
+   "how": "Fourteen seasons, the first nine mostly as Cristiano Ronaldo's foil and the last few as the main man.",
+   "source": {
+    "name": "Real Madrid",
+    "url": "https://www.realmadrid.com/en-US/news/club/latest-news/emotional-tribute-and-farewell-event-for-benzema"
+   }
+  },
+  {
+   "id": "nwsl-2024-salary-cap",
+   "q": "In the NWSL, the top women's league in the United States, how much was each team's salary cap for the 2024 season, in US dollars?",
+   "answer": 2750000,
+   "unit": "dollars",
+   "how": "It had to cover a whole roster of 22 to 26 players, stars and squad players alike.",
+   "source": {
+    "name": "NWSL",
+    "url": "https://www.nwslsoccer.com/news/national-womens-soccer-league-announces-competition-updates-ahead-of-2024-season"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "sykora-europa-league-goal-s",
+   "q": "Jan Sýkora scored for Slovan Liberec away at Qarabağ in the Europa League in September 2016, the quickest goal the competition had seen. According to UEFA, how many seconds after kick-off did it go in?",
+   "answer": 10.69,
+   "unit": "seconds",
+   "how": "Incredibly, it was Qarabağ who had kicked off, and Liberec still scored before the hosts had settled.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/uefaeuropaleague/news/027c-16bb27585202-c2f661fa6a88-1000--europa-league-records-and-stats-clubs-players-matches-goals-win/"
+   }
+  },
+  {
+   "id": "rodri-ballon-dor-2024-points",
+   "q": "Rodri won the 2024 Ballon d'Or, narrowly ahead of Vinícius Júnior. How many points did he receive in the final count published by France Football?",
+   "answer": 1170,
+   "unit": "points",
+   "how": "Around a hundred journalists each ranked their top ten, with the most points going to a first place.",
+   "source": {
+    "name": "TNT Sports",
+    "url": "https://www.tntsports.co.uk/football/ballon-dor-complete-standings-rodri-41-points-clear-vinicius-jr-full-list-votes-revealed_sto20052531/story.shtml"
+   }
+  },
+  {
+   "id": "libertadores-2024-winner-prize",
+   "q": "Botafogo won the 2024 Copa Libertadores final against Atlético Mineiro in Buenos Aires. How much prize money did CONMEBOL pay for winning that final alone, not counting what the club had earned in earlier rounds, in US dollars?",
+   "answer": 23000000,
+   "unit": "dollars",
+   "how": "CONMEBOL said no single match anywhere in the world paid the winner more, and the beaten finalists took less than a third of it.",
+   "source": {
+    "name": "CONMEBOL",
+    "url": "https://www.conmebol.com/noticias/en-la-final-de-la-conmebol-libertadores-2024-el-campeon-sera-el-mejor-premiado-del-mundo/"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "leverkusen-2324-conceded",
+   "q": "Bayer Leverkusen went through the 2023-24 Bundesliga season without a defeat. How many league goals did they concede in their 34 matches?",
+   "answer": 24,
+   "unit": "goals",
+   "how": "It was the fewest any side let in that season, from a team built to attack.",
+   "source": {
+    "name": "Bundesliga (DFL)",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/numbers-behind-2023-24-season-records-best-statistics-leverkusen-kane-27492"
+   }
+  },
+  {
+   "id": "zanetti-inter-minutes",
+   "q": "How many minutes did Javier Zanetti play for Inter in all competitions, from his debut in August 1995 to his farewell in May 2014?",
+   "answer": 73284,
+   "unit": "minutes",
+   "how": "Nineteen seasons as a full-back and midfielder who was almost never left out or taken off, at forty-odd games a season.",
+   "source": {
+    "name": "Inter",
+    "url": "https://www.inter.it/en/news/javier-zanetti-50-birthday-inter?platform=app"
+   }
+  },
+  {
+   "id": "ligue1-tv-rights-2018-tender",
+   "q": "On 29 May 2018 the French league announced the sale of the domestic TV rights to Ligue 1 for the four seasons from 2020, mostly to the Spanish group Mediapro. According to the league, how much were the rights worth per season, in euros?",
+   "answer": 1153000000,
+   "unit": "euros",
+   "how": "It was a record for French football, but Mediapro could not keep up its payments once the contract began and the league had to sell the rights again.",
+   "source": {
+    "name": "Ozap",
+    "url": "https://www.ozap.com/actu/droits-tv-de-la-ligue-1-l-agence-espagnole-mediapro-rafle-la-mise-canal-repart-les-mains-vides/559729"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "mcaneny-fastest-goal-s",
+   "q": "Celtic's Maria McAneny scored straight from the kick-off against Hibernian in the Scottish Women's Premier League in December 2025, and Guinness World Records recognised it as the fastest goal in women's football. How many seconds after kick-off did the ball go in?",
+   "answer": 4.1,
+   "unit": "seconds",
+   "how": "She struck it first time from the halfway line, and the ball had about fifty yards to fly.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/news/2026/3/celtics-maria-mcaneny-handed-world-record-after-fastest-ever-goal-in-womens-football"
+   }
+  },
+  {
+   "id": "korbel-bundesliga-apps",
+   "q": "How many Bundesliga matches did Karl-Heinz Körbel play for Eintracht Frankfurt, his only club, between his debut in October 1972 and his last game in June 1991?",
+   "answer": 602,
+   "unit": "matches",
+   "how": "Nineteen seasons in a 34-round league, and the defender was nearly always picked.",
+   "source": {
+    "name": "Bundesliga (DFL)",
+    "url": "https://bundesliga.com/en/bundesliga/news/karl-heinz-charly-korbel-record-appearances-bundesliga-eintracht-frankfurt-24192"
+   }
+  },
+  {
+   "id": "mls-2024-salary-budget",
+   "q": "Under Major League Soccer's roster rules for the 2024 season, how much could each club spend on its salary budget, in US dollars?",
+   "answer": 5470000,
+   "unit": "dollars",
+   "how": "Clubs could pay a few stars far more, because a designated player counts only partly against it.",
+   "source": {
+    "name": "The Atlanta Journal-Constitution",
+    "url": "https://www.ajc.com/sports/atlanta-united/mls-salary-budget-increased-to-almost-55-million/D5JQUIVSAVC2XIN4MOHN32GA6A"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "milan-serie-a-unbeaten-run",
+   "q": "AC Milan's record unbeaten run in Serie A began in May 1991. How many league games in a row did it last?",
+   "answer": 58,
+   "unit": "matches",
+   "how": "It took in the whole of the 1991-92 season, which Milan finished without a defeat, and then most of the next one.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/772344-longest-football-soccer-unbeaten-streak-by-a-serie-a-team"
+   }
+  },
+  {
+   "id": "lilly-usa-caps",
+   "q": "How many times did Kristine Lilly play for the United States women's team, from her debut in 1987 to her last cap in 2010?",
+   "answer": 354,
+   "unit": "matches",
+   "how": "Twenty-three years in the team, the longest international career in US women's history.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/76585-most-international-caps-for-football-soccer-by-an-individual-female"
+   }
+  },
+  {
+   "id": "cwc25-oceania-participation-fee",
+   "q": "Auckland City of New Zealand took part in the 2025 Club World Cup in the USA as Oceania's representative. How much did FIFA pay them just for taking part, before any results, in US dollars?",
+   "answer": 3580000,
+   "unit": "dollars",
+   "how": "It was the smallest entry fee of any club there; the European clubs got several times as much just for turning up.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/news/club-world-cup-2025-record-prize-money-unprecedented-solidarity-benefit-club-football"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "saot-data-points-per-player",
+   "q": "At the 2022 World Cup, FIFA's semi-automated offside system used cameras under the stadium roof to track points on every player's body. Up to how many data points per player did it track?",
+   "answer": 29,
+   "unit": "data points",
+   "how": "It followed every limb and extremity that can count for offside, from the head to the toes on both sides of the body.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/technical/football-technology/news/semi-automated-offside-technology-to-be-used-at-fifa-world-cup-2022-tm"
+   }
+  },
+  {
+   "id": "lloyd-intl-goals",
+   "q": "How many goals did Carli Lloyd score for the United States women's team before she retired in October 2021?",
+   "answer": 134,
+   "unit": "goals",
+   "how": "Sixteen years and more than 300 caps, most of them as a midfielder who arrived late in the box.",
+   "source": {
+    "name": "ESPN",
+    "url": "https://global.espn.com/soccer/story/_/id/37621925/going-savor-it"
+   }
+  },
+  {
+   "id": "van-der-kuijlen-eredivisie-goals",
+   "q": "How many Eredivisie goals did Willy van der Kuijlen score in his career, for PSV from 1964 to 1981 and then one last season at MVV Maastricht?",
+   "answer": 311,
+   "unit": "goals",
+   "how": "Seventeen years at PSV, where he was the club's top scorer thirteen times.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/insideuefa/news/0268-121fdf358e27-0b359e54379a-1000--remembering-dutch-goalscoring-legend-willy-van-der-kuijlen/"
+   }
+  },
+  {
+   "id": "inter-miami-2024-points",
+   "q": "Inter Miami won the Supporters' Shield in 2024, Messi's first full MLS season. How many points did they finish the 34-game regular season with?",
+   "answer": 74,
+   "unit": "points",
+   "how": "Three points for a win, and they lost only a handful of games all season.",
+   "source": {
+    "name": "Major League Soccer",
+    "url": "https://www.mlssoccer.com/news/inter-miami-set-mls-single-season-points-record"
+   }
+  },
+  {
+   "id": "onnis-french-top-flight-goals",
+   "q": "How many goals did Delio Onnis score in the French top flight, the all-time record, for Reims, Monaco, Tours and Toulon before he retired in 1986?",
+   "answer": 299,
+   "unit": "goals",
+   "how": "He was the league's top scorer five times, and only one other player has reached 250 goals in the French top flight.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/478183-most-goals-scored-by-a-player-in-french-top-flight-football"
+   }
+  },
+  {
+   "id": "real-madrid-1112-liga-goals",
+   "q": "How many La Liga goals did José Mourinho's Real Madrid score in the 38 games of the 2011-12 season, when they won the title?",
+   "answer": 121,
+   "unit": "goals",
+   "how": "Ronaldo scored 46 of them, and Madrid also set a then-record 100 points.",
+   "source": {
+    "name": "Real Madrid",
+    "url": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-14-anos-de-la-32a-liga-del-real-madrid-02-05-2026"
+   }
+  },
+  {
+   "id": "eusebio-portugal-goals",
+   "q": "How many goals did Eusébio score for Portugal between his debut in 1961 and his last international in 1973?",
+   "answer": 41,
+   "unit": "goals",
+   "how": "Twelve years in the team, at a time when Portugal played only a handful of internationals a year, and he was by far their main scorer.",
+   "source": {
+    "name": "RSSSF",
+    "url": "https://rsssf.org/miscellaneous/port-recintlp.html"
+   }
+  },
+  {
+   "id": "al-rihla-sensor-rate",
+   "q": "The Al Rihla match ball used at the 2022 World Cup had a motion sensor at its centre. How many times per second did it send data to the video operation room?",
+   "answer": 500,
+   "unit": "times per second",
+   "how": "Far more often than a camera captures frames, so the exact moment of a pass could be pinned down for offside calls.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/technical/football-technology/news/semi-automated-offside-technology-to-be-used-at-fifa-world-cup-2022-tm"
+   }
+  },
+  {
+   "id": "weuro25-final-crowd",
+   "q": "How many people watched England beat Spain on penalties in the Women's Euro 2025 final at St. Jakob-Park in Basel?",
+   "answer": 34203,
+   "unit": "people",
+   "how": "It was sold out, at the home of FC Basel, a club ground of middling size by the standards of Europe's big leagues.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/womenseuro/news/0276-15748cb0ba74-f342af5f57b8-1000--which-women-s-euro-games-have-drawn-the-largest-crowds/"
+   }
+  },
+  {
+   "id": "rapinoe-intl-goals",
+   "q": "How many goals did Megan Rapinoe score for the United States women's team, from her debut in 2006 to her farewell match in September 2023?",
+   "answer": 63,
+   "unit": "goals",
+   "how": "Seventeen years and more than two hundred caps, mostly as a winger who made more goals than she scored.",
+   "source": {
+    "name": "U.S. Soccer",
+    "url": "https://ussoccer.com/stories/2023/09/uswnt-vs-south-africa-match-highlights-recap-goals-score-chicago-9-24-23"
+   }
+  },
+  {
+   "id": "bonmati-ballon-dor-2024-points",
+   "q": "Aitana Bonmatí won the women's Ballon d'Or for the second year running in 2024. How many points did she receive in the full count published afterwards?",
+   "answer": 675,
+   "unit": "points",
+   "how": "Journalists from around the world voted, and her Barcelona teammate Caroline Graham Hansen, in second, finished a long way behind her.",
+   "source": {
+    "name": "Sports Illustrated",
+    "url": "https://www.si.com/soccer/ballon-d-or-feminin-voting-revealed"
+   }
+  },
+  {
+   "id": "mls-2024-average-crowd",
+   "q": "What was the average attendance per match in the 2024 Major League Soccer regular season?",
+   "answer": 23234,
+   "unit": "people",
+   "how": "Twenty-nine clubs, most of them in purpose-built soccer grounds, and a few in giant NFL stadiums.",
+   "source": {
+    "name": "Major League Soccer",
+    "url": "https://www.mlssoccer.com/news/major-league-soccer-completes-record-setting-regular-season"
+   }
+  },
+  {
+   "id": "etoo-afcon-goals",
+   "q": "How many goals did Samuel Eto'o score for Cameroon at Africa Cup of Nations finals tournaments, from 2000 to 2010?",
+   "answer": 18,
+   "unit": "goals",
+   "how": "Six tournaments for Cameroon, the first of them while he was still a teenager.",
+   "source": {
+    "name": "CAF",
+    "url": "https://www.cafonline.com/caf-africa-cup-of-nations/news/afcon-records-no-one-scores-like-eto-o/"
+   }
+  },
+  {
+   "id": "wondolowski-mls-goals",
+   "q": "How many MLS regular-season goals did Chris Wondolowski score in his career, which ended in 2021?",
+   "answer": 171,
+   "unit": "goals",
+   "how": "Most of them came in thirteen seasons with the San Jose Earthquakes, about a dozen a year on average.",
+   "source": {
+    "name": "Major League Soccer",
+    "url": "https://mlssoccer.com/news/mls-goals-king-san-jose-earthquakes-legend-chris-wondolowski-retires"
+   }
+  },
+  {
+   "id": "nwsl-2024-minimum-salary",
+   "q": "In the NWSL, the top women's league in the United States, what was the minimum annual base salary for a player in the 2024 season, in US dollars?",
+   "answer": 37856,
+   "unit": "dollars",
+   "how": "The league's first collective agreement set it, and the new deal signed that summer lifted the minimum to $48,500 for 2025.",
+   "source": {
+    "name": "ESPN",
+    "url": "https://global.espn.com/football/story/_/id/40945371/nwsl-players-agree-cba-no-draft-expanded-leave"
+   },
+   "prefix": "$"
   }
  ]
 }
