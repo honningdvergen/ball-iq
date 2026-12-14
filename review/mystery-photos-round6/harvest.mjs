@@ -261,15 +261,15 @@ async function readmit(rows, cache) {
   for (const [r, d] of todo) {
     const rec = cache[r.id] || { p18: [], names: [] };
     const player = { name: r.name, born: BORN.get(r.id) };
-    const v = judge(player, nameForms(r.name, rec.names || []), info.get('File:' + d.file) || { title: 'File:' + d.file, missing: true });
+    const source = (rec.p18 || []).some((f) => f.replace(/_/g, ' ') === d.file) ? 'P18' : 'category';
+    const v = judge(player, nameForms(r.name, rec.names || []), info.get('File:' + d.file) || { title: 'File:' + d.file, missing: true }, source);
     if (v.ok) {
       r.dropped = r.dropped.filter((x) => x !== d);
-      const source = (rec.p18 || []).some((f) => f.replace(/_/g, ' ') === d.file) ? 'P18' : 'category';
       r.candidates.push({ file: d.file, source, ...v.ok });
       back++;
     } else d.why = v.why;
   }
-  for (const r of rows) r.candidates.sort((x, y) => (x.source === 'P18' ? -1 : 0) - (y.source === 'P18' ? -1 : 0) || Math.min(y.width, y.height) - Math.min(x.width, x.height));
+  for (const r of rows) sortCandidates(r.candidates);
   return back;
 }
 function yearOf(s) {
@@ -277,7 +277,7 @@ function yearOf(s) {
   return m ? Number(m[1]) : null;
 }
 
-function judge(player, forms, file) {
+function judge(player, forms, file, source = 'name') {
   const title = file.title.replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '');
   const ii = file.imageinfo?.[0];
   if (file.missing || !ii) return { why: 'file missing on Commons' };
@@ -299,14 +299,19 @@ function judge(player, forms, file) {
   const nt = norm(title);
   const inTitle = forms.some((f) => nt.includes(f));
   const inDesc = forms.some((f) => norm(desc).includes(f));
-  if (!inTitle && !inDesc) return { why: 'does not name the player as a whole name' };
+  // identity: his whole name in the title or description; otherwise the record that put the file on him
+  // (his Wikidata P18, his own Commons category, or a Commons "depicts" tag with his Q-id), and then the
+  // Mac must find exactly one face in the frame (owner, 14 Dec 2026)
+  const named = inTitle || inDesc;
+  if (!named && !['P18', 'category', 'depicts'].includes(source)) return { why: 'does not name the player as a whole name' };
+  if (!named && /\b(players|anthem|hymn|hymne|himnusz|inno|himno|team|teams|squad|teammates|celebrat\w*|line ?up|fans|supporters|spieler|joueurs|jugadores|giocatori|jogadores|mannschaft|equipe|equipo|squadra|elftal)\b/.test(nTitle)) return { why: 'not named, and the title reads as a group' };
   const several = severalPeople(title, desc, forms);
   if (several) return { why: several };
   const other = otherPlayer(hay, forms);
   if (other) return { why: `also names another player (${other})` };
   if (!inTitle) {
     const lead = leadingName(title);
-    if (lead && !forms.some((f) => f.includes(norm(lead)) || norm(lead).includes(f))) return { why: `name only in the description, and the title opens with another name (${lead})` };
+    if (lead && !forms.some((f) => f.includes(norm(lead)) || norm(lead).includes(f))) return { why: named ? `name only in the description, and the title opens with another name (${lead})` : `not named, and the title opens with another name (${lead})` };
   }
   const fam = familyName(player.name);
   if (!inTitle && fam && nt.includes(' ' + fam + ' ')) return { why: 'title names someone else with the same family name' };
@@ -321,9 +326,16 @@ function judge(player, forms, file) {
     ok: {
       url: ii.url, width: ii.width, height: ii.height,
       licence: strip(em.LicenseShortName?.value), author: author.slice(0, 200),
-      description: desc.slice(0, 300), date: date.slice(0, 60), namesPlayer: true,
+      description: desc.slice(0, 300), date: date.slice(0, 60), namesPlayer: named,
+      identity: named ? 'name' : source, needsSingleFace: !named, thumb: ii.thumburl,
     },
   };
+}
+
+// named files first (P18 before category), then unnamed P18, depicts, category; bigger originals first
+const RANK = (c) => (c.namesPlayer ? 0 : 2) + (c.source === 'P18' ? 0 : 1) + (!c.namesPlayer && c.identity === 'category' ? 1 : 0);
+function sortCandidates(list) {
+  list.sort((x, y) => RANK(x) - RANK(y) || Math.min(y.width, y.height) - Math.min(x.width, x.height));
 }
 
 // ---------- harvest one block of players ----------
@@ -355,11 +367,16 @@ async function categoryFiles(cat) {
   }
   return { files, truncated };
 }
+// files on Commons tagged "depicts" (P180) with this exact Q-id: a lookup by id, never by name
+async function depictsFiles(qid) {
+  const j = await api('commons.wikimedia.org', { action: 'query', list: 'search', srsearch: `haswbstatement:P180=${qid}`, srnamespace: '6', srlimit: '200', srinfo: '', srprop: '' });
+  return (j.query?.search || []).map((x) => x.title);
+}
 async function fileInfo(titles) {
   const out = new Map();
   for (let i = 0; i < titles.length; i += 50) {
     const j = await api('commons.wikimedia.org', {
-      action: 'query', titles: titles.slice(i, i + 50).join('|'), prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata',
+      action: 'query', titles: titles.slice(i, i + 50).join('|'), prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '400',
       iiextmetadatamultilang: '1', iiextmetadatalanguage: 'en',
       iiextmetadatafilter: 'ImageDescription|Artist|LicenseShortName|License|DateTimeOriginal|Categories|NonFree',
     });
@@ -387,6 +404,7 @@ async function harvestBlock(players, done, savePartial) {
       if (truncated) res.notes.push(`category ${cat}: read the first ${files.length} files only`);
       for (const t of files) if (!src.has(t)) src.set(t, 'category');
     }
+    for (const t of await depictsFiles(p.id)) if (!src.has(t)) src.set(t, 'depicts');
     if (!rec.p18.length) res.notes.push('no P18 image');
     if (!rec.p373.length) res.notes.push('no P373 Commons category');
     const forms = nameForms(p.name, rec.names);
@@ -394,14 +412,13 @@ async function harvestBlock(players, done, savePartial) {
       const info = await fileInfo([...src.keys()]);
       for (const [title, source] of src) {
         const page = info.get(title) || { title, missing: true };
-        const v = judge(p, forms, page);
+        const v = judge(p, forms, page, source);
         const file = title.replace(/^File:/, '');
         if (v.ok) res.candidates.push({ file, source, ...v.ok });
         else res.dropped.push({ file, why: v.why });
       }
     }
-    // P18 first, then the biggest originals
-    res.candidates.sort((x, y) => (x.source === 'P18' ? -1 : 0) - (y.source === 'P18' ? -1 : 0) || Math.min(y.width, y.height) - Math.min(x.width, x.height));
+    sortCandidates(res.candidates);
     if (!res.notes.length) delete res.notes;
     done.set(p.id, res);
     savePartial();
@@ -479,7 +496,7 @@ async function main() {
   log(`stopped: ${ran} file(s) this run, ${requests} requests, ${lagSeconds}s waited for server lag`);
 }
 
-export { severalPeople, judge, nameForms, categoryFiles, fileInfo, wikidata, buildOrder };
+export { harvestBlock, WD, BORN, severalPeople, judge, nameForms, categoryFiles, fileInfo, wikidata, buildOrder };
 async function readmitFiles(files) {
   logFile = path.join(OUT, 'harvest.log');
   buildOrder();
