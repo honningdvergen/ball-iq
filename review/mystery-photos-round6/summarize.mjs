@@ -69,7 +69,7 @@ ${top.map(([k, n]) => `| ${k} | ${n} |`).join('\n')}
 2. Identity from records: the file title or its description must contain the player's whole name (the pool name, or a Wikidata label or alias of two or more words, either word order for two-word names, after folding accents). A family name alone does not count; a one-word name counts only for one-word pool names (mononyms). A file whose title holds the family name but not the whole name is dropped (relatives and namesakes). A file dated, or with a year in its title, before the player was 15 is dropped. Faces were never used.
 3. Licences: CC0, public domain, CC BY, CC BY-SA only (from \`extmetadata\` License / LicenseShortName; NC, ND, GFDL-only, non-free dropped). The author and licence are stored with every candidate; a file with no author in its record is dropped. Logos, signatures, statues and artworks, graves, cards and stamps, team photos, collages and AI images are dropped by words in the title or description and by Commons categories.
 4. The original is at least 600 px on its short side; only JPEG, PNG, WebP or TIFF.
-5. One request at a time, at least 1.1 s apart, batched (50 entities or titles a call), \`maxlag=5\` waited out, 429 and Retry-After honoured, stop on 403. User-Agent \`player-photo-research/1.0\`.
+5. One request at a time, at least 2 s apart, sent as POST, batched (50 entities or titles a call), \`maxlag=5\` waited out, 429 and Retry-After honoured, stop on 403. User-Agent \`player-photo-research/1.0\`.
 
 Candidates are listed P18 first, then by original size. \`notes\` on a player say when there was no P18, no category, or a category was cut.
 

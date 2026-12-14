@@ -17,7 +17,7 @@ const CHUNK = 500;
 const MAC_ROUND = 1500;          // the Mac's round: the ids in skip-mac-round5.txt
 const MIN_SHORT = 600;
 const CAT_FILE_CAP = 1000;
-const MIN_GAP_MS = Number(process.env.MIN_GAP_MS || 1100);
+const MIN_GAP_MS = Number(process.env.MIN_GAP_MS || 2000);
 const MAX_CHUNKS = Number(process.env.MAX_CHUNKS || 1e9);
 const COMMIT = process.env.COMMIT === '1';
 const LIMIT = Number(process.env.LIMIT || 0);   // test runs: only the first LIMIT players
@@ -58,17 +58,21 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 class Stop403 extends Error {}
 async function api(host, params) {
   const qs = new URLSearchParams({ format: 'json', formatversion: '2', maxlag: '5', ...params });
-  const url = `https://${host}/w/api.php?${qs}`;
+  const url = `https://${host}/w/api.php`;
+  // POST keeps long title lists out of the URL (read-only queries accept POST)
   let backoff = 10;
   let lagWaits = 0;
-  for (let attempt = 0; attempt < 12; attempt++) {
+  for (let attempt = 0; attempt < 40; attempt++) {
     const wait = last + MIN_GAP_MS - Date.now();
     if (wait > 0) await sleep(wait);
     last = Date.now();
     requests++;
     let r;
     try {
-      r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Encoding': 'gzip' }, signal: AbortSignal.timeout(60000) });
+      r = await fetch(url, {
+        method: 'POST', body: qs, signal: AbortSignal.timeout(60000),
+        headers: { 'User-Agent': UA, 'Accept-Encoding': 'gzip', 'Content-Type': 'application/x-www-form-urlencoded' },
+      });
     } catch (e) {
       log(`network error (${e.message}); waiting ${backoff}s`);
       await sleep(backoff * 1000); backoff = Math.min(backoff * 2, 600); continue;
@@ -77,8 +81,9 @@ async function api(host, params) {
     if (r.status === 403) throw new Stop403(`403 from ${host}`);
     if (r.status === 429 || r.status >= 500) {
       const s = Math.max(ra, backoff);
-      log(`${r.status} from ${host}; waiting ${s}s`);
-      await sleep(s * 1000); backoff = Math.min(backoff * 2, 900); continue;
+      const body = r.status >= 500 ? ' ' + (await r.text()).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120) : '';
+      log(`${r.status} from ${host}; waiting ${s}s${body}`);
+      await sleep(s * 1000); backoff = Math.min(backoff * 2, 300); continue;
     }
     const j = await r.json();
     if (j.error?.code === 'maxlag') {
