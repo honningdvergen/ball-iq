@@ -33,7 +33,7 @@
   "dropped": [
    {
     "file": "Tomáš Necid 6586.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (573x600)"
    },
    {
     "file": "Necid.jpg",
@@ -79,15 +79,15 @@
    },
    {
     "file": "Adam Szalai leads Hungary to victory in Germany (September 2022).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (960x540)"
    },
    {
     "file": "Fiola 2022.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Fiola and Kenan Yıldız in the international match (March 2025).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (960x540)"
    },
    {
     "file": "Hun squad (cropped).jpg",
@@ -99,11 +99,11 @@
    },
    {
     "file": "Hunanthem.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Hungarian players 20220611.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    }
   ]
  },
@@ -5113,11 +5113,11 @@
   "dropped": [
    {
     "file": "Lang 2022.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Nazım Sangaré with a header in the international match (November 2020).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "also names another player (Kenan Karaman)"
    }
   ]
  },
@@ -6542,7 +6542,7 @@
   "dropped": [
    {
     "file": "Mahdi Torabi (Cropped).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (310x364)"
    },
    {
     "file": "(Tehran) Persepolis F.C. v Al Nassr FC, 19 September 2023 11.jpg",
@@ -6662,11 +6662,11 @@
    },
    {
     "file": "Iran v Trinidad and Tobago, 15 November 2018 19 SNN.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Iran v Trinidad and Tobago, 15 November 2018 6 SNN.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Iran v Vietnam, 12 January 2019 1.jpg",
@@ -6698,7 +6698,7 @@
    },
    {
     "file": "Mahdi Torabi.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (650x365)"
    },
    {
     "file": "Mehdi Torabi 16 A.jpg",
@@ -6719,10 +6719,6 @@
    {
     "file": "Mehdi Torabi 2021.jpg",
     "why": "too small (481x642)"
-   },
-   {
-    "file": "Mehdi Torabi at Team Melli.jpg",
-    "why": "licence not allowed (Attribution)"
    },
    {
     "file": "Mehdi Torabi.jpg",
@@ -6971,6 +6967,10 @@
    {
     "file": "دیدار تیم‌های فوتبال ایران و انگلیس- جام جهانی ۲۰۲۲ (52).jpg",
     "why": "too small (800x557)"
+   },
+   {
+    "file": "Mehdi Torabi at Team Melli.jpg",
+    "why": "author unknown, but the licence needs credit"
    }
   ]
  },
@@ -12375,7 +12375,7 @@
    },
    {
     "file": "Incontro con le squadre finaliste della Coppa Italia di calcio Freccia Rossa Fiorentina - Inter 03.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "also names another player (Samir Handanović)"
    }
   ]
  },
@@ -18622,7 +18622,7 @@
   "dropped": [
    {
     "file": "Ada Colau rep les jugadores del Barça femení després de proclamar-se campiones d’Europa 15 (cropped - Paredes).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (541x790)"
    },
    {
     "file": "20180410 FIFA Women's World Cup 2019 Qualification AUT-ESP Team Spain 850 8025.jpg",
@@ -18646,11 +18646,11 @@
    },
    {
     "file": "Ada Colau rep les jugadores del Barça femení després de proclamar-se campiones d’Europa 04.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Ada Colau rep les jugadores del Barça femení després de proclamar-se campiones d’Europa 15.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 01.jpg",
@@ -18658,51 +18658,51 @@
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 03 (Irene Paredes).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (316x441)"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 03.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 04.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 06.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 07.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 01 (cropped).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 01.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 04.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 10.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 15.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 16.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 17.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Brann - Barça Femení CG3A5992.jpg",
@@ -18714,19 +18714,19 @@
    },
    {
     "file": "El president acomiada les jugadores a la sortida (cropped).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (764x593)"
    },
    {
     "file": "El president acomiada les jugadores a la sortida.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "El president i les jugadores porten una de les copes aconseguides.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "El president parla a les jugadores i la junta.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Injury 2.png",
@@ -18742,19 +18742,19 @@
    },
    {
     "file": "L'equip femení del FCB amb el president i les copes (cropped).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "L'equip femení del FCB amb el president i les copes.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "La consellera Vilagrà saluda Alexia Putellas.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Les jugadores i el president al balcó de la Generalitat.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Putellas ESP-COL Paris 2024 (cropped).png",
@@ -23521,7 +23521,7 @@
    },
    {
     "file": "Oleg Ivanov 5146.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (374x600)"
    },
    {
     "file": "Oleg Ivanov Euro 2008.jpg",
@@ -23529,7 +23529,7 @@
    },
    {
     "file": "Oleg Ivanov5133.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (300x400)"
    },
    {
     "file": "OlegIvanov.JPG",
@@ -25251,43 +25251,43 @@
    },
    {
     "file": "Ada Colau rep les jugadores del Barça femení després de proclamar-se campiones d’Europa 02.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 04.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 07.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 01 (cropped).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 01.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 03 (Caldentey).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (353x454)"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 03.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 04.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 15.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 16.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Brann - Barça Femení CG3A5801.jpg",
@@ -25331,7 +25331,7 @@
    },
    {
     "file": "El president parla a les jugadores i la junta.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "ESP-COL Paris 2024.png",
@@ -25351,15 +25351,15 @@
    },
    {
     "file": "L'equip femení del FCB amb el president i les copes (cropped).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "L'equip femení del FCB amb el president i les copes.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Les jugadores al Palau de la Generalitat.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Madrid CFF vs FC Barcelona DSC 0412 (51210569432).jpg",
@@ -25617,7 +25617,7 @@
    },
    {
     "file": "Ada Colau rep les jugadores del Barça femení després de proclamar-se campiones d’Europa 10.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 01.jpg",
@@ -25625,19 +25625,19 @@
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 04.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 06.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení 2023 Champions League Plaça Sant Jaume 07.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Barcelona femení Medalla d'Honor del Parlament de Catalunya 09.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Brann - Barça Femení CG3A5987.jpg",
@@ -25653,7 +25653,7 @@
    },
    {
     "file": "Claudia Pina i Patricia Guijarro amb la marca Catalunya.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "several people (with Claudia Pina)"
    },
    {
     "file": "COL-ESP Paris 2024.png",
@@ -25693,11 +25693,11 @@
    },
    {
     "file": "El president Aragonès i Josep Laporta s'abracen.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "El president parla a les jugadores i la junta.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "FCB v Real Sociedad - DSC 1540 (51262554081).jpg",
@@ -25705,19 +25705,19 @@
    },
    {
     "file": "L'equip femení del FCB amb el president i les copes (cropped).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "L'equip femení del FCB amb el president i les copes.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Les jugadores al Palau de la Generalitat.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Les jugadores i el president al balcó de la Generalitat.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Madrid CFF vs FC Barcelona DSC 0394 (51211495713).jpg",
@@ -25761,7 +25761,7 @@
    },
    {
     "file": "Patricia Guijarro amb la marca Catalunya (cropped).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "several people (with Claudia Pina)"
    },
    {
     "file": "Patricia Guijarro Gutiérrez audio.mp3",
@@ -29263,7 +29263,7 @@
    },
    {
     "file": "Alyaksandr Martynovich.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (378x600)"
    },
    {
     "file": "Cucurella Getafe.jpg",
@@ -29740,32 +29740,7 @@
   "name": "Abdulelah Al-Amri",
   "group": "a",
   "fameRank": 5774,
-  "candidates": [
-   {
-    "file": "Abdulelah Al-Amri After Scoring for the Saudi National Team Against Uruguay in World Cup 2026 (cropped).jpg",
-    "source": "P18",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Abdulelah_Al-Amri_After_Scoring_for_the_Saudi_National_Team_Against_Uruguay_in_World_Cup_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 1101,
-    "height": 1774,
-    "licence": "CC BY-SA 4.0",
-    "author": "Unknown author Unknown author",
-    "description": "Abdulelah Al-Amri Erupts in Celebration After Scoring for the Saudi National Team Against Uruguay in World Cup 2026 | عبدالإله العمري محتفلًا بتسجيله هدف المنتخب السعودي في مباراته مع الأوروغواي في كأس العالم 2026",
-    "date": "18 June 2026 (upload date)",
-    "namesPlayer": true
-   },
-   {
-    "file": "Abdulelah Al-Amri After Scoring for the Saudi National Team Against Uruguay in World Cup 2026.jpg",
-    "source": "category",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Abdulelah_Al-Amri_After_Scoring_for_the_Saudi_National_Team_Against_Uruguay_in_World_Cup_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "width": 4000,
-    "height": 3200,
-    "licence": "CC BY-SA 4.0",
-    "author": "Unknown author Unknown author",
-    "description": "Abdulelah Al-Amri Erupts in Celebration After Scoring for the Saudi National Team Against Uruguay in World Cup 2026 | عبدالإله العمري محتفلًا بتسجيله هدف المنتخب السعودي في مباراته مع الأوروغواي في كأس العالم 2026",
-    "date": "18 June 2026 (upload date)",
-    "namesPlayer": true
-   }
-  ],
+  "candidates": [],
   "dropped": [
    {
     "file": "(Tehran) Persepolis F.C. v Al Nassr FC, 19 September 2023 01.jpg",
@@ -29806,6 +29781,14 @@
    {
     "file": "عبدالإله العمري مع المنتخب السعودي أمام الأوروغواي في كأس العالم 2026.jpg",
     "why": "does not name the player as a whole name"
+   },
+   {
+    "file": "Abdulelah Al-Amri After Scoring for the Saudi National Team Against Uruguay in World Cup 2026 (cropped).jpg",
+    "why": "author unknown, but the licence needs credit"
+   },
+   {
+    "file": "Abdulelah Al-Amri After Scoring for the Saudi National Team Against Uruguay in World Cup 2026.jpg",
+    "why": "author unknown, but the licence needs credit"
    }
   ]
  },
@@ -35776,7 +35759,7 @@
    },
    {
     "file": "BabettPeter.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (424x500)"
    },
    {
     "file": "BabettPeter.png",
@@ -37987,11 +37970,11 @@
    },
    {
     "file": "Valentin Stocker 5867.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (256x500)"
    },
    {
     "file": "Valentin Stocker 5883.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (393x600)"
    }
   ]
  },
@@ -48657,7 +48640,7 @@
   "dropped": [
    {
     "file": "Attila Szalai at the ball in the international match (November 2020).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "several people (with Attila Arpad Szalai)"
    },
    {
     "file": "CINvCHI 2017-06-28 - Aodhan Quinn, Austin Berry, Nemanja Nikolić, Justin Hoyte (40304277195).jpg",
@@ -48717,11 +48700,11 @@
    },
    {
     "file": "Kabak and Nikolics in the international match (November 2020).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "several people (with Ozan Kabak)"
    },
    {
     "file": "Nikolics, Caner Erkin and Nego in the international match (November 2020).jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "also names another player (Caner Erkin)"
    },
    {
     "file": "CINvCHI 2017-06-28 - Aodhan Quinn, Nemanja Nikolić (41199162131).jpg",
@@ -49275,7 +49258,7 @@
    },
    {
     "file": "Fakhreddine Ben Youssef 3550.JPG",
-    "why": "licence not allowed (Attribution)"
+    "why": "too small (471x830)"
    },
    {
     "file": "Fakhreddine Ben Youssef).jpg",
@@ -49860,7 +49843,7 @@
    },
    {
     "file": "Cristiano Ronaldo with Al Nassr, 19 September 2023 - 82.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Esteghlal FC vs Malavan FC, 7 August 2015 - 08.jpg",
@@ -49964,11 +49947,11 @@
    },
    {
     "file": "Iran v Trinidad and Tobago, 15 November 2018 21 SNN.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Iran v Trinidad and Tobago, 15 November 2018 23 SNN.jpg",
-    "why": "licence not allowed (Attribution)"
+    "why": "does not name the player as a whole name"
    },
    {
     "file": "Iran v Uzbekistan 2-2, 25 March 2025, Azadi Stadium, World Cup 2026 qualifier 35.jpg",

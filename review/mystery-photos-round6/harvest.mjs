@@ -31,6 +31,7 @@ function buildOrder() {
   const reserved = new Set(fs.readFileSync(path.join(ROOT, 'src/data/mysterySchedule.json'), 'utf8').match(/Q\d+/g) || []);
   const spells = readJson('src/data/mysteryCareers.json').p;
   const rank = new Map(pool.map((p, i) => [p.id, i + 1]));
+  for (const p of pool) BORN.set(p.id, p.born);
   const noPhoto = pool.filter((p) => !lean[p.id]);
   const mac = new Set(fs.readFileSync(path.join(ROOT, 'review/mystery-photos-round6/skip-mac-round5.txt'), 'utf8').match(/Q\d+/g));
   if (mac.size !== MAC_ROUND) throw new Error(`skip-mac-round5.txt holds ${mac.size} ids, expected ${MAC_ROUND}`);
@@ -54,6 +55,7 @@ let last = 0;
 let requests = 0;
 let lagSeconds = 0;
 const WD = new Map();
+const BORN = new Map();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 class Stop403 extends Error {}
 async function api(host, params) {
@@ -243,7 +245,32 @@ function licenceOk(em) {
   if (/(^|-)nc(-|$)|(^|-)nd(-|$)/.test(code) || /\bNC\b|\bND\b/.test(short)) return false;
   if (/^(cc0|pd|cc-pd|cc-by-[\d.]+|cc-by-sa-[\d.]+)/.test(code)) return true;
   if (/^(CC0|CC-?Zero|Public domain|PD\b|CC BY(-SA)? [\d.]+)/i.test(short)) return true;
+  // Commons' own {{Attribution}}: any use, author credited (owner allowed it, 14 Dec 2026)
+  if (code === 'attribution' || /^Attribution$/i.test(short)) return true;
   return false;
+}
+const ATTRIBUTION_DROP = 'licence not allowed (Attribution)';
+
+// Re-judges files that were dropped only for the Attribution licence, under the current rules.
+async function readmit(rows, cache) {
+  const todo = [];
+  for (const r of rows) for (const d of r.dropped) if (d.why === ATTRIBUTION_DROP) todo.push([r, d]);
+  if (!todo.length) return 0;
+  const info = await fileInfo([...new Set(todo.map(([, d]) => 'File:' + d.file))]);
+  let back = 0;
+  for (const [r, d] of todo) {
+    const rec = cache[r.id] || { p18: [], names: [] };
+    const player = { name: r.name, born: BORN.get(r.id) };
+    const v = judge(player, nameForms(r.name, rec.names || []), info.get('File:' + d.file) || { title: 'File:' + d.file, missing: true });
+    if (v.ok) {
+      r.dropped = r.dropped.filter((x) => x !== d);
+      const source = (rec.p18 || []).some((f) => f.replace(/_/g, ' ') === d.file) ? 'P18' : 'category';
+      r.candidates.push({ file: d.file, source, ...v.ok });
+      back++;
+    } else d.why = v.why;
+  }
+  for (const r of rows) r.candidates.sort((x, y) => (x.source === 'P18' ? -1 : 0) - (y.source === 'P18' ? -1 : 0) || Math.min(y.width, y.height) - Math.min(x.width, x.height));
+  return back;
 }
 function yearOf(s) {
   const m = String(s).match(/\b(18[5-9]\d|19\d\d|20[0-3]\d)\b/);
@@ -266,6 +293,8 @@ function judge(player, forms, file) {
   if (!licenceOk(em)) return { why: `licence not allowed (${strip(em.LicenseShortName?.value) || 'none'})` };
   const author = strip(em.Artist?.value);
   if (!author) return { why: 'no author in the record' };
+  const needsCredit = !/^(CC0|CC-?Zero|Public domain|PD\b)/i.test(strip(em.LicenseShortName?.value));
+  if (needsCredit && !author.replace(/unknown( author)?|anonymous|unbekannt|desconocido|inconnu|sconosciuto|[\s,;|]/gi, '')) return { why: 'author unknown, but the licence needs credit' };
   if (Math.min(ii.width, ii.height) < MIN_SHORT) return { why: `too small (${ii.width}x${ii.height})` };
   const nt = norm(title);
   const inTitle = forms.some((f) => nt.includes(f));
@@ -430,6 +459,8 @@ async function main() {
       savePartial(true);
     }
     const rows = players.map((p) => done.get(p.id));
+    const back = await readmit(rows, cache);
+    if (back) log(`  ${nnn}: ${back} Attribution-licence files let back in`);
     fs.writeFileSync(final, JSON.stringify(rows, null, 1) + '\n');
     fs.rmSync(partial, { force: true });
     const withC = rows.filter((r) => r.candidates.length).length;
@@ -449,7 +480,22 @@ async function main() {
 }
 
 export { severalPeople, judge, nameForms, categoryFiles, fileInfo, wikidata, buildOrder };
-if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) main().catch((e) => {
+async function readmitFiles(files) {
+  logFile = path.join(OUT, 'harvest.log');
+  buildOrder();
+  const cache = JSON.parse(fs.readFileSync(path.join(OUT, '.wikidata-cache.json'), 'utf8'));
+  for (const f of files) {
+    const file = path.join(OUT, f);
+    const rows = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const before = rows.filter((r) => r.candidates.length).length;
+    const back = await readmit(rows, cache);
+    fs.writeFileSync(file, JSON.stringify(rows, null, 1) + '\n');
+    log(`${f}: ${back} Attribution-licence files let back in; players with a candidate ${before} -> ${rows.filter((r) => r.candidates.length).length}`);
+  }
+}
+const isMain = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname);
+if (isMain && process.argv[2] === '--readmit') readmitFiles(process.argv.slice(3)).catch((e) => { log(`ERROR: ${e.stack || e.message}`); process.exit(1); });
+else if (isMain) main().catch((e) => {
   log(e instanceof Stop403 ? `STOPPED on 403: ${e.message}` : `ERROR: ${e.stack || e.message}`);
   process.exit(1);
 });
