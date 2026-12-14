@@ -117,7 +117,7 @@ export function hardStory(t, marks, levels) {
   return { hard, got, note };
 }
 
-export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, verdict, sub = null, xp = null, marks = null, shares = null, levels = null, note: hostNote = null, picture = null, action = null, head = true, badge = null, xpLine = true, kind = null }) {
+export function ResultCard({ title, tag = null, score, outOf, verdict, sub = null, xp = null, marks = null, shares = null, levels = null, note: hostNote = null, picture = null, action = null, head = true, badge = null, xpLine = true, kind = null }) {
   const t = useT();
   // A CLUB OR LEAGUE NAME HAS A LINE OF ITS OWN (3 Dec 2026, design review of batch 3). Beside
   // "balliq.app" at 320 with Larger Text, "Borussia Mönchengladbach" broke inside a word
@@ -175,7 +175,7 @@ export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, 
       {head && ownLine && <div className="rc-name">{badge}<span ref={nameRef}>{tag}</span></div>}
       <div className={`rc-hero${score == null ? " is-name" : ""}${xpOn && !subStays ? " is-foot" : ""}`}>
         {/* No score on a lost guess game: the answer is the headline then. */}
-        {score != null && <div className="rc-num"><b>{scoreNode ?? score}</b>{outOf != null && <span>/{outOf}</span>}</div>}
+        {score != null && <div className="rc-num"><b>{score}</b>{outOf != null && <span>/{outOf}</span>}</div>}
         {/* Keyed by its words: when the day's numbers land about a second
             after the card, the new sentence fades in rather than snapping, and
             the hero keeps its height (min-height in the stylesheet). */}

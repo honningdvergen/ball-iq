@@ -1,11 +1,11 @@
 // Hot Streak and True-or-False result screens — extracted from App.jsx on
 // 2026-09-06 (review E16, brick 8). resultVerdict is shared with the club quiz.
-import { CountUp } from "../components/CountUp.jsx";
 import { ResultsCloseBtn } from "../components/ResultsCloseBtn.jsx";
 import { Home, Share } from "lucide-react";
 import { useEffect } from "react";
 import { Confetti } from "../components/Confetti.jsx";
 import { haptic } from "../lib/feedback.js";
+import { buzzOnLanding } from "../lib/celebrate.js";
 import { useT } from "../i18n/index.js";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { rich } from "../i18n/rich.jsx";
@@ -47,6 +47,9 @@ export function HotStreakResults({ result, onRetry, onHome, onShare, prevBest, w
   const title = t(score >= 25 ? "hs.t25" : score >= 15 ? "hs.t15" : score >= 8 ? "hs.t8" : "hs.t0");
   const xpEarned = score * 8;
   useEffect(() => { if (isNewBest && !isFirstRun && score >= 5) haptic("levelup"); }, [isNewBest, isFirstRun, score]);
+  // No count-up (motion batch E, item 11, 14 Dec 2026): the number is there from the first frame,
+  // which has no entrance, so the score's buzz comes with it.
+  useEffect(() => buzzOnLanding(haptic, score, 0), []); // eslint-disable-line react-hooks/exhaustive-deps
   // 8+ is a real run on a 60-second clock: the accent is earned on the count
   // (there is no denominator here), as on the quiz results screen.
   const strong = score >= 8;
@@ -67,7 +70,7 @@ export function HotStreakResults({ result, onRetry, onHome, onShare, prevBest, w
           color: strong ? "var(--accent)" : score > 0 ? "var(--text)" : "var(--t2)",
           textShadow: strong ? "0 8px 32px rgba(88,204,2,0.18)" : "none",
         }}>
-          <CountUp value={score} duration={900} delay={250} triggerHaptic />
+          {score}
         </div>
         <div style={{marginTop:10, fontSize:17, fontWeight:800, color:"var(--t1)", letterSpacing:"-0.01em"}}>{title}</div>
         <div style={{marginTop:4, fontSize:14, color:"var(--t2)"}}>{rich(t("hs.line"), { right: <span className="numeric">{score}</span>, n: <span className="numeric">{answered}</span> })}</div>
@@ -102,6 +105,9 @@ export function TrueFalseResults({ result, onRetry, onHome, onShare }) {
   const isPerfect = score === total;
   const t = useT();
   useEffect(() => { if (isPerfect) haptic("levelup"); }, [isPerfect]);
+  // No count-up (motion batch E, item 11, 14 Dec 2026): the score's buzz comes as its pop lands
+  // (scoreReveal, 0.6s after 0.15s).
+  useEffect(() => buzzOnLanding(haptic, score, 750), []); // eslint-disable-line react-hooks/exhaustive-deps
   const emoji = pct === 100 ? "🧠" : pct >= 80 ? "✅" : pct >= 60 ? "⚽" : pct >= 40 ? "🤔" : "❌";
   // resultVerdict's bands, in the player's language (the share text keeps resultVerdict's English).
   const title = t(pct === 100 ? "rv.100" : pct >= 80 ? "rv.80" : pct >= 60 ? "rv.60" : pct >= 40 ? "rv.40" : "rv.0");
@@ -120,15 +126,15 @@ export function TrueFalseResults({ result, onRetry, onHome, onShare }) {
         {/* The accent is the app's "this went well" signal, so it is earned
             rather than automatic — 1/7 in celebration green misreads the
             moment and devalues green everywhere else. */}
-        <div className={`score-big${total > 0 && score / total >= 0.7 ? " is-strong" : ""}`}><CountUp value={score} duration={900} delay={250} triggerHaptic /><span style={{fontSize:30,color:"var(--t2)"}}>/{total}</span></div>
+        <div className={`score-big${total > 0 && score / total >= 0.7 ? " is-strong" : ""}`}>{score}<span style={{fontSize:30,color:"var(--t2)"}}>/{total}</span></div>
       </div>
 
       {isPerfect && total >= 10 && <div className="new-best">{t("tf.perfect")}</div>}
 
       <div className="s-row">
-        <div className="sbox"><div className="sbox-v" style={{color:"var(--green)"}}><CountUp value={score} duration={700} delay={550} /></div><div className="sbox-k">{t("rs.correct")}</div></div>
-        <div className="sbox"><div className="sbox-v" style={{color:"var(--red)"}}><CountUp value={total - score} duration={700} delay={650} /></div><div className="sbox-k">{t("rs.wrong")}</div></div>
-        <div className="sbox"><div className="sbox-v" style={{color:"var(--gold)"}}><CountUp value={pct} duration={700} delay={750} suffix="%" /></div><div className="sbox-k">{t("home.rail.accuracy")}</div></div>
+        <div className="sbox"><div className="sbox-v" style={{color:"var(--green)"}}>{score}</div><div className="sbox-k">{t("rs.correct")}</div></div>
+        <div className="sbox"><div className="sbox-v" style={{color:"var(--red)"}}>{total - score}</div><div className="sbox-k">{t("rs.wrong")}</div></div>
+        <div className="sbox"><div className="sbox-v" style={{color:"var(--gold)"}}>{pct}%</div><div className="sbox-k">{t("home.rail.accuracy")}</div></div>
       </div>
       <div className="results-actions" style={{marginTop:14}}>
         <button className="btn-3d" onClick={onRetry}>{t("tf.again")}</button>

@@ -662,6 +662,16 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // cubic-bezier(0.22,1,0.36,1)' becomes 'animation:slideUp 0.28s cubic-bezier(0.22,1,0.36,1)' (once
 // in each). The old golden rewritten by it equals the new render byte for byte; the other 92 are
 // byte-identical. Script: ball-iq-audit/2026-12-11/motion-audit/after-C/how/golden34.py.
+// INTENDED CHANGE, 14 Dec 2026 (motion batch E, item 11: no count-up; Alex, 14 Dec: "Yes, all
+// five"). The result's big number counted up from 0, so the static render held a bare
+// "<span>0</span>"; it is now the final number. Nineteen entries moved, and only those: the five
+// "hot streak: ..." entries, the three "true or false: ..." entries and the eleven "results: ..."
+// entries. The golden was proven to re-serialise byte for byte first, and the new render was dumped
+// with a temporary copy of this test (77 of 96 entries byte-identical). The rule, exact: each
+// count-up span becomes the number it counted to (the card's "<b><span>0</span></b>" becomes
+// "<b>N</b>", N the score in the card's own aria-label; Hot Streak's span becomes its score; True or
+// False's big span and its three boxes become N, T-N and P%). Each old entry rewritten by it equals
+// its new render byte for byte. Script: ball-iq-audit/2026-12-11/motion-audit/after-E/how/golden11.py.
 const GOLDEN =JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

@@ -39,3 +39,14 @@ export function wonBefore(pattern, ownKey, isWin) {
 export const isCalm = () => {
   try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; }
 };
+
+/**
+ * The score's buzz, as the result lands (motion batch E, item 11, 14 Dec 2026). The big number
+ * counted up from 0 and buzzed when the count ended; the number is now simply there, and the
+ * buzz comes when its card has landed. Nothing scored, no buzz, as before. Reduce Motion: at once.
+ */
+export function buzzOnLanding(haptic, score, ms) {
+  if (!(Number(score) > 0) || typeof haptic !== "function") return undefined;
+  const id = setTimeout(() => haptic("correct"), isCalm() ? 0 : ms);
+  return () => clearTimeout(id);
+}

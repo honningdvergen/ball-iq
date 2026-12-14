@@ -640,7 +640,7 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
           in it (`card.render`, Mystery Player's finish, 26 Nov 2026); every
           other host gets the result card as before. */}
       {typeof card.render === "function" ? card.render(action) : (
-      <ResultCard title={card.title} tag={card.tag} score={card.score} scoreNode={card.scoreNode} outOf={card.outOf} marks={card.marks} shares={card.shares} levels={card.levels}
+      <ResultCard title={card.title} tag={card.tag} score={card.score} outOf={card.outOf} marks={card.marks} shares={card.shares} levels={card.levels}
         verdict={words.verdict} sub={words.sub} xp={card.xp} xpLine={false} note={card.note} picture={card.picture} action={action} head={false} kind={card.kind} />
       )}
       <section className="dd-one" aria-label={t("dd.aria")}>
@@ -741,7 +741,7 @@ export function DailyDone({ game, edition, won, bucket, isArchive = false, strea
   // time. Transfer Trail and Top 10 keep theirs on the streak row.
   const xpOnCard = game === "daily7" && card?.xp > 0;
   const cardEl = card ? (
-    <ResultCard title={card.title} tag={card.tag} score={card.score} scoreNode={card.scoreNode} outOf={card.outOf} marks={card.marks} shares={card.shares} levels={card.levels}
+    <ResultCard title={card.title} tag={card.tag} score={card.score} outOf={card.outOf} marks={card.marks} shares={card.shares} levels={card.levels}
       verdict={words.verdict} sub={words.sub} xp={xpOnCard ? card.xp : null} note={card.note} />
   ) : null;
   return (

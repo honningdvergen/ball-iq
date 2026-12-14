@@ -7,13 +7,12 @@ import { useEffect } from "react";
 import { ArrowLeftRight, RotateCcw, Share, Star, Trophy } from "lucide-react";
 import { haptic } from "../lib/feedback.js";
 import { Confetti } from "../components/Confetti.jsx";
-import { CARD_LANDS_MS } from "../lib/celebrate.js";
+import { CARD_LANDS_MS, buzzOnLanding } from "../lib/celebrate.js";
 import { DailyDone, DEFAULT_ICON } from "../components/DailyDone.jsx";
 import { ResultCard } from "../components/ResultCard.jsx";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import { StreakChip } from "../components/StreakChip.jsx";
 import GameTitle from "../components/GameTitle.jsx";
-import { CountUp } from "../components/CountUp.jsx";
 import ResultFoot from "../components/ResultFoot.jsx";
 import { WrongAnswersReview } from "../components/WrongAnswersReview.jsx";
 import { setDailyMarks } from "../lib/shareDetail.js";
@@ -105,6 +104,10 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
   const isPerfect = result && result.score === result.total && result.total >= 10;
   const pct = Math.round((result.score / result.total) * 100);
   useEffect(() => { if (isPerfect) haptic("levelup"); }, [isPerfect]);
+  // NO COUNT-UP (motion batch E, item 11; Alex, 14 Dec 2026): the card's number is its final
+  // value as the card arrives, so it never disagrees with "Share my 5/7" beside it. The buzz the
+  // count gave at its end comes as the card lands.
+  useEffect(() => buzzOnLanding(haptic, result?.score, CARD_LANDS_MS), []); // eslint-disable-line react-hooks/exhaustive-deps
   const isSurvival = mode === "survival";
   const isDaily = mode === "daily";
 
@@ -177,7 +180,6 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
       // The strip is drawn only when the answers on hand add up to the score:
       // a result restored without them must not show seven empty rings.
       title: "Daily 7", tag, score: result.score, outOf: result.total, marks: rdDots.filter(Boolean).length === result.score ? rdDots : null,
-      scoreNode: <CountUp value={result.score} duration={900} delay={200} triggerHaptic />,
       verdict: t(`d7.h${band}`), sub: t(`d7.s${band}`), xp: xpEarned,
       // The Share button says the score ("Share my 5/7"), except in the lowest
       // band (0 or 1 of 7, "A tough set today."): there it is "Share my result".
@@ -326,7 +328,6 @@ export function Results({ result, mode, onHome, onRetry, onShare, onPlayFootle, 
           other mode's card is drawn here (25 Nov 2026; quizCard above). */}
       {quizCard && (
         <ResultCard title={quizCard.title} tag={quizCard.tag} badge={quizCard.badge} score={result.score} outOf={quizCard.outOf}
-          scoreNode={<CountUp value={result.score} duration={900} delay={200} triggerHaptic />}
           verdict={quizCard.verdict} xp={xpEarned} marks={quizCard.marks} note={quizCard.note} action={quizShare} />
       )}
 
