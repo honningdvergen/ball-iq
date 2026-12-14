@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { createToastQueue, CUT_SHORT_MS, toastMs } from '../../src/lib/toastQueue.js';
+import { createToastQueue, toastMs } from '../../src/lib/toastQueue.js';
 
 // A fake clock: timers fire in order when advanced.
 function rig() {
@@ -47,33 +47,44 @@ describe('toast queue: one spot, one toast at a time (design ruling 3 Dec 2026)'
     expect(r.shown.plain).toBe(null);
   });
 
-  it('a streak toast cuts a plain toast short to about 1.2 s, then shows', () => {
+  // NO CUT TOASTS (motion batch E, item 17; Alex, 14 Dec 2026). These three replace the tests of the
+  // 3 Dec ruling, which cut a plain toast to 1.2 s when a streak toast arrived: the plain toast
+  // now finishes its own reading time and the streak toast follows it.
+  it('a streak toast waits for the plain toast to finish its own time, then shows in full', () => {
     const r = rig();
     r.q.push('plain', 'Saved', 2800);
     r.advance(300);
     r.q.push('streak', 4, 3000);
     expect(r.shown.streak).toBe(null);
-    r.advance(CUT_SHORT_MS - 300 - 1);
+    r.advance(2800 - 300 - 1);
     expect(r.shown.plain).toBe('Saved');
+    expect(r.shown.streak).toBe(null);
     r.advance(1);
     expect(r.shown.plain).toBe(null);
     expect(r.shown.streak).toBe(4);
+    r.advance(2999);
+    expect(r.shown.streak).toBe(4);
+    r.advance(1);
+    expect(r.shown.streak).toBe(null);
   });
 
-  it('a plain toast already past 1.2 s gives way at once', () => {
+  it('a long plain toast is not cut either: the streak toast waits for its whole reading time', () => {
     const r = rig();
-    r.q.push('plain', 'Saved', 4200);
+    r.q.push('plain', 'x'.repeat(60), toastMs('x'.repeat(60)));
     r.advance(2000);
     r.q.push('streak', 4, 3000);
-    r.advance(0);
-    expect(r.shown.plain).toBe(null);
+    r.advance(toastMs('x'.repeat(60)) - 2000 - 1);
+    expect(r.shown.plain).not.toBe(null);
+    expect(r.shown.streak).toBe(null);
+    r.advance(1);
     expect(r.shown.streak).toBe(4);
   });
 
-  it('a plain toast shorter than the cut keeps its own end', () => {
+  it('a plain toast shorter than 1.2 s keeps its own end, and the streak toast follows it', () => {
     const r = rig();
     r.q.push('plain', 'x', 1000);
     r.q.push('streak', 2, 3000);
+    expect(r.q.state.waiting).toEqual(['streak']);
     r.advance(999);
     expect(r.shown.plain).toBe('x');
     r.advance(1);

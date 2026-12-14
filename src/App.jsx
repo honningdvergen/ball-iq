@@ -4156,8 +4156,8 @@ function AppInner() {
   const [toastKind, setToastKind] = useState(null);
   // ONE SPOT, ONE TOAST AT A TIME (design ruling, 3 Dec 2026): this toast and
   // the gold streak toast share one anchor and never show together; the queue
-  // (lib/toastQueue.js) lets the one showing finish, and cuts a plain toast
-  // short to ~1.2 s when the streak toast arrives. Created once, on first render.
+  // (lib/toastQueue.js) lets the one showing finish its reading time, then the
+  // next follows (no cut since 14 Dec 2026, motion batch E). Created once, on first render.
   const toastQueueRef = useRef(null);
   // A TOAST LEAVES, IT DOES NOT VANISH (motion audit item 16, 12 Dec 2026). hide() marks the
   // pill as leaving (app.css .is-leaving, 160 ms) and unmounts it after. A handover (plain to

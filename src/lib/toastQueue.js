@@ -5,14 +5,16 @@
 // while that is up). Two pills at once broke "one loud thing per screen" and
 // covered content at 320, so they never show together:
 //   - whichever is showing finishes, and the other follows on the same spot;
-//   - a streak toast that arrives while a plain toast is up cuts the plain one
-//     short (to CUT_SHORT_MS after it appeared), then shows: the streak is the
-//     reward moment;
+//   - a streak toast that arrives while a plain toast is up waits for it, first
+//     in the queue: the plain toast keeps its own reading time;
 //   - a new toast of the same kind replaces the one showing, as before.
 //
+// NO CUT TOASTS (motion batch E, item 17; Alex, 14 Dec 2026: "Yes, all five"). This
+// replaces the 3 Dec ruling that cut a plain toast to 1.2 s when a streak toast
+// arrived, sometimes before it could be read. A plain toast now finishes its own
+// reading time (toastMs, motion audit item 16) and the streak toast follows it.
+//
 // Pure and timer-injected so the unit test can drive it without React.
-
-export const CUT_SHORT_MS = 1200;
 
 // Reading time (motion audit item 16, 12 Dec 2026): 2.8 s for a few words, as before,
 // longer for a sentence, at most 6 s. Only for a toast that names no time of its own.
@@ -67,10 +69,6 @@ export function createToastQueue({ show, hide, now = () => Date.now(), setT = se
         return;
       }
       wait(item);
-      if (kind === 'streak' && current.kind === 'plain') {
-        const cut = Math.max(now(), current.startedAt + CUT_SHORT_MS);
-        if (cut < current.endsAt) arm(cut);
-      }
     },
     // The app went to the background: hold the time left (motion audit item 16, 12 Dec 2026).
     // A suspended iOS WebView fires the overdue timer the moment it returns, so a toast
