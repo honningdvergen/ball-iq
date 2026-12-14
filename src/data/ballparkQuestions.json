@@ -244,6 +244,61 @@
    "etoo-afcon-goals",
    "wondolowski-mls-goals",
    "nwsl-2024-minimum-salary"
+  ],
+  [
+   "trionda-panels",
+   "hong-kong-mass-passing-2018",
+   "man-utd-adidas-minimum-guarantee"
+  ],
+  [
+   "almoez-ali-asian-cup-2019-goals",
+   "sutton-arsenal-fa-cup-crowd",
+   "j1-2024-total-attendance"
+  ],
+  [
+   "australia-france-wwc23-shootout-kicks",
+   "frauen-bundesliga-2526-average",
+   "wc26-champions-prize"
+  ],
+  [
+   "al-hilal-winning-run",
+   "qatar-football-flag-mosaic",
+   "larsson-celtic-fee"
+  ],
+  [
+   "first-wsl-match-crowd",
+   "bodo-glimt-roma-crowd",
+   "shanghai-world-cup-sticker-mosaic"
+  ],
+  [
+   "tirana-2022-final-club-tickets",
+   "alw-2024-grand-final-crowd",
+   "fc-seoul-2024-home-crowds"
+  ],
+  [
+   "j3-2024-average-crowd",
+   "johan-cruyff-stadium-capacity",
+   "wc26-25-june-attendance"
+  ],
+  [
+   "winterbach-168-hour-match-goals",
+   "juventus-adidas-2019-27-minimum",
+   "wsl-2324-total-attendance"
+  ],
+  [
+   "kerala-penalty-kicks-12-hours",
+   "pele-1970-final-shirt-auction",
+   "al-ittihad-2425-home-crowds"
+  ],
+  [
+   "first-nwsl-match-crowd",
+   "kagawa-dortmund-compensation",
+   "championship-2324-total-attendance"
+  ],
+  [
+   "cambridge-united-shirt-signatures",
+   "wc26-final-fan-festival-crowd",
+   "womens-champions-cup-2026-winners-prize"
   ]
  ],
  "questions": [
@@ -1893,6 +1948,376 @@
    "source": {
     "name": "ESPN",
     "url": "https://global.espn.com/football/story/_/id/40945371/nwsl-players-agree-cba-no-draft-expanded-leave"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "trionda-panels",
+   "q": "How many panels made up Trionda, the adidas match ball used at the 2026 World Cup?",
+   "answer": 4,
+   "unit": "panels",
+   "how": "Al Rihla, the ball at the 2022 World Cup, had 20, and Trionda had the fewest panels of any World Cup ball.",
+   "source": {
+    "name": "The Conversation",
+    "url": "https://theconversation.com/we-tested-the-new-world-cup-ball-this-is-what-you-need-to-know-about-how-it-will-fly-dip-and-swerve-280781"
+   }
+  },
+  {
+   "id": "hong-kong-mass-passing-2018",
+   "q": "In July 2018, during the World Cup in Russia, Hong Kong set a Guinness World Record for the most people passing a football. How many people took part?",
+   "answer": 1218,
+   "unit": "people",
+   "how": "The participants were of all ages, most of them from the Chelsea FC soccer school and other local clubs in Hong Kong.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/523964-most-people-passing-a-football-soccer-ball"
+   }
+  },
+  {
+   "id": "man-utd-adidas-minimum-guarantee",
+   "q": "In July 2014 Manchester United agreed a ten-year kit deal with Adidas, starting in 2015-16. What minimum guarantee did the club announce for the whole deal, in pounds?",
+   "answer": 750000000,
+   "unit": "pounds",
+   "how": "Nike, the outgoing supplier, had been paying United £23.5 million a year, and the new deal paid more than double Real Madrid's £31 million a year from Adidas.",
+   "source": {
+    "name": "Manchester United (statement quoted by the Guardian)",
+    "url": "https://www.theguardian.com/football/2014/jul/14/manchester-united-kit-deal-adidas"
+   },
+   "prefix": "£"
+  },
+  {
+   "id": "almoez-ali-asian-cup-2019-goals",
+   "q": "Qatar won the 2019 Asian Cup in the United Arab Emirates, their first continental title. How many goals did their striker Almoez Ali score at the tournament?",
+   "answer": 9,
+   "unit": "goals",
+   "how": "He scored four in one group game against North Korea, and he scored again in the final against Japan.",
+   "source": {
+    "name": "AFC",
+    "url": "https://www.the-afc.com/en/national/afc_asian_cup/news/record-breaker_almoez_ali_named_mvp.html"
+   }
+  },
+  {
+   "id": "sutton-arsenal-fa-cup-crowd",
+   "q": "Non-league Sutton United hosted Arsenal at Gander Green Lane in the fifth round of the FA Cup in February 2017. How many people watched Arsenal win 2-0?",
+   "answer": 5013,
+   "unit": "people",
+   "how": "Sutton were averaging 1,561 at home that season before the tie, and this game sold the ground out.",
+   "source": {
+    "name": "BBC Sport (archived match page)",
+    "url": "https://web.archive.org/web/20191128211249/https://www.bbc.com/sport/football/38952752"
+   }
+  },
+  {
+   "id": "j1-2024-total-attendance",
+   "q": "In the 2024 J1 League season, Japan's top flight, how many people in total attended league matches?",
+   "answer": 7734871,
+   "unit": "people",
+   "how": "Twenty clubs played 380 matches, and the final matchweek alone drew 302,381.",
+   "source": {
+    "name": "J.League",
+    "url": "https://aboutj.jleague.jp/seasonreview2024/en/topics/attendances/"
+   }
+  },
+  {
+   "id": "australia-france-wwc23-shootout-kicks",
+   "q": "Australia beat France 7-6 on penalties in the quarter-final of the 2023 Women's World Cup in Brisbane. How many penalties were taken in the shoot-out?",
+   "answer": 20,
+   "unit": "penalties",
+   "how": "Australia's goalkeeper took one herself and hit the post, and it became the longest shoot-out at any World Cup, men's or women's.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/757267-longest-penalty-shootout-at-a-fifa-womens-world-cup"
+   }
+  },
+  {
+   "id": "frauen-bundesliga-2526-average",
+   "q": "What was the average attendance per match in the 2025-26 Frauen-Bundesliga, Germany's top women's league?",
+   "answer": 3592,
+   "unit": "people",
+   "how": "The league had grown from 12 to 14 clubs that season, and Bayern Munich won it without losing a game.",
+   "source": {
+    "name": "DFB",
+    "url": "https://www.dfb.de/news/zahlen-daten-fakten-rekordsaison-setzt-neue-massstaebe"
+   }
+  },
+  {
+   "id": "wc26-champions-prize",
+   "q": "The 2026 World Cup in the USA, Canada and Mexico was the first with 48 teams. How much prize money did FIFA set for the champions, in US dollars?",
+   "answer": 50000000,
+   "unit": "dollars",
+   "how": "Teams knocked out in the group stage got $9 million each, and the payment grew with every round reached.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/organisation/fifa-council/media-releases/council-approves-record-breaking-world-cup-2026-financial-contribution"
+   },
+   "prefix": "$"
+  },
+  {
+   "id": "al-hilal-winning-run",
+   "q": "Al Hilal's winning run in all competitions began in September 2023 and ended with a 4-2 defeat away to Al Ain in the Asian Champions League semi-final in April 2024. How many matches in a row did they win?",
+   "answer": 34,
+   "unit": "matches",
+   "how": "The run took in four competitions: the Saudi Pro League, the King Cup, the Saudi Super Cup and the Asian Champions League.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/607241-most-consecutive-association-football-victories-all-competitions-mens-footba"
+   }
+  },
+  {
+   "id": "qatar-football-flag-mosaic",
+   "q": "Two days before the 2022 World Cup kicked off, a Guinness World Record mosaic of Qatar's flag was laid out in Doha using real size-5 footballs in two colours. How many footballs did it use?",
+   "answer": 6350,
+   "unit": "footballs",
+   "how": "The balls were FIFA-approved, inflated to the correct pressure and packed together with no gaps.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/607542-largest-football-soccer-ball-mosaic-flag"
+   }
+  },
+  {
+   "id": "larsson-celtic-fee",
+   "q": "How much did Celtic pay Feyenoord for Henrik Larsson in July 1997, in pounds?",
+   "answer": 650000,
+   "unit": "pounds",
+   "how": "He went to court to uphold a clause in his Feyenoord contract, and Celtic's own history calls the fee a bargain.",
+   "source": {
+    "name": "Celtic FC",
+    "url": "https://www.celticfc.com/players/legends/henrik-larsson/"
+   },
+   "prefix": "£"
+  },
+  {
+   "id": "first-wsl-match-crowd",
+   "q": "The first ever Women's Super League match was Chelsea against Arsenal at Imperial Fields, the home of Tooting & Mitcham, in April 2011. How many spectators were there?",
+   "answer": 2510,
+   "unit": "spectators",
+   "how": "It was played at Imperial Fields, the home of Tooting & Mitcham, and the BBC called the crowd practically unheard of in women's club football at the time.",
+   "source": {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/football/2011/apr/13/womens-super-league-arsenal-chelsea"
+   }
+  },
+  {
+   "id": "bodo-glimt-roma-crowd",
+   "q": "Bodø/Glimt beat José Mourinho's Roma 6-1 in the Conference League at Aspmyra in October 2021. How many people were in the crowd?",
+   "answer": 5652,
+   "unit": "people",
+   "how": "It was a Thursday group game in October at Bodø/Glimt's own ground, north of the Arctic Circle.",
+   "source": {
+    "name": "ESPN",
+    "url": "https://www.espn.com/soccer/match?gameId=618949"
+   }
+  },
+  {
+   "id": "shanghai-world-cup-sticker-mosaic",
+   "q": "During the 2018 World Cup, people across China helped build a Guinness record sticker mosaic of star players from all 32 teams, finished in Shanghai in July 2018. How many stickers did it use?",
+   "answer": 154000,
+   "unit": "stickers",
+   "how": "More than half a million people helped, and each sticker measured 5 cm by 5 cm.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/news/commercial/2018/8/more-than-500-000-people-help-create-worlds-largest-sticker-mosaic-for-the-world-534659"
+   }
+  },
+  {
+   "id": "tirana-2022-final-club-tickets",
+   "q": "Roma and Feyenoord met in the first Conference League final, at the National Arena in Tirana in May 2022. How many tickets did UEFA allocate to each club?",
+   "answer": 4000,
+   "unit": "tickets",
+   "how": "The stadium held 20,000 for the final, and UEFA put 8,500 tickets on sale to fans worldwide.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/news-media/news/0275-151c25cfa278-0141078e9fad-1000--2022-uefa-europa-conference-league-final-ticket-sales-lau/"
+   }
+  },
+  {
+   "id": "alw-2024-grand-final-crowd",
+   "q": "How many people watched Sydney FC beat Melbourne City 1-0 in the A-League Women grand final at AAMI Park in Melbourne in May 2024?",
+   "answer": 7671,
+   "unit": "people",
+   "how": "It was the second-biggest crowd an A-League Women grand final had drawn, at the end of a record season for the league after the 2023 Women's World Cup.",
+   "source": {
+    "name": "ABC News",
+    "url": "https://abc.gov.au/news/2024-05-04/a-league-women-grand-final-live-blog/103800198"
+   }
+  },
+  {
+   "id": "fc-seoul-2024-home-crowds",
+   "q": "FC Seoul signed Jesse Lingard before the 2024 K League 1 season. How many people in total came to Seoul's home league matches that season, a record for a K League club?",
+   "answer": 501091,
+   "unit": "people",
+   "how": "Their home match against Incheon United in March drew 51,670 to Seoul World Cup Stadium.",
+   "source": {
+    "name": "The Korea Times (Yonhap)",
+    "url": "https://koreatimes.co.kr/www/nation/2025/01/600_389463.html"
+   }
+  },
+  {
+   "id": "j3-2024-average-crowd",
+   "q": "What was the average attendance per match in the 2024 J3 League, the third tier of Japanese professional football?",
+   "answer": 3378,
+   "unit": "people",
+   "how": "The J1 League above it averaged 20,355 a match that season.",
+   "source": {
+    "name": "J.League",
+    "url": "https://www.jleague.jp/corporate/pressrelease/article/15360"
+   }
+  },
+  {
+   "id": "johan-cruyff-stadium-capacity",
+   "q": "Barcelona opened the Estadi Johan Cruyff in August 2019 as the new home of Barça Women and Barça B. How many spectators did it hold when it opened?",
+   "answer": 6000,
+   "unit": "spectators",
+   "how": "Barça Women and Barça B games moved there from the old Miniestadi, and it holds a small fraction of what the Camp Nou does.",
+   "source": {
+    "name": "FC Barcelona",
+    "url": "https://www.fcbarcelona.com/en/club/facilities/johan-cruyff"
+   }
+  },
+  {
+   "id": "wc26-25-june-attendance",
+   "q": "Six group matches were played at the 2026 World Cup on 25 June 2026. How many spectators attended them in total, according to FIFA?",
+   "answer": 426834,
+   "unit": "spectators",
+   "how": "Stadiums at that World Cup were 99.7 per cent full on average across all 104 matches.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/en/tournament-organisation/fifa-world-cup-2026-by-the-numbers/fan-experience"
+   }
+  },
+  {
+   "id": "winterbach-168-hour-match-goals",
+   "q": "SF Winterbach and TGIF-EC Wallhalben played one football match lasting 168 hours in Winterbach, Germany, in 2019, a Guinness World Record. How many goals did Wallhalben, the winners, score?",
+   "answer": 1830,
+   "unit": "goals",
+   "how": "The game ran from 29 May to 5 June 2019, and Winterbach lost it by just 33 goals.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/longest-marathon-playing-football-soccer"
+   }
+  },
+  {
+   "id": "juventus-adidas-2019-27-minimum",
+   "q": "In December 2018 Juventus extended their Adidas kit deal to cover eight seasons, from 2019-20 to 2026-27. What was the minimum fixed amount Adidas would pay over those eight seasons, in euros?",
+   "answer": 408000000,
+   "unit": "euros",
+   "how": "Royalties and performance bonuses came on top, and Adidas also gave the club a one-off €15 million bonus for 2018.",
+   "source": {
+    "name": "Juventus",
+    "url": "https://www.juventus.com/en/news/articles/adidas-juventus-2027"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "wsl-2324-total-attendance",
+   "q": "How many people in total attended Women's Super League matches in the 2023-24 season, according to the league?",
+   "answer": 971977,
+   "unit": "people",
+   "how": "Arsenal set the league's single-match crowd record three times that season, yet the average gate across the division was far smaller.",
+   "source": {
+    "name": "WSL Football",
+    "url": "https://www.wslfootball.com/news/record-breaking-2023-24-barclays-wsl-season-concludes"
+   }
+  },
+  {
+   "id": "kerala-penalty-kicks-12-hours",
+   "q": "In January 2023, a football stadium in Malappuram, in the Indian state of Kerala, set a Guinness World Record for the most people to take a penalty kick in 12 hours. How many people took one?",
+   "answer": 4470,
+   "unit": "people",
+   "how": "The attempt was organised by Kerala's sports department to promote football, and Guinness says almost everyone there wore a football shirt.",
+   "source": {
+    "name": "Guinness World Records",
+    "url": "https://guinnessworldrecords.com/world-records/514902-most-people-to-shoot-a-football-soccer-penalty-kick-in-12-hours"
+   }
+  },
+  {
+   "id": "pele-1970-final-shirt-auction",
+   "q": "In March 2002, Christie's in London sold the shirt Pelé wore in the 1970 World Cup final, which Italy's Roberto Rosato had swapped with him at the final whistle. What did it sell for, in pounds?",
+   "answer": 157750,
+   "unit": "pounds",
+   "how": "Christie's had estimated it at £30,000 to £50,000, and it was bought by an anonymous bidder on the telephone.",
+   "source": {
+    "name": "Christie's",
+    "url": "https://www.christies.com/en/stories/football-treasures-to-celebrate-2026-fifa-world-cup-4a072732c63b48da96daa47f5ebad13e"
+   },
+   "prefix": "£"
+  },
+  {
+   "id": "al-ittihad-2425-home-crowds",
+   "q": "Al-Ittihad won the 2024-25 Saudi Pro League. How many people in total attended their home league matches that season, according to the league?",
+   "answer": 594326,
+   "unit": "people",
+   "how": "They played 17 home league games that season, and Al-Ahli drew the second-biggest home total in the league.",
+   "source": {
+    "name": "Saudi Pro League",
+    "url": "https://www.spl.com.sa/ar/news/al-ittihad-tops-rsl-attendance"
+   }
+  },
+  {
+   "id": "first-nwsl-match-crowd",
+   "q": "The first ever NWSL match was FC Kansas City against the Portland Thorns, a 1-1 draw in Overland Park, Kansas, in April 2013. How many people were in the crowd?",
+   "answer": 6784,
+   "unit": "people",
+   "how": "It was played at a school district stadium, and it was a sell-out.",
+   "source": {
+    "name": "ESPN",
+    "url": "https://www.espn.co.uk/football/story/_/id/44207067/when-did-nwsl-teams-begin-playing-key-years-know"
+   }
+  },
+  {
+   "id": "kagawa-dortmund-compensation",
+   "q": "How much did Borussia Dortmund pay Cerezo Osaka when they signed the 21-year-old Shinji Kagawa from Japan in the summer of 2010, in euros?",
+   "answer": 350000,
+   "unit": "euros",
+   "how": "It was paid as compensation rather than a transfer fee, for a player from a club newly promoted to Japan's top division, and he scored twice against Schalke that September.",
+   "source": {
+    "name": "UEFA",
+    "url": "https://www.uefa.com/uefaeuropaleague/news/01e9-0e7591a21363-7f7f6acda123-1000--kagawa-exceeds-dortmund-s-expectations/"
+   },
+   "prefix": "€"
+  },
+  {
+   "id": "championship-2324-total-attendance",
+   "q": "According to the EFL, how many people in total attended Championship matches in the 2023-24 season, a record for England's second tier?",
+   "answer": 12723678,
+   "unit": "people",
+   "how": "Twenty-four clubs played 46 league games each, and the division drew bigger total crowds that season than Spain's La Liga or Italy's Serie A.",
+   "source": {
+    "name": "EFL",
+    "url": "https://www.efl.com/news/2024/june/11/efl-highest-attended-league-body-in-europe/"
+   }
+  },
+  {
+   "id": "cambridge-united-shirt-signatures",
+   "q": "In late 2024, Cambridge United set a Guinness World Record for the most signatures on a piece of sports memorabilia: a giant replica shirt carried around the local community. How many signatures did it collect?",
+   "answer": 2146,
+   "unit": "signatures",
+   "how": "The shirt was a size 40XL, and a Guinness adjudicator presented the certificate at half-time of a game against Shrewsbury Town.",
+   "source": {
+    "name": "Cambridge United",
+    "url": "https://www.cambridgeunited.com/news/united-break-guinness-world-recordtm-most-signatures-shirt"
+   }
+  },
+  {
+   "id": "wc26-final-fan-festival-crowd",
+   "q": "Spain beat Argentina in the 2026 World Cup final on 19 July. According to FIFA, how many fans watched the final at the eight FIFA Fan Festival sites still open that day?",
+   "answer": 263972,
+   "unit": "fans",
+   "how": "Across the whole tournament the fan festivals in 13 host cities drew more than nine million visitors, but by the final only eight sites were still running.",
+   "source": {
+    "name": "FIFA",
+    "url": "https://inside.fifa.com/organisation/media-releases/fan-festival-extends-historic-world-cup-2026-experience-millions-record-breaking-celebrations-host-countries"
+   }
+  },
+  {
+   "id": "womens-champions-cup-2026-winners-prize",
+   "q": "The first FIFA Women's Champions Cup, for the champion clubs of each continent, was decided in London in February 2026. How much prize money did FIFA set for the winners, in US dollars?",
+   "answer": 2300000,
+   "unit": "dollars",
+   "how": "The losing semi-finalists got $200,000 each, and FIFA called the winners' payout the biggest single award in women's club football.",
+   "source": {
+    "name": "BBC Sport",
+    "url": "https://www.bbc.com/sport/football/articles/cd6wzqdgqx2o"
    },
    "prefix": "$"
   }
