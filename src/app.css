@@ -107,7 +107,7 @@
    drop to --green-ink for AA. (0,3,0) beats the later per-category (0,2,0). */
 
 /* Smooth theme transitions */
-.opt,.mode-item,.q-card,.settings-card,.settings-panel,.sbar-box,.rc,.tf-rc,.sbox,.pc,.icon-btn,.back-btn,.typed-inp{
+.opt,.mode-item,.q-card,.settings-card,.settings-panel,.sbar-box,.rc,.tf-rc,.pc,.icon-btn,.back-btn,.typed-inp{
   transition:background 0.18s,border-color 0.15s,color 0.18s;
 }
 /* Global: kill the grey/white tap flash Safari draws on every tappable element. */
@@ -253,7 +253,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.play-card:focus-visible
 .pill--amber{background:rgba(255,193,7,0.15);color:var(--gold);}
 .pill--neutral{background:rgba(255,255,255,0.08);color:var(--t2);}
 .app{max-width:420px;margin:0 auto;padding:0 20px 0;min-height:100vh;min-height:100dvh;background:var(--bg);transition:none;-webkit-overflow-scrolling:touch;}
-.mi-name,.sr-label,.sr-desc,.settings-row,.tab-label,.lcard-t,.lcard-s,.rc-title,.score-pct,.sbox-k,.badge-name,.profile-iq-line,.profile-level-badge{font-size:14px;}
+.mi-name,.sr-label,.sr-desc,.settings-row,.tab-label,.lcard-t,.lcard-s,.rc-title,.score-pct,.badge-name,.profile-iq-line,.profile-level-badge{font-size:14px;}
 .q-text{font-size:18px !important;}
 .sbar{position:sticky;top:0;z-index:10;height:env(safe-area-inset-top,0);background:var(--bg);}
 .hdr{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 0 4px;}
@@ -270,7 +270,6 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.play-card:focus-visible
 .icon-btn:active{transform:scale(0.95);}
 .screen{animation:none;opacity:1;-webkit-overflow-scrolling:touch;}
 .tab-content{animation:none;opacity:1;-webkit-overflow-scrolling:touch;}
-@keyframes sIn{from{transform:translateY(4px);}to{transform:translateY(0);}}
 /* ── HOME STAT CHIPS (top row: IQ / Streak / Games) ── */
 /* Home section title — sentence-case header for grouped content (Daily,
    More modes). Different from .ds-eyebrow (which stays UPPERCASE/muted
@@ -949,11 +948,11 @@ html.native-app ::-webkit-scrollbar{display:none;}
    play. .rc above stays: the daily card still takes its margin and border from it. The 28px top clears
    the results back button (44px tall at top 8), which overlapped the card's corner. */
 .tf-rc{background:var(--s1);border:none;border-radius:var(--r);padding:26px 20px;text-align:center;margin:28px 0 14px;box-shadow:0 4px 20px rgba(0,0,0,0.4);}
-.rc-icon{font-size:40px;margin-bottom:10px;animation:iconPop 0.5s var(--ease-pop);}
-@keyframes iconPop{from{transform:scale(0.3);opacity:0;}to{transform:scale(1);opacity:1;}}
-.score-big{animation:scoreReveal 0.6s var(--ease-pop) 0.15s both;}
-@keyframes scoreReveal{from{transform:scale(0.5) translateY(10px);opacity:0;}to{transform:scale(1) translateY(0);opacity:1;}}
-.rc-title{animation:sIn 0.4s var(--ease-out) 0.05s both;}
+/* ONE ENTRANCE (motion batch E, item 32; Alex, 14 Dec 2026): the card and the perfect line under it
+   fade and rise together, once. Everything inside is still: the emoji's pop (iconPop, from 0.3), the
+   score's pop (scoreReveal, from 0.5), the title's slide and the three counting boxes are gone. */
+.tf-fin{animation:tf-in .3s var(--ease-out) both;}
+@keyframes tf-in{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
 .rc-title{font-size:24px;font-weight:800;letter-spacing:-0.4px;margin-bottom:4px;}
 .rc-sub{font-size:13px;color:var(--t2);}
 /* ⚠️ EVERY SCORE WAS CELEBRATION GREEN, INCLUDING 1/7. The accent is the app's
@@ -963,22 +962,13 @@ html.native-app ::-webkit-scrollbar{display:none;}
 .score-big{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:60px;font-weight:700;color:var(--text);line-height:1;margin:12px 0 2px;letter-spacing:-0.02em;}
 .score-big.is-strong{color:var(--accent);}
 .score-pct{font-family:var(--font);font-variant-numeric:tabular-nums;font-size:11px;color:var(--t3);}
-.s-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-bottom:14px;}
-.sbox{background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:13px 10px;text-align:center;animation:sboxIn 0.4s var(--ease-out) both;}
-.s-row .sbox:nth-child(1){animation-delay:0.55s;}
-.s-row .sbox:nth-child(2){animation-delay:0.65s;}
-.s-row .sbox:nth-child(3){animation-delay:0.75s;}
-@keyframes sboxIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
-.sbox-v{font-size:22px;font-weight:800;letter-spacing:-0.5px;}
-.sbox-k{font-family:var(--font);font-size:9px;color:var(--t3);margin-top:3px;letter-spacing:0.8px;}
 /* New best / category breakdown callouts.
    Hot Streak's "new best" starts at 150ms, from 0.9 (motion audit item 33, 13 Dec 2026): it
    waited a full second, after a quick player had moved on, and grew from 0.85. True or False's
-   perfect line keeps its old wait and start below: that screen's order is item 32, Alex's call. */
+   perfect line has no entrance of its own since 14 Dec 2026 (item 32): it rides in with its card. */
 .new-best{animation:bestPop 0.6s var(--ease-pop) 0.15s both;text-align:center;margin:10px 0 6px;padding:10px 14px;background:linear-gradient(135deg,rgba(255,204,0,0.15),rgba(255,149,0,0.10));border:1px solid rgba(255,204,0,0.35);border-radius:10px;font-size:14px;font-weight:800;color:var(--gold);letter-spacing:0.2px;}
 @keyframes bestPop{from{opacity:0;transform:scale(0.9);}60%{transform:scale(1.04);}to{opacity:1;transform:scale(1);}}
-.tf-rc ~ .new-best{animation-name:bestPopTf;animation-delay:1s;}
-@keyframes bestPopTf{from{opacity:0;transform:scale(0.85);}60%{transform:scale(1.04);}to{opacity:1;transform:scale(1);}}
+.tf-rc ~ .new-best{animation:none;}
 .iq-result{text-align:center;padding:26px 0 8px;transition:opacity 0.4s;}
 .iq-score-wrap{display:flex;justify-content:center;margin:0 0 4px;}
 .iq-ring-inner{width:120px;height:120px;border-radius:50%;background:var(--s1);display:flex;flex-direction:column;align-items:center;justify-content:center;}
@@ -4387,7 +4377,7 @@ body.biq-web.in-focused-play .fd-appbar { display: none; }
   html .tab-bar.tab-bar--tucked,html.native-app .tab-bar.tab-bar--tucked{transform:none !important;}
   .tab-bar.tab-bar,html.native-app .tab-bar.tab-bar{transition:opacity .2s ease !important;}
   .state-spin,.btn-spin,.avatar-spinner{animation-duration:1.2s !important;animation-iteration-count:infinite !important;}
-  .score-big,.rc-title,.s-row .sbox,.new-best,.tt-club{animation-delay:0s !important;}
+  .new-best,.tt-club{animation-delay:0s !important;}
   /* Onboarding's answer (motion batch D): the verdict and "Let's play" fade in over 150ms, together,
      with no scale and no wait. */
   .onboard-sample-fb.is-new,.onboard-wrap.is-sample .onboard-btn-inline.is-new{animation-name:fadeIn !important;animation-duration:150ms !important;animation-delay:0s !important;}

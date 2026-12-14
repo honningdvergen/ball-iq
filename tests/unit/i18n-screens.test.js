@@ -672,6 +672,16 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // "<b>N</b>", N the score in the card's own aria-label; Hot Streak's span becomes its score; True or
 // False's big span and its three boxes become N, T-N and P%). Each old entry rewritten by it equals
 // its new render byte for byte. Script: ball-iq-audit/2026-12-11/motion-audit/after-E/how/golden11.py.
+// INTENDED CHANGE, 14 Dec 2026 (motion batch E, item 32: True or False's result like Hot Streak's;
+// Alex, 14 Dec: "Yes, all five"). Three entries moved, "true or false: perfect 10", "true or false:
+// 7 of 10" and "true or false: 3 of 10", and only those. The golden was proven to re-serialise byte
+// for byte first, and the new render was dumped with a temporary copy of this test (93 of 96
+// byte-identical). The rule, exact: the label '>✅ True or False</span>' becomes '>True or False</span>'
+// (no emoji on this screen); the emoji '<div class="rc-icon">E</div>' is cut; the three boxes,
+// from '<div class="s-row">' up to the '<div class="results-actions"' after it, are cut; and
+// '<div class="tf-rc">' becomes '<div class="tf-fin"><div class="tf-rc">' with '</div>' put before
+// '<div class="results-actions"' (the one entrance wraps the card and the perfect line). Each old
+// entry rewritten by it equals its new render byte for byte. Script: after-E/how/golden32.py there.
 const GOLDEN =JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

@@ -99,29 +99,36 @@ export function HotStreakResults({ result, onRetry, onHome, onShare, prevBest, w
 }
 
 // ─── TRUE OR FALSE RESULTS ────────────────────────────────────────────────────
+// The card's one entrance (app.css .tf-fin, .3s): the score's buzz and a perfect run's confetti wait for it.
+const TF_LANDS_MS = 300;
 export function TrueFalseResults({ result, onRetry, onHome, onShare }) {
   const { score, total } = result;
   const pct = Math.round((score / total) * 100);
   const isPerfect = score === total;
   const t = useT();
   useEffect(() => { if (isPerfect) haptic("levelup"); }, [isPerfect]);
-  // No count-up (motion batch E, item 11, 14 Dec 2026): the score's buzz comes as its pop lands
-  // (scoreReveal, 0.6s after 0.15s).
-  useEffect(() => buzzOnLanding(haptic, score, 750), []); // eslint-disable-line react-hooks/exhaustive-deps
-  const emoji = pct === 100 ? "🧠" : pct >= 80 ? "✅" : pct >= 60 ? "⚽" : pct >= 40 ? "🤔" : "❌";
+  // No count-up (motion batch E, item 11, 14 Dec 2026): the score's buzz comes as the card lands.
+  useEffect(() => buzzOnLanding(haptic, score, TF_LANDS_MS), []); // eslint-disable-line react-hooks/exhaustive-deps
   // resultVerdict's bands, in the player's language (the share text keeps resultVerdict's English).
   const title = t(pct === 100 ? "rv.100" : pct >= 80 ? "rv.80" : pct >= 60 ? "rv.60" : pct >= 40 ? "rv.40" : "rv.0");
   const xpEarned = score * 8;
   return (
     <div className="screen foot-clear" style={{paddingTop:8, position:"relative"}}>
       {/* A perfect run only (motion batch E, item 10, 14 Dec 2026): it fell at 80% or more. */}
-      {isPerfect && <Confetti />}
+      {isPerfect && <Confetti delay={TF_LANDS_MS} />}
       <ResultsCloseBtn onClose={onHome} />
       <div style={{textAlign:"center",padding:"8px 0 4px"}}>
-        <span style={{fontSize:10,fontFamily:"'Inter',sans-serif",color:"var(--accent)",letterSpacing:2}}>{t("tf.label")}</span>
+        {/* The mode's name without the label's emoji (item 32: no emoji on this screen; the game's own header keeps tf.label). */}
+        <span style={{fontSize:10,fontFamily:"'Inter',sans-serif",color:"var(--accent)",letterSpacing:2}}>{t("help.truefalse.title")}</span>
       </div>
+      {/* LIKE HOT STREAK (motion batch E, item 32; Alex, 14 Dec 2026: "Yes, all five"). One
+          entrance: the card, with the perfect line under it, fades and rises once (app.css
+          .tf-fin, 300ms). Gone: the emoji over the title, which popped from a third of its size,
+          the score's own pop, and the three boxes that said the score again ("Correct", "Wrong",
+          "Accuracy") arriving one by one, each counting. Hot Streak's clean-up of 11 Nov is the
+          model: the number, the verdict, one line, the buttons. */}
+      <div className="tf-fin">
       <div className="tf-rc">
-        <div className="rc-icon">{emoji}</div>
         <div className="rc-title">{title}</div>
         {/* The accent is the app's "this went well" signal, so it is earned
             rather than automatic — 1/7 in celebration green misreads the
@@ -130,11 +137,6 @@ export function TrueFalseResults({ result, onRetry, onHome, onShare }) {
       </div>
 
       {isPerfect && total >= 10 && <div className="new-best">{t("tf.perfect")}</div>}
-
-      <div className="s-row">
-        <div className="sbox"><div className="sbox-v" style={{color:"var(--green)"}}>{score}</div><div className="sbox-k">{t("rs.correct")}</div></div>
-        <div className="sbox"><div className="sbox-v" style={{color:"var(--red)"}}>{total - score}</div><div className="sbox-k">{t("rs.wrong")}</div></div>
-        <div className="sbox"><div className="sbox-v" style={{color:"var(--gold)"}}>{pct}%</div><div className="sbox-k">{t("home.rail.accuracy")}</div></div>
       </div>
       <div className="results-actions" style={{marginTop:14}}>
         <button className="btn-3d" onClick={onRetry}>{t("tf.again")}</button>

@@ -563,7 +563,6 @@ export default {
   'rs.bestStreak': 'Mejor racha',
   'rs.correct': 'Aciertos',
   'rs.answered': 'Respondidas',
-  'rs.wrong': 'Fallos',
   'tag.0': 'Ronda difícil.',
   'tag.1': 'Buen intento.',
   'tag.2': 'Buena actuación.',

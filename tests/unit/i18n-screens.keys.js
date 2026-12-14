@@ -149,7 +149,6 @@ export const STEP4_EN = {
   'rs.bestStreak': "Best streak",
   'rs.correct': "Correct",
   'rs.answered': "Answered",
-  'rs.wrong': "Wrong",
   'tag.0': "Tough round.",
   'tag.1': "Solid effort.",
   'tag.2': "Strong showing.",

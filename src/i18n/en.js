@@ -668,7 +668,6 @@ export default registerEnglish({
   'rs.bestStreak': 'Best streak',
   'rs.correct': 'Correct',
   'rs.answered': 'Answered',
-  'rs.wrong': 'Wrong',
   // The tier line under a score (lib/resultsCopy.js keeps the English for the share card).
   'tag.0': 'Tough round.',
   'tag.1': 'Solid effort.',
