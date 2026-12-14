@@ -82,9 +82,9 @@ async function api(host, params) {
     }
     const j = await r.json();
     if (j.error?.code === 'maxlag') {
-      // server lag comes and goes: wait it out without using up an attempt (up to 3 hours in all)
+      // server lag comes and goes: wait it out without using up an attempt (up to about 6 hours in all)
       lagWaits++;
-      if (lagWaits > 1100) throw new Error(`${host} lagged for hours`);
+      if (lagWaits > 2200) throw new Error(`${host} lagged for hours`);
       const s = Math.max(ra, 10);
       if (lagWaits === 1 || lagWaits % 10 === 0) log(`maxlag on ${host} (${j.error.lag?.toFixed?.(1)}s); waiting ${s}s (wait ${lagWaits})`);
       lagSeconds += s;
@@ -261,7 +261,7 @@ async function wikidata(ids) {
     for (const [id, e] of Object.entries(j.entities || {})) {
       const val = (p) => (e.claims?.[p] || []).filter((c) => c.rank !== 'deprecated').map((c) => c.mainsnak?.datavalue?.value).filter((v) => typeof v === 'string');
       const names = [...Object.values(e.labels || {}).map((l) => l.value), ...Object.values(e.aliases || {}).flat().map((a) => a.value)];
-      out.set(id, { p18: val('P18'), p373: val('P373'), names: [...new Set(names)], redirectTo: e.redirects?.to });
+      out.set(e.redirects?.from || id, { p18: val('P18'), p373: val('P373'), names: [...new Set(names)], redirectTo: e.redirects?.to });
     }
   }
   return out;
