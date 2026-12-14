@@ -345,18 +345,20 @@ async function main() {
   const order = LIMIT ? buildOrder().slice(0, LIMIT) : buildOrder();
   const nChunks = Math.ceil(order.length / CHUNK);
   log(`list: ${order.length} players in ${nChunks} files of ${CHUNK}`);
-  // Wikidata first, for the whole list (batched, cached), so Commons work never waits on Wikidata lag
+  // Wikidata records are cached; each file of 500 fetches only those it still lacks (batched), so files
+  // whose records are already in hand never wait on Wikidata lag
   const cacheFile = path.join(OUT, '.wikidata-cache.json');
   const cache = fs.existsSync(cacheFile) ? JSON.parse(fs.readFileSync(cacheFile, 'utf8')) : {};
-  const missing = order.map((p) => p.id).filter((id) => !cache[id]);
-  log(`Wikidata records: ${order.length - missing.length} cached, ${missing.length} to fetch`);
-  for (let i = 0; i < missing.length; i += 500) {
-    const got = await wikidata(missing.slice(i, i + 500));
+  log(`Wikidata records cached: ${order.filter((p) => cache[p.id]).length}/${order.length}`);
+  const ensureWikidata = async (players) => {
+    const missing = players.map((p) => p.id).filter((id) => !(id in cache));
+    if (!missing.length) return;
+    const got = await wikidata(missing);
     for (const [id, rec] of got) cache[id] = rec;
+    for (const id of missing) if (!cache[id]) cache[id] = null;
     fs.writeFileSync(cacheFile, JSON.stringify(cache));
-    log(`  Wikidata: ${Math.min(i + 500, missing.length)}/${missing.length}`);
-  }
-  for (const [id, rec] of Object.entries(cache)) WD.set(id, rec);
+    log(`  Wikidata: fetched ${missing.length} records`);
+  };
   let ran = 0;
   for (let c = 0; c < nChunks && ran < MAX_CHUNKS; c++) {
     const nnn = String(c + 1).padStart(3, '0');
@@ -364,6 +366,9 @@ async function main() {
     if (fs.existsSync(final)) continue;
     const partial = path.join(OUT, `.partial-${nnn}.json`);
     const players = order.slice(c * CHUNK, (c + 1) * CHUNK);
+    await ensureWikidata(players);
+    WD.clear();
+    for (const p of players) if (cache[p.id]) WD.set(p.id, cache[p.id]);
     const done = new Map(fs.existsSync(partial) ? JSON.parse(fs.readFileSync(partial, 'utf8')).map((r) => [r.id, r]) : []);
     log(`file ${nnn}: ${players.length} players (${done.size} already done), groups ${[...new Set(players.map((p) => p.group))].join('')}`);
     let lastSave = 0;
