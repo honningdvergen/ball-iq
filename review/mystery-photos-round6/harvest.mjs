@@ -14,7 +14,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../.
 const OUT = process.env.OUT_DIR || path.join(ROOT, 'review/mystery-photos-round6');
 const UA = 'player-photo-research/1.0';
 const CHUNK = 500;
-const MAC_ROUND = 1500;          // the first 1,500 pool players without a photo, in fame order, are the Mac's round
+const MAC_ROUND = 1500;          // the Mac's round: the ids in skip-mac-round5.txt
 const MIN_SHORT = 600;
 const CAT_FILE_CAP = 1000;
 const MIN_GAP_MS = Number(process.env.MIN_GAP_MS || 1100);
@@ -32,7 +32,8 @@ function buildOrder() {
   const spells = readJson('src/data/mysteryCareers.json').p;
   const rank = new Map(pool.map((p, i) => [p.id, i + 1]));
   const noPhoto = pool.filter((p) => !lean[p.id]);
-  const mac = new Set(noPhoto.slice(0, MAC_ROUND).map((p) => p.id));
+  const mac = new Set(fs.readFileSync(path.join(ROOT, 'review/mystery-photos-round6/skip-mac-round5.txt'), 'utf8').match(/Q\d+/g));
+  if (mac.size !== MAC_ROUND) throw new Error(`skip-mac-round5.txt holds ${mac.size} ids, expected ${MAC_ROUND}`);
   const todo = noPhoto.filter((p) => !mac.has(p.id) && !reserved.has(p.id));
   const groupOf = (p) => {
     const sp = spells[p.id] || [];

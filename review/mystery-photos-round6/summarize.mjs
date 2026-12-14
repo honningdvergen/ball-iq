@@ -40,7 +40,7 @@ Records only: nothing was downloaded and no face was looked at. The Mac still ha
 ## Who is in the list
 
 - \`src/data/mysteryPool.json\` (fame order), minus every id in \`src/data/mysteryPhotoLean.json\`, minus the reserved set, minus the Mac's round.
-- **The Mac's 1,500.** The brief's list of ids to skip was cut short after 26 ids. Those 26 are exactly the first 26 pool players without a photo in \`mysteryPhotoLean.json\`, in pool (fame) order. So this round treats the Mac's round as **the first 1,500 pool players without a photo, in that order**. If the Mac's list differs, check its ids against these files before fetching.
+- **The Mac's 1,500** are the ids in `skip-mac-round5.txt` (the full list, sent by the HQ session because the brief's copy was cut short after 26 ids). It is not simply the first 1,500 players without a photo by fame: 951 of its ids differ from that.
 - Groups, from \`src/data/mysteryCareers.json\` spells \`[club, start, end]\`:
 ${Object.values(G).map((g) => `  - ${g}`).join('\n')}
   - Players born before 1985 whose record still shows an open spell (usually a missing end date) go to b if any spell ended 2015 or later, otherwise c.
