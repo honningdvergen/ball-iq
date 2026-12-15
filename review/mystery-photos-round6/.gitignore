@@ -1,0 +1,4 @@
+.partial-*.json
+.wikidata-cache.json
+harvest.log
+preview/
