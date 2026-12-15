@@ -587,7 +587,7 @@ export const XI_PAGE = {
 export const GAMES_PAGE = {
   slug: 'football-games',
   h1: 'Daily football games',
-  title: 'Daily Football Games | Footle, Daily 7 and More | Ball IQ',
+  title: 'Football Games | Daily Puzzles, Footle and More | Ball IQ',
   description:
     'Play free daily football games in your browser. Guess a surname in Footle, follow a career in Transfer Trail or challenge friends to beat your Daily 7 score.',
   lede: 'Pick a puzzle to play for free. No sign-up needed. A fresh set arrives at midnight.',
