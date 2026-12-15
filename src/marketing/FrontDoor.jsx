@@ -272,7 +272,7 @@ export default function FrontDoor() {
             in the phone header is quiet text since 4 Dec 2026 (no call to
             action in the header, DESIGN.md). */}
         <div className="fd-hero">
-          <h1 className="fd-h1">Football quizzes for {CLUB_INDEX.length} clubs, and new puzzles every day</h1>
+          <h1 className="fd-h1">Daily football games, and quizzes for {CLUB_INDEX.length} clubs</h1>
           <p className="fd-hero-sub">
             <span>Free to play here. Streaks, reminders and 1v1 in the app.</span>
             <span className="fd-hero-badges">
