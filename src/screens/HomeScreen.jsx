@@ -583,7 +583,7 @@ function HomeScreenImpl({
                       says "Done", "Solved in" or "Out of guesses". */}
                   <span className="t7s-icon" aria-hidden="true">{r.icon || <r.Icon size={22} strokeWidth={2} />}{r.done ? <span className={`t7s-done${freshTick(r.key)}`}><Check size={11} strokeWidth={3.5} /></span> : null}</span>
                   <span className="t7s-body">
-                    <span className="t7s-title"><span className="t7s-name">{r.name}</span>{r.no ? <span className="t7s-no">{t("home.row.no", { n: r.no })}</span> : null}</span>
+                    <span className="t7s-title"><span className="t7s-name">{r.name}</span></span>
                     <span className="t7s-sub">{r.sub}</span>
                   </span>
                   <span className="t7s-cta">{t(r.done ? "home.row.review" : r.open ? "home.row.continue" : "common.play")}</span>

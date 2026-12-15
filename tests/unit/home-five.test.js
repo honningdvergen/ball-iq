@@ -22,7 +22,9 @@ describe('the fifth row', () => {
     expect(r.map((x) => x.key)).toEqual(['footle', 'daily', 'trail', 'top10', 'mystery']);
     expect(r[4]).toMatchObject({ style: '--mode:#B9A5FF;--mode-rgb:139,108,240', sub: 'Guess who · from clues', cta: 'Play' });
     expect(g).toContain('aria-label="0/5 today, open History">0/5 today');
-    expect(g).toContain('<span class="t7s-name">Mystery Player</span><span class="t7s-no">No. 88</span>');
+    // 15 Dec 2026 (Alex: "Yes, take them off"): no puzzle number after the name on Home.
+    expect(g).toContain('<span class="t7s-name">Mystery Player</span></span>');
+    expect(g).not.toContain('t7s-no');
     // Once on the whole screen.
     expect(g.match(/Mystery Player/g)).toHaveLength(1);
   });

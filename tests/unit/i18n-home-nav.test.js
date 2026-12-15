@@ -1,3 +1,7 @@
+// INTENDED CHANGE, 15 Dec 2026 (Alex, shown Home with and without: "Yes, take them off"): the daily
+// rows no longer print the puzzle number ("No. 150") after the game's name. The number stays in share
+// text, inside each game and in the archive. The golden was edited by one regex that removed every
+// <span class="t7s-no">…</span> (38 of them, across the scenarios); every other byte is unchanged.
 // INTENDED CHANGE, 15 Dec 2026 (Alex, on the story slides: "can we make our logos like this in the app
 // too? ... especially the footle one looks cleaner"): Footle's mode icon is a bare F in the mode colour
 // (<b class="mode-fg">) instead of a solid green .fh-tile inside the tinted well. The golden was
@@ -381,10 +385,10 @@ describe('Spanish (biq_lang=es)', () => {
     expect(guest).toContain('>0/5 hoy<');
     expect(guest).toContain('aria-label="0/5 hoy, abrir Historial"');
     expect(guest).toContain('<span class="t7s-sub"><span class="t7s-p">Apellido de futbolista</span></span>');
-    expect(guest).toContain('<span class="t7s-title"><span class="t7s-name">Footle</span><span class="t7s-no">N.º 150</span></span>');
+    expect(guest).toContain('<span class="t7s-title"><span class="t7s-name">Footle</span></span>');
     // A line of two pieces: the separator rides with the second, which is the one that gives way.
     expect(guest).toContain('<span class="t7s-sub"><span class="t7s-p">Siete preguntas</span><span class="t7s-p"> · ~3 min</span></span>');
-    expect(guest).toContain('<span class="t7s-no">N.º 150</span>');
+    expect(guest).not.toContain('t7s-no');
     expect(guest).toContain('<span class="t7s-cta">Jugar</span>');
     // 29 Nov 2026: no row carries an aria-label; its printed words name it.
     expect(guest).not.toContain('aria-label="Jugar al Footle de hoy"');

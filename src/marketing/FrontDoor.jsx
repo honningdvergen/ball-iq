@@ -331,7 +331,7 @@ export default function FrontDoor() {
                   <span className="fd-card-ic"><Icon k={d.k} /></span>
                 )}
                 <span className="fd-card-body">
-                  <span className="fd-card-n">{d.n}{d.no ? <span className="fd-card-no"> No. {d.no}</span> : null}</span>
+                  <span className="fd-card-n">{d.n}</span>
                   <span className="fd-card-line">{d.line}</span>
                 </span>
                 <span className={`fd-state${d.done ? (d.lost ? ' is-lost' : ' is-done') : d.st === 'open' ? ' is-open' : ''}`}>{d.done ? d.doneText : d.st === 'open' ? 'In progress' : 'Not played'}</span>
