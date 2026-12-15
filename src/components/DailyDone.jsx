@@ -89,7 +89,7 @@ import "./dailyDone.css";
 // only names + links (the static islands) still draws a well with something in
 // it — an empty tinted square read as a bug on the first web play-through.
 export const DEFAULT_ICON = {
-  footle: <span className="fh-tile fh-tile-green" style={{ "--fh-tile": "22px", borderRadius: 6 }} aria-hidden="true">F</span>,
+  footle: <b className="mode-fg" aria-hidden="true">F</b>,
   daily7: <ClipboardList size={18} strokeWidth={2.2} />,
   trail: <Route size={18} strokeWidth={2.2} />,
   mystery: <UserRoundSearch size={18} strokeWidth={2.2} />,

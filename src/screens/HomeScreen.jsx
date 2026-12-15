@@ -471,7 +471,7 @@ function HomeScreenImpl({
               const rows = [
                 {
                   key: "footle", name: "Footle", no: getFootleNumber(), accent: MODE_ACCENT.footle, rgb: MODE_RGB.footle,
-                  icon: <span className="fh-tile fh-tile-green t7s-f" aria-hidden="true">F</span>,
+                  icon: <b className="mode-fg t7s-fg" aria-hidden="true">F</b>,
                   done: footleDone, open: ws.kind === "in-progress",
                   sub: ws.kind === "won" ? rowLine(t("home.footle.solved"), { n: ws.used })
                     : ws.kind === "lost" ? rowLine(t("home.footle.lost"))

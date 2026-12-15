@@ -1,3 +1,8 @@
+// INTENDED CHANGE, 15 Dec 2026 (Alex, on the story slides: "can we make our logos like this in the app
+// too? ... especially the footle one looks cleaner"): Footle's mode icon is a bare F in the mode colour
+// (<b class="mode-fg">) instead of a solid green .fh-tile inside the tinted well. The golden was
+// rewritten by a script that first proved it re-serialises the old file byte for byte, then made only
+// that one replacement; every other byte is unchanged and the tests pass on the new render.
 // i18n step 2: every user-visible string on Home and in the navigation goes
 // through t() (src/i18n/en.js), with Spanish in es.js.
 //

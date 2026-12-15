@@ -70,7 +70,7 @@ function noon(t) {
 // currentColor — so the caller sets colour on the wrapper, not here.
 function ModeGlyph({ mode, size = 22 }) {
   if (mode === "footle") {
-    return <span style={{ width: 26, height: 26, borderRadius: 7, background: "var(--accent)", color: "var(--grn-ink)", fontWeight: 800, fontSize: 15, display: "inline-flex", alignItems: "center", justifyContent: "center", lineHeight: 1 }}>F</span>;
+    return <b className="mode-fg" style={{ fontSize: Math.round(size * 0.9) }}>F</b>;
   }
   if (mode === "daily7") return <ClipboardList size={size} strokeWidth={2} />;
   if (mode === "trail") return <Route size={size} strokeWidth={2} />;

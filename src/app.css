@@ -448,7 +448,7 @@ button:focus-visible,a:focus-visible,.opt:focus-visible,.play-card:focus-visible
 /* Four chips on a 360-375pt phone leave ~65px each: the labels alone, then
    (review, 14 Oct 2026: the icons pushed "Footle" and "Daily 7" over the gap). */
 @media (max-width:389px){ .dds-chip-icon{display:none;} .dds-chip{padding:0 4px;} }
-.dds-f{display:inline-grid;place-items:center;width:15px;height:15px;border-radius:4px;background:var(--mode);color:#0B1A00;font-size:10px;font-weight:800;line-height:1;}
+.dds-f{display:inline-grid;place-items:center;width:15px;height:15px;color:var(--mode);font-size:14px;font-weight:800;line-height:1;letter-spacing:-.02em;}
 .daily-zone-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-2px 0 12px;padding:0;}
 /* 19px, up from 15px: with the date demoted to a tracked dateline above it
    (HomeScreen.jsx, 2026-09-07) this is the only heading in the strip, so it
@@ -2589,6 +2589,13 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
 .t7s-done.is-pre{opacity:0;transform:scale(0.9);}
 /* Footle's icon is the same green F tile the website's Today block uses. */
 .t7s-icon .t7s-f{--fh-tile:30px;border-radius:8px;}
+/* Footle's mark is a bare F in the mode colour, on the same tinted well every
+   other daily has (Alex 15 Dec 2026, from the story slides: "the footle one
+   looks cleaner than our current one"). It was a solid green tile with a dark F
+   inside the tinted well, a tile within a tile. The FootleHero wordmark keeps
+   its green tile: that is the game's logo, not a mode icon. */
+.mode-fg{display:inline-block;font-weight:800;font-size:19px;line-height:1;letter-spacing:-.02em;color:inherit;-webkit-text-fill-color:currentColor;}
+.t7s-icon .t7s-fg{font-size:24px;color:var(--mode);-webkit-text-fill-color:var(--mode);}
 .t7s-no{margin-left:6px;font-size:12px;font-weight:700;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
 .t7s-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;}
 .t7s-title{font-size:14px;font-weight:800;line-height:1.1;letter-spacing:-0.2px;color:var(--t1);-webkit-text-fill-color:var(--t1);}
