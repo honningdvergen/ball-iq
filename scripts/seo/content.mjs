@@ -586,20 +586,20 @@ export const XI_PAGE = {
 // anchor. ⚠️ NO QUESTION COUNT anywhere in this copy (binding rule).
 export const GAMES_PAGE = {
   slug: 'football-games',
-  h1: 'Football games',
-  title: 'Football Games — Daily Puzzles, Quizzes and Wordle | Ball IQ',
+  h1: 'Daily football games',
+  title: 'Daily Football Games | Footle, Daily 7 and More | Ball IQ',
   description:
-    'Free football games in the browser: Footle, a daily quiz, Transfer Trail, Mystery Player and quiz modes for every club and league. No sign-up.',
-  lede: 'Daily puzzles that reset every midnight, quiz modes for every mood, a quiz for every club — free, in the browser, no sign-up.',
+    'Play free daily football games in your browser. Guess a surname in Footle, follow a career in Transfer Trail or challenge friends to beat your Daily 7 score.',
+  lede: 'Pick a puzzle to play for free. No sign-up needed. A fresh set arrives at midnight.',
   body: [
-    `Ball IQ's football games are built for people who actually know football, not for a two-minute tap-through. The daily puzzles reset every midnight and are the same for everyone: Footle, the football Wordle, where the answer is always a footballer's surname; the Daily 7, seven questions the whole world gets identically so a score is worth comparing; Transfer Trail, a career revealed one club at a time; Top 10, where you name every entry on a list with three lives; Mystery Player, one secret footballer and unlimited guesses, each ranked by how close it is; Football Grid, nine cells and one player for each; and Guess the XI, a famous line-up to name from its positions and shirt numbers.`,
-    `Around them sit the quiz modes — Classic against the clock, Survival where one miss ends it, Hot Streak, Legends for the pre-2000 greats, Chaos for quotes and nicknames, Stadiums, Guess the XI — and a quiz for every club and league on file, from Real Madrid to Hajduk Split, each researched, fact-checked and given the reason behind every answer. Everything here plays free in the browser; the free app keeps your streaks and adds live 1v1 against a friend.`,
+    `Good with names? Try Footle, the football Wordle. You have six guesses to find a surname. If you remember a player by the clubs he joined, try Transfer Trail. Each new club gives you another clue. In Mystery Player, every guess tells you how close you are.`,
+    `For a group chat challenge, play Daily 7 and share your score. Everyone gets the same seven questions each day. Prefer a puzzle you can take your time over? Fill the nine squares in Football Grid with players who match both the row and the column.`,
   ],
   faq: [
-    { q: 'What football games can I play here?', a: 'Four daily puzzles — Footle (the football Wordle), the Daily 7 quiz, Transfer Trail and Mystery Player — plus quiz modes (Classic, Survival, Hot Streak, Legends, Chaos, Stadiums, Guess the XI) and a quiz for every club and league on file.' },
+    { q: 'What football games can I play here?', a: 'Choose Footle, Daily 7, Transfer Trail, Mystery Player or Football Grid. For a different challenge, try Guess the XI, a timed Classic quiz or Survival, where one wrong answer ends the round.' },
     { q: 'Are the games free? Do I need an account?', a: 'Free, no account, straight in the browser. The free Ball IQ app adds streaks, daily reminders and live multiplayer against a friend.' },
     { q: 'When do the daily games reset?', a: 'At midnight, local time. Everyone playing on the same calendar day gets the same Footle, the same seven questions, the same career and the same mystery player.' },
-    { q: 'Can I play on my phone?', a: 'Yes — every game is a responsive web page sized for touch, and the same games are in the free iOS and Android app.' },
+    { q: 'Can I play on my phone?', a: 'Yes. Open a puzzle in your mobile browser to play without installing anything. Ball IQ is also available on iPhone and Android.' },
     { q: 'How is this different from other football games sites?', a: 'The questions are researched against sources and fact-checked rather than scraped, every answer comes with the reason it is the answer, and small clubs get the same depth as the giants.' },
   ],
 };
