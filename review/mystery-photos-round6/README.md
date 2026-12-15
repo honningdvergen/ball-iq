@@ -20,32 +20,32 @@ Records only: nothing was downloaded and no face was looked at. The Mac still ha
 
 | group | players done | with at least one candidate | with none | candidates |
 |---|---:|---:|---:|---:|
-| a | 500 | 338 | 162 | 1457 |
+| a | 500 | 410 | 90 | 3065 |
 | b | 0 | 0 | 0 | 0 |
 | c | 0 | 0 | 0 | 0 |
-| all | 500 | 338 | 162 | 1457 |
+| all | 500 | 410 | 90 | 3065 |
 
-Players with no candidate, why: every file dropped 134, no P18 and no Commons category 28.
+Players with no candidate, why: every file dropped 62, no P18 and no Commons category 28.
 
 ## Top drop reasons (files)
 
 | reason | files |
 |---|---:|
-| does not name the player as a whole name | 6258 |
-| too small (…) | 1070 |
-| also names another player (…) | 522 |
-| several people (with another name) | 142 |
-| title names someone else with the same family name | 37 |
-| not a photo (…) | 35 |
-| name only in the description, and the title opens with another name (…) | 34 |
-| team or group photo | 32 |
+| over the cap of 8 unnamed files | 4441 |
+| too small (…) | 1100 |
+| not named, and the title opens with another name (…) | 983 |
+| also names another player (…) | 591 |
+| several people (with another name) | 383 |
+| not named, and the title reads as a group | 238 |
+| title names someone else with the same family name | 75 |
+| several people (von links) | 63 |
+| not a photo (…) | 38 |
+| several people (from left) | 36 |
+| team or group photo | 33 |
 | object, not the player | 27 |
-| several people (von links) | 23 |
-| statue or artwork | 9 |
-| logo | 4 |
-| licence not allowed (KOGL Type 1) | 4 |
-| grave or memorial | 3 |
-| author unknown, but the licence needs credit | 3 |
+| name only in the description, and the title opens with another name (…) | 25 |
+| title year YYYY, before he was 15 | 14 |
+| several people (l r) | 10 |
 
 ## Licence note
 
@@ -54,7 +54,7 @@ Commons' own **"Attribution" licence** (any use, author credited) is accepted si
 ## Rules applied (`harvest.mjs`)
 
 1. Files come only from the Q-id's own Wikidata P18 and the files directly in its own P373 Commons category (`cmtype=file`, no subcategories; at most 1,000 files a category, noted when cut). No search by name.
-2. Identity from records: the file title or its description must contain the player's whole name (the pool name, or a Wikidata label or alias of two or more words, either word order for two-word names, after folding accents). A family name alone does not count; a one-word name counts only for one-word pool names (mononyms). A file whose title holds the family name but not the whole name is dropped (relatives and namesakes). A file whose title or description also names another pool player, or joins the player's name to another full name ("X and Y Z", "X vs Y Z", in the title also "X, Y Z"), or says "from left" / "von links", is dropped as possibly several people. A file dated, or with a year in its title, before the player was 15 is dropped. Faces were never used. (File 001 was harvested before the several-people check; `refilter.mjs` applied it afterwards from the stored title and the first 300 characters of the description.)
+2. Identity from records. Since 14 Dec 2026 (owner) a file counts as his either because it names him (below), or because it is his Wikidata P18, sits directly in his own Commons category, or is tagged on Commons as depicting his Q-id (`haswbstatement:P180=Qid`, a lookup by id). Unnamed ones carry `namesPlayer: false`, `identity` (P18, category or depicts) and `needsSingleFace: true`: **the Mac keeps them only if it finds exactly one face in the frame**. Titles that read as a group (players, anthem, team, squad...) are dropped for unnamed files, and at most 8 unnamed files are kept a player (unnamed P18 first, then depicts, then category, larger first). Naming him means: the file title or its description must contain the player's whole name (the pool name, or a Wikidata label or alias of two or more words, either word order for two-word names, after folding accents). A family name alone does not count; a one-word name counts only for one-word pool names (mononyms). A file whose title holds the family name but not the whole name is dropped (relatives and namesakes). A file whose title or description also names another pool player, or joins the player's name to another full name ("X and Y Z", "X vs Y Z", in the title also "X, Y Z"), or says "from left" / "von links", is dropped as possibly several people. A file dated, or with a year in its title, before the player was 15 is dropped. Faces were never used. (File 001 was harvested before the several-people check; `refilter.mjs` applied it afterwards from the stored title and the first 300 characters of the description.)
 3. Licences: CC0, public domain, CC BY, CC BY-SA, and Commons' Attribution (from `extmetadata` License / LicenseShortName; NC, ND, GFDL-only, non-free dropped). The author and licence are stored with every candidate; a file with no author in its record is dropped. Logos, signatures, statues and artworks, graves, cards and stamps, team photos, collages and AI images are dropped by words in the title or description and by Commons categories.
 4. The original is at least 600 px on its short side; only JPEG, PNG, WebP or TIFF.
 5. One request at a time, at least 2 s apart, sent as POST, batched (50 entities or titles a call), `maxlag=5` waited out, 429 and Retry-After honoured, stop on 403. User-Agent `player-photo-research/1.0`.
