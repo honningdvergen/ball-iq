@@ -12,7 +12,7 @@ import { StreakChip } from '../components/StreakChip.jsx';
 import GameHeader, { GameLine } from '../components/GameHeader.jsx';
 import ResultFoot from '../components/ResultFoot.jsx';
 import {
-  rankPool, bandFor, matchGuess,
+  rankPool, bandFor, matchGuess, nationsForPuzzle,
   mysteryDayIndex, mysteryNumber, bandLimits,
   saveMysteryResult, loadMysteryResult, computeMysteryStreak, puzzleYear, mysteryXp,
 } from '../lib/mysteryPlayer.js';
@@ -131,10 +131,16 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   } : null), [CAREERS, rulesData, byId, POOL.length, year]);
   const photos = rulesData?.photos || null;
 
-  // Rank the pool once per puzzle, not per keystroke.
+  // Rank the pool once per puzzle, not per keystroke. From puzzle 136 the rank
+  // also pays for a shared national team (NATION_SCORED_FROM), so it waits for
+  // the nations table: ranking without it and again with it would move the
+  // ranks of guesses already on the board.
+  const needsNations = nationsForPuzzle(mysteryNumber(date), true) !== null;
+  const rankNations = needsNations ? rulesData?.nations || null : null;
+  const ranksWaiting = needsNations && !rankNations;
   const ranks = useMemo(
-    () => (answer && CAREERS ? rankPool(POOL, answer, CAREERS, year) : null),
-    [POOL, CAREERS, answer, year],
+    () => (answer && CAREERS && !ranksWaiting ? rankPool(POOL, answer, CAREERS, year, rankNations) : null),
+    [POOL, CAREERS, answer, year, ranksWaiting, rankNations],
   );
 
   // Restore today's game. Without this a refresh — or backgrounding the PWA
@@ -287,7 +293,7 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
     return rows.filter((g) => photoView(photos[g.id], 52)).map((g) => ({ id: g.id, name: g.name, a: photos[g.id].a, l: photos[g.id].l, pg: photos[g.id].pg }));
   }, [rows, photos]);
 
-  if (ready && (!answer || !ranks)) {
+  if (ready && (!answer || (!ranks && !ranksWaiting))) {
     // No puzzle scheduled for today. The home card is gated on the same
     // condition, so this is a direct-navigation fallback.
     return (
@@ -344,7 +350,7 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
 
   const submit = (player) => {
     setGiveUpArmed(false); // a guess means they are still playing
-    if (done || !player) return;
+    if (done || !player || !ranks) return;
     if (guesses.some((g) => g.id === player.id)) { setError(t('mp.already', { name: player.name })); return; }
     const rank = ranks.get(player.id);
     const band = bandFor(rank, POOL.length);

@@ -25,7 +25,8 @@ import POOL from '../src/data/mysteryPool.json' with { type: 'json' };
 import RAW_CAREERS from '../src/data/mysteryCareers.json' with { type: 'json' };
 import FIXES from '../src/data/mysteryCareerFixes.json' with { type: 'json' };
 import SCHEDULE from '../src/data/mysterySchedule.json' with { type: 'json' };
-import { rankPool, matchGuess, mysteryNumber } from '../src/lib/mysteryPlayer.js';
+import NATIONS from '../src/data/mysteryNations.json' with { type: 'json' };
+import { rankPool, matchGuess, mysteryNumber, nationsForPuzzle, puzzleYear, MYSTERY_ANCHOR_DAY } from '../src/lib/mysteryPlayer.js';
 import { withCareerFixes } from '../src/lib/mysteryCareer.js';
 
 // The app ranks with the verified career fixes applied (usePlayerPool), so the
@@ -45,7 +46,11 @@ function ranksFor(puzzleNo) {
   const answerId = typeof raw === 'string' ? raw : (raw && (raw.id || raw.answerId));
   const answer = POOL.find((p) => p.id === answerId);
   if (!answer) return null;
-  const entry = { answer, ranks: rankPool(POOL, answer, CAREERS) };
+  // The year and nations the app ranks this day with (puzzleYear for running
+  // spells; a shared national team from NATION_SCORED_FROM), or an archived
+  // day ranks differently here than it did in the game.
+  const year = puzzleYear(MYSTERY_ANCHOR_DAY + puzzleNo - 1);
+  const entry = { answer, ranks: rankPool(POOL, answer, CAREERS, year, nationsForPuzzle(puzzleNo, NATIONS)) };
   RANK_CACHE.set(puzzleNo, entry);
   return entry;
 }

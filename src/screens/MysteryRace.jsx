@@ -170,8 +170,9 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
   const ctx = useMemo(() => ({
     careers, byId, answers: ANSWER_IDS, nations: rules.nations, regions: rules.regions, flags: rules.flags, year,
   }), [careers, byId, rules, year]);
-  // Ranked once per race, never per keystroke.
-  const ranks = useMemo(() => rankPool(pool, secret, careers, year), [pool, secret, careers, year]);
+  // Ranked once per race, never per keystroke. A race is never a past day, so
+  // it always pays for a shared national team, as the daily does from puzzle 136.
+  const ranks = useMemo(() => rankPool(pool, secret, careers, year, rules.nations), [pool, secret, careers, year, rules.nations]);
   const photos = rules.photos || null;
 
   const order = useMemo(() => players.map((p) => p.id), [players]);

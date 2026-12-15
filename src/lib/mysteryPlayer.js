@@ -44,6 +44,28 @@
    is same line + same era + age, 425 — below anyone who was the answer's
    teammate for four years or more on the club alone (200 + 300 × 4/5 = 440). The reasons line under each guess (explainGuess) says exactly
    these three things, so the rank and its explanation always agree. */
+/* ── NATIONALITY CAME BACK, 15 DEC 2026 (from puzzle 136) ───────────────────
+   Alex on puzzle 135, Van Persie: Van der Sar and Stam, both Dutch, both
+   Manchester United, came back ice cold (3,244 and 3,220 of 9,030) while the
+   Nation and Club tiles under them were both green. Since 26 Nov the tiles
+   read the senior national teams in mysteryNations.json, so the reason
+   nationality was dropped above (`nat` is not a nationality) no longer holds,
+   and a green tile the rank ignored was the same unexplained-rank fault the
+   rebuild set out to end.
+
+   Now: +250, the same as the position, when the guess's primary national team
+   (the one its Nation tile shows) is one the answer played for. The same test
+   as nationTile's 'same' in lib/mysteryRules.js, done here on the indices so
+   the ranking does not import the rules module.
+
+   Measured on all 134 archived puzzles before it went in: compatriots who
+   shared a club with the answer reached the warm band (top 8%) 48% of the
+   time, now 99.7%; teammates of three years or more in the warm band 6,122 ->
+   6,114 (unchanged), in the hot band (top 1%) 3,929 -> 3,377 (-14%), the
+   places going to compatriots of the same line and era, about nine a day.
+   Van der Sar and Stam would have ranked 309 and 294 (warm).
+   The 425-vs-440 guarantee above therefore holds only between players of
+   different countries. */
 import { foldLetters } from './letterFold.js';
 import { clubsOf, sharedClubs, mainClub, initials } from './mysteryCareer.js';
 import { t } from '../i18n/index.js';
@@ -57,7 +79,22 @@ const W = {
   era: 150, // born within SAME_ERA_YEARS; decays past it
   eraDecay: 4,
   age: 25, // continuous tiebreak
+  nation: 250, // same national team as the Nation tile reads it (from puzzle 136)
 };
+
+/**
+ * The first puzzle whose ranking pays for a shared NATIONAL TEAM.
+ *
+ * ⚠️ WHY A START NUMBER (15 Dec 2026). Saved guesses are re-ranked on load and
+ * the archive endpoint ranks past days, so a weight change applied to every
+ * day would move ranks people had already been shown. Puzzle 135 (Van Persie)
+ * and everything before it rank exactly as they were played.
+ */
+export const NATION_SCORED_FROM = 136;
+/** The nations table to rank puzzle `puzzleNo` with, or null before NATION_SCORED_FROM. */
+export function nationsForPuzzle(puzzleNo, nations) {
+  return puzzleNo >= NATION_SCORED_FROM ? nations || null : null;
+}
 
 /** Born within this many years of the answer reads "Same era". */
 export const SAME_ERA_YEARS = 4;
@@ -86,8 +123,11 @@ function ageShare(p, answer) {
  * A scoring function for one answer. The answer's clubs are worked out once,
  * so ranking nine thousand players does not rebuild them nine thousand times.
  */
-export function makeScorer(answer, careers = null, year = undefined) {
+export function makeScorer(answer, careers = null, year = undefined, nations = null) {
   const answerClubs = careers ? clubsOf(answer, careers, year) : null;
+  // Indices into nations.n: the guess's FIRST (primary) team against every team
+  // the answer played for, exactly as the Nation tile decides 'same'.
+  const answerNations = nations?.p?.[answer.id] || null;
   return (p) => {
     let s = 0;
     if (answerClubs && answerClubs.size) {
@@ -99,13 +139,17 @@ export function makeScorer(answer, careers = null, year = undefined) {
     if (p.slot && p.slot === answer.slot) s += W.slot;
     if (p.born && answer.born) s += W.era * eraShare(Math.abs(p.born - answer.born));
     s += W.age * ageShare(p, answer);
+    if (answerNations) {
+      const mine = nations.p[p.id];
+      if (mine && mine.length && answerNations.includes(mine[0])) s += W.nation;
+    }
     return s;
   };
 }
 
 /** Similarity of `p` to the secret `answer`. Higher is closer. */
-export function similarity(p, answer, careers = null, year = undefined) {
-  return makeScorer(answer, careers, year)(p);
+export function similarity(p, answer, careers = null, year = undefined, nations = null) {
+  return makeScorer(answer, careers, year, nations)(p);
 }
 
 /**
@@ -116,8 +160,8 @@ export function similarity(p, answer, careers = null, year = undefined) {
  * the same puzzle produces the same ranks on every device — the Daily 7 was
  * bitten by exactly this when a sort depended on engine-specific behaviour.
  */
-export function rankPool(pool, answer, careers = null, year = undefined) {
-  const score = makeScorer(answer, careers, year);
+export function rankPool(pool, answer, careers = null, year = undefined, nations = null) {
+  const score = makeScorer(answer, careers, year, nations);
   const scored = pool.map((p) => ({ id: p.id, name: p.name, s: p.id === answer.id ? Infinity : score(p) }));
   scored.sort((a, b) => (b.s - a.s) || a.name.localeCompare(b.name));
   const ranks = new Map();

@@ -59,7 +59,7 @@ describe('a running spell counts to the puzzle year, not 2026', () => {
   it('the screen passes the puzzle year to everything that counts spells', () => {
     const s = src('../../src/screens/MysteryPlayer.jsx');
     expect(s).toMatch(/const year = puzzleYear\(dayIndex\)/);
-    expect(s).toMatch(/rankPool\(POOL, answer, CAREERS, year\)/);
+    expect(s).toMatch(/rankPool\(POOL, answer, CAREERS, year, rankNations\)/);
     expect(s).toMatch(/careerOf\(answer, CAREERS, year\)/);
     // Since 26 Nov 2026 the tiles and the hints read lib/mysteryRules.js
     // through one ctx that carries the puzzle year.
