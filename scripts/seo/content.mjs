@@ -593,12 +593,12 @@ export const GAMES_PAGE = {
   lede: 'Pick a puzzle to play for free. No sign-up needed. A fresh set arrives at midnight.',
   body: [
     `Good with names? Try Footle, the football Wordle. You have six guesses to find a surname. If you remember a player by the clubs he joined, try Transfer Trail. Each new club gives you another clue. In Mystery Player, every guess tells you how close you are.`,
-    `For a group chat challenge, play Daily 7 and share your score. Everyone gets the same seven questions each day. Prefer a puzzle you can take your time over? Fill the nine squares in Football Grid with players who match both the row and the column.`,
+    `For a group chat challenge, play Daily 7 and share your score. Everyone gets the same seven questions each day. Can you complete today's Top 10 list? You have three lives.`,
   ],
   faq: [
-    { q: 'What football games can I play here?', a: 'Choose Footle, Daily 7, Transfer Trail, Mystery Player or Football Grid. For a different challenge, try Guess the XI, a timed Classic quiz or Survival, where one wrong answer ends the round.' },
+    { q: 'What football games can I play here?', a: 'Choose Footle, Daily 7, Transfer Trail, Top 10 or Mystery Player. For a different challenge, try Guess the XI, a timed Classic quiz or Survival, where one wrong answer ends the round.' },
     { q: 'Are the games free? Do I need an account?', a: 'Free, no account, straight in the browser. The free Ball IQ app adds streaks, daily reminders and live multiplayer against a friend.' },
-    { q: 'When do the daily games reset?', a: 'At midnight, local time. Everyone playing on the same calendar day gets the same Footle, the same seven questions, the same career and the same mystery player.' },
+    { q: 'When do the daily games reset?', a: 'At midnight, local time. Everyone playing on the same calendar day gets the same Footle, the same seven questions, the same career, the same Top 10 list and the same mystery player.' },
     { q: 'Can I play on my phone?', a: 'Yes. Open a puzzle in your mobile browser to play without installing anything. Ball IQ is also available on iPhone and Android.' },
     { q: 'How is this different from other football games sites?', a: 'The questions are researched against sources and fact-checked rather than scraped, every answer comes with the reason it is the answer, and small clubs get the same depth as the giants.' },
   ],
