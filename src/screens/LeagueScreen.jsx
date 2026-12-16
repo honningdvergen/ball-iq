@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from "react";
-import { ChevronDown, ChevronRight, Copy, Check, Trophy, Share, ClipboardList, Route, ListOrdered, UserRoundSearch, UserPlus, X, Ellipsis, Info, Plus, KeyRound, LogOut, Link, CalendarDays, Users, RefreshCw } from "lucide-react";
+import { ChevronDown, ChevronRight, Copy, Check, Trophy, Share, ClipboardList, Route, ListOrdered, UserRoundSearch, UserPlus, X, Ellipsis, Info, Plus, KeyRound, LogOut, Link, CalendarDays, Users, RefreshCw, Flag } from "lucide-react";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import "./league.css";
 import {
@@ -8,7 +8,7 @@ import {
   LABEL_COPY, errorText, membersBucket, clearLeagueInvite, h2hLeagueName,
   saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays, tableSize, tableGap, shareCardLabels,
   getMyLeagues, cachedLeagues, homeCardLine, leaguesInOrder, isSoloLeague, finalUnseen, leagueDots, LEAGUE_CAP, leagueWordOf,
-  ownerToolsOn, canReportRow, getLeagueMembers, removeLeagueMember, unblockLeagueMember, resetLeagueMemberName, reportLeagueName, rotateLeagueCode,
+  ownerToolsOn, reportableRows, getLeagueMembers, removeLeagueMember, unblockLeagueMember, resetLeagueMemberName, reportLeagueName, rotateLeagueCode,
 } from "../lib/leagues.js";
 import { FitName } from "../components/FitName.jsx";
 import { leagueWeeks } from "../lib/leagueWeeks.js";
@@ -315,6 +315,8 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
   // reporting, and the actions this session found missing on the server (hidden, nothing said).
   const [managing, setManaging] = useState(false);
   const [newCode, setNewCode] = useState(false);
+  // Report a name (round 2): the pick sheet, then the confirm for the row picked; Cancel there goes back to the pick.
+  const [picking, setPicking] = useState(false);
   const [reporting, setReporting] = useState(null);
   const [reportBusy, setReportBusy] = useState(false);
   const [missing, setMissing] = useState(() => new Set());
@@ -429,23 +431,27 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
     leave: { icon: LogOut, label: t("lg.leave"), go: () => setConfirmLeave(true), danger: true, dialog: true },
     manage: { icon: Users, label: t("lg.manage"), go: () => setManaging(true), dialog: true },
     code: { icon: RefreshCw, label: t("lg.newCode"), go: () => setNewCode(true), dialog: true },
+    report: { icon: Flag, label: t("lg.reportMenu"), go: () => setPicking(true), dialog: true },
   };
   // The owner's tools only when the server sends refs (lib/leagues.js ownerToolsOn); either one
   // goes for the session if its function turns out to be missing.
   const owner = ownerToolsOn(data);
-  const ownerKeys = ownerMenuKeys({ manage: owner && !missing.has("manage"), code: owner && !missing.has("code") });
+  // Report a name (HQ review, round 2, 16 Dec 2026): a member's own menu row, never a tap on a name in
+  // the table (an idle tap on a mate's name must never ask "Report this name?"). The other members' rows
+  // of the week now running; not for the owner (who resets a name in Manage members); gone if the
+  // server has no such function.
+  const toReport = owner || missing.has("report") ? [] : reportableRows(data, !onThisWeek);
+  const ownerKeys = [...ownerMenuKeys({ manage: owner && !missing.has("manage"), code: owner && !missing.has("code") }), ...(toReport.length > 0 ? ["report"] : [])];
   const menu = leagueMenuKeys({ final: !!meta.is_final, scored: rows.some((r) => r.points > 0), many, start: !!onStart, join: !!onJoinCode, seeWeek: card.action === "share" && !!onThisWeek })
     .flatMap((key) => (key === "how" ? [...ownerKeys, key] : [key]))
     .map((key) => ({ key, ...ITEM[key] }));
-  // Report name: another member's row of the week now running, never the owner's own tools' screen
-  // (the owner resets a name in Manage members), and gone if the server has no such function.
-  const canReport = owner || missing.has("report") ? null : (r) => canReportRow(data, r, !onThisWeek);
   const report = async () => {
     if (reportBusy || !reporting) return;
     setReportBusy(true);
     const r = await reportLeagueName(leagueId, reporting.pos, reporting.name);
     setReportBusy(false);
     setReporting(null);
+    setPicking(false);
     if (r.error === "unavailable") { hide("report"); return; }
     if (r.error === "rate_limited") { flash(errorText("rate_limited")); return; }
     if (r.error) { flash(t("lg.modFail")); onReload?.(); return; }
@@ -458,7 +464,6 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
       onBack={onBack} shareFinal={shareFinal} busy={busy} onThisWeek={onThisWeek} weekLine={weekLine}
       note={note} isAnon={isAnon} onSave={onSave} many={many} menu={menu}
       onInvite={() => setInviting(true)} onSwitcher={() => setSwitching(true)}
-      canReport={canReport} onReport={setReporting}
     >
       {help && <RulesSheet onClose={() => setHelp(false)} trailMax={trailMax} mystery={mystery} />}
       {inviting && <InviteSheet meta={meta} onShare={invite} track={track} onClose={() => setInviting(false)} />}
@@ -470,6 +475,7 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
           onRotate={() => rotateLeagueCode(leagueId)} onDone={onReload} onUnavailable={() => { setNewCode(false); hide("code"); }}
         />
       )}
+      {picking && !reporting && <ReportPickSheet rows={toReport} onPick={setReporting} onClose={() => setPicking(false)} />}
       {reporting && <ReportSheet name={reporting.name} busy={reportBusy} onCancel={() => setReporting(null)} onReport={report} />}
       {switching && (
         <SwitcherSheet
@@ -678,13 +684,10 @@ function LeagueLoading({ onBack }) {
   );
 }
 
-function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, days, last, alone, onBack, shareFinal, busy, onThisWeek, weekLine, note, isAnon, onSave, many = false, menu = [], onInvite, onSwitcher, canReport = null, onReport, children }) {
+function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, days, last, alone, onBack, shareFinal, busy, onThisWeek, weekLine, note, isAnon, onSave, many = false, menu = [], onInvite, onSwitcher, children }) {
   useT();
   const root = useRef(null);
   usePitchFit(root);
-  // Rows a member may report (v4_8): their name is a button; the whole row is its target (league.css .lg-nmb).
-  const reportable = (r) => !!canReport && !!onReport && canReport(r);
-  const anyReportable = rows.some(reportable);
 
   const final = !!meta.is_final;
   const n = total;
@@ -775,9 +778,7 @@ function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, 
             {gap && idx === gap.after ? <div className="lg-gap" role="row"><span role="cell">{t("lg.more", { n: gap.count })}</span></div> : null}
             <div className={`lg-r${r.is_me ? " is-me" : ""}`} role="row">
               <span className="lg-pl" role="cell">{anyPts || alone ? rankText(r.rank, r.tied) : "–"}</span>
-              <span className="lg-nm" role="cell">{reportable(r)
-                ? <button type="button" className="lg-nmb" onClick={() => onReport(r)} aria-haspopup="dialog" aria-describedby="lg-rep-d">{r.name}</button>
-                : r.name}{r.is_me ? <> <span className="lg-yo">{t("lg.youName")}</span></> : null}</span>
+              <span className="lg-nm" role="cell">{r.name}{r.is_me ? <> <span className="lg-yo">{t("lg.youName")}</span></> : null}</span>
               {showToday && <span className={`lg-td${v > 0 ? "" : " is-z"}`} role="cell">{v > 0 ? `+${v}` : "0"}</span>}
               <span className={`lg-pt${r.rank === 1 && anyPts && n > 1 ? " is-first" : ""}`} role="cell">{r.points}</span>
             </div>
@@ -785,7 +786,6 @@ function LeaguePitchPage({ meta, rows, total, gap, trimmed, card, play, onPlay, 
           );
         })}
       </div>
-      {anyReportable && <span id="lg-rep-d" className="sr-only">{t("lg.report")}</span>}
       {alone && (
         <button type="button" className="lg-inv" onClick={onInvite} aria-haspopup="dialog">
           <UserPlus size={18} strokeWidth={2.2} aria-hidden="true" />{t("lg.soloInvite")}
@@ -1192,6 +1192,29 @@ export function NewCodeSheet({ meta, inviter = "", onClose, onRotate, onDone, on
         {copied ? t("lg.copiedShort") : t("lg.copyCode")}
       </button>
       <button type="button" className="lg-solid" onClick={share}><Link size={18} strokeWidth={2.4} aria-hidden="true" />{shared ? t("lg.linkCopied") : t("lg.shareLink")}</button>
+    </Sheet>
+  );
+}
+
+/**
+ * Report a name, the pick (round 2): the other members' names in table order, each a row that opens
+ * the confirm. A big table sends only some rows (v4_3), so only the names on the member's screen are here.
+ */
+export function ReportPickSheet({ rows, onPick, onClose }) {
+  useT();
+  return (
+    <Sheet label={t("lg.reportMenu")} onClose={onClose} variant="is-list is-pick">
+      <h2 className="lg-sheet-title lg-st-l">{t("lg.reportMenu")}</h2>
+      <p className="lg-sub">{t("lg.pickLine")}</p>
+      <div className="lg-lcard">
+        {rows.map((r) => (
+          <button key={r.pos} type="button" className="lg-lr lg-pk" onClick={() => onPick(r)} aria-haspopup="dialog">
+            <span className="lg-lr-b"><span className="lg-pk-n">{r.name}</span></span>
+            <ChevronRight size={18} strokeWidth={2.4} className="lg-lr-c" aria-hidden="true" />
+          </button>
+        ))}
+      </div>
+      <button type="button" className="lg-link lg-link-c" onClick={onClose}>{t("st.cancel")}</button>
     </Sheet>
   );
 }

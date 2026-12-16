@@ -493,8 +493,10 @@ export async function getLeagueTable(id, weekStart = null) {
 // without the migration draws exactly what it drew before:
 //   the owner's tools   only when the owner's rows carry `ref` (the handle the
 //                       owner acts on; members never get one, nobody gets a user id)
-//   Report name         only when meta.can_report is true, on another member's row
-//                       of the week now running, which carries its `pos`
+//   Report a name       a member's ⋯ menu row, only when meta.can_report is true; it
+//                       lists the other members' rows of the week now running (each
+//                       carries its `pos`). Never a tap on a name in the table (HQ
+//                       review, round 2, 16 Dec 2026).
 // A call that finds its function missing answers 'unavailable' (call() above
 // remembers it for the session) and the screen hides that action, saying nothing.
 /** The owner's tools (Manage members, New invite code): the owner, on a server that sends refs. */
@@ -502,6 +504,8 @@ export const ownerToolsOn = (data) => !!data?.meta?.is_owner && (data?.rows || [
 /** Whether this row can be reported: another member's, on the week now running, from a server that takes reports. */
 export const canReportRow = (data, row, thisWeek = true) => data?.meta?.can_report === true && !!thisWeek && !!row && !row.is_me
   && Number.isInteger(row.pos) && row.pos > 0 && typeof row.name === 'string' && row.name.length > 0;
+/** The rows "Report a name" offers (round 2, 16 Dec 2026): the reportable ones, in table order. */
+export const reportableRows = (data, thisWeek = true) => (data?.rows || []).filter((r) => canReportRow(data, r, thisWeek));
 // The server's answer, or the reason there is none: 'unavailable' (function missing), 'offline', or its own error code.
 const modAnswer = (r) => {
   if (r.error) return { error: r.error.code === 'unavailable' ? 'unavailable' : 'offline' };

@@ -3,10 +3,12 @@
 // league-moderation-sql.test.js). Held here:
 //   the calls: each wrapper asks the right function with the right arguments, and reads a missing
 //     function as 'unavailable', a failed call as 'offline', the server's own error as its code;
-//   what shows: the owner's tools only on a server that sends refs; Report name only when the server
-//     says it takes reports, on another member's row of the week now running; a server without the
-//     migration draws the page exactly as before;
-//   the sheets, drawn from fixtures: Manage members (Remove asks first), New invite code, Report name.
+//   what shows: the owner's tools only on a server that sends refs; "Report a name" in a member's menu
+//     only when the server says it takes reports, listing the other members' rows of the week now
+//     running (round 2: never a tap on a name in the table); a server without the migration draws the
+//     page exactly as before;
+//   the sheets, drawn from fixtures: Manage members (Remove asks first), New invite code, the report
+//     pick and its confirm.
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
@@ -139,6 +141,13 @@ describe('what shows: owner, member, and a server without the migration', () => 
     expect(old.rows.map((r) => lib.canReportRow(old, r))).toEqual([false, false, false]); // not migrated
     expect(lib.canReportRow(t, { ...t.rows[0], pos: undefined })).toBe(false);
   });
+  it('Report a name offers the other members\' rows of the week now running, in table order', () => {
+    const t = table({ v48: true });
+    expect(lib.reportableRows(t).map((r) => [r.name, r.pos])).toEqual([['Alex', 1], ['Kim', 3]]);
+    expect(lib.reportableRows(t, false)).toEqual([]);          // a past week
+    expect(lib.reportableRows(table())).toEqual([]);            // not migrated
+    expect(lib.reportableRows(null)).toEqual([]);
+  });
   it('the owner\'s two menu rows go just before "How points work"', async () => {
     const { ownerMenuKeys, leagueMenuKeys } = await import('../../src/screens/LeagueScreen.jsx');
     expect(ownerMenuKeys({})).toEqual([]);
@@ -159,24 +168,22 @@ describe('what shows: owner, member, and a server without the migration', () => 
     afterEach(() => { vi.useRealTimers(); });
     const page = (data, extra = {}) => renderToStaticMarkup(h(S.LeagueTableView, { data, leagueId: 'L1', onBack: () => {}, ...extra }));
 
-    it('a member on a migrated server: the other names are buttons that say what they do; their own is not', () => {
-      const html = page(table({ v48: true }));
-      expect(html.match(/class="lg-nmb"/g)).toHaveLength(2);
-      expect(html).toContain('<button type="button" class="lg-nmb" aria-haspopup="dialog" aria-describedby="lg-rep-d">Alex</button>');
-      expect(html).toContain('<button type="button" class="lg-nmb" aria-haspopup="dialog" aria-describedby="lg-rep-d">Kim</button>');
-      expect(html).not.toMatch(/class="lg-nmb"[^>]*>Sam</);
-      expect(html).toContain('<span id="lg-rep-d" class="sr-only">Report name</span>');
-    });
-    it('a past week, the owner, or a server without the migration: no row is a button', () => {
+    // HQ review, round 2 (16 Dec 2026): reporting is a menu row and a pick sheet, never a tap on a name.
+    it('no name in the table is ever a button, for a member, the owner, a past week, or an old server', () => {
       for (const html of [
+        page(table({ v48: true })),
         page(table({ v48: true }), { onThisWeek: () => {} }),
         page(table({ owner: true, v48: true })),
         page(table()),
         page(table({ owner: true })),
       ]) {
+        expect(html).not.toMatch(/class="lg-nm" role="cell"><button/);
         expect(html).not.toContain('lg-nmb');
-        expect(html).not.toContain('lg-rep-d');
       }
+    });
+    it('a member on a migrated server gets the same table markup as on an old server', () => {
+      const strip = (d) => ({ ...d, meta: { ...d.meta, can_report: undefined }, rows: d.rows.map(({ pos, ...r }) => r) });
+      expect(page(table({ v48: true }))).toBe(page(strip(table({ v48: true }))));
     });
     it('without the migration the page is what it was: the same markup with or without the new keys\' absence', () => {
       // The places a migrated server adds change nothing for the owner (who reports nothing).
@@ -232,6 +239,13 @@ describe('the sheets', () => {
     const done = renderToStaticMarkup(h(S.NewCodeSheet, { meta, onClose: () => {}, initialCode: 'NU47RCHR' }));
     expect(text(done)).toMatch(/^Your new code Your league’s code NU47RCHR Mates type it in Got a code\? on Multiplayer\. Copy code Share link$/);
     expect(done.match(/class="lg-solid"/g)).toHaveLength(1);
+  });
+  it('Report a name, the pick: the names in table order, each a row that opens the confirm, then Cancel', () => {
+    const rows = lib.reportableRows(table({ v48: true }));
+    const html = renderToStaticMarkup(h(S.ReportPickSheet, { rows, onPick: () => {}, onClose: () => {} }));
+    expect(text(html)).toBe('Report a name Pick the name you want to report. Alex Kim Cancel');
+    expect(html.match(/<button type="button" class="lg-lr lg-pk" aria-haspopup="dialog">/g)).toHaveLength(2);
+    expect(html).toContain('aria-label="Report a name"');
   });
   it('Report name: the name, one line, then Report name and Cancel', () => {
     const html = renderToStaticMarkup(h(S.ReportSheet, { name: 'Kim', onCancel: () => {}, onReport: () => {} }));

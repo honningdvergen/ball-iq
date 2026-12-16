@@ -2523,4 +2523,7 @@ export default {
   'lg.reportLine': 'Si es ofensivo, se cambia.',
   'lg.report': 'Reportar nombre',
   'lg.reportThanks': 'Gracias, lo revisaremos',
+  // Reportar un nombre (16 Dec 2026). Not yet read by a native reviewer.
+  'lg.reportMenu': 'Reportar un nombre',
+  'lg.pickLine': 'Elige el nombre que quieres reportar.',
 };

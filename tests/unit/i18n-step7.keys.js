@@ -1357,4 +1357,6 @@ export const STEP7_EN = {
   'lg.reportLine': 'If it’s offensive, it gets reset.',
   'lg.report': 'Report name',
   'lg.reportThanks': 'Thanks, we’ll look at it',
+  'lg.reportMenu': 'Report a name',
+  'lg.pickLine': 'Pick the name you want to report.',
 };

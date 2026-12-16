@@ -2671,4 +2671,7 @@ export default registerEnglish({
   'lg.reportLine': 'If it’s offensive, it gets reset.',
   'lg.report': 'Report name',
   'lg.reportThanks': 'Thanks, we’ll look at it',
+  // Report a name (HQ review, round 2, 16 Dec 2026): a member's ⋯ menu row and its pick sheet.
+  'lg.reportMenu': 'Report a name',
+  'lg.pickLine': 'Pick the name you want to report.',
 });
