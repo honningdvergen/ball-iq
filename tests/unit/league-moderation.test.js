@@ -203,8 +203,8 @@ describe('the sheets', () => {
   it('Manage members: each member with Reset name and Remove, never on the owner; Blocked with Unblock', () => {
     const html = manage(MEMBERS);
     const words = text(html);
-    expect(words).toMatch(/^Manage members Alex Reported by 2 members Reset name Remove Sam You Kim Reset name Remove Blocked They can’t join again until you unblock them\. Jon Unblock$/);
-    expect(html.match(/class="lg-pill is-danger"[^>]*aria-haspopup="dialog"/g)).toHaveLength(2);
+    expect(words).toMatch(/^Manage members Alex 2 reports Reset name Remove Sam You Kim Reset name Remove Blocked They can’t join again until you unblock them\. Jon Unblock$/);
+    expect(html.match(/class="lg-pill"[^>]*aria-haspopup="dialog"[^>]*>Remove</g)).toHaveLength(2);
     expect(html).toContain('aria-labelledby="lg-mb-t"');
     // No find field for a small league, and no Blocked section when nobody is blocked.
     expect(html).not.toContain('Find a member');

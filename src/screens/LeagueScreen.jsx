@@ -1105,7 +1105,7 @@ export function ManageSheet({ leagueId, onClose, onChanged, onUnavailable, track
                 {!m.is_owner && (
                   <span className="lg-mm-a">
                     {!gone.has("reset") && <button type="button" className="lg-pill" onClick={() => reset(m)} disabled={busy}>{t("lg.resetName")}</button>}
-                    {!gone.has("remove") && <button type="button" className="lg-pill is-danger" onClick={() => setConfirm(m)} disabled={busy} aria-haspopup="dialog">{t("lg.remove")}</button>}
+                    {!gone.has("remove") && <button type="button" className="lg-pill" onClick={() => setConfirm(m)} disabled={busy} aria-haspopup="dialog">{t("lg.remove")}</button>}
                   </span>
                 )}
               </div>
