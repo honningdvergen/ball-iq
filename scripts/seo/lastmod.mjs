@@ -52,6 +52,9 @@ export function lastmodFor(path, key) {
   if (hit) return hit.d;
   const prev = stored[path];
   const d = prev && prev.h === key ? prev.d : TODAY;
+  if (process.env.CI && prev && prev.h !== key && !process.env.VERCEL) {
+    console.log('[lastmod] changed', path, key, d);
+  }
   seen.set(path, { h: key, d });
   return d;
 }
