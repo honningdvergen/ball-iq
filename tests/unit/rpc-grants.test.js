@@ -123,12 +123,30 @@ describe('RPC grants match what the code calls', () => {
   //   (Empty: partner_stats, v4_2, was applied on 9 Dec 2026.)
   // 9 Dec 2026: league_for_word (v4_6_league_words, written, not applied), a league's word
   // typed in "Got a code?"; the file grants it to anon, as room_lookup is.
-  const PENDING = { league_for_word: 'v4_6_league_words.sql' };
+  // 16 Dec 2026: v4_8_league_moderation.sql (written, not applied) adds six league functions in one
+  // file. Only one of them can be the file's last line, so the check is now: each pending function
+  // has its own revoke from public, after its grant, and the file still ends with a revoke from public.
+  // These six are for authenticated only: once applied, take them off PENDING but do NOT add them
+  // to ANON_CALLABLE.
+  const PENDING = {
+    league_for_word: 'v4_6_league_words.sql',
+    get_league_members: 'v4_8_league_moderation.sql',
+    remove_league_member: 'v4_8_league_moderation.sql',
+    unblock_league_member: 'v4_8_league_moderation.sql',
+    reset_league_member_name: 'v4_8_league_moderation.sql',
+    report_league_name: 'v4_8_league_moderation.sql',
+    rotate_league_code: 'v4_8_league_moderation.sql',
+  };
   it('a pending function has its migration file, is called, and is not in prod yet', () => {
     for (const [name, file] of Object.entries(PENDING)) {
       const sql = readFileSync(join(ROOT, 'supabase/migrations', file), 'utf8');
       expect(sql, file).toContain(`create or replace function public.${name}(`);
-      expect(sql.trim().split('\n').at(-1), `${file} ends with the revoke from public`).toMatch(new RegExp(`^revoke all on function public\\.${name}\\(.*\\) from public;$`));
+      const lines = sql.split('\n').map((l) => l.trim());
+      const grant = lines.findIndex((l) => new RegExp(`^grant execute on function public\\.${name}\\(.*\\) to `).test(l));
+      const revoke = lines.findIndex((l) => new RegExp(`^revoke all on function public\\.${name}\\(.*\\) from public;$`).test(l));
+      expect(revoke, `${name}: its revoke from public`).toBeGreaterThan(-1);
+      expect(revoke, `${name}: the revoke from public after its grant`).toBeGreaterThan(grant);
+      expect(sql.trim().split('\n').at(-1), `${file} ends with a revoke from public`).toMatch(/^revoke all on function public\.\w+\(.*\) from public;$/);
       expect(calls.has(name), `${name} is called`).toBe(true);
       expect(FN.has(name), `${name} is in the snapshot now: take it off PENDING`).toBe(false);
     }
