@@ -49,7 +49,11 @@
 --   - A league whose owner deleted their account has owner_id null: nobody can
 --     moderate it until HQ sets an owner in SQL.
 --   - Name reports are read by HQ in SQL (league_name_reports); nothing emails
---     anyone. Three different members reporting the same name resets it at once.
+--     anyone. Three different members reporting the same name resets it at once,
+--     but only members who count (HQ review, round 2, 16 Dec ~23:05): signed in
+--     (not an anonymous guest) and in the league since before the day of the
+--     report. Other reports are kept and shown to the owner; they never reset.
+--     The owner's own name is never reset by reports.
 --
 -- ROLLBACK (if ever needed): drop the six new functions and four helpers, put
 -- back get_league_table, join_league and league_claim from
@@ -106,11 +110,16 @@ alter table public.league_members add column if not exists removed_by uuid refer
 -- name; a reset deletes the member's reports in that league, so the count
 -- starts again from nothing. Both user ids cascade from auth.users, so
 -- delete_user_account needs no change.
+-- `counts` is decided when the report is made and never changes: true only for
+-- a reporter who is signed in (not anonymous) and joined the league before the
+-- day of the report, in the league's own day. Only those count toward the
+-- automatic reset; every report is shown to the owner.
 create table if not exists public.league_name_reports (
   league_id     uuid not null references public.leagues(id) on delete cascade,
   reported_id   uuid not null references auth.users(id) on delete cascade,
   reporter_id   uuid not null references auth.users(id) on delete cascade,
   reported_name text not null check (char_length(reported_name) between 1 and 22),
+  counts        boolean not null default false,
   created_at    timestamptz not null default now()
 );
 create unique index if not exists league_name_reports_once
@@ -535,8 +544,12 @@ $function$;
 -- one current member showing that name is taken instead; two or more, or none:
 -- not_found. Nobody can report themselves.
 -- At most one report per reporter per member per name (a repeat is a quiet ok),
--- and 10 a day per reporter across all leagues. When 3 different members have
--- reported the name a player has now, it is reset as the owner's reset does.
+-- and 10 a day per reporter across all leagues. When 3 different members WHO
+-- COUNT have reported the name a player has now, it is reset as the owner's
+-- reset does. A member counts when signed in (auth.users.is_anonymous is not
+-- true) and in the league since before today (joined_day < the league's today);
+-- anyone else's report is kept, and shown to the owner, but resets nothing.
+-- The league owner's name is never reset by reports (round 2).
 --   { ok: true } | { error: 'not_member' | 'not_found' | 'self' | 'rate_limited' } | null
 create or replace function public.report_league_name(p_league_id uuid, p_pos integer, p_name text)
 returns jsonb
@@ -553,10 +566,13 @@ declare
   v_target uuid;
   v_n integer;
   v_count integer;
+  v_joined integer;
+  v_counts boolean;
 begin
   if v_uid is null then return null; end if;
-  if not exists (select 1 from public.league_members
-                 where league_id = p_league_id and user_id = v_uid and left_at is null) then
+  select joined_day into v_joined from public.league_members
+  where league_id = p_league_id and user_id = v_uid and left_at is null;
+  if not found then
     return jsonb_build_object('error', 'not_member');
   end if;
   if v_name = '' or char_length(v_name) > 22 then return jsonb_build_object('error', 'not_found'); end if;
@@ -566,6 +582,9 @@ begin
   end if;
   select * into v_league from public.leagues where id = p_league_id;
   v_week := public._league_week_start(public._league_today(v_league.tz));
+  -- Round 2: does this reporter count toward the automatic reset?
+  v_counts := v_joined < public._league_today(v_league.tz)
+    and exists (select 1 from auth.users u where u.id = v_uid and u.is_anonymous is not true);
   v_rows := case when public._league_is_final(p_league_id, v_week)
                  then public._league_final_rows(p_league_id, v_week)
                  else public._league_standings(p_league_id, v_week) end;
@@ -585,12 +604,15 @@ begin
     if v_n <> 1 then return jsonb_build_object('error', 'not_found'); end if;
   end if;
   if v_target = v_uid then return jsonb_build_object('error', 'self'); end if;
-  insert into public.league_name_reports (league_id, reported_id, reporter_id, reported_name)
-  values (p_league_id, v_target, v_uid, v_name)
+  insert into public.league_name_reports (league_id, reported_id, reporter_id, reported_name, counts)
+  values (p_league_id, v_target, v_uid, v_name, v_counts)
   on conflict (league_id, reported_id, reporter_id, reported_name) do nothing;
   select count(distinct reporter_id) into v_count from public.league_name_reports
-  where league_id = p_league_id and reported_id = v_target and reported_name = v_name;
-  if v_count >= 3 then perform public._league_reset_name(p_league_id, v_target); end if;
+  where league_id = p_league_id and reported_id = v_target and reported_name = v_name and counts;
+  -- Round 2: never the owner's name, and only reporters who count.
+  if v_count >= 3 and v_target is distinct from v_league.owner_id then
+    perform public._league_reset_name(p_league_id, v_target);
+  end if;
   return jsonb_build_object('ok', true);
 end;
 $function$;

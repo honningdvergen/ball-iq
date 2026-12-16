@@ -66,7 +66,8 @@ insert into auth.users (id, is_anonymous) values
   ('00000000-0000-4000-8000-00000000c0a2', false),  -- ann
   ('00000000-0000-4000-8000-00000000c0a3', false),  -- bob
   ('00000000-0000-4000-8000-00000000c0a4', false),  -- cat
-  ('00000000-0000-4000-8000-00000000c0a5', false);  -- outsider
+  ('00000000-0000-4000-8000-00000000c0a5', false),  -- outsider
+  ('00000000-0000-4000-8000-00000000c0a6', true);   -- guest (anonymous)
 
 create temp table t_ctx (k text primary key, v text) on commit drop;
 grant all on t_ctx to authenticated;  -- the steps below read and write it while acting as a player
@@ -78,7 +79,7 @@ insert into t_ctx select 'league', (public.create_league('Checks FC', 'UTC', 'Ow
 reset role;
 insert into t_ctx select 'code', code from public.leagues where id = (select v from t_ctx where k = 'league')::uuid;
 
--- ann, bob, cat join
+-- ann, bob, cat and an anonymous guest join
 set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a2","role":"authenticated"}', true);
 select public.join_league((select v from t_ctx where k = 'code'), 'Ann');            -- {id, code, name, seed}
@@ -86,6 +87,8 @@ select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-0000000
 select public.join_league((select v from t_ctx where k = 'code'), 'Bob');            -- {id, code, name, seed}
 select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a4","role":"authenticated"}', true);
 select public.join_league((select v from t_ctx where k = 'code'), 'Cat');            -- {id, code, name, seed}
+select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a6","role":"authenticated"}', true);
+select public.join_league((select v from t_ctx where k = 'code'), 'Guesty');         -- {id, code, name, seed}
 reset role;
 insert into t_ctx select 'bob', ref from public.league_members where user_id = '00000000-0000-4000-8000-00000000c0a3';
 insert into t_ctx select 'owner_ref', ref from public.league_members where user_id = '00000000-0000-4000-8000-00000000c0a1';
@@ -95,7 +98,7 @@ set local role authenticated;
 select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a2","role":"authenticated"}', true);
 select (t -> 'meta' ->> 'can_report') as can_report,                                  -- true
        jsonb_path_exists(t, '$.rows[*].ref') as member_sees_refs,                     -- false
-       jsonb_path_query_array(t, '$.rows[*].pos') as places                           -- [1, 2, 3, 4]
+       jsonb_path_query_array(t, '$.rows[*].pos') as places                           -- [1, 2, 3, 4, 5]
 from (select public.get_league_table((select v from t_ctx where k = 'league')::uuid, null, true) t) x;
 select public.get_league_members((select v from t_ctx where k = 'league')::uuid);      -- {"error":"not_owner"}
 select public.remove_league_member((select v from t_ctx where k = 'league')::uuid, (select v from t_ctx where k = 'bob'));  -- {"error":"not_owner"}
@@ -103,8 +106,8 @@ select public.rotate_league_code((select v from t_ctx where k = 'league')::uuid)
 
 -- The owner's table: every row has a ref.
 select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a1","role":"authenticated"}', true);
-select jsonb_path_query_array(public.get_league_table((select v from t_ctx where k = 'league')::uuid, null, true), '$.rows[*].ref');  -- four 12-character refs
-select public.get_league_members((select v from t_ctx where k = 'league')::uuid);      -- members Ann, Bob, Cat, Owner (reports 0); blocked []
+select jsonb_path_query_array(public.get_league_table((select v from t_ctx where k = 'league')::uuid, null, true), '$.rows[*].ref');  -- five 12-character refs
+select public.get_league_members((select v from t_ctx where k = 'league')::uuid);      -- members Ann, Bob, Cat, Guesty, Owner (reports 0); blocked []
 
 -- Remove: never the owner; Bob off and blocked.
 select public.remove_league_member((select v from t_ctx where k = 'league')::uuid, (select v from t_ctx where k = 'owner_ref'));  -- {"error":"owner"}
@@ -124,7 +127,21 @@ select public.join_league((select v from t_ctx where k = 'code'), 'Bob');       
 select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a1","role":"authenticated"}', true);
 select public.reset_league_member_name((select v from t_ctx where k = 'league')::uuid, (select v from t_ctx where k = 'bob'));    -- {"ok":true,"name":"Player XXXX"} (four of Bob's ref)
 
--- Reports on Cat: self refused, three reporters reset the name.
+-- Round 2: a report from a member who joined today is kept but does not count.
+select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a2","role":"authenticated"}', true);
+select public.report_league_name((select v from t_ctx where k = 'league')::uuid, 99, 'Guesty');   -- {"ok":true}
+reset role;
+select counts from public.league_name_reports where reporter_id = '00000000-0000-4000-8000-00000000c0a2' and reported_id = '00000000-0000-4000-8000-00000000c0a6';  -- false (joined today)
+-- From here on everyone has been in the league since before today.
+update public.league_members set joined_day = joined_day - 2 where league_id = (select v from t_ctx where k = 'league')::uuid;
+set local role authenticated;
+select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a6","role":"authenticated"}', true);
+select public.report_league_name((select v from t_ctx where k = 'league')::uuid, 99, 'Cat');   -- {"ok":true} (a guest: kept, does not count)
+reset role;
+select counts from public.league_name_reports where reporter_id = '00000000-0000-4000-8000-00000000c0a6';  -- false (anonymous)
+set local role authenticated;
+
+-- Reports on Cat: self refused, three reporters who count reset the name.
 select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a4","role":"authenticated"}', true);
 select public.report_league_name((select v from t_ctx where k = 'league')::uuid, 99, 'Cat');   -- {"error":"not_found"} (the fallback never picks yourself)
 select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a2","role":"authenticated"}', true);
@@ -137,6 +154,17 @@ select public.report_league_name((select v from t_ctx where k = 'league')::uuid,
 reset role;
 select display_name from public.league_members where user_id = '00000000-0000-4000-8000-00000000c0a4';  -- Player XXXX
 select count(*) from public.league_name_reports where reported_id = '00000000-0000-4000-8000-00000000c0a4';  -- 0
+
+-- Round 2: the owner's name is never reset by reports.
+set local role authenticated;
+select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a2","role":"authenticated"}', true);
+select public.report_league_name((select v from t_ctx where k = 'league')::uuid, 99, 'Owner'); -- {"ok":true}
+select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a3","role":"authenticated"}', true);
+select public.report_league_name((select v from t_ctx where k = 'league')::uuid, 99, 'Owner'); -- {"ok":true}
+select set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-8000-00000000c0a4","role":"authenticated"}', true);
+select public.report_league_name((select v from t_ctx where k = 'league')::uuid, 99, 'Owner'); -- {"ok":true}
+reset role;
+select display_name from public.league_members where user_id = '00000000-0000-4000-8000-00000000c0a1';  -- Owner (three that count, still not reset)
 
 -- Rotate: a new code; the old one opens nothing.
 set local role authenticated;

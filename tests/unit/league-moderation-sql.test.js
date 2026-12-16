@@ -63,6 +63,15 @@ describe('v4_8, the file', () => {
       expect(M48).toMatch(new RegExp(`revoke all on function public\\.${esc(h)}\\s+from public, anon, authenticated;`));
     }
   });
+  it('round 2: the automatic reset counts only signed-in reporters in the league since before today, and never resets the owner', () => {
+    const i = M48.indexOf('create or replace function public.report_league_name(');
+    const body = M48.slice(i, M48.indexOf('$function$;', i));
+    expect(body).toMatch(/u\.is_anonymous is not true/);
+    expect(body).toMatch(/v_counts := v_joined < public\._league_today\(v_league\.tz\)/);
+    expect(body).toMatch(/reported_name = v_name and counts;/);
+    expect(body).toMatch(/if v_count >= 3 and v_target is distinct from v_league\.owner_id then/);
+    expect(M48).toMatch(/counts\s+boolean not null default false,/);
+  });
   it('the word is never touched by a new code', () => {
     const i = M48.indexOf('create or replace function public.rotate_league_code(');
     const body = M48.slice(i, M48.indexOf('$function$;', i));
@@ -94,6 +103,7 @@ const U = {
   guest: '00000000-0000-4000-8000-0000000000a7',
   outsider: '00000000-0000-4000-8000-0000000000a8',
 };
+const FAY = '00000000-0000-4000-8000-0000000000a9';
 
 (PGlite ? describe : describe.skip)('v4_8, run in PGlite', () => {
   let db;
@@ -200,7 +210,9 @@ const U = {
     expect(await val('select public.set_league_display_name($1, $2)', [L, 'Cat Again'])).toBe(true);
   });
 
-  it('report: by place and shown name; never yourself; once per name; the third different reporter resets it', async () => {
+  it('report: by place and shown name; never yourself; once per name; the third different reporter who counts resets it', async () => {
+    // Everyone has been in the league since before today (round 2: only they count).
+    await db.query('update public.league_members set joined_day = joined_day - 2 where league_id = $1', [L]);
     await as(U.owner);
     const t = await val('select public.get_league_table($1, null, true)', [L]);
     const eve = t.rows.find((x) => x.name === 'Eve');
@@ -222,6 +234,42 @@ const U = {
     const name = await val('select display_name from public.league_members where league_id = $1 and user_id = $2', [L, U.eve]);
     expect(name).toMatch(/^Player [2-9A-Z]{4}$/);
     expect(await val('select count(*)::int from public.league_name_reports where reported_id = $1', [U.eve]), 'the count starts again').toBe(0);
+  });
+
+  // HQ review, round 2 (16 Dec 2026 ~23:05): who counts toward the automatic reset.
+  it('round 2: a guest\'s report and a brand-new member\'s are kept and shown, but reset nothing', async () => {
+    await db.query('insert into auth.users (id) values ($1)', [FAY]);
+    await as(FAY); await val('select public.join_league($1, $2)', [await val('select code from public.leagues where id = $1', [L]), 'Fay']);
+    const fayCounts = async () => val('select counts from public.league_name_reports where reporter_id = $1 and reported_id = $2', [FAY, U.ann]);
+    const annName = async () => val('select display_name from public.league_members where league_id = $1 and user_id = $2', [L, U.ann]);
+    await as(U.guest);   // anonymous, in the league since before today
+    expect(await val('select public.report_league_name($1, $2, $3)', [L, 99, 'Ann'])).toEqual({ ok: true });
+    await as(FAY);       // signed in, joined today
+    expect(await val('select public.report_league_name($1, $2, $3)', [L, 99, 'Ann'])).toEqual({ ok: true });
+    expect(await fayCounts()).toBe(false);
+    await as(U.dan);
+    expect(await val('select public.report_league_name($1, $2, $3)', [L, 99, 'Ann'])).toEqual({ ok: true });
+    await as(U.cat);
+    expect(await val('select public.report_league_name($1, $2, $3)', [L, 99, 'Ann'])).toEqual({ ok: true });
+    expect(await annName(), 'four reports, two that count: no reset').toBe('Ann');
+    await as(U.owner);
+    expect((await val('select public.get_league_members($1)', [L])).members.find((x) => x.name === 'Ann').reports, 'the owner sees all four').toBe(4);
+    await as(U.bob);     // the third that counts
+    expect(await val('select public.report_league_name($1, $2, $3)', [L, 99, 'Ann'])).toEqual({ ok: true });
+    expect(await annName()).toMatch(/^Player [2-9A-Z]{4}$/);
+  });
+
+  it('round 2: the owner\'s name is never reset by reports, however many count', async () => {
+    for (const u of [U.ann, U.bob, U.dan, U.cat]) {
+      await as(u);
+      expect(await val('select public.report_league_name($1, $2, $3)', [L, 99, 'Owner'])).toEqual({ ok: true });
+    }
+    expect(await val('select count(*)::int from public.league_name_reports where reported_id = $1 and counts', [U.owner])).toBe(4);
+    expect(await val('select display_name from public.league_members where league_id = $1 and user_id = $2', [L, U.owner])).toBe('Owner');
+    await as(U.owner);
+    expect((await val('select public.get_league_members($1)', [L])).members.find((x) => x.is_me).reports).toBe(4);
+    // The owner's own Reset name still works on anyone else; reports never touch the owner.
+    await db.query('delete from public.league_name_reports where reported_id = $1', [U.owner]);
   });
 
   it('report: two members showing the same name and a stale place is not_found; ten a day per reporter', async () => {
