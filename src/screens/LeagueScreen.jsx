@@ -293,6 +293,13 @@ export function useMyLeagues() {
 // already in the player's language, so neither App.jsx nor Home's English table grows.
 const toast = (msg) => { try { window.dispatchEvent(new CustomEvent("biq:show-toast", { detail: { msg } })); } catch { /* old WebView */ } };
 
+/**
+ * The owner's two rows (v4_8, 16 Dec 2026), which go just before "How points work": "Manage members"
+ * and "New invite code". Only on a server that sends refs (lib/leagues.js ownerToolsOn), and either
+ * goes for the session once its function is found missing.
+ */
+export const ownerMenuKeys = ({ manage = false, code = false } = {}) => [manage ? "manage" : null, code ? "code" : null].filter(Boolean);
+
 // onThisWeek: given only on a finished week with a newer one after it (its
 // final, opened once after the whistle); it is the quiet way on.
 //
@@ -826,13 +833,6 @@ export function leagueMenuKeys({ final = false, scored = false, many = false, st
     "leave",
   ].filter(Boolean);
 }
-
-/**
- * The owner's two rows (v4_8, 16 Dec 2026), which go just before "How points work": "Manage members"
- * and "New invite code". Only on a server that sends refs (lib/leagues.js ownerToolsOn), and either
- * goes for the session once its function is found missing.
- */
-export const ownerMenuKeys = ({ manage = false, code = false } = {}) => [manage ? "manage" : null, code ? "code" : null].filter(Boolean);
 
 // ── THE ⋯ MENU (rule 9, 10 Dec 2026) ─────────────────────────────────────────
 // A tile in the header and a small card under it, right-aligned to it: a row per item, an icon
