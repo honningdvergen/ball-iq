@@ -101,6 +101,9 @@ const SKIP_PREFIX = [
   'ios/', 'android/', 'dist/', 'node_modules/', 'docs/', 'tests/', '.audit/',
   '.claude/', '.agents/', '.github/', 'screenshots/', 'store-assets/',
   'store-screenshots/', 'supabase/prod-snapshot/', 'design-system/',
+  // Frozen copies of two generated pages (19 Dec 2026): byte copies of what the
+  // generator emitted, so their writers are the generator's own, already counted.
+  'scripts/seo/frozen/',
 ];
 const SCAN_EXT = /\.(js|jsx|mjs|html)$/;
 
