@@ -24,3 +24,17 @@ line here. Times are Oslo.
   - FROZEN, byte-identical to 19 Dec before the push (checked live):
     /it/quiz/juventus/ and /it/quiz/ac-milan/ (scripts/seo/frozen/).
   - NOT shipped: /football-quiz/ noindex (held for a separate decision).
+- **0d6476ca** and **261c280e** (QA build flag; league moderation): app code
+  only, no indexable page changed.
+- **3d4bdeaf**, about 11:43, deploy and CI green: /football-wordle/ title and
+  meta description only (Alex + ChatGPT). H1, URL, canonical and body unchanged.
+  - Before: "Footle: The Free Daily Football Wordle | Ball IQ" / "Footle by Ball
+    IQ is the football Wordle — guess the footballer's surname in 6 tries. A new
+    player every day. Free, in your browser, no sign-up."
+  - After: "Footle: Guess Today's Footballer in 6 Tries | Ball IQ" / "Play
+    Footle, the free daily football Wordle. Guess the footballer's surname in
+    six tries. A new player every day. No download or sign-up needed."
+  - Baseline, Search Console 21 Nov to 19 Dec (28 days): the page 13 clicks,
+    197 impressions, CTR 6.6%, average position 4.3. Query "footle wordle":
+    106 impressions, position 3.7, CTR about 10%. Read again after 28 days
+    (16 Jan 2027), page and query, same window length.
