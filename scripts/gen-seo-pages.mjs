@@ -4502,66 +4502,104 @@ ${footer()}`;
 // problem: it targets "daily football quiz", a distinct query with its own
 // intent and its own feature behind it. Left alone.
 // ── /football-games/ — the hub for the head term (2026-09-05) ─────────────────
-//
-// "football games" is the second head term Alex queued (top 5 on it and on
-// "football quiz"). The pages holding page one in our cluster are daily
-// football puzzle hubs, so this is one: today's Footle playable at the top
-// (playable beats readable — 109-145s vs 2.3s), the four dailies with their
-// played-state, every mode as a card, the two quiz directories, FAQ, and an
-// ItemList of Game entities for the answer engines. Every page's header Games
-// link points here (shell.mjs + SiteHeader.jsx), so ~300 pages send a real
-// link instead of a homepage anchor. The games themselves are GAMES_NAV in
-// src/marketing/siteNav.js — the footer renders the same list.
+// Keep the picker and structured list on GAMES_NAV. Only game pages mount the games.
 const GAMES_CSS = `
-  .gm-sec{padding:26px 0 8px}
-  .gm-h{margin:0 0 4px;font-size:22px;font-weight:800;letter-spacing:-.02em}
-  .gm-sub{margin:0 0 14px;font-size:14.5px;color:var(--tx3)}
-  .gm-sub b{color:var(--tx);font-weight:700;font-variant-numeric:tabular-nums}
-  .gm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
-  .gm-card{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:14px 15px;background:var(--card);border:1px solid var(--bd);border-radius:14px;color:var(--tx);text-decoration:none;transition:border-color .15s}
-  .gm-card:hover{border-color:var(--bd3);text-decoration:none}
-  .gm-card.is-daily{border-left:4px solid var(--grn)}
-  .gm-name{font-weight:800;font-size:16px;letter-spacing:-.01em}
-  .gm-line{font-size:13.5px;color:var(--tx3);line-height:1.4}
-  .gm-state{margin-top:6px;font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--tx4)}
-  .gm-state.is-done{color:var(--grn-soft)}
-  .gm-dirs{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-  .gm-dir{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--bd2);color:var(--tx);font-weight:700;font-size:14px;text-decoration:none}
-  .gm-dir:hover{border-color:var(--bd3);text-decoration:none}
+  .gm-hub{padding:20px 0 10px;scroll-margin-top:85px}
+  .gm-hub .crumbs{margin-bottom:14px}
+  .gm-kicker{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.1em;color:var(--tx3)}
+  .gm-kicker strong{color:var(--grn-soft)}
+  .gm-hub h1{font-size:clamp(30px,4.2vw,54px);line-height:1.12;letter-spacing:-.045em;margin:13px 0 8px;font-weight:800}
+  .gm-hub .gm-sub{font-size:clamp(14px,1.6vw,18px);line-height:1.45;color:var(--tx2);margin:0 0 28px}
+  .gm-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(306px,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+  .gm-grid{display:grid;min-width:0;gap:10px}
+  .gm-hub a{color:var(--tx);text-decoration:none;transition:border-color .15s,background-color .15s}
+  .gm-hub a:focus-visible{outline:3px solid var(--grn-soft);outline-offset:3px}
+  .gm-card{display:flex;align-items:center;gap:19px;min-height:90px;border-radius:16px;background:var(--card);border:1px solid var(--bd2);padding:14px 18px;--tint:color-mix(in srgb,var(--accent) 10%,transparent)}
+  .gm-card:hover,.gm-card:focus-visible{border-color:var(--accent);background-color:var(--card2)}
+  .gm-icon{width:54px;height:54px;display:grid;place-items:center;flex:none;background:var(--tint);color:var(--accent);border-radius:13px;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent);font-size:32px;font-weight:900}
+  .gm-icon svg{width:66%;height:66%}
+  .gm-name{font-size:21px;letter-spacing:-.025em;font-weight:800;line-height:1.2}
+  .gm-line{display:block;font-size:15px;line-height:1.35;color:var(--tx3);margin-top:4px}
+  .gm-state{margin-left:auto;white-space:nowrap;font-size:14px;font-weight:750;color:var(--accent);background:var(--tint);padding:9px 16px;border-radius:24px}
+  .gm-state:after{content:' →'}
+  .gm-state.is-done:after{content:' ✓'}
+  .gm-clubs{display:block;padding:23px;border-radius:17px;background:linear-gradient(115deg,var(--grn-ink),color-mix(in srgb,var(--grn) 22%,var(--card)));position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--grn) 32%,var(--bd))}
+  .gm-clubs svg{position:absolute;width:24%;max-width:90px;right:6%;top:50%;transform:translateY(-50%) rotate(12deg);color:var(--tx2);opacity:.43}
+  .gm-clubs b{display:block;font-size:24px;letter-spacing:-.03em}
+  .gm-clubs span{display:block;color:var(--tx2);font-size:15px;line-height:1.45;margin:8px 0 21px;max-width:66%}
+  .gm-clubs strong{color:var(--grn-soft);font-size:15px}
+  .gm-hub h2{margin:28px 0 12px;font-size:21px;letter-spacing:-.02em}
+  .gm-mode{display:block;border-top:1px solid var(--bd);padding:12px 24px 12px 0;font-weight:700;position:relative}
+  .gm-mode:after{content:'→';position:absolute;right:2px;top:33%;color:var(--tx3)}
+  .gm-mode .gm-line{font-size:14px;font-weight:400}
+  .gm-clubs:hover{border-color:var(--grn-soft)}
+  .gm-mode:hover,.gm-more a:hover{color:var(--grn-soft)}
+  .gm-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:10px}
+  .gm-more a{border:1px solid var(--bd);border-radius:12px;padding:14px;font-size:15px;font-weight:700}
+  .gm-more .gm-line{font-size:13px;font-weight:400}
+  .gm-card>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
+  @media(max-width:800px){
+    .gm-layout{grid-template-columns:1fr;gap:24px}
+    .gm-hub{padding-top:23px}
+    .gm-hub h1{font-size:clamp(27px,8.25vw,39px)}
+    .gm-hub .gm-sub{margin-bottom:20px}
+    .gm-card{min-height:79px;padding:12px;gap:12px}
+    .gm-icon{width:43px;height:43px;font-size:26px}
+    .gm-name{font-size:18px}
+    .gm-line{font-size:13px}
+    .gm-state{background:none;padding:0;font-size:12px}
+    .gm-state:after{content:'›';font-size:22px}
+    .gm-state:not(.is-done):not(.started){font-size:0}
+    .gm-state.started:after{content:''}
+    .gm-kicker{font-size:11px;gap:7px;letter-spacing:.065em}
+  }
 `;
-// Played-state for the four daily cards + the countdown, from the same
-// localStorage keys the app and the front door read. Local date on purpose:
-// the dailies roll at LOCAL midnight. Best effort; the page reads fine without it.
-const GAMES_STATE_JS = `(function(){try{
-var d=new Date(),ymd=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-var keys={footle:'biq_wordle_'+ymd,daily:'biq_daily_'+ymd,trail:'biq_trail_'+ymd,mystery:'biq_mystery_'+ymd};
-Object.keys(keys).forEach(function(k){var el=document.querySelector('[data-gm-state="'+k+'"]');if(!el)return;var raw=null;try{raw=localStorage.getItem(keys[k])}catch(e){}
-if(!raw){el.textContent='Not played yet';return}var st=null;try{st=JSON.parse(raw)}catch(e){}
-var done=k==='footle'?(st&&st.status&&st.status!=='playing'):k==='daily'?(st&&typeof st.score==='number'):k==='trail'?(st&&st.status&&st.status!=='playing'):(st&&(st.won||st.gaveUp));
-el.textContent=done?'Played today \\u2713':'In progress';if(done)el.classList.add('is-done')});
-var c=document.getElementById('gm-countdown');if(c){var t=new Date(d);t.setHours(24,0,0,0);var ms=t-d,h=Math.floor(ms/3.6e6),m=Math.floor(ms%3.6e6/6e4);c.textContent=(h?h+'h ':'')+m+'m'}
-}catch(e){}})();`;
+// Read local game results without mounting a game or recording an automatic start.
+const GAMES_STATE_JS = `(function(){
+var cards=Array.from(document.querySelectorAll('[data-gm-state]'));
+function result(k,day){
+  try{
+    var data=JSON.parse(localStorage.getItem('biq_'+(k==='footle'?'wordle':k)+'_'+day));
+    if(!data)return 0;
+    var done=k==='daily'?typeof data.score==='number':k==='top10'?data.status==='done':k==='mystery'?data.won||data.gaveUp:data.status==='won'||data.status==='lost';
+    return done?2:1;
+  }catch(e){return 0}
+}
+function dateKey(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+var lastDay;
+function refresh(){
+  var now=new Date(),day=dateKey(now),midnight=new Date(now);
+  midnight.setHours(24,0,0,0);
+  var left=Math.ceil((midnight-now)/60000);
+  document.getElementById('gm-countdown').textContent='New in '+(left>=60?Math.floor(left/60)+'h ':'')+(left%60)+'m';
+  if(day===lastDay)return;
+  lastDay=day;
+  var played=false;
+  cards.forEach(function(el){
+    var state=result(el.dataset.gmState,day);
+    if(state===2)played=true;
+    el.textContent=['Play','Resume','Done'][state];
+    el.classList.toggle('is-done',state===2);
+    el.classList.toggle('started',state===1);
+  });
+  var days=played?1:0,prev=new Date(now);
+  for(var i=0;i<400;i++){
+    prev.setDate(prev.getDate()-1);
+    var key=dateKey(prev);
+    if(!cards.some(function(el){return result(el.dataset.gmState,key)===2}))break;
+    days++;
+  }
+  document.getElementById('gm-streak').textContent=days?' · '+days+'-day streak':'';
+}
+function sync(){lastDay=null;refresh()}
+refresh();
+window.addEventListener('pageshow',sync);
+window.addEventListener('storage',sync);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)sync()});
+setInterval(refresh,15000);
+})();`;
 
-// ⚠️ THE GRID HAD NO FRONT DOOR. It shipped onto 76 club pages and then:
-// zero page titles contained the word "grid", zero H1s did, /football-grid/ was
-// a 404, and it had no sitemap entry. It lived as an <h2> inside pages called
-// "Arsenal Quiz". Nobody searching for a football grid could find ours — which
-// matters more than usual here, because every competitor in the category is
-// LEAGUE-scoped (GridSport 9 leagues, RenderFoot 5, PlayFutbol 7) and a
-// per-club grid appears to be ours alone. An advantage nobody can see is not
-// an advantage.
-//
-// ⚠️ ONE HUB, NOT 76 STANDALONE GRID PAGES. A /football-grid/<club>/ for every
-// club would be a near-duplicate of /quiz/<club>/ — and DUPLICATION, not
-// thinness, is what the AdSense rejection actually named. The club pages keep
-// the grids; this page gives the format a name, a door and an internal link
-// into all of them.
-//
-// ⚠️ "TIKI-TAKA-TOE" YES, "IMMACULATE GRID" NO. The first is a format name used
-// independently by at least four unrelated sites and is what people type. The
-// second is Sports Reference's own product brand, and putting a competitor's
-// brand in our copy to catch their traffic is trading on it, not describing
-// ourselves.
+// Keep the daily Grid available without advertising retired club embeds.
 const GRID_PAGE = {
   slug: 'football-grid',
   title: 'Football Grid — Daily Tiki-Taka-Toe Puzzle',
@@ -4636,7 +4674,6 @@ ${footer()}`;
 function buildGamesPage() {
   const cfg = GAMES_PAGE;
   const canonical = `${SITE.base}/${cfg.slug}/`;
-  const island = islandAssets('src/islands/footle.jsx');
   const dailies = GAMES_NAV.filter((g) => g.daily);
   const modes = GAMES_NAV.filter((g) => !g.daily && !['clubquiz', 'leaguequiz'].includes(g.key));
   const abs = (h) => (h.startsWith('/') ? `${SITE.base}${h}` : h);
@@ -4673,60 +4710,54 @@ function buildGamesPage() {
           ],
   });
 
-  const card = (g) => `<a class="gm-card${g.daily ? ' is-daily' : ''}" href="${abs(g.href)}">
-<span class="gm-name">${esc(g.name)}</span><span class="gm-line">${esc(g.line)}</span>${g.daily ? `<span class="gm-state" data-gm-state="${g.key}"></span>` : ''}
-</a>`;
+  const art = {
+    footle: ['var(--grn-soft)', 'Guess the surname in six tries.', 'F'],
+    daily: ['var(--amber)', 'Seven questions. Can you get 7/7?', 'M9 5H6v16h12V5h-3M9 3h6v4H9zM10 11h4l-3 6'],
+    trail: ['#7bcbff', 'Guess the player from his clubs.', 'M7 5h10a3.5 3.5 0 0 1 0 7H7a3.5 3.5 0 0 0 0 7h11m-3-3 3 3-3 3M7 5a2 2 0 1 1-4 0 2 2 0 1 1 4 0'],
+    top10: ['#ff9677', 'Complete the list with three lives.', 'M10 6h10M10 12h10M10 18h10M4 6h1M4 12h1M4 18h1'],
+    mystery: ['#bb9bff', 'Use the clues to find the footballer.', 'M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 19q1-6 8-6M20 15a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0m-1 3 3 3'],
+  };
+  const card = (g) => {
+    const [color, line, mark] = art[g.key] || ['var(--grn-soft)', g.line, 'M5 12h14m-6-6 6 6-6 6'];
+    const icon = mark === 'F' ? mark : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${mark}"/></svg>`;
+    return `<a class="gm-card is-daily" style="--accent:${color}" href="${abs(g.href)}">
+<span class="gm-icon" aria-hidden="true">${icon}</span>
+<span><span class="gm-name">${esc(g.name)}</span><span class="gm-line">${esc(line)}</span></span>
+<span class="gm-state" data-gm-state="${g.key}">Play</span></a>`;
+  };
+  const featured = ['classic', 'survival', 'hotstreak'];
+  const more = (g) => `<a class="gm-mode" href="${abs(g.href)}">${esc(g.name)}<span class="gm-line">${esc(g.line)}</span></a>`;
   const bodyHtml = cfg.body.map((pp) => `<p>${esc(pp)}</p>`).join('\n');
-  // This page IS the Games section: mark its own header link current.
-  const nav = NAV.replace(`href="${SITE.base}/football-games/">Games`, `href="${SITE.base}/football-games/" class="is-active" aria-current="page">Games`);
-
-  const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld, extraHead: island.head })}
+  const nav = NAV.replace(`href="${SITE.base}/football-games/"`, `href="${SITE.base}/football-games/" aria-current="page"`);
+  const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld })}
 <body>
 ${nav}
 <main id="main">
-${heroSection({
-    crumbItems: [
-      { name: 'Home', url: `${SITE.base}/` },
-      { name: 'Football games', url: canonical },
-    ],
-    badge: { text: '🎮', emoji: true },
-    kind: 'Every game',
-    name: 'Football games',
-    h1: cfg.h1,
-    lead: cfg.lede,
-    statLine: null,
-    playHref: null,
-    noStores: true,
-  })}
-<style>
-${FW_TODAY_CSS}
-${GAMES_CSS}
-</style>
-${island.styles}\n<section class="sec fw-today" id="today" aria-label="Today's Footle">
-<p class="fw-mast" id="footle-masthead" hidden></p>
-<div class="fw-host" id="footle-today"><noscript><p class="fw-ns">Today's Footle needs JavaScript. <a href="${SITE.base}/football-wordle/">Open the Footle page</a>.</p></noscript></div>
-<p class="fw-toast" id="footle-toast" role="status" aria-live="polite" hidden></p>
-</section>
-${island.script}
-<section class="sec gm-sec" id="daily" aria-labelledby="gm-daily-h">
-<h2 class="gm-h" id="gm-daily-h">Today's puzzles</h2>
-<p class="gm-sub">The same puzzles for everyone, new ones in <b id="gm-countdown">a few hours</b>.</p>
-<div class="gm-grid">
+<style>${GAMES_CSS}</style>
+<div class="gm-hub" id="daily">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="${SITE.base}/">Home</a> › <span>Football games</span></nav>
+<div class="gm-kicker" id="today"><strong>Today</strong> / <span id="gm-countdown">New at midnight</span><span id="gm-streak"></span></div>
+<h1>${esc(cfg.h1)}</h1>
+<p class="gm-sub">Pick a daily game. Play free without signing up.</p>
+<div class="gm-layout">
+<section class="gm-grid" aria-label="Today's puzzles">
 ${dailies.map(card).join('\n')}
-</div>
 </section>
-<section class="sec gm-sec" id="modes" aria-labelledby="gm-modes-h">
-<h2 class="gm-h" id="gm-modes-h">Quiz modes</h2>
-<p class="gm-sub">Pick a pace. Every question fact-checked before it goes live, every answer explained.</p>
-<div class="gm-grid">
-${modes.map(card).join('\n')}
+<div>
+<a class="gm-clubs" href="${SITE.base}/quiz/clubs/">
+<svg aria-hidden="true" viewBox="0 0 90 126" stroke="currentColor" stroke-width="1.6" fill="none"><rect x="4" y="4" width="82" height="118" rx="3"/><path d="M4 63h82M23 4v18h44V4M23 122v-18h44v18M35 4v6h20V4M35 122v-6h20v6"/><circle cx="45" cy="63" r="14"/></svg>
+<b>Club quizzes</b><span>How well do you know your club?</span><strong>Find your club →</strong></a>
+<h2 id="modes">More ways to play</h2>
+${modes.filter((g) => featured.includes(g.key)).map(more).join('\n')}
 </div>
-<div class="gm-dirs">
-<a class="gm-dir" href="${SITE.base}/quiz/clubs/">A quiz for every club →</a>
-<a class="gm-dir" href="${SITE.base}/quiz/">Every league and competition →</a>
-<a class="gm-dir" href="${SITE.base}/football-quiz/">The football quiz →</a>
 </div>
-</section>
+<h2>Explore more quizzes</h2>
+<div class="gm-more">
+${modes.filter((g) => !featured.includes(g.key)).map(more).join('\n')}
+<a href="${SITE.base}/quiz/">Leagues and competitions →</a>
+<a href="${SITE.base}/football-quiz/">Football quiz →</a>
+</div>
+</div>
 <script>${GAMES_STATE_JS}</script>
 <section class="sec"><h2>What makes these football games different</h2>
 <div class="prose">

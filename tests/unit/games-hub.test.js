@@ -25,10 +25,8 @@ describe('the /football-games/ hub', () => {
   });
   it('one games list: siteNav feeds the footer and the hub', () => {
     expect(GAMES_NAV.length).toBeGreaterThanOrEqual(14);
-    // 'grid' joined 2026-09-12 — the Football Grid resolves its day in the
-    // browser against a frozen schedule, so it is a daily in the same sense the
-    // other four are, not a mode that happens to change.
-    expect(GAMES_NAV.filter((g) => g.daily).map((g) => g.key)).toEqual(['footle', 'daily', 'trail', 'mystery', 'grid']);
+    // Match the homepage order while Grid is outside the promoted lineup.
+    expect(GAMES_NAV.filter((g) => g.daily).map((g) => g.key)).toEqual(['footle', 'daily', 'trail', 'top10', 'mystery']);
     expect(read('scripts/seo/shell.mjs')).toContain('GAMES_NAV.map((g) => [g.name, g.href])');
     expect(read('scripts/gen-seo-pages.mjs')).toContain("import { GAMES_NAV } from '../src/marketing/siteNav.js';");
   });
@@ -72,7 +70,8 @@ describe('the /football-grid/ hub', () => {
     // decision, not an oversight — do not add it to catch their traffic.
     expect(block.toLowerCase()).not.toContain('immaculate');
   });
-  it('is reachable: the grid is in the one games list', () => {
-    expect(GAMES_NAV.some((g) => g.href === '/football-grid/')).toBe(true);
+  it('keeps Grid out of shared navigation and sends players to Top 10', () => {
+    expect(GAMES_NAV.some((g) => g.key === 'grid' || g.href === '/football-grid/')).toBe(false);
+    expect(GAMES_NAV.find((g) => g.key === 'top10')).toMatchObject({ name: 'Top 10', href: '/top10', daily: true });
   });
 });
