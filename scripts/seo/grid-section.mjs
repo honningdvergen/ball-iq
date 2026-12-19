@@ -313,15 +313,6 @@ export const FG_CSS = `
     background:var(--grn);color:var(--grn-ink);font:inherit;font-weight:800;font-size:15px;cursor:pointer}
   .fg-done-go:hover{filter:brightness(1.06)}
   .fg-next{margin-top:11px;font-size:13px;color:var(--tx3)}
-  /* The hub's club list. A plain wrapped list of links, not 76 cards — the
-     point is the anchor text, and cards would bury it in chrome. */
-  .fg-clubs{display:flex;flex-wrap:wrap;gap:8px}
-  .fg-club{border:1px solid var(--bd);border-radius:999px;padding:7px 13px;font-size:13px;
-    font-weight:600;color:var(--tx2);text-decoration:none;background:var(--card)}
-  .fg-club:hover{border-color:var(--bd2);color:var(--tx)}
-  /* A 44px tap area round the 37px chip; the 8px row gap holds both halves. */
-  .fg-club{position:relative;white-space:nowrap}
-  .fg-club::after{content:"";position:absolute;inset:calc(50% - 22px) -1px}
   .fg-bar b{color:var(--tx);font-variant-numeric:tabular-nums}
   .fg-ask{margin-top:12px;background:var(--card2);border:1px solid var(--bd);border-radius:12px;
     padding:13px;display:flex;flex-direction:column;gap:9px}

@@ -80,6 +80,7 @@ import { QUOTES } from './seo/quotes.mjs';
 import { NICKNAMES, NICK_REGIONS } from './seo/nicknames.mjs';
 import { pageNameFor } from './seo/club-alias.mjs';
 import { mysteryBoardHtml, MYSTERY_BOARD_CSS, MYSTERY_BOARD_JS } from './seo/mysteryBoard.mjs';
+import { tileName } from './seo/tileName.mjs';
 // The store glyphs the badges draw — shared with the app's StoreBadge.jsx.
 import { gradeGuess } from '../src/marketing/footlePractice.js';
 import { fileURLToPath } from 'node:url';
@@ -140,6 +141,7 @@ import { LEAGUES } from './seo/leagues.mjs';
 import { competitionFor } from './seo/club-competition.mjs';
 import { PRUNED, noindexHtml, prunedOn } from './seo/prune.mjs';
 import { lastmodFor, lastmodForHtml, contentKeyOf, flushLastmodStore, niceDate } from './seo/lastmod.mjs';
+const FROZEN_PAGES = ['it/quiz/juventus', 'it/quiz/ac-milan'];
 // Footle answer schedule + the real grading function, for the playable practice
 // board on /football-wordle/. Importing the GAME's own module is deliberate:
 // the grader is inlined from `gradeWordleGuess.toString()` rather than rewritten,
@@ -863,7 +865,7 @@ function renderTiles(pages, { collapseAfter = 24 } = {}) {
     const chip = b.emoji
       ? `<span class="tbadge emoji">${b.text}</span>`
       : `<span class="tbadge" style="${clubBadgeStyle(p.slug)}">${esc(b.text)}</span>`;
-    return `<a class="tile" href="${href}">${chip}<span class="tname">${esc(p.name)}</span></a>`;
+    return `<a class="tile" href="${href}">${chip}<span class="tname">${tileName(p.name)}</span></a>`;
   };
 
   if (pages.length <= collapseAfter + 6) {
@@ -1839,7 +1841,12 @@ ${SHELL_CSS}
      Every link is kept — the internal mesh is doing real crawl work. Only the
      box around each one shrinks: 3 columns on a 390px phone instead of 2, and
      ~44px tall instead of 76px (still at the 44px touch-target norm). */
-  .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+  /* Two columns on a phone (4 Dec 2026). Three at 390 left each name 56px,
+     so 60 of the hub's 190 names were cut mid-word ("Champ... League quiz")
+     and the cut ones ran up to 127px tall beside 49px neighbours. Two columns
+     of 48px tiles, names on up to two lines broken between words, keep every
+     row the same height. The 24-tile head is 12 rows; the rest stay folded. */
+  .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px}
   /* Desktop ran nine 116px columns and cut names to "Manch... United quiz" (critique, 16 Oct). */
   @media(min-width:721px){.tiles{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
   .tiles-more{margin-top:10px}
@@ -1848,11 +1855,15 @@ ${SHELL_CSS}
   .tiles-more[open]>summary{margin-bottom:10px}
   .tiles-more[open]>summary .ind{transform:rotate(45deg)}
   .tiles-more>summary .ind{display:inline-block;transition:transform .18s;font-size:17px;color:var(--tx4)}
-  .tile{display:flex;align-items:center;gap:8px;padding:8px 10px;min-height:44px;background:var(--card2);border:1px solid var(--bd);border-radius:11px;transition:border-color .16s,transform .16s}
+  .tile{display:flex;align-items:center;gap:8px;padding:8px 10px;min-height:48px;background:var(--card2);border:1px solid var(--bd);border-radius:11px;transition:border-color .16s,transform .16s}
   .tile:hover{text-decoration:none;border-color:var(--bd3);transform:translateY(-2px)}
   .tbadge{width:26px;height:26px;flex:0 0 auto;border-radius:8px;background:#1F2430;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:800;color:#fff;letter-spacing:.02em}
   .tbadge.emoji{background:rgba(255,255,255,.04);font-size:15px}
-  .tname{font-size:12.5px;font-weight:700;color:var(--tx);line-height:1.25;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .tname{font-size:12.5px;font-weight:700;color:var(--tx);line-height:1.2;min-width:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;-webkit-hyphens:auto;hyphens:auto}
+  /* Under 360 a tile has 80px for its name, less than "Mönchengladbach" or
+     "Independiente" needs. The badge is decoration, so it gives way there. */
+  @media(max-width:359px){.tbadge{display:none}}
+  @media(max-width:720px){.tq{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}}
   /* faq */
   .faq{border-top:1px solid #1A1D27}
   .faq details{border-bottom:1px solid #1A1D27}
@@ -3475,8 +3486,11 @@ function buildEmbedQuizPage(hints) {
     canonical: `${SITE.base}/embed/quiz/`,
     ld: '',
   }).replace('</head>', '<meta name="robots" content="noindex,follow" />\n</head>')}
-<main style="padding:12px 12px 16px;max-width:760px;margin:0 auto">
-${renderQuizSet(rows, { name: 'this week', tiers: DEFAULT_TIERS, more: 0, badge: '', kind: 'club' })}
+<main id="main" style="padding:12px 12px 16px;max-width:760px;margin:0 auto">
+${/* 'football', not 'this week' (4 Dec 2026): the name fills "Your {name} IQ"
+     and "Share your {name} IQ" on the result card. Kind 'hub', not 'club':
+     this is a sample, not a club's whole pool (see allDone in the engine). */''}
+${renderQuizSet(rows, { name: 'football', tiers: DEFAULT_TIERS, more: 0, badge: '', kind: 'hub' })}
 <p style="margin:14px 2px 0;font-size:12px;color:var(--tx3);text-align:center">
 Quiz by <a href="${SITE.base}/?utm_source=embed" target="_blank" rel="noopener" style="color:var(--grn);font-weight:700">Ball IQ</a>
 </p>
@@ -3583,7 +3597,7 @@ ${/* ⚠️ THE ONE BUILDER OF 22 THAT NEVER EMITTED NAV. The sitemap and footer
      email could read the pitch and then had no search, no menu, and no way to
      go and look at the thing being offered. */''}
 ${NAV}
-<main>
+<main id="main">
 <section class="sec">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="${SITE.base}/">Home</a> › <span>Partners</span></nav>
 <div style="max-width:760px">
@@ -3618,7 +3632,7 @@ ${NAV}
 <section class="sec">
 <h2>Try this week's sample</h2>
 <p style="margin:0 0 14px;color:var(--tx2)">This is the real format, playable right here — exactly what your readers would get.</p>
-${renderQuizSet(sample, { name: 'this week', tiers: DEFAULT_TIERS, more: 0, badge: '', kind: 'hub' })}
+${renderQuizSet(sample, { name: 'football', tiers: DEFAULT_TIERS, more: 0, badge: '', kind: 'hub' })}
 </section>
 <section class="sec">
 <h2>We can do daily games too</h2>
@@ -3943,7 +3957,7 @@ ${heroSection({
     playHref: hasTaster ? '#quiz' : `${SITE.base}/football-quiz/`,
     playLabel: hasTaster ? 'Play five questions now →' : 'Find a quiz →',
   })}
-${hasTaster ? renderQuizSet(tasterRows, { name: 'this list', tiers: DEFAULT_TIERS, more: 0, badge: '' }) : ''}
+${hasTaster ? renderQuizSet(tasterRows, { name: 'football', tiers: DEFAULT_TIERS, more: 0, badge: '' }) : ''}
 ${appCtaBand('football')}
 <section class="sec">
 <h2>More quizzes to try</h2>
@@ -4490,38 +4504,40 @@ ${footer()}`;
 // ── /football-games/ — the hub for the head term (2026-09-05) ─────────────────
 // Keep the picker and structured list on GAMES_NAV. Only game pages mount the games.
 const GAMES_CSS = `
-  .gm-hub{padding:36px 0 10px;scroll-margin-top:85px}
-  .gm-kicker{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.1em;color:#b0b5c0}
-  .gm-kicker strong{color:#a9f45b}
+  .gm-hub{padding:20px 0 10px;scroll-margin-top:85px}
+  .gm-hub .crumbs{margin-bottom:14px}
+  .gm-kicker{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.1em;color:var(--tx3)}
+  .gm-kicker strong{color:var(--grn-soft)}
   .gm-hub h1{font-size:clamp(30px,4.2vw,54px);line-height:1.12;letter-spacing:-.045em;margin:13px 0 8px;font-weight:800}
-  .gm-hub .gm-sub{font-size:clamp(14px,1.6vw,18px);line-height:1.45;color:#b3b7c2;margin:0 0 28px}
+  .gm-hub .gm-sub{font-size:clamp(14px,1.6vw,18px);line-height:1.45;color:var(--tx2);margin:0 0 28px}
   .gm-layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(306px,1fr);gap:clamp(20px,3vw,40px);align-items:start}
-  .gm-grid{display:grid;gap:10px}
+  .gm-grid{display:grid;min-width:0;gap:10px}
   .gm-hub a{color:var(--tx);text-decoration:none;transition:border-color .15s,background-color .15s}
-  .gm-hub a:focus-visible{outline:3px solid #a9f45b;outline-offset:3px}
-  .gm-card{display:flex;align-items:center;gap:19px;min-height:90px;border-radius:16px;background:#171920;border:1px solid #2a2c35;padding:14px 18px;--tint:color-mix(in srgb,var(--accent) 10%,transparent)}
-  .gm-card:hover,.gm-card:focus-visible{border-color:var(--accent);background-color:#1e2028}
+  .gm-hub a:focus-visible{outline:3px solid var(--grn-soft);outline-offset:3px}
+  .gm-card{display:flex;align-items:center;gap:19px;min-height:90px;border-radius:16px;background:var(--card);border:1px solid var(--bd2);padding:14px 18px;--tint:color-mix(in srgb,var(--accent) 10%,transparent)}
+  .gm-card:hover,.gm-card:focus-visible{border-color:var(--accent);background-color:var(--card2)}
   .gm-icon{width:54px;height:54px;display:grid;place-items:center;flex:none;background:var(--tint);color:var(--accent);border-radius:13px;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 22%,transparent);font-size:32px;font-weight:900}
   .gm-icon svg{width:66%;height:66%}
   .gm-name{font-size:21px;letter-spacing:-.025em;font-weight:800;line-height:1.2}
-  .gm-line{display:block;font-size:15px;line-height:1.35;color:#b5bac6;margin-top:4px}
+  .gm-line{display:block;font-size:15px;line-height:1.35;color:var(--tx3);margin-top:4px}
   .gm-state{margin-left:auto;white-space:nowrap;font-size:14px;font-weight:750;color:var(--accent);background:var(--tint);padding:9px 16px;border-radius:24px}
   .gm-state:after{content:' →'}
   .gm-state.is-done:after{content:' ✓'}
-  .gm-clubs{display:block;padding:23px;border-radius:17px;background:linear-gradient(115deg,#123322,#226b3d);position:relative;overflow:hidden;border:1px solid #34724c}
-  .gm-clubs svg{position:absolute;width:24%;max-width:90px;right:6%;top:50%;transform:translateY(-50%) rotate(12deg);color:#a5eabb;opacity:.43}
+  .gm-clubs{display:block;padding:23px;border-radius:17px;background:linear-gradient(115deg,var(--grn-ink),color-mix(in srgb,var(--grn) 22%,var(--card)));position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--grn) 32%,var(--bd))}
+  .gm-clubs svg{position:absolute;width:24%;max-width:90px;right:6%;top:50%;transform:translateY(-50%) rotate(12deg);color:var(--tx2);opacity:.43}
   .gm-clubs b{display:block;font-size:24px;letter-spacing:-.03em}
-  .gm-clubs span{display:block;color:#d6eadd;font-size:15px;line-height:1.45;margin:8px 0 21px;max-width:66%}
-  .gm-clubs strong{color:#afff67;font-size:15px}
+  .gm-clubs span{display:block;color:var(--tx2);font-size:15px;line-height:1.45;margin:8px 0 21px;max-width:66%}
+  .gm-clubs strong{color:var(--grn-soft);font-size:15px}
   .gm-hub h2{margin:28px 0 12px;font-size:21px;letter-spacing:-.02em}
   .gm-mode{display:block;border-top:1px solid var(--bd);padding:12px 24px 12px 0;font-weight:700;position:relative}
-  .gm-mode:after{content:'→';position:absolute;right:2px;top:33%;color:#b5bac6}
+  .gm-mode:after{content:'→';position:absolute;right:2px;top:33%;color:var(--tx3)}
   .gm-mode .gm-line{font-size:14px;font-weight:400}
-  .gm-clubs:hover{border-color:#a9f45b}
-  .gm-mode:hover,.gm-more a:hover{color:#a9f45b}
-  .gm-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px}
+  .gm-clubs:hover{border-color:var(--grn-soft)}
+  .gm-mode:hover,.gm-more a:hover{color:var(--grn-soft)}
+  .gm-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:10px}
   .gm-more a{border:1px solid var(--bd);border-radius:12px;padding:14px;font-size:15px;font-weight:700}
   .gm-more .gm-line{font-size:13px;font-weight:400}
+  .gm-card>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
   @media(max-width:800px){
     .gm-layout{grid-template-columns:1fr;gap:24px}
     .gm-hub{padding-top:23px}
@@ -4587,13 +4603,13 @@ setInterval(refresh,15000);
 const GRID_PAGE = {
   slug: 'football-grid',
   title: 'Football Grid — Daily Tiki-Taka-Toe Puzzle',
-  description: 'A new football grid every day. Nine cells, name a player for each pair of clubs. Free, no sign-up.',
+  description: 'A new football grid every day. Nine cells, name a player for each pair of clubs. Free, no sign-up, and built around a different club each day.',
   h1: 'Football Grid',
   faq: [
     { q: 'Is this the same as tiki-taka-toe?',
       a: 'Yes — it is the same format. Three clubs down the side, three across the top, and you name a player who turned out for both clubs in each cell. Ours is built from a verified career database, so a cell is only ever set when we can confirm the overlap.' },
     { q: 'How often does the grid change?',
-      a: 'Every day, at midnight local time, and everyone gets the same grid.' },
+      a: 'Every day, and the same grid is served to everyone. The grid for each day is built around a different club, from its real career overlaps.' },
     { q: 'What happens if I name someone you do not have?',
       a: 'It says we cannot confirm them, not that you are wrong. Our records are a subset of football, so a player we cannot place at both clubs may still have played for both. We will never tell you a right answer is wrong.' },
     { q: 'Do I need an account?',
@@ -4604,11 +4620,12 @@ const GRID_PAGE = {
 function buildFootballGridPage() {
   const cfg = GRID_PAGE;
   const canonical = `${SITE.base}/${cfg.slug}/`;
-  // Every club with a fair grid; one of them is featured each day.
-  // ⚠️ CLUB PAGES HAVE CARRIED NO GRID SINCE 26 OCT 2026 (8d192d92). Until
-  // 12 Dec 2026 this page still linked 84 "<club> grid" anchors that no longer
-  // existed and its copy promised a grid per club. The grid plays here alone;
-  // do not restore club anchors without restoring the matching targets.
+  // Every club with a fair grid. The hub features one of them each day.
+  // ⚠️ NO LINKS TO /quiz/<club>/#grid (4 Dec 2026). The grids left the club
+  // pages on 26 Oct (see the note in the club page template), but this hub
+  // kept "A grid on every club": 84 links to a #grid no club page has, and
+  // copy that promised each club a grid. Both are gone; the club's
+  // grid.json is still written, because the featured grid here loads it.
   const withGrid = CLUBS.filter((c) => gridBuilder().sectionFor(c.club, c.slug, gridDayIndex(), gridAbsDay()));
   if (!withGrid.length) return;
   // The featured grid rotates, so the hub is a different puzzle each day rather
@@ -4634,11 +4651,11 @@ function buildFootballGridPage() {
 
   const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld })}
 ${NAV}
-<main>
+<main id="main">
 <section class="sec narrow">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="${SITE.base}/">Home</a> › <span>Football Grid</span></nav>
 <h1 style="font-weight:800">${esc(cfg.h1)}</h1>
-<p class="hero-sub" style="margin:8px 0 0;color:var(--tx2);font-size:16px;max-width:60ch">Three clubs down, three across. Name a player who turned out for both: nine cells, nine guesses. A new grid every day.</p>
+<p class="hero-sub" style="margin:8px 0 0;color:var(--tx2);font-size:16px;max-width:60ch">Three clubs down, three across. Name a player who turned out for both — nine cells, nine guesses. A new grid every day, built around a different club each time.</p>
 </section>
 ${grid.html}
 ${appCtaBand('the grid')}
@@ -4651,7 +4668,7 @@ ${footer()}`;
   const dir = resolve(DIST, cfg.slug);
   mkdirSync(dir, { recursive: true });
   writeFileSync(resolve(dir, 'index.html'), html, 'utf8');
-  console.log(`  ✓ /${cfg.slug}/ — featured: ${feat.name}, one of ${withGrid.length} clubs with a fair grid`);
+  console.log(`  ✓ /${cfg.slug}/ — hub (featured: ${feat.name})`);
 }
 
 function buildGamesPage() {
@@ -4694,14 +4711,14 @@ function buildGamesPage() {
   });
 
   const art = {
-    footle: ['#a9f45b', 'Guess the surname in six tries.', 'F'],
-    daily: ['#ffcb52', 'Seven questions. Can you get 7/7?', 'M9 5H6v16h12V5h-3M9 3h6v4H9zM10 11h4l-3 6'],
+    footle: ['var(--grn-soft)', 'Guess the surname in six tries.', 'F'],
+    daily: ['var(--amber)', 'Seven questions. Can you get 7/7?', 'M9 5H6v16h12V5h-3M9 3h6v4H9zM10 11h4l-3 6'],
     trail: ['#7bcbff', 'Guess the player from his clubs.', 'M7 5h10a3.5 3.5 0 0 1 0 7H7a3.5 3.5 0 0 0 0 7h11m-3-3 3 3-3 3M7 5a2 2 0 1 1-4 0 2 2 0 1 1 4 0'],
     top10: ['#ff9677', 'Complete the list with three lives.', 'M10 6h10M10 12h10M10 18h10M4 6h1M4 12h1M4 18h1'],
     mystery: ['#bb9bff', 'Use the clues to find the footballer.', 'M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 19q1-6 8-6M20 15a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0m-1 3 3 3'],
   };
   const card = (g) => {
-    const [color, line, mark] = art[g.key] || ['#a9f45b', g.line, 'M5 12h14m-6-6 6 6-6 6'];
+    const [color, line, mark] = art[g.key] || ['var(--grn-soft)', g.line, 'M5 12h14m-6-6 6 6-6 6'];
     const icon = mark === 'F' ? mark : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${mark}"/></svg>`;
     return `<a class="gm-card is-daily" style="--accent:${color}" href="${abs(g.href)}">
 <span class="gm-icon" aria-hidden="true">${icon}</span>
@@ -4718,9 +4735,10 @@ ${nav}
 <main id="main">
 <style>${GAMES_CSS}</style>
 <div class="gm-hub" id="daily">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="${SITE.base}/">Home</a> › <span>Football games</span></nav>
 <div class="gm-kicker" id="today"><strong>Today</strong> / <span id="gm-countdown">New at midnight</span><span id="gm-streak"></span></div>
 <h1>${esc(cfg.h1)}</h1>
-<p class="gm-sub">Play free in your browser. No sign-up needed.</p>
+<p class="gm-sub">Pick a daily game. Play free without signing up.</p>
 <div class="gm-layout">
 <section class="gm-grid" aria-label="Today's puzzles">
 ${dailies.map(card).join('\n')}
@@ -6291,7 +6309,7 @@ ${rail}
 <p class="cd-note">Coming soon: Segunda, 2. Bundesliga, Serie B, Ligue 2…</p>
 </aside>
 <div class="cd-main">
-<div class="cd-search">${searchIcon}<input id="cdq" type="search" placeholder="Type to filter clubs: name, code or league…" aria-label="Filter clubs" autocomplete="off" /></div>
+<div class="cd-search">${searchIcon}<input id="cdq" type="search" placeholder="Club name, code or league" aria-label="Filter clubs by name, code or league" autocomplete="off" /></div>
 <div class="cd-pop"><span class="cd-pop-t">🔥 Popular</span>
 ${pills}
 </div>
@@ -6594,6 +6612,20 @@ async function main() {
     const file = resolve(DIST, `.${path}`, path.endsWith('/') ? 'index.html' : '');
     if (!existsSync(file)) throw new Error(`[gen-seo] pruned page ${path} was not built: delete its line in scripts/seo/prune.mjs`);
     writeFileSync(file, noindexHtml(readFileSync(file, 'utf8')), 'utf8');
+  }
+  // ⚠️ FROZEN PAGES (Alex + ChatGPT, 19 Dec 2026): /it/quiz/juventus/ and
+  // /it/quiz/ac-milan/ are our only non-brand winners in Google (positions
+  // 1.6-4.5, 17-57% CTR). They are served byte for byte as Google saw them on
+  // 19 Dec (production build fb41c54b), whatever the shared shell and quiz
+  // engine do meanwhile, and their sitemap date does not move. The pages are
+  // self-contained (inline CSS and JS). To change one on purpose, delete its
+  // copy under scripts/seo/frozen/ in its own dated commit with a changelog line.
+  for (const rel of FROZEN_PAGES) {
+    const src = resolve(ROOT, 'scripts/seo/frozen', rel, 'index.html');
+    const out = resolve(DIST, rel, 'index.html');
+    if (!existsSync(src)) throw new Error(`[gen-seo] frozen page ${rel} has no copy in scripts/seo/frozen/`);
+    if (!existsSync(out)) throw new Error(`[gen-seo] frozen page ${rel} was not built`);
+    writeFileSync(out, readFileSync(src, 'utf8'), 'utf8');
   }
   // /questions/ pages are canonicalised to their /quiz/ twins and OUT of the
   // sitemap again (21 Oct 2026, after the 20 Oct drop): see buildClubQuestionsPage.

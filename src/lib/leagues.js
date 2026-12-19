@@ -310,6 +310,9 @@ export const ERROR_COPY = {
   no_word: 'Nothing has that code or word. Check it and try again.',
   offline: "Couldn't reach Ball IQ. Check your connection and try again.",
   unavailable: "Leagues aren't open yet. Try again soon.",
+  // The league's owner removed this player and has not let them back in (v4_8, 16 Dec 2026). It says
+  // what is so and nothing about why: no blame on the screen of the one refused.
+  removed: "You can't join this league.",
 };
 /** An error code's words in the player's language; an unknown code reads as offline. */
 export const errorText = (code) => t(`lg.err.${ERROR_COPY[code] ? code : 'offline'}`);
@@ -485,6 +488,59 @@ export async function getLeagueTable(id, weekStart = null) {
   const r = await call('get_league_table', { p_league_id: id, p_week_start: weekStart, p_trim: true });
   return r.error ? null : r.data || null;
 }
+// ── looking after a league (v4_8_league_moderation.sql, 16 Dec 2026; written, not yet applied) ──
+// What the screen offers is read from the table the server sent, so a server
+// without the migration draws exactly what it drew before:
+//   the owner's tools   only when the owner's rows carry `ref` (the handle the
+//                       owner acts on; members never get one, nobody gets a user id)
+//   Report a name       a member's ⋯ menu row, only when meta.can_report is true; it
+//                       lists the other members' rows of the week now running (each
+//                       carries its `pos`). Never a tap on a name in the table (HQ
+//                       review, round 2, 16 Dec 2026).
+// A call that finds its function missing answers 'unavailable' (call() above
+// remembers it for the session) and the screen hides that action, saying nothing.
+/** The owner's tools (Manage members, New invite code): the owner, on a server that sends refs. */
+export const ownerToolsOn = (data) => !!data?.meta?.is_owner && (data?.rows || []).some((r) => typeof r?.ref === 'string' && r.ref.length > 0);
+/** Whether this row can be reported: another member's, on the week now running, from a server that takes reports. */
+export const canReportRow = (data, row, thisWeek = true) => data?.meta?.can_report === true && !!thisWeek && !!row && !row.is_me
+  && Number.isInteger(row.pos) && row.pos > 0 && typeof row.name === 'string' && row.name.length > 0;
+/** The rows "Report a name" offers (round 2, 16 Dec 2026): the reportable ones, in table order. */
+export const reportableRows = (data, thisWeek = true) => (data?.rows || []).filter((r) => canReportRow(data, r, thisWeek));
+// The server's answer, or the reason there is none: 'unavailable' (function missing), 'offline', or its own error code.
+const modAnswer = (r) => {
+  if (r.error) return { error: r.error.code === 'unavailable' ? 'unavailable' : 'offline' };
+  if (!r.data || typeof r.data !== 'object') return { error: 'unavailable' };
+  if (typeof r.data.error === 'string') return { error: r.data.error };
+  return r.data;
+};
+/** Owner: { members: [{ ref, name, is_owner, is_me, reports }], blocked: [{ ref, name, removed_at }] } | { error }. */
+export async function getLeagueMembers(id) {
+  const a = modAnswer(await call('get_league_members', { p_league_id: id }));
+  if (a.error) return a;
+  return { members: Array.isArray(a.members) ? a.members : [], blocked: Array.isArray(a.blocked) ? a.blocked : [] };
+}
+/** Owner: off the table and blocked until unblocked. { ok: true } | { error }. */
+export async function removeLeagueMember(id, ref) {
+  const a = modAnswer(await call('remove_league_member', { p_league_id: id, p_ref: ref }));
+  if (!a.error) announceLeaguesChanged();
+  return a;
+}
+/** Owner: a removed player may join again. { ok: true } | { error }. */
+export const unblockLeagueMember = async (id, ref) => modAnswer(await call('unblock_league_member', { p_league_id: id, p_ref: ref }));
+/** Owner: the name becomes "Player 7KQ2". { ok: true, name } | { error }. */
+export const resetLeagueMemberName = async (id, ref) => modAnswer(await call('reset_league_member_name', { p_league_id: id, p_ref: ref }));
+/** Any member, about another's row: its place in the whole table and the name it shows. { ok: true } | { error }. */
+export const reportLeagueName = async (id, pos, name) => modAnswer(await call('report_league_name', { p_league_id: id, p_pos: pos, p_name: name }));
+/** Owner: a new invite code; old links and the old code stop working. { code } | { error }. */
+export async function rotateLeagueCode(id) {
+  const a = modAnswer(await call('rotate_league_code', { p_league_id: id }));
+  if (a.error) return a;
+  if (!LEAGUE_CODE_RE.test(String(a.code || ''))) return { error: 'offline' };
+  // The remembered list (Home's card, Your leagues) holds the old code.
+  announceLeaguesChanged();
+  return { code: a.code };
+}
+
 /** How many players the table holds: the server's `members`, else the rows (an answer from before v4_3). */
 export const tableSize = (data) => (Number.isInteger(data?.members) && data.members > 0 ? data.members : (data?.rows || []).length);
 /**

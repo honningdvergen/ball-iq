@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from "react";
-import { ChevronDown, ChevronRight, Copy, Check, Trophy, Share, ClipboardList, Route, ListOrdered, UserRoundSearch, UserPlus, X, Ellipsis, Info, Plus, KeyRound, LogOut, Link, CalendarDays } from "lucide-react";
+import { ChevronDown, ChevronRight, Copy, Check, Trophy, Share, ClipboardList, Route, ListOrdered, UserRoundSearch, UserPlus, X, Ellipsis, Info, Plus, KeyRound, LogOut, Link, CalendarDays, Users, RefreshCw, Flag } from "lucide-react";
 import { MODE_ACCENT, MODE_RGB } from "../lib/accents.js";
 import "./league.css";
 import {
@@ -8,6 +8,7 @@ import {
   LABEL_COPY, errorText, membersBucket, clearLeagueInvite, h2hLeagueName,
   saveLeagueUi, readLeagueUi, announceLeagueOpen, leagueDays, tableSize, tableGap, shareCardLabels,
   getMyLeagues, cachedLeagues, homeCardLine, leaguesInOrder, isSoloLeague, finalUnseen, leagueDots, LEAGUE_CAP, leagueWordOf,
+  ownerToolsOn, reportableRows, getLeagueMembers, removeLeagueMember, unblockLeagueMember, resetLeagueMemberName, reportLeagueName, rotateLeagueCode,
 } from "../lib/leagues.js";
 import { FitName } from "../components/FitName.jsx";
 import { leagueWeeks } from "../lib/leagueWeeks.js";
@@ -264,7 +265,7 @@ export default function LeagueScreen({ leagueId, onBack, track, ...rest }) {
     const retry = () => { if (retrying) return; setRetrying(true); weeks.current?.load(); };
     return <LeagueMissing onBack={onBack} onRetry={retry} retrying={retrying} />;
   }
-  return <LeagueTableView data={view.table} leagueId={leagueId} onBack={onBack} track={track} onThisWeek={view.past ? () => weeks.current?.thisWeek() : undefined} leagues={leagues} {...rest} />;
+  return <LeagueTableView data={view.table} leagueId={leagueId} onBack={onBack} track={track} onThisWeek={view.past ? () => weeks.current?.thisWeek() : undefined} leagues={leagues} onReload={() => weeks.current?.load()} {...rest} />;
 }
 
 /**
@@ -292,6 +293,13 @@ export function useMyLeagues() {
 // already in the player's language, so neither App.jsx nor Home's English table grows.
 const toast = (msg) => { try { window.dispatchEvent(new CustomEvent("biq:show-toast", { detail: { msg } })); } catch { /* old WebView */ } };
 
+/**
+ * The owner's two rows (v4_8, 16 Dec 2026), which go just before "How points work": "Manage members"
+ * and "New invite code". Only on a server that sends refs (lib/leagues.js ownerToolsOn), and either
+ * goes for the session once its function is found missing.
+ */
+export const ownerMenuKeys = ({ manage = false, code = false } = {}) => [manage ? "manage" : null, code ? "code" : null].filter(Boolean);
+
 // onThisWeek: given only on a finished week with a newer one after it (its
 // final, opened once after the whistle); it is the quiet way on.
 //
@@ -300,9 +308,19 @@ const toast = (msg) => { try { window.dispatchEvent(new CustomEvent("biq:show-to
 // opens the switcher; Start and Join are then at its foot, and in the menu with one.
 //   onSwitch(id)  open another league's table      onStart()  the create sheet
 //   onJoinCode()  the "Got a code?" box             onLeft(n)  left, with n leagues still yours
-export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = false, onSave, track, inviter = "", onThisWeek, leagues = null, onSwitch, onStart, onJoinCode, onLeft }) {
+export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = false, onSave, track, inviter = "", onThisWeek, leagues = null, onSwitch, onStart, onJoinCode, onLeft, onReload }) {
   useT();
   const [help, setHelp] = useState(false);
+  // Looking after the league (v4_8, 16 Dec 2026): the owner's two sheets, the row a member is
+  // reporting, and the actions this session found missing on the server (hidden, nothing said).
+  const [managing, setManaging] = useState(false);
+  const [newCode, setNewCode] = useState(false);
+  // Report a name (round 2): the pick sheet, then the confirm for the row picked; Cancel there goes back to the pick.
+  const [picking, setPicking] = useState(false);
+  const [reporting, setReporting] = useState(null);
+  const [reportBusy, setReportBusy] = useState(false);
+  const [missing, setMissing] = useState(() => new Set());
+  const hide = useCallback((what) => setMissing((m) => new Set(m).add(what)), []);
   const [confirmLeave, setConfirmLeave] = useState(false);
   const [inviting, setInviting] = useState(false);
   const [switching, setSwitching] = useState(false);
@@ -411,9 +429,35 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
     start: { icon: Plus, label: t("lg.start"), go: onStart, dialog: true },
     join: { icon: KeyRound, label: t("lg.joinMenu"), go: onJoinCode },
     leave: { icon: LogOut, label: t("lg.leave"), go: () => setConfirmLeave(true), danger: true, dialog: true },
+    manage: { icon: Users, label: t("lg.manage"), go: () => setManaging(true), dialog: true },
+    code: { icon: RefreshCw, label: t("lg.newCode"), go: () => setNewCode(true), dialog: true },
+    report: { icon: Flag, label: t("lg.reportMenu"), go: () => setPicking(true), dialog: true },
   };
+  // The owner's tools only when the server sends refs (lib/leagues.js ownerToolsOn); either one
+  // goes for the session if its function turns out to be missing.
+  const owner = ownerToolsOn(data);
+  // Report a name (HQ review, round 2, 16 Dec 2026): a member's own menu row, never a tap on a name in
+  // the table (an idle tap on a mate's name must never ask "Report this name?"). The other members' rows
+  // of the week now running; not for the owner (who resets a name in Manage members); gone if the
+  // server has no such function.
+  const toReport = owner || missing.has("report") ? [] : reportableRows(data, !onThisWeek);
+  const ownerKeys = [...ownerMenuKeys({ manage: owner && !missing.has("manage"), code: owner && !missing.has("code") }), ...(toReport.length > 0 ? ["report"] : [])];
   const menu = leagueMenuKeys({ final: !!meta.is_final, scored: rows.some((r) => r.points > 0), many, start: !!onStart, join: !!onJoinCode, seeWeek: card.action === "share" && !!onThisWeek })
+    .flatMap((key) => (key === "how" ? [...ownerKeys, key] : [key]))
     .map((key) => ({ key, ...ITEM[key] }));
+  const report = async () => {
+    if (reportBusy || !reporting) return;
+    setReportBusy(true);
+    const r = await reportLeagueName(leagueId, reporting.pos, reporting.name);
+    setReportBusy(false);
+    setReporting(null);
+    setPicking(false);
+    if (r.error === "unavailable") { hide("report"); return; }
+    if (r.error === "rate_limited") { flash(errorText("rate_limited")); return; }
+    if (r.error) { flash(t("lg.modFail")); onReload?.(); return; }
+    track?.("league-name-reported");
+    toast(t("lg.reportThanks"));
+  };
   return (
     <LeaguePitchPage
       meta={meta} rows={rows} total={total} gap={tableGap(data)} trimmed={!!data.trimmed} card={card} play={play} onPlay={() => first?.onTap?.()} days={days} last={last} alone={alone}
@@ -424,6 +468,15 @@ export function LeagueTableView({ data, leagueId, onBack, nextUp = [], isAnon = 
       {help && <RulesSheet onClose={() => setHelp(false)} trailMax={trailMax} mystery={mystery} />}
       {inviting && <InviteSheet meta={meta} onShare={invite} track={track} onClose={() => setInviting(false)} />}
       {confirmLeave && <LeaveSheet name={meta.name} busy={busy} onStay={() => setConfirmLeave(false)} onLeave={leave} />}
+      {managing && <ManageSheet leagueId={leagueId} track={track} onChanged={onReload} onClose={() => setManaging(false)} onUnavailable={() => { setManaging(false); hide("manage"); }} />}
+      {newCode && (
+        <NewCodeSheet
+          meta={meta} inviter={inviter} track={track} onClose={() => setNewCode(false)}
+          onRotate={() => rotateLeagueCode(leagueId)} onDone={onReload} onUnavailable={() => { setNewCode(false); hide("code"); }}
+        />
+      )}
+      {picking && !reporting && <ReportPickSheet rows={toReport} onPick={setReporting} onClose={() => setPicking(false)} />}
+      {reporting && <ReportSheet name={reporting.name} busy={reportBusy} onCancel={() => setReporting(null)} onReport={report} />}
       {switching && (
         <SwitcherSheet
           leagues={leagues} current={leagueId} onClose={() => setSwitching(false)}
@@ -942,6 +995,240 @@ export function LeaveSheet({ name, busy, onStay, onLeave }) {
         <button type="button" className="lg-grey" onClick={onStay}>{t("lg.stay")}</button>
         <button type="button" className="lg-grey is-danger" onClick={onLeave} disabled={busy}>{t("lg.leaveYes")}</button>
       </div>
+    </Sheet>
+  );
+}
+
+// ── LOOKING AFTER A LEAGUE (v4_8_league_moderation.sql, 16 Dec 2026) ────────
+// Brief: ball-iq-audit/2026-12-16/league-moderation/BRIEF.md. Built on the sheets above: a
+// title, a line, then the choice. Nothing here appears unless the server has the migration
+// (lib/leagues.js ownerToolsOn, canReportRow); a function found missing hides its action.
+
+// The owner's list stops at this many rows; "Find a member" narrows a bigger league.
+export const MANAGE_SHOWN = 100;
+// The find field appears past this many members.
+export const MANAGE_FIND_FROM = 30;
+/** The members a search shows, in the server's order (by name), at most MANAGE_SHOWN. */
+export function manageRows(members, q = "") {
+  const k = String(q || "").trim().toLowerCase();
+  const hit = k ? (members || []).filter((m) => String(m.name || "").toLowerCase().includes(k)) : (members || []);
+  return { shown: hit.slice(0, MANAGE_SHOWN), total: hit.length };
+}
+
+/**
+ * Manage members (owner). Every current member with Reset name and Remove (Remove asks first, in
+ * the same sheet), then Blocked with Unblock. `load` is injectable so the sheet can be drawn from
+ * fixtures (tests/unit/league-moderation.test.js).
+ */
+export function ManageSheet({ leagueId, onClose, onChanged, onUnavailable, track, load = getLeagueMembers, initial }) {
+  useT();
+  // undefined: loading. null: could not load. { members, blocked }: the list.
+  const [list, setList] = useState(initial);
+  const [confirm, setConfirm] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+  const [q, setQ] = useState("");
+  const [gone, setGone] = useState(() => new Set());
+  const live = useRef(true);
+  useEffect(() => { live.current = true; return () => { live.current = false; }; }, []);
+  // The parent's callbacks are fresh on every render; read them through a ref, so the list is
+  // asked for once on opening, not again on every render.
+  const away = useRef(onUnavailable);
+  away.current = onUnavailable;
+  const fetchList = useCallback(async () => {
+    const r = await load(leagueId);
+    if (!live.current) return;
+    if (r?.error === "unavailable") { away.current?.(); return; }
+    setList(r?.error ? null : r);
+  }, [leagueId, load]);
+  const asked = useRef(initial !== undefined);
+  useEffect(() => { if (!asked.current) { asked.current = true; fetchList(); } }, [fetchList]);
+  // One action's answer: 'unavailable' hides that action for the session; any other error says so.
+  const act = async (what, fn, done) => {
+    if (busy) return;
+    setBusy(true); setErr("");
+    const r = await fn();
+    if (!live.current) return;
+    setBusy(false);
+    if (r?.error === "unavailable") { setGone((g) => new Set(g).add(what)); setConfirm(null); return; }
+    if (r?.error) { setErr(t("lg.modFail")); setConfirm(null); return; }
+    done(r);
+    setConfirm(null);
+    fetchList();
+    onChanged?.();
+  };
+  const remove = (m) => act("remove", () => removeLeagueMember(leagueId, m.ref), () => { track?.("league-member-removed"); toast(t("lg.removedT", { name: m.name })); });
+  const reset = (m) => act("reset", () => resetLeagueMemberName(leagueId, m.ref), (r) => toast(t("lg.resetT", { name: r.name || "" })));
+  const unblock = (m) => act("unblock", () => unblockLeagueMember(leagueId, m.ref), () => toast(t("lg.unblockedT", { name: m.name })));
+
+  if (confirm) {
+    return (
+      <Sheet label={t("lg.removeTitle", { name: confirm.name })} onClose={() => setConfirm(null)}>
+        <h2 className="lg-sheet-title">{t("lg.removeTitle", { name: confirm.name })}</h2>
+        <p className="lg-sub lg-c">{t("lg.removeLine")}</p>
+        <div className="lg-two">
+          <button type="button" className="lg-grey" onClick={() => setConfirm(null)}>{t("st.cancel")}</button>
+          <button type="button" className="lg-grey is-danger" onClick={() => remove(confirm)} disabled={busy}>{t("lg.remove")}</button>
+        </div>
+      </Sheet>
+    );
+  }
+  const members = list?.members || [];
+  const blocked = list?.blocked || [];
+  const { shown, total } = manageRows(members, q);
+  return (
+    <Sheet label={t("lg.manage")} onClose={onClose} variant="is-list is-manage">
+      <h2 className="lg-sheet-title lg-st-l">{t("lg.manage")}</h2>
+      {list === undefined && <p className="lg-sub" role="status">{t("lg.loadingMembers")}</p>}
+      {list === null && (
+        <>
+          <p className="lg-sub">{t("lg.membersFail")}</p>
+          <button type="button" className="lg-grey" onClick={() => { setList(undefined); fetchList(); }}>{t("lg.retry")}</button>
+        </>
+      )}
+      {list && (
+        <>
+          {members.length > MANAGE_FIND_FROM && (
+            <label className="lg-field">
+              <span className="lg-field-k">{t("lg.findMember")}</span>
+              <input className="lg-input" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off" enterKeyHint="search" />
+            </label>
+          )}
+          {err && <p className="lg-err" role="alert">{err}</p>}
+          <div className="lg-lcard">
+            {shown.map((m) => (
+              <div key={m.ref} className="lg-mm">
+                <span className="lg-mm-b">
+                  <span className="lg-mm-n">{m.name}{m.is_me ? <> <span className="lg-yo">{t("lg.youName")}</span></> : null}</span>
+                  {m.reports > 0 && <span className="lg-mm-l">{t("lg.reported", { count: m.reports, n: m.reports })}</span>}
+                </span>
+                {!m.is_owner && (
+                  <span className="lg-mm-a">
+                    {!gone.has("reset") && <button type="button" className="lg-pill" onClick={() => reset(m)} disabled={busy}>{t("lg.resetName")}</button>}
+                    {!gone.has("remove") && <button type="button" className="lg-pill" onClick={() => setConfirm(m)} disabled={busy} aria-haspopup="dialog">{t("lg.remove")}</button>}
+                  </span>
+                )}
+              </div>
+            ))}
+          </div>
+          {total > shown.length && <p className="lg-sub">{t("lg.showing", { n: shown.length, total })}</p>}
+          {blocked.length > 0 && (
+            <section className="lg-mb" aria-labelledby="lg-mb-t">
+              <h3 className="lg-mh" id="lg-mb-t">{t("lg.blocked")}</h3>
+              <p className="lg-sub">{t("lg.blockedLine")}</p>
+              <div className="lg-lcard">
+                {blocked.map((m) => (
+                  <div key={m.ref} className="lg-mm">
+                    <span className="lg-mm-b"><span className="lg-mm-n">{m.name}</span></span>
+                    {!gone.has("unblock") && <span className="lg-mm-a"><button type="button" className="lg-pill" onClick={() => unblock(m)} disabled={busy}>{t("lg.unblock")}</button></span>}
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+        </>
+      )}
+    </Sheet>
+  );
+}
+
+/**
+ * New invite code (owner). First what it does (the old code and every link stop working; a league
+ * with a word keeps it), then the new code big with Copy code and the solid Share link.
+ * onRotate() answers { code } | { error } (lib/leagues.js rotateLeagueCode).
+ */
+export function NewCodeSheet({ meta, inviter = "", onClose, onRotate, onDone, onUnavailable, track, initialCode = null }) {
+  useT();
+  const word = leagueWordOf(meta);
+  const [code, setCode] = useState(initialCode);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+  const [copied, setCopied] = useState(false);
+  const [shared, setShared] = useState(false);
+  const timer = useRef(0);
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const make = async () => {
+    if (busy) return;
+    setBusy(true); setErr("");
+    const r = await onRotate?.();
+    setBusy(false);
+    if (!r || r.error === "unavailable") { onUnavailable?.(); return; }
+    if (r.error === "rate_limited") { setErr(t("lg.codeLimit")); return; }
+    if (r.error) { setErr(t("lg.modFail")); return; }
+    track?.("league-code-rotated");
+    setCode(r.code);
+    onDone?.();
+  };
+  const ping = (set) => { set(true); clearTimeout(timer.current); timer.current = setTimeout(() => set(false), 2200); };
+  const copy = async () => { try { await navigator.clipboard.writeText(code); ping(setCopied); } catch { /* the sheet prints it */ } };
+  const share = async () => {
+    const url = leagueInviteUrl(code, meta.name, inviter || meta.my_name);
+    const via = await shareOrCopy({ text: inviteShareText(meta.name, url) });
+    if (via) track?.("league-invite-share", { via });
+    if (via === "copy") ping(setShared);
+  };
+  if (!code) {
+    return (
+      <Sheet label={t("lg.newCodeTitle")} onClose={onClose}>
+        <h2 className="lg-sheet-title">{t("lg.newCodeTitle")}</h2>
+        <p className="lg-sub lg-c">{t("lg.newCodeLine")}</p>
+        {word && <p className="lg-sub lg-c">{t("lg.newCodeWord", { word })}</p>}
+        {err && <p className="lg-err" role="alert">{err}</p>}
+        <button type="button" className="lg-solid" onClick={make} disabled={busy}>{t("lg.newCodeYes")}</button>
+        <button type="button" className="lg-link lg-link-c" onClick={onClose}>{t("st.cancel")}</button>
+      </Sheet>
+    );
+  }
+  return (
+    <Sheet label={t("lg.newCodeDone")} onClose={onClose} variant="is-invite">
+      <h2 className="lg-sheet-title">{t("lg.newCodeDone")}</h2>
+      <div className="lg-iv">
+        <p className="lg-iv-k">{t("lg.codeK")}</p>
+        <p className="lg-iv-big"><FitName steps={[28, 24, 20]} small={20}>{code}</FitName></p>
+      </div>
+      <p className="lg-sub lg-c">{t("lg.typeIt")}</p>
+      <button type="button" className="lg-grey" onClick={copy}>
+        {copied ? <Check size={18} strokeWidth={2.6} aria-hidden="true" /> : <Copy size={18} strokeWidth={2.2} aria-hidden="true" />}
+        {copied ? t("lg.copiedShort") : t("lg.copyCode")}
+      </button>
+      <button type="button" className="lg-solid" onClick={share}><Link size={18} strokeWidth={2.4} aria-hidden="true" />{shared ? t("lg.linkCopied") : t("lg.shareLink")}</button>
+    </Sheet>
+  );
+}
+
+/**
+ * Report a name, the pick (round 2): the other members' names in table order, each a row that opens
+ * the confirm. A big table sends only some rows (v4_3), so only the names on the member's screen are here.
+ */
+export function ReportPickSheet({ rows, onPick, onClose }) {
+  useT();
+  return (
+    <Sheet label={t("lg.reportMenu")} onClose={onClose} variant="is-list is-pick">
+      <h2 className="lg-sheet-title lg-st-l">{t("lg.reportMenu")}</h2>
+      <p className="lg-sub">{t("lg.pickLine")}</p>
+      <div className="lg-lcard">
+        {rows.map((r) => (
+          <button key={r.pos} type="button" className="lg-lr lg-pk" onClick={() => onPick(r)} aria-haspopup="dialog">
+            <span className="lg-lr-b"><span className="lg-pk-n">{r.name}</span></span>
+            <ChevronRight size={18} strokeWidth={2.4} className="lg-lr-c" aria-hidden="true" />
+          </button>
+        ))}
+      </div>
+      <button type="button" className="lg-link lg-link-c" onClick={onClose}>{t("st.cancel")}</button>
+    </Sheet>
+  );
+}
+
+/** Report name (a member, about another member's row): the name, one line, Report name and Cancel. */
+export function ReportSheet({ name, busy = false, onCancel, onReport }) {
+  useT();
+  return (
+    <Sheet label={t("lg.reportTitle")} onClose={onCancel}>
+      <h2 className="lg-sheet-title">{t("lg.reportTitle")}</h2>
+      <p className="lg-rp-n">{name}</p>
+      <p className="lg-sub lg-c">{t("lg.reportLine")}</p>
+      <button type="button" className="lg-solid" onClick={onReport} disabled={busy}>{t("lg.report")}</button>
+      <button type="button" className="lg-link lg-link-c" onClick={onCancel}>{t("st.cancel")}</button>
     </Sheet>
   );
 }

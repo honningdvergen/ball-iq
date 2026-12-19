@@ -405,9 +405,11 @@ export const LISTICLES = [
 export const FOOTLE_PAGE = {
   slug: 'football-wordle',
   h1: 'Footle: the Football Wordle',
-  title: 'Footle: The Free Daily Football Wordle | Ball IQ',
+  // 19 Dec 2026 (Alex + ChatGPT): the title is a challenge, the description
+  // carries the search phrase. Baseline and date in docs/SEO-CHANGELOG.md.
+  title: "Footle: Guess Today's Footballer in 6 Tries | Ball IQ",
   description:
-    "Footle by Ball IQ is the football Wordle — guess the footballer's surname in 6 tries. A new player every day. Free, in your browser, no sign-up.",
+    "Play Footle, the free daily football Wordle. Guess the footballer's surname in six tries. A new player every day. No download or sign-up needed.",
   lede: 'Guess the footballer\'s surname in six tries, free, with a new player every day.',
   how: [
     ["Guess a footballer's surname", "Legends or current stars: type any footballer's surname of the right length and hit enter."],

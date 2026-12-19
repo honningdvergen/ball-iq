@@ -19,5 +19,7 @@ export default defineConfig({
     // runs these same tests on its way, and the Home goldens must not see the row.
     // tests/unit/ballpark-preview.test.js turns the flag on itself to test that state.
     env: { VITE_BALLPARK_PREVIEW: '' },
+    // No test writes to production (tests/setup-no-prod-writes.js, 16 Dec 2026).
+    setupFiles: ['tests/setup-no-prod-writes.js'],
   },
 })

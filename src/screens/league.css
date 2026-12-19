@@ -319,3 +319,25 @@
 .lg-pg .lg-iv-code{margin:2px 0 0;font-size:13px;line-height:16px;font-weight:600;color:var(--t2);-webkit-text-fill-color:var(--t2);}
 .lg-pg .lg-iv-code b{font-weight:800;letter-spacing:0.14em;color:var(--t1);-webkit-text-fill-color:var(--t1);font-variant-numeric:tabular-nums;}
 .lg-pg .lg-sheet.is-invite .lg-sub{margin-bottom:8px;}
+/* LOOKING AFTER A LEAGUE (v4_8_league_moderation.sql, 16 Dec 2026). Only drawn when the server has it. */
+/* Report a name, the pick (round 2): one row per other member, 56 high, the name (16) and a chevron. */
+.lg-pg .lg-pk{min-height:56px;}
+.lg-pg .lg-pk-n{font-size:16px;line-height:20px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
+.lg-pg .lg-sheet.is-pick > *{flex:none;}
+/* Manage members: a row per member, the name (16) and how often it was reported (13.5, yellow), the
+   actions on the right; on a narrow phone they wrap under the name. Blocked under its own heading.
+   Remove is as quiet as Reset name: the red is on its confirm, so eight rows are not eight red words. */
+/* The sheet scrolls as a whole; nothing in it is squeezed to fit (at 320 the rows overlapped). */
+.lg-pg .lg-sheet.is-manage > *,.lg-pg .lg-sheet.is-manage .lg-mm{flex:none;}
+.lg-pg .lg-mm{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;min-height:64px;padding:10px 16px;box-sizing:border-box;}
+.lg-pg .lg-mm + .lg-mm::before{content:"";position:absolute;left:16px;right:16px;top:0;height:1px;background:rgba(255,255,255,0.07);}
+.lg-pg .lg-mm-b{flex:1 1 112px;min-width:0;display:flex;flex-direction:column;gap:2px;}
+.lg-pg .lg-mm-n{font-size:16px;line-height:20px;font-weight:700;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
+.lg-pg .lg-mm-l{font-size:13.5px;line-height:17px;font-weight:600;color:var(--gold);-webkit-text-fill-color:var(--gold);}
+.lg-pg .lg-mm-a{display:flex;gap:8px;margin-left:auto;flex:none;}
+.lg-pg .lg-pill{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:var(--s2);color:var(--t1);-webkit-text-fill-color:var(--t1);font-family:inherit;font-size:13.5px;font-weight:700;white-space:nowrap;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
+.lg-pg .lg-pill:disabled{opacity:0.6;cursor:default;}
+.lg-pg .lg-mb{display:flex;flex-direction:column;gap:8px;}
+.lg-pg .lg-mh{margin:0;font-size:16px;line-height:20px;font-weight:800;color:var(--t1);-webkit-text-fill-color:var(--t1);}
+/* Report name: the name being reported, big, under the title. */
+.lg-pg .lg-rp-n{margin:0;text-align:center;font-size:24px;line-height:30px;font-weight:800;letter-spacing:-0.3px;color:var(--t1);-webkit-text-fill-color:var(--t1);overflow-wrap:anywhere;}
