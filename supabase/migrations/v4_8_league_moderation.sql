@@ -1,5 +1,6 @@
 -- v4_8_league_moderation: a league's owner can look after it (16 Dec 2026).
 --
+-- APPLIED 19 Dec 2026 ~11:10 Oslo (HQ, on Alex's yes of 16 Dec: "Yes, after the 19th"). Was:
 -- WRITTEN, NOT YET APPLIED. HQ applies it after review, on Alex's yes
 -- (brief: ball-iq-audit/2026-12-16/league-moderation/BRIEF.md). Prepared for
 -- the SHQ community league, where strangers share one table.

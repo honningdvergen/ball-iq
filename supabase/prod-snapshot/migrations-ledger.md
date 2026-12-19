@@ -357,3 +357,6 @@ the first word, e.g. update public.leagues set word = 'HALVERTON' where code = '
 
 ## v4_7_league_word_in_table — APPLIED 10 Dec 2026 ~22:10 Oslo by HQ via apply_migration (Alex: "Yes, add it")
 get_league_table meta now carries `word` (null when the league has none) so the invite sheet prints a league's word big with the code under it. Body taken from production's own prosrc (the repo snapshot had drifted); only the one 'word' line changed. Read back: the word line is present; execute for authenticated + postgres only, as before.
+
+## v4_8_league_moderation — APPLIED 19 Dec 2026 ~11:10 Oslo by HQ via apply_migration (Alex, 16 Dec: "Yes, after the 19th"; 19 Dec: a separate deployment, migration and client coordinated)
+Drift check first: live get_league_table equals this snapshot's v4_7 body; live join_league and league_claim differ from the migration only by its marked v4_8 lines. Read back (Part A of supabase/tests/v4_8_league_moderation_checks.sql): 82 members, 0 without a ref, 0 duplicate refs; nine client functions security definer, authenticated yes, anon no; four helpers no grants; league_name_reports and league_code_rotations RLS on, no client grants; anon holds 0 table grants. functions.sql here is NOT refreshed with the v4_8 bodies: the migration file is the source for them.
