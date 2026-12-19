@@ -588,8 +588,8 @@ export const XI_PAGE = {
 // anchor. ⚠️ NO QUESTION COUNT anywhere in this copy (binding rule).
 export const GAMES_PAGE = {
   slug: 'football-games',
-  h1: 'Daily football games',
-  title: 'Football Games | Daily Puzzles, Footle and More | Ball IQ',
+  h1: 'Football games',
+  title: 'Football Games: Footle, Daily Quizzes and More | Ball IQ',
   description:
     'Play free daily football games in your browser. Guess a surname in Footle, follow a career in Transfer Trail or challenge friends to beat your Daily 7 score.',
   lede: 'Pick a puzzle to play for free. No sign-up needed. A fresh set arrives at midnight.',
