@@ -31,7 +31,21 @@
 const KEY = 'biq_test_device';
 const LINK = /^app\.balliq:\/\/test-device\/?$/i;
 
+// A QA BUILD (19 Dec 2026) is a test device from its first launch, with no link
+// to remember: VITE_QA_BUILD=1 at build time. It is for the simulator design
+// and usability audits (ChatGPT/Codex on the new Mac), so a forgotten
+// app.balliq://test-device cannot put a walkthrough into production numbers.
+// Vite writes the flag in at build time, so a normal build carries neither the
+// flag nor the marker below. ~/ball-iq-release/store/asc-store.mjs refuses to
+// submit any archive whose bundle contains the marker.
+export function isQaBuild() {
+  try { return import.meta.env.VITE_QA_BUILD === '1'; } catch { return false; }
+}
+// Written as one expression so Vite folds it away: a normal bundle carries no marker.
+export const QA_BUILD_MARKER = import.meta.env.VITE_QA_BUILD === '1' ? 'BIQ_QA_BUILD_NEVER_SUBMIT' : '';
+
 export function isTestDevice() {
+  if (isQaBuild()) return true;
   try { return localStorage.getItem(KEY) === '1'; } catch { return false; }
 }
 

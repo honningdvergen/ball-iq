@@ -4,7 +4,7 @@
 import Login from "../Login.jsx";
 import { InstallCard } from "../components/InstallCard.jsx";
 import { APP_VERSION, REVIEWER_EMAIL, ABOUT_ACTION_STYLE } from "../lib/appMeta.js";
-import { isTestDevice } from "../lib/testDevice.js";
+import { isTestDevice, isQaBuild, QA_BUILD_MARKER } from "../lib/testDevice.js";
 import { useInstallPrompt } from "../installPrompt.js";
 import { canRateInStore, openStoreRating, ratingStore } from "../lib/review.js";
 import { APP_NAME } from "../lib/scoring.js";
@@ -464,7 +464,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
               <div style={{fontSize:13,color:"var(--t2)",marginTop:4}}>{t("st.tagline")}</div>
               {/* 1.1: real installed build version (no more stale "1.0.0 BETA"). */}
               {/* "test device": the Maestro suite reads this to prove its mark took (lib/testDevice.js). Players never see it. */}
-              <div style={{fontSize:12,color:"var(--t3)",marginTop:3}}>v{appVer}{isTestDevice() ? " · test device" : ""}</div>
+              <div style={{fontSize:12,color:"var(--t3)",marginTop:3}}>v{appVer}{isTestDevice() ? " · test device" : ""}{isQaBuild() ? <span data-qa={QA_BUILD_MARKER}> · QA build</span> : null}</div>
             </div>
           </div>
           {/* 1.1: three high-value actions — Rate (reviews drive ranking),
